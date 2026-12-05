@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README table says: “Examples 3.7(1)–(5) (L557–562)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.aeval_petalOne_injective",
+        "module": "Papers.arxiv_2103_00698.ClassificationAndExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.aeval_petalOne_injective"
+          },
+          "destination": {
+            "fragment": "L413-L423"
+          },
+          "snippet": {
+            "line": 413,
+            "text": "theorem aeval_petalOne_injective (K : Type w) [Field K] {n : ℕ} (hn : 2 ≤ n) :\n    Function.Injective (Polynomial.aeval (arrow (k := K) (petalOne hn)) :\n      Polynomial K →ₐ[K] RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver n)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

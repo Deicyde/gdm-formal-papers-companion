@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.pMapPow_fAnnihilationOp_kHypercat",
+        "module": "Papers.arxiv_1910_08180.KHypercatStates"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.pMapPow_fAnnihilationOp_kHypercat",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1236-L1293"
+          },
+          "snippet": {
+            "line": 1236,
+            "text": "theorem pMapPow_fAnnihilationOp_kHypercat {p q : ℕ}\n    {α : Fin p → ℝ} {β : Fin q → ℝ} (hα : ∀ i, 0 < α i) (hβ : ∀ l, 0 < β l)\n    {k j : ℕ} (hk : 1 ≤ k) (hjk : j < k) {z : ℂ} (hz : z ≠ 0 ∨ j = 0)\n    (hsum : Summable (fun n : ℕ ↦ (‖z‖ ^ 2) ^ n / hypergeomRho α β n)) :\n    pMapPow (fAnnihilationOp (fun n ↦ (hypergeomDeformation α β n : ℂ))) k\n        ⟨kHypercat α β k j z,\n          kHypercat_mem_pMapPow_fAnnihilationOp_domain hα hβ hk hjk hz hsum⟩ =\n      (z ^ k) • kHypercat α β k j z := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Relation $\\equiv_{f,c}$ (L564–565) & Theorem 3.8 (L569–582)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.roseSimpleModule",
+        "module": "Papers.arxiv_2103_00698.ClassificationAndExamples"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.roseSimpleModule",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L587-L591"
+          },
+          "snippet": {
+            "line": 587,
+            "text": "noncomputable def roseSimpleModule (K : Type w) [Field K] {n : ℕ} (hn : 2 ≤ n) :\n    RoseSimpleFamilyIndex K hn → Type w\n  | .irrational q => ChenModule K q.out.1\n  | .simpleClosed f π => SimpleClosedModule K π.out.path f.1\n  | .twistedSimpleClosed c f p _ => TwistedSimpleClosedModule K hn c.1 f.1 p.out",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

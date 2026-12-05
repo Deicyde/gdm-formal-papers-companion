@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.lemma1_unique_support_min_iff_block_subgrad",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.lemma1_unique_support_min_iff_block_subgrad",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1037-L1055"
+          },
+          "snippet": {
+            "line": 1037,
+            "text": "theorem lemma1_unique_support_min_iff_block_subgrad [Fintype I] [DecidableEq I]\n    [Fintype J] [DecidableEq J] {A : Matrix I J 𝕜} {T Δ : Finset J} (hdisj : Disjoint T Δ)\n    (hfull : HasFullColRank A (T ∪ Δ)) {γ : ℝ} (hγ : 0 ≤ γ) (y : I → 𝕜)\n    {bTilde : J → 𝕜} (hbTilde : ∀ j ∉ T ∪ Δ, bTilde j = 0) :\n    IsUniqueModBpdnSupportMin A T (T ∪ Δ) γ y bTilde ↔\n      ∃ g ∈ subgradL1Compl T bTilde,\n        genieLSOn A (T ∪ Δ) y - vecSub (T ∪ Δ) bTilde =\n          vecPairExtend T Δ\n            (-((γ : 𝕜) • (blockInvTop A T Δ *ᵥ vecSub Δ g)))\n            ((γ : 𝕜) • (blockInvBot A T Δ *ᵥ vecSub Δ g)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

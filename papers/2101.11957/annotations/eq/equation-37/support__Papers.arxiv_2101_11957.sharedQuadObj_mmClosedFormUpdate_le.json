@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedQuadObj_mmClosedFormUpdate_le",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedQuadObj_mmClosedFormUpdate_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1266-L1277"
+          },
+          "snippet": {
+            "line": 1266,
+            "text": "theorem sharedQuadObj_mmClosedFormUpdate_le {Nt K : ℕ} (hNt : 0 < Nt) (hK : 0 < K)\n    (ρ : ℝ) (μ w : Fin K → ℝ) (g : Fin K → ℂ) (hcheck : Fin K → Fin Nt → ℂ)\n    (a : Fin Nt → ℂ) {Pt : ℝ} {pv₀ : Fin (K * Nt) → ℂ}\n    (hpv₀ : pv₀ ∈ sharedVecFeasibleSet Nt K Pt) :\n    sharedQuadObj ρ μ w g hcheck a Pt\n        (mmClosedFormUpdate Nt K Pt (mmLinearVec hNt hK ρ μ w g hcheck a Pt pv₀)) ≤\n      sharedQuadObj ρ μ w g hcheck a Pt pv₀ := by"
+          }
+        }
+      }
+    }
+  ]
+}

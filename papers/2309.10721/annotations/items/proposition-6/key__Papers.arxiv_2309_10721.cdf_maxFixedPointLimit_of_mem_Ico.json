@@ -1,0 +1,29 @@
+{
+  "note": "GDM's README table says: “Section 3 Proposition 6 (limiting CDFs of $m, M$ and exponential-ratio laws of $\\delta, \\Delta$)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.cdf_maxFixedPointLimit_of_mem_Ico",
+        "module": "Papers.arxiv_2309_10721.CycleFixedPointLaws"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.cdf_maxFixedPointLimit_of_mem_Ico",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L352-L356",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2309.10721/Papers/arxiv_2309_10721/CycleFixedPointLaws.lean"
+          },
+          "snippet": {
+            "line": 352,
+            "text": "theorem cdf_maxFixedPointLimit_of_mem_Ico (θ : ℕ → ℝ≥0) {x : ℝ} (hx : x ∈ Set.Ico (0 : ℝ) 1) :\n    cdf ((cyclePoissonLaw θ : Measure (LocallyFiniteMeasure CycleSpace)).map\n        maxFixedPointLimit) x = Real.exp ((θ 1 : ℝ) * (x - 1)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

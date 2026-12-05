@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…omponentwise unitary isomorphism in `PAnRep A`: `(ℂ, H_ω, π_ω, V_{Ω_ω}) ≅ (ℂ, H_{ω̃}, π_{ω̃}, V_{ω̃})` (Remark 7.3, Equations (7.11)–(7.12)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pGNSUpsilonComponentIso",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pGNSUpsilonComponentIso",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1177-L1225"
+          },
+          "snippet": {
+            "line": 1177,
+            "text": "noncomputable def pGNSUpsilonComponentIso {A : CAlg.{0}} (ω : StateCat A) :\n    (sigma A).obj ((pGNS A).obj ω) ≅ (pStineFunctor.{0, 0} A).obj ((upsilon A).obj ω) :=\n  let φ := cpOfPositiveFunctional ω.down.1\n  let L := gnsStinespringEquiv ω.down.1\n  have hanchor : ∀ z : ℂ,\n      L (pointedRepAnchor ω.down.1.gnsVector z) = φ.stinespringOp z := fun z ↦ by\n    rw [pointedRepAnchor_apply, map_smul, gnsStinespringEquiv_apply_gnsVector]\n    simpa [smul_eq_mul, mul_one] using (map_smul φ.stinespringOp z (1 : ℂ)).symm\n  let hIsoHom :\n      (sigma A).obj ((pGNS A).obj ω) ⟶ (pStineFunctor.{0, 0} A).obj ((upsilon A).obj ω) :=\n    ⟨⟨ContinuousLinearMap.id ℂ ℂ, L.toLinearIsometry.toContinuousLinearMap,\n        fun a ↦ ContinuousLinearMap.ext fun v : ω.down.1.GNS ↦\n          gnsStinespringEquiv_intertwines ω.down.1 a v,\n        ContinuousLinearMap.ext fun z : ℂ ↦ hanchor z,\n        ContinuousLinearMap.ext fun v : ω.down.1.GNS ↦ ext_inner_left ℂ fun z : ℂ ↦ by\n          change ⟪z, (pointedRepAnchor ω.down.1.gnsVector).adjoint v⟫_ℂ =\n            ⟪z, φ.stinespringOp.adjoint (L v)⟫_ℂ\n          rw [ContinuousLinearMap.adjoint_inner_right, ContinuousLinearMap.adjoint_inner_right,\n            ← L.inner_map_map (pointedRepAnchor ω.down.1.gnsVector z) v, hanchor z]⟩,\n      isometry_id, L.isometry⟩\n  let hIsoInv :\n      (pStineFunctor.{0, 0} A).obj ((upsilon A).obj ω) ⟶ (sigma A).obj ((pGNS A).obj ω) :=\n    ⟨⟨ContinuousLinearMap.id ℂ ℂ, L.symm.toLinearIsometry.toContinuousLinearMap,\n        fun a ↦ ContinuousLinearMap.ext fun v : φ.StinespringSpace ↦ by\n          apply L.injective\n          change L (L.symm (φ.stinespringRep a v)) =\n            L (ω.down.1.gnsNonUnitalStarAlgHom a (L.symm v))\n          rw [LinearIsometryEquiv.apply_symm_apply, gnsStinespringEquiv_intertwines,\n            LinearIsometryEquiv.apply_symm_apply],\n        ContinuousLinearMap.ext fun z : ℂ ↦ by\n          apply L.injective\n          change L (L.symm (φ.stinespringOp z)) = L (pointedRepAnchor ω.down.1.gnsVector z)\n          rw [LinearIsometryEquiv.apply_symm_apply, hanchor z],\n        ContinuousLinearMap.ext fun v : φ.StinespringSpace ↦ ext_inner_left ℂ fun z : ℂ ↦ by\n          change ⟪z, φ.stinespringOp.adjoint v⟫_ℂ =\n            ⟪z, (pointedRepAnchor ω.down.1.gnsVector).adjoint (L.symm v)⟫_ℂ\n          rw [ContinuousLinearMap.adjoint_inner_right, ContinuousLinearMap.adjoint_inner_right,\n            ← L.symm.inner_map_map (φ.stinespringOp z) v]\n          congr 1\n          apply L.injective\n          change L (L.symm (φ.stinespringOp z)) = L (pointedRepAnchor ω.down.1.gnsVector z)\n          rw [LinearIsometryEquiv.apply_symm_apply, hanchor z]⟩,\n      isometry_id, L.symm.isometry⟩\n  { hom := hIsoHom\n    inv := hIsoInv\n    hom_inv_id := PAnRepHom.ext (AnRepHom.ext (ContinuousLinearMap.ext fun _ ↦ rfl)\n      (ContinuousLinearMap.ext fun v : ω.down.1.GNS ↦ L.symm_apply_apply v))\n    inv_hom_id := PAnRepHom.ext (AnRepHom.ext (ContinuousLinearMap.ext fun _ ↦ rfl)\n      (ContinuousLinearMap.ext fun v : φ.StinespringSpace ↦ L.apply_symm_apply v)) }",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

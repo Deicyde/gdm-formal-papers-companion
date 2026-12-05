@@ -1,0 +1,55 @@
+{
+  "id": "equation-10",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…onvolution identity Eq. (10) (Theorem 7, `main.tex:270`): $S_{s,q}[n+1, m+j+1] = \\sum_{k=m}^n \\sum_{r=0}^{n-k} S_{s,q}[k, m]\\, q^{r((k-m)(s-1)+k+1)+k+(k-m)(s-1)} \\binom{n-k}{r}_{q^s} S_{s,”",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.07516, 0.11953, 0.84967, 0.09764]
+      },
+      "title": "(10)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-10@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.genStirling_succ_add_oh",
+        "module": "Papers.arxiv_1410_0742.Convolution"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.genStirling_succ_add_oh",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1012-L1065",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/Convolution.lean"
+          },
+          "snippet": {
+            "line": 1012,
+            "text": "theorem genStirling_succ_add_oh (n m j : ℕ) (s : ℝ) {q : ℝ} (hq : 0 < q) :\n    genStirling s q (n + 1) (m + j + 1) =\n      ∑ k ∈ Finset.Icc m n, ∑ r ∈ Finset.range (n - k + 1),\n        genStirling s q k m *\n          q ^ ((r : ℝ) * (((k : ℝ) - (m : ℝ)) * (s - 1) + (k : ℝ) + 1) + (k : ℝ) +\n            ((k : ℝ) - (m : ℝ)) * (s - 1)) *\n          QAnalogue.qBinom (q ^ s) (n - k) r * genStirling s q r j *\n          ∏ i ∈ Finset.range (n - k - r),\n            Real.qBracket q (((k : ℝ) - (m : ℝ)) * (s - 1) + (k : ℝ) + 1 + s * (i : ℝ)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

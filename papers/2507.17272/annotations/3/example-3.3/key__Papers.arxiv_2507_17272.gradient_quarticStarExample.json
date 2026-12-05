@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.gradient_quarticStarExample",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.gradient_quarticStarExample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L535-L539"
+          },
+          "snippet": {
+            "line": 535,
+            "text": "theorem gradient_quarticStarExample (x : EuclideanSpace ℝ (Fin 2)) :\n    gradient quarticStarExample x =\n      (2 * x.ofLp 0 * ((x.ofLp 1) ^ 2 + 1)) • EuclideanSpace.single 0 1 +\n        (2 * x.ofLp 1 * ((x.ofLp 0) ^ 2 + 1)) • EuclideanSpace.single 1 1 :="
+          }
+        }
+      }
+    }
+  ]
+}

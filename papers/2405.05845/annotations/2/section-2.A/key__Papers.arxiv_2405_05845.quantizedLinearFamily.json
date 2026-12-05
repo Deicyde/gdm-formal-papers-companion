@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.quantizedLinearFamily",
+        "module": "Papers.arxiv_2405_05845.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.quantizedLinearFamily",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L88-L89"
+          },
+          "snippet": {
+            "line": 88,
+            "text": "def quantizedLinearFamily (A : Set ℝ) (k : ℕ) : Set ((Fin k → ℝ) → ℝ) :=\n  {f | ∃ w : Fin k → ℝ, (∀ i, w i ∈ A) ∧ f = fun x ↦ w ⬝ᵥ x}"
+          }
+        }
+      }
+    }
+  ]
+}

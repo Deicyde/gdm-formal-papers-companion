@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.variance_saaMean_pi",
+        "module": "Papers.arxiv_2011_09985.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.variance_saaMean_pi",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L581-L594"
+          },
+          "snippet": {
+            "line": 581,
+            "text": "theorem variance_saaMean_pi {μ : Measure M} [IsProbabilityMeasure μ] {n : ℕ} (hn : n ≠ 0)\n    {φ : M → ℝ} (hφ : MemLp φ 2 μ) :\n    Var[fun ω : Fin n → M ↦ saaMean ω φ; Measure.pi fun _ : Fin n ↦ μ] =\n      Var[φ; μ] / (n : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

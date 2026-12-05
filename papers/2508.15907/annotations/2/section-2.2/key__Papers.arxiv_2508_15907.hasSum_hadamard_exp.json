@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “§2.2 Corollary (i) infinite-volume dynamics”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.hasSum_hadamard_exp",
+        "module": "Papers.arxiv_2508_15907.FiniteRangeDynamics"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.hasSum_hadamard_exp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L193-L230",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/FiniteRangeDynamics.lean"
+          },
+          "snippet": {
+            "line": 193,
+            "text": "theorem hasSum_hadamard_exp (B A : Matrix ι ι ℂ) (t : ℝ) :\n    HasSum (fun n : ℕ ↦ ((t : ℂ) ^ n / (n.factorial : ℂ)) • ((adCLM B) ^ n) A)\n      (NormedSpace.exp ((t : ℂ) • B) * A * NormedSpace.exp (-(t : ℂ) • B)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

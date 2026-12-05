@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Example 7.27 (part 4)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.commutant_blockSumRep_eq",
+        "module": "Papers.arxiv_1807_02533.Commutants"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.commutant_blockSumRep_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1285-L1309"
+          },
+          "snippet": {
+            "line": 1285,
+            "text": "theorem commutant_blockSumRep_eq {t : ℕ} (n c : Fin t → ℕ)\n    (T : BlockSpace n c →L[ℂ] BlockSpace n c) :\n    T ∈ commutantSubalgebra (BlockSpace n c →L[ℂ] BlockSpace n c)\n        (Set.range (blockSumRep n c)) ↔\n      ∃ B : ∀ j : Fin t, CStarMatrix (Fin (c j)) (Fin (c j)) ℂ,\n        T = blockDiagOp (fun j ↦\n          HilbertTensor.mapL (.id ℂ (EuclideanSpace ℂ (Fin (n j))))\n            (Matrix.toEuclideanCLM (n := Fin (c j)) (𝕜 := ℂ)\n              (CStarMatrix.ofMatrix.symm (B j)))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

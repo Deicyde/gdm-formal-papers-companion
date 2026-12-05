@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.movingTargetSampleBound",
+        "module": "Papers.arxiv_2408_04406.MovingTargetCertificate"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.movingTargetSampleBound",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L90-L93"
+          },
+          "snippet": {
+            "line": 90,
+            "text": "def movingTargetSampleBound (d : ℕ) (ε δ μUnder μBar : ℝ) : ℝ :=\n  max ((1 / (2 * μUnder ^ 2)) * Real.log (2 / δ))\n    ((5 * (4 * μBar + ε) / ε ^ 2) *\n      (Real.log (8 / δ) + (d : ℝ) * Real.log (40 * (4 * μBar + ε) / ε ^ 2)))"
+          }
+        }
+      }
+    }
+  ]
+}

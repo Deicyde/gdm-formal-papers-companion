@@ -1,0 +1,29 @@
+{
+  "note": "GDM's module doc says: “Repaired Corollary 2.2 (lines 540–564): `sdaSeq_A_l1OpNorm_le`, `sdaSeq_X_sub_H_l1OpNorm_le`, `sdaSeq_Y_sub_G_l1OpNorm_le`, `fsda_lowRankA_decay`, `fsda_lowRankH_tendsto_and_decay`, `fsda_lowRankG_tendsto_and_decay`.” GDM's formalization notes: ### 1. Corollary 2.2 (`HrGH.tex` lines 545–564): Banded/Low-Rank Rates and Growing Factor Dimensions ¶ #### Literal statement Under Theorem 2.1 (`X, Y > 0` solving DARE and dual DARE, `ρ(S) < 1`, `ρ(T) < 1`) with splittings `X = D^X + L^X K^X (L^X)ᵀ` and `Y = D^Y + L^Y K^Y (L^Y)ᵀ`, Corollary 2.2 states:",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.fsda_lowRankH_tendsto_and_decay",
+        "module": "Papers.arxiv_2107_11708.Convergence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.fsda_lowRankH_tendsto_and_decay",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1088-L1156",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/Convergence.lean"
+          },
+          "snippet": {
+            "line": 1088,
+            "text": "theorem fsda_lowRankH_tendsto_and_decay {A G H X Y dX : Matrix (Fin N) (Fin N) ℝ}\n    {ma₁ ma₂ mg mh : ℕ → ℕ}\n    (s : ∀ k : ℕ, BandedLRState N (ma₁ k) (ma₂ k) (mg k) (mh k))\n    (hG : G.PosSemidef) (hH : H.PosSemidef) (hX : X.PosDef) (hY : Y.PosDef)\n    (hdare : IsDareSolution A G H X) (hdual : IsDualDareSolution A G H Y)\n    (hS : (sdaClosedLoopS A G X).realSpectralRadius < 1)\n    (hH_eq : ∀ k : ℕ, (s k).toH = (sdaSeq A G H k).2.2) :\n    (Tendsto (fun k ↦ (s k).dH) atTop (𝓝 dX) →\n      Tendsto (fun k ↦ (s k).lH * (s k).kH * (s k).lHᵀ) atTop (𝓝 (X - dX))) ∧\n    (∀ {r : ℝ}, 0 ≤ r →\n      (∃ C_D > 0, ∀ k : ℕ, ((s k).dH - dX).l1OpNorm ≤ C_D * r ^ (2 ^ k)) →\n      (∀ p > (sdaClosedLoopS A G X).realSpectralRadius,\n        ∃ C > 0, ∀ k : ℕ,\n          ((s k).lH * (s k).kH * (s k).lHᵀ - (X - dX)).l1OpNorm ≤ C * (max (p ^ 2) r) ^ (2 ^ k)) ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

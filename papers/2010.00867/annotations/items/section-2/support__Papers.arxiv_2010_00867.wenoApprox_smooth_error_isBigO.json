@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 2, Eq. (7), lines 226–234 (smooth-zone WENO order `O(h^{r+m+1})`): `Papers.arxiv_2010_00867.wenoApprox_smooth_error_isBigO`, `Papers.arxiv_2010_00867.wenoApprox_smooth_maxOrder_isBigO`.” GDM's correspondence table lists it as: Sections 2 & 4 (grid & polynomial foundations); Sections 2, 3.1 & 4 (optimal weights); Sections 2 & 3 (smoothness indicators & low-order schemes).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.wenoApprox_smooth_error_isBigO",
+        "module": "Papers.arxiv_2010_00867.OptimalWeights"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.wenoApprox_smooth_error_isBigO",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L662-L726",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2010.00867/Papers/arxiv_2010_00867/OptimalWeights.lean"
+          },
+          "snippet": {
+            "line": 662,
+            "text": "theorem wenoApprox_smooth_error_isBigO {f : ℝ → ℝ} {A B : ℝ} {r m : ℕ}\n    {x₀ : ℝ → ℝ} {j : ℝ → ℤ} {ω : ℝ → ℕ → ℝ}\n    (hr : 1 ≤ r) (hm : m ≤ r - 1) (hAB : A < B)\n    (hf : ContDiffOn ℝ (2 * r) f (Set.Icc A B))\n    (hsub : ∀ᶠ h in 𝓝[>] (0 : ℝ),\n      Set.Icc (gridNode (x₀ h) h (j h - (r : ℤ))) (gridNode (x₀ h) h (j h + (r : ℤ) - 1)) ⊆\n        Set.Icc A B)\n    (hsum : ∀ᶠ h in 𝓝[>] (0 : ℝ), ∑ k ∈ Finset.range r, ω h k = 1)\n    (hω : ∀ k < r,\n      (fun h ↦ ω h k - optimalWeight r (2 * r - 1) (r - 1) k) =O[𝓝[>] (0 : ℝ)]\n        fun h ↦ h ^ m) :\n    (fun h ↦ f (gridMidpoint (x₀ h) h (j h)) - wenoApprox f (x₀ h) h (j h) r (ω h))\n      =O[𝓝[>] (0 : ℝ)] fun h ↦ h ^ (r + m + 1) := by"
+          }
+        }
+      }
+    }
+  ]
+}

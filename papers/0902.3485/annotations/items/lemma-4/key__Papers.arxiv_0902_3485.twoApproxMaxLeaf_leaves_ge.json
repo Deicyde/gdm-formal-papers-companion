@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Lemma 4 (`\\label{lem:leaves}`, `main.tex:667-671`)” GDM's correspondence table lists it as: Lemma 4 (`main.tex:667-670`): spanning tree with $\\ge g / 25 + 1$ leaves.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.twoApproxMaxLeaf_leaves_ge",
+        "module": "Papers.arxiv_0902_3485.GoodVertices"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.twoApproxMaxLeaf_leaves_ge"
+          },
+          "destination": {
+            "fragment": "L1304-L1314"
+          },
+          "snippet": {
+            "line": 1304,
+            "text": "theorem twoApproxMaxLeaf_leaves_ge {T : SimpleGraph V} [DecidableRel T.Adj]\n    (hconn : G.Connected) (hcard : 2 ≤ Fintype.card V) (hT : IsTwoApproxMaxLeaf G T) :\n    max (((goodVertices G).card : ℝ) / 50 + (1 / 2 : ℝ)) 2 ≤ ((leaves T).card : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

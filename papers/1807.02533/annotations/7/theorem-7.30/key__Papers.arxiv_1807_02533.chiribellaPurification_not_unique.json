@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Remark 7.36 (following Theorem 7.30)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.chiribellaPurification_not_unique",
+        "module": "Papers.arxiv_1807_02533.Purification"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.chiribellaPurification_not_unique",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L794-L867",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/Purification.lean"
+          },
+          "snippet": {
+            "line": 794,
+            "text": "theorem chiribellaPurification_not_unique :\n    ∃ (φ : CStarMatrix (Fin 1) (Fin 1) ℂ →CP\n        (EuclideanSpace ℂ (Fin 1) →L[ℂ] EuclideanSpace ℂ (Fin 1)))\n      (S : StinespringRep.{0, 0} (A := CAlg.of (CStarMatrix (Fin 1) (Fin 1) ℂ))\n        ⟨EuclideanSpace ℂ (Fin 1), φ⟩)\n      (_ : FiniteDimensional ℂ S.hilbert)\n      (U₁ U₂ : S.hilbert ≃ₗᵢ[ℂ] S.hilbert),\n      U₁ ≠ U₂ ∧\n      ((∀ A, (U₁.toLinearIsometry.toContinuousLinearMap).comp (S.rep A) =\n          (S.rep A).comp U₁.toLinearIsometry.toContinuousLinearMap) ∧\n        (U₁.toLinearIsometry.toContinuousLinearMap).comp S.anchor = S.anchor) ∧\n      ((∀ A, (U₂.toLinearIsometry.toContinuousLinearMap).comp (S.rep A) =\n          (S.rep A).comp U₂.toLinearIsometry.toContinuousLinearMap) ∧\n        (U₂.toLinearIsometry.toContinuousLinearMap).comp S.anchor = S.anchor) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

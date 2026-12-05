@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.isClosed_range_toCloseds_wijsman",
+        "module": "Papers.arxiv_2610_27795.Hyperspace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.isClosed_range_toCloseds_wijsman"
+          },
+          "destination": {
+            "fragment": "L350-L357"
+          },
+          "snippet": {
+            "line": 350,
+            "text": "theorem isClosed_range_toCloseds_wijsman :\n    @IsClosed (TopologicalSpace.NonemptyCloseds MMClass)\n      (TopologicalSpace.NonemptyCloseds.wijsman MMClass) (Set.range DownwardFamily.toCloseds) := by"
+          }
+        }
+      }
+    }
+  ]
+}

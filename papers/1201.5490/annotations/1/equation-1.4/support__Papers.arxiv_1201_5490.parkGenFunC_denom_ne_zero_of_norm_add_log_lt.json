@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 1, Eqs. (1.4)–(1.5) (lines 506–519): `parkGenFunC`, `tsum_parkSeriesC_eq_parkGenFunC`, `parkGenFunC_denom_ne_zero_of_isPRootOfUnity`, `parkGenFunC_denom_ne_zero_of_norm_add_log_lt`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.parkGenFunC_denom_ne_zero_of_norm_add_log_lt",
+        "module": "Papers.arxiv_1201_5490.ComplexGeneratingFunctions"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.parkGenFunC_denom_ne_zero_of_norm_add_log_lt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L319-L361",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ComplexGeneratingFunctions.lean"
+          },
+          "snippet": {
+            "line": 319,
+            "text": "theorem parkGenFunC_denom_ne_zero_of_norm_add_log_lt {d : ℕ} (hd : 0 < d)\n    (χ : DirichletCharacter ℂ d) {q w : ℂ} (hq0 : q ≠ 0) (hw0 : w ≠ 0) :\n    (∀ t : ℂ, ‖t + Complex.log (q * w)‖ < Real.pi / d →\n      q ^ d * w ^ d * Complex.exp (t * d) + 1 ≠ 0) ∧\n    DifferentiableOn ℂ (parkGenFunC χ q w)\n      {t : ℂ | ‖t + Complex.log (q * w)‖ < Real.pi / d} := by"
+          }
+        }
+      }
+    }
+  ]
+}

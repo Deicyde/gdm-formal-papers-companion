@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.starRisAdvantageNetwork_isTransmittingRisFeasible_exists",
+        "module": "Papers.arxiv_2602_17123.BenchmarksAndWitnesses"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.starRisAdvantageNetwork_isTransmittingRisFeasible_exists",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L540-L617"
+          },
+          "snippet": {
+            "line": 540,
+            "text": "theorem starRisAdvantageNetwork_isTransmittingRisFeasible_exists :\n    ∃ s : SdmaSchedule 2 1, IsTransmittingRisFeasible starRisAdvantageNetwork s := by"
+          }
+        }
+      }
+    }
+  ]
+}

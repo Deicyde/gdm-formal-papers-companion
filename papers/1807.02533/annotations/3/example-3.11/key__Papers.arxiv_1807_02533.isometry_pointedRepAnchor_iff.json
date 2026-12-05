@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Example 3.11: `pointedRepAnchor`, `isometry_pointedRepAnchor_iff`, `pointedRepAnchor_adjoint_apply`, `isometry_complex_clm_iff`, `pAnRepHomOfPointed`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.isometry_pointedRepAnchor_iff",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.isometry_pointedRepAnchor_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L350-L358",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/AnchoredRep.lean"
+          },
+          "snippet": {
+            "line": 350,
+            "text": "theorem isometry_pointedRepAnchor_iff {H : Type*} [NormedAddCommGroup H]\n    [InnerProductSpace ℂ H] (Ω : H) :\n    Isometry (pointedRepAnchor Ω) ↔ ‖Ω‖ = 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

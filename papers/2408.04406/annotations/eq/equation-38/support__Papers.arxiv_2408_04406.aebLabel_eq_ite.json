@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…xplicit piecewise evaluation of `aebLabel` (`arXiv:2408.04406v2`, Eq. (38)).” GDM's correspondence table lists it as: Section 5.1 (`5-NumericalExample.tex`, Eqs. (37)–(39), Figure 4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.aebLabel_eq_ite",
+        "module": "Papers.arxiv_2408_04406.AEBExample"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.aebLabel_eq_ite",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L100-L107"
+          },
+          "snippet": {
+            "line": 100,
+            "text": "theorem aebLabel_eq_ite (mass force : ℝ) (x : EuclideanSpace ℝ (Fin 2)) :\n    aebLabel mass force x =\n      if (1 / 2 : ℝ) * x 1 * (mass / force) ≤ x 0 then 1 else 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

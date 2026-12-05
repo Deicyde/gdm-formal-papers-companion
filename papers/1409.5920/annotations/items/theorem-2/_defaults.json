@@ -1,0 +1,31 @@
+{
+  "id": "theorem-2",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's README table says: “Section 2 (*The Finite Algebras*, Theorem 2, lines 124–172)” GDM's formalization notes: **Source location**: `arXiv:1409.5920v1`, Section 2 (*The Finite Algebras*), Theorem 2, first numbered list item 1 (`main.tex`, lines 133–140) and proof (`main.tex`, line 157). ¶ **Note**: Theorem 2 asserts that (1) $\\forall a, b \\in B_n,\\, a \\curlywedge b \\preceq a\\ (\\$)\\ b$, (2) $\\$$ is associative, (3) $\\$ = \\wedge$, and (4) there are no $x, y, z \\in J(D)$ with $y \\parallel z$ and $x \\le y \\wedge z$ (i.e., $J(D)$ is forest-like) are equivalent. Items (2), (3), and (4) are indeed mutually equivalent for all finite distributive lattices $D$. However, in item (1), setting $b = a$ together with the governing inequality $a\\ (\\$)\\ a \\preceq a \\curlyvee a = a$ forces $a = a \\curlywedge a \\preceq a\\ (\\$)\\ a \\preceq a$, so $(\\$)$ (and hence $(\\#)$, since $a\\ (\\#)\\ a = a\\ (\\$)\\ a$) must be idempotent on $B_n$. By the second four-way equivalence of Theorem 2 itself (`main.tex`, lines 144–148 and 169), this holds if and only if $D$ is a Boolean lattice, rather than whenever $J(D)$ is forest-like. In the proof (`main.tex`, line 157), for $x \\in (X \\cap Y) \\setminus (X\\ (\\$)\\ Y)$ one obtains $y \\in X^M$ and $z \\in Y^M$ strictly above $x$, but $y$ and $z$ may coincide (or be comparable): on $D = \\mathrm{Fin}\\, 3$ ($J(D) = \\{1 < 2\\}$, which is linearly ordered and therefore forest-like) and $X = Y = \\{1, 2\\}$, one has $X \\cap Y = \\{1, 2\\} \\not\\subseteq \\{2\\} = X\\ (\\$)\\ Y$. ¶ **Non-bottom join-irreducible elements (`main.tex`, lines 58, 60, 72, 78, 83)**: Line 58 informally summarizes join-irreducibility without mentioning $x \\ne 0$, whereas line 60 (*\"in any boolean lattice, a join irreducible element is an atom\"*), line 72 ($\\mathcal{O}(J(D)) \\cong D$ via $X \\mapsto \\bigvee X$), line 78 ($\\lvert J(B_n) \\rvert = n$), and Theorem 2 item 4 all follow the standard Davey–Priestley convention (`SupIrred` in Mathlib) excluding $\\bot$ from $J(D)$, and finite lattices are nonempty (`[BoundedOrder D]`).",
+  "subject": {
+    "title": "Theorem 2"
+  },
+  "object": {
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1409.5920/Papers/arxiv_1409_5920/OrderCharacterizations.lean"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8, 9]
+      },
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

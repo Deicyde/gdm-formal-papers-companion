@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.adaptiveStepsize_ge_min",
+        "module": "Papers.arxiv_2507_17272.AdaptiveConvergence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.adaptiveStepsize_ge_min"
+          },
+          "destination": {
+            "fragment": "L580-L616"
+          },
+          "snippet": {
+            "line": 580,
+            "text": "theorem adaptiveStepsize_ge_min {n : ℕ} {C : Set (EuclideanSpace ℝ (Fin n))} {L L₀ : ℝ}\n    {f : EuclideanSpace ℝ (Fin n) → ℝ}\n    {p : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n)}\n    {x : ℕ → EuclideanSpace ℝ (Fin n)} {Lseq : ℕ → ℝ}\n    (hbdd : Bornology.IsBounded C) (hC : Convex ℝ C) (hL : HasLipschitzGradOn C L f)\n    (hL₀ : 0 < L₀) (htraj : IsAdaptiveFWTrajectoryOn C f p L₀ x Lseq)\n    (hnonstat : ∀ k, oracleGap f p (x k) < 0) (k : ℕ) :\n    min 1 (|oracleGap f p (x k)| / (2 * (L + L₀) * Metric.diam C ^ 2)) ≤\n      adaptiveStepsize f p (Lseq k) (x k) := by"
+          }
+        }
+      }
+    }
+  ]
+}

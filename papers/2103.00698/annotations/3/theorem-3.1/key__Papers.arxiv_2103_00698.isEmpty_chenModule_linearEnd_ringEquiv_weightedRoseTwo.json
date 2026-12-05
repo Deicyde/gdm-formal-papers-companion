@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Theorem 3.1(1)–(3) (L364–389, incl. L377 repair) & non-FP” GDM's formalization notes: ### 1. Theorem 3.1(2) (`main.tex:377`) — Missing Subscript in Endomorphism Algebra ¶ **Location**: Theorem 3.1(2), `main.tex:377`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.isEmpty_chenModule_linearEnd_ringEquiv_weightedRoseTwo",
+        "module": "Papers.arxiv_2103_00698.ChenModules"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.isEmpty_chenModule_linearEnd_ringEquiv_weightedRoseTwo",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L605-L631"
+          },
+          "snippet": {
+            "line": 605,
+            "text": "theorem isEmpty_chenModule_linearEnd_ringEquiv_weightedRoseTwo\n    (p : InfinitePath (WeightedRoseQuiver 2)) : IsEmpty (Module.End K (ChenModule K p) ≃+* K) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

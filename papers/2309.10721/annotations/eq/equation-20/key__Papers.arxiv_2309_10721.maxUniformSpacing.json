@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.maxUniformSpacing",
+        "module": "Papers.arxiv_2309_10721.SukhatmeRenyi"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.maxUniformSpacing",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L369-L371"
+          },
+          "snippet": {
+            "line": 369,
+            "text": "def maxUniformSpacing (r : ℕ) (u : Fin r → ℝ) : ℝ :=\n  Finset.univ.sup' Finset.univ_nonempty\n    (TauCeti.tupleSpacings 0 1 (fun i ↦ TauCeti.orderStatistic i u))"
+          }
+        }
+      }
+    }
+  ]
+}

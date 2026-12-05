@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Exact `k⁻³` lower bound `(8 / √π) / k³ ≤ |oddSinSqTrigCoeff k|` for all odd `k ≥ 3` (`(2.20)` `\\label{ne.2}`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.le_abs_oddSinSqTrigCoeff_of_odd",
+        "module": "Papers.arxiv_0802_2211.OddStepSmoothness"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.le_abs_oddSinSqTrigCoeff_of_odd",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L996-L1006"
+          },
+          "snippet": {
+            "line": 996,
+            "text": "theorem le_abs_oddSinSqTrigCoeff_of_odd {k : ℤ} (hkodd : Odd k) (hk3 : 3 ≤ k) :\n    (8 / Real.sqrt Real.pi) / (k : ℝ) ^ 3 ≤ |oddSinSqTrigCoeff k| := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (section heading)"
+      }
+    }
+  }
+}

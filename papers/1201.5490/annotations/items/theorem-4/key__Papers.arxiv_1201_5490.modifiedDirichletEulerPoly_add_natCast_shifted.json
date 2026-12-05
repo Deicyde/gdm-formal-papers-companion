@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedDirichletEulerPoly_add_natCast_shifted",
+        "module": "Papers.arxiv_1201_5490.Combinatorial"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedDirichletEulerPoly_add_natCast_shifted"
+          },
+          "destination": {
+            "fragment": "L249-L330"
+          },
+          "snippet": {
+            "line": 249,
+            "text": "theorem modifiedDirichletEulerPoly_add_natCast_shifted (hp2 : p ≠ 2) {d : ℕ} (hd : Odd d)\n    (χ : DirichletCharacter K d) (q q_α w : K) (hq : ‖q - 1‖ < 1) (hq_α : ‖q_α - 1‖ < 1)\n    (hw : ‖w - 1‖ < 1) (m : ℕ) {n : ℕ} (hn : 1 ≤ n) :\n    w ^ n * fermionicQIntegralXd p d hp2 hd q hq\n        ⟨fun ξ ↦ PadicInt.padicQPow p q hq (-ξ.toPadicInt) * χ (ξ.toZMod + n) *\n            PadicInt.padicQPow p w hw ξ.toPadicInt *\n            PadicInt.padicQBracket p q_α hq_α (n + ξ.toPadicInt) ^ m,\n          by fun_prop⟩ +\n      (-1 : K) ^ (n - 1) * modifiedDirichletEulerNumber p hp2 hd χ q q_α w hq hq_α hw m =\n      (-1 : K) ^ (n - 1) * (1 + q) * ∑ l ∈ Finset.range n,\n        (-1 : K) ^ l * χ l * w ^ l * PadicInt.padicQBracket p q_α hq_α l ^ m := by"
+          }
+        }
+      }
+    }
+  ]
+}

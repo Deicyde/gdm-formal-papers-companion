@@ -1,0 +1,55 @@
+{
+  "id": "theorem-2.2",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Ruzsa's sumset theorem (Theorem 2.2, `main.tex:170–179`)”",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.09193, 0.36817, 0.81726, 0.19952]
+      },
+      "title": "Theorem 2.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.exists_subset_add_sum_card_le",
+        "module": "Papers.arxiv_1309_2191.RuzsaBalister"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.exists_subset_add_sum_card_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L354-L378",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1309.2191/Papers/arxiv_1309_2191/RuzsaBalister.lean"
+          },
+          "snippet": {
+            "line": 354,
+            "text": "theorem exists_subset_add_sum_card_le {h m : ℕ} (hh : 1 ≤ h) (hm : 1 ≤ m) {α : Fin h → ℝ}\n    (hα : ∀ i, 0 < α i) {M : Type*} [AddCommGroup M] [DecidableEq M]\n    (A : Finset M) (B : Fin h → Finset M) (hA : A.card = m)\n    (hAB : ∀ i, ((A + B i).card : ℝ) ≤ α i * (m : ℝ)) :\n    ∃ X ⊆ A, X.Nonempty ∧\n      ((X + Finset.univ.sum B).card : ℝ) ≤ (∏ i : Fin h, α i) * (X.card : ℝ) ∧\n      ((Finset.univ.sum B).card : ℝ) ≤ ((X + Finset.univ.sum B).card : ℝ) ∧\n      (∏ i : Fin h, α i) * (X.card : ℝ) ≤ (∏ i : Fin h, α i) * (m : ℝ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

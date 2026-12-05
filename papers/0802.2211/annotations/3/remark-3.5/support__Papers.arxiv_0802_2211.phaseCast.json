@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Discrete splitting & smoothing (`Remarks 3.5`–`3.7`, `Lemma 3.8`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.phaseCast",
+        "module": "Papers.arxiv_0802_2211.SobolevDiscreteOperators"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.phaseCast",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L109-L116"
+          },
+          "snippet": {
+            "line": 109,
+            "text": "@[expose] def phaseCast (N : ℕ) (s₁ σ₁ s₂ σ₂ : ℝ) :\n    PhaseSpace N s₁ σ₁ ≃ₗ[ℝ] PhaseSpace N s₂ σ₂ where\n  toFun z := ⟨weightedCast N s₁ σ₁ s₂ σ₂ z.1, weightedCast N s₁ σ₁ s₂ σ₂ z.2⟩\n  invFun z := ⟨weightedCast N s₂ σ₂ s₁ σ₁ z.1, weightedCast N s₂ σ₂ s₁ σ₁ z.2⟩\n  left_inv _ := rfl\n  right_inv _ := rfl\n  map_add' _ _ := rfl\n  map_smul' _ _ := rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

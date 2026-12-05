@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Theorem 4.2 (Equation (10)) for any reduced words `a` and `b` whose left inversion sequences differ by reversing a contiguous factor `conjWo” GDM's correspondence table lists it as: Section 4 main identity (Theorem 4.2, Equation (10)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.hasVec_eq_sub_add_of_factor_reverse",
+        "module": "Papers.arxiv_1603_03138.HasVector"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.hasVec_eq_sub_add_of_factor_reverse"
+          },
+          "destination": {
+            "fragment": "L287-L330"
+          },
+          "snippet": {
+            "line": 287,
+            "text": "theorem hasVec_eq_sub_add_of_factor_reverse\n    {a b : List B} {s t : W} (ha : cs.IsReduced a) (hb : cs.IsReduced b)\n    (hp : (s, t) ∈ braidPairs cs) (q : W)\n    (hq : ∃ pre₁ suf₁ : List W,\n      cs.leftInvSeq a = pre₁ ++ conjWord q (rhoWord s t) ++ suf₁ ∧\n      cs.leftInvSeq b = pre₁ ++ (conjWord q (rhoWord s t)).reverse ++ suf₁) :\n    hasVec cs b =\n      hasVec cs a -\n        Finsupp.single\n          ⟨(q * s * q⁻¹, q * t * q⁻¹),\n            conjBraidPairs_conj_mem cs q (braidPairs_subset_conjBraidPairs cs hp)⟩ 1 +\n        Finsupp.single\n          ⟨(q * t * q⁻¹, q * s * q⁻¹),\n            conjBraidPairs_conj_mem cs q\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Corollary 7 on `[a, b]` and dyadic frequency consequence (via Remark 5, lines 1278–1319): `MeasureTheory.exists_lowFreqTrig_interval_lt`, `MeasureTheory.exists_dyadic_lowFreqTrig_interval_lt`, `MeasureTheory.lowFreqTrigCoeff`, `MeasureTheory.lowFreqTrigCoeff_eq_complexGaussianBumpCoeff`, `MeasureTheory.exists_lowFreqT…” GDM's correspondence table lists it as: §2 (Remark 4, Remark 5), §4 (4D non-density), §5 (flows & Corollary 9).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.exists_lowFreqTrigCoeff_gaussianWeightedNorm_lt_of_memLp",
+        "module": "Papers.arxiv_0805_3795.LowFrequencyTrig"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.exists_lowFreqTrigCoeff_gaussianWeightedNorm_lt_of_memLp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1079-L1098",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0805.3795/Papers/arxiv_0805_3795/LowFrequencyTrig.lean"
+          },
+          "snippet": {
+            "line": 1079,
+            "text": "theorem exists_lowFreqTrigCoeff_gaussianWeightedNorm_lt_of_memLp\n    (f : Lp ℂ 2 (volume : Measure ℝ))\n    (hf₂ : MemLp (fun x : ℝ ↦\n      (gaussianConvLp (paperFourierTransformLp.symm f) : ℝ → ℂ) x *\n        (Real.exp (x ^ 2 / 2) : ℂ)) 2 volume)\n    {ε : ℝ} (hε : 0 < ε) :\n    ∃ N : ℕ, ∃ t₀ > 0, ∀ t : ℝ, t ≠ 0 → |t| < t₀ →\n      gaussianWeightedNorm\n        (fun x : ℝ ↦ (f : ℝ → ℂ) x -\n          ∑ n : Fin (N + 1),\n            lowFreqTrigCoeff f N t n * cexp (-I * (n : ℂ) * (t : ℂ) * (x : ℂ))) < ε := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

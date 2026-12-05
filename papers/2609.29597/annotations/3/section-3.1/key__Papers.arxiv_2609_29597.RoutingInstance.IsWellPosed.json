@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.IsWellPosed",
+        "module": "Papers.arxiv_2609_29597.RoutingDefs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.IsWellPosed",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L408-L418"
+          },
+          "snippet": {
+            "line": 408,
+            "text": "def IsWellPosed (I : RoutingInstance C) : Prop :=\n  Nonempty C ∧ 0 ≤ I.arcLower ∧ I.arcLower ≤ I.arcUpper ∧ I.arcUpper ≤ I.horizon ∧\n  0 < I.fleetBound ∧ 0 < I.capacity ∧ 0 < I.bpBound ∧ 0 ≤ I.fleetCost ∧\n  (∀ v, 0 ≤ I.demand v ∧ 0 ≤ I.service v) ∧\n  I.demand .orig = 0 ∧ I.demand .dest = 0 ∧ I.service .orig = 0 ∧ I.service .dest = 0 ∧\n  (∀ v, 0 ≤ I.earliest v ∧ I.earliest v ≤ I.latest v ∧ I.latest v ≤ I.horizon) ∧\n  (∀ e ∈ I.arcs, e.1 ≠ e.2 ∧ e.1 ≠ .dest ∧ e.2 ≠ .orig) ∧\n  ∀ e ∈ I.arcs, (I.ttf e.1 e.2).Dom = I.arcDomain ∧ IsLCPWL (I.ttf e.1 e.2) ∧\n    (∀ t ∈ I.arcDomain, 0 ≤ evalTotal (I.ttf e.1 e.2) t) ∧\n    MonotoneOn (evalTotal (I.arcATF e.1 e.2)) I.arcDomain ∧\n    ∃ β, RepresentsChain β (I.arcATF e.1 e.2) ∧ β.length ≤ I.bpBound"
+          }
+        }
+      }
+    }
+  ]
+}

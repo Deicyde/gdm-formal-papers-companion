@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Subsection 2.1, Remark 2.1(ii), Eqs. `(2.8)` and `(2.10)` (`\\label{rem:propertiesLS}`, `\\label{eq:a_symmetry}`, `\\label{eq:noise_filt}`): `bornDataMatrix_symm`, `noiseFilteredData`, `noiseFilteredData_bornDataMatrix`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.noiseFilteredData_bornDataMatrix",
+        "module": "Papers.arxiv_2606_05977.BornDataMatrix"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.noiseFilteredData_bornDataMatrix",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L655-L663"
+          },
+          "snippet": {
+            "line": 655,
+            "text": "theorem noiseFilteredData_bornDataMatrix (R : ℝ) (c : EuclideanSpace ℝ (Fin 2))\n    (κ : ℝ) (q : Lp ℂ 2 (volume.restrict (Metric.ball c R))) (j m : ℤ) :\n    noiseFilteredData (bornDataMatrix R c κ q) j m =\n      bornDataMatrix R c κ q m (m - j) := by"
+          }
+        }
+      }
+    }
+  ]
+}

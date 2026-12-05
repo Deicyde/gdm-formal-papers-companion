@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “**Section III-A, Theorem 1**, **Eq. (1)**, **Def. 1**, **Theorem 2**, **Corollary 1**: General and reduced $\\mathbb{F}_p$/$\\mathbb{F}_3$ covering-code schemes + Note 1”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.reducedCode",
+        "module": "Papers.arxiv_2405_05845.CoveringSchemes"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.reducedCode",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L445-L449"
+          },
+          "snippet": {
+            "line": 445,
+            "text": "def reducedCode {p m : ℕ} (C : Set (Fin m → ZMod p)) : Set (Fin m → ZMod p) :=\n  {c ∈ C \\ lowWeightSubcode C |\n    -c ∉ C \\ lowWeightSubcode C ∨\n      ∃ h : (Finset.univ.filter fun i : Fin m ↦ c i ≠ 0).Nonempty,\n        0 < fpToReal (c ((Finset.univ.filter fun i : Fin m ↦ c i ≠ 0).min' h))}"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

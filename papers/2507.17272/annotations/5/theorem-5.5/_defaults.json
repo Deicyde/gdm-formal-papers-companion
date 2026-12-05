@@ -1,0 +1,40 @@
+{
+  "id": "theorem-5.5",
+  "kind": "theorem",
+  "note": "GDM's module doc says: “`\\label{th:fcr}` and `\\eqref{eq;ascfa}`–`\\eqref{eq:fiicb}` (Theorem 5.5, lines 581–619): `Papers.arxiv_2507_17272.adaptive_fw_suboptimality_rate`, `Papers.arxiv_2507_17272.adaptive_fw_min_dual_gap_rate`, `Papers.arxiv_2507_17272.adaptive_fw_complexity`, `Papers.arxiv_2507_17272.diminishing_fw_suboptimality_rate_sharp`…” GDM's formalization note: **Counterexample & repair**: `Papers.arxiv_2507_17272.exists_counterexample_adaptiveLipschitzSeq_lt_init` verifies both `2^{j_0} L_0 = 2 < 4 = 2 L_0` and `L_1 = 1 < 2 = L_0` for `f(x) = -x_0` on `[0, 1]` (`L = 1`, `L_0 = 2`). The upper bound `0 < L_k \\le \\max\\{L_0, L\\} \\le L + L_0` holds unconditionally (`Papers.arxiv_2507_17272.IsAdaptiveFWTrajectoryOn.lipschitzSeq_le_max`, `IsAdaptiveFWTrajectoryOn.lipschitzSeq_le_add`) and suffices for Proposition 5.3's stepsize lower bound (`Papers.arxiv_2507_17272.adaptiveStepsize_ge_min`) and Theorem 5.5 (`Papers.arxiv_2507_17272.adaptive_fw_complexity`).",
+  "subject": {
+    "location": {
+      "page": 9,
+      "rect": [0.11329, 0.61448, 0.78758, 0.1532]
+    },
+    "title": "Theorem 5.5",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "theorem-5.5@0"
+      }
+    }
+  },
+  "object": {
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2507.17272/Papers/arxiv_2507_17272/AdaptiveConvergence.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

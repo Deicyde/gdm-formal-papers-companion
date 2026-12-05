@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.perelomovSU11_genHypergeomReal_eq",
+        "module": "Papers.arxiv_1910_08180.HypergeomSpecializations"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.perelomovSU11_genHypergeomReal_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L301-L311"
+          },
+          "snippet": {
+            "line": 301,
+            "text": "theorem perelomovSU11_genHypergeomReal_eq (s : ℝ) {x : ℝ} (hx0 : 0 ≤ x) (hx1 : x < 1) :\n    genHypergeomReal ![2 * s] ![] x = (1 - x) ^ (-2 * s) := by"
+          }
+        }
+      }
+    }
+  ]
+}

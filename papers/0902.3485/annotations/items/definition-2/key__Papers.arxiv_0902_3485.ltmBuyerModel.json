@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.ltmBuyerModel",
+        "module": "Papers.arxiv_0902_3485.LTM"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.ltmBuyerModel",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L92-L118"
+          },
+          "snippet": {
+            "line": 92,
+            "text": "noncomputable abbrev ltmBuyerModel (B : LTMInfluenceFn) : BuyerModel.{u} where\n  Action := Set.Icc (0 : ℝ) 1\n  price a := a.1\n  price_nonneg a := a.2.1\n  price_le_one a := a.2.2\n  freeAction := ⟨0, le_rfl, zero_le_one⟩\n  price_freeAction := rfl\n  Sample V _ := V → ℝ\n  instMeasurableSpace V _ := MeasurableSpace.pi\n  sampleMeasure V _ := thresholdMeasure V\n  instIsProbabilityMeasure V _ := inferInstance\n  accepts {V} _ _ G _ v ω active frontier a :=\n    (a.1 = 0 ∧ ∃ u ∈ frontier, G.Adj u v) ∨\n      (0 < a.1 ∧ (∃ u ∈ frontier, G.Adj u v) ∧\n        ω v ≤ ((active ∩ G.neighborFinset v).card : ℝ) / (G.degree v : ℝ) * B.B a.1)\n  measurableSet_accepts {V} _ _ G _ v active frontier a := by\n    rw [Set.ofPred_or]\n    refine MeasurableSet.union (MeasurableSet.const _) ?_\n    by_cases hcond : 0 < a.1 ∧ ∃ u ∈ frontier, G.Adj u v\n    · convert (measurableSet_Iic\n        (a := ((active ∩ G.neighborFinset v).card : ℝ) / (G.degree v : ℝ) * B.B a.1)).preimage\n        (f := fun ω : V → ℝ ↦ ω v) (measurable_pi_apply v) using 1\n      ext ω; simp [hcond.1, hcond.2]\n    · convert MeasurableSet.empty using 1\n      ext ω; simp only [Set.mem_ofPred_eq, Set.mem_empty_iff_false, iff_false]\n      rintro ⟨h1, h2, -⟩; exact hcond ⟨h1, h2⟩\n  accepts_free {V} _ _ _ _ _ _ _ _ hrec := Or.inl ⟨rfl, hrec⟩"
+          }
+        }
+      }
+    }
+  ]
+}

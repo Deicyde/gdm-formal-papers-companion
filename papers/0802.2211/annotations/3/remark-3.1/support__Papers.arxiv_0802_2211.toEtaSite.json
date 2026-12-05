@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Hamiltonians `(2.1)`–`(2.6)`, `Remark 3.1`, `(3.57)`–`(3.60)`, `(3.70)`” GDM's formalization note: **Globally reflection-invariant cubic extension off `IsSkewSymmetric` (`Remark 3.1`)** (`BambusiCaratiPenati.tex:690–723` `Remark 3.1`, `(3.7)`–`(3.8)`, `arXiv:0802.2211v1`): The step-extended cubic Hamiltonian `H₁(p, q) = (α / 3) ∑_j s_j q_j³` (`hamH1`) is reflection-invariant on `IsSkewSymmetric` (where `q_{-(N+1)} = 0`), but acquires a Nyquist boundary discrepancy `(2 α / 3) q_{-(N+1)}³` under `reflectPhase` off `IsSkewSymmetric` (`hamH1_reflectPhase`). To apply the abstract Birkhoff normal form (`Theorem 3.2`) with global reflection equivariance, the DBC normal-form construction (`LatticeNonlinearitySmoothness.lean`, `KleinGordonNormalFormTheorem.lean`) defines `hamH1Skew α := hamH1 α ∘ skewProj` (and analogously `hamZ0Skew`), which agrees identically with `hamH1` and `hamZ0` — together with their Hamiltonian vector fields and trajectories — on `IsSkewSymmetric` and hence on the intrinsic Dirichlet phase space `DBCPhaseSpace`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.toEtaSite",
+        "module": "Papers.arxiv_0802_2211.KleinGordonHamiltonian"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.toEtaSite",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1109-L1110",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/KleinGordonHamiltonian.lean"
+          },
+          "snippet": {
+            "line": 1109,
+            "text": "noncomputable def toEtaSite (z : PhaseSpace N s σ) (j : LatticeIdx N) : ℂ :=\n  ((toSiteSeq z.1 j : ℂ) - Complex.I * (toSiteSeq z.2 j : ℂ)) / (Complex.I * Real.sqrt 2)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

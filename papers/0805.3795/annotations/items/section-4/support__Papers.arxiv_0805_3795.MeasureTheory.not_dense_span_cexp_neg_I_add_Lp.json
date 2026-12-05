@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “**Finite-rank non-density benchmark for phase-shifted exponentials (§4)**: Factorization `Complex.sum_Icc_cexp_neg_I_mul_add`, dimension bounds `Complex.finrank_span_sum_cexp_neg_I_add_le_one` (`≤ 1` over `ℂ`) and `Complex.finrank_real_span_cexp_pm_I_add_le_four` (`≤ 4` over `ℝ`), and non-density in `L²([0, 2π], ℂ)` (…” GDM's correspondence table lists it as: §2 (Remark 4, Remark 5), §4 (4D non-density), §5 (flows & Corollary 9); §4 (Gaussian-weighted Fourier & convolution bounds); §4 (Theorem 6, Corollary 7, Proposition 8).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.not_dense_span_cexp_neg_I_add_Lp",
+        "module": "Papers.arxiv_0805_3795.SignalApplications"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.not_dense_span_cexp_neg_I_add_Lp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1340-L1434",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0805.3795/Papers/arxiv_0805_3795/SignalApplications.lean"
+          },
+          "snippet": {
+            "line": 1340,
+            "text": "theorem not_dense_span_cexp_neg_I_add_Lp :\n    ¬ Dense\n      ((Submodule.span ℂ\n        (Set.range fun s : ℝ ↦\n          (memLp_cexp_neg_I_add s).toLp\n            (fun x : ℝ ↦ Complex.exp (-Complex.I * ((x : ℂ) + (s : ℂ)))))) :\n        Set (Lp ℂ 2 (volume.restrict (Set.Icc (0 : ℝ) (2 * Real.pi))))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

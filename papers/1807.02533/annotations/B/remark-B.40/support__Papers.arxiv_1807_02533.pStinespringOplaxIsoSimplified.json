@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Canonical modification isomorphism `pStineOplaxTrans ≅ pStinespringOplaxSimplified` (Remark B.40)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pStinespringOplaxIsoSimplified",
+        "module": "Papers.arxiv_1807_02533.StinespringAdjunction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pStinespringOplaxIsoSimplified"
+          },
+          "destination": {
+            "fragment": "L1151-L1153",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringAdjunction.lean"
+          },
+          "snippet": {
+            "line": 1151,
+            "text": "noncomputable def pStinespringOplaxIsoSimplified :\n    pStineOplaxTrans.{u, v} ≅ pStinespringOplaxSimplified.{u, v} :=\n  leftAdjointIsoOfAdjunction pStinespringAdjunction.{u, v} pStinespringAdjunctionSimplified.{u, v}"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

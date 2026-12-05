@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Sec. 3, Eqs. (5a)–(8) & 5-level grid (lines 349–433)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsDiscreteStorageFeasible.out_eq_zero_at_maxEnergy_of_lt",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsDiscreteStorageFeasible.out_eq_zero_at_maxEnergy_of_lt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L663-L687"
+          },
+          "snippet": {
+            "line": 663,
+            "text": "theorem IsDiscreteStorageFeasible.out_eq_zero_at_maxEnergy_of_lt {N T : ℕ}\n    {g : StorageGrid N} {s : DiscreteStorageSchedule N T} (h : IsDiscreteStorageFeasible g s)\n    (hnonneg : ∀ m, 0 ≤ g.levelEnergy m) {n : Fin N} (t : Fin T)\n    (hmax : g.levelEnergy n = g.maxEnergy) (hlt : ∀ m, m ≠ n → g.levelEnergy m < g.maxEnergy) :\n    s.pOut n t = 0 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

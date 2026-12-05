@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Subsection 2.1, Lemma 5 (lines 173–190) and its five applications in Section 3 (lines 257–294): `Papers.arxiv_1808_03157.exists_eta_exists_partiteClique_sum_extensions_ge`, `Papers.arxiv_1808_03157.exists_eta_exists_partiteClique_sum_extensions_ge_of_two_le`, `Papers.arxiv_1808_03157.exists_eta_exists_partiteClique_ex…” GDM's correspondence table lists it as: Section 3 regularity proof for $k \\ge 2$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.not_exists_eta_cliqueExtensions_union_without_disjoint",
+        "module": "Papers.arxiv_1808_03157.CountingLemmas"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.not_exists_eta_cliqueExtensions_union_without_disjoint",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1102-L1132",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/CountingLemmas.lean"
+          },
+          "snippet": {
+            "line": 1102,
+            "text": "theorem not_exists_eta_cliqueExtensions_union_without_disjoint :\n    ¬ ∃ η > 0,\n      let G := completeEquipartiteGraph 3 10\n      ∀ (U W : Fin 2 → Finset (Fin 3 × Fin 10)),\n        (∀ i : Fin 2, (U i).Nonempty) →\n        (∀ j : Fin 2, (W j).Nonempty) →\n        Pairwise (fun i₁ i₂ : Fin 2 ↦ Disjoint (U i₁) (U i₂)) →\n        (∀ i i' : Fin 2, i < i' → IsEpsRegular G η (U i) (U i')) →\n        (∀ (i : Fin 2) (j : Fin 2), IsEpsRegular G η (U i) (W j)) →\n        (∀ i i' : Fin 2, i < i' → (1 / 4 : ℝ) ≤ (G.edgeDensity (U i) (U i') : ℝ)) →\n        ∃ x ∈ partiteCliques G U,\n          (∑ j : Fin 2,\n            ((∏ i : Fin 2, (G.edgeDensity (U i) (W j) : ℝ)) - 1 / 4) * (#(W j) : ℝ)) ≤\n            (#(cliqueExtensionsIn G x (Finset.univ.biUnion W)) : ℝ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

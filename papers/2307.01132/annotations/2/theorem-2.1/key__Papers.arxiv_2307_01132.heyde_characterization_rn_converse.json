@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Theorem 2.1 sharpness converse (`main.tex:475-490`).” GDM's correspondence table lists it as: Theorem 2.1 (main characterization & converse). GDM's formalization note: **Shift normalization in Theorem 2.1**: In Theorem 2.1, Feldman states $\\mu_j = (\\gamma_j * \\omega) * \\delta_{x_j}$ with $x_1, x_2 \\in \\mathbb{R}^n$ arbitrary (and notes in the sharpness converse that if $x_1 + \\alpha x_2 = 0$, the convolution belongs to the solution class). Both the necessity direction (`heyde_characterization_rn`, producing unconstrained shifts $x_1, x_2 \\in E$) and the sufficiency converse (`heyde_characterization_rn_converse`, assuming $x_1 + \\alpha x_2 = 0$) are formalized explicitly.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.heyde_characterization_rn_converse",
+        "module": "Papers.arxiv_2307_01132.MainTheorem"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.heyde_characterization_rn_converse"
+          },
+          "destination": {
+            "fragment": "L1295-L1383"
+          },
+          "snippet": {
+            "line": 1295,
+            "text": "theorem heyde_characterization_rn_converse\n    {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]\n    [MeasurableSpace E] [BorelSpace E]\n    (α : E ≃ₗ[ℝ] E)\n    (G : Submodule ℝ E) (hG_inv : ∀ x ∈ G, α x ∈ G)\n    (γ₁ γ₂ ω : Measure E) [IsGaussian γ₁] [IsGaussian γ₂] [IsProbabilityMeasure ω]\n    (hγ₁_symm : γ₁.map (-id) = γ₁) (hγ₂_symm : γ₂.map (-id) = γ₂)\n    (hγ₁_supp : γ₁ (G : Set E)ᶜ = 0) (hγ₂_supp : γ₂ (G : Set E)ᶜ = 0)\n    (A₁ A₂ : E →ₗ[ℝ] E) (hA₁_symm : A₁.IsSymmetric) (hA₂_symm : A₂.IsSymmetric)\n    (hA₁_cf : ∀ y : E, charFun γ₁ y = Complex.exp (-⟪A₁ y, y⟫))\n    (hA₂_cf : ∀ y : E, charFun γ₂ y = Complex.exp (-⟪A₂ y, y⟫))\n    (hA_rel : ∀ u ∈ G, ∀ v ∈ G, ⟪A₁ u, v⟫ + ⟪A₂ u, LinearMap.adjoint α.toLinearMap v⟫ = 0)\n    (hω_supp : ω ((LinearMap.ker ((LinearMap.id : E →ₗ[ℝ] E) + α.toLinearMap) : Set E)ᶜ) = 0)\n    {x₁ x₂ : E} (hx : x₁ + α x₂ = 0) :\n  …"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

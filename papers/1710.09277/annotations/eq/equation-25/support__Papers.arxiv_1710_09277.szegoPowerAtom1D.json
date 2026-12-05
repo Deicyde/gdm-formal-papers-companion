@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…zegő power atom $z \\mapsto (1 - \\overline{a} z)^{-(k+1)}$ realized in `TauCeti.HardySpace` via the analytic Toeplitz operator `TauCeti.toeplitz` (Section II-C, eq. (25), line 722).” GDM's formalization notes: ### 3. WGA Remainder Recurrence Typo & Indexing Notes (Section II-B, eqs. (15) & (19), and Section II-C, eq. (25)) ¶ **Completed Szegő basis subscript (eq. (25), line 723)**: The final term is printed as $(1 - \\overline{a_1} z)^{-m_n}$ instead of $(1 - \\overline{a_n} z)^{-m_n}$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.szegoPowerAtom1D",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.szegoPowerAtom1D",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L618-L619"
+          },
+          "snippet": {
+            "line": 618,
+            "text": "def szegoPowerAtom1D (a : Metric.ball (0 : ℂ) 1) (k : ℕ) : TauCeti.HardySpace :=\n  TauCeti.toeplitz ((TauCeti.invOneSubConjMulLp a) ^ (k + 1)) (TauCeti.hardyBasis 0)"
+          }
+        }
+      }
+    }
+  ]
+}

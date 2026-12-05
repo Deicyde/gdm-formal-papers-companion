@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Corollary 7 on `[a, b]` and dyadic frequency consequence (via Remark 5, lines 1278–1319): `MeasureTheory.exists_lowFreqTrig_interval_lt`, `MeasureTheory.exists_dyadic_lowFreqTrig_interval_lt`, `MeasureTheory.lowFreqTrigCoeff`, `MeasureTheory.lowFreqTrigCoeff_eq_complexGaussianBumpCoeff`, `MeasureTheory.exists_lowFreqT…” GDM's correspondence table lists it as: §4 (Theorem 6, Corollary 7, Proposition 8). GDM's formalization notes: #### 4. Coefficient prefactor and integrability hypothesis in Section 4 (proof of Corollary 7) ¶ **Source location**: Section 4, proof of Corollary 7 (lines 1300–1313 of `arXiv:0805.3795v1`). ¶ **Formalization**: `MeasureTheory.lowFreqTrigCoeff` (with `(-1)^n / (n! √2 π)`), `MeasureTheory.exists_lowFreqTrigCoeff_gaussianWeightedNorm_lt_of_memLp`, `MeasureTheory.exists_cutoff_lowFreqTrigCoeff_interval_lt`, and the unconditional Corollary 7 `MeasureTheory.exists_lowFreqTrig_interval_lt` in `Papers/arxiv_0805_3795/LowFrequencyTrig.lean`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.exists_lowFreqTrigCoeff_gaussianWeightedNorm_lt_of_memLp",
+        "module": "Papers.arxiv_0805_3795.LowFrequencyTrig"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.exists_lowFreqTrigCoeff_gaussianWeightedNorm_lt_of_memLp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1079-L1098"
+          },
+          "snippet": {
+            "line": 1079,
+            "text": "theorem exists_lowFreqTrigCoeff_gaussianWeightedNorm_lt_of_memLp\n    (f : Lp ℂ 2 (volume : Measure ℝ))\n    (hf₂ : MemLp (fun x : ℝ ↦\n      (gaussianConvLp (paperFourierTransformLp.symm f) : ℝ → ℂ) x *\n        (Real.exp (x ^ 2 / 2) : ℂ)) 2 volume)\n    {ε : ℝ} (hε : 0 < ε) :\n    ∃ N : ℕ, ∃ t₀ > 0, ∀ t : ℝ, t ≠ 0 → |t| < t₀ →\n      gaussianWeightedNorm\n        (fun x : ℝ ↦ (f : ℝ → ℂ) x -\n          ∑ n : Fin (N + 1),\n            lowFreqTrigCoeff f N t n * cexp (-I * (n : ℂ) * (t : ℂ) * (x : ℂ))) < ε := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

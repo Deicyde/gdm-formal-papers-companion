@@ -1,0 +1,28 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.duhamel_gronwall_approx_osc",
+        "module": "Papers.arxiv_0802_2211.NLSDuhamelComparison"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.duhamel_gronwall_approx_osc",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L266-L359",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/NLSDuhamelComparison.lean"
+          },
+          "snippet": {
+            "line": 266,
+            "text": "theorem duhamel_gronwall_approx_osc {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    [CompleteSpace E] {A : E →L[ℝ] E} {U : ℝ → E →L[ℝ] E} (hU : IsUnitaryGroupGenerator A U)\n    {P : E → E} {P' : E → E →L[ℝ] E} {z z_a R_sol R_a R_osc : ℝ → E}\n    {T C ρ₁ ρ_sol ρ_a ρ_osc : ℝ}\n    (hT : 0 ≤ T) (hC : 0 < C) (hρ₁ : 0 ≤ ρ₁) (hρs : 0 ≤ ρ_sol) (hρa : 0 ≤ ρ_a)\n    (hρo : 0 ≤ ρ_osc)\n    (hz : ∀ t ∈ Set.Icc (-T) T,\n      HasDerivWithinAt z (A (z t) + P (z t) + R_sol t) (Set.Icc (-T) T) t)\n    (hza : ∀ t ∈ Set.Icc (-T) T,\n      HasDerivWithinAt z_a (A (z_a t) + P (z_a t) - R_a t - R_osc t) (Set.Icc (-T) T) t)\n    (hza_norm : ∀ t ∈ Set.Icc (-T) T, ‖z_a t‖ ≤ C)\n    (hRs_cont : ContinuousOn R_sol (Set.Icc (-T) T))\n    (hRs_norm : ∀ t ∈ Set.Icc (-T) T, ‖z t‖ ≤ 2 * C → ‖R_sol t‖ ≤ ρ_sol)\n    (hRa_cont : ContinuousOn R_a (Set.Icc (-T) T))\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

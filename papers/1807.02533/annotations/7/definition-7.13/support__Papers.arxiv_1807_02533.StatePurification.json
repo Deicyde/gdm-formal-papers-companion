@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…undled purification `(H, π, Ω)` of a state `ω : StateObj A` (Definition 7.13).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.StatePurification",
+        "module": "Papers.arxiv_1807_02533.Purification"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.StatePurification",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L65-L79"
+          },
+          "snippet": {
+            "line": 65,
+            "text": "structure StatePurification {A : CAlg.{0}} (ω : StateObj A) : Type 1 where\n  /-- The purifying Hilbert space `H`. -/\n  hilbert : Type\n  /-- `NormedAddCommGroup` structure on `hilbert`. -/\n  [instNormedAddCommGroup : NormedAddCommGroup hilbert]\n  /-- `InnerProductSpace` structure on `hilbert`. -/\n  [instInnerProductSpace : InnerProductSpace ℂ hilbert]\n  /-- `CompleteSpace` structure on `hilbert`. -/\n  [instCompleteSpace : CompleteSpace hilbert]\n  /-- The unital `C*`-algebra representation `π : A →⋆ₐ[ℂ] B(H)`. -/\n  rep : A →⋆ₐ[ℂ] (hilbert →L[ℂ] hilbert)\n  /-- The purifying unit vector `Ω ∈ H`. -/\n  vec : hilbert\n  norm_vec : ‖vec‖ = 1\n  expect_eq : ∀ a : A, ⟪vec, rep a vec⟫_ℂ = ω.toPositiveLinearMap a"
+          }
+        }
+      }
+    }
+  ]
+}

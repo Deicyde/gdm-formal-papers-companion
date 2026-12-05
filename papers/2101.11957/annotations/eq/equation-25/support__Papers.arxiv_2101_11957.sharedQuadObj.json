@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedQuadObj",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedQuadObj",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L703-L706"
+          },
+          "snippet": {
+            "line": 703,
+            "text": "noncomputable def sharedQuadObj {Nt K : ℕ} (ρ : ℝ) (μ w : Fin K → ℝ) (g : Fin K → ℂ)\n    (hcheck : Fin K → Fin Nt → ℂ) (a : Fin Nt → ℂ) (Pt : ℝ) (pv : Fin (K * Nt) → ℂ) : ℝ :=\n  Matrix.hermQuadForm (sharedQuadMat ρ μ w g hcheck a Pt) pv -\n    2 * RCLike.re (star (sharedLinVec ρ μ w g hcheck) ⬝ᵥ pv)"
+          }
+        }
+      }
+    }
+  ]
+}

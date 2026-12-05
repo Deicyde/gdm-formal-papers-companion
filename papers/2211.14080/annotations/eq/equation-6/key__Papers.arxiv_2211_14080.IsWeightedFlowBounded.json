@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsWeightedFlowBounded",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsWeightedFlowBounded",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L256-L257"
+          },
+          "snippet": {
+            "line": 256,
+            "text": "def IsWeightedFlowBounded {N : ℕ} (weights flows : Fin N → ℝ) (totalMax : ℝ) : Prop :=\n  ∑ n : Fin N, flows n * weights n ≤ totalMax"
+          }
+        }
+      }
+    }
+  ]
+}

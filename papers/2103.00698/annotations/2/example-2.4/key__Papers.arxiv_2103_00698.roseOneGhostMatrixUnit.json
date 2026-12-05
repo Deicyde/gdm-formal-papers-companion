@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “**Examples 2.4 (`main.tex:279-283`)**: `roseOneGhostMatrixUnit` ($P = (e^*)$ on $R_1$), `roseOneExampleEndo`, `not_bijective_roseOneExampleEndo`, and `roseOneExampleEndo_entry_ne`, showing entrywise invariance in Corollary 2.3(ii) cannot be removed.” GDM's correspondence table lists it as: Examples 2.4 (L279–283).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.roseOneGhostMatrixUnit",
+        "module": "Papers.arxiv_2103_00698.AnickAutomorphisms"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.roseOneGhostMatrixUnit",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L246-L260"
+          },
+          "snippet": {
+            "line": 246,
+            "text": "noncomputable def roseOneGhostMatrixUnit :\n    (Matrix (Fin 1) (Fin 1) (RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver 1)))ˣ where\n  val := fun _ _ ↦ ghost (k := K) (rosePetal (0 : Fin 1))\n  inv := fun _ _ ↦ arrow (k := K) (rosePetal (0 : Fin 1))\n  val_inv := by\n    ext i j; fin_cases i; fin_cases j\n    change ∑ _ : Fin 1, ghost (k := K) (rosePetal (0 : Fin 1)) * arrow (rosePetal (0 : Fin 1)) =\n      (1 : Matrix (Fin 1) (Fin 1) (RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver 1))) 0 0\n    rw [Fin.sum_univ_one, ghost_mul_arrow_rosePetal_self, Matrix.one_apply_eq]\n  inv_val := by\n    ext i j; fin_cases i; fin_cases j\n    change ∑ _ : Fin 1, arrow (k := K) (rosePetal (0 : Fin 1)) * ghost (rosePetal (0 : Fin 1)) =\n      (1 : Matrix (Fin 1) (Fin 1) (RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver 1))) 0 0\n    have hsum := sum_arrow_mul_ghost_rosePetal K (n := 1) Nat.zero_lt_one\n    rw [Fin.sum_univ_one] at hsum; rw [Fin.sum_univ_one, Matrix.one_apply_eq]; exact hsum"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

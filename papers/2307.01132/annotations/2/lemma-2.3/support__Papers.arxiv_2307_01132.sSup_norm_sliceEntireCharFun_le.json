@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…olydisc supremum form of Lemma 2.3 (`lem5`): on every closed polydisc `B_r = {z : Fin q → ℂ | ∀ j, ‖z j‖ ≤ r}`, `⨆ z ∈ B_r, ‖sliceEntireCharFun μ s₁ z‖` is bounded above by `⨆ w ∈ B_r, ‖sliceEnt” GDM's correspondence table lists it as: Lemma 2.3 (entire extension & polydisc bound).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.sSup_norm_sliceEntireCharFun_le",
+        "module": "Papers.arxiv_2307_01132.EntireExtension"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.sSup_norm_sliceEntireCharFun_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L479-L503"
+          },
+          "snippet": {
+            "line": 479,
+            "text": "theorem sSup_norm_sliceEntireCharFun_le {p q : ℕ}\n    (μ : Measure (WithLp 2 (EuclideanSpace ℝ (Fin p) × EuclideanSpace ℝ (Fin q))))\n    [IsProbabilityMeasure μ]\n    {F₀ : (Fin q → ℂ) → ℂ} (hF₀ : Differentiable ℂ F₀)\n    (hF₀_eq : ∀ s₂ : EuclideanSpace ℝ (Fin q),\n      F₀ (fun j ↦ (s₂ j : ℂ)) = charFun μ (WithLp.toLp 2 (0, s₂)))\n    (s₁ : EuclideanSpace ℝ (Fin p)) {r : ℝ} (hr : 0 ≤ r) :\n    sSup ((fun z : Fin q → ℂ ↦ ‖sliceEntireCharFun μ s₁ z‖) '' {z | ∀ j, ‖z j‖ ≤ r}) ≤\n      sSup ((fun w : Fin q → ℂ ↦ ‖sliceEntireCharFun μ 0 w‖) '' {w | ∀ j, ‖w j‖ ≤ r}) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

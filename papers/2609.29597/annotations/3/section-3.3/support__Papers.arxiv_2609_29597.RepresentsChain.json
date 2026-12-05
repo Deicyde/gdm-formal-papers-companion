@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 3.3 (Definition 3.1, NDLCF class, Hypothesis `(H)`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RepresentsChain",
+        "module": "Papers.arxiv_2609_29597.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RepresentsChain",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L656-L657",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/Defs.lean"
+          },
+          "snippet": {
+            "line": 656,
+            "text": "def RepresentsChain (β : List (ℝ × ℝ)) (f : ℝ →. ℝ) : Prop :=\n  IsBreakpointChain β ∧ selectedFun β = f"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

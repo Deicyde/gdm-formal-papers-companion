@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Real-valued discrete quadrant reconstruction identity (`\\label{Fc0}`, eq”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.discrete_real_quadrant_decomp",
+        "module": "Papers.arxiv_1710_09277.DiscreteAlgorithms"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.discrete_real_quadrant_decomp"
+          },
+          "destination": {
+            "fragment": "L1089-L1110"
+          },
+          "snippet": {
+            "line": 1089,
+            "text": "theorem discrete_real_quadrant_decomp {m n : ℕ} [NeZero m] [NeZero n] (hm : Odd m) (hn : Odd n)\n    {F : Matrix (ZMod m) (ZMod n) ℂ} (hF : ∀ p q, (F p q).im = 0) :\n    F = (2 : ℂ) • (discreteQuadrantPP F).map (fun z ↦ (z.re : ℂ)) +\n      (2 : ℂ) • (discreteQuadrantPM F).map (fun z ↦ (z.re : ℂ)) -\n      discreteRowMean F - discreteColMean F - discreteGlobalMean F := by"
+          }
+        }
+      }
+    }
+  ]
+}

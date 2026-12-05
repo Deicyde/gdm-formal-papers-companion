@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Example 3.11: `pointedRepAnchor`, `isometry_pointedRepAnchor_iff`, `pointedRepAnchor_adjoint_apply`, `isometry_complex_clm_iff`, `pAnRepHomOfPointed`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pointedRepAnchor",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pointedRepAnchor",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L338-L343",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/AnchoredRep.lean"
+          },
+          "snippet": {
+            "line": 338,
+            "text": "noncomputable def pointedRepAnchor {H : Type*} [NormedAddCommGroup H]\n    [InnerProductSpace ℂ H] (Ω : H) : ℂ →L[ℂ] H :=\n  LinearMap.toContinuousLinearMap\n    { toFun := fun z : ℂ ↦ z • Ω\n      map_add' := fun _ _ ↦ add_smul _ _ _\n      map_smul' := fun _ _ ↦ mul_smul _ _ _ }"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

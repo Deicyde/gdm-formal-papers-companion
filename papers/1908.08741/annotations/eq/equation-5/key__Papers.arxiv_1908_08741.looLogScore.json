@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Leave-one-out cross-validation log-score (Equation (5))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.looLogScore",
+        "module": "Papers.arxiv_1908_08741.LogScores"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.looLogScore",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L187-L191"
+          },
+          "snippet": {
+            "line": 187,
+            "text": "noncomputable def looLogScore {α : Type*}\n    (b : ℝ) (μ : Measure Ω) (D : α → Set Ω) (H I : Set Ω) (S : Finset α) : ℝ :=\n  (S.card : ℝ)⁻¹ *\n    ∑ i ∈ S, Real.logb b\n      (condProb μ (D i) (dataEvent D (@Finset.erase α (Classical.decEq α) S i) ∩ H ∩ I))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

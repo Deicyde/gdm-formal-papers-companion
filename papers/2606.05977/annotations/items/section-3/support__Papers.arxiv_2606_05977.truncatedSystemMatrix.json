@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.truncatedSystemMatrix",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.truncatedSystemMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L479-L481"
+          },
+          "snippet": {
+            "line": 479,
+            "text": "def truncatedSystemMatrix (κ R : ℝ) (N : ℕ) (j : ℤ) :\n    Matrix (Fin (radialTruncDim N j)) (Fin (radialTruncDim N j)) ℂ :=\n  Matrix.of fun m k ↦ triangularSystemEntry κ R j m.1 k.1"
+          }
+        }
+      }
+    }
+  ]
+}

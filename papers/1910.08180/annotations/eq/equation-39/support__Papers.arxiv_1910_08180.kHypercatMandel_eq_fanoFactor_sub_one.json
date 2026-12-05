@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section III.B, Eqs. (38)--(39) and lines 636--688 (`arXiv:1910.08180v1`): `kHypercatFanoFactor`, `kHypercatMandel`, `kHypercatMandel_eq_fanoFactor_sub_one`, `kHypercatMandel_eq_deriv_ratio`, `canonical_kHypercatMandel`, `tendsto_kHypercatMandel_zero_nhdsGT_zero`, `kHypercatMandel_at_zero_of_pos`, `tendsto_kHypercatMan…” GDM's formalization note: **Compiled location**: Section III.B, items (1)–(2) following Eq. (39) (`GCS190910.tex:666–671`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercatMandel_eq_fanoFactor_sub_one",
+        "module": "Papers.arxiv_1910_08180.MandelParameter"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercatMandel_eq_fanoFactor_sub_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L118-L121",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/MandelParameter.lean"
+          },
+          "snippet": {
+            "line": 118,
+            "text": "theorem kHypercatMandel_eq_fanoFactor_sub_one {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ)\n    (k j : ℕ) {x : ℝ} (hmean : kHypercatMeanPhoton α β k j x ≠ 0) :\n    kHypercatMandel α β k j x = kHypercatFanoFactor α β k j x - 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

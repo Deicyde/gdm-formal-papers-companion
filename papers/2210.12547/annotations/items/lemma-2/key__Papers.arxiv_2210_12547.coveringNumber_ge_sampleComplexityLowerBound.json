@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.coveringNumber_ge_sampleComplexityLowerBound",
+        "module": "Papers.arxiv_2210_12547.CoveringComplexity"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.coveringNumber_ge_sampleComplexityLowerBound",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L310-L360"
+          },
+          "snippet": {
+            "line": 310,
+            "text": "theorem coveringNumber_ge_sampleComplexityLowerBound {d : ℕ}\n    {Y : Set (EuclideanSpace ℝ (Fin d))} (hY : IsCompact Y)\n    {L ε : ℝ} (hL : 0 < L) (hε : 0 < ε) :\n    ENNReal.ofReal (sampleComplexityLowerBound d\n      (MeasureTheory.volume (Y : Set (EuclideanSpace ℝ (Fin d)))).toReal L ε) ≤\n      (Metric.coveringNumber (Real.toNNReal (ε / L)) Y : ℝ≥0∞) := by"
+          }
+        }
+      }
+    }
+  ]
+}

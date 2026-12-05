@@ -1,0 +1,54 @@
+{
+  "id": "lemma-3.2",
+  "kind": "lemma",
+  "note": "GDM's docstring says: “…*Corollary 5.18** and **Lemma 3.2** (`main.tex:238–253, 821–863`, slightly generalized by omitting the unused inclusion `E ⊆ A`): for `1 ≤ h`, finite subsets `A, E, B_1, ..., B_h` of a commutat”",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.09193, 0.40776, 0.81726, 0.30166]
+      },
+      "title": "Lemma 3.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-3.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.card_sum_sdiff_le_of_minimizes_removed_sumset",
+        "module": "Papers.arxiv_1309_2191.RestrictedSumset"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.card_sum_sdiff_le_of_minimizes_removed_sumset",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L356-L544",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1309.2191/Papers/arxiv_1309_2191/RestrictedSumset.lean"
+          },
+          "snippet": {
+            "line": 356,
+            "text": "theorem card_sum_sdiff_le_of_minimizes_removed_sumset {M : Type*} [AddCommGroup M]\n    [DecidableEq M] {h : ℕ} (hh : 1 ≤ h) (A E : Finset M) (B : Fin h → Finset M)\n    {X : Finset M} (hX_ne : X.Nonempty) (hX_sub : X ⊆ A \\ E)\n    (hX_min : ∀ Z ⊆ A \\ E, Z.Nonempty →\n      (∑ i : Fin h, (((X + B i) \\ (E + B i)).card : ℝ) / (X.card : ℝ)) ≤\n        (∑ i : Fin h, (((Z + B i) \\ (E + B i)).card : ℝ) / (Z.card : ℝ))) :\n    (((X + Finset.univ.sum B) \\ (E + Finset.univ.sum B)).card : ℝ) ≤\n      (((1 / (h : ℝ)) *\n        ∑ i : Fin h, (((X + B i) \\ (E + B i)).card : ℝ) / (X.card : ℝ))) ^ h *\n        (X.card : ℝ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.deltaParams",
+        "module": "Papers.arxiv_1910_08180.KHypercatAppendixB"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.deltaParams",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L71-L72"
+          },
+          "snippet": {
+            "line": 71,
+            "text": "def deltaParams (a b : ℝ) (m : ℕ) : Fin m → ℝ :=\n  fun i ↦ (a + i.1) / b"
+          }
+        }
+      }
+    }
+  ]
+}

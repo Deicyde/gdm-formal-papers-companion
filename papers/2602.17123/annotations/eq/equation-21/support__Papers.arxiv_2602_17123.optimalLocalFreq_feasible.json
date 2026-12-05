@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.optimalLocalFreq_feasible",
+        "module": "Papers.arxiv_2602_17123.ResourceAllocation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.optimalLocalFreq_feasible"
+          },
+          "destination": {
+            "fragment": "L118-L128"
+          },
+          "snippet": {
+            "line": 118,
+            "text": "theorem optimalLocalFreq_feasible (p : Fin K → ℝ) (cfg : StarRisConfig N) (y : Fin K → ℝ)\n    (hE : ∀ k, net.pixelBits * p k * net.modelSize k ^ 2 / sdmaRateSurrogate net p cfg y k <\n      net.userMaxEnergy k) :\n    IsLocalFreqSubproblemFeasible net p cfg y (optimalLocalFreq net p cfg y) := by"
+          }
+        }
+      }
+    }
+  ]
+}

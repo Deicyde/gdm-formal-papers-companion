@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.lpBoxBody_inter_stdLattice_eq_of_ge",
+        "module": "Papers.arxiv_2602_06662.LpStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.lpBoxBody_inter_stdLattice_eq_of_ge",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L270-L305"
+          },
+          "snippet": {
+            "line": 270,
+            "text": "theorem lpBoxBody_inter_stdLattice_eq_of_ge {d : ℕ} (hd : 2 ≤ d) {α : Fin d → ℝ}\n    (hα : ∀ i, 0 < α i) (hα_nonint : ∀ i, 1 < α i ∧ ¬∃ n : ℕ, α i = n)\n    {p : ℝ} (hp : 1 ≤ p) (hp_ge : lpHullThreshold (by omega) α ≤ p) :\n    ((lpBoxBody p hp α hα : Set (EuclideanSpace ℝ (Fin d))) ∩\n        (stdLattice d : Set (EuclideanSpace ℝ (Fin d)))) =\n      (boxBody α hα : Set (EuclideanSpace ℝ (Fin d))) ∩\n        (stdLattice d : Set (EuclideanSpace ℝ (Fin d))) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

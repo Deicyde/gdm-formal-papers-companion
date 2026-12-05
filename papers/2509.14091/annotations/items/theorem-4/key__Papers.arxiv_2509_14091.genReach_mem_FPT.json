@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 4 (FPT Membership, `main.tex:469–530`)” GDM's correspondence table lists it as: Theorem 4 (`main.tex:469–471`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.genReach_mem_FPT",
+        "module": "Papers.arxiv_2509_14091.MostlySingletonsFPT"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.genReach_mem_FPT",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L836-L838",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/MostlySingletonsFPT.lean"
+          },
+          "snippet": {
+            "line": 836,
+            "text": "theorem genReach_mem_FPT :\n    GenReach ∈ FPT encGame (fun G => G.nonSingletonTargets.card) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

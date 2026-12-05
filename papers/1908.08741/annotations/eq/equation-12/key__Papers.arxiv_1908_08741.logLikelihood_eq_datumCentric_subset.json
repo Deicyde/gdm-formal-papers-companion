@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Alternative Datum-Centric Cross-Validation Equivalence (Equation (12), subset form, Section 2, lines 1105–1120)” GDM's formalization notes: **Notation clarification for \"ordered $k$-tuples\" in Equations (11) and (12)** (`pglpm190808-evidence_vs_scores.tex`, Section 2, lines 1087–1120): ¶ In Equations (11) and (12) (lines 1087–1096 and 1112–1120), the summation index is written as \"ordered $k$-tuples\" (respectively \"ordered $k$-tuples, $j$ excluded\") alongside the binomial prefactors $\\binom{d}{k}^{-1}$ and $\\binom{d-1}{k}^{-1}$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.logLikelihood_eq_datumCentric_subset",
+        "module": "Papers.arxiv_1908_08741.MainEquivalence"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.logLikelihood_eq_datumCentric_subset",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L516-L581"
+          },
+          "snippet": {
+            "line": 516,
+            "text": "theorem logLikelihood_eq_datumCentric_subset {α : Type*} [DecidableEq α]\n    (b : ℝ) (μ : Measure Ω) [IsFiniteMeasure μ]\n    {D : α → Set Ω} {H I : Set Ω} {S : Finset α} (hS_ne : S.Nonempty)\n    (hD : ∀ i ∈ S, MeasurableSet (D i)) (hH : MeasurableSet H) (hI : MeasurableSet I)\n    (hS : μ (dataEvent D S ∩ H ∩ I) ≠ 0) :\n    logLikelihood b μ (dataEvent D S) H I =\n      (S.card : ℝ)⁻¹ *\n        ∑ j ∈ S, ∑ k ∈ Finset.Icc 0 (S.card - 1),\n          ((Nat.choose (S.card - 1) k : ℝ))⁻¹ *\n            ∑ U ∈ (S.erase j).powersetCard k,\n              Real.logb b (condProb μ (D j) (dataEvent D U ∩ H ∩ I)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.liNet",
+        "module": "Papers.arxiv_2610_27795.Hyperspace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.liNet",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L372-L373"
+          },
+          "snippet": {
+            "line": 372,
+            "text": "def liNet {Λ : Type*} [Preorder Λ] (A : Λ → Set MMClass) : Set MMClass :=\n  {X : MMClass | ∀ U ∈ 𝓝 X, ∃ i₀ : Λ, ∀ i : Λ, i₀ ≤ i → (A i ∩ U).Nonempty}"
+          }
+        }
+      }
+    }
+  ]
+}

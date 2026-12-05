@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…symptotic `1 + o_{m → ∞}(1)` form of Proposition 3.1 (`main.tex:199–205`): for every `h ≥ 1`, positive rational `α`, and `ε > 0`, there exists `M₀` such that for all `m ≥ M₀`, commutative groups `M`, and finite s”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.proposition_main_equal",
+        "module": "Papers.arxiv_1309_2191.MainEqual"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.proposition_main_equal"
+          },
+          "destination": {
+            "fragment": "L762-L786"
+          },
+          "snippet": {
+            "line": 762,
+            "text": "theorem proposition_main_equal {h : ℕ} (hh : 1 ≤ h) {α : ℚ} (hα : 0 < α)\n    {ε : ℝ} (hε : 0 < ε) :\n    ∃ M₀ : ℕ, ∀ m ≥ M₀, ∀ {M : Type u} [AddCommGroup M] [DecidableEq M]\n      (A : Finset M) (B : Fin h → Finset M),\n      A.card = m → (∀ i : Fin h, ((A + B i).card : ℝ) ≤ (α : ℝ) * (m : ℝ)) →\n      ((A + Finset.univ.sum B).card : ℝ) ≤\n        (1 + ε) *\n          (((1 - 1 / (h : ℝ)) ^ (h - 1) / (h : ℝ)) * (α : ℝ) ^ h *\n            (m : ℝ) ^ (2 - (1 : ℝ) / (h : ℝ))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.weakStarLp2_nhds_contains_nonzero_submodule",
+        "module": "Papers.arxiv_2302_06722.WeakStarCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.weakStarLp2_nhds_contains_nonzero_submodule",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L452-L494"
+          },
+          "snippet": {
+            "line": 452,
+            "text": "theorem weakStarLp2_nhds_contains_nonzero_submodule\n    {U : Set (WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 2))}\n    (hU : U ∈ 𝓝 (0 : WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 2))) :\n    ∃ W : Submodule ℝ (WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 2)), W ≠ ⊥ ∧ (W : Set _) ⊆ U := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.connection_unique_of_spanning_trajectories",
+        "module": "Papers.arxiv_2410_15201.LieReductionAndIdentifiability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.connection_unique_of_spanning_trajectories",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L751-L789"
+          },
+          "snippet": {
+            "line": 751,
+            "text": "theorem connection_unique_of_spanning_trajectories {ιr ιg : Type*}\n    [Fintype ιr] [Fintype ιg] [DecidableEq ιr] [DecidableEq ιg]\n    {𝒜 𝒜' : ((ιr ⊕ ιg) → ℝ) → Matrix ιg ιr ℝ}\n    {q : (ιr ⊕ ιg) → ℝ}\n    (dr : ιr → ιr → ℝ) (dg : ιr → ιg → ℝ)\n    (hspan : IsUnit (Matrix.of dr).det)\n    (hker : ∀ k : ιr, connectionBlockMatrix (𝒜 q) *ᵥ Sum.elim (dg k) (dr k) = 0)\n    (hker' : ∀ k : ιr, connectionBlockMatrix (𝒜' q) *ᵥ Sum.elim (dg k) (dr k) = 0) :\n    𝒜' q = 𝒜 q := by"
+          }
+        }
+      }
+    }
+  ]
+}

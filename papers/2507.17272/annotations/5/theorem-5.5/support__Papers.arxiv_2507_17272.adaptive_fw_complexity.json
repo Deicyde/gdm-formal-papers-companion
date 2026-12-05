@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.adaptive_fw_complexity",
+        "module": "Papers.arxiv_2507_17272.AdaptiveConvergence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.adaptive_fw_complexity"
+          },
+          "destination": {
+            "fragment": "L852-L866"
+          },
+          "snippet": {
+            "line": 852,
+            "text": "theorem adaptive_fw_complexity {n : ℕ} {C : Set (EuclideanSpace ℝ (Fin n))} {L L₀ : ℝ}\n    {f : EuclideanSpace ℝ (Fin n) → ℝ}\n    {p : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n)}\n    {x : ℕ → EuclideanSpace ℝ (Fin n)} {Lseq : ℕ → ℝ}\n    (hbdd : Bornology.IsBounded C) (hC : Convex ℝ C) (hL : HasLipschitzGradOn C L f)\n    (hstar : IsStarConvexFunOn C f) (hL₀ : 0 < L₀)\n    (htraj : IsAdaptiveFWTrajectoryOn C f p L₀ x Lseq)\n    (hnonstat : ∀ k, oracleGap f p (x k) < 0) :\n    (∀ k, 1 ≤ k → f (x k) - optimalValue C f ≤ 4 * (L + L₀) * Metric.diam C ^ 2 / (k : ℝ)) ∧\n      ∀ k (hk : 3 ≤ k),\n        (Finset.Icc (k / 2 + 2) k).inf' (Finset.nonempty_Icc.2 (by omega))\n            (fun ℓ ↦ |oracleGap f p (x ℓ)|) ≤\n          16 * (L + L₀) * Metric.diam C ^ 2 / ((k : ℝ) - 2) :="
+          }
+        }
+      }
+    }
+  ]
+}

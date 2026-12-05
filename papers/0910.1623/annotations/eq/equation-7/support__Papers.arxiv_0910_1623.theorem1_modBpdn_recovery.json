@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Section II-B (lines 95–128, Lemma 2, Theorem 1, and equations (7)–(10)): `lemma2_unique_global_minimizer`, `lemma2_restrictedModBpdnMin_isUniqueModBpdnGlobalMin`, `theorem1_part1_unique_global_minimizer`, `theorem1_part2_lInf_bound`, `theorem1_part2_l2_computable_bound`, `theorem1_part2_l2_rip_bound`, `theorem1_modBpd…” GDM's correspondence table lists it as: Section II-B & Appendix B: Lemma 2 & Theorem 1 (eqs. (7)–(10), (25)–(27)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.theorem1_modBpdn_recovery",
+        "module": "Papers.arxiv_0910_1623.GlobalRecovery"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.theorem1_modBpdn_recovery",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L983-L1015"
+          },
+          "snippet": {
+            "line": 983,
+            "text": "theorem theorem1_modBpdn_recovery [Fintype I] [DecidableEq I] [Fintype J] [DecidableEq J]\n    {A : Matrix I J 𝕜} {T Δ Δe : Finset J} (hsplit : IsValidSupportSplit T Δ Δe)\n    (hfull : HasFullColRank A (T ∪ Δ)) {γ : ℝ} (hγ : 0 ≤ γ)\n    {x : J → 𝕜} (hx : ∀ j ∉ trueSupport T Δ Δe, x j = 0) (w : I → 𝕜)\n    (hcond :\n      ‖Aᴴ *ᵥ (noisyMeasurement A x w -\n        colSubmatrix A (T ∪ Δ) *ᵥ genieLSOn A (T ∪ Δ) (noisyMeasurement A x w))‖ <\n        γ * (1 - maxOffSupportERC A T Δ)) :\n    let y := noisyMeasurement A x w\n    let bTilde := restrictedModBpdnMin A T (T ∪ Δ) γ y\n    IsUniqueModBpdnGlobalMin A T γ y bTilde ∧\n      (∀ j ∉ T ∪ Δ, bTilde j = 0) ∧\n      ‖bTilde - x‖ ≤\n        γ * modBpdnLInfFactor A T Δ +\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

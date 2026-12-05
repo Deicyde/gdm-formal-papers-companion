@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 2, Example 2.5 (`\\label{exa:analytic_example}`) and Section 4, Example 4.1 (`\\label{exa:three_discs}`): `discContrastLp`, `bornFarFieldPattern_discContrastLp_eq`, `hasSum_bornFarFieldPattern_discContrastLp`, `threeDiscsCenter`, `threeDiscsRadius`, `threeDiscsWeight`, `threeDiscsContrast`, `threeDiscs_subset_un…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.threeDiscs_pairwise_disjoint",
+        "module": "Papers.arxiv_2606_05977.SamplingExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.threeDiscs_pairwise_disjoint",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L777-L784",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2606.05977/Papers/arxiv_2606_05977/SamplingExamples.lean"
+          },
+          "snippet": {
+            "line": 777,
+            "text": "theorem threeDiscs_pairwise_disjoint :\n    Pairwise fun i j : Fin 3 ↦\n      Disjoint (Metric.ball (threeDiscsCenter i) (threeDiscsRadius i))\n        (Metric.ball (threeDiscsCenter j) (threeDiscsRadius j)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

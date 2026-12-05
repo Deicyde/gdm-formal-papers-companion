@@ -1,0 +1,38 @@
+{
+  "id": "equation-2",
+  "kind": "equation",
+  "status": "formalized",
+  "note": "GDM's module doc says: “Section 2, Eq. (2), lines 188–196 (centered `(2r)`-point stencil `S_{r-1}^{2r-1}`, midpoint weights `\\beta_\\xi^{2r-1}`, and symmetry `\\beta_{-\\xi}^{2r-1} = \\beta_{\\xi-1}^{2r-1}`): `Papers.arxiv_2010_00867.centeredLinearWeight`, `Papers.arxiv_2010_00867.stencilPoly_centered_eval_midpoint`, `Papers.arxiv_2010_00867.cent…” GDM's formalization notes: ### 1. Resolution-Level Symbol in Centered Midpoint Weight Product (Section 2, after Eq. (2), lines 193–195) ¶ **Source location:** `rational_order_weno_ad.tex`, Section 2, unnumbered display immediately following Eq. (2) (lines 193–195 of `arXiv:2010.00867v1`).",
+  "subject": {
+    "location": {
+      "page": 2,
+      "rect": [0.07625, 0.46296, 0.84096, 0.0362]
+    },
+    "title": "(2)",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "equation-2@0"
+      }
+    }
+  },
+  "object": {
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2010.00867/Papers/arxiv_2010_00867/StencilInterpolation.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

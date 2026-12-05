@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “§ 5 (`main.tex:1854-2119`, Eq. `(7.)`, Thm III)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.perm_fin_four_sylow_witness",
+        "module": "Papers.arxiv_1608_08813.SylowConjugacy"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.perm_fin_four_sylow_witness",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L713-L807",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/SylowConjugacy.lean"
+          },
+          "snippet": {
+            "line": 713,
+            "text": "theorem perm_fin_four_sylow_witness :\n    ∃ (P : Sylow 2 (Equiv.Perm (Fin 4))) (Q : Subgroup (Equiv.Perm (Fin 4))),\n      Nat.card (Equiv.Perm (Fin 4)) = 2 ^ 3 * 3 ∧\n      ¬ (P : Subgroup (Equiv.Perm (Fin 4))).Normal ∧\n      Q ≤ (P : Subgroup (Equiv.Perm (Fin 4))) ∧\n      Nat.card Q = 2 ^ 2 ∧\n      (Q.subgroupOf (P : Subgroup (Equiv.Perm (Fin 4)))).Normal ∧\n      (∀ P₁ : Sylow 2 (Equiv.Perm (Fin 4)), P₁ ≠ P →\n        Nat.card ((P : Subgroup (Equiv.Perm (Fin 4))) ⊓\n          (P₁ : Subgroup (Equiv.Perm (Fin 4))) : Subgroup (Equiv.Perm (Fin 4))) ≤ 2 ^ 2) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

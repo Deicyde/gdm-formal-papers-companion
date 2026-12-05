@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…tinespring Theorem 3 (used in Example 2.12 and Example 2.14): every positive linear functional into $\\mathbb{C}$ induces a completely positive map `A →CP (ℂ →L[ℂ] ℂ)` via its GNS representation.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.cpOfPositiveFunctional",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.cpOfPositiveFunctional",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L431-L438"
+          },
+          "snippet": {
+            "line": 431,
+            "text": "noncomputable def cpOfPositiveFunctional {A : Type u} [CStarAlgebra A]\n    [PartialOrder A] [StarOrderedRing A] (ω : A →ₚ[ℂ] ℂ) : A →CP (ℂ →L[ℂ] ℂ) :=\n  let ξ₀ : ω.GNS := (ω.toPreGNS 1 : ω.GNS)\n  let V : ℂ →L[ℂ] ω.GNS := LinearMap.toContinuousLinearMap\n    { toFun z := z • ξ₀\n      map_add' _ _ := add_smul _ _ _\n      map_smul' _ _ := mul_smul _ _ _ }\n  CStarAlgebra.compressionCP ω.gnsStarAlgHom.toNonUnitalStarAlgHom V"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

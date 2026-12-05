@@ -1,0 +1,53 @@
+{
+  "id": "theorem-3.3",
+  "kind": "theorem",
+  "note": "GDM's module doc says: “Theorem 3.3 (lines 324–335): `tendsto_iff_tendsto_dense_and_isAsymptoticallyEquicontinuousNet`.” GDM's correspondence table lists it as: Theorem 3.3 (lines 324–335).",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.2037, 0.20455, 0.59259, 0.11785]
+      },
+      "title": "Theorem 3.3",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3.3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.tendsto_iff_tendsto_dense_and_isAsymptoticallyEquicontinuousNet",
+        "module": "Papers.arxiv_2302_06722.AsymptoticEquicontinuity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.tendsto_iff_tendsto_dense_and_isAsymptoticallyEquicontinuousNet",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L342-L347",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2302.06722/Papers/arxiv_2302_06722/AsymptoticEquicontinuity.lean"
+          },
+          "snippet": {
+            "line": 342,
+            "text": "theorem tendsto_iff_tendsto_dense_and_isAsymptoticallyEquicontinuousNet\n    {D : Set X} (hD : Dense D) (T : ι → X →L[𝕜] Y) (g : X →L[𝕜] Y) :\n    (∀ x : X, Tendsto (fun α ↦ T α x) atTop (𝓝 (g x))) ↔\n      (∀ x ∈ D, Tendsto (fun α ↦ T α x) atTop (𝓝 (g x))) ∧\n        IsAsymptoticallyEquicontinuousNet T :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

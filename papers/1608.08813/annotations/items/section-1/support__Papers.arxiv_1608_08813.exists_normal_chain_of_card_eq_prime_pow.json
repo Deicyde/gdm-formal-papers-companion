@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.exists_normal_chain_of_card_eq_prime_pow",
+        "module": "Papers.arxiv_1608_08813.PGroupNormal"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.exists_normal_chain_of_card_eq_prime_pow"
+          },
+          "destination": {
+            "fragment": "L151-L210"
+          },
+          "snippet": {
+            "line": 151,
+            "text": "theorem exists_normal_chain_of_card_eq_prime_pow {H : Type*} [Group H] [Finite H] {p k : ℕ}\n    (hp : p.Prime) (hH : Nat.card H = p ^ k) :\n    ∃ f : Fin (k + 1) ↪o Subgroup H,\n      (∀ i : Fin (k + 1), (f i).Normal) ∧ (∀ i : Fin (k + 1), Nat.card (f i) = p ^ i.val) := by"
+          }
+        }
+      }
+    }
+  ]
+}

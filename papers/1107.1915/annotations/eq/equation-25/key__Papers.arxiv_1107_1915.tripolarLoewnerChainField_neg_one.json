@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Eq. (25) (`preprint_pre.tex:266-270`): `tripolarLoewnerChainField_one`, `tripolarLoewnerChainField_neg_one`, `tripolarLoewnerChain_diracSum_eq_multiFingerField`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.tripolarLoewnerChainField_neg_one",
+        "module": "Papers.arxiv_1107_1915.ChannelFingers"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.tripolarLoewnerChainField_neg_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1439-L1441",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/ChannelFingers.lean"
+          },
+          "snippet": {
+            "line": 1439,
+            "text": "theorem tripolarLoewnerChainField_neg_one (ρ : ℝ → ℝ) :\n    tripolarLoewnerChainField ρ (-1) = 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

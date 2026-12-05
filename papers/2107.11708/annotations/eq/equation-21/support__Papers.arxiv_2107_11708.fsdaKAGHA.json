@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.fsdaKAGHA",
+        "module": "Papers.arxiv_2107_11708.FSDA"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.fsdaKAGHA"
+          },
+          "destination": {
+            "fragment": "L1071-L1073"
+          },
+          "snippet": {
+            "line": 1071,
+            "text": "noncomputable def fsdaKAGHA (s : BandedLRState N ma₁ ma₂ mg mh) : Matrix (Fin ma₁) (Fin ma₂) ℝ :=\n  s.kA * fsdaThetaA s * s.kA +\n    fsdaKAGH s * (finFromCols (fsdaTheta1AH s) (fsdaTheta1AG s))ᵀ * s.kA"
+          }
+        }
+      }
+    }
+  ]
+}

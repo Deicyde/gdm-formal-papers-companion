@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.hasLipschitzGradOn_iff",
+        "module": "Papers.arxiv_2507_17272.Preliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.hasLipschitzGradOn_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L150-L155"
+          },
+          "snippet": {
+            "line": 150,
+            "text": "theorem hasLipschitzGradOn_iff {n : ℕ} {C : Set (EuclideanSpace ℝ (Fin n))} {L : ℝ}\n    {f : EuclideanSpace ℝ (Fin n) → ℝ} :\n    HasLipschitzGradOn C L f ↔\n      0 < L ∧ Differentiable ℝ f ∧\n        ∀ x ∈ C, ∀ y ∈ C, ‖gradient f x - gradient f y‖ ≤ L * ‖x - y‖ :="
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.quarticStarExample",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.quarticStarExample",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L462-L463"
+          },
+          "snippet": {
+            "line": 462,
+            "text": "def quarticStarExample (x : EuclideanSpace ℝ (Fin 2)) : ℝ :=\n  (x.ofLp 0) ^ 2 * (x.ofLp 1) ^ 2 + (x.ofLp 0) ^ 2 + (x.ofLp 1) ^ 2"
+          }
+        }
+      }
+    }
+  ]
+}

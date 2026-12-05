@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.upsilon_natural",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.upsilon_natural"
+          },
+          "destination": {
+            "fragment": "L709-L727"
+          },
+          "snippet": {
+            "line": 709,
+            "text": "theorem upsilon_natural {A' A : CAlg.{0}} (f : A' ⟶ A) :\n    stateMap f ⋙ upsilon A' = upsilon A ⋙ opStMap f := by"
+          }
+        }
+      }
+    }
+  ]
+}

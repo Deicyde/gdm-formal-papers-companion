@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.canonicalNetwork",
+        "module": "Papers.arxiv_2602_17123.BenchmarksAndWitnesses"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.canonicalNetwork",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L981-L1007"
+          },
+          "snippet": {
+            "line": 981,
+            "text": "def canonicalNetwork : StarRisNetwork 2 1 where\n  bandwidth := 1\n  noisePsd := 3\n  switchedCap := 1\n  pixelBits := 1\n  bsMaxFreq := 2\n  space := ![.reflect, .transmit]\n  directChannel := ![-1, 1]\n  bsRisChannel := ![2]\n  risUserChannel := ![1, 1]\n  workload := ![1, 1]\n  modelSize := ![1, 1]\n  cyclesPerBit := ![1, 1]\n  userMaxFreq := ![1, 1]\n  userMaxPower := ![1, 1]\n  userMaxEnergy := ![5, 5]\n  bandwidth_pos := zero_lt_one\n  noisePsd_pos := by norm_num\n  switchedCap_pos := zero_lt_one\n  pixelBits_pos := zero_lt_one\n  bsMaxFreq_pos := by norm_num\n  workload_pos := fun k ↦ by fin_cases k <;> exact zero_lt_one\n  modelSize_pos := fun k ↦ by fin_cases k <;> exact zero_lt_one\n  cyclesPerBit_pos := fun k ↦ by fin_cases k <;> exact zero_lt_one\n  userMaxFreq_pos := fun k ↦ by fin_cases k <;> exact zero_lt_one\n  userMaxPower_pos := fun k ↦ by fin_cases k <;> exact zero_lt_one\n  userMaxEnergy_pos := fun k ↦ by fin_cases k <;> norm_num"
+          }
+        }
+      }
+    }
+  ]
+}

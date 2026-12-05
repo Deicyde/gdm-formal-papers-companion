@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 5.2 & Appendix F.4”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.pooledPanelMean",
+        "module": "Papers.arxiv_2609_29597.AnytimeMetrics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.pooledPanelMean",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L865-L867"
+          },
+          "snippet": {
+            "line": 865,
+            "text": "noncomputable def pooledPanelMean {Fam Sz : Type*} [Fintype Fam] [Fintype Sz]\n    (panelScore : Fam → Sz → ℝ) : ℝ :=\n  (Fintype.card (Fam × Sz) : ℝ)⁻¹ * ∑ p : Fam × Sz, panelScore p.1 p.2"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

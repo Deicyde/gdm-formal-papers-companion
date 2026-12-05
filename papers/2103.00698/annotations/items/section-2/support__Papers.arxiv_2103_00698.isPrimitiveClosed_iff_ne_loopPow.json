@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.isPrimitiveClosed_iff_ne_loopPow",
+        "module": "Papers.arxiv_2103_00698.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.isPrimitiveClosed_iff_ne_loopPow",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L92-L111"
+          },
+          "snippet": {
+            "line": 92,
+            "text": "theorem isPrimitiveClosed_iff_ne_loopPow {v : V} {c : Path v v} :\n    c.IsPrimitiveClosed ↔\n      0 < c.length ∧ ∀ (d : Path v v) (n : ℕ), 0 < d.length → 2 ≤ n → c ≠ d.loopPow n := by"
+          }
+        }
+      }
+    }
+  ]
+}

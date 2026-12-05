@@ -1,0 +1,55 @@
+{
+  "id": "lemma-3",
+  "kind": "lemma",
+  "status": "formalized",
+  "note": "GDM's module doc says: “`hypergraphDominanceMonotonicity` (Lemma 3)” GDM's formalization notes: ### 1. Hypergraph dominance direction in Lemma 3 (`main.tex:166–177`, `arXiv:2208.06687v1`) ¶ **Compiled statement**: Lines 166–169 define $(X, \\mathcal{F}) \\prec (X, \\mathcal{G})$ by requiring that for every losing pair $(f, i_f) \\in \\mathcal{F}$ there exists $(g, i_g) \\in \\mathcal{G}$ with $g \\subseteq f$ and $i_g \\le i_f$. Lemma 3 (lines 174–177) then asserts that if $(X, \\mathcal{F}) \\prec (X, \\mathcal{G})$ and Avoider has a winning strategy for $(X, \\mathcal{G})$, then Avoider also has a winning strategy for $(X, \\mathcal{F})$. ¶ **Formalization**: Requiring $f \\subseteq g$ and $i_g \\le i_f$ (`Combinatorics.SubsetGameDominates`, formalized in `Papers.arxiv_2208_06687.hypergraphDominanceMonotonicity`), or more generally $i_g + |f \\setminus g| \\le i_f$ (`Papers.arxiv_2208_06687.GeneralizedSubsetGameDominates` and `Papers.arxiv_2208_06687.avoiderWins_of_generalizedSubsetGameDominates`), makes every losing set of $\\mathcal{F}$ imply a losing set of $\\mathcal{G}$ and restores Lemma 3. Note that $i_g + |f \\setminus g| \\le i_f$ simultaneously subsumes both strict Avoider–Enforcer games (where $i_f = |f|$, $i_g = |g|$, and $g \\subseteq f$) and Subset Avoider–Enforcer dominance ($f \\subseteq g$ and $i_g \\le i_f$).",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.11771, 0.55468, 0.7657, 0.02853]
+      },
+      "title": "Lemma 3",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2208_06687.hypergraphDominanceMonotonicity",
+        "module": "Papers.arxiv_2208_06687.BoxLemma"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2208_06687.hypergraphDominanceMonotonicity",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L90-L95",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2208.06687/Papers/arxiv_2208_06687/BoxLemma.lean"
+          },
+          "snippet": {
+            "line": 90,
+            "text": "theorem hypergraphDominanceMonotonicity {X : Type*} [DecidableEq X] (B : Finset X)\n    {ℱ 𝒢 : Finset (Finset X × ℕ)} (hDom : Combinatorics.SubsetGameDominates ℱ 𝒢)\n    (avoiderFirst : Bool) :\n    Combinatorics.AvoiderWins B (Combinatorics.SubsetAvoiderLoses 𝒢) avoiderFirst →\n      Combinatorics.AvoiderWins B (Combinatorics.SubsetAvoiderLoses ℱ) avoiderFirst :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

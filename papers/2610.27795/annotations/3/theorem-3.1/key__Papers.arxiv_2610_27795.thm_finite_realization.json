@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.thm_finite_realization",
+        "module": "Papers.arxiv_2610_27795.FiniteMetric"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.thm_finite_realization"
+          },
+          "destination": {
+            "fragment": "L145-L149"
+          },
+          "snippet": {
+            "line": 145,
+            "text": "theorem thm_finite_realization {T X : MMClass} (hT : T.IsFinite) {ε : ℝ}\n    (hε1 : ε < 1) (hbox : X.orientedBoxDist T < ε) :\n    ∃ Z ∈ cubeClassOf T, Z ≤ X ∧ dist T Z ≤ ε := by"
+          }
+        }
+      }
+    }
+  ]
+}

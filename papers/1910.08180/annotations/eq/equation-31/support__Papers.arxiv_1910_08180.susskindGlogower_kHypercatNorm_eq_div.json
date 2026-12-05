@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.susskindGlogower_kHypercatNorm_eq_div",
+        "module": "Papers.arxiv_1910_08180.KHypercatAppendixB"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.susskindGlogower_kHypercatNorm_eq_div"
+          },
+          "destination": {
+            "fragment": "L828-L841"
+          },
+          "snippet": {
+            "line": 828,
+            "text": "theorem susskindGlogower_kHypercatNorm_eq_div {k : ℕ} (hk : 1 ≤ k) (j : ℕ) {x : ℝ}\n    (hx0 : 0 ≤ x) (hx1 : x < 1) :\n    kHypercatNorm ![1] ![] k j x = x ^ j / (1 - x ^ k) := by"
+          }
+        }
+      }
+    }
+  ]
+}

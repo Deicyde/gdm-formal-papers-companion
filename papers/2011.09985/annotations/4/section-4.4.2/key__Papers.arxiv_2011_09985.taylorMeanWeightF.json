@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Section 4.4.2 (`f`-block)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.taylorMeanWeightF",
+        "module": "Papers.arxiv_2011_09985.TaylorFBlock"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.taylorMeanWeightF",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L215-L220",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/TaylorFBlock.lean"
+          },
+          "snippet": {
+            "line": 215,
+            "text": "def taylorMeanWeightF {Mf Nf : ℕ} (f : U × M × Z → ℝ) (R : U × M × Z → StrongDual ℝ V)\n    (Cinv : M →L[ℝ] StrongDual ℝ M) (mBar : M) (mSamples : Fin Mf → M) (β γ α : ℝ)\n    (u : U) (vF : V) (lamF : Fin Nf → ℝ) (psiF : Fin Nf → M) (z : Z) : ℝ :=\n  quadPenaltyDeriv γ (taylorSmoothChanceGap f R Cinv mBar mSamples β α u vF lamF psiF z) *\n    ((Mf : ℝ)⁻¹ * ∑ i : Fin Mf,\n      logisticSmoothDeriv β (taylorLRValue f R Cinv mBar u vF lamF psiF z (mSamples i)))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

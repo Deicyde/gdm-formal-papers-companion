@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.obsConfigWeight",
+        "module": "Papers.arxiv_2508_15907.ClusterExpansion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.obsConfigWeight",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L66-L73"
+          },
+          "snippet": {
+            "line": 66,
+            "text": "noncomputable def obsConfigWeight (R : ℕ) (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n    (v : (x : Lattice D) → LocalAlg (latticeBall R x) q) (β : ℝ)\n    (Λ I Ω : Finset (Lattice D)) (hI : I ⊆ regionInterior R Λ) (O : LocalAlg Ω q) : ℂ :=\n  (TauCeti.QuantumSpin.inclusion Finset.subset_union_right O *\n    T_op R h v β I (regionClosure R Λ I ∪ Ω)\n      (fun _ hx ↦ (latticeBall_subset_regionClosure R hx (mem_regionInterior.mp (hI hx)).2).trans\n        Finset.subset_union_left)).trace /\n    Z0 h (regionClosure R Λ I ∪ Ω) β",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

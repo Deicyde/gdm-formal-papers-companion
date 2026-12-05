@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README says: “[`Papers/arxiv_1109_0217/Thresholding.lean`](Papers/arxiv_1109_0217/Thresholding.lean) — Section III (Eqs. (6)–(13)): binary and unit-dynamic-range predicates (`IsBinaryImage`, `HasUnitDynamicRange`), discrete forward gradients and initial candidate boundary sets in $d$D, 2D, and 3D (`initialBoundarySetGrid`, `initial…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.contrastThresholdStep",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.contrastThresholdStep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L473-L481",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1109.0217/Papers/arxiv_1109_0217/Thresholding.lean"
+          },
+          "snippet": {
+            "line": 473,
+            "text": "noncomputable def contrastThresholdStep (Λ : Finset Ω) (f : Ω → ℝ) (j : Ω) : ℝ :=\n  if (activeRangeSet Λ f).Nonempty then\n    if f j ≤ 0 then 0\n    else if 1 ≤ f j then 1\n    else if boundaryMax Λ f ≤ f j then 1\n    else if f j ≤ boundaryMin Λ f then 0\n    else (f j - boundaryMin Λ f) / (boundaryMax Λ f - boundaryMin Λ f)\n  else\n    if f j ≤ 0 then 0 else if 1 ≤ f j then 1 else if f j ≤ boundaryAlpha Λ f then 0 else 1",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

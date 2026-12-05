@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Examples 3.7(5) (`main.tex` lines 561–562)” GDM's correspondence table lists it as: Examples 3.7(1)–(5) (L557–562).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.nonempty_twistedSimpleClosedModule_petalOne_equiv_mul_ghost_petalTwo",
+        "module": "Papers.arxiv_2103_00698.ClassificationAndExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.nonempty_twistedSimpleClosedModule_petalOne_equiv_mul_ghost_petalTwo"
+          },
+          "destination": {
+            "fragment": "L508-L521"
+          },
+          "snippet": {
+            "line": 508,
+            "text": "theorem nonempty_twistedSimpleClosedModule_petalOne_equiv_mul_ghost_petalTwo\n    (K : Type w) [Field K] {n : ℕ} (hn : 2 ≤ n) :\n    Nonempty (TwistedSimpleClosedModule K hn (petalTwo hn).toPath (1 - Polynomial.X)\n        ⟨arrow (k := K) (petalOne hn), arrow_first_mem_anickSubalgebra (petalOne_ne_petalTwo hn)⟩\n      ≃ₗ[RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver n)]\n        TwistedSimpleClosedModule K hn (petalTwo hn).toPath (1 - Polynomial.X)\n          ⟨arrow (k := K) (petalOne hn) * ghost (k := K) (petalTwo hn),\n            petalOne_mul_ghost_petalTwo_mem_anickRoseSubalgebra K hn⟩) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

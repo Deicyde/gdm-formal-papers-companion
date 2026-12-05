@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…phi : P_f(F) \\to S$, $\\phi(A) = \\bigvee_{a \\in A} f(a)$ of a semigroup homomorphism $f : F \\to S$ into a semilattice ordered semigroup $S$ (Section 2, proof of Proposition 2.1, lines 268–275).” GDM's correspondence table lists it as: Proposition 2.1 (`L254-275`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.liftFiniteSubsets",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.liftFiniteSubsets",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L446-L451"
+          },
+          "snippet": {
+            "line": 446,
+            "text": "noncomputable def liftFiniteSubsets {F S : Type*} [Semigroup F] [Semigroup S] [SemilatticeSup S]\n    [IsSemilatticeOrderedSemigroup S] (f : F →ₙ* S) :\n    OrderSemigroupHom (FiniteSubsets F) S where\n  toFun A := A.1.sup' A.2 f\n  map_mul' A B := sup'_mul_sup' f A B\n  monotone' A _ hAB := Finset.sup'_mono f hAB A.2"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

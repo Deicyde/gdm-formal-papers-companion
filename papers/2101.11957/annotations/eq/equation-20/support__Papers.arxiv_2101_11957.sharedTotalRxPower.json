@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedTotalRxPower",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedTotalRxPower",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L133-L135"
+          },
+          "snippet": {
+            "line": 133,
+            "text": "noncomputable def sharedTotalRxPower {Nt K : ℕ} (hcheck : Fin K → Fin Nt → ℂ)\n    (Pcheck : Matrix (Fin Nt) (Fin K) ℂ) (k : Fin K) : ℝ :=\n  (∑ j : Fin K, ‖star (hcheck k) ⬝ᵥ (fun i ↦ Pcheck i j)‖ ^ 2) + 1"
+          }
+        }
+      }
+    }
+  ]
+}

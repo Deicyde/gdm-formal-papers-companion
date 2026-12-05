@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Proposition 4.3” GDM's correspondence table lists it as: Proposition 4.3 (`L556-574`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.prop_4_3",
+        "module": "Papers.arxiv_1701_01282.CompletelyRegular"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.prop_4_3",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L82-L112",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/CompletelyRegular.lean"
+          },
+          "snippet": {
+            "line": 82,
+            "text": "theorem prop_4_3 {F : Type*} [Semigroup F] :\n    IsCompletelyRegularOrderedSemigroup (FiniteSubsets F) ↔ IsCompletelyRegularSemigroup F := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

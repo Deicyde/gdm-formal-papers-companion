@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…n isomorphism `stineOplaxTrans ≅ stinespringOplaxSimplified` showing the explicit and simplified Stinespring constructions agree up to canonical 2-isomorphism (Remark B.40).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stinespringOplaxIsoSimplified",
+        "module": "Papers.arxiv_1807_02533.StinespringAdjunction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stinespringOplaxIsoSimplified"
+          },
+          "destination": {
+            "fragment": "L1120-L1122",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringAdjunction.lean"
+          },
+          "snippet": {
+            "line": 1120,
+            "text": "noncomputable def stinespringOplaxIsoSimplified :\n    stineOplaxTrans.{u, v} ≅ stinespringOplaxSimplified.{u, v} :=\n  leftAdjointIsoOfAdjunction stinespringAdjunction.{u, v} stinespringAdjunctionSimplified.{u, v}"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

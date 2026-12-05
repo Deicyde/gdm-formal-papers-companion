@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.sum_kHypercat_rankOne_eq_avg_rotated",
+        "module": "Papers.arxiv_1910_08180.KHypercatCircle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.sum_kHypercat_rankOne_eq_avg_rotated"
+          },
+          "destination": {
+            "fragment": "L61-L286"
+          },
+          "snippet": {
+            "line": 61,
+            "text": "theorem sum_kHypercat_rankOne_eq_avg_rotated {p q : ℕ} {α : Fin p → ℝ} {β : Fin q → ℝ}\n    (hα : ∀ i, 0 < α i) (hβ : ∀ l, 0 < β l) {k : ℕ} (hk : 1 ≤ k) (z : ℂ)\n    (hsum : Summable (fun n : ℕ ↦ (‖z‖ ^ 2) ^ n / hypergeomRho α β n))\n    (ψ φ : BosonicFockSpace) :\n    (∑ j ∈ Finset.range k,\n        (kHypercatNorm α β k j (‖z‖ ^ 2) : ℂ) *\n          ⟪ψ, kHypercat α β k j z⟫_ℂ * ⟪kHypercat α β k j z, φ⟫_ℂ) =\n      (1 / (k : ℂ)) *\n        ∑ l ∈ Finset.range k,\n          (genHypergeomReal α β (‖z‖ ^ 2) : ℂ) *\n            ⟪ψ, hypergeomCoherentState α β\n              (z * Complex.exp (2 * Real.pi * Complex.I * l / k))⟫_ℂ *\n            ⟪hypergeomCoherentState α β\n              (z * Complex.exp (2 * Real.pi * Complex.I * l / k)), φ⟫_ℂ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

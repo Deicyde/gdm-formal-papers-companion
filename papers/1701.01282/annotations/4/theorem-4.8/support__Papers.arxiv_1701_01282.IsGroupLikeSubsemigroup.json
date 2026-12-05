@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…\\subseteq S$ is a *group-like ordered subsemigroup* of $S$ if $G$ is a nonempty subsemigroup satisfying the group-like property internally in $G$ (Section 4.2, Theorems 4.8 and 4.12).” GDM's correspondence table lists it as: Theorem 4.8 (`L666-711`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.IsGroupLikeSubsemigroup",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.IsGroupLikeSubsemigroup",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L608-L611",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/Defs.lean"
+          },
+          "snippet": {
+            "line": 608,
+            "text": "def IsGroupLikeSubsemigroup {S : Type*} [Mul S] [LE S] (G : Set S) : Prop :=\n  G.Nonempty ∧\n    (∀ ⦃a b : S⦄, a ∈ G → b ∈ G → a * b ∈ G) ∧\n    (∀ ⦃a b : S⦄, a ∈ G → b ∈ G → (∃ x ∈ G, a ≤ x * b) ∧ (∃ y ∈ G, a ≤ b * y))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 4, lines 1225–1273 (Washington's disc $T$, uniform limit lemma, and binomial series): `washingtonRadius`, `washingtonDisc`, `tendsto_tsum_washingtonDisc`, `tendsto_tsum_washingtonDisc_of_norm_lt`, `norm_ringChoose_le`, `norm_ringChoose_neg_mul_pow_le`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.tendsto_tsum_washingtonDisc_of_norm_lt",
+        "module": "Papers.arxiv_1201_5490.TeichmullerTwist"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.tendsto_tsum_washingtonDisc_of_norm_lt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L610-L658",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/TeichmullerTwist.lean"
+          },
+          "snippet": {
+            "line": 610,
+            "text": "theorem tendsto_tsum_washingtonDisc_of_norm_lt {p : ℕ} {K : Type*} [NormedField K]\n    [IsUltrametricDist K] [CompleteSpace K] (a : ℕ → ℕ → K) (a₀ : ℕ → K)\n    (hlim : ∀ n : ℕ, Tendsto (fun j : ℕ ↦ a j n) atTop (𝓝 (a₀ n)))\n    (hterm : ∀ s ∈ washingtonDisc p K, ∀ ε > 0, ∃ n₀ : ℕ, ∀ n ≥ n₀, ∀ j : ℕ,\n      ‖a j n * s ^ n‖ < ε) :\n    ∀ s ∈ washingtonDisc p K,\n      Tendsto (fun j : ℕ ↦ ∑' n : ℕ, a j n * s ^ n) atTop (𝓝 (∑' n : ℕ, a₀ n * s ^ n)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

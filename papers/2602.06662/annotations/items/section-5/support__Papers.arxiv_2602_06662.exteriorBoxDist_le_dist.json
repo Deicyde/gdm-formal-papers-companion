@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.exteriorBoxDist_le_dist",
+        "module": "Papers.arxiv_2602_06662.RotationStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.exteriorBoxDist_le_dist",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L140-L170"
+          },
+          "snippet": {
+            "line": 140,
+            "text": "theorem exteriorBoxDist_le_dist {d : ℕ} (hd : 0 < d) {α : Fin d → ℝ} {hα : ∀ i, 0 < α i}\n    {y x : EuclideanSpace ℝ (Fin d)} (hyL : y ∈ stdLattice d) (hyK : y ∉ boxBody α hα)\n    (hxK : x ∈ boxBody α hα) :\n    exteriorBoxDist hd α ≤ dist y x := by"
+          }
+        }
+      }
+    }
+  ]
+}

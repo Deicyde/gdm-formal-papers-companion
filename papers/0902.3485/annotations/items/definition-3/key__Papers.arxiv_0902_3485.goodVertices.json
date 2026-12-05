@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Definition 3 (`main.tex:569-572`)” GDM's correspondence table lists it as: `StrategyMaxLeaf` (`main.tex:548-565`) and Definition 3 (`main.tex:569-572`): good vertices.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.goodVertices",
+        "module": "Papers.arxiv_0902_3485.GoodVertices"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.goodVertices"
+          },
+          "destination": {
+            "fragment": "L59-L61",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0902.3485/Papers/arxiv_0902_3485/GoodVertices.lean"
+          },
+          "snippet": {
+            "line": 59,
+            "text": "@[expose] def goodVertices {V : Type u} [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj] :\n    Finset V :=\n  Finset.univ.filter fun v ↦ 3 ≤ G.degree v ∨ ∃ u, G.Adj u v ∧ 3 ≤ G.degree u"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

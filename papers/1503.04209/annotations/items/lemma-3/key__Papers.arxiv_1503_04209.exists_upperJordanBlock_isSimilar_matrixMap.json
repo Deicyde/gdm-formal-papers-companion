@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Lemma 3 (lines 158–160)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1503_04209.exists_upperJordanBlock_isSimilar_matrixMap",
+        "module": "Papers.arxiv_1503_04209.Polynomial"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1503_04209.exists_upperJordanBlock_isSimilar_matrixMap",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L423-L438",
+            "href": "https://github.com/google-deepmind/formal-papers-2015/blob/d1a09f942eaaff36124e16b989eb6fd3aa29d7e9/arxiv/1503.04209/Papers/arxiv_1503_04209/Polynomial.lean"
+          },
+          "snippet": {
+            "line": 423,
+            "text": "theorem exists_upperJordanBlock_isSimilar_matrixMap {r : ℕ} (hr : 1 ≤ r) (f : k[X]) {lam : k}\n    (hlam : ¬ IsCriticalValue f lam) :\n    ∃ u : k, Matrix.IsSimilar (matrixMap r f (Matrix.upperJordanBlock r u))\n      (Matrix.upperJordanBlock r lam) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

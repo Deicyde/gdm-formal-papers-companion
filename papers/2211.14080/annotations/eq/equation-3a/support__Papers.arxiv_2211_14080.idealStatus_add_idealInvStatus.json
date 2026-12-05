@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.idealStatus_add_idealInvStatus",
+        "module": "Papers.arxiv_2211_14080.StorageLinearization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.idealStatus_add_idealInvStatus",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L263-L265"
+          },
+          "snippet": {
+            "line": 263,
+            "text": "theorem idealStatus_add_idealInvStatus (energy level : ℝ) :\n    idealStatus energy level + idealInvStatus energy level = 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

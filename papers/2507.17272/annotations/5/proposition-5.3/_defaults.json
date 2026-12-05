@@ -1,0 +1,41 @@
+{
+  "id": "proposition-5.3",
+  "kind": "proposition",
+  "status": "formalized",
+  "note": "GDM's module doc says: “`\\label{dpr:mainDf}` and `\\eqref{eq:TestLineSeachC2}`–`\\eqref{eq:TestLineSeachC2b}` (Proposition 5.3, lines 553–571): `Papers.arxiv_2507_17272.adaptive_test_of_le`, `Papers.arxiv_2507_17272.adaptiveStepsize_le_quad_model`, `Papers.arxiv_2507_17272.apply_fwStep_adaptive_le_half`, `Papers.arxiv_2507_17272.IsAdaptiveFWTr…” GDM's formalization notes: ### 9. Lower bound `L_0 \\le L_k` when `L_0 > L` in Proposition 5.3 (lines 555–567) ¶ **Source statement**: Under `L_{k+1} := 2^{j_k - 1} L_k` (Eq. (10), line 403), Proposition 5.3 states `2^{j_k} L_k \\ge 2 L_0` and `L_0 \\le L_k \\le L + L_0` for all `k \\in \\mathbb{N}`.",
+  "subject": {
+    "location": {
+      "page": 9,
+      "rect": [0.122, 0.0968, 0.75708, 0.29125]
+    },
+    "title": "Proposition 5.3",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "proposition-5.3@0"
+      }
+    }
+  },
+  "object": {
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2507.17272/Papers/arxiv_2507_17272/AdaptiveConvergence.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

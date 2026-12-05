@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “§2 (Remark 4, Remark 5), §4 (4D non-density), §5 (flows & Corollary 9)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.TemperedDistribution.gaussianFilterDist",
+        "module": "Papers.arxiv_0805_3795.SignalApplications"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.TemperedDistribution.gaussianFilterDist",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L409-L410"
+          },
+          "snippet": {
+            "line": 409,
+            "text": "noncomputable def gaussianFilterDist (T : 𝓢'(ℝ, ℂ)) (x : ℝ) : ℂ :=\n  T (SchwartzMap.gaussianFilterTestFun x)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

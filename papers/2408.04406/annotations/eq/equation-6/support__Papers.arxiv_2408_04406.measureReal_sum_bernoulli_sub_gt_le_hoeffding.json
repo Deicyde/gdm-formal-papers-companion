@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…*Hoeffding's inequality for independent Bernoulli random variables** (`arXiv:2408.04406`, Proposition 1 / Eq. (6)): if $Y_1, \\dots, Y_m$ are independent `{0, 1}`-valued random variables with $\\mathbb{E}[Y_i] = p_i$ and $\\tau > 0$, then $\\mathbb{P}\\{\\sum_{i=1}^m Y_i - \\sum_” GDM's correspondence table lists it as: Section 2.2 (`2-LearningMovingTargets.tex`, Proposition 1, Eq. (5), Theorem 2.1, Eqs. (6)–(7)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.measureReal_sum_bernoulli_sub_gt_le_hoeffding",
+        "module": "Papers.arxiv_2408_04406.ConcentrationAndPAC"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.measureReal_sum_bernoulli_sub_gt_le_hoeffding",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L75-L108"
+          },
+          "snippet": {
+            "line": 75,
+            "text": "theorem measureReal_sum_bernoulli_sub_gt_le_hoeffding {Ω : Type*} [MeasurableSpace Ω]\n    {μ : Measure Ω} [IsProbabilityMeasure μ] {m : ℕ} (hm : 0 < m)\n    {Y : Fin m → Ω → ℝ} (hindep : ProbabilityTheory.iIndepFun Y μ)\n    (hmeas : ∀ i, Measurable (Y i)) {p : Fin m → ℝ}\n    (hber : ∀ i, ∀ᵐ ω ∂μ, Y i ω = 0 ∨ Y i ω = 1)\n    (hexp : ∀ i, ∫ ω, Y i ω ∂μ = p i) {τ : ℝ} (hτ : 0 < τ) :\n    μ.real {ω | τ < ∑ i : Fin m, Y i ω - ∑ i : Fin m, p i} ≤\n      Real.exp (-2 * τ ^ 2 / m) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

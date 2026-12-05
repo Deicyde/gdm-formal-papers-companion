@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…isjoint parameter index for the three families of simple left $L_K(R_n)$-modules in Theorem 3.8 (`\\label{Irrrep2}`, `main.tex` lines 570–573).” GDM's correspondence table lists it as: Relation $\\equiv_{f,c}$ (L564–565) & Theorem 3.8 (L569–582).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.RoseSimpleFamilyIndex",
+        "module": "Papers.arxiv_2103_00698.ClassificationAndExamples"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.RoseSimpleFamilyIndex",
+            "kind": "inductive"
+          },
+          "destination": {
+            "fragment": "L573-L584"
+          },
+          "snippet": {
+            "line": 573,
+            "text": "inductive RoseSimpleFamilyIndex (K : Type w) [CommRing K] {n : ℕ} (hn : 2 ≤ n) : Type w\n  /-- Tail-equivalence class $[\\alpha]$ of an irrational ray\n  $\\alpha \\in (R_n)^\\infty_{\\mathrm{irr}}$. -/\n  | irrational (q : Quotient (irrationalTailSetoid (WeightedRoseQuiver n)))\n  /-- Pair $(f, \\Pi_c)$ with $f \\in \\mathrm{Irr}(K[x])$ and $c \\in SCP(R_n)$. -/\n  | simpleClosed (f : ConstOneIrreducible K)\n      (π : Quotient (cyclicRotationSetoid (WeightedRoseQuiver n)))\n  /-- Triple $(c, f, [p])$ with $c \\in C_s(R_n)$, $f \\in \\mathrm{Irr}(K[x])$, and\n  $[0] \\neq [p] \\in A_{R_n}(e_1, e_2) / \\equiv_{f, c}$. -/\n  | twistedSimpleClosed (c : SpecialClosedPath hn) (f : ConstOneIrreducible K)\n      (p : Quotient (anickModSetoid K hn c.1 f.1))\n      (hp : p ≠ Quotient.mk (anickModSetoid K hn c.1 f.1) 0)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

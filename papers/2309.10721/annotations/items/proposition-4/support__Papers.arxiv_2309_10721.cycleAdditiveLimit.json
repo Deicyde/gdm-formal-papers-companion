@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.cycleAdditiveLimit",
+        "module": "Papers.arxiv_2309_10721.CycleAdditiveStats"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.cycleAdditiveLimit",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L238-L241"
+          },
+          "snippet": {
+            "line": 238,
+            "text": "def cycleAdditiveLimit (k : ℕ) (f : (m : ℕ) → CycleLevel m → ℝ)\n    (hf_cont : ∀ m ∈ Finset.Icc 1 k, Continuous (f m))\n    (μ : LocallyFiniteMeasure CycleSpace) : ℝ :=\n  ∫ x, cycleLiftCc k f hf_cont x ∂(μ : Measure CycleSpace)"
+          }
+        }
+      }
+    }
+  ]
+}

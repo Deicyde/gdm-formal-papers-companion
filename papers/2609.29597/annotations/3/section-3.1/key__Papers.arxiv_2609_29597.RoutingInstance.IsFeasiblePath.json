@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.IsFeasiblePath",
+        "module": "Papers.arxiv_2609_29597.RoutingDefs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.IsFeasiblePath",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L553-L555"
+          },
+          "snippet": {
+            "line": 553,
+            "text": "def IsFeasiblePath (I : RoutingInstance C) (p : List (Vertex C)) : Prop :=\n  p ≠ [] ∧ p.IsChain (fun u v ↦ (u, v) ∈ I.arcs) ∧ p.Nodup ∧\n  (p.map I.demand).sum ≤ I.capacity ∧ (I.pathRTF p).Dom.Nonempty"
+          }
+        }
+      }
+    }
+  ]
+}

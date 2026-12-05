@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Remark 2.1 (`\\label{r.2}`, flow invariance)” GDM's correspondence table lists it as: `Theorem 2.1` & `Remark 2.1`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.remark_2_1_alpha_zero_pbc_skew",
+        "module": "Papers.arxiv_0802_2211.MainTheorems"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.remark_2_1_alpha_zero_pbc_skew",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L300-L324",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/MainTheorems.lean"
+          },
+          "snippet": {
+            "line": 300,
+            "text": "theorem remark_2_1_alpha_zero_pbc_skew {N : ℕ} {s σ a β T_dom : ℝ} (hT : 0 ≤ T_dom)\n    {z : ℝ → PhaseSpace N s σ} (hz0 : IsSkewSymmetric (z 0))\n    (hz : ∀ t ∈ Set.Icc (-T_dom) T_dom, HasDerivAt z\n      ((phaseSymplecticForm N s σ).hamiltonianVectorField (hamTotalPBC a 0 β) (z t)) t) :\n    ∀ t ∈ Set.Icc (-T_dom) T_dom, IsSkewSymmetric (z t) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

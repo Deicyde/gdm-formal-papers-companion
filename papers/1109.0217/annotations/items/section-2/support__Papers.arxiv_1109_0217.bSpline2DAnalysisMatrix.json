@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.bSpline2DAnalysisMatrix",
+        "module": "Papers.arxiv_1109_0217.Shrinkage"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.bSpline2DAnalysisMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L576-L578"
+          },
+          "snippet": {
+            "line": 576,
+            "text": "noncomputable def bSpline2DAnalysisMatrix (nr nc : ℕ) :\n    Matrix ((Fin 3 × Fin 3) × (Fin nr × Fin nc)) (Fin nr × Fin nc) ℝ :=\n  separable2DAnalysisMatrix (bSpline1DFilter nr) (bSpline1DFilter nc)"
+          }
+        }
+      }
+    }
+  ]
+}

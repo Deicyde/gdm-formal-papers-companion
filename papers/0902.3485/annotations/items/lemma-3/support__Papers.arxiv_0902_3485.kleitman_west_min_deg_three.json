@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Base case (`n₂ = 0`) of Lemma 3 (`main.tex:605-620`): replace every degree-`1` vertex by a copy of `K₄`, apply Fact 1 (`kleitman_west_min_deg_three`), and contract each `K₄` back.” GDM's correspondence table lists it as: Lemma 3 (`main.tex:594-598`): spanning tree with $\\ge n_3 / 8 + 1$ leaves.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.kleitman_west_min_deg_three",
+        "module": "Papers.arxiv_0902_3485.KleitmanWest"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.kleitman_west_min_deg_three",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L664-L1230",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0902.3485/Papers/arxiv_0902_3485/KleitmanWest.lean"
+          },
+          "snippet": {
+            "line": 664,
+            "text": "theorem kleitman_west_min_deg_three {V : Type u} [Fintype V] (G : SimpleGraph V)\n    [DecidableRel G.Adj] (hconn : G.Connected) (hdeg : ∀ x : V, 3 ≤ G.degree x) :\n    Fintype.card V + 8 ≤ 4 * maxLeafNum G := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…estricted Step (vii) in the functor 2-category (Equation (5.53)): $\\mathbf{rest} \\circ \\mathbf{Stine} = \\mathrm{id}_{\\mathbf{OpSt}}$.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pStine_comp_rest_eq",
+        "module": "Papers.arxiv_1807_02533.StinespringAdjunction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pStine_comp_rest_eq"
+          },
+          "destination": {
+            "fragment": "L897-L995"
+          },
+          "snippet": {
+            "line": 897,
+            "text": "theorem pStine_comp_rest_eq :\n    pStineOplaxTrans.{u, v} ≫ restPAnRepStrongTrans.{u, v}.toOplax =\n      𝟙 OpStFunctor.{u, v}.toOplaxFunctor' := by"
+          }
+        }
+      }
+    }
+  ]
+}

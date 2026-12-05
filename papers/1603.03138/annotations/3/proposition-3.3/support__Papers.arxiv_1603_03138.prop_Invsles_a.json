@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 3 (Propositions 3.3, 3.6, 3.7; Definition 3.4)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.prop_Invsles_a",
+        "module": "Papers.arxiv_1603_03138.Inversions"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.prop_Invsles_a"
+          },
+          "destination": {
+            "fragment": "L334-L335"
+          },
+          "snippet": {
+            "line": 334,
+            "text": "theorem prop_Invsles_a {a : List B} (ha : cs.IsReduced a) : (cs.leftInvSeq a).Nodup :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…tandard matrix unit $E_{ij} \\in M_n(\\mathbb{C})$ (Lemma 7.18).” GDM's formalization note: **Lemma 7.18 (`finDimStinespringDilation_iso`)**: Notation 2.1 sets $\\mathbb{N} = \\{1, 2, 3, \\dots\\}$, under which Lemma 7.18 states the existence of a multiplicity $p \\in \\mathbb{N}$ and a unitary $R : \\mathcal{H} \\to \\mathbb{C}^n \\otimes \\mathbb{C}^p$ for every finite-dimensional Stinespring representation $(\\mathbb{C}^k, \\mathcal{H}, \\pi, V)$ of an OCP map $\\varphi : \\mathcal{M}_n(\\mathbb{C}) \\leadsto \\mathcal{B}(\\mathbb{C}^k)$. At the zero-space boundary ($\\varphi = 0$ and $\\mathcal{H} = \\{0\\}$), the dimension identity $\\dim \\mathcal{H} = np$ with $n \\ge 1$ forces $p = 0$. In `Papers/arxiv_1807_02533/Commutants.lean`, `finDimStinespringDilation_iso` allows $p : \\mathbb{N}$ (including $p = 0$ when $\\mathcal{H}$ is trivial) and records the exact positivity condition `Nontrivial S.hilbert → 0 < p`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.matrixUnit",
+        "module": "Papers.arxiv_1807_02533.Commutants"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.matrixUnit",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L60-L61"
+          },
+          "snippet": {
+            "line": 60,
+            "text": "noncomputable def matrixUnit {n : ℕ} (i j : Fin n) : CStarMatrix (Fin n) (Fin n) ℂ :=\n  CStarMatrix.ofMatrix (Matrix.single i j (1 : ℂ))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

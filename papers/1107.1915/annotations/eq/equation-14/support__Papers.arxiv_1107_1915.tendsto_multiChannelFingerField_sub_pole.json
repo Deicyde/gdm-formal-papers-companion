@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Eqs. (13)–(14) (`preprint_pre.tex:159-172`): `tripolarChannelMultiFingerField`, `hasDerivAt_halfChannelToUpperHalfPlane_comp_multiChannel`, `tendsto_multiChannelFingerField_sub_pole`, `tripolarUHPMultiDrivingField_two_zero`, `tripolarUHPMultiDrivingField_two_one`, `errata_eq121_counterexample`.” GDM's correspondence table lists it as: Section II.A & II.C (`preprint_pre.tex:158–185, 263–270`, Eqs. (13)–(14), (25)). GDM's formalization notes: ### 1. Subscript in the Multifinger Driving Equation (Eq. (14), `preprint_pre.tex:170`) ¶ **Compiled source statement**: Eq. (14) (`preprint_pre.tex:170`) writes $$\\dot{\\tilde{a}}_i = -\\frac{\\pi^2}{8} d_i(t) \\tilde{a}_i + \\frac{\\pi^2}{4}(1 - \\tilde{a}_i^2) \\sum_{\\substack{j=1 \\\\ j \\ne i}}^n \\frac{d_i(t)}{\\tilde{a}_i - \\tilde{a}_j},$$ printing $d_i(t)$ in the numerator of the $j \\ne i$ interaction sum.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.tendsto_multiChannelFingerField_sub_pole",
+        "module": "Papers.arxiv_1107_1915.ChannelFingers"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.tendsto_multiChannelFingerField_sub_pole",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1169-L1272",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/ChannelFingers.lean"
+          },
+          "snippet": {
+            "line": 1169,
+            "text": "theorem tendsto_multiChannelFingerField_sub_pole {n : ℕ} {d a : Fin n → ℝ}\n    (ha_mem : ∀ j : Fin n, a j ∈ Ioo (-1 : ℝ) 1) (ha_inj : Function.Injective a) (i : Fin n) :\n    Tendsto (fun g : ℂ ↦\n        ((π / 2 * Real.cos (π / 2 * a i) : ℝ) : ℂ) *\n          (tripolarChannelMultiFingerField d a g - (d i : ℂ) / (g - (a i : ℂ))))\n      (𝓝[≠] (a i : ℂ))\n      (𝓝 (tripolarUHPMultiDrivingField d\n        (fun j : Fin n ↦ transformedDrivingPoint (a j)) i : ℂ)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

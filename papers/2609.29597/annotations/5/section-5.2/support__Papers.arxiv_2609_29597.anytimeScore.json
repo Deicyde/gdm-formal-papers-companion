@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README says: “**Dabia2013 canonical preprocessing and anytime evaluation methodology (Section 5.2, Appendices F.1, F.4)**: scaled Solomon Euclidean vs floor-truncated distances, 5-zone Ichoua–Gendreau–Potvin (IGP) speed-profile travel-time integration, outer-approximation feasibility and objective transfer from full-precision to fl…” GDM's correspondence table lists it as: Section 5.2 & Appendix F.4.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.anytimeScore",
+        "module": "Papers.arxiv_2609_29597.AnytimeMetrics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.anytimeScore",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L554-L555"
+          },
+          "snippet": {
+            "line": 554,
+            "text": "noncomputable def anytimeScore (z : ℝ → WithTop ℝ) (zRef Γ : ℝ) : ℝ :=\n  Γ⁻¹ * ∫ t in (0 : ℝ)..Γ, squeezedGap (z t) zRef"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

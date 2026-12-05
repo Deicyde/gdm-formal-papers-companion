@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Corollary 2.8 (`\\label{Anicktype3}`, `main.tex` lines 338–350)” GDM's correspondence table lists it as: Notation 2.7 (L329–337) & Corollary 2.8 (L338–350).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.anickRoseAutomorphism",
+        "module": "Papers.arxiv_2103_00698.AnickAutomorphisms"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.anickRoseAutomorphism",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L700-L703",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2103.00698/Papers/arxiv_2103_00698/AnickAutomorphisms.lean"
+          },
+          "snippet": {
+            "line": 700,
+            "text": "noncomputable def anickRoseAutomorphism :\n    RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver n) ≃ₐ[K]\n      RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver n) :=\n  anickAutomorphism (petalOne_ne_petalTwo hn) hp weightedRose_vertex_comm"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

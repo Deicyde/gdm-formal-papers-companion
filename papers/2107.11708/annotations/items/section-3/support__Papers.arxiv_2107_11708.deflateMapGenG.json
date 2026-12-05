@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 3 `k ≥ 3` (lines 718--786, Fig. 3.3--3.4) and Appendix B (lines 1582--1698): `deflateMapGenG`, `deflateMapGenH`, `deflateMapGenA1`, `deflateMapGenA2`, `deflateGenLG`, `deflateGenLH`, `deflateGenLA1`, `deflateGenLA2`, `deflateKernelGenG`, `deflateKernelGenH`, `deflateKernelGenA`, `mkKernelGenG`, `mkKernelGenH`,…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.deflateMapGenG",
+        "module": "Papers.arxiv_2107_11708.DeflationGen"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.deflateMapGenG",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L306-L325",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/DeflationGen.lean"
+          },
+          "snippet": {
+            "line": 306,
+            "text": "def deflateMapGenG (nlinG midG nlinH midH ma : ℕ) :\n    Fin (genRawGDim nlinG midG nlinH midH ma) → Fin (genDefGDim nlinG midG nlinH midH ma) :=\n  let mg := nlinG + midG + ma; let mh := nlinH + midH + ma\n  let ma1 := midG + ma; let midOut := ma1 + (mg + mh)\n  let toG1 : Fin (nlinG + ma) → Fin (genDefGDim nlinG midG nlinH midH ma) :=\n    fun x ↦ Fin.castAdd ma (Fin.castAdd midOut x)\n  let toG2 : Fin midOut → Fin (genDefGDim nlinG midG nlinH midH ma) :=\n    fun x ↦ Fin.castAdd ma (Fin.natAdd (nlinG + ma) x)\n  Fin.addCases\n    (Fin.addCases\n      (Fin.addCases\n        (Fin.addCases\n          (Fin.addCases (fun i ↦ toG1 (Fin.castAdd ma i))\n            (fun i ↦ toG2 (Fin.castAdd (mg + mh) (Fin.castAdd ma i))))\n          (fun i ↦ toG1 (Fin.natAdd nlinG i)))\n        (fun i ↦ toG2 (Fin.castAdd (mg + mh) i)))\n      (fun i ↦ toG2 (Fin.natAdd ma1 i)))\n    (Fin.addCases\n      (fun i ↦ toG2 (Fin.natAdd ma1 (Fin.natAdd mg (Fin.castAdd ma (Fin.natAdd nlinH i)))))\n      (Fin.natAdd ((nlinG + ma) + midOut)))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

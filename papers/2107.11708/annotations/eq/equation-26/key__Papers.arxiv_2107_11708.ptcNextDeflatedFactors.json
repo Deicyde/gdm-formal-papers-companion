@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.ptcNextDeflatedFactors",
+        "module": "Papers.arxiv_2107_11708.PTCNext"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.ptcNextDeflatedFactors",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L159-L177"
+          },
+          "snippet": {
+            "line": 159,
+            "text": "noncomputable def ptcNextDeflatedFactors {N nlin rg rh ma : ℕ}\n    (df : AsymDeflatedFactors N nlin rg rh ma) (dA dG dH : Matrix (Fin N) (Fin N) ℝ) :\n    AsymDeflatedFactors N (nlin + ma) (ptcNextM2 nlin rg rh ma) (ptcNextM2 nlin rh rg ma) ma :=\n  let s := df.toBandedLRState dA dG dH\n  let dAGH := fsdaDAGH dA dG dH\n  let dAGHG := fsdaDAGHG dA dG dH\n  let dATHG := fsdaDAtHG dA dG dH\n  let dATHGH := fsdaDAtHGH dA dG dH\n  { lG1 := finFromCols df.lG1 df.lG3\n    lG2 := finFromCols df.toL1Ad (finFromCols (dAGH * df.toLGd) (dAGHG * df.toLHd))\n    lG3 := dAGHG * df.lA22\n    lH1 := finFromCols df.lH1 df.lH3\n    lH2 := finFromCols df.toL2Ad (finFromCols (dATHG * df.toLHd) (dATHGH * df.toLGd))\n    lH3 := dATHGH * df.lA12\n    lA12 := dAGH * df.lA12\n    lA22 := dATHG * df.lA22\n    kGd := (ptcNextMergeG nlin rg rh ma)ᵀ * fsdaStepKG s * ptcNextMergeG nlin rg rh ma\n    kHd := (ptcNextMergeG nlin rh rg ma)ᵀ * fsdaStepKH s * ptcNextMergeG nlin rh rg ma\n    kAd := (ptcNextMergeA nlin rg rh ma)ᵀ * fsdaStepKA s * ptcNextMergeA nlin rh rg ma }"
+          }
+        }
+      }
+    }
+  ]
+}

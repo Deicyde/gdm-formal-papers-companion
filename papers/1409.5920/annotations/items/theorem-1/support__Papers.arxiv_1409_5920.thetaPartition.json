@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.thetaPartition",
+        "module": "Papers.arxiv_1409_5920.CongruenceRepresentation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.thetaPartition",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L512-L515"
+          },
+          "snippet": {
+            "line": 512,
+            "text": "def thetaPartition (a : D) : Set (Set (DistribAlg D)) :=\n  {DistribAlg.mk '' Set.Iic a} ∪\n    {C | ∃ s : Finset (JoinIrred D), s.Nonempty ∧ (∀ u ∈ s, ¬ (u : D) ≤ a) ∧\n      C = (fun y ↦ (⟨s.sup Subtype.val ⊔ y⟩ : DistribAlg D)) '' Set.Iic a}",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

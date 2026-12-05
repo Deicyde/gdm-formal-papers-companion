@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.discreteGradGrid",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.discreteGradGrid"
+          },
+          "destination": {
+            "fragment": "L145-L147"
+          },
+          "snippet": {
+            "line": 145,
+            "text": "def discreteGradGrid {d : ℕ} {N : Fin d → ℕ} (f : (∀ a : Fin d, Fin (N a)) → ℝ)\n    (j : ∀ a : Fin d, Fin (N a)) (a : Fin d) : ℝ :=\n  f (Function.update j a (gridStepNext (j a))) - f j"
+          }
+        }
+      }
+    }
+  ]
+}

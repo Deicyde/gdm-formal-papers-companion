@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Theorem 2.2(ii) injectivity (`main.tex` lines 233–256)” GDM's correspondence table lists it as: Theorem 2.2(i)–(ii) (L137–257).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.matrixEndomorphism_injective",
+        "module": "Papers.arxiv_2103_00698.MatrixEndomorphisms"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.matrixEndomorphism_injective",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L713-L728"
+          },
+          "snippet": {
+            "line": 713,
+            "text": "theorem matrixEndomorphism_injective (hfix : MatrixEntriesFix e he P Q hwP hwQ hwPQ hwQP) :\n    Function.Injective (matrixEndomorphism e he P Q hwP hwQ hwPQ hwQP) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

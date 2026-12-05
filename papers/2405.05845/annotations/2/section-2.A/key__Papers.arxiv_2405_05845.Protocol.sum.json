@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.Protocol.sum",
+        "module": "Papers.arxiv_2405_05845.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.Protocol.sum",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L450-L501"
+          },
+          "snippet": {
+            "line": 450,
+            "text": "noncomputable def Protocol.sum {A : Set ℝ} {k₁ n₁ ℓ₁ k₂ n₂ ℓ₂ : ℕ}\n    (P₁ : Protocol A k₁ n₁ ℓ₁) (P₂ : Protocol A k₂ n₂ ℓ₂) :\n    Protocol A (k₁ + k₂) (n₁ + n₂) (ℓ₁ + ℓ₂) where\n  encodingMatrix := blockDiagMatrix P₁.encodingMatrix P₂.encodingMatrix\n  isSystematic := by\n    intro r\n    by_cases hr : r.1 < k₁\n    · obtain ⟨j, hj⟩ := P₁.isSystematic ⟨r.1, hr⟩\n      refine ⟨Fin.castAdd n₂ j, fun x ↦ ?_⟩\n      rw [vecMul_blockDiagMatrix_castAdd, hj]\n      rfl\n    · obtain ⟨j, hj⟩ := P₂.isSystematic ⟨r.1 - k₁, by omega⟩\n      refine ⟨Fin.natAdd n₁ j, fun x ↦ ?_⟩\n      rw [vecMul_blockDiagMatrix_natAdd, hj]\n      congr 1; ext; dsimp; omega\n  recover := by\n    classical\n    intro w hw\n    let w₁ : Fin k₁ → ℝ := fun i ↦ w (Fin.castAdd k₂ i)\n    let w₂ : Fin k₂ → ℝ := fun i ↦ w (Fin.natAdd k₁ i)\n    obtain ⟨S₁, hS₁, c₁, hc₁⟩ := P₁.recover w₁ fun i ↦ hw (Fin.castAdd k₂ i)\n    obtain ⟨S₂, hS₂, c₂, hc₂⟩ := P₂.recover w₂ fun i ↦ hw (Fin.natAdd k₁ i)\n    let S : Finset (Fin (n₁ + n₂)) :=\n      S₁.map (Fin.castAddEmb n₂) ∪ S₂.map (Fin.natAddEmb n₁)\n    have hdisj : Disjoint (S₁.map (Fin.castAddEmb n₂)) (S₂.map (Fin.natAddEmb n₁)) := by\n      refine Finset.disjoint_left.mpr fun j hj₁ hj₂ ↦ ?_\n      rcases Finset.mem_map.mp hj₁ with ⟨j₁, -, rfl⟩\n      rcases Finset.mem_map.mp hj₂ with ⟨j₂, -, heq⟩\n      have hval := congrArg Fin.val heq\n      simp only [Fin.castAddEmb_apply, Fin.natAddEmb_apply, Fin.val_castAdd,\n        Fin.val_natAdd] at hval\n      omega\n    have hcard : S.card ≤ ℓ₁ + ℓ₂ := by\n      rw [Finset.card_union_of_disjoint hdisj, Finset.card_map, Finset.card_map]\n      exact Nat.add_le_add hS₁ hS₂\n    let c : Fin (n₁ + n₂) → ℝ := fun j ↦\n      if hj : j.1 < n₁ then c₁ ⟨j.1, hj⟩ else c₂ ⟨j.1 - n₁, by omega⟩\n    refine ⟨S, hcard, c, fun x ↦ ?_⟩\n    rw [Finset.sum_union hdisj, Finset.sum_map, Finset.sum_map]\n    have hsum₁ : (∑ j ∈ S₁, c (Fin.castAddEmb n₂ j) *\n        (x ᵥ* blockDiagMatrix P₁.encodingMatrix P₂.encodingMatrix) (Fin.castAddEmb n₂ j)) =\n        ∑ j ∈ S₁, c₁ j * ((fun i ↦ x (Fin.castAdd k₂ i)) ᵥ* P₁.encodingMatrix) j := by\n      refine Finset.sum_congr rfl fun j _ ↦ ?_\n      simp [c, j.isLt]\n    have hsum₂ : (∑ j ∈ S₂, c (Fin.natAddEmb n₁ j) *\n        (x ᵥ* blockDiagMatrix P₁.encodingMatrix P₂.encodingMatrix) (Fin.natAddEmb n₁ j)) =\n        ∑ j ∈ S₂, c₂ j * ((fun i ↦ x (Fin.natAdd k₁ i)) ᵥ* P₂.encodingMatrix) j := by\n      refine Finset.sum_congr rfl fun j _ ↦ ?_\n      have hj : ¬ n₁ + j.1 < n₁ := by omega\n      simp [c, hj]\n    rw [hsum₁, hsum₂, ← hc₁ _, ← hc₂ _]\n    simp only [dotProduct, w₁, w₂, Fin.sum_univ_add]"
+          }
+        }
+      }
+    }
+  ]
+}

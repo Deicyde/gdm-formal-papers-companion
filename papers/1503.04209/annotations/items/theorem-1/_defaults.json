@@ -1,0 +1,40 @@
+{
+  "id": "theorem-1",
+  "kind": "theorem",
+  "note": "GDM's README table says: “Theorem 1 (lines 46–47)” GDM's formalization note: The notes below record two minor constant-function statement discrepancies encountered while formalizing Shubhodip Mondal, *Surjectivity of maps induced on matrices by polynomials and entire functions* (`main.tex`, `arXiv:1503.04209v2`, dated March 17, 2015). Both occur in auxiliary remarks and examples in the entire-functions section and are resolved by making the standard non-constancy hypothesis of Picard's and Nevanlinna's theorems explicit. All main theorems (Theorem 1 and Theorem 2) hold unconditionally as stated, including for constant polynomials and constant entire functions.",
+  "subject": {
+    "location": {
+      "page": 1,
+      "rect": [0.04902, 0.64394, 0.8366, 0.06818]
+    },
+    "title": "Theorem 1",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "theorem-1@0"
+      }
+    }
+  },
+  "object": {
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2015/blob/d1a09f942eaaff36124e16b989eb6fd3aa29d7e9/arxiv/1503.04209/Papers/arxiv_1503_04209/Polynomial.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1]
+      },
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

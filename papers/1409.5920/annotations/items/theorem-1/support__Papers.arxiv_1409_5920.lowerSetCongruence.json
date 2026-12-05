@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.lowerSetCongruence",
+        "module": "Papers.arxiv_1409_5920.CongruenceRepresentation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.lowerSetCongruence",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L266-L287"
+          },
+          "snippet": {
+            "line": 266,
+            "text": "def lowerSetCongruence (I : LowerSet P) : ternaryBinLanguage.Congruence (LowerSetAlg P) :=\n  mkTernaryCongruenceOfComm\n    (fun A B ↦ LowerSetAlg.ext (lowerSetSharp_comm A.toLowerSet B.toLowerSet))\n    (fun A B ↦ LowerSetAlg.ext (lowerSetDollar_comm A.toLowerSet B.toLowerSet))\n    (fun A B ↦ LowerSetAlg.ext (sup_comm A.toLowerSet B.toLowerSet))\n    (fun A B ↦ symmDiff (maxSet (A.toLowerSet : Set P)) (maxSet (B.toLowerSet : Set P)) ⊆\n      (I : Set P))\n    (by\n      exact ⟨fun _ ↦ by simp, fun h ↦ by rwa [symmDiff_comm],\n        fun h₁ h₂ ↦ (symmDiff_triangle _ _ _).trans (Set.union_subset h₁ h₂)⟩)\n    (fun C {_ _} hXY ↦ by\n      rw [LowerSetAlg.toLowerSet_algSharp, LowerSetAlg.toLowerSet_algSharp,\n        maxSet_lowerSetSharp, maxSet_lowerSetSharp]\n      exact (symmDiff_inter_left_subset _ _ _).trans hXY)\n    (fun C {_ _} hXY ↦ by\n      rw [LowerSetAlg.toLowerSet_algDollar, LowerSetAlg.toLowerSet_algDollar,\n        symmDiff_maxSet_subset_iff, LowerSet.lowerClosure, LowerSet.lowerClosure]\n      exact symmDiff_lowerSetDollar_subset hXY)\n    (fun C {_ _} hXY ↦ by\n      rw [LowerSetAlg.toLowerSet_algJoin, LowerSetAlg.toLowerSet_algJoin,\n        LowerSet.coe_sup, LowerSet.coe_sup]\n      exact symmDiff_maxSet_union_subset hXY)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

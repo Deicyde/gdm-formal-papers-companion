@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.squeezePhase_eq_or_lt",
+        "module": "Papers.arxiv_2609_29597.SearchAndSqueeze"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.squeezePhase_eq_or_lt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1304-L1308"
+          },
+          "snippet": {
+            "line": 1304,
+            "text": "theorem squeezePhase_eq_or_lt (I : RoutingInstance C) (hI : I.IsWellPosed)\n    (obj : Finset (List C) → ℝ) (S₀ : Finset (List C))\n    (trace : List (Finset (List C) × (List C → ℝ))) (h₀ : I.IsFeasibleSolution S₀) :\n    I.squeezePhase obj S₀ trace = S₀ ∨ obj (I.squeezePhase obj S₀ trace) < obj S₀ :="
+          }
+        }
+      }
+    }
+  ]
+}

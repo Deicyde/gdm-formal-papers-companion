@@ -1,0 +1,55 @@
+{
+  "id": "theorem-5.10",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Plünnecke's Magnification Inequality (Theorem 5.10)”",
+  "subject": [
+    {
+      "location": {
+        "page": 15,
+        "rect": [0.09193, 0.79177, 0.81726, 0.07997]
+      },
+      "title": "Theorem 5.10",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-5.10@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.LayeredGraph.magRatio_top_le_pow",
+        "module": "Papers.arxiv_1309_2191.PlunneckeGeneral"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.LayeredGraph.magRatio_top_le_pow",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L214-L756",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1309.2191/Papers/arxiv_1309_2191/PlunneckeGeneral.lean"
+          },
+          "snippet": {
+            "line": 214,
+            "text": "theorem magRatio_top_le_pow {h : ℕ} (hh : 1 ≤ h) (G : LayeredGraph h) (hcomm : G.IsCommutative) :\n    G.magRatio ⟨h, Nat.lt_succ_self h⟩ ≤ G.magRatio ⟨1, Nat.succ_le_succ hh⟩ ^ h := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [15]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

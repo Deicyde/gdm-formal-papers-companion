@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.rawExpSpacingsLinearEquiv",
+        "module": "Papers.arxiv_2309_10721.SukhatmeRenyi"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.rawExpSpacingsLinearEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L73-L85"
+          },
+          "snippet": {
+            "line": 73,
+            "text": "def rawExpSpacingsLinearEquiv (n : ℕ) : (Fin n → ℝ) ≃ₗ[ℝ] (Fin n → ℝ) :=\n  (TauCeti.partialSumsLinearEquiv ℝ n).symm.trans\n    { toFun := fun z i ↦ ((n - i.1 : ℕ) : ℝ) * z i\n      invFun := fun x i ↦ x i / ((n - i.1 : ℕ) : ℝ)\n      left_inv := fun z ↦ by\n        ext i\n        exact mul_div_cancel_left₀ (z i) (Nat.cast_ne_zero.mpr (Nat.sub_ne_zero_of_lt i.isLt))\n      right_inv := fun x ↦ by\n        ext i\n        exact mul_div_cancel₀ (x i) (Nat.cast_ne_zero.mpr (Nat.sub_ne_zero_of_lt i.isLt))\n      map_add' := fun x y ↦ by ext i; dsimp only [Pi.add_apply]; ring\n      map_smul' := fun c x ↦ by\n        ext i; dsimp only [Pi.smul_apply, smul_eq_mul, RingHom.id_apply]; ring }"
+          }
+        }
+      }
+    }
+  ]
+}

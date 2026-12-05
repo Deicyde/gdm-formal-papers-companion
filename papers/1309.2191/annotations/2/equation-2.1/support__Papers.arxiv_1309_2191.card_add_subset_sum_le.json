@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Intermediate sumset inequality (Eq. (2.1), `main.tex:164–166`): specialization of `card_add_subset_sum_le` to `C = ∑ i, B_i`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.card_add_subset_sum_le",
+        "module": "Papers.arxiv_1309_2191.RuzsaBalister"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.card_add_subset_sum_le"
+          },
+          "destination": {
+            "fragment": "L682-L722",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1309.2191/Papers/arxiv_1309_2191/RuzsaBalister.lean"
+          },
+          "snippet": {
+            "line": 682,
+            "text": "theorem card_add_subset_sum_le {h m : ℕ} (hh : 1 ≤ h) (hm : 1 ≤ m) {α : Fin h → ℝ}\n    (hα : ∀ i, 0 < α i) {M : Type*} [AddCommGroup M] [DecidableEq M]\n    (A : Finset M) (B : Fin h → Finset M) (hA : A.card = m)\n    (hAB : ∀ i, ((A + B i).card : ℝ) ≤ α i * (m : ℝ))\n    {C : Finset M} (hC : C ⊆ Finset.univ.sum B) :\n    ((A + C).card : ℝ) ≤\n      (∏ i : Fin h, α i) ^ ((1 : ℝ) / h) * (m : ℝ) * (C.card : ℝ) ^ (1 - (1 : ℝ) / h) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

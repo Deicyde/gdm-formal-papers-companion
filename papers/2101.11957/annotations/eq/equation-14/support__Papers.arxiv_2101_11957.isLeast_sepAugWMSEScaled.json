@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Augmented WMSE and optimal weights (Eqs. (14)–(15)): `sepAugWMSE`, `sepOptWeightLogb`, `isLeast_sepAugWMSE`, `sepAugWMSEScaled`, `isLeast_sepAugWMSEScaled`.” GDM's correspondence table lists it as: Section IV.A (Eqs. (11)–(18), Algorithm 1).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.isLeast_sepAugWMSEScaled",
+        "module": "Papers.arxiv_2101_11957.SeparatedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.isLeast_sepAugWMSEScaled",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L529-L537",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/SeparatedWMMSE.lean"
+          },
+          "snippet": {
+            "line": 529,
+            "text": "theorem isLeast_sepAugWMSEScaled {Ntr Ntc K : ℕ} (h : Fin K → Fin Ntc → ℂ)\n    (f : Fin K → Fin Ntr → ℂ) (P : Matrix (Fin Ntc) (Fin K) ℂ)\n    {Rx : Matrix (Fin Ntr) (Fin Ntr) ℂ} (hRx : Rx.PosSemidef) (k : Fin K) :\n    IsLeast\n      ((fun p : ℝ × ℂ ↦ sepAugWMSEScaled h f P Rx k p.1 p.2) '' (Set.Ioi 0 ×ˢ Set.univ))\n      (1 - sepRate h f P Rx k) :="
+          }
+        }
+      }
+    }
+  ]
+}

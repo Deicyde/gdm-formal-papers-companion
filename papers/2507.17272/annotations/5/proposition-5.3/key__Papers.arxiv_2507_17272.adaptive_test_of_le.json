@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.adaptive_test_of_le",
+        "module": "Papers.arxiv_2507_17272.AdaptiveConvergence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.adaptive_test_of_le"
+          },
+          "destination": {
+            "fragment": "L268-L284"
+          },
+          "snippet": {
+            "line": 268,
+            "text": "theorem adaptive_test_of_le {n : ℕ} {C : Set (EuclideanSpace ℝ (Fin n))} {L Lk : ℝ}\n    {f : EuclideanSpace ℝ (Fin n) → ℝ}\n    {p : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n)}\n    {x : EuclideanSpace ℝ (Fin n)}\n    (hC : Convex ℝ C) (hL : HasLipschitzGradOn C L f) (hp : IsLinearOracleOn C f p)\n    (hx : x ∈ C) (hgap : oracleGap f p x < 0) (hLk : 0 < Lk) {j : ℕ}\n    (hj : L ≤ (2 : ℝ) ^ j * Lk) :\n    adaptiveTestPred f p Lk x j := by"
+          }
+        }
+      }
+    }
+  ]
+}

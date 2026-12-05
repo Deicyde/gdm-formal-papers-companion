@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.isMajorizerOn_sharedMajorant",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.isMajorizerOn_sharedMajorant",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L971-L994"
+          },
+          "snippet": {
+            "line": 971,
+            "text": "theorem isMajorizerOn_sharedMajorant {Nt K : ℕ} (hNt : 0 < Nt) (hK : 0 < K) (ρ : ℝ)\n    (μ w : Fin K → ℝ) (g : Fin K → ℂ) (hcheck : Fin K → Fin Nt → ℂ) (a : Fin Nt → ℂ)\n    (Pt : ℝ) :\n    Optimization.IsMajorizerOn (sharedQuadObj ρ μ w g hcheck a Pt)\n      (sharedMajorant hNt hK ρ μ w g hcheck a Pt) (sharedVecFeasibleSet Nt K Pt) := by"
+          }
+        }
+      }
+    }
+  ]
+}

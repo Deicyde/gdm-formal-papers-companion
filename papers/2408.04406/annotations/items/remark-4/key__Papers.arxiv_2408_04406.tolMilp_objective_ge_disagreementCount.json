@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Remark 4 ($\\varrho$-tolerance MILP): `TolMILPFeasible`, `tolMilp_objective_ge_disagreementCount`.” GDM's correspondence table lists it as: Section 4 (`4-HypothesisComputation.tex`, Eqs. (22)–(36), Remark 4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.tolMilp_objective_ge_disagreementCount",
+        "module": "Papers.arxiv_2408_04406.PolytopeMILP"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.tolMilp_objective_ge_disagreementCount",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L566-L616"
+          },
+          "snippet": {
+            "line": 566,
+            "text": "theorem tolMilp_objective_ge_disagreementCount {ϱ : ℝ} (hϱ : 0 < ϱ)\n    {C : Fin nf → Set (EuclideanSpace ℝ (Fin n) × ℝ)}\n    {mVec MVec : Fin nf → ℝ} {fSeq : Fin m → Set (EuclideanSpace ℝ (Fin n))}\n    {x : Fin m → EuclideanSpace ℝ (Fin n)}\n    {A : Fin nf → EuclideanSpace ℝ (Fin n)} {b : Fin nf → ℝ}\n    {z : Fin m → Fin nf → ℝ} {s : Fin m → Fin nf → ℝ} {v : Fin m → ℝ}\n    (hbdd : ∀ i j, mVec j < inner ℝ (A j) (x i) + b j ∧ inner ℝ (A j) (x i) + b j ≤ MVec j)\n    (hfeas : TolMILPFeasible ϱ C mVec MVec fSeq x A b z s v) :\n    polytopeDisagreementCount fSeq x A b ≤ ∑ i : Fin m, v i := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

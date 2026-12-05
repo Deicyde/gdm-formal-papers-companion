@@ -1,0 +1,60 @@
+{
+  "note": "GDM's docstring says: “…*Remark 2.1 (`\\label{r.2}`, DBC as a subcase of PBC for `α = 0`)**: when `α = 0` and `φ₀` is odd, the periodic Theorem 2.1 trajectory `z` in `PhaseSpace N s 0` preserves `IsSkewSymmetric` on `[-T / μ², T / μ²]` and projects via `dbcProject` to the unique exact solution `dbcProject” GDM's correspondence table lists it as: `Theorem 2.1` & `Remark 2.1`.",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.21569, 0.3569, 0.56863, 0.53535]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.21569, 0.15909, 0.56863, 0.10522]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.remark_2_1_pbc_sobolev_dbc_subcase",
+        "module": "Papers.arxiv_0802_2211.MainTheorems"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.remark_2_1_pbc_sobolev_dbc_subcase",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L331-L417",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/MainTheorems.lean"
+          },
+          "snippet": {
+            "line": 331,
+            "text": "theorem remark_2_1_pbc_sobolev_dbc_subcase {s σ a β T B₀ : ℝ} (hs : 1 / 2 < s) (hσ : 0 < σ)\n    (ha0 : 0 < a) (ha1 : a < 1 / 3) (hT : 0 ≤ T) (_hB₀ : 0 ≤ B₀)\n    {φ₀ : AnalyticCircleSobolev s σ} (hφ₀ : ‖φ₀‖ ≤ B₀) (hodd : IsOddAnalytic φ₀) :\n    ∃ (φ : ℝ → ℝ → ℂ) (φ_sob : ℝ → AnalyticCircleSobolev (s + 4) 0) (μ_star C : ℝ),\n      0 < μ_star ∧ 0 ≤ C ∧\n      IsTwoSidedPeriodicNLS (nlsGamma a 0 β) (a * T) φ ∧\n      (∀ x : ℝ, φ 0 x = evalPaper hs hσ.le φ₀ x) ∧\n      (∀ τ ∈ Set.Icc (-(a * T)) (a * T), ∀ x : ℝ,\n        evalPaper (by linarith : 1 / 2 < s + 4) le_rfl (φ_sob τ) x = φ τ x) ∧\n      (∀ τ ∈ Set.Icc (-(a * T)) (a * T), IsOddAnalytic (φ_sob τ) ∧ ∀ x : ℝ, φ τ (-x) = -φ τ x) ∧\n      ∀ N : ℕ, latticeSpacing N ≤ μ_star →\n        (let μ := latticeSpacing N\n        let T_dom := T / μ ^ 2\n        let φ_s := fun τ ↦ AnalyticCircleSobolev.inclusion (by linarith : s ≤ s + 4) le_rfl\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

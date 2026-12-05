@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.IsCombinatorialOptSolution",
+        "module": "Papers.arxiv_2210_12547.Formulation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.IsCombinatorialOptSolution",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L96-L100"
+          },
+          "snippet": {
+            "line": 96,
+            "text": "def IsCombinatorialOptSolution {Y : Type*} {n : ℕ}\n    (Ω : Y → Set (EuclideanSpace ℝ (Fin n)))\n    (f : EuclideanSpace ℝ (Fin n) → Y → ℝ) (y : Y)\n    (x : EuclideanSpace ℝ (Fin n)) : Prop :=\n  x ∈ Ω y ∧ ∀ x' ∈ Ω y, f x y ≤ f x' y"
+          }
+        }
+      }
+    }
+  ]
+}

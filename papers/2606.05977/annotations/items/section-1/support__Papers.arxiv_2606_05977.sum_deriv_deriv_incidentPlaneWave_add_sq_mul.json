@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Section 1, Eq. `(1.1a)` (`\\label{eq:scatteringProblem}`): `incidentPlaneWave`, `sum_deriv_deriv_incidentPlaneWave_add_sq_mul`, `laplacian_incidentPlaneWave_add_sq_mul`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.sum_deriv_deriv_incidentPlaneWave_add_sq_mul",
+        "module": "Papers.arxiv_2606_05977.BornForward"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.sum_deriv_deriv_incidentPlaneWave_add_sq_mul",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L134-L160"
+          },
+          "snippet": {
+            "line": 134,
+            "text": "theorem sum_deriv_deriv_incidentPlaneWave_add_sq_mul (κ : ℝ) (x : EuclideanSpace ℝ (Fin 2))\n    (d : Metric.sphere (0 : EuclideanSpace ℝ (Fin 2)) 1) :\n    (∑ i : Fin 2, deriv (fun t : ℝ ↦ deriv\n      (fun s : ℝ ↦ incidentPlaneWave κ (WithLp.toLp 2 (Function.update x.ofLp i s)) d) t) (x i)) +\n        (κ : ℂ) ^ 2 * incidentPlaneWave κ x d = 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

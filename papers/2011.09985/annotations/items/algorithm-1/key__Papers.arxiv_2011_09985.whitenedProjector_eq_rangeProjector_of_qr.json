@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.whitenedProjector_eq_rangeProjector_of_qr",
+        "module": "Papers.arxiv_2011_09985.RandomizedEigen"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.whitenedProjector_eq_rangeProjector_of_qr",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L749-L776"
+          },
+          "snippet": {
+            "line": 749,
+            "text": "theorem whitenedProjector_eq_rangeProjector_of_qr {H Cinv : Matrix (Fin n) (Fin n) ℝ}\n    (hCinv : Cinv.PosDef) {Ω Y Q : Matrix (Fin n) (Fin r) ℝ} {R : Matrix (Fin r) (Fin r) ℝ}\n    (hY : Y = covMat Cinv * (H * Ω)) (hQR : Y = Q * R) (hQ : Qᵀ * Cinv * Q = 1)\n    (hR : IsUnit R) :\n    let Ωtilde : Matrix (Fin n) (Fin r) ℝ := (covSqrt Cinv)⁻¹ * Ω\n    let Htilde : Matrix (Fin n) (Fin n) ℝ := precondHessian H Cinv\n    let Qtilde : Matrix (Fin n) (Fin r) ℝ := (covSqrt Cinv)⁻¹ * Q\n    Qtilde * Qtildeᵀ = (Htilde * Ωtilde).rangeProjector := by"
+          }
+        }
+      }
+    }
+  ]
+}

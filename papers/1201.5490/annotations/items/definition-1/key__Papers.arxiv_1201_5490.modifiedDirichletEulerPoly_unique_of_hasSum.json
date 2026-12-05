@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 2, Definition 1 / Eqs. (2.1)–(2.2) and lines 645–653, 820–828: `modifiedDirichletGenFunPadic`, `hasSum_modifiedDirichletGenFunPadic`, `modifiedDirichletEulerPoly_unique_of_hasSum`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedDirichletEulerPoly_unique_of_hasSum",
+        "module": "Papers.arxiv_1201_5490.PadicGeneratingFunctions"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedDirichletEulerPoly_unique_of_hasSum",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L551-L588",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/PadicGeneratingFunctions.lean"
+          },
+          "snippet": {
+            "line": 551,
+            "text": "theorem modifiedDirichletEulerPoly_unique_of_hasSum (hp2 : p ≠ 2) {d : ℕ} (hd : Odd d)\n    (χ : DirichletCharacter K d) (q q_α w : K) (hq : ‖q - 1‖ < 1) (hq_α : ‖q_α - 1‖ < 1)\n    (hw : ‖w - 1‖ < 1) (x : ℤ_[p]) {c : ℕ → K} (hc_bdd : ∃ C ≥ 0, ∀ n, ‖c n‖ ≤ C)\n    (hc_sum : ∀ (t : K) (ht : ‖t‖ < Padic.expRadius p),\n      HasSum (fun n : ℕ ↦ c n * (t ^ n / (n.factorial : K)))\n        (modifiedDirichletGenFunPadic p hp2 hd χ q q_α w hq hq_α hw ht x)) :\n    ∀ n : ℕ, c n = modifiedDirichletEulerPoly p hp2 hd χ q q_α w hq hq_α hw n x := by"
+          }
+        }
+      }
+    }
+  ]
+}

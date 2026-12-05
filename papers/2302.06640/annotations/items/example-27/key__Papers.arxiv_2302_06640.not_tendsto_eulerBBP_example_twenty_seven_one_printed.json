@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06640.not_tendsto_eulerBBP_example_twenty_seven_one_printed",
+        "module": "Papers.arxiv_2302_06640.EulerBBPSums"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06640.not_tendsto_eulerBBP_example_twenty_seven_one_printed"
+          },
+          "destination": {
+            "fragment": "L878-L887"
+          },
+          "snippet": {
+            "line": 878,
+            "text": "theorem not_tendsto_eulerBBP_example_twenty_seven_one_printed :\n    ¬ Tendsto\n        (fun N : ℕ ↦ ∑ n ∈ Finset.Icc 1 N, (-1 : ℝ) ^ (n + 1) *\n          ((harmonic n : ℝ) / (4 * (n : ℝ) + 1) + (harmonic n : ℝ) / (4 * (n : ℝ) + 2)))\n        atTop\n        (𝓝 (1 / 16 * (polygamma 1 (7 / 8) - polygamma 1 (3 / 8)) +\n          3 * π * √2 / 4 * log 2 - π ^ 2 * √2 / 8)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedDirichletEulerPoly_eq_closed_form",
+        "module": "Papers.arxiv_1201_5490.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedDirichletEulerPoly_eq_closed_form",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L332-L403"
+          },
+          "snippet": {
+            "line": 332,
+            "text": "theorem modifiedDirichletEulerPoly_eq_closed_form (hp2 : p ≠ 2) {d : ℕ} (hd : Odd d)\n    (χ : DirichletCharacter K d) {q q_α w : K} (hq : ‖q - 1‖ < 1) (hq_α : ‖q_α - 1‖ < 1)\n    (hq_α1 : q_α ≠ 1) (hw : ‖w - 1‖ < 1) (n : ℕ) (x : ℤ_[p]) :\n    modifiedDirichletEulerPoly p hp2 hd χ q q_α w hq hq_α hw n x =\n      ((1 + q) / (1 - q_α) ^ n) * ∑ l ∈ Finset.range d, (-1 : K) ^ l * w ^ l * χ l *\n        ∑ k ∈ Finset.range (n + 1),\n          ((n.choose k : K) * (-1 : K) ^ k * PadicInt.padicQPow p q_α hq_α (k * x) *\n            q_α ^ (k * l)) / (q_α ^ (k * d) * w ^ d + 1) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 3.3, Figure 1 & Appendix D.1”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.length_vertexRTFChain_cust_eq",
+        "module": "Papers.arxiv_2609_29597.ContinuousAndTaxonomy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.length_vertexRTFChain_cust_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L625-L631",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/ContinuousAndTaxonomy.lean"
+          },
+          "snippet": {
+            "line": 625,
+            "text": "theorem length_vertexRTFChain_cust_eq (I : RoutingInstance C) (c : C) :\n    (I.vertexRTFChain (.cust c)).length =\n      if I.earliest (.cust c) = 0 ∧ I.latest (.cust c) = 0 then 1\n      else if I.earliest (.cust c) = 0 then 2\n      else if I.earliest (.cust c) = I.latest (.cust c) then 2\n      else 3 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

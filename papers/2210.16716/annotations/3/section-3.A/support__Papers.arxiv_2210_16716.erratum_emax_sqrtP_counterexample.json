@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section III-A, line 157 (`S_EH = √P v_max v_max^H`): `sqrtPEmaxCov`, `erratum_emax_sqrtP_counterexample`.” GDM's correspondence table lists it as: Section III intro & Section III-A.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.erratum_emax_sqrtP_counterexample",
+        "module": "Papers.arxiv_2210_16716.WitnessesAndErrata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.erratum_emax_sqrtP_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L961-L1015",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/WitnessesAndErrata.lean"
+          },
+          "snippet": {
+            "line": 961,
+            "text": "theorem erratum_emax_sqrtP_counterexample :\n    let H_EH : Matrix (Fin 1) (Fin 2) ℂ :=\n      Matrix.of fun (_ : Fin 1) j ↦ if j = 0 then (1 : ℂ) else 0\n    ((sqrtPEmaxCov H_EH (1 / 4)).PosSemidef ∧\n      (1 / 4 : ℝ) < ((sqrtPEmaxCov H_EH (1 / 4)).trace).re) ∧\n    ((sqrtPEmaxCov H_EH 4).PosSemidef ∧\n      ((sqrtPEmaxCov H_EH 4).trace).re ≤ 4 ∧\n      harvestedEnergy H_EH (sqrtPEmaxCov H_EH 4) < harvestedEnergy H_EH (emaxCov H_EH 4)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

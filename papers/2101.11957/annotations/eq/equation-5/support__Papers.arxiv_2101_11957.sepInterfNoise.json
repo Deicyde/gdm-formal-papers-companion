@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sepInterfNoise",
+        "module": "Papers.arxiv_2101_11957.SystemModel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sepInterfNoise",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L415-L419"
+          },
+          "snippet": {
+            "line": 415,
+            "text": "noncomputable def sepInterfNoise {Ntr Ntc K : ℕ} (h : Fin K → Fin Ntc → ℂ)\n    (f : Fin K → Fin Ntr → ℂ) (P : Matrix (Fin Ntc) (Fin K) ℂ)\n    (Rx : Matrix (Fin Ntr) (Fin Ntr) ℂ) (k : Fin K) : ℝ :=\n  (∑ j ∈ Finset.univ.erase k, ‖star (h k) ⬝ᵥ (fun i ↦ P i j)‖ ^ 2) +\n    Matrix.hermQuadForm Rx (f k) + 1"
+          }
+        }
+      }
+    }
+  ]
+}

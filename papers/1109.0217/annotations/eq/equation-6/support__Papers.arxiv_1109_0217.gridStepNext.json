@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Initialization (Eq. (6), lines 375–395) and Section IV (line 590): `IsBinaryImage`, `HasUnitDynamicRange`, `gridStepNext`, `discreteGradGrid`, `discreteGradL1NormGrid`, `discreteGrad2D`, `discreteGradL1Norm2D`, `discreteGradL1Norm3D`, `initialBoundarySetGrid`, `initialBoundarySet2D`, `initialBoundarySet3D`.” GDM's formalization note: ### 2. Initial-Step ($i = 0$) Candidate-Boundary Cardinality Non-Monotonicity (Eq. (6), Eq. (13), and Theorem 1, lines 391, 468, 546–559)",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.gridStepNext",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.gridStepNext",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L136-L136"
+          },
+          "snippet": {
+            "line": 136,
+            "text": "def gridStepNext {n : ℕ} (i : Fin n) : Fin n := ⟨min (i.val + 1) (n - 1), by omega⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

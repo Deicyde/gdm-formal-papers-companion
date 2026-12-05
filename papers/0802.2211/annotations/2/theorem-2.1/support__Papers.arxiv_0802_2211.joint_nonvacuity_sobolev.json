@@ -1,0 +1,60 @@
+{
+  "note": "GDM's docstring says: “…eter tuple `(s = 1, σ = 1, a = 1/6, α = 1, β = 1, T = π/2, b = 1/2, φ₀ = phiZeroDatumAnalytic 1 1)` witnessing simultaneously all hypotheses and conclusions of Theorems 2.1 and 2.2 (including `nlsGamma ≠ 0` and a strictly positive mode-`3` spectral lower bound on `dbcZ10(π/2)` and on the unique trajectory `z₁(π/2)` f…” GDM's correspondence table lists it as: `Theorem 2.1` & `Remark 2.1`.",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.21569, 0.3569, 0.56863, 0.53535]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.21569, 0.15909, 0.56863, 0.10522]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.joint_nonvacuity_sobolev",
+        "module": "Papers.arxiv_0802_2211.SpectralOptimality"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.joint_nonvacuity_sobolev",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L589-L652",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/SpectralOptimality.lean"
+          },
+          "snippet": {
+            "line": 589,
+            "text": "theorem joint_nonvacuity_sobolev :\n    ∃ (φ : ℝ → ℝ → ℂ) (φ_sob : ℝ → AnalyticCircleSobolev (1 + 5 - (1 / 2)) 0)\n      (μ_star C_1 C : ℝ),\n      0 < μ_star ∧ 0 ≤ C_1 ∧ 0 ≤ C ∧\n      nlsGamma (1 / 6) 1 1 ≠ 0 ∧\n      IsTwoSidedPeriodicNLS (nlsGamma (1 / 6) 1 1) ((1 / 6) * (Real.pi / 2)) φ ∧\n      (∀ x : ℝ, φ 0 x =\n        evalPaper (by norm_num : 1 / 2 < (1 : ℝ)) zero_le_one (phiZeroDatumAnalytic 1 1) x) ∧\n      (∀ τ ∈ Set.Icc (-((1 / 6) * (Real.pi / 2))) ((1 / 6) * (Real.pi / 2)), ∀ x : ℝ,\n        evalPaper (by norm_num : (1 / 2 : ℝ) < 1 + 5 - (1 / 2)) le_rfl (φ_sob τ) x = φ τ x) ∧\n      (∀ τ ∈ Set.Icc (-((1 / 6) * (Real.pi / 2))) ((1 / 6) * (Real.pi / 2)),\n        IsOddAnalytic (φ_sob τ) ∧ ∀ x : ℝ, φ τ (-x) = -φ τ x) ∧\n      ∀ N : ℕ, latticeSpacing N ≤ min μ_star 1 →\n        let μ := latticeSpacing N\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…utput bundle of Algorithm 2: two pairs of selected poles `polesA`, `polesB`, `polesC`, `polesD`, real approximation `approx`, and residual `residual`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.DiscreteRealProductAFDResult",
+        "module": "Papers.arxiv_1710_09277.DiscreteAlgorithms"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.DiscreteRealProductAFDResult",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L1334-L1346"
+          },
+          "snippet": {
+            "line": 1334,
+            "text": "structure DiscreteRealProductAFDResult (m n : ℕ) where\n  /-- First-quadrant first-coordinate poles $\\mathbf{a}$. -/\n  polesA : List (Metric.ball (0 : ℂ) 1)\n  /-- First-quadrant second-coordinate poles $\\mathbf{b}$. -/\n  polesB : List (Metric.ball (0 : ℂ) 1)\n  /-- Reflected-quadrant first-coordinate poles $\\mathbf{c}$. -/\n  polesC : List (Metric.ball (0 : ℂ) 1)\n  /-- Reflected-quadrant second-coordinate poles $\\mathbf{d}$. -/\n  polesD : List (Metric.ball (0 : ℂ) 1)\n  /-- Real-valued $N$-level reconstructed approximation $\\tilde{\\mathbf{F}}_N$. -/\n  approx : Matrix (Fin m) (Fin n) ℝ\n  /-- Real-valued residual $r_N = \\mathbf{F} - \\tilde{\\mathbf{F}}_N$. -/\n  residual : Matrix (Fin m) (Fin n) ℝ"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

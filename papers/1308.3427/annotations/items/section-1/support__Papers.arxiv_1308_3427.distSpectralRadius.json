@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.distSpectralRadius",
+        "module": "Papers.arxiv_1308_3427.DistancePreliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.distSpectralRadius",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L134-L135"
+          },
+          "snippet": {
+            "line": 134,
+            "text": "noncomputable def distSpectralRadius (G : SimpleGraph V) : ℝ :=\n  (G.distanceMatrix ℝ).realSpectralRadius"
+          }
+        }
+      }
+    }
+  ]
+}

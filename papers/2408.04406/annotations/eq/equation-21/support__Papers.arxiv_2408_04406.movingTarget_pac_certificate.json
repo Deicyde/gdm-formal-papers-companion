@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.movingTarget_pac_certificate",
+        "module": "Papers.arxiv_2408_04406.MovingTargetCertificate"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.movingTarget_pac_certificate",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L359-L384"
+          },
+          "snippet": {
+            "line": 359,
+            "text": "theorem movingTarget_pac_certificate (P : Measure X) [IsProbabilityMeasure P]\n    {m d : ℕ} {ℋ : Set (Set X)} (hcount : ℋ.Countable)\n    (hmeas : ∀ H ∈ ℋ, MeasurableSet H) (hvc : ProbabilityTheory.HasVCDimLe ℋ d)\n    {fSeq : Fin m → Set X} (hfSeq : ∀ i, fSeq i ∈ ℋ)\n    {fNext : Set X} (hfNext : fNext ∈ ℋ)\n    {μUnder μBar ε δ : ℝ}\n    (hdrift : TargetDriftBounds P fSeq fNext μUnder μBar)\n    (hε0 : 0 < ε) (hδ0 : 0 < δ) (hδ1 : δ < 1)\n    (hm : movingTargetSampleBound d ε δ μUnder μBar ≤ (m : ℝ))\n    (hSeq : (Fin m → X) → Set X)\n    (hh : ∀ x : Fin m → X, hSeq x ∈ minDisagreementSet ℋ fSeq x)\n    (hmeas_err : Measurable fun x : Fin m → X ↦ probDisagreement P fNext (hSeq x)) :\n    1 - δ ≤ (Measure.pi fun _ : Fin m ↦ P).real\n      {x : Fin m → X | probDisagreement P fNext (hSeq x) ≤ 4 * μBar + ε} := by"
+          }
+        }
+      }
+    }
+  ]
+}

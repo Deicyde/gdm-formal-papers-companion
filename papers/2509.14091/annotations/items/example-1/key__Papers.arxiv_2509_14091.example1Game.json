@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Example 1 (`fig:qbf`, `main.tex:287–351`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.example1Game",
+        "module": "Papers.arxiv_2509_14091.QBFExpanded"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.example1Game",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L953-L954"
+          },
+          "snippet": {
+            "line": 953,
+            "text": "def example1Game : GenReachGame :=\n  qbfGame example1Quantifiers example1Matrix"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

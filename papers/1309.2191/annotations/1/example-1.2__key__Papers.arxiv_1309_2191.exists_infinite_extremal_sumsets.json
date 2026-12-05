@@ -1,0 +1,55 @@
+{
+  "id": "example-1.2",
+  "kind": "example",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Example 1.2 (`main.tex:109–115, 351–414`)”",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.09193, 0.2787, 0.81726, 0.14885]
+      },
+      "title": "Example 1.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "example-1.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.exists_infinite_extremal_sumsets",
+        "module": "Papers.arxiv_1309_2191.Examples"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.exists_infinite_extremal_sumsets",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L531-L772",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1309.2191/Papers/arxiv_1309_2191/Examples.lean"
+          },
+          "snippet": {
+            "line": 531,
+            "text": "theorem exists_infinite_extremal_sumsets {h : ℕ} (hh : 1 ≤ h) :\n    ∃ S : Set (Fin h → ℚ), S.Infinite ∧ (∀ α ∈ S, ∀ i : Fin h, 0 < α i) ∧\n      ∀ α ∈ S, ∃ (m : ℕ → ℕ) (δ₁ δ₂ : ℕ → ℝ),\n        StrictMono m ∧\n        Filter.Tendsto m Filter.atTop Filter.atTop ∧\n        Filter.Tendsto δ₁ Filter.atTop (𝓝 0) ∧\n        Filter.Tendsto δ₂ Filter.atTop (𝓝 0) ∧\n        ∀ t : ℕ, ∃ (M : Type) (_ : AddCommGroup M) (_ : DecidableEq M)\n          (A : Finset M) (B : Fin h → Finset M),\n          A.card = m t ∧\n          (∀ i : Fin h, ((A + B i).card : ℝ) ≤ (1 + δ₁ t) * (α i : ℝ) * (m t : ℝ)) ∧\n          (1 + δ₂ t) * (((1 - 1 / (h : ℝ)) ^ (h - 1) / (h : ℝ)) *\n            (∏ i : Fin h, (α i : ℝ)) * (m t : ℝ) ^ (2 - (1 : ℝ) / (h : ℝ))) ≤\n            ((A + Finset.univ.sum B).card : ℝ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

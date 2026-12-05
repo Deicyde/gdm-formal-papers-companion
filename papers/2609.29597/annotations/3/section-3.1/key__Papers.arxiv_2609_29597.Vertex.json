@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.Vertex",
+        "module": "Papers.arxiv_2609_29597.RoutingDefs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.Vertex",
+            "kind": "inductive"
+          },
+          "destination": {
+            "fragment": "L76-L83"
+          },
+          "snippet": {
+            "line": 76,
+            "text": "inductive Vertex (C : Type*) where\n  /-- Origin depot $o$. -/\n  | orig\n  /-- Destination depot $d$. -/\n  | dest\n  /-- Customer vertex $c \\in \\mathcal{C}$. -/\n  | cust (c : C)\n  deriving DecidableEq"
+          }
+        }
+      }
+    }
+  ]
+}

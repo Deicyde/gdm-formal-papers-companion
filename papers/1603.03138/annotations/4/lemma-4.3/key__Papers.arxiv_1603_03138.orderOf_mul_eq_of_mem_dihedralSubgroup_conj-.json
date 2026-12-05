@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Lemma 4.3 (unbundled, explicit conjugate generators)” GDM's correspondence table lists it as: Section 4 lemmas (Lemmas 4.3, 4.4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.orderOf_mul_eq_of_mem_dihedralSubgroup_conj'",
+        "module": "Papers.arxiv_1603_03138.DihedralLemmas"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.orderOf_mul_eq_of_mem_dihedralSubgroup_conj'"
+          },
+          "destination": {
+            "fragment": "L195-L201"
+          },
+          "snippet": {
+            "line": 195,
+            "text": "theorem orderOf_mul_eq_of_mem_dihedralSubgroup_conj' (cs : CoxeterSystem M W)\n    {s t u v : W} (hp : (s, t) ∈ braidPairs cs) (hr : (u, v) ∈ conjBraidPairs cs) {q : W}\n    (hu : u ∈ dihedralSubgroup (q * s * q⁻¹) (q * t * q⁻¹))\n    (hv : v ∈ dihedralSubgroup (q * s * q⁻¹) (q * t * q⁻¹)) :\n    orderOf (s * t) = orderOf (u * v) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

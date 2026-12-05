@@ -1,0 +1,55 @@
+{
+  "id": "lemma-5.1",
+  "kind": "lemma",
+  "note": "GDM's docstring says: “…ounterexample to the literal statement of Lemma 5.1 (`JaZw20.tex:478-484`) when admissibility / a Lyapunov inequality is omitted: on `ℓ²(ℕ, ℂ)` there exist a uniformly exponentially stable (hence strongly stable” GDM's formalization note: **Missing admissibility / Lyapunov inequality in Lemma 5.1** (`JaZw20.tex:478-484`, `arXiv:2104.12364v1`)",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.50871, 0.1069, 0.40632, 0.09091]
+      },
+      "title": "Lemma 5.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-5.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2104_12364.erratum_ht_g0_counterexample",
+        "module": "Papers.arxiv_2104_12364.ErrataCounterexamples"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2104_12364.erratum_ht_g0_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1236-L1253",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2104.12364/Papers/arxiv_2104_12364/ErrataCounterexamples.lean"
+          },
+          "snippet": {
+            "line": 1236,
+            "text": "theorem erratum_ht_g0_counterexample :\n    ∃ (S : StronglyContinuousSemigroup (lp (fun _ : ℕ ↦ ℂ) 2))\n      (hS : S.IsComplexLinear)\n      (C : (S.complexGenerator hS).domain →ₗ[ℂ] lp (fun _ : ℕ ↦ ℂ) 2),\n      S.HasGrowthBound (-9) 1 ∧ S.IsUniformlyExponentiallyStable ∧ S.IsStronglyStable ∧\n        IsGraphBounded (S.complexGenerator hS) C ∧\n        IsExactObservableFiniteTime S hS C ∧\n        IsExactObservableInfiniteTime S hS C ∧\n        ¬ SatisfiesHalfPlaneHautusTest S hS C ∧\n        ¬ SatisfiesHautusTest S hS C := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

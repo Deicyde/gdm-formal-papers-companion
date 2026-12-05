@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Section 5 (Normalizer criterion for the second kind) (`main.tex:1663-1665`)” GDM's correspondence table lists it as: § 5 (`main.tex:1475-1845`, Thms I–II, Eq. `(4.)`); § 5 (`main.tex:1854-2119`, Eq. `(7.)`, Thm III).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.isSecondKind_iff_not_pow_dvd_natCard_normalizer",
+        "module": "Papers.arxiv_1608_08813.NormalPSubgroups"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.isSecondKind_iff_not_pow_dvd_natCard_normalizer",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L615-L620",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/NormalPSubgroups.lean"
+          },
+          "snippet": {
+            "line": 615,
+            "text": "theorem isSecondKind_iff_not_pow_dvd_natCard_normalizer {H : Type*} [Group H] [Finite H]\n    {p lam : ℕ} (hp : p.Prime) (hlam : p ^ lam ∣ Nat.card H)\n    (hmax : ¬ p ^ (lam + 1) ∣ Nat.card H)\n    {Q : Subgroup H} (hQ_pg : IsPGroup p Q) :\n    IsSecondKind p Q ↔ ¬ p ^ lam ∣ Nat.card (Subgroup.normalizer (Q : Set H)) :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

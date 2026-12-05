@@ -1,0 +1,55 @@
+{
+  "id": "equation-6",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…pivey-type generalized Bell number convolution Eq. (6) (Theorem 5, `main.tex:238`).” GDM's formalization note: *Discrepancy*: The factor $\\binom{m}{j}$ should be $\\binom{n}{r}$ (matching Eq. (6) at $s = 1, q = 1$). At $(n, m) = (1, 2)$, the literal RHS evaluates to $9 \\neq 6 = (1+2)!$.",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.07516, 0.57492, 0.84967, 0.04714]
+      },
+      "title": "(6)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-6@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.genBell_add_oh",
+        "module": "Papers.arxiv_1410_0742.BellIdentities"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.genBell_add_oh",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L178-L187",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/BellIdentities.lean"
+          },
+          "snippet": {
+            "line": 178,
+            "text": "theorem genBell_add_oh (s : ℝ) {q : ℝ} (hq : 0 < q) (n m : ℕ) :\n    genBell s q (n + m) =\n      ∑ r ∈ Finset.range (n + 1), ∑ j ∈ Finset.range (m + 1),\n        genStirling s q m j * q ^ ((r : ℝ) * ((j : ℝ) * (1 - s) + s * (m : ℝ))) *\n          QAnalogue.qBinom (q ^ s) n r * genBell s q r *\n          ∏ i ∈ Finset.range (n - r),\n            Real.qBracket q ((j : ℝ) * (1 - s) + s * (m : ℝ) + s * (i : ℝ)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

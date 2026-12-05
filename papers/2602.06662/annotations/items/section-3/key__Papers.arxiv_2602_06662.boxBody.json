@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.boxBody",
+        "module": "Papers.arxiv_2602_06662.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.boxBody",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L278-L301"
+          },
+          "snippet": {
+            "line": 278,
+            "text": "noncomputable def boxBody {d : ℕ} (α : Fin d → ℝ) (hα : ∀ i, 0 < α i) :\n    ConvexBody (EuclideanSpace ℝ (Fin d)) where\n  carrier := {x : EuclideanSpace ℝ (Fin d) | ∀ i, |x i| ≤ α i}\n  convex' := by\n    intro x hx y hy a b ha hb hab i\n    calc |(a • x + b • y) i|\n        = |a * x i + b * y i| := by simp\n      _ ≤ |a * x i| + |b * y i| := abs_add_le _ _\n      _ = a * |x i| + b * |y i| := by simp [abs_mul, abs_of_nonneg ha, abs_of_nonneg hb]\n      _ ≤ a * α i + b * α i := by\n          refine add_le_add (mul_le_mul_of_nonneg_left (hx i) ha)\n            (mul_le_mul_of_nonneg_left (hy i) hb)\n      _ = (a + b) * α i := by ring\n      _ = α i := by rw [hab, one_mul]\n  isCompact' := by\n    have heq : {x : EuclideanSpace ℝ (Fin d) | ∀ i, |x i| ≤ α i} =\n        (EuclideanSpace.equiv (Fin d) ℝ) ⁻¹'\n          {y : Fin d → ℝ | ∀ i, y i ∈ Set.Icc (-α i) (α i)} := by\n      ext x\n      simp [abs_le]\n    rw [heq]\n    exact (EuclideanSpace.equiv (Fin d) ℝ).toHomeomorph.isClosedEmbedding.isCompact_preimage\n      (isCompact_pi_infinite fun _ ↦ isCompact_Icc)\n  nonempty' := ⟨0, fun i ↦ by simp [(hα i).le]⟩"
+          }
+        }
+      }
+    }
+  ]
+}

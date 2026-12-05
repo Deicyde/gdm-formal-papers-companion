@@ -1,0 +1,59 @@
+{
+  "note": "GDM's module doc says: “**Theorem 3 (universal scheme statement)**: for prime $p > 2$, any $\\mathcal{A}_p$-feasible pair $(\\alpha, \\beta)$ yields a universal encoding scheme `IsUniversalEncodingSeq` achieving $(\\alpha, C_p(A)\\beta)$ simultaneously for all finite coefficient sets $A \\subseteq \\mathbb{R}$.” GDM's correspondence table lists it as: **Section III-B, Def. 2**, **Example 2**, **Lemma 1**, **Theorem 3**, **Section IV** complexity evaluations.",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.07625, 0.91162, 0.41721, 0.0303]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.50654, 0.09512, 0.41721, 0.03283]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.IsUniversalEncodingSeq",
+        "module": "Papers.arxiv_2405_05845.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.IsUniversalEncodingSeq",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L723-L729",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2405.05845/Papers/arxiv_2405_05845/Defs.lean"
+          },
+          "snippet": {
+            "line": 723,
+            "text": "def IsUniversalEncodingSeq (α : ℝ) (βfn : Set ℝ → ℝ) (k n : ℕ → ℕ)\n    (M : ∀ i, Matrix (Fin (k i)) (Fin (n i)) ℝ) : Prop :=\n  StrictMono k ∧ (∀ i, IsSystematicMatrix (M i)) ∧\n    Tendsto (fun i ↦ (n i : ℝ) / (k i : ℝ)) atTop (nhds α) ∧\n    ∀ A : Set ℝ, A.Finite → ∃ ℓ : ℕ → ℕ,\n      (∀ i, ∀ w : Fin (k i) → ℝ, (∀ j, w j ∈ A) → CanRecoverWithinAccess (M i) (ℓ i) w) ∧\n      Tendsto (fun i ↦ (ℓ i : ℝ) / (k i : ℝ)) atTop (nhds (βfn A))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

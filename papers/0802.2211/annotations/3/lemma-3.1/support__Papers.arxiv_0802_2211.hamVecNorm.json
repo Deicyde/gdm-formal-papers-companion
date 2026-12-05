@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.hamVecNorm",
+        "module": "Papers.arxiv_0802_2211.HomogeneousPolynomials"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.hamVecNorm"
+          },
+          "destination": {
+            "fragment": "L212-L213",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/HomogeneousPolynomials.lean"
+          },
+          "snippet": {
+            "line": 212,
+            "text": "noncomputable def hamVecNorm (N : ℕ) (s σ : ℝ) (f : PhaseSpace N s σ → ℝ) : ℝ :=\n  homogPolyNorm ((phaseSymplecticForm N s σ).hamiltonianVectorField f)"
+          }
+        }
+      }
+    }
+  ]
+}

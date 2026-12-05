@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.IsLCPWL",
+        "module": "Papers.arxiv_2609_29597.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.IsLCPWL",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L296-L301"
+          },
+          "snippet": {
+            "line": 296,
+            "text": "def IsLCPWL (h : ℝ →. ℝ) : Prop :=\n  h.Dom = ∅ ∨ ∃ a u : ℝ, a ≤ u ∧ h.Dom = Set.Icc a u ∧\n    (∀ t ∈ Set.Ioc a u, ContinuousWithinAt (evalTotal h) (Set.Iio t) t) ∧\n    ∃ (m : ℕ) (s : Fin (m + 1) → ℝ), Order.IsStrictIntervalSubdivision s a u ∧\n      ∀ k : Fin m, ∃ c d : ℝ, ∀ t ∈ Set.Ioo (s k.castSucc) (s k.succ),\n        evalTotal h t = c * t + d"
+          }
+        }
+      }
+    }
+  ]
+}

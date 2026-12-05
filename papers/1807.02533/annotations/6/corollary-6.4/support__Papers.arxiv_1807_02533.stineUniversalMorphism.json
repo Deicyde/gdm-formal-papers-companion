@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…, m_{\\rho, W} L_T)$ from $\\mathbf{Stine}_{\\mathcal{A}}(\\mathcal{K},\\varphi)$ to any Stinespring representation $(\\mathcal{L}, \\mathcal{I}, \\rho, W)$ of $\\psi$ (Corollary 6.4).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stineUniversalMorphism",
+        "module": "Papers.arxiv_1807_02533.UniversalProperties"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stineUniversalMorphism",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L349-L369",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/UniversalProperties.lean"
+          },
+          "snippet": {
+            "line": 349,
+            "text": "noncomputable def stineUniversalMorphism {A : CAlg.{u}} {X Y : OCP.{u, v} A}\n    (T : X ⟶ Y) (S : StinespringRep Y) :\n    stineObj A X ⟶ S.toAnRep where\n  baseHom := T.toCLM\n  hilbertHom := S.counitMap.comp (stineHilbertMap T)\n  intertwine a := by\n    change (S.counitMap.comp (stineHilbertMap T)).comp (X.map.stinespringRep a) =\n      (S.rep a).comp (S.counitMap.comp (stineHilbertMap T))\n    rw [ContinuousLinearMap.comp_assoc, stineHilbertMap_intertwine T a,\n      ← ContinuousLinearMap.comp_assoc, S.counitMap_intertwine a,\n      ContinuousLinearMap.comp_assoc]\n  anchor_comm := by\n    change (S.counitMap.comp (stineHilbertMap T)).comp X.map.stinespringOp =\n      S.anchor.comp T.toCLM\n    rw [ContinuousLinearMap.comp_assoc, stineHilbertMap_anchor_comm T,\n      ← ContinuousLinearMap.comp_assoc, S.counitMap_anchor_comm]\n  anchor_adjoint_comm := by\n    change T.toCLM.comp X.map.stinespringOp.adjoint =\n      S.anchor.adjoint.comp (S.counitMap.comp (stineHilbertMap T))\n    rw [stineHilbertMap_anchor_adjoint_comm T, S.counitMap_anchor_adjoint_comm,\n      ContinuousLinearMap.comp_assoc]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

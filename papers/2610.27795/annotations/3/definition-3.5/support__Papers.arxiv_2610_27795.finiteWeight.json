@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.finiteWeight",
+        "module": "Papers.arxiv_2610_27795.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.finiteWeight",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L79-L79"
+          },
+          "snippet": {
+            "line": 79,
+            "text": "def finiteWeight (T : MMClass) : ℝ := (T.supportCard : ℝ) + T.diam"
+          }
+        }
+      }
+    }
+  ]
+}

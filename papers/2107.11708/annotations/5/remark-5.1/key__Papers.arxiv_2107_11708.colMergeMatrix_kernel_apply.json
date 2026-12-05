@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Remark 5.1 (2) (line 1291): `colMergeMatrix_kernel_apply` (zero-flop kernel overlay).” GDM's formalization note: Minor misprints appear in Eq. (30) (line 1177: `\\|I + D_0^H D_k^H\\|` instead of `\\|I + D_0^G D_k^H\\|`), Algorithm FSDA Step 4 (line 1264: `K_k^G, K_k^G, K_k^G` instead of `K_k^G, K_k^H, K_k^A`), Steps 11–12 (lines 1274–1275: `B_RRes < tol`, `LR_RRes < tol` instead of `\\epsilon_b`, `\\epsilon_l`), and Remark 5.1 (1) (line 1289: `D_k^G, D_k^G, D_k^G` instead of `D_k^G, D_k^H, D_k^A`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.colMergeMatrix_kernel_apply",
+        "module": "Papers.arxiv_2107_11708.Deflation"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.colMergeMatrix_kernel_apply",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L156-L165",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/Deflation.lean"
+          },
+          "snippet": {
+            "line": 156,
+            "text": "theorem colMergeMatrix_kernel_apply {m₁ m₁' m₂ m₂' : Type*} [Fintype m₁] [Fintype m₂]\n    [DecidableEq m₁'] [DecidableEq m₂'] (φ : m₁ → m₁') (ψ : m₂ → m₂')\n    (K : Matrix m₁ m₂ ℝ) (a : m₁') (b : m₂') :\n    ((colMergeMatrix φ)ᵀ * K * colMergeMatrix ψ) a b =\n      ∑ i ∈ Finset.univ.filter (fun i ↦ φ i = a),\n        ∑ j ∈ Finset.univ.filter (fun j ↦ ψ j = b), K i j := by"
+          }
+        }
+      }
+    }
+  ]
+}

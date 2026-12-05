@@ -1,0 +1,29 @@
+{
+  "id": "example-3.5",
+  "kind": "example",
+  "status": "formalized",
+  "note": "GDM's module doc says: “Example 3.5 (lines 204–218): `Papers.arxiv_2507_17272.lpQuasiNorm`, `Papers.arxiv_2507_17272.geomMeanAbs`, `Papers.arxiv_2507_17272.isStarConvexFunOn_univ_lpQuasiNorm`, `Papers.arxiv_2507_17272.convexOn_univ_lpQuasiNorm_of_one_le`, `Papers.arxiv_2507_17272.not_convexOn_univ_lpQuasiNorm_half`, `Papers.arxiv_2507_17272.…” GDM's correspondence table lists it as: Section 3 (Star-Convex Functions, Examples 3.2–3.7). GDM's formalization notes: ### 5. Nonpositive exponents `p \\le 0` in Example 3.5 (lines 204–218) ¶ **Source statement**: Example 3.5 states that `f_p(x) := (\\sum_{i=1}^n |x_i|^p)^{1/p}` is star-convex for all `p \\in \\mathbb{R}`, with `f_0(x) = (\\prod_{i=1}^n |x_i|)^{1/n}` at `p = 0`.",
+  "subject": {
+    "title": "Example 3.5"
+  },
+  "object": {
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2507.17272/Papers/arxiv_2507_17272/StarConvexExamples.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3, 4]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

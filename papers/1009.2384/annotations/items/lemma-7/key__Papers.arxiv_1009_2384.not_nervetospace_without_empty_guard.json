@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “**Lemma 7 properness guard and sharp repair**: `not_nervetospace_without_empty_guard` refutes the unguarded lemma on `Unit` with `𝒩 = Set.univ`, while `nerveToSpace`, `nerveToSpaceEmbed`, `nerveToSpace_hull_eq`, `pullbackNerve_nerveToSpace`, and `nerve_range_nerveToSpace` establish the full correspondence under `IsNer…” GDM's formalization note: **Lemma 7 (`eckhoff.tex:270-302`)**:",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.not_nervetospace_without_empty_guard",
+        "module": "Papers.arxiv_1009_2384.Nerves"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.not_nervetospace_without_empty_guard",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L706-L715"
+          },
+          "snippet": {
+            "line": 706,
+            "text": "theorem not_nervetospace_without_empty_guard :\n    let 𝒩 : Set (Set (Set Unit)) := Set.univ\n    IsNerveDownset 𝒩 ∧ IsNerveUpwardClosed 𝒩 ∧ IsNervePoint 𝒩 ∧\n      ¬ ∃ (X : Type*) (C : Convex.ClosureSpace X) (φ : Unit ↪ X),\n        pullbackNerve φ (nerve C (Set.range φ)) = 𝒩 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

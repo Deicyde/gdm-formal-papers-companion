@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 3 point-measure sorted-atom continuity (Resnick Prop. 3.13)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.IntegerPointMeasure.tendsto_atomsList_of_tendsto",
+        "module": "Papers.arxiv_2309_10721.IntegerPointMeasure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.IntegerPointMeasure.tendsto_atomsList_of_tendsto",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L720-L763",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2309.10721/Papers/arxiv_2309_10721/IntegerPointMeasure.lean"
+          },
+          "snippet": {
+            "line": 720,
+            "text": "theorem IntegerPointMeasure.tendsto_atomsList_of_tendsto {ι : Type*} {l : Filter ι}\n    {μs : ι → IntegerPointMeasure K} {μ : IntegerPointMeasure K}\n    {f : K → ℝ} (hf : Continuous f) (hμ : Tendsto μs l (𝓝 μ)) :\n    (∀ᶠ i in l, ((μs i).atomsList f).length = (μ.atomsList f).length) ∧\n    (∀ ε > 0, ∀ᶠ i in l, ∀ (j : ℕ) (hj₁ : j < ((μs i).atomsList f).length)\n      (hj₂ : j < (μ.atomsList f).length),\n      |((μs i).atomsList f)[j]'hj₁ - (μ.atomsList f)[j]'hj₂| ≤ ε) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

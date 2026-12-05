@@ -1,0 +1,54 @@
+{
+  "id": "section-1",
+  "kind": "section",
+  "note": "GDM's docstring says: “Bounded-Edge Strengthening (`\\label{thm:strict}`, Section 1 remark)”",
+  "subject": [
+    {
+      "location": {
+        "page": 1,
+        "rect": [0.11771, 0.34707, 0.7657, 0.01823]
+      },
+      "title": "Section 1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2208_06687.strictAvoiderEnforcerBoundedLanguage_six_isNPHard",
+        "module": "Papers.arxiv_2208_06687.Hardness"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2208_06687.strictAvoiderEnforcerBoundedLanguage_six_isNPHard",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L531-L535",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2208.06687/Papers/arxiv_2208_06687/Hardness.lean"
+          },
+          "snippet": {
+            "line": 531,
+            "text": "theorem strictAvoiderEnforcerBoundedLanguage_six_isNPHard (avoiderFirst : Bool) :\n    Computability.IsNPHard Computability.encodeSetCover\n      (strictAvoiderEnforcerBoundedLanguage avoiderFirst 6) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

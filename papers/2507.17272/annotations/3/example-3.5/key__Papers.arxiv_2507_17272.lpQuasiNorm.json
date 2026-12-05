@@ -1,0 +1,49 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.122, 0.82492, 0.75599, 0.07492]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "example-3.5@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.122, 0.09596, 0.75708, 0.10522]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "example-3.5@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.lpQuasiNorm",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.lpQuasiNorm",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L844-L845"
+          },
+          "snippet": {
+            "line": 844,
+            "text": "def lpQuasiNorm {n : ℕ} (p : ℝ) (x : EuclideanSpace ℝ (Fin n)) : ℝ :=\n  (∑ i : Fin n, |x.ofLp i| ^ p) ^ (1 / p)"
+          }
+        }
+      }
+    }
+  ]
+}

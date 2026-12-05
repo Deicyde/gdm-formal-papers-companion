@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Section 1, Ewald disk and Paley–Wiener uniqueness: `ewaldFrequencySet`, `ewaldFrequencySet_eq_closedBall`, `ball_subset_ewaldFrequencySet`, `bornForwardMap_injective`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.ewaldFrequencySet_eq_closedBall",
+        "module": "Papers.arxiv_2606_05977.BornForward"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.ewaldFrequencySet_eq_closedBall",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L690-L692"
+          },
+          "snippet": {
+            "line": 690,
+            "text": "theorem ewaldFrequencySet_eq_closedBall {κ : ℝ} (hκ : 0 ≤ κ) :\n    ewaldFrequencySet κ = Metric.closedBall (0 : EuclideanSpace ℝ (Fin 2)) (2 * κ) :="
+          }
+        }
+      }
+    }
+  ]
+}

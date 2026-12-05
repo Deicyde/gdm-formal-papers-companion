@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “**Section 3 / Appendix B `k ≥ 3` Shift 1 (`HrGH.tex` lines 719--724, 742, 1596, 1653)**: `sec3_shift1_counterexample_underflow`, `sec3LitMapGenG`, `sec3LitMergeMatrix`, `sec3LitKernelGenG`, `sec3_shift1_counterexample_nonempty`, `sec3_shift1_repaired`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.sec3LitMapGenG",
+        "module": "Papers.arxiv_2107_11708.Errata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.sec3LitMapGenG",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L373-L395",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/Errata.lean"
+          },
+          "snippet": {
+            "line": 373,
+            "text": "def sec3LitMapGenG (midG' nlinH midH ma : ℕ) :\n    Fin (genRawGDim ma (ma + midG') nlinH midH ma) →\n      Fin (genDefGDim ma (ma + midG') nlinH midH ma) :=\n  let nlinG := ma; let midG := ma + midG'\n  let mg := nlinG + midG + ma; let mh := nlinH + midH + ma; let ma1 := midG + ma\n  let midOut := ma1 + (mg + mh)\n  let toG1 : Fin (nlinG + ma) → Fin (genDefGDim ma (ma + midG') nlinH midH ma) :=\n    fun x ↦ Fin.castAdd ma (Fin.castAdd midOut x)\n  let toG2 : Fin midOut → Fin (genDefGDim ma (ma + midG') nlinH midH ma) :=\n    fun x ↦ Fin.castAdd ma (Fin.natAdd (nlinG + ma) x)\n  Fin.addCases\n    (Fin.addCases\n      (Fin.addCases\n        (Fin.addCases\n          (Fin.addCases (fun i ↦ toG1 (Fin.castAdd ma i))\n            (Fin.addCases (fun i ↦ toG1 (Fin.castAdd ma i))\n              (fun i ↦ toG2 (Fin.castAdd (mg + mh) (Fin.castAdd ma (Fin.natAdd ma i))))))\n          (fun i ↦ toG1 (Fin.natAdd nlinG i)))\n        (fun i ↦ toG2 (Fin.castAdd (mg + mh) i)))\n      (fun i ↦ toG2 (Fin.natAdd ma1 i)))\n    (Fin.addCases\n      (fun i ↦ toG2 (Fin.natAdd ma1 (Fin.natAdd mg (Fin.castAdd ma (Fin.natAdd nlinH i)))))\n      (Fin.natAdd ((nlinG + ma) + midOut)))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 2, Example 2.5 (`\\label{exa:analytic_example}`): `originDiscContrast`, `bornDataMatrix_originDiscContrast_eq_setIntegral`, `bornDataMatrix_originDiscContrast_eq_rescaled_setIntegral`, `bornDataMatrix_originDiscContrast`, `dataDiagVec_originDiscContrast`, `contrastCoeff_originDiscContrast_of_ne_zero`, `originDi…” GDM's formalization note: **Discrepancy with Eq. `(1.5)`**: Comparing the displayed series with the integral definition $u_B^\\infty(\\widehat{x}, d) = \\kappa^2 \\int_{B_1(0)} q(y) e^{-i \\kappa (\\widehat{x} - d) \\cdot y} \\, dy$ and the single-disc Lommel–Bessel coefficients from Example 2.5 shows three typographical omissions in the displayed expression:",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.dataDiagVec_originDiscContrast",
+        "module": "Papers.arxiv_2606_05977.Reconstruction"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.dataDiagVec_originDiscContrast",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L802-L816",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2606.05977/Papers/arxiv_2606_05977/Reconstruction.lean"
+          },
+          "snippet": {
+            "line": 802,
+            "text": "theorem dataDiagVec_originDiscContrast {r : ℝ} (hr₀ : 0 ≤ r) (hr₁ : r ≤ 1)\n    (κ : ℝ) (j : ℤ) (m : ℕ) :\n    dataDiagVec (bornDataMatrix 1 0 κ (originDiscContrast r)) j m =\n      if j = 0 then\n        2 * (Real.pi : ℂ) ^ 2 * ((κ * r : ℝ) : ℂ) ^ 2 *\n          (((Real.besselJ (m : ℝ) (κ * r)) ^ 2 -\n            Real.besselJ (((m : ℤ) - 1 : ℤ) : ℝ) (κ * r) *\n              Real.besselJ (((m : ℤ) + 1 : ℤ) : ℝ) (κ * r) : ℝ) : ℂ)\n      else 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

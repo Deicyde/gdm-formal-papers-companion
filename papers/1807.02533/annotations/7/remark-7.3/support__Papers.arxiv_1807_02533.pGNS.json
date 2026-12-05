@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…ointed GNS functor $\\mathbf{GNS}^{\\bullet}_{\\mathcal{A}} : \\mathbf{States}(\\mathcal{A}) \\to \\mathbf{Rep}^{\\bullet}(\\mathcal{A})$ (Remark 7.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pGNS",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pGNS",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L432-L439"
+          },
+          "snippet": {
+            "line": 432,
+            "text": "noncomputable def pGNS (A : CAlg.{0}) : StateCat A ⥤ PRep A where\n  obj := pGNSObj A\n  map {ω₁ _} h := match h with | ⟨rfl⟩ => 𝟙 (pGNSObj A ω₁)\n  map_id _ := rfl\n  map_comp {ω₁ _ _} f g := by\n    rcases f with ⟨rfl⟩\n    rcases g with ⟨rfl⟩\n    exact (Category.id_comp _).symm",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

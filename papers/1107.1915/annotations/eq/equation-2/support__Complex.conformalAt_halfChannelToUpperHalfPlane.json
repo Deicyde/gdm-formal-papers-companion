@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section II.A (`preprint_pre.tex:63–108`, Eqs. (1)–(4), Fig. 1)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Complex.conformalAt_halfChannelToUpperHalfPlane",
+        "module": "PaperLib.Analysis.Complex.HalfChannelMap"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Complex.conformalAt_halfChannelToUpperHalfPlane",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L208-L220"
+          },
+          "snippet": {
+            "line": 208,
+            "text": "theorem conformalAt_halfChannelToUpperHalfPlane {z : ℂ} (hx : z.re ∈ Ioo (-1 : ℝ) 1) :\n    ConformalAt halfChannelToUpperHalfPlane z := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

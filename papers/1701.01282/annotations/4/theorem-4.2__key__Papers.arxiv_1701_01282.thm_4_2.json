@@ -1,0 +1,56 @@
+{
+  "id": "theorem-4.2",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Theorem 4.2” GDM's correspondence table lists it as: Theorem 4.2 (`L536-548`).",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.09804, 0.54125, 0.84205, 0.01599]
+      },
+      "title": "Theorem 4.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-4.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.thm_4_2",
+        "module": "Papers.arxiv_1701_01282.CompletelyRegular"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.thm_4_2",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L55-L77",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/CompletelyRegular.lean"
+          },
+          "snippet": {
+            "line": 55,
+            "text": "theorem thm_4_2 [IsHCommutativeOrderedSemigroup S] :\n    IsRegularOrderedSemigroup S ↔ IsCompletelyRegularOrderedSemigroup S := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

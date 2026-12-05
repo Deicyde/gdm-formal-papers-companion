@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 1, Eq. (1.7) (lines 540–546): `modifiedEulerPoly_eq_sum_binomial_sub`, `modifiedEulerPoly_eq_sum_binomial`, `modifiedEulerPolyRat_eq_sum_binomial`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedEulerPoly_eq_sum_binomial",
+        "module": "Papers.arxiv_1201_5490.Combinatorial"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedEulerPoly_eq_sum_binomial",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L102-L128",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/Combinatorial.lean"
+          },
+          "snippet": {
+            "line": 102,
+            "text": "theorem modifiedEulerPoly_eq_sum_binomial (hp2 : p ≠ 2) (q q_α w : K) (hq : ‖q - 1‖ < 1)\n    (hq_α : ‖q_α - 1‖ < 1) (hw : ‖w - 1‖ < 1) (n : ℕ) (x : ℤ_[p]) :\n    modifiedEulerPoly p hp2 q q_α w hq hq_α hw n x =\n      ∑ l ∈ Finset.range (n + 1), (n.choose l : K) *\n        PadicInt.padicQPow p q_α hq_α x ^ l *\n        modifiedEulerNumber p hp2 q q_α w hq hq_α hw l *\n        PadicInt.padicQBracket p q_α hq_α x ^ (n - l) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.IsSdmaFeasible",
+        "module": "Papers.arxiv_2602_17123.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.IsSdmaFeasible",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L611-L617"
+          },
+          "snippet": {
+            "line": 611,
+            "text": "def IsSdmaFeasible (s : SdmaSchedule K N) : Prop :=\n  (∀ k, 0 < s.fL k ∧ s.fL k ≤ net.userMaxFreq k) ∧\n  (∀ k, 0 ≤ s.p k ∧ s.p k ≤ net.userMaxPower k) ∧\n  (∀ k, 0 < sdmaRate net s.p s.cfg k) ∧\n  (∀ k, totalEnergy net s.fL s.p s.cfg k ≤ net.userMaxEnergy k) ∧\n  (∑ k : Fin K, s.fS k ≤ net.bsMaxFreq) ∧\n  (∀ k, 0 < s.fS k)"
+          }
+        }
+      }
+    }
+  ]
+}

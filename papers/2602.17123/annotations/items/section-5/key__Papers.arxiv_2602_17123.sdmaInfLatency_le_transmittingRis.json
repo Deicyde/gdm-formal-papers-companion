@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.sdmaInfLatency_le_transmittingRis",
+        "module": "Papers.arxiv_2602_17123.BenchmarksAndWitnesses"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.sdmaInfLatency_le_transmittingRis",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L91-L100"
+          },
+          "snippet": {
+            "line": 91,
+            "text": "theorem sdmaInfLatency_le_transmittingRis [NeZero K]\n    (hne : ∃ s, IsTransmittingRisFeasible net s) :\n    (⨅ s : {s : SdmaSchedule K N // IsSdmaFeasible net s}, maxServiceLatency net s.1) ≤\n      (⨅ s : {s : SdmaSchedule K N // IsTransmittingRisFeasible net s},\n        maxServiceLatency net s.1) := by"
+          }
+        }
+      }
+    }
+  ]
+}

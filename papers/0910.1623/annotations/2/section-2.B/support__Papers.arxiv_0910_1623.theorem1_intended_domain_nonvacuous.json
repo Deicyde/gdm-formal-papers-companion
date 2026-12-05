@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Section II-B & Section III: Standard BPDN ($T = \\emptyset$), known support ($\\Delta = \\emptyset$), $\\gamma^*$, formalization note & real/complex witnesses (eqs. (11)–(13))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.theorem1_intended_domain_nonvacuous",
+        "module": "Papers.arxiv_0910_1623.BpdnComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.theorem1_intended_domain_nonvacuous",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L583-L648",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0910.1623/Papers/arxiv_0910_1623/BpdnComparison.lean"
+          },
+          "snippet": {
+            "line": 583,
+            "text": "theorem theorem1_intended_domain_nonvacuous :\n    let A := witnessMatrix\n    let T := witnessKnownSupport\n    let Δ := witnessUnknownSupport\n    let Δe := witnessErrorSupport\n    let x := witnessSignal\n    let w := witnessNoise\n    let γ : ℝ := 1\n    let y := noisyMeasurement A x w\n    let bTilde := restrictedModBpdnMin A T (T ∪ Δ) γ y\n    Fintype.card (Fin 3) < Fintype.card (Fin 4) ∧\n      T.Nonempty ∧ Δ.Nonempty ∧ Δe.Nonempty ∧\n      (trueSupport T Δ Δe).Nonempty ∧ (T ∪ Δ)ᶜ.Nonempty ∧\n      x ≠ 0 ∧ w ≠ 0 ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedProbingPower",
+        "module": "Papers.arxiv_2101_11957.SystemModel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedProbingPower"
+          },
+          "destination": {
+            "fragment": "L995-L997"
+          },
+          "snippet": {
+            "line": 995,
+            "text": "noncomputable def sharedProbingPower {Nt K : ℕ} (a : Fin Nt → ℂ)\n    (Pcheck : Matrix (Fin Nt) (Fin K) ℂ) : ℝ :=\n  Matrix.hermQuadForm (Pcheck * Pcheckᴴ) a"
+          }
+        }
+      }
+    }
+  ]
+}

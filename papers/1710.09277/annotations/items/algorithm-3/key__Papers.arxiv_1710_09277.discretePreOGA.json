@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Algorithm 3 (`\\label{poga}`, lines 729–753)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.discretePreOGA",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.discretePreOGA",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L927-L936"
+          },
+          "snippet": {
+            "line": 927,
+            "text": "def discretePreOGA {m n : ℕ} (Nt Ns N : ℕ) (F : Matrix (Fin m) (Fin n) ℂ)\n    (dir : Metric.ball (0 : ℂ) 1 × Metric.ball (0 : ℂ) 1 → ℂ × ℂ := fun _ ↦ (1, 1)) :\n    DiscretePreOGAResult m n :=\n  let finalState := Nat.iterate (discretePreOGAStep Nt Ns dir F) N (discretePreOGAInit m n)\n  { polesA := finalState.polesA\n    polesB := finalState.polesB\n    selectedSet := finalState.selectedSet\n    orthonormalAtoms := finalState.orthonormalAtoms\n    approx := finalState.approx\n    residual := F - finalState.approx }"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

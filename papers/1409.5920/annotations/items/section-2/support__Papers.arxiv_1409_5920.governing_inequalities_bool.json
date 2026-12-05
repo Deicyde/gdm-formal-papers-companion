@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 2 (`arXiv:1409.5920v1`, lines 125–171): `IsForestLike`, `isForestLike_joinIrred_iff`, `governing_inequalities_bool`, `governing_inequalities_distrib`, `governing_inequalities_of_natCard_eq`, `maxSet_lowerSet_governing_inclusions`, `powersetDollar_pair_eq_empty_of_incomp_of_le`, `lowerSetDollar_Iic_counterexamp…” GDM's correspondence table lists it as: Section 1 (*Introduction*, lines 32–73) & Section 2 setup (lines 74–108); Section 2 (*The Finite Algebras*, Theorem 1, lines 82–123); Section 2 (*The Finite Algebras*, Theorem 2, lines 124–172).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.governing_inequalities_bool",
+        "module": "Papers.arxiv_1409_5920.OrderCharacterizations"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.governing_inequalities_bool",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L243-L248",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1409.5920/Papers/arxiv_1409_5920/OrderCharacterizations.lean"
+          },
+          "snippet": {
+            "line": 243,
+            "text": "theorem governing_inequalities_bool {D B : Type*} [DistribLattice D] [BooleanAlgebra B] [Finite B]\n    (m : {b : B // IsAtom b} ≃ JoinIrred D) (a b : B) :\n    (boolSharpOp m a b ≤ boolDollarOp m a b ∧ boolDollarOp m a b ≤ a ⊔ b) ∧\n      (boolSharpOp m a b ≤ a ⊓ b ∧ a ⊓ b ≤ a ⊔ b) :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

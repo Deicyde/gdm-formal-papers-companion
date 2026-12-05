@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.concaveOn_sdmaRateSurrogate",
+        "module": "Papers.arxiv_2602_17123.PowerControl"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.concaveOn_sdmaRateSurrogate"
+          },
+          "destination": {
+            "fragment": "L317-L387"
+          },
+          "snippet": {
+            "line": 317,
+            "text": "theorem concaveOn_sdmaRateSurrogate (cfg : StarRisConfig N) (y : Fin K → ℝ) (k : Fin K) :\n    ConcaveOn ℝ {p : Fin K → ℝ | ∀ j, 0 ≤ p j} (fun p ↦ sdmaRateSurrogate net p cfg y k) := by"
+          }
+        }
+      }
+    }
+  ]
+}

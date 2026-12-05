@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…regular ordered semigroup $S$ is a *left group-like ordered semigroup* if for all $a, b \\in S$ there exists $x \\in S$ such that $a \\leq x * b$ (Definition 3.3, lines 329–333).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.IsLeftGroupLikeOrderedSemigroup",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.IsLeftGroupLikeOrderedSemigroup"
+          },
+          "destination": {
+            "fragment": "L496-L498"
+          },
+          "snippet": {
+            "line": 496,
+            "text": "class IsLeftGroupLikeOrderedSemigroup (S : Type*) [Semigroup S] [PartialOrder S]\n    [MulLeftMono S] [MulRightMono S] : Prop extends IsRegularOrderedSemigroup S where\n  exists_le_mul : ∀ a b : S, ∃ x : S, a ≤ x * b"
+          }
+        }
+      }
+    }
+  ]
+}

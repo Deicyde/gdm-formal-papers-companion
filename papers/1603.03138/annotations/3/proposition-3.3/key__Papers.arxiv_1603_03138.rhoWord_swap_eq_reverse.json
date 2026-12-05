@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Proposition 3.3(b)” GDM's correspondence table lists it as: Section 3 (Propositions 3.3, 3.6, 3.7; Definition 3.4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.rhoWord_swap_eq_reverse",
+        "module": "Papers.arxiv_1603_03138.Inversions"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.rhoWord_swap_eq_reverse"
+          },
+          "destination": {
+            "fragment": "L137-L166"
+          },
+          "snippet": {
+            "line": 137,
+            "text": "theorem rhoWord_swap_eq_reverse {s t : W} (hs : s * s = 1) (ht : t * t = 1) :\n    rhoWord t s = (rhoWord s t).reverse := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

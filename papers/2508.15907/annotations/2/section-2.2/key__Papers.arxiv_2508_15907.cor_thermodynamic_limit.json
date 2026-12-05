@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “§2.2 Corollary (i)–(iv) thermodynamic limit & KMS”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.cor_thermodynamic_limit",
+        "module": "Papers.arxiv_2508_15907.ThermodynamicLimit"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.cor_thermodynamic_limit",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L718-L770",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/ThermodynamicLimit.lean"
+          },
+          "snippet": {
+            "line": 718,
+            "text": "theorem cor_thermodynamic_limit (D q R : ℕ) [NeZero q] :\n    ∃ a ∈ Set.Ioo (0 : ℝ) 1,\n      ∃ C₁_DoC > (0 : ℝ), ∃ C₂_DoC > (0 : ℝ), ∃ ξ_DoC > (0 : ℝ),\n      ∃ C₁_LI > (0 : ℝ), ∃ C₂_LI > (0 : ℝ), ∃ ξ_LI > (0 : ℝ),\n        ∀ (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n          (v : (x : Lattice D) → LocalAlg (latticeBall R x) q)\n          (hh : ∀ x, IsGappedOnSite (h x)) (hfb : IsRelFormBounded R h v a)\n          {C_int : ℝ}, 0 < C_int →\n          (∀ x, ‖h x‖ ≤ C_int) → (∀ x, ‖v x‖ ≤ C_int) →\n          ∃ τ : TauCeti.CStarAction (Multiplicative ℝ) (QuasiLocalSpinAlgebra (Lattice D) (Fin q)),\n            (∀ (t : ℝ) (x : QuasiLocalSpinAlgebra (Lattice D) (Fin q)),\n              Filter.Tendsto\n                (fun Λ ↦ finiteVolumeAction R h (fun z ↦ (hh z).isHermitian) v\n                  hfb.isHermitian Λ (.ofAdd t) x)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

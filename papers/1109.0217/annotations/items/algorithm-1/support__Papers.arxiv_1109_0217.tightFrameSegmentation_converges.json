@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…*Theorem 1**: On any finite image domain `Ω`, Algorithm 1 terminates at a binary half-step image `f^{(k + 1/2)}` (with `Λ^{(k + 1)} = ∅`) in at most `|Ω| / 2` steps.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.tightFrameSegmentation_converges",
+        "module": "Papers.arxiv_1109_0217.Segmentation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.tightFrameSegmentation_converges",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L297-L308"
+          },
+          "snippet": {
+            "line": 297,
+            "text": "theorem tightFrameSegmentation_converges (Λ₀ : Finset Ω) (A : Matrix M Ω ℝ) (lam : M → ℝ)\n    (f : Ω → ℝ) :\n    ∃ k : ℕ, 2 * k ≤ Fintype.card Ω ∧\n      IsBinaryImage (segmentationHalfStepFrom Λ₀ A lam f k) ∧\n      (segmentationIterateFrom Λ₀ A lam f (k + 1)).2 = ∅ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 1 (lines 109–123): $B_n^{(k)}$ (`SimpleGraph.genBookGraph k n`), $r(B_n^{(k)})$ (`Papers.arxiv_1808_03157.bookRamsey`), common-neighbor characterization of book copies (`Papers.arxiv_1808_03157.cliqueExtFinset`, `Papers.arxiv_1808_03157.genBookGraph_isContained_iff_exists_isNClique`), and two-color complete-gr…” GDM's correspondence table lists it as: Section 1, 2 & 4 core definitions; Section 1 classical bounds (`2^k n + o_k(n) ≤ r(B_n^{(k)}) ≤ 4^k n`) & clique reduction; Abstract & Section 1 Theorem 1.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.isEdgeRamsey₂_top_genBookGraph_iff",
+        "module": "Papers.arxiv_1808_03157.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.isEdgeRamsey₂_top_genBookGraph_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L259-L263",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/Defs.lean"
+          },
+          "snippet": {
+            "line": 259,
+            "text": "theorem isEdgeRamsey₂_top_genBookGraph_iff {k n N : ℕ} :\n    (⊤ : SimpleGraph (Fin N)).IsEdgeRamsey₂ (genBookGraph k n) (genBookGraph k n) ↔\n      ∀ (G : SimpleGraph (Fin N)) [DecidableRel G.Adj],\n        genBookGraph k n ⊑ G ∨ genBookGraph k n ⊑ Gᶜ :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

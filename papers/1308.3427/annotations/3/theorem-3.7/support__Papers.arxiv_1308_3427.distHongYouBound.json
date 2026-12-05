@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.distHongYouBound",
+        "module": "Papers.arxiv_1308_3427.DistanceSignlessBounds"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.distHongYouBound",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L379-L384"
+          },
+          "snippet": {
+            "line": 379,
+            "text": "noncomputable def distHongYouBound {n : ℕ} (G : SimpleGraph (Fin n)) (i : Fin n) : ℝ :=\n  (2 * (G.transmission i : ℝ) + (G.transmission ⟨0, i.pos⟩ : ℝ) - (G.diam : ℝ) +\n    Real.sqrt ((2 * (G.transmission i : ℝ) + (G.diam : ℝ) -\n      (G.transmission ⟨0, i.pos⟩ : ℝ)) ^ 2 +\n      8 * (i.1 : ℝ) * ((G.transmission ⟨0, i.pos⟩ : ℝ) - (G.transmission i : ℝ)) *\n        (G.diam : ℝ))) / 2"
+          }
+        }
+      }
+    }
+  ]
+}

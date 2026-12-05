@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Remark 7.3”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.upsilon_faithful",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.upsilon_faithful",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L566-L567"
+          },
+          "snippet": {
+            "line": 566,
+            "text": "theorem upsilon_faithful (A : CAlg.{0}) : (upsilon A).Faithful where",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

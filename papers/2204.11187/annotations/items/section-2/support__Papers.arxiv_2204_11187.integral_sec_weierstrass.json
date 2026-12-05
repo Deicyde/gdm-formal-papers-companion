@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_11187.integral_sec_weierstrass",
+        "module": "Papers.arxiv_2204_11187.SecantIntegrals"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_11187.integral_sec_weierstrass"
+          },
+          "destination": {
+            "fragment": "L410-L444"
+          },
+          "snippet": {
+            "line": 410,
+            "text": "theorem integral_sec_weierstrass {a b : ℝ}\n    (h : ∀ x ∈ Set.uIcc a b, Real.cos x ≠ 0 ∧ Real.cos (x / 2) ≠ 0) :\n    ∫ x in a..b, sec x =\n      ∫ t in (Real.tan (a / 2))..(Real.tan (b / 2)), 2 / (1 - t ^ 2) := by"
+          }
+        }
+      }
+    }
+  ]
+}

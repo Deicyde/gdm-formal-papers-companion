@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 6 (Conjectures 6.1, 6.2; Equation (20))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.ExpressionCycleConjecture",
+        "module": "Papers.arxiv_1603_03138.SpinExtension"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.ExpressionCycleConjecture",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L90-L91"
+          },
+          "snippet": {
+            "line": 90,
+            "text": "def ExpressionCycleConjecture (cs : CoxeterSystem M W) : Prop :=\n  ExpressionColorSymmetry cs ∧ ExpressionColorParity cs"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

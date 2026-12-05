@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…implified oplax-natural transformation $\\mathbf{Stine} : \\mathbf{OpSt} \\Rightarrow \\mathbf{PAnRep}$ via Proposition B.31 (Remark B.40).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pStinespringOplaxSimplified",
+        "module": "Papers.arxiv_1807_02533.StinespringAdjunction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pStinespringOplaxSimplified"
+          },
+          "destination": {
+            "fragment": "L1126-L1130",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringAdjunction.lean"
+          },
+          "snippet": {
+            "line": 1126,
+            "text": "noncomputable def pStinespringOplaxSimplified :\n    OpStFunctor.{u, v}.toOplaxFunctor' ⟶ PAnRepFunctor.{u, v}.toOplaxFunctor' :=\n  oplaxTransOfPointwiseAdjunction restPAnRepStrongTrans.{u, v}\n    (fun A ↦ (pStineFunctor.{u, v} A.as.unop).toCatHom)\n    (fun A ↦ (pStineAdjunction.{u, v} A.as.unop).toCat)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

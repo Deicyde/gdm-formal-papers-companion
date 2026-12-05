@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “**Section IV trade-off comparisons & Figure 1 consequences**: convexity along line segments (`convexCombo_isFeasiblePair_ternary`), transfer of all $\\{0, 1, -1\\}$-feasible pairs to any $3$-element arithmetic progression (`isFeasiblePair_three_ap_of_ternary`), $\\{0, \\dots, 8\\}$ scaling from the $[4, 2]_3$ Hamming proto…” GDM's correspondence table lists it as: **Section III-B, Proposition 1** & **Section IV** 3-AP equivalence; **Section III-B, Def. 2**, **Example 2**, **Lemma 1**, **Theorem 3**, **Section IV** complexity evaluations; **Section IV.4, Proposition 2**, amalgamated codes $\\mathcal{C}_i$ + Note 3, and **Section IV / Figure 1** comparisons.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.isFeasiblePair_three_ap_of_ternary",
+        "module": "Papers.arxiv_2405_05845.AmalgamatedHamming"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.isFeasiblePair_three_ap_of_ternary",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L754-L757",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2405.05845/Papers/arxiv_2405_05845/AmalgamatedHamming.lean"
+          },
+          "snippet": {
+            "line": 754,
+            "text": "theorem isFeasiblePair_three_ap_of_ternary {a b c α β : ℝ} (hab : a ≠ b) (hbc : b - a = c - b)\n    (hfeas : IsFeasiblePair ({0, 1, -1} : Set ℝ) α β) :\n    IsFeasiblePair ({a, b, c} : Set ℝ) α β :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

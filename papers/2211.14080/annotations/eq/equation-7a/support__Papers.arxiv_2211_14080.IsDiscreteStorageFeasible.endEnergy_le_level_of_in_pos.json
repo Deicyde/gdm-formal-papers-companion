@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsDiscreteStorageFeasible.endEnergy_le_level_of_in_pos",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsDiscreteStorageFeasible.endEnergy_le_level_of_in_pos",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L607-L611"
+          },
+          "snippet": {
+            "line": 607,
+            "text": "theorem IsDiscreteStorageFeasible.endEnergy_le_level_of_in_pos {N T : ℕ} {g : StorageGrid N}\n    {s : DiscreteStorageSchedule N T} (h : IsDiscreteStorageFeasible g s)\n    {n : Fin N} {t : Fin T} (hn : 0 ≤ g.levelEnergy n) (hp : 0 < s.pIn n t) :\n    s.energy t.succ ≤ g.levelEnergy n :="
+          }
+        }
+      }
+    }
+  ]
+}

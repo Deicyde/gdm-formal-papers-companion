@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2401_02507.weightOmega_div_le",
+        "module": "Papers.arxiv_2401_02507.Weights"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2401_02507.weightOmega_div_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L615-L621"
+          },
+          "snippet": {
+            "line": 615,
+            "text": "theorem weightOmega_div_le {Φ : ℝ → ℝ} (hΦ : IsAdmissibleGrowth Φ) :\n    ∃ C : ℝ, 0 < C ∧ ∀ (ε : Bool × Bool) (y v : ℝ), 0 < y → 0 < v →\n      weightOmega Φ ε v ≤ C * weightOmega0 ε y * weightOmega Φ ε (y⁻¹ * v) := by"
+          }
+        }
+      }
+    }
+  ]
+}

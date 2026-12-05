@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Example 2.12, Example 2.14, Example 2.17, Example 2.22: `cpOfPositiveFunctional`, `ocpHom_complex_iff`, `tracialCP`, `tracial_any_morphism`, `exImplication1_witness`, `exImplication2_witness`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.cpOfPositiveFunctional",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.cpOfPositiveFunctional",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L431-L438"
+          },
+          "snippet": {
+            "line": 431,
+            "text": "noncomputable def cpOfPositiveFunctional {A : Type u} [CStarAlgebra A]\n    [PartialOrder A] [StarOrderedRing A] (ω : A →ₚ[ℂ] ℂ) : A →CP (ℂ →L[ℂ] ℂ) :=\n  let ξ₀ : ω.GNS := (ω.toPreGNS 1 : ω.GNS)\n  let V : ℂ →L[ℂ] ω.GNS := LinearMap.toContinuousLinearMap\n    { toFun z := z • ξ₀\n      map_add' _ _ := add_smul _ _ _\n      map_smul' _ _ := mul_smul _ _ _ }\n  CStarAlgebra.compressionCP ω.gnsStarAlgHom.toNonUnitalStarAlgHom V"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

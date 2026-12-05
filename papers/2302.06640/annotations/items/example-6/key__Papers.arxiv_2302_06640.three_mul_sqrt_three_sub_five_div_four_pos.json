@@ -1,0 +1,25 @@
+{
+  "note": "GDM's module doc says: “`\\label{Example6}` (positive-argument repair and complex principal-branch disproof): `three_mul_sqrt_three_sub_five_div_four_pos`, `integral_unit_add_one_mul_log_pow_six_add_one_div_cube_add_one`, `example6_complex_printed_rhs_ne`.” GDM's formalization notes: **Section 4, Example 6 (`main.tex:709-714`)** ¶ **Lean declarations (`Papers.arxiv_2302_06640` in `IntegralExamples.lean`)**: - Disproof (principal complex logarithm): `example6_complex_printed_rhs_ne` - Positivity guard and adjusted formulation: `three_mul_sqrt_three_sub_five_div_four_pos`, `integral_unit_add_one_mul_log_pow_six_add_one_div_cube_add_one`",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06640.three_mul_sqrt_three_sub_five_div_four_pos",
+        "module": "Papers.arxiv_2302_06640.IntegralExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06640.three_mul_sqrt_three_sub_five_div_four_pos"
+          },
+          "destination": {
+            "fragment": "L269-L274"
+          },
+          "snippet": {
+            "line": 269,
+            "text": "theorem three_mul_sqrt_three_sub_five_div_four_pos : 0 < (3 * √3 - 5) / 4 := by"
+          }
+        }
+      }
+    }
+  ]
+}

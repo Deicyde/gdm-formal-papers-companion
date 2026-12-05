@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.signlessLapSpectralRadius_starGraph",
+        "module": "Papers.arxiv_1308_3427.SignlessLaplacianBounds"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.signlessLapSpectralRadius_starGraph"
+          },
+          "destination": {
+            "fragment": "L638-L669"
+          },
+          "snippet": {
+            "line": 638,
+            "text": "theorem signlessLapSpectralRadius_starGraph {n : ℕ} [NeZero n] (hn : 2 ≤ n) :\n    (SimpleGraph.starGraph (0 : Fin n)).signlessLapSpectralRadius = (n : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

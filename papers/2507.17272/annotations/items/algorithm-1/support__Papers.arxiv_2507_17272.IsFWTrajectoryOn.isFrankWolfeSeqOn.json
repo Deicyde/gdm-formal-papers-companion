@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.IsFWTrajectoryOn.isFrankWolfeSeqOn",
+        "module": "Papers.arxiv_2507_17272.ProblemAndOracle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.IsFWTrajectoryOn.isFrankWolfeSeqOn",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L848-L864"
+          },
+          "snippet": {
+            "line": 848,
+            "text": "theorem IsFWTrajectoryOn.isFrankWolfeSeqOn {n : ℕ} {C : Set (EuclideanSpace ℝ (Fin n))}\n    {f : EuclideanSpace ℝ (Fin n) → ℝ}\n    {p : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n)}\n    {x : ℕ → EuclideanSpace ℝ (Fin n)}\n    (hC : Convex ℝ C) (hf : Differentiable ℝ f)\n    (htraj : IsFWTrajectoryOn C f p x TauCeti.frankWolfeStepSize) (Ccurv : ℝ) :\n    TauCeti.IsFrankWolfeSeqOn C Ccurv 0 (fun y ↦ (fderiv ℝ f y).toLinearMap) x := by"
+          }
+        }
+      }
+    }
+  ]
+}

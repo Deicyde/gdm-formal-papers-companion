@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.ptc_next_deflation_overlap_invariant",
+        "module": "Papers.arxiv_2107_11708.PTCNext"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.ptc_next_deflation_overlap_invariant",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L311-L318"
+          },
+          "snippet": {
+            "line": 311,
+            "text": "theorem ptc_next_deflation_overlap_invariant {N nlin rg rh ma : ℕ}\n    (df : AsymDeflatedFactors N nlin rg rh ma) (dA dG dH : Matrix (Fin N) (Fin N) ℝ) :\n    let df1 := ptcNextDeflatedFactors df dA dG dH\n    df1.lG1 = finFromCols df.lG1 df.lG3 ∧\n      df1.lH1 = finFromCols df.lH1 df.lH3 ∧\n      df1.toL1Ad = finFromCols df1.lG2 df1.lA12 ∧\n      df1.toL2Ad = finFromCols df1.lH2 df1.lA22 :="
+          }
+        }
+      }
+    }
+  ]
+}

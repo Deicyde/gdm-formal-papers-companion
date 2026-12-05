@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 1 (lines 113–123): $2^k n + o_k(n) \\le r(B_n^{(k)}) \\le 4^k n$ (`Papers.arxiv_1808_03157.offDiag_genBookGraph_ramsey_le_choose_mul`, `Papers.arxiv_1808_03157.bookRamsey_le_centralBinom_mul`, `Papers.arxiv_1808_03157.bookRamsey_le_four_pow_mul`, `Papers.arxiv_1808_03157.exists_nat_two_pow_sub_mul_le_bookRamsey`…” GDM's correspondence table lists it as: Section 1, 2 & 4 core definitions; Section 1 classical bounds (`2^k n + o_k(n) ≤ r(B_n^{(k)}) ≤ 4^k n`) & clique reduction; Abstract & Section 1 Theorem 1.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.genBookGraph_zero_isContained_of_le_card",
+        "module": "Papers.arxiv_1808_03157.BoundsAndRemarks"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.genBookGraph_zero_isContained_of_le_card",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L150-L156",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/BoundsAndRemarks.lean"
+          },
+          "snippet": {
+            "line": 150,
+            "text": "theorem genBookGraph_zero_isContained_of_le_card {V : Type*} [Fintype V] (G : SimpleGraph V)\n    {n : ℕ} (hn : n ≤ Fintype.card V) :\n    genBookGraph 0 n ⊑ G := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…N`- and `σ`-independent bound constant `G₂(s)` for the quartic nonlinearity `X_{H₂}` in Lemma 3.4 (`\\label{p.l.3}`).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.quarticHamConst",
+        "module": "Papers.arxiv_0802_2211.LatticeNonlinearitySmoothness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.quarticHamConst",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L670-L671"
+          },
+          "snippet": {
+            "line": 670,
+            "text": "def quarticHamConst (s : ℝ) : ℝ :=\n  restrictConst s * ((mulAnalyticConst s s) ^ 2 / (2 * Real.pi))"
+          }
+        }
+      }
+    }
+  ]
+}

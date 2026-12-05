@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…te 2D inner product $\\frac{1}{mn} \\overline{\\mathbf{u}}^T \\mathbf{F} \\overline{\\mathbf{v}}$ approximating $\\langle f, u \\otimes v \\rangle_{L^2(\\mathbb{T}^2)}$ (eq. (7)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.discreteInner2D",
+        "module": "Papers.arxiv_1710_09277.DiscreteAlgorithms"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.discreteInner2D"
+          },
+          "destination": {
+            "fragment": "L174-L177",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1710.09277/Papers/arxiv_1710_09277/DiscreteAlgorithms.lean"
+          },
+          "snippet": {
+            "line": 174,
+            "text": "def discreteInner2D {m n : ℕ} (u : Fin m → ℂ) (v : Fin n → ℂ)\n    (F : Matrix (Fin m) (Fin n) ℂ) : ℂ :=\n  ((m * n : ℂ))⁻¹ * ∑ p : Fin m, ∑ q : Fin n,\n    starRingEnd ℂ (u p) * F p q * starRingEnd ℂ (v q)"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.exists_counterexample_adaptiveLipschitzSeq_lt_init",
+        "module": "Papers.arxiv_2507_17272.AdaptiveConvergence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.exists_counterexample_adaptiveLipschitzSeq_lt_init"
+          },
+          "destination": {
+            "fragment": "L622-L686"
+          },
+          "snippet": {
+            "line": 622,
+            "text": "theorem exists_counterexample_adaptiveLipschitzSeq_lt_init :\n    ∃ (C : Set (EuclideanSpace ℝ (Fin 1))) (f : EuclideanSpace ℝ (Fin 1) → ℝ)\n      (p : EuclideanSpace ℝ (Fin 1) → EuclideanSpace ℝ (Fin 1))\n      (x₀ : EuclideanSpace ℝ (Fin 1)),\n      IsCompact C ∧ Convex ℝ C ∧ HasLipschitzGradOn C 1 f ∧ IsLinearOracleOn C f p ∧\n        x₀ ∈ C ∧ oracleGap f p x₀ < 0 ∧\n        (2 : ℝ) ^ adaptiveBacktrackIndex f p 2 x₀ * 2 < 2 * 2 ∧\n        (adaptiveTrajectorySeq f p 2 x₀ 1).2 < (adaptiveTrajectorySeq f p 2 x₀ 0).2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

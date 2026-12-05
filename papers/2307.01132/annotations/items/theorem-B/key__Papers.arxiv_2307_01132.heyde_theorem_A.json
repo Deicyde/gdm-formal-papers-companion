@@ -1,0 +1,32 @@
+{
+  "note": "GDM's module doc says: “**Theorems A and B**: specializes to `heyde_theorem_B_dual`, `heyde_theorem_B` (`\\label{A}`, `main.tex:107-111`), and the one-dimensional `heyde_theorem_A` (`main.tex:96-102`).” GDM's correspondence table lists it as: Theorem B ($-1 \\notin \\operatorname{Spec}(\\alpha)$ in $\\mathbb{R}^n$).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.heyde_theorem_A",
+        "module": "Papers.arxiv_2307_01132.InvertibleCase"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.heyde_theorem_A"
+          },
+          "destination": {
+            "fragment": "L570-L586"
+          },
+          "snippet": {
+            "line": 570,
+            "text": "theorem heyde_theorem_A {Ω : Type*} [MeasurableSpace Ω]\n    {P : Measure Ω} [IsProbabilityMeasure P]\n    {ξ₁ ξ₂ : Ω → ℝ} (hξ₁ : Measurable ξ₁) (hξ₂ : Measurable ξ₂)\n    (hind : IndepFun ξ₁ ξ₂ P)\n    {a : ℝ} (ha0 : a ≠ 0) (ha1 : a ≠ -1)\n    (hsymm : IsCondDistribSymmetric (fun ω ↦ ξ₁ ω + a * ξ₂ ω) (fun ω ↦ ξ₁ ω + ξ₂ ω) P) :\n    IsGaussian (P.map ξ₁) ∧ IsGaussian (P.map ξ₂) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Section II.B (`arXiv:1910.08180v1`): in the $SU(2)$ BG coordinate expansion (Eq. 20), $1 / i^n = (-i)^n$ gives $(-i z)^n$ rather than $(+i z)^n$ (`su2BGCoherentState_apply`, spin-$1/2$ counterexample `normSq_su2BGPlusSignState_spin_half_eq_five_halves`); in the $SU(2)$ Perelomov paragraph, parameters are $p = 1, q = 0…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.su2BGCoherentState_apply",
+        "module": "Papers.arxiv_1910_08180.TruncatedCoherentStates"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.su2BGCoherentState_apply",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1231-L1261"
+          },
+          "snippet": {
+            "line": 1231,
+            "text": "theorem su2BGCoherentState_apply (twoS : ℕ) (z : ℂ) (n : Fin (twoS + 1)) :\n    su2BGCoherentState twoS z n =\n      ((Real.sqrt (truncHypergeomNorm (![] : Fin 0 → ℝ) ![-(twoS : ℝ)] twoS (‖z‖ ^ 2)))⁻¹ : ℂ) *\n        (((Real.sqrt (twoS.choose (n : ℕ)))⁻¹ : ℂ) *\n          ((-Complex.I * z) ^ (n : ℕ) / ((n : ℕ).factorial : ℂ))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

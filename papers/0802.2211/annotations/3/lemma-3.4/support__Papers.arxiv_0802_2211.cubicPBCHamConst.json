@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…N`- and `σ`-independent bound constant `G₁^{PBC}(s)` for the periodic cubic nonlinearity `X_{H₁^{PBC}}` in Lemma 3.4 (`\\label{p.l.3}`).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.cubicPBCHamConst",
+        "module": "Papers.arxiv_0802_2211.LatticeNonlinearitySmoothness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.cubicPBCHamConst",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L433-L434"
+          },
+          "snippet": {
+            "line": 433,
+            "text": "def cubicPBCHamConst (s : ℝ) : ℝ :=\n  restrictConst s * (mulAnalyticConst s s / Real.sqrt (2 * Real.pi))"
+          }
+        }
+      }
+    }
+  ]
+}

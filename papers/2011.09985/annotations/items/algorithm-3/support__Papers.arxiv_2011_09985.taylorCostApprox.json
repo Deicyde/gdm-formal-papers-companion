@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “**Combined single-step Algorithm 3 complexity and gradient summary**: `alg3_single_step_summary` links `taylorCostApprox`, `taylorCostApprox_gradient_eq_of_alg3_weights`, `saaTotalPDESolves`, `taylorCostLinearizedPDESolvesActual`, and `taylorGradLinearizedPDESolves`.” GDM's formalization notes: ### 3. Linearized PDE Solve Count for Evaluating `E(z)` in Algorithm 3 (`alg:BFGS4CCOUU`) ¶ **Discrepancy**: Line 973 and Algorithm 3 Lines 5–6 count `2(N_q + c)` linearized PDE solves for `eq:GenEigen_q` and `2(N_f + c)` linearized PDE solves for `eq:GenEigen_f` (giving total `2(N_q + c) + 2(N_f + c) + 2` linearized solves for `E(z)` and `55` linearized solves in the Section 5 benchmark with `N_q = 0`, `N_f = 10`, `c = 5`). However, Algorithm 1 (`alg:RandomizedSVD`, lines 386–398) performs `2(N + c)` Hessian-vector actions (`N + c` for `Y = H Ω` and `N + c` for `T = H Q`), and by Section 3.4 (`eq:Hessian_q`, `eq:Hessian_f`) each Hessian-vector action requires `2` linearized PDE solves (one incremental forward solve `eq:incfwd_q/f` and one incremental adjoint solve `eq:incadj_q/f`). Hence each eigensolver uses `4(N + c)` linearized PDE solves, giving `4(N_q + c) + 4(N_f + c) + 2` linearized solves for `E(z)` (`85` linearized solves in Section 5 rather than `55`). ¶ Exact Algorithm 3 gradient formula with explicit remainder: `Papers.arxiv_2011_09985.taylorCostApprox_gradient_eq_of_alg3_weights` (`TaylorGradient.lean`), specializing to `taylorLagrangianGradZ` when `λ_n^f = 0` or `Nq = Nf = 0` (`taylorCostApprox_gradient_eq_of_lamF_eq_zero` and `linearTaylorCostApprox_gradient_eq` in `Alg3Gradient.lean`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.taylorCostApprox",
+        "module": "Papers.arxiv_2011_09985.TaylorLagrangian"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.taylorCostApprox",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L221-L226",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/TaylorLagrangian.lean"
+          },
+          "snippet": {
+            "line": 221,
+            "text": "def taylorCostApprox {Mf Nq Nf : ℕ} (q f : U × M × Z → ℝ) (P : Z → ℝ)\n    (R : U × M × Z → StrongDual ℝ V) (Cinv : M →L[ℝ] StrongDual ℝ M)\n    (mBar : M) (mSamples : Fin Mf → M) (β γ α : ℝ)\n    (u : U) (vF : V) (lamQ : Fin Nq → ℝ) (lamF : Fin Nf → ℝ) (psiF : Fin Nf → M) (z : Z) : ℝ :=\n  q (u, mBar, z) + (1 / 2 : ℝ) * (∑ n : Fin Nq, lamQ n) + P z +\n    quadPenalty γ (taylorSmoothChanceGap f R Cinv mBar mSamples β α u vF lamF psiF z)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

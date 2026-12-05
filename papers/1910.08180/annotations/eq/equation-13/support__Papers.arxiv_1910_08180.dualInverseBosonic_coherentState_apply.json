@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.dualInverseBosonic_coherentState_apply",
+        "module": "Papers.arxiv_1910_08180.HypergeomSpecializations"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.dualInverseBosonic_coherentState_apply",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L655-L663"
+          },
+          "snippet": {
+            "line": 655,
+            "text": "theorem dualInverseBosonic_coherentState_apply (z : ℂ) (n : ℕ) :\n    hypergeomCoherentState ![] ![(1 : ℝ), 1] z n =\n      ((Real.sqrt (genHypergeomReal ![] ![(1 : ℝ), 1] (‖z‖ ^ 2)))⁻¹ : ℂ) *\n        (z ^ n / (((n.factorial : ℝ) ^ ((3 : ℝ) / 2) : ℝ) : ℂ)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercat_eq_dft_superposition",
+        "module": "Papers.arxiv_1910_08180.KHypercatStates"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercat_eq_dft_superposition",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1027-L1051"
+          },
+          "snippet": {
+            "line": 1027,
+            "text": "theorem kHypercat_eq_dft_superposition {p q : ℕ} {α : Fin p → ℝ} {β : Fin q → ℝ}\n    (hα : ∀ i, 0 < α i) (hβ : ∀ l, 0 < β l) {k j : ℕ} (hk : 1 ≤ k) (hjk : j < k) {z : ℂ}\n    (hz : z ≠ 0 ∨ j = 0)\n    (hsum : Summable (fun n : ℕ ↦ (‖z‖ ^ 2) ^ n / hypergeomRho α β n)) :\n    kHypercat α β k j z =\n      ((1 / (k : ℂ)) *\n          (Real.sqrt (genHypergeomReal α β (‖z‖ ^ 2) / kHypercatNorm α β k j (‖z‖ ^ 2)) : ℂ)) •\n        ∑ l ∈ Finset.range k,\n          Complex.exp (-2 * Real.pi * Complex.I * j * l / k) •\n            hypergeomCoherentState α β (z * Complex.exp (2 * Real.pi * Complex.I * l / k)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

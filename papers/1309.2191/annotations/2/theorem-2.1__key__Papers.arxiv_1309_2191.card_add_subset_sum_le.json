@@ -1,0 +1,55 @@
+{
+  "id": "theorem-2.1",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Balister–Bollobás sumset inequality (Theorem 2.1, `main.tex:154–159`)”",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.09193, 0.74901, 0.81726, 0.10135]
+      },
+      "title": "Theorem 2.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.card_add_subset_sum_le",
+        "module": "Papers.arxiv_1309_2191.RuzsaBalister"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.card_add_subset_sum_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L682-L722",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1309.2191/Papers/arxiv_1309_2191/RuzsaBalister.lean"
+          },
+          "snippet": {
+            "line": 682,
+            "text": "theorem card_add_subset_sum_le {h m : ℕ} (hh : 1 ≤ h) (hm : 1 ≤ m) {α : Fin h → ℝ}\n    (hα : ∀ i, 0 < α i) {M : Type*} [AddCommGroup M] [DecidableEq M]\n    (A : Finset M) (B : Fin h → Finset M) (hA : A.card = m)\n    (hAB : ∀ i, ((A + B i).card : ℝ) ≤ α i * (m : ℝ))\n    {C : Finset M} (hC : C ⊆ Finset.univ.sum B) :\n    ((A + C).card : ℝ) ≤\n      (∏ i : Fin h, α i) ^ ((1 : ℝ) / h) * (m : ℝ) * (C.card : ℝ) ^ (1 - (1 : ℝ) / h) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

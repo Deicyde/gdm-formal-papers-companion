@@ -1,0 +1,40 @@
+{
+  "id": "equation-19",
+  "kind": "equation",
+  "note": "GDM's module doc says: “Eqs. (19)–(21): `sharedTotalRxPower`, `sharedMSE`, `sharedMMSEEqualizer`, `sharedMinMSE`, `sharedAugWMSE`, `sharedOptWeightLogb`, `sharedAugWMSEScaled`, `isLeast_range_sharedMSE`, `sharedSINR_eq_inv_sharedMinMSE_sub_one`, `sharedRate_eq_neg_logb_sharedMinMSE`, `isLeast_sharedAugWMSE`, `isLeast_sharedAugWMSEScaled`, `s…” GDM's correspondence table lists it as: Section IV.B (Eqs. (19)–(37), Lemma 1, Algorithm 2). GDM's formalization note: **Discrepancy**: Eq. (23) omits $\\rho$ in the linear term of $f(\\mathbf{p}_{\\mathrm{v}})$ and omits $-\\rho \\sum_{k \\in \\mathcal{K}} \\mu_k \\log_2(\\check{w}_k)$ from Eq. (19); the definition of $\\mathbf{q}$ following Eq. (27) writes $\\mathbf{q} = \\sum_{k \\in \\mathcal{K}} \\mu_k \\check{w}_k \\check{g}_k \\mathbf{D}_{\\mathrm{p},k}^H \\check{\\mathbf{h}}_k$, omitting $\\rho$ and complex conjugation on $\\check{g}_k$.",
+  "subject": {
+    "location": {
+      "page": 5,
+      "rect": [0.51273, 0.17632, 0.42708, 0.04003]
+    },
+    "title": "(19)",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "equation-19@0"
+      }
+    }
+  },
+  "object": {
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/SharedWMMSE.lean"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

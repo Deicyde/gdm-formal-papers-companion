@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Section 5, Equation `(4.)` (`\\label{e:5-4}`, `main.tex:1745-1781`)” GDM's correspondence table lists it as: § 5 (`main.tex:1475-1845`, Thms I–II, Eq. `(4.)`); § 5 (`main.tex:1854-2119`, Eq. `(7.)`, Thm III).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.natCard_normal_prime_le_normal_modEq_one",
+        "module": "Papers.arxiv_1608_08813.NormalPSubgroups"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.natCard_normal_prime_le_normal_modEq_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L919-L952",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/NormalPSubgroups.lean"
+          },
+          "snippet": {
+            "line": 919,
+            "text": "theorem natCard_normal_prime_le_normal_modEq_one {H : Type*} [Group H] [Finite H]\n    {p lam : ℕ} (hp : p.Prime) (hH : Nat.card H = p ^ lam)\n    (G : Subgroup H) [G.Normal] (hdvd : p ∣ Nat.card G) :\n    Nat.card {A : Subgroup H | Nat.card A = p ∧ A ≤ G ∧ A.Normal} ≡ 1 [MOD p] := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

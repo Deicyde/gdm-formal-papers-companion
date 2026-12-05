@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 3 Sukhatme–Rényi decomposition & Eq. (20)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.identDistrib_uniformSpacings_extrema_expRatio",
+        "module": "Papers.arxiv_2309_10721.SukhatmeRenyi"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.identDistrib_uniformSpacings_extrema_expRatio",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L658-L667",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2309.10721/Papers/arxiv_2309_10721/SukhatmeRenyi.lean"
+          },
+          "snippet": {
+            "line": 658,
+            "text": "theorem identDistrib_uniformSpacings_extrema_expRatio {r : ℕ} {U : Fin r → Ω → ℝ}\n    (hU_ind : iIndepFun U P) (hU_law : ∀ i, HasLaw (U i) (uniformMeasure 0 1) P)\n    {X : ℕ → Ω' → ℝ} (hX_ind : iIndepFun X P') (hX_law : ∀ i, HasLaw (X i) (expMeasure 1) P') :\n    IdentDistrib\n      (fun ω ↦ (minUniformSpacing r (fun i ↦ U i ω), maxUniformSpacing r (fun i ↦ U i ω)))\n      (fun ω' ↦ (X r ω' / (((r + 1 : ℕ) : ℝ) * ∑ i ∈ Finset.range (r + 1), X i ω'),\n        (∑ i ∈ Finset.range (r + 1), X i ω' / ((i + 1 : ℕ) : ℝ)) /\n          ∑ i ∈ Finset.range (r + 1), X i ω')) P P' :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.IsBlauthATF",
+        "module": "Papers.arxiv_2609_29597.ContinuousAndTaxonomy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.IsBlauthATF",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L173-L179",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/ContinuousAndTaxonomy.lean"
+          },
+          "snippet": {
+            "line": 173,
+            "text": "def IsBlauthATF (tMin tMax : ℝ) (a : ℝ →. ℝ) : Prop :=\n  tMin ≤ tMax ∧ a.Dom = Set.Iic tMax ∧ ContinuousOn (evalTotal a) (Set.Iic tMax) ∧\n    MonotoneOn (evalTotal a) (Set.Iic tMax) ∧\n    (∃ (m : ℕ) (s : Fin (m + 1) → ℝ), Order.IsStrictIntervalSubdivision s tMin tMax ∧\n      ∀ k : Fin m, ∃ c d : ℝ, ∀ t ∈ Set.Ioo (s k.castSucc) (s k.succ),\n        evalTotal a t = c * t + d) ∧\n    (∀ t ≤ tMax, t ≤ evalTotal a t) ∧ ∀ t ≤ tMin, evalTotal a t = evalTotal a tMin"
+          }
+        }
+      }
+    }
+  ]
+}

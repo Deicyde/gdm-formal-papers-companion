@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.exists_tdSlot_dominating_shared",
+        "module": "Papers.arxiv_2101_11957.TradeoffComparison"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.exists_tdSlot_dominating_shared",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L461-L475",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/TradeoffComparison.lean"
+          },
+          "snippet": {
+            "line": 461,
+            "text": "theorem exists_tdSlot_dominating_shared {Nt K : ℕ} {Pt α : ℝ} {μ : Fin K → ℝ}\n    {hcheck : Fin K → Fin Nt → ℂ} {Pshared Ptd : Matrix (Fin Nt) (Fin K) ℂ}\n    (hNt : 0 < Nt) (hPt : 0 ≤ Pt) (hμ : ∀ k, 0 ≤ μ k)\n    (hshared : IsSharedFeasible Nt K Pt Pshared)\n    (hwsr : sharedWSR μ hcheck Pshared < sharedWSR μ hcheck Ptd)\n    (hα : sharedWSR μ hcheck Pshared / sharedWSR μ hcheck Ptd < α) (δ θm : ℝ) :\n    ∃ Rtd : Matrix (Fin Nt) (Fin Nt) ℂ,\n      IsTDRadarFeasible Nt Pt Rtd ∧\n        sharedWSR μ hcheck Pshared < tdWSR α μ hcheck Ptd ∧\n        sharedProbingPower (ulaSteeringVec Nt δ θm) Pshared ≤\n          tdSlotProbingPower (ulaSteeringVec Nt δ θm) Rtd := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

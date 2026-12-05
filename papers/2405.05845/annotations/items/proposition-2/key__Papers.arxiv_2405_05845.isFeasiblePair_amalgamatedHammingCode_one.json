@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “**Section IV.4, Proposition 2**, amalgamated codes $\\mathcal{C}_i$ + Note 3, and **Section IV / Figure 1** comparisons”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.isFeasiblePair_amalgamatedHammingCode_one",
+        "module": "Papers.arxiv_2405_05845.AmalgamatedHamming"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.isFeasiblePair_amalgamatedHammingCode_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L652-L655"
+          },
+          "snippet": {
+            "line": 652,
+            "text": "theorem isFeasiblePair_amalgamatedHammingCode_one :\n    IsFeasiblePair ({0, 1, -1} : Set ℝ) (17 / 5) (2 / 5) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

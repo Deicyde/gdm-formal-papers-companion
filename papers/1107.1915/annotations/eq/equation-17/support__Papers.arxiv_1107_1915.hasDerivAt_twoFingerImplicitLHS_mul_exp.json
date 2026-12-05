@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section II.B (`preprint_pre.tex:186–222`, Eqs. (15)–(20))” GDM's formalization notes: ### 4. Equal-Weight Symmetric Two-Finger Fixed-Point Coordinates (Section II.B prose after Eq. (17), `preprint_pre.tex:200`) ¶ **Compiled source statement**: In Section II.B (`preprint_pre.tex:200`), immediately after stating the two-finger stationary upper-half-plane fixed point formula Eq. (17), the text writes: *\"Note that if $d_1=d_2$, one has $\\tilde{a}_1^0=-1/2$ and $\\tilde{a}_2^0=1/2$, and the solution corresponds to two identical fingers growing vertically.\"* ¶ **Discrepancy**: With $d_1 = d_2 = 1/2$ (from $d_1 + d_2 = 1$), substituting into Eq. (17) (`preprint_pre.tex:197`) gives the upper-half-plane stationary coordinates $$\\tilde{a}_1^0 = -\\sqrt{\\frac{2(1/2)^2(3/2)}{3/2}} = -\\frac{1}{\\sqrt{2}}, \\qquad \\tilde{a}_2^0 = \\frac{1}{\\sqrt{2}},$$ whose inverse sine images in the channel geometry are $a_1^0 = \\frac{2}{\\pi}\\arcsin(-1/\\sqrt{2}) = -1/2$ and $a_2^0 = \\frac{2}{\\pi}\\arcsin(1/\\sqrt{2}) = 1/2$ (matching the centerlines of the two half-channels $(-1, 0)$ and $(0, 1)$). Thus `preprint_pre.tex:200` places tildes on the channel coordinates $a_{1,2}^0 = \\mp 1/2$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.hasDerivAt_twoFingerImplicitLHS_mul_exp",
+        "module": "Papers.arxiv_1107_1915.TwoFingerStationary"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.hasDerivAt_twoFingerImplicitLHS_mul_exp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L930-L1003",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/TwoFingerStationary.lean"
+          },
+          "snippet": {
+            "line": 930,
+            "text": "theorem hasDerivAt_twoFingerImplicitLHS_mul_exp {d1 d2 a1 a2 : ℝ}\n    (hd1 : 0 < d1) (hd2 : 0 < d2) (hsum : d1 + d2 = 1)\n    (ha1 : -1 < a1) (ha : a1 < a2) (ha2 : a2 < 1)\n    {z : ℂ} (hz : z ∈ UpperHalfPlane.upperHalfPlaneSet)\n    {g : ℝ → ℂ} {t : ℝ} (hgt : g t ∈ UpperHalfPlane.upperHalfPlaneSet)\n    (hg : HasDerivAt g (twoFingerLoewnerField d1 d2 a1 a2 (g t)) t) :\n    HasDerivAt\n      (fun s : ℝ ↦ twoFingerImplicitLHS d1 d2 a1 a2 z (g s) *\n        exp ((π ^ 2 / 2 : ℂ) * (s : ℂ)))\n      0 t := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

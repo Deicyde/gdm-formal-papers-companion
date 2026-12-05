@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.dFin_eq_zero_iff",
+        "module": "Papers.arxiv_2610_27795.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.dFin_eq_zero_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L202-L222"
+          },
+          "snippet": {
+            "line": 202,
+            "text": "theorem dFin_eq_zero_iff {A B : DownwardFamily} : dFin A B = 0 ↔ A = B := by"
+          }
+        }
+      }
+    }
+  ]
+}

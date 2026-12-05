@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2208_06687.BalancedBoxes",
+        "module": "Papers.arxiv_2208_06687.BoxLemma"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2208_06687.BalancedBoxes",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L679-L680",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2208.06687/Papers/arxiv_2208_06687/BoxLemma.lean"
+          },
+          "snippet": {
+            "line": 679,
+            "text": "def BalancedBoxes {n : ℕ} (A E : Finset (Fin (4 * n))) : Prop :=\n  ∀ k : Fin n, (A ∩ boxFinset k).card = (E ∩ boxFinset k).card"
+          }
+        }
+      }
+    }
+  ]
+}

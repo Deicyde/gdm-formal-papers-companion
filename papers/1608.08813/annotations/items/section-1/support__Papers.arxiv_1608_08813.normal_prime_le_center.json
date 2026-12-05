@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.normal_prime_le_center",
+        "module": "Papers.arxiv_1608_08813.PGroupNormal"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.normal_prime_le_center"
+          },
+          "destination": {
+            "fragment": "L582-L585"
+          },
+          "snippet": {
+            "line": 582,
+            "text": "theorem normal_prime_le_center {H : Type*} [Group H] [Finite H] {p k : ℕ}\n    (hp : p.Prime) (hH : Nat.card H = p ^ k) (P : Subgroup H) [P.Normal] (hP : Nat.card P = p) :\n    P ≤ Subgroup.center H :="
+          }
+        }
+      }
+    }
+  ]
+}

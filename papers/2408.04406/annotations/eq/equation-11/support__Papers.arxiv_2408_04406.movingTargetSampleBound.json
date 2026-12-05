@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 3 (`3-FiniteSampleProbabilisticCertificates.tex`, Theorem 3.1, Eqs. (10)–(21))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.movingTargetSampleBound",
+        "module": "Papers.arxiv_2408_04406.MovingTargetCertificate"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.movingTargetSampleBound",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L90-L93"
+          },
+          "snippet": {
+            "line": 90,
+            "text": "def movingTargetSampleBound (d : ℕ) (ε δ μUnder μBar : ℝ) : ℝ :=\n  max ((1 / (2 * μUnder ^ 2)) * Real.log (2 / δ))\n    ((5 * (4 * μBar + ε) / ε ^ 2) *\n      (Real.log (8 / δ) + (d : ℝ) * Real.log (40 * (4 * μBar + ε) / ε ^ 2)))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README says: “Exact Algorithm 3 gradient formula with explicit remainder: `Papers.arxiv_2011_09985.taylorCostApprox_gradient_eq_of_alg3_weights` (`TaylorGradient.lean`), specializing to `taylorLagrangianGradZ` when `λ_n^f = 0` or `Nq = Nf = 0` (`taylorCostApprox_gradient_eq_of_lamF_eq_zero` and `linearTaylorCostApprox_gradient_eq`…” GDM's formalization notes: ### 3. Linearized PDE Solve Count for Evaluating `E(z)` in Algorithm 3 (`alg:BFGS4CCOUU`) ¶ **Discrepancy**: Line 973 and Algorithm 3 Lines 5–6 count `2(N_q + c)` linearized PDE solves for `eq:GenEigen_q` and `2(N_f + c)` linearized PDE solves for `eq:GenEigen_f` (giving total `2(N_q + c) + 2(N_f + c) + 2` linearized solves for `E(z)` and `55` linearized solves in the Section 5 benchmark with `N_q = 0`, `N_f = 10`, `c = 5`). However, Algorithm 1 (`alg:RandomizedSVD`, lines 386–398) performs `2(N + c)` Hessian-vector actions (`N + c` for `Y = H Ω` and `N + c` for `T = H Q`), and by Section 3.4 (`eq:Hessian_q`, `eq:Hessian_f`) each Hessian-vector action requires `2` linearized PDE solves (one incremental forward solve `eq:incfwd_q/f` and one incremental adjoint solve `eq:incadj_q/f`). Hence each eigensolver uses `4(N + c)` linearized PDE solves, giving `4(N_q + c) + 4(N_f + c) + 2` linearized solves for `E(z)` (`85` linearized solves in Section 5 rather than `55`). ¶ Exact Algorithm 3 gradient formula with explicit remainder: `Papers.arxiv_2011_09985.taylorCostApprox_gradient_eq_of_alg3_weights` (`TaylorGradient.lean`), specializing to `taylorLagrangianGradZ` when `λ_n^f = 0` or `Nq = Nf = 0` (`taylorCostApprox_gradient_eq_of_lamF_eq_zero` and `linearTaylorCostApprox_gradient_eq` in `Alg3Gradient.lean`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.linearTaylorCostApprox_gradient_eq",
+        "module": "Papers.arxiv_2011_09985.Alg3Gradient"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.linearTaylorCostApprox_gradient_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L229-L341",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/Alg3Gradient.lean"
+          },
+          "snippet": {
+            "line": 229,
+            "text": "theorem linearTaylorCostApprox_gradient_eq {Mf : ℕ} {q f : U × M × Z → ℝ} {P : Z → ℝ}\n    {R : U × M × Z → StrongDual ℝ V} (Cinv : M →L[ℝ] StrongDual ℝ M)\n    (mBar : M) (mSamples : Fin Mf → M) (β γ α : ℝ)\n    {z : Z} (vStar : V) (uFStar : U)\n    {uPath : Z → U} {vFPath : Z → V} {Du : Z →L[ℝ] U} {DvF : Z →L[ℝ] V}\n    (hq : ContDiffAt ℝ 3 q (uPath z, mBar, z))\n    (hf : ContDiffAt ℝ 3 f (uPath z, mBar, z))\n    (hP : DifferentiableAt ℝ P z)\n    (hR : ContDiffAt ℝ 3 R (uPath z, mBar, z))\n    (hu : HasFDerivAt uPath Du z) (hvF : HasFDerivAt vFPath DvF z)\n    (hstate : ∀ᶠ z' in 𝓝 z, R (uPath z', mBar, z') = 0)\n    (hadjF : ∀ᶠ z' in 𝓝 z, ∀ uTilde : U,\n      partial3U R (uPath z') mBar z' uTilde (vFPath z') = -partial3U f (uPath z') mBar z' uTilde)\n    (huFStar : ∀ vTilde : V,\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

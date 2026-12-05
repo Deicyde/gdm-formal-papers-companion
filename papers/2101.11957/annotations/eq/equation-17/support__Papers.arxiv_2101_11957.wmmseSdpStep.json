@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Probing-power complement matrix and SDP subproblem (Eqs. (17)–(18), Algorithm 1): `steeringComplementMat`, `posSemidef_steeringComplementMat`, `steeringComplementMat_ula_eq`, `re_trace_steeringComplementMat_mul`, `sepSDPObj`, `sepSDPObj_eq_on_trace_eq`, `convex_sepFeasibleSet`, `convexOn_sepSDPObj`, `exists_isMinOn_se…” GDM's correspondence table lists it as: Section IV.A (Eqs. (11)–(18), Algorithm 1). GDM's formalization note: **Refutation of convex-SDP equivalence for the trace-substituted reformulation under $\\mathrm{tr}(\\mathbf{P}\\mathbf{P}^H) \\le P_{\\mathrm{c}}$** (Section IV.A, Eqs. (17)–(18), `arXiv:2101.11957v1`):",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.wmmseSdpStep",
+        "module": "Papers.arxiv_2101_11957.SeparatedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.wmmseSdpStep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L949-L955",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/SeparatedWMMSE.lean"
+          },
+          "snippet": {
+            "line": 949,
+            "text": "noncomputable def wmmseSdpStep {Ntr Ntc K : ℕ} (ρ : ℝ) (μ : Fin K → ℝ)\n    (h : Fin K → Fin Ntc → ℂ) (f : Fin K → Fin Ntr → ℂ) (a₁ : Fin Ntr → ℂ) (a₂ : Fin Ntc → ℂ)\n    {Pr Pc : ℝ} (hPr : 0 ≤ Pr) (hPc : 0 ≤ Pc)\n    (x : Matrix (Fin Ntc) (Fin K) ℂ × Matrix (Fin Ntr) (Fin Ntr) ℂ) :\n    Matrix (Fin Ntc) (Fin K) ℂ × Matrix (Fin Ntr) (Fin Ntr) ℂ :=\n  Classical.choose (exists_isMinOn_sepSDPObj ρ μ h f a₁ a₂\n    (sepOptWeightLogb h f x.1 x.2) (sepMMSEEqualizer h f x.1 x.2) hPr hPc)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

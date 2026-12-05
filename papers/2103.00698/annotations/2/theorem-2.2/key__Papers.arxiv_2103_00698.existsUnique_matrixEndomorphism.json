@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Theorem 2.2(i) (`main.tex` `\\label{Anicktype}`)” GDM's correspondence table lists it as: Theorem 2.2(i)–(ii) (L137–257).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.existsUnique_matrixEndomorphism",
+        "module": "Papers.arxiv_2103_00698.MatrixEndomorphisms"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.existsUnique_matrixEndomorphism",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L287-L311"
+          },
+          "snippet": {
+            "line": 287,
+            "text": "theorem existsUnique_matrixEndomorphism (e : Fin n → (v ⟶ w)) (he : Function.Injective e)\n    (P Q : Matrix (Fin n) (Fin n) (RowFiniteLeavittPathAlgebra K V))\n    (hwP : vertexDiag K n w * P = P * vertexDiag K n w)\n    (hwQ : vertexDiag K n w * Q = Q * vertexDiag K n w)\n    (hwPQ : vertexDiag K n w * (P * Q) = vertexDiag K n w)\n    (hwQP : vertexDiag K n w * (Q * P) = vertexDiag K n w) :\n    ∃! φ : RowFiniteLeavittPathAlgebra K V →ₙₐ[K] RowFiniteLeavittPathAlgebra K V,\n      (∀ u : V, φ (vertex u) = vertex u) ∧ (∀ ⦃a b : V⦄ (f : a ⟶ b),\n        (∀ i : Fin n, (⟨a, b, f⟩ : Quiver.Total V) ≠ ⟨v, w, e i⟩) →\n        φ (arrow f) = arrow f ∧ φ (ghost f) = ghost f) ∧\n      (∀ i : Fin n, φ (arrow (e i)) = ∑ k : Fin n, arrow (e k) * P k i) ∧\n      (∀ i : Fin n, φ (ghost (e i)) = ∑ k : Fin n, Q i k * ghost (e k)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

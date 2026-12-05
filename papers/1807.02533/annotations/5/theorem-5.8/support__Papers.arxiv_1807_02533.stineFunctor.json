@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…tinespring functor $\\mathbf{Stine}_{\\mathcal{A}} : \\mathbf{OCP}(\\mathcal{A}) \\to \\mathbf{AnRep}(\\mathcal{A})$ (Theorem 5.8 steps (i)–(ii)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stineFunctor",
+        "module": "Papers.arxiv_1807_02533.StinespringFunctor"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stineFunctor",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L448-L452",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringFunctor.lean"
+          },
+          "snippet": {
+            "line": 448,
+            "text": "noncomputable def stineFunctor (A : CAlg.{u}) : OCP.{u, v} A ⥤ AnRep.{u, v} A where\n  obj := stineObj A\n  map := stineMap\n  map_id X := AnRepHom.ext (ContinuousLinearMap.ext fun _ ↦ rfl) (stineHilbertMap_id X)\n  map_comp T S := AnRepHom.ext (ContinuousLinearMap.ext fun _ ↦ rfl) (stineHilbertMap_comp T S)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

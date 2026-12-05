@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.IsBreakpointChain",
+        "module": "Papers.arxiv_2609_29597.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.IsBreakpointChain",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L576-L577"
+          },
+          "snippet": {
+            "line": 576,
+            "text": "def IsBreakpointChain (β : List (ℝ × ℝ)) : Prop :=\n  β.IsChain fun p q ↦ p.1 ≤ q.1 ∧ p.2 ≤ q.2 ∧ p ≠ q"
+          }
+        }
+      }
+    }
+  ]
+}

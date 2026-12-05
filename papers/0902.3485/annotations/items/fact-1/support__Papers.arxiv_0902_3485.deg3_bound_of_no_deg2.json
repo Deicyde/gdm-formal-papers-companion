@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…ase case (`n₂ = 0`) of Lemma 3 (`main.tex:605-620`): replace every degree-`1` vertex by a copy of `K₄`, apply Fact 1 (`kleitman_west_min_deg_three`), and contract each `K₄` back.” GDM's correspondence table lists it as: Fact 1 (`main.tex:585-589`): Kleitman–West theorem.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.deg3_bound_of_no_deg2",
+        "module": "Papers.arxiv_0902_3485.MaxLeaf"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.deg3_bound_of_no_deg2",
+            "kind": "lemma"
+          },
+          "destination": {
+            "fragment": "L76-L534",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0902.3485/Papers/arxiv_0902_3485/MaxLeaf.lean"
+          },
+          "snippet": {
+            "line": 76,
+            "text": "private lemma deg3_bound_of_no_deg2 {n : ℕ} (G : SimpleGraph (Fin n)) [DecidableRel G.Adj]\n    (hconn : G.Connected) (hcard : 2 ≤ n) (hno2 : ∀ v : Fin n, G.degree v ≠ 2) :\n    (deg3Vertices G).card + 8 ≤ 8 * maxLeafNum G := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

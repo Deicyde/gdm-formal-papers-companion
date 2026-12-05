@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsStorageInstantFeasible.in_eq_zero_of_gt",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsStorageInstantFeasible.in_eq_zero_of_gt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L357-L367"
+          },
+          "snippet": {
+            "line": 357,
+            "text": "theorem IsStorageInstantFeasible.in_eq_zero_of_gt {N : ℕ} {g : StorageGrid N} {energy : ℝ}\n    {y yHat yBar pOut pIn : Fin N → ℝ}\n    (h : IsStorageInstantFeasible g energy y yHat yBar pOut pIn)\n    {n : Fin N} (hnonneg : 0 ≤ g.levelEnergy n) (hgt : g.levelEnergy n < energy) :\n    pIn n = 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

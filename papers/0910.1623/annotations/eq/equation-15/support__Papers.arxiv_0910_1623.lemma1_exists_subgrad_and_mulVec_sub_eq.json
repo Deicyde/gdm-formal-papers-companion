@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.lemma1_exists_subgrad_and_mulVec_sub_eq",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.lemma1_exists_subgrad_and_mulVec_sub_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1130-L1147"
+          },
+          "snippet": {
+            "line": 1130,
+            "text": "theorem lemma1_exists_subgrad_and_mulVec_sub_eq [Fintype I] [DecidableEq I]\n    [Fintype J] [DecidableEq J] {A : Matrix I J 𝕜} {T Δ : Finset J} (hdisj : Disjoint T Δ)\n    (hfull : HasFullColRank A (T ∪ Δ)) {γ : ℝ} (hγ : 0 ≤ γ) {y : I → 𝕜} {bTilde : J → 𝕜}\n    (hmin : IsModBpdnSupportMin A T (T ∪ Δ) γ y bTilde) :\n    ∃ g ∈ subgradL1Compl T bTilde,\n      genieLSOn A (T ∪ Δ) y - vecSub (T ∪ Δ) bTilde =\n        vecPairExtend T Δ\n          (-((γ : 𝕜) • (blockInvTop A T Δ *ᵥ vecSub Δ g)))\n          ((γ : 𝕜) • (blockInvBot A T Δ *ᵥ vecSub Δ g)) ∧\n      colSubmatrix A (T ∪ Δ) *ᵥ (genieLSOn A (T ∪ Δ) y - vecSub (T ∪ Δ) bTilde) =\n        (γ : 𝕜) • ((projComplMatrix A T * colSubmatrix A Δ * (schurComplMatrix A T Δ)⁻¹) *ᵥ\n          vecSub Δ g) := by"
+          }
+        }
+      }
+    }
+  ]
+}

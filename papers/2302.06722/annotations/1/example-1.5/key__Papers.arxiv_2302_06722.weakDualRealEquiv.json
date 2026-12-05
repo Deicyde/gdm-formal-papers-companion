@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.weakDualRealEquiv",
+        "module": "Papers.arxiv_2302_06722.WeakStarCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.weakDualRealEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L514-L534"
+          },
+          "snippet": {
+            "line": 514,
+            "text": "noncomputable def weakDualRealEquiv : WeakDual ℝ ℝ ≃L[ℝ] ℝ where\n  toFun ψ := ψ 1\n  map_add' _ _ := rfl\n  map_smul' _ _ := rfl\n  invFun t := StrongDual.toWeakDual (t • ContinuousLinearMap.id ℝ ℝ)\n  left_inv ψ := ContinuousLinearMap.ext fun x ↦ by\n    change (StrongDual.toWeakDual (ψ 1 • ContinuousLinearMap.id ℝ ℝ)) x = ψ x\n    rw [StrongDual.toWeakDual_apply, smul_apply, ContinuousLinearMap.id_apply, smul_eq_mul,\n      mul_comm, ← smul_eq_mul, ← map_smul, smul_eq_mul, mul_one]\n  right_inv t := by\n    change (StrongDual.toWeakDual (t • ContinuousLinearMap.id ℝ ℝ)) 1 = t\n    rw [StrongDual.toWeakDual_apply, smul_apply, ContinuousLinearMap.id_apply, smul_eq_mul,\n      mul_one]\n  continuous_toFun := WeakDual.eval_continuous (1 : ℝ)\n  continuous_invFun := by\n    refine WeakDual.continuous_of_continuous_eval fun x ↦ ?_\n    have hev : (fun t : ℝ ↦ (StrongDual.toWeakDual (t • ContinuousLinearMap.id ℝ ℝ)) x) =\n        fun t : ℝ ↦ t * x := funext fun t ↦ by\n      rw [StrongDual.toWeakDual_apply, smul_apply, ContinuousLinearMap.id_apply, smul_eq_mul]\n    rw [hev]\n    exact continuous_mul_const x"
+          }
+        }
+      }
+    }
+  ]
+}

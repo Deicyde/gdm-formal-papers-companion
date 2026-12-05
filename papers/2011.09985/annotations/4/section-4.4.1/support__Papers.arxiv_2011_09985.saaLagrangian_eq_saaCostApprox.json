@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 4.4.1 (, , lines 655–697): `saaSmoothChanceGap`, `saaCostApprox`, `saaLagrangian`, `saaLagrangian_eq_saaCostApprox`, `fderiv_saaLagrangian_uq_eq_zero_iff`, `fderiv_saaLagrangian_uf_eq_zero_iff`, `hasFDerivAt_saaLagrangian_z`, `saaCostApprox_gradient_eq`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.saaLagrangian_eq_saaCostApprox",
+        "module": "Papers.arxiv_2011_09985.CostGradient"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.saaLagrangian_eq_saaCostApprox",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L459-L467"
+          },
+          "snippet": {
+            "line": 459,
+            "text": "theorem saaLagrangian_eq_saaCostApprox {Mq Mf : ℕ} (q f : U × M × Z → ℝ) (P : Z → ℝ)\n    (R : U × M × Z → StrongDual ℝ V) (mQ : Fin Mq → M) (mF : Fin Mf → M)\n    (β γ α : ℝ) {z : Z} {uQ : Fin Mq → U} {uF : Fin Mf → U}\n    (vQ : Fin Mq → V) (vF : Fin Mf → V)\n    (hQ : ∀ i : Fin Mq, R (uQ i, mQ i, z) = 0)\n    (hF : ∀ i : Fin Mf, R (uF i, mF i, z) = 0) :\n    saaLagrangian q f P R mQ mF β γ α z uQ uF vQ vF =\n      saaCostApprox q f P mQ mF β γ α uQ uF z := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

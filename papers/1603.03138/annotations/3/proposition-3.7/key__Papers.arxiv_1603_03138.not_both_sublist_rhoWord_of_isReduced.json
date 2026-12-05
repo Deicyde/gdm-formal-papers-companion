@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “**Proposition 3.7**: `Papers.arxiv_1603_03138.subword_rhoWord_unique_indices`, `Papers.arxiv_1603_03138.subword_rhoWord_unique_embedding`, `Papers.arxiv_1603_03138.prop_has_a`, `Papers.arxiv_1603_03138.not_both_sublist_rhoWord_of_isReduced`, `Papers.arxiv_1603_03138.prop_has_b`.” GDM's correspondence table lists it as: Section 3 (Propositions 3.3, 3.6, 3.7; Definition 3.4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.not_both_sublist_rhoWord_of_isReduced",
+        "module": "Papers.arxiv_1603_03138.Inversions"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.not_both_sublist_rhoWord_of_isReduced"
+          },
+          "destination": {
+            "fragment": "L520-L529"
+          },
+          "snippet": {
+            "line": 520,
+            "text": "theorem not_both_sublist_rhoWord_of_isReduced {a : List B} {s t : W}\n    (ha : cs.IsReduced a) (hs : cs.IsReflection s) (ht : cs.IsReflection t)\n    (hne : s ≠ t) (hord : orderOf (s * t) ≠ 0) :\n    ¬ (rhoWord s t <+ cs.leftInvSeq a ∧ rhoWord t s <+ cs.leftInvSeq a) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

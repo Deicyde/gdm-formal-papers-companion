@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 3.3, Algorithm 1: `exists_covInv_qr`, `projectedHessian`, `exists_doublePassRitz`, `ritzVectors_covInv_orthonormal`, `ritzVectors_submatrix_covInv_orthonormal`, `ritzVectors_diagonalize_hessian`, `precondBasis_orthonormal`, `projectedHessian_eq_precond`, `precond_sketch_eq`, `whitenedProjector_eq_rangeProjecto…” GDM's correspondence table lists it as: Section 3.3 (Alg. 1), Alg. 3.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.projectedHessian_eq_precond",
+        "module": "Papers.arxiv_2011_09985.RandomizedEigen"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.projectedHessian_eq_precond",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L716-L728",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/RandomizedEigen.lean"
+          },
+          "snippet": {
+            "line": 716,
+            "text": "theorem projectedHessian_eq_precond {H Cinv : Matrix (Fin n) (Fin n) ℝ} (hCinv : Cinv.PosDef)\n    (Q : Matrix (Fin n) (Fin r) ℝ) :\n    projectedHessian H Q =\n      ((covSqrt Cinv)⁻¹ * Q)ᵀ * precondHessian H Cinv * ((covSqrt Cinv)⁻¹ * Q) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

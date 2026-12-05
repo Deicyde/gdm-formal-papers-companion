@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 3 (`3-FiniteSampleProbabilisticCertificates.tex`, Theorem 3.1, Eqs. (10)–(21))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.approxEvent",
+        "module": "Papers.arxiv_2408_04406.MovingTargetCertificate"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.approxEvent",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L121-L123"
+          },
+          "snippet": {
+            "line": 121,
+            "text": "def approxEvent {X : Type*} {m : ℕ} (fSeq : Fin m → Set X) (fNext : Set X) (μ : ℝ) :\n    Set (Fin m → X) :=\n  {x : Fin m → X | 2 * μ < sampleDisagreement fSeq fNext x}"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

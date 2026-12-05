@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Intro, § 3 & § 4 (`main.tex:132-174, 1156-1470`, Thms I–II)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.natCard_subgroup_le_card_eq_prime_pow_modEq_one",
+        "module": "Papers.arxiv_1608_08813.SylowCounting"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.natCard_subgroup_le_card_eq_prime_pow_modEq_one"
+          },
+          "destination": {
+            "fragment": "L806-L879"
+          },
+          "snippet": {
+            "line": 806,
+            "text": "theorem natCard_subgroup_le_card_eq_prime_pow_modEq_one {H : Type*} [Group H] [Finite H]\n    {p κ ϑ : ℕ} (hp : p.Prime) (hdvd : p ^ κ ∣ Nat.card H)\n    (P : Subgroup H) (hP : Nat.card P = p ^ ϑ) (hϑκ : ϑ ≤ κ) :\n    Nat.card {Q : Subgroup H | Nat.card Q = p ^ κ ∧ P ≤ Q} ≡ 1 [MOD p] := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

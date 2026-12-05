@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “**Examples 2.4 (`main.tex:279-283`)**: `roseOneGhostMatrixUnit` ($P = (e^*)$ on $R_1$), `roseOneExampleEndo`, `not_bijective_roseOneExampleEndo`, and `roseOneExampleEndo_entry_ne`, showing entrywise invariance in Corollary 2.3(ii) cannot be removed.” GDM's correspondence table lists it as: Examples 2.4 (L279–283).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.roseOneExampleEndo",
+        "module": "Papers.arxiv_2103_00698.AnickAutomorphisms"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.roseOneExampleEndo",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L271-L275"
+          },
+          "snippet": {
+            "line": 271,
+            "text": "noncomputable def roseOneExampleEndo :\n    RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver 1) →ₐ[K]\n      RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver 1) :=\n  unitMatrixEndomorphism (rosePetal (n := 1)) rosePetal_injective\n    (roseOneGhostMatrixUnit K) (vertexDiag_roseOne_comm K)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

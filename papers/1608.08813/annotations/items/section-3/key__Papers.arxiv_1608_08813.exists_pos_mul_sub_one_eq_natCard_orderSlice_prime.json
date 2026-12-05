@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Section 3 (Cauchy element count) (`main.tex:1159-1165`)” GDM's correspondence table lists it as: Intro, § 3 & § 4 (`main.tex:132-174, 1156-1470`, Thms I–II).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.exists_pos_mul_sub_one_eq_natCard_orderSlice_prime",
+        "module": "Papers.arxiv_1608_08813.SylowCounting"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.exists_pos_mul_sub_one_eq_natCard_orderSlice_prime"
+          },
+          "destination": {
+            "fragment": "L106-L111"
+          },
+          "snippet": {
+            "line": 106,
+            "text": "theorem exists_pos_mul_sub_one_eq_natCard_orderSlice_prime {H : Type*} [Group H] [Finite H]\n    {p : ℕ} (hp : p.Prime) (hdvd : p ∣ Nat.card H) :\n    ∃ m : ℕ, 0 < m ∧ Nat.card {x : H | orderOf x = p} = m * p - 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

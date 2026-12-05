@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 2 (`arXiv:1409.5920v1`, lines 125–171): `IsForestLike`, `isForestLike_joinIrred_iff`, `governing_inequalities_bool`, `governing_inequalities_distrib`, `governing_inequalities_of_natCard_eq`, `maxSet_lowerSet_governing_inclusions`, `powersetDollar_pair_eq_empty_of_incomp_of_le`, `lowerSetDollar_Iic_counterexamp…” GDM's correspondence table lists it as: Section 1 (*Introduction*, lines 32–73) & Section 2 setup (lines 74–108); Section 2 (*The Finite Algebras*, Theorem 1, lines 82–123); Section 2 (*The Finite Algebras*, Theorem 2, lines 124–172).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.forestLike_characterization_tfae_of_natCard_eq",
+        "module": "Papers.arxiv_1409_5920.OrderCharacterizations"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.forestLike_characterization_tfae_of_natCard_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L521-L531",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1409.5920/Papers/arxiv_1409_5920/OrderCharacterizations.lean"
+          },
+          "snippet": {
+            "line": 521,
+            "text": "theorem forestLike_characterization_tfae_of_natCard_eq {D B : Type*} [DistribLattice D]\n    [BoundedOrder D] [Finite D] [BooleanAlgebra B] [Finite B]\n    (hcard : Nat.card {b : B // IsAtom b} = Nat.card (JoinIrred D)) :\n    [∀ a b : B,\n       quotientHom (atomEquivJoinIrredOfNatCardEq hcard) ⟨a ⊓ b⟩ ≤\n         quotientHom (atomEquivJoinIrredOfNatCardEq hcard)\n           ⟨boolDollarOp (atomEquivJoinIrredOfNatCardEq hcard) a b⟩,\n     ∀ a b c : D, dollarOp (dollarOp a b) c = dollarOp a (dollarOp b c),\n     (dollarOp : D → D → D) = (· ⊓ ·),\n     ¬ ∃ x y z : JoinIrred D, Incomp y z ∧ (x : D) ≤ (y : D) ⊓ (z : D)].TFAE :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.Real.sum_gaussianBumpCoeff_mul_exp",
+        "module": "Papers.arxiv_0805_3795.MainTheorem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.Real.sum_gaussianBumpCoeff_mul_exp"
+          },
+          "destination": {
+            "fragment": "L267-L280"
+          },
+          "snippet": {
+            "line": 267,
+            "text": "theorem sum_gaussianBumpCoeff_mul_exp (f : ℝ → ℝ) (N : ℕ) (t x : ℝ) :\n    (∑ n ∈ Finset.range (N + 1),\n        gaussianBumpCoeff f N t n * Real.exp (-(x - (n : ℝ) * t) ^ 2)) =\n      ∑ k ∈ Finset.range (N + 1),\n        hermiteDerivCoeff f k * (1 / t ^ k) *\n          ∑ n ∈ Finset.range (k + 1),\n            (-1 : ℝ) ^ n * (Nat.choose k n : ℝ) * Real.exp (-(x - (n : ℝ) * t) ^ 2) := by"
+          }
+        }
+      }
+    }
+  ]
+}

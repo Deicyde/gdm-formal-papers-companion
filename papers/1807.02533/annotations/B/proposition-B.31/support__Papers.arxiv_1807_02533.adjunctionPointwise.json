@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…orward direction of Proposition B.31: an adjunction `adj : σ ⊣ ρ` in `B ⥤ᵒᵖᴸ C` evaluates at every object `x : B` to an adjunction `σ.app x ⊣ ρ.app x` in `C`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.adjunctionPointwise",
+        "module": "Papers.arxiv_1807_02533.TwoCategory"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.adjunctionPointwise"
+          },
+          "destination": {
+            "fragment": "L253-L265",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/TwoCategory.lean"
+          },
+          "snippet": {
+            "line": 253,
+            "text": "def adjunctionPointwise {F G : B ⥤ᵒᵖᴸ C} {σ : F ⟶ G} {ρ : G ⟶ F}\n    (adj : Bicategory.Adjunction (B := B ⥤ᵒᵖᴸ C) σ ρ) (x : B) :\n    σ.app x ⊣ ρ.app x where\n  unit := adj.unit.as.app x\n  counit := adj.counit.as.app x\n  left_triangle := by\n    have h := congrArg (fun m : (𝟙 F ≫ σ ⟶ σ ≫ 𝟙 G) ↦ m.as.app x) adj.left_triangle\n    simp only [Bicategory.leftZigzag, bicategoricalComp] at h\n    exact h\n  right_triangle := by\n    have h := congrArg (fun m : (ρ ≫ 𝟙 F ⟶ 𝟙 G ≫ ρ) ↦ m.as.app x) adj.right_triangle\n    simp only [Bicategory.rightZigzag, bicategoricalComp] at h\n    exact h",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

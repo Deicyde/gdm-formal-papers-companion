@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Definition 3.1 (lines 309–315): `IsAsymptoticallyEquicontinuousNet`.” GDM's correspondence table lists it as: Definition 3.1 (lines 305–315).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.IsAsymptoticallyEquicontinuousNet",
+        "module": "Papers.arxiv_2302_06722.AsymptoticEquicontinuity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.IsAsymptoticallyEquicontinuousNet",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L287-L288"
+          },
+          "snippet": {
+            "line": 287,
+            "text": "def IsAsymptoticallyEquicontinuousNet (T : ι → X →L[𝕜] Y) : Prop :=\n  ∀ V ∈ 𝓝 (0 : Y), liminfNet (fun α ↦ T α ⁻¹' V) ∈ 𝓝 (0 : X)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

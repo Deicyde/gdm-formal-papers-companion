@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Composition functoriality $\\mathrm{Ad}_S \\circ \\mathrm{Ad}_T = \\mathrm{Ad}_{ST}$ (Example 2.4 (b))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.adjointActionCP_comp",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.adjointActionCP_comp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L161-L167"
+          },
+          "snippet": {
+            "line": 161,
+            "text": "theorem adjointActionCP_comp {K L M : Type*} [NormedAddCommGroup K] [InnerProductSpace ℂ K]\n    [CompleteSpace K] [NormedAddCommGroup L] [InnerProductSpace ℂ L] [CompleteSpace L]\n    [NormedAddCommGroup M] [InnerProductSpace ℂ M] [CompleteSpace M]\n    (S : L →L[ℂ] M) (T : K →L[ℂ] L) (A : K →L[ℂ] K) :\n    adjointActionCP S (adjointActionCP T A) = adjointActionCP (S ∘L T) A := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README says: “**Background literature citations and Section II.B notation slip**: Section II.B and Section IV.A refer to external works for optional MIMO radar matched-filter design and radar snapshot synthesis from $\\mathbf{R}_{\\mathrm{x}}$, which are external background citations rather than mathematical claims of `arXiv:2101.119…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedWSR",
+        "module": "Papers.arxiv_2101_11957.SystemModel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedWSR"
+          },
+          "destination": {
+            "fragment": "L978-L980"
+          },
+          "snippet": {
+            "line": 978,
+            "text": "noncomputable def sharedWSR {Nt K : ℕ} (μ : Fin K → ℝ) (hcheck : Fin K → Fin Nt → ℂ)\n    (Pcheck : Matrix (Fin Nt) (Fin K) ℂ) : ℝ :=\n  ∑ k : Fin K, μ k * sharedRate hcheck Pcheck k"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

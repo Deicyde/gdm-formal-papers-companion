@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.mem_dom_pathRTF_iff",
+        "module": "Papers.arxiv_2609_29597.RoutingDefs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.mem_dom_pathRTF_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L449-L549"
+          },
+          "snippet": {
+            "line": 449,
+            "text": "theorem mem_dom_pathRTF_iff (I : RoutingInstance C) (hI : I.IsWellPosed) {p : List (Vertex C)}\n    (hp_ne : p ≠ []) (hp_chain : p.IsChain (fun u v ↦ (u, v) ∈ I.arcs)) (t : ℝ) :\n    t ∈ (I.pathRTF p).Dom ↔ t ∈ I.pathBaseDom (p.head hp_ne) ∧\n      ∀ (k : ℕ) (hk : k + 1 < p.length),\n        evalTotal (I.pathRTF (p.take (k + 1))) t ∈ I.arcDomain ∧\n          evalTotal (I.arcATF (p[k]'(Nat.lt_of_succ_lt hk)) (p[k + 1]'hk))\n            (evalTotal (I.pathRTF (p.take (k + 1))) t) ≤ I.latest (p[k + 1]'hk) := by"
+          }
+        }
+      }
+    }
+  ]
+}

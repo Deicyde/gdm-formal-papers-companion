@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Theorem 1.1, Proposition 3.6”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.pyramidDFinMetricSpace_top_eq_weakTop",
+        "module": "Papers.arxiv_2610_27795.FiniteMetric"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.pyramidDFinMetricSpace_top_eq_weakTop",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L429-L476",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2610.27795/Papers/arxiv_2610_27795/FiniteMetric.lean"
+          },
+          "snippet": {
+            "line": 429,
+            "text": "theorem pyramidDFinMetricSpace_top_eq_weakTop :\n    pyramidDFinMetricSpace.toUniformSpace.toTopologicalSpace = Pyramid.weakTop := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

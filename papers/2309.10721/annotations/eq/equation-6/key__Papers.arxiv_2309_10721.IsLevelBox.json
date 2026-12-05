@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.IsLevelBox",
+        "module": "Papers.arxiv_2309_10721.CyclePointMeasure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.IsLevelBox",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L369-L372"
+          },
+          "snippet": {
+            "line": 369,
+            "text": "def IsLevelBox (B : Set CycleSpace) : Prop :=\n  ∃ (k : ℕ) (hk : 0 < k) (c : Fin k → Set ℝ),\n    (∀ a : Fin k, IsCubeInterval (c a)) ∧\n    B = CycleSpace.levelEmbed k hk '' {u : CycleLevel k | ∀ a : Fin k, u.1 a ∈ c a}"
+          }
+        }
+      }
+    }
+  ]
+}

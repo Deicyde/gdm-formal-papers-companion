@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsDiscreteStorageFeasible.out_eq_zero_at_maxEnergy_of_no_inflow",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsDiscreteStorageFeasible.out_eq_zero_at_maxEnergy_of_no_inflow",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L635-L658"
+          },
+          "snippet": {
+            "line": 635,
+            "text": "theorem IsDiscreteStorageFeasible.out_eq_zero_at_maxEnergy_of_no_inflow {N T : ℕ}\n    {g : StorageGrid N} {s : DiscreteStorageSchedule N T} (h : IsDiscreteStorageFeasible g s)\n    {n : Fin N} {t : Fin T} (hmax : g.levelEnergy n = g.maxEnergy)\n    (hin : ∀ m, s.pIn m t = 0) :\n    s.pOut n t = 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

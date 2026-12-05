@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…N`-independent bound constant `G₁^{DBC}(s)` for the Dirichlet/skew-symmetric cubic nonlinearity in Lemma 3.4 (`\\label{p.l.3}`).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.cubicDBCHamConst",
+        "module": "Papers.arxiv_0802_2211.LatticeNonlinearitySmoothness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.cubicDBCHamConst",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L514-L515"
+          },
+          "snippet": {
+            "line": 514,
+            "text": "def cubicDBCHamConst (s : ℝ) : ℝ :=\n  restrictConst s * oddStepSqConst s"
+          }
+        }
+      }
+    }
+  ]
+}

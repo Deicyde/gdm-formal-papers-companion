@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…he oplax-naturality 2-morphism `σ_γ : F.map γ ≫ σ₀ b ⟶ σ₀ a ≫ G.map γ` constructed in Proposition B.31 as the mate of `(ρ.naturality γ).inv`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pointwiseOplaxNaturality",
+        "module": "Papers.arxiv_1807_02533.TwoCategory"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pointwiseOplaxNaturality"
+          },
+          "destination": {
+            "fragment": "L276-L278",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/TwoCategory.lean"
+          },
+          "snippet": {
+            "line": 276,
+            "text": "noncomputable def pointwiseOplaxNaturality {a b : B} (γ : a ⟶ b) :\n    F.map γ ≫ σ₀ b ⟶ σ₀ a ≫ G.map γ :=\n  (Bicategory.mateEquiv (adj₀ a) (adj₀ b)).symm (ρ.naturality γ).inv",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

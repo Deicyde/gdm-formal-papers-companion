@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Section 5 (Normal-in-$P$ variant) (`main.tex:1605-1610`)” GDM's correspondence table lists it as: § 5 (`main.tex:1475-1845`, Thms I–II, Eq. `(4.)`); § 5 (`main.tex:1854-2119`, Eq. `(7.)`, Thm III).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.natCard_normal_subgroup_card_eq_prime_pow_sub_one_modEq_one",
+        "module": "Papers.arxiv_1608_08813.NormalPSubgroups"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.natCard_normal_subgroup_card_eq_prime_pow_sub_one_modEq_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L459-L510",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/NormalPSubgroups.lean"
+          },
+          "snippet": {
+            "line": 459,
+            "text": "theorem natCard_normal_subgroup_card_eq_prime_pow_sub_one_modEq_one {P : Type*} [Group P] [Finite P]\n    {p ϑ lam : ℕ} (hp : p.Prime) (hP : Nat.card P = p ^ ϑ)\n    (H : Subgroup P) [H.Normal] (hH : Nat.card H = p ^ lam) (hlam : 1 ≤ lam) :\n    Nat.card {A : Subgroup H | Nat.card A = p ^ (lam - 1) ∧ (A.map H.subtype).Normal} ≡\n      1 [MOD p] := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

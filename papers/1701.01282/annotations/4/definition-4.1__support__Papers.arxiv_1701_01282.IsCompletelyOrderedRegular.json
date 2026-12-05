@@ -1,0 +1,55 @@
+{
+  "id": "definition-4.1",
+  "kind": "definition",
+  "note": "GDM's docstring says: “…n element $a$ of an ordered semigroup $S$ is *completely regular* if $a \\in (a^2 S a^2]$, i.e., $a \\leq (a * a) * x * (a * a)$ for some $x \\in S$ (Definition 4.1, lines 527–530).”",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.09804, 0.43013, 0.84205, 0.01684]
+      },
+      "title": "Definition 4.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "definition-4.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.IsCompletelyOrderedRegular",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.IsCompletelyOrderedRegular",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L547-L548",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/Defs.lean"
+          },
+          "snippet": {
+            "line": 547,
+            "text": "def IsCompletelyOrderedRegular {S : Type*} [Mul S] [LE S] (a : S) : Prop :=\n  ∃ x : S, a ≤ (a * a) * x * (a * a)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

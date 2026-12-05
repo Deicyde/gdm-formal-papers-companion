@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section IV-A (`\\eqref{D}`–`\\eqref{S_11}`): `compositeQNonnull`, `compositeQNull`, `compositeSigmaNonnull`, `eq_compositeQNonnull_mul_sigma_mul_conjTranspose`, `mul_compositeQNull_eq_zero_of_range_le`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.compositeQNonnull",
+        "module": "Papers.arxiv_2210_16716.DualSubspace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.compositeQNonnull",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L367-L369",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/DualSubspace.lean"
+          },
+          "snippet": {
+            "line": 367,
+            "text": "noncomputable def compositeQNonnull {M : ℕ} {D : Matrix (Fin M) (Fin M) ℂ} (hD : D.IsHermitian) :\n    Matrix (Fin M) (Fin (compositeRank hD)) ℂ :=\n  fun r k ↦ (hD.eigenvectorBasis (posEigEquiv hD k).1).ofLp r",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

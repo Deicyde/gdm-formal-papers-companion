@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Sec. 3 boundary & complementarity checks (lines 317–417)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.exists_maxLevel_active_instant",
+        "module": "Papers.arxiv_2211_14080.ErrataDisproofs"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.exists_maxLevel_active_instant",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L277-L298",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2211.14080/Papers/arxiv_2211_14080/ErrataDisproofs.lean"
+          },
+          "snippet": {
+            "line": 277,
+            "text": "theorem exists_maxLevel_active_instant :\n    let g := fiveLevelGrid 1 10 5 5 1 1 10 10\n    g.IsWellFormed ∧\n      ∃ y yHat yBar pOut pIn : Fin 5 → ℝ,\n        IsStorageInstantFeasible g g.maxEnergy y yHat yBar pOut pIn ∧\n          y (Fin.last 4) = 1 ∧ yBar (Fin.last 4) = 0 ∧ 0 < pOut (Fin.last 4) := by"
+          }
+        }
+      }
+    }
+  ]
+}

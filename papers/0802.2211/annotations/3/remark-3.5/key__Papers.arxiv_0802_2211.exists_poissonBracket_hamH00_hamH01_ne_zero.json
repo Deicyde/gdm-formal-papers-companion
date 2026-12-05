@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Remark 3.5 (`\\label{spli.1}`, non-commutation)” GDM's correspondence table lists it as: Discrete splitting & smoothing (`Remarks 3.5`–`3.7`, `Lemma 3.8`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.exists_poissonBracket_hamH00_hamH01_ne_zero",
+        "module": "Papers.arxiv_0802_2211.SobolevDiscreteOperators"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.exists_poissonBracket_hamH00_hamH01_ne_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L580-L610"
+          },
+          "snippet": {
+            "line": 580,
+            "text": "theorem exists_poissonBracket_hamH00_hamH01_ne_zero {N : ℕ} (hN : 1 ≤ N) {s σ a : ℝ}\n    (ha : a ≠ 0) :\n    ∃ z : PhaseSpace N s σ,\n      (phaseSymplecticForm N s σ).poissonBracket hamH00 (hamH01 a) z ≠ 0 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

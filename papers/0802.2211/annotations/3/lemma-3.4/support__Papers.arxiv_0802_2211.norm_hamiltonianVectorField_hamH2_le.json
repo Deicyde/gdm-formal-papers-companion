@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…niform `N`- and `σ`-independent bound on `X_{H₂}` for `1 / 2 < s` and `σ ≥ 0` (Lemma 3.4 `(3.51)` `\\label{p.f.2}`).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.norm_hamiltonianVectorField_hamH2_le",
+        "module": "Papers.arxiv_0802_2211.LatticeNonlinearitySmoothness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.norm_hamiltonianVectorField_hamH2_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L725-L731"
+          },
+          "snippet": {
+            "line": 725,
+            "text": "theorem norm_hamiltonianVectorField_hamH2_le (N : ℕ) {s σ : ℝ} (hs : 1 / 2 < s) (hσ : 0 ≤ σ)\n    (β : ℝ) (z : PhaseSpace N s σ) :\n    ‖(phaseSymplecticForm N s σ).hamiltonianVectorField (hamH2 β) z‖ ≤\n      quarticHamConst s * |β| * ‖z‖ ^ 3 := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “**Conditional implication (Section 6)**: `Papers.arxiv_1603_03138.spinWordProd`, `Papers.arxiv_1603_03138.spinExpressionSign`, `Papers.arxiv_1603_03138.spinExpressionSign_of_isSimpleBraidMove`, `Papers.arxiv_1603_03138.expressionColorParity_of_spinExtensionExactConjecture`, `Papers.arxiv_1603_03138.reducedWordCycle_ev…” GDM's correspondence table lists it as: Section 6 (Conjectures 6.1, 6.2; Equation (20)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.spinExpressionSign_of_isSimpleBraidMove",
+        "module": "Papers.arxiv_1603_03138.SpinExtension"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.spinExpressionSign_of_isSimpleBraidMove",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L701-L722"
+          },
+          "snippet": {
+            "line": 701,
+            "text": "theorem spinExpressionSign_of_isSimpleBraidMove (cs : CoxeterSystem M W)\n    (cSign : braidPairs cs → ℤˣ) (sec : W → SpinExtension cs cSign)\n    (hsec : ∀ w : W, spinProj cs cSign (sec w) = w) (hq : spinQ cs cSign ≠ 1)\n    {p : braidPairs cs} {a b : List B} (hmove : IsSimpleBraidMove cs p.1.1 p.1.2 a b) :\n    spinExpressionSign cs cSign sec b = cSign p * spinExpressionSign cs cSign sec a := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

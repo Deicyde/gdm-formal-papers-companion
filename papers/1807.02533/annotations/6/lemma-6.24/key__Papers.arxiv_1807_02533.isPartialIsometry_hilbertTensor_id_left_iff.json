@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Lemma 6.24 (d)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.isPartialIsometry_hilbertTensor_id_left_iff",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.isPartialIsometry_hilbertTensor_id_left_iff"
+          },
+          "destination": {
+            "fragment": "L326-L347"
+          },
+          "snippet": {
+            "line": 326,
+            "text": "theorem isPartialIsometry_hilbertTensor_id_left_iff {H I J : Type*}\n    [NormedAddCommGroup H] [InnerProductSpace ℂ H] [Nontrivial H]\n    [NormedAddCommGroup I] [InnerProductSpace ℂ I] [CompleteSpace I]\n    [NormedAddCommGroup J] [InnerProductSpace ℂ J] [CompleteSpace J]\n    (L : I →L[ℂ] J) :\n    (HilbertTensor.mapL (ContinuousLinearMap.id ℂ H) L).IsPartialIsometry ↔\n      L.IsPartialIsometry := by"
+          }
+        }
+      }
+    }
+  ]
+}

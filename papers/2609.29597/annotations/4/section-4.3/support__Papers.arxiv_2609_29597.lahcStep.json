@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.lahcStep",
+        "module": "Papers.arxiv_2609_29597.SearchAndSqueeze"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.lahcStep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L516-L526"
+          },
+          "snippet": {
+            "line": 516,
+            "text": "noncomputable def lahcStep {C : Type*} (obj : Finset (List C) → ℝ) (st : LAHCState C)\n    (cand : Finset (List C)) : LAHCState C :=\n  if hne : st.late = [] then\n    { st with current := if obj cand < obj st.current then cand else st.current }\n  else\n    let k := st.idx % st.late.length\n    let lk := st.late[k]'(Nat.mod_lt _ (List.length_pos_of_ne_nil hne))\n    let sNext := if obj cand < lk ∨ obj cand < obj st.current then cand else st.current\n    { current := sNext\n      late := st.late.set k (min lk (obj sNext))\n      idx := (k + 1) % st.late.length }"
+          }
+        }
+      }
+    }
+  ]
+}

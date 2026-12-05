@@ -1,0 +1,40 @@
+{
+  "note": "GDM's module doc says: “Eqs. (3)–(5), (8) (`preprint_pre.tex:94-128`): `Complex.halfChannelToUpperHalfPlane`, `transformedChannelMap`, `transformedDrivingPoint`.” GDM's correspondence table lists it as: Section II.A (`preprint_pre.tex:63–108`, Eqs. (1)–(4), Fig. 1).",
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers-2011",
+      "version": "e9721b36f7ceadc42cd315d76203723050b8744e",
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.transformedDrivingPoint",
+        "module": "Papers.arxiv_1107_1915.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.transformedDrivingPoint",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L166-L167",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/Defs.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 166,
+            "text": "noncomputable def transformedDrivingPoint (a : ℝ) : ℝ :=\n  Real.sin (π / 2 * a)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

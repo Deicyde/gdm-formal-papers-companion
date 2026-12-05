@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 7.30”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.chiribellaPurification",
+        "module": "Papers.arxiv_1807_02533.Purification"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.chiribellaPurification",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L776-L790",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/Purification.lean"
+          },
+          "snippet": {
+            "line": 776,
+            "text": "theorem chiribellaPurification (k n : ℕ) :\n    PurificationPostulateFinDimFor\n      (CAlg.of (CStarMatrix (Fin n) (Fin n) ℂ)) (EuclideanSpace ℂ (Fin k)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

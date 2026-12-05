@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…inite-step binary convergence of Algorithm 1 on a 2D pixel grid.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.tightFrameSegmentation2D_converges",
+        "module": "Papers.arxiv_1109_0217.Segmentation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.tightFrameSegmentation2D_converges",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L373-L380"
+          },
+          "snippet": {
+            "line": 373,
+            "text": "theorem tightFrameSegmentation2D_converges {M : Type*} [Fintype M] {nr nc : ℕ}\n    (A : Matrix M (Fin nr × Fin nc) ℝ) (lam : M → ℝ) (ε : ℝ) (f : Fin nr × Fin nc → ℝ) :\n    ∃ k : ℕ, 2 * k ≤ nr * nc ∧\n      IsBinaryImage (segmentationHalfStep2D A lam ε f k) ∧\n      (segmentationIterate2D A lam ε f (k + 1)).2 = ∅ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

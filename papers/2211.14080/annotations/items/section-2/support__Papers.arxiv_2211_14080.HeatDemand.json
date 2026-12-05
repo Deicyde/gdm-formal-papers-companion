@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Sec. 2 (Energy Carrier, lines 128–244) & Sec. 4 `Example` (lines 434–642)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.HeatDemand",
+        "module": "Papers.arxiv_2211_14080.CarrierDispatch"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.HeatDemand",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L174-L180"
+          },
+          "snippet": {
+            "line": 174,
+            "text": "@[ext] structure HeatDemand (T : ℕ) where\n  /-- Supply flow temperature required by the demand. -/\n  flowTemp : ℝ\n  /-- Return temperature leaving the demand. -/\n  returnTemp : ℝ\n  /-- Thermal power demand time series across the `T` intervals. -/\n  power : Fin T → ℝ",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

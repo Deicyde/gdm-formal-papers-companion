@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedSINR",
+        "module": "Papers.arxiv_2101_11957.SystemModel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedSINR"
+          },
+          "destination": {
+            "fragment": "L945-L947"
+          },
+          "snippet": {
+            "line": 945,
+            "text": "noncomputable def sharedSINR {Nt K : ℕ} (hcheck : Fin K → Fin Nt → ℂ)\n    (Pcheck : Matrix (Fin Nt) (Fin K) ℂ) (k : Fin K) : ℝ :=\n  ‖star (hcheck k) ⬝ᵥ (fun i ↦ Pcheck i k)‖ ^ 2 / sharedInterfNoise hcheck Pcheck k"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 3 point-measure sorted-atom continuity (Resnick Prop. 3.13)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.IntegerPointMeasure.atomsList",
+        "module": "Papers.arxiv_2309_10721.IntegerPointMeasure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.IntegerPointMeasure.atomsList",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L359-L361",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2309.10721/Papers/arxiv_2309_10721/IntegerPointMeasure.lean"
+          },
+          "snippet": {
+            "line": 359,
+            "text": "def IntegerPointMeasure.atomsList (f : K → ℝ) (μ : IntegerPointMeasure K) : List ℝ :=\n  (∑ u ∈ μ.finite_positiveSingletons.toFinset,\n    Multiset.replicate ⌊((μ.1 : Measure K) {u}).toNNReal⌋₊ (f u)).sort (· ≤ ·)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

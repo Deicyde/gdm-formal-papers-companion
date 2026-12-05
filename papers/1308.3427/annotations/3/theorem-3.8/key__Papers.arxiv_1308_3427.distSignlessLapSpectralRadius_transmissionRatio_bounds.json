@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.distSignlessLapSpectralRadius_transmissionRatio_bounds",
+        "module": "Papers.arxiv_1308_3427.DistanceSignlessBounds"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.distSignlessLapSpectralRadius_transmissionRatio_bounds",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L741-L746"
+          },
+          "snippet": {
+            "line": 741,
+            "text": "theorem distSignlessLapSpectralRadius_transmissionRatio_bounds [Nontrivial V]\n    {G : SimpleGraph V} (hG : G.Connected) :\n    minTransmissionRatioBound G ≤ G.distSignlessLapSpectralRadius ∧\n      G.distSignlessLapSpectralRadius ≤ maxTransmissionRatioBound G :="
+          }
+        }
+      }
+    }
+  ]
+}

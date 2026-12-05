@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “**Expanded $[5, 3]_3$ ternary Hamming code (Proposition 2)**: `expandedHammingGenerator`, `expandedHammingCode` (via `Matrix.generatedBy`), cardinality $27$, covering radius $1$, last-coordinate norm $N^{(5)} = 5$, acceptability of `Fin.last 4`, and normality (`isNormalCode_expandedHammingCode`).” GDM's correspondence table lists it as: **Section IV.4, Proposition 2**, amalgamated codes $\\mathcal{C}_i$ + Note 3, and **Section IV / Figure 1** comparisons.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.expandedHammingCode",
+        "module": "Papers.arxiv_2405_05845.AmalgamatedHamming"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.expandedHammingCode",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L129-L130"
+          },
+          "snippet": {
+            "line": 129,
+            "text": "def expandedHammingCode : Set (Fin 5 → ZMod 3) :=\n  (expandedHammingGenerator.generatedBy : Set (Fin 5 → ZMod 3))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

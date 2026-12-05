@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 5 (benchmark & prior)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.maternInverseOp",
+        "module": "Papers.arxiv_2011_09985.DarcyBenchmark"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.maternInverseOp",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L486-L489",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/DarcyBenchmark.lean"
+          },
+          "snippet": {
+            "line": 486,
+            "text": "def maternInverseOp {η δ : ℝ} (hη : 0 < η) (hδ : 0 < δ) :\n    Lp ℝ 2 (volume.restrict (darcyDomainOpens : Set (EuclideanSpace ℝ (Fin 2)))) →L[ℝ]\n      Lp ℝ 2 (volume.restrict (darcyDomainOpens : Set (EuclideanSpace ℝ (Fin 2)))) :=\n  η⁻¹ • TauCeti.PDE.neumannResolventL2 darcyDomainOpens (div_pos hδ hη)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

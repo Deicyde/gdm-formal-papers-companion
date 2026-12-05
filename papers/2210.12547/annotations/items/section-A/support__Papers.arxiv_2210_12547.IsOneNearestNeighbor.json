@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 4.1 Lemma 1 & Appendix A (`04_theoretical_understandings.tex:36-39`, `00_main.tex:296-306`, ): `IsOneNearestNeighbor`, `oneNearestNeighborRegressor`, `isOneNearestNeighbor_oneNearestNeighborRegressor`, `oneNearestNeighbor_accuracy_of_isDeltaCover`, `oneNearestNeighborRegressor_accuracy`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.IsOneNearestNeighbor",
+        "module": "Papers.arxiv_2210_12547.CoveringComplexity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.IsOneNearestNeighbor",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L102-L106",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.12547/Papers/arxiv_2210_12547/CoveringComplexity.lean"
+          },
+          "snippet": {
+            "line": 102,
+            "text": "def IsOneNearestNeighbor {d m N : ℕ} (yData : Fin N → EuclideanSpace ℝ (Fin d))\n    (phiData : Fin N → EuclideanSpace ℝ (Fin m))\n    (phiHat : EuclideanSpace ℝ (Fin d) → EuclideanSpace ℝ (Fin m)) : Prop :=\n  ∀ y : EuclideanSpace ℝ (Fin d), Nonempty (Fin N) →\n    ∃ i₀ : Fin N, phiHat y = phiData i₀ ∧ ∀ j : Fin N, ‖y - yData i₀‖ ≤ ‖y - yData j‖"
+          }
+        }
+      }
+    }
+  ]
+}

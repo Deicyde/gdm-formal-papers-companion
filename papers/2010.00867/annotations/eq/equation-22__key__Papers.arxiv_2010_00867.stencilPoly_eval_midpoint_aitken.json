@@ -1,0 +1,55 @@
+{
+  "id": "equation-22",
+  "kind": "equation",
+  "status": "formalized",
+  "note": "GDM's module doc says: “Section 4, Eq. (22), lines 713–739 (Aitken–Neville midpoint recurrence in the proof of Theorem 4.1): `Papers.arxiv_2010_00867.stencilPoly_eval_midpoint_aitken`.” GDM's formalization notes: ### 6. Intermediate Aitken–Neville Numerator in the Proof of Theorem 4.1 (Section 4, Eq. (22), lines 714–722) ¶ **Source location:** `rational_order_weno_ad.tex`, Section 4, Eq. (22) inside the proof of Theorem 4.1 (lines 716–717 of `arXiv:2010.00867v1`).",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.07625, 0.19108, 0.84096, 0.07155]
+      },
+      "title": "(22)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-22@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.stencilPoly_eval_midpoint_aitken",
+        "module": "Papers.arxiv_2010_00867.StencilInterpolation"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.stencilPoly_eval_midpoint_aitken",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L662-L726",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2010.00867/Papers/arxiv_2010_00867/StencilInterpolation.lean"
+          },
+          "snippet": {
+            "line": 662,
+            "text": "theorem stencilPoly_eval_midpoint_aitken {f : ℝ → ℝ} {x₀ h : ℝ} {j : ℤ} {a b : ℕ}\n    (ha : 1 ≤ a) (hb : 1 ≤ b) (hh : h ≠ 0) :\n    (stencilPoly f x₀ h j a b).eval (gridMidpoint x₀ h j) =\n      ((2 * (b : ℝ) + 1) / (2 * (a : ℝ))) *\n        (stencilPoly f x₀ h j (a - 1) (b - 1)).eval (gridMidpoint x₀ h j) +\n      ((2 * (a : ℝ) - 2 * (b : ℝ) - 1) / (2 * (a : ℝ))) *\n        (stencilPoly f x₀ h j (a - 1) b).eval (gridMidpoint x₀ h j) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

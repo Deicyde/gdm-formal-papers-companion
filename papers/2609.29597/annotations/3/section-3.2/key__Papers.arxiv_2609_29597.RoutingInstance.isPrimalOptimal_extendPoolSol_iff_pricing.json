@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.isPrimalOptimal_extendPoolSol_iff_pricing",
+        "module": "Papers.arxiv_2609_29597.MasterAndDabia"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.isPrimalOptimal_extendPoolSol_iff_pricing",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L530-L557"
+          },
+          "snippet": {
+            "line": 530,
+            "text": "theorem isPrimalOptimal_extendPoolSol_iff_pricing [Fintype C] [DecidableEq C]\n    (I : RoutingInstance C) (cFleet : ℝ) {pool₁ pool : Finset (List C)} (hsub : pool₁ ⊆ pool)\n    {x₁ : pool₁ ⊕ Unit → ℝ}\n    (hx₁ : LinearProgramming.IsPrimalFeasible (masterMatrix pool₁) I.masterRHS x₁) :\n    LinearProgramming.IsPrimalOptimal (masterMatrix pool) I.masterRHS\n        (I.masterCost cFleet pool) (extendPoolSol hsub x₁) ↔\n      ∃ (π : C → ℝ) (μ : ℝ), μ ≤ 0 ∧\n        LinearProgramming.IsDualFeasible (masterMatrix pool₁) (I.masterCost cFleet pool₁)\n          (Sum.elim π (fun _ ↦ μ)) ∧\n        (∑ v : C, π v) + (I.fleetBound : ℝ) * μ = I.masterCost cFleet pool₁ ⬝ᵥ x₁ ∧\n        ¬ ∃ r ∈ pool, I.reducedCost cFleet π μ r < 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

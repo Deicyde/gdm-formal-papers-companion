@@ -1,0 +1,58 @@
+{
+  "note": "GDM's docstring says: “Equivalence between matching all flattened step-`j` functionals `obs3PtAtStep ..”",
+  "subject": [
+    {
+      "location": {
+        "page": 17,
+        "rect": [0.14686, 0.68304, 0.7074, 0.06815]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "observation-3@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 18,
+        "rect": [0.14686, 0.26624, 0.7074, 0.08399]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "observation-3@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2407_07642.forall_obs3PtAtStep_eq_iff",
+        "module": "Papers.arxiv_2407_07642.ConvergenceAnalysis"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2407_07642.forall_obs3PtAtStep_eq_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L553-L581"
+          },
+          "snippet": {
+            "line": 553,
+            "text": "theorem forall_obs3PtAtStep_eq_iff {H : Type*} [NormedAddCommGroup H] [NormedSpace ℝ H]\n    (ι : H →L[ℝ] C1ClosureSpace Ω) (u_seq : ℕ → SevenPtStencil d)\n    (hu_cl : ∀ j, pr7Pt1 (u_seq j) ∈ closure Ω ∧ pr7Pt2 (u_seq j) ∈ closure Ω ∧\n      pr7Pt3 (u_seq j) ∈ closure Ω)\n    (ub : ThreePtDomain d) (hub : ub ∈ closure Ω) (pb : FieldVec d) (rb : ℝ) (j : ℕ) (L : H) :\n    (∀ idx : Fin ((j + 1) * d + 1),\n        obs3PtAtStep ι u_seq hu_cl ub hub j idx L = target3PtAtStep j pb rb idx) ↔\n      L ∈ affineSubspace3Pt ι u_seq hu_cl ub hub pb rb j := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (number)"
+      }
+    }
+  }
+}

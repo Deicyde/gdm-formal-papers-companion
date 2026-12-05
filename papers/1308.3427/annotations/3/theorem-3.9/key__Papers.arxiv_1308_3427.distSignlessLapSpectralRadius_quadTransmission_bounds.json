@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.distSignlessLapSpectralRadius_quadTransmission_bounds",
+        "module": "Papers.arxiv_1308_3427.DistanceSignlessBounds"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.distSignlessLapSpectralRadius_quadTransmission_bounds",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1032-L1036"
+          },
+          "snippet": {
+            "line": 1032,
+            "text": "theorem distSignlessLapSpectralRadius_quadTransmission_bounds [Nonempty V] (G : SimpleGraph V) :\n    minQuadTransmissionBound G ≤ G.distSignlessLapSpectralRadius ∧\n      G.distSignlessLapSpectralRadius ≤ maxQuadTransmissionBound G :="
+          }
+        }
+      }
+    }
+  ]
+}

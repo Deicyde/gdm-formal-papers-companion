@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.dispatchTimePFun_comp_originWaitClamp_eq",
+        "module": "Papers.arxiv_2609_29597.RouteTreesAndSplice"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.dispatchTimePFun_comp_originWaitClamp_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L755-L783"
+          },
+          "snippet": {
+            "line": 755,
+            "text": "theorem dispatchTimePFun_comp_originWaitClamp_eq {F : ℝ →. ℝ} {e_o l_o a_arc T_arc : ℝ}\n    (hF : IsNDLCF F) (hae : a_arc ≤ e_o) (hel : e_o ≤ min l_o T_arc)\n    (hH : MeetsDomainHyp F (originDomIdentity e_o l_o a_arc T_arc))\n    (hne : (F.comp (originDomIdentity e_o l_o a_arc T_arc)).Dom.Nonempty) :\n    dispatchTimePFun (F.comp (originWaitClamp e_o l_o a_arc T_arc)) =\n      dispatchTimePFun (F.comp (originDomIdentity e_o l_o a_arc T_arc)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

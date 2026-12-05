@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.blockContrastVec",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.blockContrastVec",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L852-L854"
+          },
+          "snippet": {
+            "line": 852,
+            "text": "def blockContrastVec (R : ℝ) (hR : 0 < R) (c : EuclideanSpace ℝ (Fin 2)) (κ : ℝ)\n    (q : Lp ℂ 2 (volume.restrict (Metric.ball c R))) (N : ℕ) (p : BlockSystemIndex N) : ℂ :=\n  truncatedContrastVec R hR c κ q N p.1.1 p.2"
+          }
+        }
+      }
+    }
+  ]
+}

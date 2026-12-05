@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2208_06687.enforcerPrefersWins_iff_enforcerWins",
+        "module": "Papers.arxiv_2208_06687.BoxLemma"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2208_06687.enforcerPrefersWins_iff_enforcerWins"
+          },
+          "destination": {
+            "fragment": "L476-L483"
+          },
+          "snippet": {
+            "line": 476,
+            "text": "theorem enforcerPrefersWins_iff_enforcerWins {X : Type*} [DecidableEq X] (B : Finset X)\n    {ℱ : Finset (Finset X × ℕ)} {a b : X} (hab : a ≠ b)\n    (hDom : Combinatorics.SubsetVertexDominates ℱ a b) (avoiderFirst : Bool) :\n    EnforcerPrefersWins B (fun u v ↦ u = a ∧ v = b)\n        (Combinatorics.SubsetAvoiderLoses ℱ) avoiderFirst ↔\n      Combinatorics.EnforcerWins B (Combinatorics.SubsetAvoiderLoses ℱ) avoiderFirst :="
+          }
+        }
+      }
+    }
+  ]
+}

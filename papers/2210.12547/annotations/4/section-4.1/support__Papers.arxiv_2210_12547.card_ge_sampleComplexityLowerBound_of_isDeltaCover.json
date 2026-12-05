@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 4.1 Lemma 2 & Appendix A (`04_theoretical_understandings.tex:41-43`, `00_main.tex:308-315`, lower bound of sample complexity for `ε / L`-cover): `unitBallVolume`, `unitBallVolume_pos`, `volume_closedBall_euclidean`, `sampleComplexityLowerBound`, `card_ge_sampleComplexityLowerBound_of_isDeltaCover`, `coveringNu…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.card_ge_sampleComplexityLowerBound_of_isDeltaCover",
+        "module": "Papers.arxiv_2210_12547.CoveringComplexity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.card_ge_sampleComplexityLowerBound_of_isDeltaCover",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L256-L306",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.12547/Papers/arxiv_2210_12547/CoveringComplexity.lean"
+          },
+          "snippet": {
+            "line": 256,
+            "text": "theorem card_ge_sampleComplexityLowerBound_of_isDeltaCover {d N : ℕ}\n    {Y : Set (EuclideanSpace ℝ (Fin d))} (hY : IsCompact Y)\n    {yData : Fin N → EuclideanSpace ℝ (Fin d)}\n    {L ε : ℝ} (hL : 0 < L) (hε : 0 < ε)\n    (hcov : IsDeltaCover Y yData (ε / L)) :\n    sampleComplexityLowerBound d\n      (MeasureTheory.volume (Y : Set (EuclideanSpace ℝ (Fin d)))).toReal L ε ≤ (N : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

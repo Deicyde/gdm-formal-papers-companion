@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.IsOptimal",
+        "module": "Papers.arxiv_2106_11577.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.IsOptimal",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L148-L152"
+          },
+          "snippet": {
+            "line": 148,
+            "text": "def IsOptimal (C : Set (EuclideanSpace ℝ (Fin n))) (Pξ : Measure Ξ)\n    (F : EuclideanSpace ℝ (Fin n) → Ξ → ℝ)\n    (G : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin p))\n    (xStar : EuclideanSpace ℝ (Fin n)) : Prop :=\n  xStar ∈ feasibleSet C Pξ G ∧ IsMinOn (fObj Pξ F) (feasibleSet C Pξ G) xStar"
+          }
+        }
+      }
+    }
+  ]
+}

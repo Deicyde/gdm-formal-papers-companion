@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Washington's uniform power-series limit lemma on $T$ (`main.tex`, Section 4, lines 1226–1264)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.tendsto_tsum_washingtonDisc",
+        "module": "Papers.arxiv_1201_5490.TeichmullerTwist"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.tendsto_tsum_washingtonDisc",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L559-L604",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/TeichmullerTwist.lean"
+          },
+          "snippet": {
+            "line": 559,
+            "text": "theorem tendsto_tsum_washingtonDisc {p : ℕ} {K : Type*} [NormedField K]\n    (a : ℕ → ℕ → K)\n    (hlim : ∀ n : ℕ, Tendsto (fun j : ℕ ↦ a j n) atTop (𝓝 (a 0 n)))\n    (hsum : ∀ (j : ℕ) (s : K), s ∈ washingtonDisc p K → Summable fun n : ℕ ↦ a j n * s ^ n)\n    (htail : ∀ s ∈ washingtonDisc p K, ∀ ε > 0, ∃ n₀ : ℕ, ∀ j : ℕ,\n      ‖∑' k : ℕ, a j (k + n₀) * s ^ (k + n₀)‖ < ε) :\n    ∀ s ∈ washingtonDisc p K,\n      Tendsto (fun j : ℕ ↦ ∑' n : ℕ, a j n * s ^ n) atTop (𝓝 (∑' n : ℕ, a 0 n * s ^ n)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

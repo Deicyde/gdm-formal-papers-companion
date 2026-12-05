@@ -1,0 +1,56 @@
+{
+  "id": "equation-5.39",
+  "kind": "equation",
+  "status": "formalized",
+  "note": "GDM's docstring says: “`L_f` is an isometry (Equation (5.39))”",
+  "subject": [
+    {
+      "location": {
+        "page": 17,
+        "rect": [0.14462, 0.42076, 0.71749, 0.04041]
+      },
+      "title": "(5.39)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-5.39@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stinePullbackHilbert_isometry",
+        "module": "Papers.arxiv_1807_02533.StinespringCounit"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stinePullbackHilbert_isometry",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L155-L160",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringCounit.lean"
+          },
+          "snippet": {
+            "line": 155,
+            "text": "theorem stinePullbackHilbert_isometry {A' A : Type*} [CStarAlgebra A'] [PartialOrder A']\n    [StarOrderedRing A'] [CStarAlgebra A] [PartialOrder A] [StarOrderedRing A]\n    {K : Type*} [NormedAddCommGroup K] [InnerProductSpace ℂ K] [CompleteSpace K]\n    (f : A' →⋆ₐ[ℂ] A) (φ : A →CP (K →L[ℂ] K)) :\n    Isometry (stinePullbackHilbert f φ) :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [17]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

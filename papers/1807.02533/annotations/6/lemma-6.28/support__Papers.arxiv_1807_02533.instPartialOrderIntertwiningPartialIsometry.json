@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Lemma 6.28 (part 2)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.instPartialOrderIntertwiningPartialIsometry",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.instPartialOrderIntertwiningPartialIsometry",
+            "kind": "instance"
+          },
+          "destination": {
+            "fragment": "L760-L766"
+          },
+          "snippet": {
+            "line": 760,
+            "text": "noncomputable instance instPartialOrderIntertwiningPartialIsometry {A : CAlg.{u}} {H I : Type*}\n    [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]\n    [NormedAddCommGroup I] [InnerProductSpace ℂ I] [CompleteSpace I]\n    (π : A →⋆ₐ[ℂ] (H →L[ℂ] H)) (ρ : A →⋆ₐ[ℂ] (I →L[ℂ] I)) :\n    PartialOrder (IntertwiningPartialIsometry π ρ) :=\n  PartialOrder.lift IntertwiningPartialIsometry.toPI\n    (fun _ _ h ↦ IntertwiningPartialIsometry.ext h)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

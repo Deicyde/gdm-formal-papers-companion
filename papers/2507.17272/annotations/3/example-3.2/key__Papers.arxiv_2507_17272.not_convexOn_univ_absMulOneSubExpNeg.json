@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.not_convexOn_univ_absMulOneSubExpNeg",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.not_convexOn_univ_absMulOneSubExpNeg",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L394-L428"
+          },
+          "snippet": {
+            "line": 394,
+            "text": "theorem not_convexOn_univ_absMulOneSubExpNeg :\n    ¬ ConvexOn ℝ Set.univ absMulOneSubExpNeg := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.fsdaK1LH",
+        "module": "Papers.arxiv_2107_11708.FSDA"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.fsdaK1LH"
+          },
+          "destination": {
+            "fragment": "L866-L867"
+          },
+          "snippet": {
+            "line": 866,
+            "text": "noncomputable def fsdaK1LH (init : BandedLRInit N ma) : Matrix (Fin N) (Fin (ma + ma)) ℝ :=\n  finFromCols init.l20 (fsdaDAtHGH init.dA0 init.dG0 init.dH0 * init.l10)"
+          }
+        }
+      }
+    }
+  ]
+}

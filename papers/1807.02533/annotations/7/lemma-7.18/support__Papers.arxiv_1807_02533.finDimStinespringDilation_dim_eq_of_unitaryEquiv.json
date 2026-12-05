@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…equivalence between tensor spaces $\\mathbb{C}^n \\otimes \\mathbb{C}^p$ and $\\mathbb{C}^n \\otimes \\mathbb{C}^q$ with `0 < n` forces equal multiplicities `p = q` (Lemma 7.18 / Theorem 7.30).” GDM's formalization note: **Lemma 7.18 (`finDimStinespringDilation_iso`)**: Notation 2.1 sets $\\mathbb{N} = \\{1, 2, 3, \\dots\\}$, under which Lemma 7.18 states the existence of a multiplicity $p \\in \\mathbb{N}$ and a unitary $R : \\mathcal{H} \\to \\mathbb{C}^n \\otimes \\mathbb{C}^p$ for every finite-dimensional Stinespring representation $(\\mathbb{C}^k, \\mathcal{H}, \\pi, V)$ of an OCP map $\\varphi : \\mathcal{M}_n(\\mathbb{C}) \\leadsto \\mathcal{B}(\\mathbb{C}^k)$. At the zero-space boundary ($\\varphi = 0$ and $\\mathcal{H} = \\{0\\}$), the dimension identity $\\dim \\mathcal{H} = np$ with $n \\ge 1$ forces $p = 0$. In `Papers/arxiv_1807_02533/Commutants.lean`, `finDimStinespringDilation_iso` allows $p : \\mathbb{N}$ (including $p = 0$ when $\\mathcal{H}$ is trivial) and records the exact positivity condition `Nontrivial S.hilbert → 0 < p`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.finDimStinespringDilation_dim_eq_of_unitaryEquiv",
+        "module": "Papers.arxiv_1807_02533.Commutants"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.finDimStinespringDilation_dim_eq_of_unitaryEquiv",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L548-L592"
+          },
+          "snippet": {
+            "line": 548,
+            "text": "theorem finDimStinespringDilation_dim_eq_of_unitaryEquiv {n p q : ℕ} (hn : 0 < n)\n    (U : HilbertTensor ℂ (EuclideanSpace ℂ (Fin n)) (EuclideanSpace ℂ (Fin p)) ≃ₗᵢ[ℂ]\n      HilbertTensor ℂ (EuclideanSpace ℂ (Fin n)) (EuclideanSpace ℂ (Fin q))) :\n    p = q := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

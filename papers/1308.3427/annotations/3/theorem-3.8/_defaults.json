@@ -1,0 +1,37 @@
+{
+  "id": "theorem-3.8",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's module doc says: “`\\label{thm 3.2}` (Theorem 3.8, lines 435–458): `transmissionRatioTerm`, `minTransmissionRatioBound`, `maxTransmissionRatioBound`, `distSignlessLapSpectralRadius_transmissionRatio_bounds`, `distSignlessLapSpectralRadius_eq_min_or_max_transmissionRatioBound_iff`, `distSignlessLapSpectralRadius_eq_min_or_max_transmissio…” GDM's formalization note: **Non-degenerate vertex count (`[Nontrivial V]`, $n \\ge 2$) for degree and transmission denominators**: In Corollary 2.8, Theorem 3.6, and Theorem 3.8, the formulas divide by $d_i d_j$ or $\\mathcal{D}_i \\mathcal{D}_j$. On a connected graph with `[Nontrivial V]` ($n \\ge 2$), every vertex has strictly positive degree (`degree_pos_of_connected`) and strictly positive transmission (`SimpleGraph.Connected.transmission_pos`), avoiding division by zero on $K_1$.",
+  "subject": {
+    "location": {
+      "page": 7,
+      "rect": [0.1122, 0.78788, 0.7756, 0.05387]
+    },
+    "title": "Theorem 3.8",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "theorem-3.8@0"
+      }
+    }
+  },
+  "object": {
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1308.3427/Papers/arxiv_1308_3427/DistanceSignlessBounds.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

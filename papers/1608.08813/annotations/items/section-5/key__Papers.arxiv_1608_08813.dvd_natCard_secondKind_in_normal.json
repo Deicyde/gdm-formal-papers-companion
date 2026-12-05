@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Section 5 (Second-kind subgroups are divisible by $p$) (`main.tex:1668-1680`)” GDM's correspondence table lists it as: § 5 (`main.tex:1475-1845`, Thms I–II, Eq. `(4.)`); § 5 (`main.tex:1854-2119`, Eq. `(7.)`, Thm III).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.dvd_natCard_secondKind_in_normal",
+        "module": "Papers.arxiv_1608_08813.NormalPSubgroups"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.dvd_natCard_secondKind_in_normal",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L650-L722",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/NormalPSubgroups.lean"
+          },
+          "snippet": {
+            "line": 650,
+            "text": "theorem dvd_natCard_secondKind_in_normal {H : Type*} [Group H] [Finite H]\n    {p κ : ℕ} (hp : p.Prime) (G : Subgroup H) [G.Normal] :\n    p ∣ Nat.card {Q : Subgroup H | Nat.card Q = p ^ κ ∧ Q ≤ G ∧ IsSecondKind p Q} := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

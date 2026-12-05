@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.continuationBFGSRun",
+        "module": "Papers.arxiv_2011_09985.SmoothingPenalty"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.continuationBFGSRun",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L858-L860"
+          },
+          "snippet": {
+            "line": 858,
+            "text": "noncomputable def continuationBFGSRun {Z : Type*} (innerSolve : ℝ → ℝ → Z → Z)\n    (fHat : Z → ℝ) (z0 : Z) (β0 γ0 σβ σγ α ε_out : ℝ) (l_max : ℕ) : Z × ℝ × ℝ × ℕ :=\n  continuationBFGSIter innerSolve fHat α ε_out σβ σγ l_max (l_max + 1) z0 β0 γ0 0"
+          }
+        }
+      }
+    }
+  ]
+}

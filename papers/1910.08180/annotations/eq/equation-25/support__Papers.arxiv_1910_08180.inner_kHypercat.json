@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.inner_kHypercat",
+        "module": "Papers.arxiv_1910_08180.KHypercatStates"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.inner_kHypercat",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1057-L1151"
+          },
+          "snippet": {
+            "line": 1057,
+            "text": "theorem inner_kHypercat {p q : ℕ} {α : Fin p → ℝ} {β : Fin q → ℝ}\n    (hα : ∀ i, 0 < α i) (hβ : ∀ m, 0 < β m) {k j l : ℕ} (hk : 1 ≤ k) (hjk : j < k)\n    (hlk : l < k) {z z' : ℂ} (hz0 : z ≠ 0 ∨ j = 0) (hz'0 : z' ≠ 0 ∨ l = 0)\n    (hz : Summable (fun n : ℕ ↦ (‖z‖ ^ 2) ^ (n * k + j) / hypergeomRho α β (n * k + j)))\n    (hz' : Summable (fun n : ℕ ↦ (‖z'‖ ^ 2) ^ (n * k + l) / hypergeomRho α β (n * k + l))) :\n    ⟪kHypercat α β k j z, kHypercat α β k l z'⟫_ℂ =\n      if j = l then\n        kHypercatSeries α β k j (starRingEnd ℂ z * z') /\n          (Real.sqrt (kHypercatNorm α β k j (‖z‖ ^ 2) *\n            kHypercatNorm α β k l (‖z'‖ ^ 2)) : ℂ)\n      else 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

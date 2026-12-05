@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Lemma 3.7(3)” GDM's correspondence table lists it as: Lemma 3.7 (`L386-418`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.lemma_3_7_part3",
+        "module": "Papers.arxiv_1701_01282.GroupLike"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.lemma_3_7_part3"
+          },
+          "destination": {
+            "fragment": "L460-L476"
+          },
+          "snippet": {
+            "line": 460,
+            "text": "theorem lemma_3_7_part3 (e f : S) :\n    downClosure {z : S | ∃ s : S, z = s * f} ∩ downClosure {z : S | ∃ s : S, z = e * s} =\n      downClosure {z : S | ∃ s : S, z = e * s * f} := by"
+          }
+        }
+      }
+    }
+  ]
+}

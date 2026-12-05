@@ -1,0 +1,55 @@
+{
+  "id": "theorem-2",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Theorem 2 (`thm:main2`)”",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.19507, 0.38163, 0.61099, 0.11006]
+      },
+      "title": "Theorem 2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2401_02507.hilbertOp_bounded_iff",
+        "module": "Papers.arxiv_2401_02507.HilbertOperatorLp"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2401_02507.hilbertOp_bounded_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L797-L804",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2401.02507/Papers/arxiv_2401_02507/HilbertOperatorLp.lean"
+          },
+          "snippet": {
+            "line": 797,
+            "text": "theorem hilbertOp_bounded_iff {Φ : ℝ → ℝ} (hΦ : IsAdmissibleGrowth Φ)\n    {α β p : ℝ} (hα : -1 < α) (hβ : -1 < β) (hp : 1 ≤ p) (ε : Bool × Bool) (k : ℝ) :\n    IsHilbertOpBounded Φ ε k α β p ↔ α + 1 < p * (β + 1) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

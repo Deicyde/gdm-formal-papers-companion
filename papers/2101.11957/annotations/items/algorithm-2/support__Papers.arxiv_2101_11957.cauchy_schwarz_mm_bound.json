@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Eqs. (31)–(37) and Algorithm 2: `antennaSliceVec`, `realFormVec`, `re_dotProduct_eq_sum_realFormVec`, `mem_sharedVecFeasibleSet_iff_realFormVec`, `normSq_realFormVec_eq`, `cauchy_schwarz_mm_bound`, `mmClosedFormUpdate`, `mmClosedFormUpdate_mem_sharedVecFeasibleSet`, `isMaxOn_mmClosedFormUpdate`, `isMinOn_sharedMajoran…” GDM's correspondence table lists it as: Section IV.B (Eqs. (19)–(37), Lemma 1, Algorithm 2).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.cauchy_schwarz_mm_bound",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.cauchy_schwarz_mm_bound",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1102-L1122",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/SharedWMMSE.lean"
+          },
+          "snippet": {
+            "line": 1102,
+            "text": "theorem cauchy_schwarz_mm_bound {Nt K : ℕ} {Pt : ℝ} {pv : Fin (K * Nt) → ℂ}\n    (hpv : pv ∈ sharedVecFeasibleSet Nt K Pt) (qhat : Fin (K * Nt) → ℂ) :\n    RCLike.re (star pv ⬝ᵥ qhat) ≤\n      Real.sqrt (Pt / (Nt : ℝ)) *\n        ∑ j : Fin Nt, Real.sqrt (∑ k : Fin K, ‖antennaSliceVec qhat j k‖ ^ 2) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

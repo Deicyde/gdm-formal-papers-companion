@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “**Appendix A (`HrGH.tex` lines 1467, 1483, 1498, 1511, 1557, 1572)**: `appAWitnessInit`, `appAD0AtGHG`, `appALitDeflateL2G`, `appARepDeflateL2G`, `appALitDeflateL22A`, `appendixA_typo_GHG_vs_HGH`, `appendixA_typo_L22A`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.appALitDeflateL22A",
+        "module": "Papers.arxiv_2107_11708.Errata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.appALitDeflateL22A",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L216-L227",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/Errata.lean"
+          },
+          "snippet": {
+            "line": 216,
+            "text": "noncomputable def appALitDeflateL22A {N ma : ℕ} (init : BandedLRInit N ma) :\n    Matrix (Fin N) (Fin (7 * ma)) ℝ :=\n  let s1 := fsdaBandedStep init.dA0 init.dG0 init.dH0\n  let d0_AGH := fsdaDAGH init.dA0 init.dG0 init.dH0\n  let d0_AGHG := fsdaDAGHG init.dA0 init.dG0 init.dH0\n  let d0_AT_HG := fsdaDAtHG init.dA0 init.dG0 init.dH0\n  let d0_AT_HGH := fsdaDAtHGH init.dA0 init.dG0 init.dH0\n  let d1_AT_HG := fsdaDAtHG s1.1 s1.2.1 s1.2.2\n  let d1_AT_HGH := fsdaDAtHGH s1.1 s1.2.1 s1.2.2\n  blockCols ![init.l20, d0_AT_HG * init.l20, d1_AT_HG * init.l20,\n    d1_AT_HG * (d0_AT_HGH * init.l10), d1_AT_HGH * init.l10, d1_AT_HGH * (d0_AGHG * init.l20),\n    fsdaDAGH s1.1 s1.2.1 s1.2.2 * (d0_AGH * init.l10)]",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Example 1 (`fig:qbf`, `main.tex:287–351`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.example1Matrix",
+        "module": "Papers.arxiv_2509_14091.QBFExpanded"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.example1Matrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L948-L949"
+          },
+          "snippet": {
+            "line": 948,
+            "text": "def example1Matrix : CNF ℕ :=\n  [[(0, false), (1, false), (3, true)], [(0, true), (2, false)], [(2, false), (1, true)]]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

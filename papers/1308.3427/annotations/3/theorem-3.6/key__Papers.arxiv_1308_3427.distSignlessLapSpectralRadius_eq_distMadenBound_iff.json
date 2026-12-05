@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README says: “**Theorem 3.6 (`\\label{thm 3.7}`, lines 408–418)**: Although Theorem 2.6 requires $r_i + s_i / r_i$ constant rather than equal row sums for general zero-diagonal irreducible matrices, in $A = \\mathcal{D}(G)$ of a connected graph on $n \\ge 2$ vertices every off-diagonal distance $d_G(u, v)$ ($u \\ne v$) is strictly posi…” GDM's formalization notes: **Non-degenerate vertex count (`[Nontrivial V]`, $n \\ge 2$) for degree and transmission denominators**: In Corollary 2.8, Theorem 3.6, and Theorem 3.8, the formulas divide by $d_i d_j$ or $\\mathcal{D}_i \\mathcal{D}_j$. On a connected graph with `[Nontrivial V]` ($n \\ge 2$), every vertex has strictly positive degree (`degree_pos_of_connected`) and strictly positive transmission (`SimpleGraph.Connected.transmission_pos`), avoiding division by zero on $K_1$. ¶ **Theorem 3.6 (`\\label{thm 3.7}`, lines 408–418)**: Although Theorem 2.6 requires $r_i + s_i / r_i$ constant rather than equal row sums for general zero-diagonal irreducible matrices, in $A = \\mathcal{D}(G)$ of a connected graph on $n \\ge 2$ vertices every off-diagonal distance $d_G(u, v)$ ($u \\ne v$) is strictly positive, which forces $\\mathcal{D}_u + T_u / \\mathcal{D}_u$ constant if and only if $G$ is transmission-regular (`forall_transmission_add_div_eq_iff_isTransmissionRegular`). Thus Theorem 3.6 holds verbatim as stated (`distSignlessLapSpectralRadius_eq_distMadenBound_iff`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.distSignlessLapSpectralRadius_eq_distMadenBound_iff",
+        "module": "Papers.arxiv_1308_3427.DistanceSignlessBounds"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.distSignlessLapSpectralRadius_eq_distMadenBound_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L359-L367"
+          },
+          "snippet": {
+            "line": 359,
+            "text": "theorem distSignlessLapSpectralRadius_eq_distMadenBound_iff [Nontrivial V]\n    {G : SimpleGraph V} (hG : G.Connected) :\n    G.distSignlessLapSpectralRadius = distMadenBound G ↔ IsTransmissionRegular G := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.IsSharedFeasible",
+        "module": "Papers.arxiv_2101_11957.SystemModel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.IsSharedFeasible",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1029-L1030"
+          },
+          "snippet": {
+            "line": 1029,
+            "text": "def IsSharedFeasible (Nt K : ℕ) (Pt : ℝ) (Pcheck : Matrix (Fin Nt) (Fin K) ℂ) : Prop :=\n  ∀ i : Fin Nt, (Pcheck * Pcheckᴴ) i i = ((Pt / (Nt : ℝ) : ℝ) : ℂ)"
+          }
+        }
+      }
+    }
+  ]
+}

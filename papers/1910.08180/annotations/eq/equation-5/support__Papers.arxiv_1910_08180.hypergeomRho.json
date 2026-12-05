@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.hypergeomRho",
+        "module": "Papers.arxiv_1910_08180.NonlinearOscillator"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.hypergeomRho",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L417-L419"
+          },
+          "snippet": {
+            "line": 417,
+            "text": "def hypergeomRho {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ) (n : ℕ) : ℝ :=\n  (n.factorial : ℝ) * (∏ j, (ascPochhammer ℝ n).eval (β j)) /\n    (∏ i, (ascPochhammer ℝ n).eval (α i))"
+          }
+        }
+      }
+    }
+  ]
+}

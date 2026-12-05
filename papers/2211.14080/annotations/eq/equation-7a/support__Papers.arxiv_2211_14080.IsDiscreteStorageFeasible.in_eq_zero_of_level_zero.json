@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsDiscreteStorageFeasible.in_eq_zero_of_level_zero",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsDiscreteStorageFeasible.in_eq_zero_of_level_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L627-L631"
+          },
+          "snippet": {
+            "line": 627,
+            "text": "theorem IsDiscreteStorageFeasible.in_eq_zero_of_level_zero {N T : ℕ} {g : StorageGrid N}\n    {s : DiscreteStorageSchedule N T} (h : IsDiscreteStorageFeasible g s)\n    {n : Fin N} (t : Fin T) (hzero : g.levelEnergy n = 0) :\n    s.pIn n t = 0 :="
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README says: “`IsRGoodTuple` and `lemma_rgood` (Lemma 11)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.IsRGoodTuple",
+        "module": "Papers.arxiv_1009_2384.UpperBoundLemmas"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.IsRGoodTuple",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L164-L165"
+          },
+          "snippet": {
+            "line": 164,
+            "text": "def IsRGoodTuple {α : Type*} {d : ℕ} (r : ℕ) (S : Fin d → Finset α) : Prop :=\n  ∃ f : Fin r → Fin d, Function.Injective f ∧ Pairwise (Disjoint on fun j ↦ S (f j))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

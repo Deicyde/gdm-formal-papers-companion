@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section I, Eq. (1): `fAnnihilationOp`, `fCreationOp`, `fNumberOp`, `fHamiltonian`, `adjoint_fAnnihilationOp`, `fHamiltonian_fockKet`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.adjoint_fAnnihilationOp",
+        "module": "Papers.arxiv_1910_08180.FockSpace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.adjoint_fAnnihilationOp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L707-L736",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/FockSpace.lean"
+          },
+          "snippet": {
+            "line": 707,
+            "text": "theorem adjoint_fAnnihilationOp (f : ℕ → ℂ) :\n    (fAnnihilationOp f).adjoint = fCreationOp f := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

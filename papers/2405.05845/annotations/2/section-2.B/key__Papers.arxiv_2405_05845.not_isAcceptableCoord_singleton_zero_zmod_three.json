@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.not_isAcceptableCoord_singleton_zero_zmod_three",
+        "module": "Papers.arxiv_2405_05845.AmalgamatedBridge"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.not_isAcceptableCoord_singleton_zero_zmod_three",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L245-L250"
+          },
+          "snippet": {
+            "line": 245,
+            "text": "theorem not_isAcceptableCoord_singleton_zero_zmod_three :\n    ¬ InformationTheory.IsAcceptableCoord ({0} : Set (Fin 1 → ZMod 3)) 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

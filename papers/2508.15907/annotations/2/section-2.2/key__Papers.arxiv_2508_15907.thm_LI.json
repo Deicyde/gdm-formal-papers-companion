@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Theorem `thm:LI` (`eq:thm-LI`) (`arXiv:2508.15907v1`, Section 2.2)” GDM's correspondence table lists it as: §2.2, §3.5 `thm:DoC`, `eq:thm-DoC`; §2.2, §3.6 `thm:LI_swap`, `thm:LI`, `eq:thm-LI`; §2.2 Corollary (i) infinite-volume dynamics; §2.2 Corollary (i)–(iv) thermodynamic limit & KMS.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.thm_LI",
+        "module": "Papers.arxiv_2508_15907.LocalIndistinguishability"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.thm_LI",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L946-L964",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/LocalIndistinguishability.lean"
+          },
+          "snippet": {
+            "line": 946,
+            "text": "theorem thm_LI (D q R : ℕ) [NeZero q] :\n    ∃ a ∈ Set.Ioo (0 : ℝ) 1, ∃ C₁ > (0 : ℝ), ∃ C₂ > (0 : ℝ), ∃ ξ > (0 : ℝ),\n      ∀ (Λ Λ' : Finset (Lattice D)) (hΛ' : Λ' ⊆ Λ)\n        (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n        (v : (x : Lattice D) → LocalAlg (latticeBall R x) q)\n        (hh : ∀ x, IsGappedOnSite (h x))\n        (hfb : IsRelFormBounded R h v a)\n        (β : ℝ), 0 ≤ β →\n        ∀ (Y : Finset (Lattice D)) (hY : Y ⊆ Λ'), IsRConnected R Y →\n        ∀ (B : LocalAlg Y q),\n        ‖gibbsExp R h v Λ (isHermitian_H (fun x ↦ (hh x).isHermitian) hfb.isHermitian Λ) β\n            (TauCeti.QuantumSpin.inclusion (hY.trans hΛ') B) -\n          gibbsExp R h v Λ' (isHermitian_H (fun x ↦ (hh x).isHermitian) hfb.isHermitian Λ') β\n            (TauCeti.QuantumSpin.inclusion hY B)‖ ≤\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

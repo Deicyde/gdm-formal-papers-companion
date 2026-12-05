@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Theorem 1 (lines 71--83) and proof steps (Equations (1)--(2), lines 85--126): `MeasureTheory.exists_gaussianTranslateLp_sum_lt`, `MeasureTheory.exists_l2_integral_sub_gaussian_sum_lt`, `MeasureTheory.dense_span_gaussianTranslateLp_Ici`, `MeasureTheory.dense_span_range_gaussianTranslateLp`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.dense_span_range_gaussianTranslateLp",
+        "module": "Papers.arxiv_0805_3795.MainTheorem"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.dense_span_range_gaussianTranslateLp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L671-L675",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0805.3795/Papers/arxiv_0805_3795/MainTheorem.lean"
+          },
+          "snippet": {
+            "line": 671,
+            "text": "theorem dense_span_range_gaussianTranslateLp :\n    Dense ((Submodule.span ℝ (Set.range gaussianTranslateLp)) :\n      Set (Lp ℝ 2 (volume : Measure ℝ))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

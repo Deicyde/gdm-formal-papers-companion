@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.sec5_residual_deflation_repaired",
+        "module": "Papers.arxiv_2107_11708.Errata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.sec5_residual_deflation_repaired",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L817-L828"
+          },
+          "snippet": {
+            "line": 817,
+            "text": "theorem sec5_residual_deflation_repaired {N ma tail : ℕ} (init : BandedLRInit N ma)\n    {dH : Matrix (Fin N) (Fin N) ℝ} {lH : Matrix (Fin N) (Fin (ma + tail)) ℝ}\n    {kH : Matrix (Fin (ma + tail)) (Fin (ma + tail)) ℝ}\n    (hdH : dH.PosSemidef) (hdG0 : init.dG0.PosSemidef) (hkH : kH.IsSymm)\n    (hHk : (dH + lH * kH * lHᵀ).PosSemidef)\n    (hlH : ∀ (i : Fin N) (j : Fin ma), lH i (Fin.castAdd tail j) = init.l20 i j) :\n    (∀ {i j : Fin (ma + tail)}, ¬ ((i : ℕ) < ma ∧ (j : ℕ) < ma) →\n        resHatKAtHGHA init dH lH kH i j = -kH i j) ∧\n      dareResidual init.toA init.toG init.toH (dH + lH * kH * lHᵀ) =\n        resBand init dH + resLRd init dH lH * resKRd init dH lH kH * (resLRd init dH lH)ᵀ :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

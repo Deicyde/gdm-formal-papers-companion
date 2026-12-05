@@ -1,0 +1,55 @@
+{
+  "id": "claim-5.14",
+  "kind": "claim",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Claim 5.14 (`main.tex:620–656`)”",
+  "subject": [
+    {
+      "location": {
+        "page": 17,
+        "rect": [0.09193, 0.54394, 0.81726, 0.02375]
+      },
+      "title": "Claim 5.14",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "claim-5.14@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph.reachable_prod_top_iff",
+        "module": "Papers.arxiv_1309_2191.TopLevelMag"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph.reachable_prod_top_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L167-L202",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1309.2191/Papers/arxiv_1309_2191/TopLevelMag.lean"
+          },
+          "snippet": {
+            "line": 167,
+            "text": "theorem reachable_prod_top_iff {h : ℕ} {G₁ G₂ : HypercubeGraph h}\n    (h1 : G₁.IsSquareCommutative) (h2 : G₂.IsSquareCommutative)\n    {u : (G₁.prod G₂).V} (hu : u ∈ (G₁.prod G₂).piece ∅)\n    {v : (G₁.prod G₂).V} (hv : v ∈ (G₁.prod G₂).piece Finset.univ) :\n    (G₁.prod G₂).Reachable u v ↔ G₁.Reachable u.1.1 v.1.1 ∧ G₂.Reachable u.1.2 v.1.2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [17]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

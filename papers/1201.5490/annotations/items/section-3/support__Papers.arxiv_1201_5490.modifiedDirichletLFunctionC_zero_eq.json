@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 3, Theorem 9 (lines 1181–1189): `modifiedPartialZetaC_zero`, `modifiedDirichletLFunctionC_zero_eq`, `modifiedDirichletLFunctionC_zero_eq_range`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedDirichletLFunctionC_zero_eq",
+        "module": "Papers.arxiv_1201_5490.ComplexLValues"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedDirichletLFunctionC_zero_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L314-L320",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ComplexLValues.lean"
+          },
+          "snippet": {
+            "line": 314,
+            "text": "theorem modifiedDirichletLFunctionC_zero_eq {d F : ℕ} (χ : DirichletCharacter ℂ d)\n    (q q_α w : ℂ) (hqF : 1 + q ^ F ≠ 0) (hwF : w ^ F ≠ -1) :\n    modifiedDirichletLFunctionC χ F q q_α w 0 =\n      ((1 + q) / (1 + w ^ F)) * ∑ a ∈ Finset.Icc 1 F, (-1 : ℂ) ^ a * χ a * w ^ a := by"
+          }
+        }
+      }
+    }
+  ]
+}

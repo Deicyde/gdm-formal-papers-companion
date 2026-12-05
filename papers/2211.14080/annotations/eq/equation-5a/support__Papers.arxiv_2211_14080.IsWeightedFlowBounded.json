@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Sec. 3, Eqs. (5a)–(8) & 5-level grid (lines 349–433)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsWeightedFlowBounded",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsWeightedFlowBounded",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L256-L257"
+          },
+          "snippet": {
+            "line": 256,
+            "text": "def IsWeightedFlowBounded {N : ℕ} (weights flows : Fin N → ℝ) (totalMax : ℝ) : Prop :=\n  ∑ n : Fin N, flows n * weights n ≤ totalMax"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

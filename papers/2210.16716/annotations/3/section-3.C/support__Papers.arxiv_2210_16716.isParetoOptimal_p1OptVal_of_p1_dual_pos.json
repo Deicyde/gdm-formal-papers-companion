@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section III-C (Line 183 Pareto boundary surface): `isParetoOptimal_p1OptVal_of_p1_dual_pos`, `isParetoOptimal_p1OptVal_of_active_unique`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.isParetoOptimal_p1OptVal_of_p1_dual_pos",
+        "module": "Papers.arxiv_2210_16716.ParetoAndDuality"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.isParetoOptimal_p1OptVal_of_p1_dual_pos",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L458-L488",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/ParetoAndDuality.lean"
+          },
+          "snippet": {
+            "line": 458,
+            "text": "theorem isParetoOptimal_p1OptVal_of_p1_dual_pos {NID NEH M L : ℕ} (NS : ℕ)\n    (hNS : 1 < NS) (hL : 0 < L)\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    {theta : ℝ} (hcos : Real.cos theta ≠ 0) {alpha : ℂ} (halpha : alpha ≠ 0)\n    {sigmaSSq sigmaIDSq P GammaEH GammaS : ℝ} (hsigmaS : 0 < sigmaSSq) (hGammaS : 0 < GammaS)\n    {S_opt : Matrix (Fin M) (Fin M) ℂ}\n    (hS_opt : S_opt ∈ p1Feasible NS H_EH theta alpha L sigmaSSq P GammaEH GammaS)\n    {lam_star nu_star : ℝ} {Z_star : Matrix (Fin 2) (Fin 2) ℂ}\n    (hlam : 0 < lam_star) (hnu : 0 ≤ nu_star) (hZ : Z_star.PosSemidef)\n    (hZ00 : 0 < (Z_star 0 0).re)\n    (hbdd : BddAbove ((fun S ↦ p1Lagrangian NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P\n      GammaEH GammaS S lam_star nu_star Z_star) '' {S | S.PosSemidef}))\n    (heq : achievableRate H_ID sigmaIDSq S_opt =\n      p1DualFunc NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P GammaEH GammaS\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

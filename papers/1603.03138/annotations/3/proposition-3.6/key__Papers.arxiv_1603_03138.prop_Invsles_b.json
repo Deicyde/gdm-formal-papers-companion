@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Proposition 3.6(b)” GDM's correspondence table lists it as: Section 3 (Propositions 3.3, 3.6, 3.7; Definition 3.4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.prop_Invsles_b",
+        "module": "Papers.arxiv_1603_03138.Inversions"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.prop_Invsles_b"
+          },
+          "destination": {
+            "fragment": "L433-L439"
+          },
+          "snippet": {
+            "line": 433,
+            "text": "theorem prop_Invsles_b {w s t : W} (a b : ReducedWord cs w)\n    (hmove : IsSimpleBraidMove cs s t a.1 b.1) :\n    (s, t) ∈ braidPairs cs ∧\n      ∃ q : W, ∃ pre₁ suf₁ : List W,\n        cs.leftInvSeq a.1 = pre₁ ++ conjWord q (rhoWord s t) ++ suf₁ ∧\n        cs.leftInvSeq b.1 = pre₁ ++ (conjWord q (rhoWord s t)).reverse ++ suf₁ :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

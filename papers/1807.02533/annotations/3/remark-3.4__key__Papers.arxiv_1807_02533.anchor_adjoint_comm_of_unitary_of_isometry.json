@@ -1,0 +1,68 @@
+{
+  "id": "remark-3.4",
+  "kind": "remark",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Remark 3.4”",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.14013, 0.84707, 0.72197, 0.05864]
+      },
+      "title": "Remark 3.4",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "remark-3.4@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.14013, 0.10301, 0.72197, 0.02773]
+      },
+      "title": "Remark 3.4",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "remark-3.4@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.anchor_adjoint_comm_of_unitary_of_isometry",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.anchor_adjoint_comm_of_unitary_of_isometry",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L222-L247",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/AnchoredRep.lean"
+          },
+          "snippet": {
+            "line": 222,
+            "text": "theorem anchor_adjoint_comm_of_unitary_of_isometry\n    {K H L I : Type*}\n    [NormedAddCommGroup K] [InnerProductSpace ℂ K] [CompleteSpace K]\n    [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]\n    [NormedAddCommGroup L] [InnerProductSpace ℂ L] [CompleteSpace L]\n    [NormedAddCommGroup I] [InnerProductSpace ℂ I] [CompleteSpace I]\n    {V : K →L[ℂ] H} {W : L →L[ℂ] I} {T : K →L[ℂ] L} {M : H →L[ℂ] I}\n    (hT_coiso : T.comp T.adjoint = ContinuousLinearMap.id ℂ L) (hM_iso : Isometry M)\n    (hleft : M.comp V = W.comp T) :\n    T.comp V.adjoint = W.adjoint.comp M := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7, 8]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

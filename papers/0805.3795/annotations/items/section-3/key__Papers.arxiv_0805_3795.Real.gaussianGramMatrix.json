@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “§3 (Least-squares normal equations)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.Real.gaussianGramMatrix",
+        "module": "Papers.arxiv_0805_3795.LeastSquares"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.Real.gaussianGramMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L106-L110"
+          },
+          "snippet": {
+            "line": 106,
+            "text": "noncomputable def gaussianGramMatrix (N : ℕ) (t : ℝ) :\n    Matrix (Fin (N + 1)) (Fin (N + 1)) ℝ :=\n  Matrix.of fun j k ↦\n    Real.sqrt (Real.pi / 2) *\n      Real.exp (-(((k : ℝ) ^ 2 + (j : ℝ) ^ 2 - ((k : ℝ) + (j : ℝ)) ^ 2 / 2) * t ^ 2))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

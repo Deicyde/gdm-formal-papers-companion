@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Unconditional non-degenerate joint witness verifying Theorem 1.1, Corollary 1.3, and `tendsto_weakDual_of_dense_of_isEquicontinuousAtZero` o” GDM's correspondence table lists it as: Corollary 1.3 (, lines 109–131).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.witness_normAndWeakBanachSteinhaus",
+        "module": "Papers.arxiv_2302_06722.NormAndWeakBanachSteinhaus"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.witness_normAndWeakBanachSteinhaus"
+          },
+          "destination": {
+            "fragment": "L242-L308"
+          },
+          "snippet": {
+            "line": 242,
+            "text": "theorem witness_normAndWeakBanachSteinhaus :\n    ∃ (D : Set ℝ) (T : ℕ → ℝ →L[ℝ] ℝ)\n      (D_star : Set (WeakDual ℝ ℝ)) (S : ℕ → WeakDual ℝ ℝ →L[ℝ] WeakDual ℝ ℝ),\n      Dense D ∧ D ≠ Set.univ ∧ T 0 ≠ T 1 ∧\n        ((∀ x ∈ D, Tendsto (fun n ↦ T n x) atTop (𝓝 0)) ∧ BddAbove (Set.range fun n ↦ ‖T n‖)) ∧\n        (∀ x : ℝ, Tendsto (fun n ↦ T n x) atTop (𝓝 0)) ∧ Dense (toWeakSpace ℝ ℝ '' D) ∧\n        (∀ x : ℝ, Tendsto (fun n ↦ toWeakSpace ℝ ℝ (T n x)) atTop (𝓝 (toWeakSpace ℝ ℝ 0))) ∧\n        Dense D_star ∧ D_star ≠ Set.univ ∧ S 0 ≠ S 1 ∧\n        LocallyConvex.IsEquicontinuousAtZero (fun n φ ↦ S n φ) ∧\n        (∀ φ ∈ D_star, Tendsto (fun n ↦ S n φ) atTop (𝓝 0)) ∧\n        (∀ φ : WeakDual ℝ ℝ, Tendsto (fun n ↦ S n φ) atTop (𝓝 0)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

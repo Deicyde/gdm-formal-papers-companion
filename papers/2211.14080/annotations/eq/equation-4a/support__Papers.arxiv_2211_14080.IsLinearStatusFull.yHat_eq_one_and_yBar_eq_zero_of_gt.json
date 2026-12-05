@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsLinearStatusFull.yHat_eq_one_and_yBar_eq_zero_of_gt",
+        "module": "Papers.arxiv_2211_14080.StorageLinearization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsLinearStatusFull.yHat_eq_one_and_yBar_eq_zero_of_gt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L401-L409"
+          },
+          "snippet": {
+            "line": 401,
+            "text": "theorem IsLinearStatusFull.yHat_eq_one_and_yBar_eq_zero_of_gt\n    {energy level maxEnergy y yHat yBar : ℝ}\n    (hmax : 0 < maxEnergy) (hlt : level < energy)\n    (h : IsLinearStatusFull energy level maxEnergy y yHat yBar) :\n    yHat = 1 ∧ yBar = 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

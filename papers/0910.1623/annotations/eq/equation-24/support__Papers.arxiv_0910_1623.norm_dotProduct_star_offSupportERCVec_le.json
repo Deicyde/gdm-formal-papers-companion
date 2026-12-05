@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Appendix B (lines 256–338, equations (17)–(27)): `onSupportPart`, `offSupportPart`, `vecL1NormCompl_add_of_support_split`, `norm_toLp2_residual_perturbation_split`, `modBpdnObj_perturbation_sub_eq`, `maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_linfty_opNorm`,…” GDM's correspondence table lists it as: Appendix B: Perturbation splitting & local-to-global convexity (eqs. (17)–(24)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.norm_dotProduct_star_offSupportERCVec_le",
+        "module": "Papers.arxiv_0910_1623.GlobalRecovery"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.norm_dotProduct_star_offSupportERCVec_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L752-L764"
+          },
+          "snippet": {
+            "line": 752,
+            "text": "theorem norm_dotProduct_star_offSupportERCVec_le [Fintype I] [DecidableEq I]\n    [DecidableEq J] {A : Matrix I J 𝕜} {T Δ : Finset J} (hdisj : Disjoint T Δ)\n    {bTilde g : J → 𝕜} (hg : g ∈ subgradL1Compl T bTilde) (ω : J) :\n    ‖dotProduct (star (offSupportERCVec A T Δ ω)) (vecSub Δ g)‖ ≤\n      ‖WithLp.toLp 1 (offSupportERCVec A T Δ ω)‖ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

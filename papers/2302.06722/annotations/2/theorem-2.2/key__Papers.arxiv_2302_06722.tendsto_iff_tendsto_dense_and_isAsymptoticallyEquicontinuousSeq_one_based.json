@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README table says: “Theorem 2.2 (, lines 224–234)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.tendsto_iff_tendsto_dense_and_isAsymptoticallyEquicontinuousSeq_one_based",
+        "module": "Papers.arxiv_2302_06722.AsymptoticEquicontinuity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.tendsto_iff_tendsto_dense_and_isAsymptoticallyEquicontinuousSeq_one_based"
+          },
+          "destination": {
+            "fragment": "L235-L254"
+          },
+          "snippet": {
+            "line": 235,
+            "text": "theorem tendsto_iff_tendsto_dense_and_isAsymptoticallyEquicontinuousSeq_one_based\n    {D : Set X} (hD : Dense D) (T : ℕ → X →L[𝕜] Y) (g : X →L[𝕜] Y) :\n    (∀ x : X, Tendsto (fun n : {n : ℕ // 1 ≤ n} ↦ T n.1 x) atTop (𝓝 (g x))) ↔\n      (∀ x ∈ D, Tendsto (fun n : {n : ℕ // 1 ≤ n} ↦ T n.1 x) atTop (𝓝 (g x))) ∧\n        IsAsymptoticallyEquicontinuousSeq T := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

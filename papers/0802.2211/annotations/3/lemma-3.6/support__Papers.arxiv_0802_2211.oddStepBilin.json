@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Fractional step multiplier `sgn(x)` & `s_j φ²` (`Lemma 3.6`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.oddStepBilin",
+        "module": "Papers.arxiv_0802_2211.OddStepSmoothness"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.oddStepBilin",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L668-L676",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/OddStepSmoothness.lean"
+          },
+          "snippet": {
+            "line": 668,
+            "text": "def oddStepBilin {s : ℝ} (hs1 : 1 / 2 < s) (hs2 : s < 5 / 2) :\n    AnalyticCircleSobolev s 0 →L[ℂ] AnalyticCircleSobolev s 0 →L[ℂ] AnalyticCircleSobolev s 0 :=\n  LinearMap.mkContinuous₂\n    (LinearMap.mk₂ ℂ (oddStepBilinAux hs1 hs2)\n      (fun _ _ _ ↦ by ext k; simp [oddStepBilinAux])\n      (fun _ _ _ ↦ by ext k; simp [oddStepBilinAux])\n      (fun _ _ _ ↦ by ext k; simp [oddStepBilinAux])\n      (fun _ _ _ ↦ by ext k; simp [oddStepBilinAux]))\n    (oddStepSqConst s) fun u v ↦ (oddStepCoeff_memℓp_and_bound hs1 hs2 u v).2 _ rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

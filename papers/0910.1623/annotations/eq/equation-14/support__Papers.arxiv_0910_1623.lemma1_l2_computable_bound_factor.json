@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.lemma1_l2_computable_bound_factor",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.lemma1_l2_computable_bound_factor",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1226-L1270"
+          },
+          "snippet": {
+            "line": 1226,
+            "text": "theorem lemma1_l2_computable_bound_factor [Fintype I] [DecidableEq I] [Fintype J] [DecidableEq J]\n    {A : Matrix I J 𝕜} {T Δ : Finset J} (hdisj : Disjoint T Δ)\n    (hfull : HasFullColRank A (T ∪ Δ)) {γ : ℝ} (hγ : 0 ≤ γ) {y : I → 𝕜} {bTilde : J → 𝕜}\n    (hmin : IsModBpdnSupportMin A T (T ∪ Δ) γ y bTilde) :\n    ‖WithLp.toLp 2 (bTilde - genieLS A (T ∪ Δ) y)‖ ≤\n      γ * Real.sqrt Δ.card * modBpdnL2MatrixFactor A T Δ := by"
+          }
+        }
+      }
+    }
+  ]
+}

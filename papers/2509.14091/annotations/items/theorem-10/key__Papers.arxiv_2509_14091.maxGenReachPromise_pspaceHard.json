@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 10(2) (`thm:maxgrp2p`, `main.tex:790–795`)” GDM's correspondence table lists it as: Theorem 10 (`thm:maxgrp2p`, `main.tex:758–765`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.maxGenReachPromise_pspaceHard",
+        "module": "Papers.arxiv_2509_14091.QBFHardness"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.maxGenReachPromise_pspaceHard",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1382-L1389",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/QBFHardness.lean"
+          },
+          "snippet": {
+            "line": 1382,
+            "text": "theorem maxGenReachPromise_pspaceHard : PSPACEHard encMaxGenReach MaxGenReachPromise :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

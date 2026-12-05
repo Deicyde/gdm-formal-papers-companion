@@ -1,0 +1,55 @@
+{
+  "id": "equation-32",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…0(\\varepsilon, \\delta) = \\frac{5}{\\varepsilon} \\big(\\ln\\frac{4}{\\delta} + d \\ln\\frac{40}{\\varepsilon}\\big)$ for a constant target (`arXiv:2408.04406`, Appendix Eq. (32)).”",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.06754, 0.54461, 0.39869, 0.02946]
+      },
+      "title": "(32)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-32@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.constantTargetSampleBound",
+        "module": "Papers.arxiv_2408_04406.MovingTargetCertificate"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.constantTargetSampleBound",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L397-L398",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2408.04406/Papers/arxiv_2408_04406/MovingTargetCertificate.lean"
+          },
+          "snippet": {
+            "line": 397,
+            "text": "def constantTargetSampleBound (d : ℕ) (ε δ : ℝ) : ℝ :=\n  (5 / ε) * (Real.log (4 / δ) + (d : ℝ) * Real.log (40 / ε))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

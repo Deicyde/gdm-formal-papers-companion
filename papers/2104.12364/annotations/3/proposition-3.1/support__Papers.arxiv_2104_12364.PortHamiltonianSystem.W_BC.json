@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Counterexample to the literal statement of Proposition 3.1 (`JaZw20.tex:331-336`) when invertibility of `W_BC` is omitted: on the `1×1` system `sysJaKa` with `P₁ = 1`, `G₀ = 0`, `H = 1`, `W_{B,1} = W_{C,1} = 1`, `W_{B,0} = W_{C,0} = 0`, we have `G₀ᴴ = -G₀` and `phOperator` generates a `C₀`-contraction semigroup, yet `…” GDM's formalization note: **Missing invertibility of `W_BC` in Proposition 3.1** (`JaZw20.tex:331-336`, `arXiv:2104.12364v1`)",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2104_12364.PortHamiltonianSystem.W_BC",
+        "module": "Papers.arxiv_2104_12364.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2104_12364.PortHamiltonianSystem.W_BC",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L106-L107",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2104.12364/Papers/arxiv_2104_12364/Defs.lean"
+          },
+          "snippet": {
+            "line": 106,
+            "text": "def W_BC : Matrix (Fin n ⊕ Fin n) (Fin n ⊕ Fin n) ℂ :=\n  Matrix.fromBlocks sys.WB₁ sys.WB₀ sys.WC₁ sys.WC₀"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

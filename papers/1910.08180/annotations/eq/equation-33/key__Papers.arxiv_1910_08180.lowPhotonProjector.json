@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.lowPhotonProjector",
+        "module": "Papers.arxiv_1910_08180.StatisticalProperties"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.lowPhotonProjector",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L387-L388"
+          },
+          "snippet": {
+            "line": 387,
+            "text": "def lowPhotonProjector (k : ℕ) : BosonicFockSpace →L[ℂ] BosonicFockSpace :=\n  ∑ n ∈ Finset.range k, (innerSL ℂ (fockKet n)).smulRight (fockKet n)"
+          }
+        }
+      }
+    }
+  ]
+}

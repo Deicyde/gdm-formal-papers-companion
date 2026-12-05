@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Section 3 / Sylow extension (`a > 0`) (`main.tex:1180-1187`, `1342-1343`)” GDM's correspondence table lists it as: Intro, § 3 & § 4 (`main.tex:132-174, 1156-1470`, Thms I–II).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.exists_subgroup_le_card_prime_pow_succ",
+        "module": "Papers.arxiv_1608_08813.SylowCounting"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.exists_subgroup_le_card_prime_pow_succ"
+          },
+          "destination": {
+            "fragment": "L329-L334"
+          },
+          "snippet": {
+            "line": 329,
+            "text": "theorem exists_subgroup_le_card_prime_pow_succ {H : Type*} [Group H] [Finite H]\n    {p κ : ℕ} (hp : p.Prime) (hdvd : p ^ (κ + 1) ∣ Nat.card H)\n    (A : Subgroup H) (hA : Nat.card A = p ^ κ) :\n    ∃ B : Subgroup H, Nat.card B = p ^ (κ + 1) ∧ A ≤ B := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "note": "GDM's docstring says: “Theorem 3” GDM's correspondence table lists it as: **Section III-B, Def. 2**, **Example 2**, **Lemma 1**, **Theorem 3**, **Section IV** complexity evaluations.",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.07625, 0.91162, 0.41721, 0.0303]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.50654, 0.09512, 0.41721, 0.03283]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.isFeasiblePair_mul_pComplexity",
+        "module": "Papers.arxiv_2405_05845.CoefficientComplexity"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.isFeasiblePair_mul_pComplexity",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L637-L641",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2405.05845/Papers/arxiv_2405_05845/CoefficientComplexity.lean"
+          },
+          "snippet": {
+            "line": 637,
+            "text": "theorem isFeasiblePair_mul_pComplexity {p : ℕ} (hp : Nat.Prime p) (hp2 : 2 < p)\n    {A : Set ℝ} (hA : A.Finite) {α β : ℝ}\n    (hfeas : IsFeasiblePair (coeffSetFp p) α β) :\n    IsFeasiblePair A α ((pComplexity p A : ℝ) * β) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

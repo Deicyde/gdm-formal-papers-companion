@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Empty-column pivot decomposition on $J_{n+1}$ (Theorem 7, `main.tex:273-276`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.rookWeightSum_jBoard_succ_pivot",
+        "module": "Papers.arxiv_1410_0742.Convolution"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.rookWeightSum_jBoard_succ_pivot"
+          },
+          "destination": {
+            "fragment": "L854-L1006"
+          },
+          "snippet": {
+            "line": 854,
+            "text": "theorem rookWeightSum_jBoard_succ_pivot (n m j : ℕ) (s : ℝ) {q : ℝ} (hq : 0 < q) :\n    genStirling s q (n + 1) (m + j + 1) =\n      ∑ k ∈ Finset.Icc m n, if j ≤ n - k then\n        genStirling s q k m * q ^ ((k : ℝ) + ((k : ℝ) - (m : ℝ)) * (s - 1)) *\n          rookWeightSum (jPrimeBoard (n - k) ((k : ℝ) + 1 + ((k : ℝ) - (m : ℝ)) * (s - 1)))\n            (defaultRule (jPrimeBoard_height_mono (n - k) _)) s q (n - k - j)\n      else 0 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

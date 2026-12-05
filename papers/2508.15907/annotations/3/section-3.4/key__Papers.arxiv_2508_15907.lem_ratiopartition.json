@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Lemma `lem:ratiopartition` (`arXiv:2508.15907v1`, Section 3.4)” GDM's correspondence table lists it as: §3.4 `lem:ratiopartition`, §3.5 `lem:counting`, §4.1 perturbed ratio.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.lem_ratiopartition",
+        "module": "Papers.arxiv_2508_15907.PartitionAndCounting"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.lem_ratiopartition"
+          },
+          "destination": {
+            "fragment": "L232-L252"
+          },
+          "snippet": {
+            "line": 232,
+            "text": "theorem lem_ratiopartition [NeZero q] {R : ℕ}\n    {h : Lattice D → Matrix (Fin q) (Fin q) ℂ}\n    {v : (x : Lattice D) → LocalAlg (latticeBall R x) q}\n    (hh : ∀ x, (h x).IsHermitian) (hv : ∀ x, (-(v x)).PosSemidef)\n    (Λ S : Finset (Lattice D)) {β : ℝ} (hβ : 0 ≤ β) :\n    ((Z0 h Λ β).re / (Z R h v Λ β).re) *\n        ((Z R h v (Λ \\ regionClosure R Λ S) β).re / (Z0 h (Λ \\ regionClosure R Λ S) β).re) =\n      ((Z R h v (Λ \\ regionClosure R Λ S) β).re * (Z0 h (regionClosure R Λ S) β).re) /\n        (Z R h v Λ β).re ∧\n    ((Z0 h Λ β).re / (Z R h v Λ β).re) *\n        ((Z R h v (Λ \\ regionClosure R Λ S) β).re / (Z0 h (Λ \\ regionClosure R Λ S) β).re) ≤ 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

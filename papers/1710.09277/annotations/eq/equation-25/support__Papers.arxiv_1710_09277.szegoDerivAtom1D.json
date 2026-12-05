@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…he $m$-th complex derivative of the Szegő kernel $w \\mapsto (1 - \\overline{a} w)^{-1}$ realized as an element of `TauCeti.HardySpace` (Section II-C, eq. (25), line 723).” GDM's formalization notes: ### 3. WGA Remainder Recurrence Typo & Indexing Notes (Section II-B, eqs. (15) & (19), and Section II-C, eq. (25)) ¶ **Completed Szegő basis subscript (eq. (25), line 723)**: The final term is printed as $(1 - \\overline{a_1} z)^{-m_n}$ instead of $(1 - \\overline{a_n} z)^{-m_n}$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.szegoDerivAtom1D",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.szegoDerivAtom1D",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L736-L737"
+          },
+          "snippet": {
+            "line": 736,
+            "text": "def szegoDerivAtom1D (a : Metric.ball (0 : ℂ) 1) (m : ℕ) : TauCeti.HardySpace :=\n  ((m.factorial : ℂ) * (starRingEnd ℂ (a : ℂ)) ^ m) • szegoPowerAtom1D a m"
+          }
+        }
+      }
+    }
+  ]
+}

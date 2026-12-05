@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Equation (1)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1506_04502.eval_realExperiment_oneBitReduction",
+        "module": "Papers.arxiv_1506_04502.Security"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1506_04502.eval_realExperiment_oneBitReduction",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L413-L421",
+            "href": "https://github.com/google-deepmind/formal-papers-2015/blob/d1a09f942eaaff36124e16b989eb6fd3aa29d7e9/arxiv/1506.04502/Papers/arxiv_1506_04502/Security.lean"
+          },
+          "snippet": {
+            "line": 413,
+            "text": "theorem eval_realExperiment_oneBitReduction {d : ℕ} {Key Doc Addr : Type}\n    [Fintype Key] [Nonempty Key] (S : ChannelSampler Doc) (F : Key → BitVec d × Doc → Bool)\n    (tag0 tag1 : List Addr) (N₀ : BitVec d) (G : StegoOneBitAdversary Doc Addr) :\n    ProbComp.eval (PRF.realExperiment F (oneBitReduction S tag0 tag1 N₀ G)) =\n      ProbComp.eval (stegoOneBitRealExperiment S F tag0 tag1 N₀ G) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

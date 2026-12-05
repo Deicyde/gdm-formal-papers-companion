@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “**Normalization illustration for all-injective-$k$-tuple sums (Equations (11) and (12))**: on a uniform 4-outcome probability space with $d = 3$ correlated data events and logarithm base $b = 2$, summing over all $\\binom{d}{k} \\cdot k!$ (respectively $\\binom{d-1}{k} \\cdot k!$) injective $k$-tuples (`injTuples`) withou…” GDM's formalization notes: **Notation clarification for \"ordered $k$-tuples\" in Equations (11) and (12)** (`pglpm190808-evidence_vs_scores.tex`, Section 2, lines 1087–1120): ¶ In Equations (11) and (12) (lines 1087–1096 and 1112–1120), the summation index is written as \"ordered $k$-tuples\" (respectively \"ordered $k$-tuples, $j$ excluded\") alongside the binomial prefactors $\\binom{d}{k}^{-1}$ and $\\binom{d-1}{k}^{-1}$. ¶ In context—Equation (10)'s explicit $i < j$ index ordering, the binomial prefactors $\\binom{d}{k}^{-1}$ and $\\binom{d-1}{k}^{-1}$, the inner sum over cyclic permutations in Equation (11) (which would be redundant over all $k!$ orderings), and the accompanying prose at lines 1100–1103 and 1106–1110 describing averages over the $\\binom{d}{k}$ (respectively $\\binom{d-1}{k}$) subsets of cardinality $k$—\"ordered $k$-tuples\" denotes strictly index-ordered (increasing) $k$-tuples $i_1 < \\dots < i_k$, one per $k$-element subset.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.injTuples",
+        "module": "Papers.arxiv_1908_08741.MainEquivalence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.injTuples",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L320-L322"
+          },
+          "snippet": {
+            "line": 320,
+            "text": "def injTuples {α : Type*} [DecidableEq α] (S : Finset α) (k : ℕ) :\n    Finset (Fin k → α) :=\n  (Fintype.piFinset (fun _ : Fin k ↦ S)).filter Function.Injective",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

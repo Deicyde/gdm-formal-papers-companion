@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Sec. 3, Eqs. (5a)–(8) & 5-level grid (lines 349–433)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsPowerFlowBounded",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsPowerFlowBounded",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L203-L204",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2211.14080/Papers/arxiv_2211_14080/StorageFlows.lean"
+          },
+          "snippet": {
+            "line": 203,
+            "text": "def IsPowerFlowBounded (y yBar pOut pIn pOutMax pInMax : ℝ) : Prop :=\n  0 ≤ pOut ∧ pOut ≤ y * pOutMax ∧ 0 ≤ pIn ∧ pIn ≤ yBar * pInMax"
+          }
+        }
+      }
+    }
+  ]
+}

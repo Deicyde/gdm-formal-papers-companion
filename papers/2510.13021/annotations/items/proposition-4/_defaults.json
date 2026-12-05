@@ -1,0 +1,34 @@
+{
+  "id": "proposition-4",
+  "kind": "proposition",
+  "note": "GDM's module doc says: “Proposition 4: omits $\\sum \\mathbf{u}_i = 0$; `twoCellSquareMesh` under tensile boundary load gives negative primal energy below $\\mathtt{E}^*(\\mathbf{f}) = 0$. Adding multiplier $\\mu$ (`IsLagrangianDualFeasible`) restores duality.” GDM's formalization notes: ### 2. Proposition 4 (`arxiv.tex` lines 432–448): Convex Conjugate $\\mathtt{E}^*(\\mathbf{f})$ vs. Constrained Lagrangian / LP Duality ¶ ### Compiled Statement Section 2.5 (`arxiv.tex` lines 432–440) defines the convex conjugate $\\mathtt{E}^*(\\mathbf{f}) = \\sup_{\\mathbf{u} \\in V} \\{ \\langle \\mathbf{f}, \\mathbf{u} \\rangle - \\mathtt{E}(\\mathbf{u}) \\}$ for $\\mathbf{f} \\in W^2$, states the dual problem Eq. (13) as $\\max_{\\mathbf{f} \\in W^2} \\mathtt{E}^*(\\mathbf{f})$, and states in Proposition 4 (lines 444–448) that if $\\mathbf{u} \\in V$ is feasible for Eq. (10) and $\\mathbf{f}$ is feasible for Eq. (13), then $\\mathtt{E}(\\mathbf{u}) \\ge \\mathtt{E}^*(\\mathbf{f})$.",
+  "subject": {
+    "location": {
+      "page": 7,
+      "rect": [0.1122, 0.45455, 0.7756, 0.04798]
+    },
+    "title": "Proposition 4",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "proposition-4@0"
+      }
+    }
+  },
+  "object": {
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "def"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      }
+    }
+  }
+}

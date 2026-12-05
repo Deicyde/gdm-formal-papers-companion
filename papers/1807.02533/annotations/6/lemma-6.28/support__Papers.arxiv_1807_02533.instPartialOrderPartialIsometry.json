@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Lemma 6.28 (part 1)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.instPartialOrderPartialIsometry",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.instPartialOrderPartialIsometry",
+            "kind": "instance"
+          },
+          "destination": {
+            "fragment": "L715-L745"
+          },
+          "snippet": {
+            "line": 715,
+            "text": "noncomputable instance instPartialOrderPartialIsometry {H I : Type*} [NormedAddCommGroup H]\n    [InnerProductSpace ℂ H] [CompleteSpace H] [NormedAddCommGroup I] [InnerProductSpace ℂ I]\n    [CompleteSpace I] : PartialOrder (PartialIsometry H I) where\n  le L M := ∀ x ∈ initialSpace L.toCLM, M.toCLM x = L.toCLM x\n  le_refl _ _ _ := rfl\n  le_trans L M N hLM hMN x hx :=\n    (hMN x (initialSpace_le_of_eqOn L.isPartialIsometry M.isPartialIsometry hLM hx)).trans\n      (hLM x hx)\n  le_antisymm L M hLM hML := by\n    ext x\n    have hker : L.toCLM.kerᗮ = M.toCLM.kerᗮ := le_antisymm\n      (initialSpace_le_of_eqOn L.isPartialIsometry M.isPartialIsometry hLM)\n      (initialSpace_le_of_eqOn M.isPartialIsometry L.isPartialIsometry hML)\n    let x₁ : H := L.toCLM.kerᗮ.starProjection x\n    let x₀ : H := x - x₁\n    have hx₁L : x₁ ∈ L.toCLM.kerᗮ := Submodule.starProjection_apply_mem _ x\n    have hx₀L : x₀ ∈ L.toCLM.ker := by\n      have h1 : x₀ ∈ L.toCLM.kerᗮᗮ := Submodule.sub_starProjection_mem_orthogonal x\n      rw [Submodule.orthogonal_orthogonal_eq_closure,\n        IsClosed.submodule_topologicalClosure_eq L.toCLM.isClosed_ker] at h1\n      exact h1\n    have hx₀M : x₀ ∈ M.toCLM.ker := by\n      have h1 : x₀ ∈ M.toCLM.kerᗮᗮ := by\n        rw [← hker]; exact Submodule.sub_starProjection_mem_orthogonal x\n      rw [Submodule.orthogonal_orthogonal_eq_closure,\n        IsClosed.submodule_topologicalClosure_eq M.toCLM.isClosed_ker] at h1\n      exact h1\n    have hdecomp : x = x₁ + x₀ := by dsimp [x₀]; abel\n    rw [hdecomp, map_add, map_add, show L.toCLM x₀ = 0 from hx₀L, show M.toCLM x₀ = 0 from hx₀M,\n      add_zero, add_zero]\n    exact hML x₁ (by rw [initialSpace, ← hker]; exact hx₁L)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

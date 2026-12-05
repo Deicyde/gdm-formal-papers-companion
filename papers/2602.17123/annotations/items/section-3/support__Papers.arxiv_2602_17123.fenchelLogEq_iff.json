@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.fenchelLogEq_iff",
+        "module": "Papers.arxiv_2602_17123.PowerControl"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.fenchelLogEq_iff"
+          },
+          "destination": {
+            "fragment": "L70-L85"
+          },
+          "snippet": {
+            "line": 70,
+            "text": "theorem fenchelLogEq_iff {a b : ℝ} (ha : 0 < a) (hb : 0 < b) :\n    -b * a + Real.log b + 1 = -Real.log a ↔ b = a⁻¹ := by"
+          }
+        }
+      }
+    }
+  ]
+}

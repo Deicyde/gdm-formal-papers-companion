@@ -1,0 +1,55 @@
+{
+  "id": "section-3",
+  "kind": "section",
+  "note": "GDM's module doc says: “Section III intro (Pareto boundary): `IsParetoOptimal`.” GDM's correspondence table lists it as: Section III intro & Section III-A.",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.07625, 0.67677, 0.41721, 0.01431]
+      },
+      "title": "Section 3",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.IsParetoOptimal",
+        "module": "Papers.arxiv_2210_16716.Vertices"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.IsParetoOptimal",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L105-L106",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/Vertices.lean"
+          },
+          "snippet": {
+            "line": 105,
+            "text": "def IsParetoOptimal (C : Set (ℝ × ℝ × ℝ)) (pt : ℝ × ℝ × ℝ) : Prop :=\n  pt ∈ C ∧ ∀ pt' ∈ C, pt'.1 ≤ pt.1 → pt.2.1 ≤ pt'.2.1 → pt.2.2 ≤ pt'.2.2 → pt' = pt",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

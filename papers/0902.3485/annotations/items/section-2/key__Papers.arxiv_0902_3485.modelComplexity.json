@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.modelComplexity",
+        "module": "Papers.arxiv_0902_3485.Model"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.modelComplexity",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L894-L895"
+          },
+          "snippet": {
+            "line": 894,
+            "text": "@[expose] noncomputable def modelComplexity (L f c q : ℝ) : ℝ :=\n  L / ((1 - f) * c * q)"
+          }
+        }
+      }
+    }
+  ]
+}

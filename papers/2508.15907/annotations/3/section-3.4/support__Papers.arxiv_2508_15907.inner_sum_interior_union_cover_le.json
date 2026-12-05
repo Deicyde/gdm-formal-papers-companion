@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “§3.4 `lem:ratiopartition`, §3.5 `lem:counting`, §4.1 perturbed ratio”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.inner_sum_interior_union_cover_le",
+        "module": "Papers.arxiv_2508_15907.PartitionAndCounting"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.inner_sum_interior_union_cover_le"
+          },
+          "destination": {
+            "fragment": "L577-L596"
+          },
+          "snippet": {
+            "line": 577,
+            "text": "theorem inner_sum_interior_union_cover_le {D : ℕ} (R : ℕ) (Λ : Finset (Lattice D))\n    {S₀ U : Finset (Lattice D)} (hU : U ⊆ S₀) {p : ℝ} (hp : 0 ≤ p) :\n    ∑ I₀ ∈ (regionInterior R Λ).powerset, ∑ J₀ ∈ (regionInterior R Λ).powerset,\n        (if I₀ ∪ J₀ ∪ U = S₀ then p ^ (#I₀ + #J₀) else 0) ≤\n      (1 + p) ^ (2 * #U) * (2 * p * (1 + p)) ^ #(S₀ \\ U) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

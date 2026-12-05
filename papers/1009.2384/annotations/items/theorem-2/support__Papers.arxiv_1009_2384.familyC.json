@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Formalizes Theorem 2 (`eckhoff.tex:137-140, 304-390`) of Boris Bukh, *Radon partitions in convexity spaces*: for every `k ≥ 3`, setting `n := 3 * (k - 1) + 1`, the families `familyA`, `familyB`, `familyC` generate a proper nerve `counterNerve k` on `Fin n` satisfying `(N1)`–`(N3)`, containing no `k` pairwise disjoint…” GDM's formalization note: **Theorem 2 proof, single-`Â` subcase (`eckhoff.tex:365-370`)**:",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.familyC",
+        "module": "Papers.arxiv_1009_2384.Counterexample"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.familyC",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L69-L69",
+            "href": "https://github.com/google-deepmind/formal-papers-2010/blob/8ef21e87ee9c53c1abf525ad7743b416cadc8419/arxiv/1009.2384/Papers/arxiv_1009_2384/Counterexample.lean"
+          },
+          "snippet": {
+            "line": 69,
+            "text": "def familyC (x y : P) : Set (Set P) := {{x, y}} ∪ {S : Set P | S.encard = 3}"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

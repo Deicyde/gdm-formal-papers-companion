@@ -1,0 +1,32 @@
+{
+  "note": "GDM's module doc says: “Section II.B (Eqs. (6)–(8)): `sharedInterfNoise`, `sharedSINR`, `sharedRate`, `sharedWSR`, `sharedProbingPower`. Note that `sharedWSR` uses `sharedRate` per Eq. (10) rather than the notation slip printing `R^{\\text{S}}_k(\\mathbf{P}, \\mathbf{R}_{\\text{x}})` in Section II.B prose.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedProbingPower",
+        "module": "Papers.arxiv_2101_11957.SystemModel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedProbingPower"
+          },
+          "destination": {
+            "fragment": "L995-L997"
+          },
+          "snippet": {
+            "line": 995,
+            "text": "noncomputable def sharedProbingPower {Nt K : ℕ} (a : Fin Nt → ℂ)\n    (Pcheck : Matrix (Fin Nt) (Fin K) ℂ) : ℝ :=\n  Matrix.hermQuadForm (Pcheck * Pcheckᴴ) a"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

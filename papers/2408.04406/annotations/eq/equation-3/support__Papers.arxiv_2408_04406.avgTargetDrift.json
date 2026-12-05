@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.avgTargetDrift",
+        "module": "Papers.arxiv_2408_04406.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.avgTargetDrift",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L325-L327"
+          },
+          "snippet": {
+            "line": 325,
+            "text": "def avgTargetDrift [MeasurableSpace X] (P : Measure X) {m : ℕ}\n    (fSeq : Fin m → Set X) (fNext : Set X) : ℝ :=\n  ((m : ℝ)⁻¹) * ∑ i : Fin m, probDisagreement P (fSeq i) fNext"
+          }
+        }
+      }
+    }
+  ]
+}

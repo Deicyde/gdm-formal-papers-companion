@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Remark 1 (`main.tex:647–649`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.GenReachGame.evWinsMaxGenReach_iff_forall_lasso_of_isAdamOnly",
+        "module": "Papers.arxiv_2509_14091.Defs"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.GenReachGame.evWinsMaxGenReach_iff_forall_lasso_of_isAdamOnly",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1155-L1162"
+          },
+          "snippet": {
+            "line": 1155,
+            "text": "theorem evWinsMaxGenReach_iff_forall_lasso_of_isAdamOnly (hAdam : G.IsAdamOnly)\n    (u₀ : Fin G.numVerts) (k : ℕ) :\n    G.EvWinsMaxGenReachFrom u₀ k ↔\n      ∀ L : G.Lasso u₀, k ≤ (G.visitedTargets L.unroll).card := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

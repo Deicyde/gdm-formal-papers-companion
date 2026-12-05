@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Section 1 (`ll. 133–160`): `IsGrowthFunction`, `IsUpperType`, `IsLowerType`, `InClassU`, `InClassL`, `IsAdmissibleGrowth`, `weightOmega`.” GDM's correspondence table lists it as: Section 1 definitions (`ll. 93–158`, `190–194`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2401_02507.IsUpperType",
+        "module": "Papers.arxiv_2401_02507.Weights"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2401_02507.IsUpperType"
+          },
+          "destination": {
+            "fragment": "L121-L123",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2401.02507/Papers/arxiv_2401_02507/Weights.lean"
+          },
+          "snippet": {
+            "line": 121,
+            "text": "def IsUpperType (Φ : ℝ → ℝ) (p : ℝ) : Prop :=\n  IsGrowthFunction Φ ∧ 0 < p ∧\n    ∃ C : ℝ, 0 < C ∧ ∀ s, 0 < s → ∀ t, 1 ≤ t → Φ (s * t) ≤ C * t ^ p * Φ s"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

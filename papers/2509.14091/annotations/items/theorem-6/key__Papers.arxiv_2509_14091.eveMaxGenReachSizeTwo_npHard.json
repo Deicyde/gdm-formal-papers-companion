@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 6(2) (`thm:maxgrev`, `main.tex:663`)” GDM's correspondence table lists it as: Theorem 6 (`thm:maxgrev`, `main.tex:658–665`, `811`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.eveMaxGenReachSizeTwo_npHard",
+        "module": "Papers.arxiv_2509_14091.MaxGenReachEve"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.eveMaxGenReachSizeTwo_npHard",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L691-L695",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/MaxGenReachEve.lean"
+          },
+          "snippet": {
+            "line": 691,
+            "text": "theorem eveMaxGenReachSizeTwo_npHard : NPHard encMaxGenReach EveMaxGenReachSizeTwo := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

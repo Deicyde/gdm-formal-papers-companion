@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2510_13021.PolygonalPackingMesh.IsPrimalFeasible",
+        "module": "Papers.arxiv_2510_13021.PrimalEnergy"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2510_13021.PolygonalPackingMesh.IsPrimalFeasible",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L297-L297",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2510.13021/Papers/arxiv_2510_13021/PrimalEnergy.lean"
+          },
+          "snippet": {
+            "line": 297,
+            "text": "def IsPrimalFeasible (u : M.CellDisp) : Prop := M.IsNonInterpenetrating u ∧ M.HasZeroMeanDisp u"
+          }
+        }
+      }
+    }
+  ]
+}

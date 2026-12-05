@@ -1,0 +1,50 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.17756, 0.58502, 0.64161, 0.30724]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.17756, 0.16077, 0.64161, 0.22306]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.boolean_ops_eq_inf_of_complementedLattice",
+        "module": "Papers.arxiv_1409_5920.OrderCharacterizations"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.boolean_ops_eq_inf_of_complementedLattice",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L644-L652"
+          },
+          "snippet": {
+            "line": 644,
+            "text": "theorem boolean_ops_eq_inf_of_complementedLattice [ComplementedLattice D] :\n    (boolSharpOp m : B → B → B) = (· ⊓ ·) ∧\n      (boolDollarOp m : B → B → B) = (· ⊓ ·) ∧\n      (sharpOp : D → D → D) = (· ⊓ ·) ∧\n      (dollarOp : D → D → D) = (· ⊓ ·) :="
+          }
+        }
+      }
+    }
+  ]
+}

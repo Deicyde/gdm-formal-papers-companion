@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.absMulOneSubExpNeg",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.absMulOneSubExpNeg",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L325-L326"
+          },
+          "snippet": {
+            "line": 325,
+            "text": "def absMulOneSubExpNeg (x : EuclideanSpace ℝ (Fin 1)) : ℝ :=\n  |x.ofLp 0| * (1 - Real.exp (-|x.ofLp 0|))"
+          }
+        }
+      }
+    }
+  ]
+}

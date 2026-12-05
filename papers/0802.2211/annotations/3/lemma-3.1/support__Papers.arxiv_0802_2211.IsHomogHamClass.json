@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.IsHomogHamClass",
+        "module": "Papers.arxiv_0802_2211.HomogeneousPolynomials"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.IsHomogHamClass"
+          },
+          "destination": {
+            "fragment": "L256-L258",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/HomogeneousPolynomials.lean"
+          },
+          "snippet": {
+            "line": 256,
+            "text": "def IsHomogHamClass (N : ℕ) (s σ : ℝ) (r : ℕ) (f : PhaseSpace N s σ → ℝ) : Prop :=\n  ∃ S : ContinuousMultilinearMap ℝ (fun _ : Fin (r + 2) ↦ PhaseSpace N s σ) ℝ,\n    S.toMultilinearMap.IsSymmetric ∧ ∀ z, f z = S (fun _ ↦ z)"
+          }
+        }
+      }
+    }
+  ]
+}

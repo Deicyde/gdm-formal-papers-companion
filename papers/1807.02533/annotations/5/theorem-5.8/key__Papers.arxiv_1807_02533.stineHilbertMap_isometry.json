@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “When `T` is an isometry, `stineHilbertMap T` is also an isometry (Theorem 5.8 step (ii))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stineHilbertMap_isometry",
+        "module": "Papers.arxiv_1807_02533.StinespringFunctor"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stineHilbertMap_isometry",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L375-L393",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringFunctor.lean"
+          },
+          "snippet": {
+            "line": 375,
+            "text": "theorem stineHilbertMap_isometry {A : CAlg.{u}} {X Y : OCP.{u, v} A}\n    (T : X ⟶ Y) (hT : Isometry T.toCLM) :\n    Isometry (stineHilbertMap T) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…*Star forest cooperative list coloring upper bound via Theorem 3.3** (`CC.tex` line 277): $$\\ell_{\\mathcal S}(d) \\le (1 + o(1)) \\frac{\\log d}{\\log \\log d}.$$” GDM's correspondence table lists it as: Theorem 3.3 (forbidden $q$-ary tree upper bound). GDM's formalization note: **Forbidden $q$-ary Tree (`ForbiddenTree.lean`, Theorem 3.3)**: In `CC.tex` (line 269), the proof text writes \"height $h$\" where \"height $h - 1$\" is intended, as established in lines 263–267 and used immediately in the induction hypothesis on line 269.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_10968.coopListColoringNum_starForestClass_upper_bound_via_forbidden",
+        "module": "Papers.arxiv_2204_10968.ForbiddenTree"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_10968.coopListColoringNum_starForestClass_upper_bound_via_forbidden",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1163-L1173"
+          },
+          "snippet": {
+            "line": 1163,
+            "text": "theorem coopListColoringNum_starForestClass_upper_bound_via_forbidden :\n    ∀ γ : ℝ, 0 < γ → ∀ᶠ d : ℕ in atTop,\n      (coopListColoringNum starForestClass d : ℝ) ≤\n        (1 + γ) * (Real.log (d : ℝ) / Real.log (Real.log (d : ℝ))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

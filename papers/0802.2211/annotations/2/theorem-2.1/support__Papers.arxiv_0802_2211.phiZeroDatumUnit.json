@@ -1,0 +1,60 @@
+{
+  "note": "GDM's docstring says: “…nit-norm analytic-strip scaling of `φ⁰(x) = i sin x` satisfying `‖phiZeroDatumUnit s σ‖ = 1` for direct use in analytic-strip Theorems 2.1 and 2.2.” GDM's correspondence table lists it as: `Theorem 2.1` & `Remark 2.1`.",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.21569, 0.3569, 0.56863, 0.53535]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.21569, 0.15909, 0.56863, 0.10522]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.phiZeroDatumUnit",
+        "module": "Papers.arxiv_0802_2211.SpectralAliasing"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.phiZeroDatumUnit",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L108-L109",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/SpectralAliasing.lean"
+          },
+          "snippet": {
+            "line": 108,
+            "text": "@[expose] def phiZeroDatumUnit (s σ : ℝ) : AnalyticCircleSobolev s σ :=\n  ((Real.sqrt Real.pi * Real.exp σ)⁻¹ : ℝ) • phiZeroDatumAnalytic s σ",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

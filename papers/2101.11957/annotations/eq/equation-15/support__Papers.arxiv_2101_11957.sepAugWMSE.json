@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Augmented WMSE and optimal weights (Eqs. (14)–(15)): `sepAugWMSE`, `sepOptWeightLogb`, `isLeast_sepAugWMSE`, `sepAugWMSEScaled`, `isLeast_sepAugWMSEScaled`.” GDM's correspondence table lists it as: Section IV.A (Eqs. (11)–(18), Algorithm 1).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sepAugWMSE",
+        "module": "Papers.arxiv_2101_11957.SeparatedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sepAugWMSE",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L383-L386",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/SeparatedWMMSE.lean"
+          },
+          "snippet": {
+            "line": 383,
+            "text": "noncomputable def sepAugWMSE {Ntr Ntc K : ℕ} (h : Fin K → Fin Ntc → ℂ)\n    (f : Fin K → Fin Ntr → ℂ) (P : Matrix (Fin Ntc) (Fin K) ℂ)\n    (Rx : Matrix (Fin Ntr) (Fin Ntr) ℂ) (k : Fin K) (w : ℝ) (g : ℂ) : ℝ :=\n  Optimization.wmseLogb 2 w (sepMSE h f P Rx k g)"
+          }
+        }
+      }
+    }
+  ]
+}

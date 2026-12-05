@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Section 4 multicolour & hypergraph books and disproofs”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.cliqueRamsey_le_three_pow_add_one_of_multicolorBookRamsey_three_isLittleO",
+        "module": "Papers.arxiv_1808_03157.ConcludingDisproofs"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.cliqueRamsey_le_three_pow_add_one_of_multicolorBookRamsey_three_isLittleO",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L465-L477",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/ConcludingDisproofs.lean"
+          },
+          "snippet": {
+            "line": 465,
+            "text": "theorem cliqueRamsey_le_three_pow_add_one_of_multicolorBookRamsey_three_isLittleO {k : ℕ}\n    (h : (fun n : ℕ ↦ (multicolorBookRamsey 3 k n : ℝ) - (3 : ℝ) ^ k * (n : ℝ))\n      =o[Filter.atTop] (fun n : ℕ ↦ (n : ℝ))) :\n    cliqueRamsey k k ≤ 3 ^ k + 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.122, 0.84091, 0.75708, 0.07407]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.4@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.11329, 0.09848, 0.76471, 0.11448]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.4@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.seq_rate_diminishing",
+        "module": "Papers.arxiv_2507_17272.Preliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.seq_rate_diminishing"
+          },
+          "destination": {
+            "fragment": "L645-L654"
+          },
+          "snippet": {
+            "line": 645,
+            "text": "theorem seq_rate_diminishing {a b : ℕ → ℝ} {A : ℝ} (ha : ∀ k, 0 ≤ a k) (hA : 0 < A)\n    (hstep : ∀ k, a (k + 1) ≤ a k - b k * TauCeti.frankWolfeStepSize k +\n      A / 2 * TauCeti.frankWolfeStepSize k ^ 2)\n    (hab : ∀ k, a k ≤ b k) :\n    (∀ k, 1 ≤ k → a k ≤ 2 * A / (k : ℝ)) ∧\n      ∀ k (hk : 3 ≤ k),\n        (Finset.Icc (k / 2 + 2) k).inf' (Finset.nonempty_Icc.2 (by omega)) b ≤\n          8 * A / ((k : ℝ) - 2) :="
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Proposition 3.1” GDM's correspondence table lists it as: Proposition 3.1 (`L293-312`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.prop_3_1",
+        "module": "Papers.arxiv_1701_01282.GroupLike"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.prop_3_1"
+          },
+          "destination": {
+            "fragment": "L180-L186"
+          },
+          "snippet": {
+            "line": 180,
+            "text": "theorem prop_3_1 (F : Type*) [Semigroup F] :\n    IsGroupSemigroup F ↔ IsTSimpleOrderedSemigroup (FiniteSubsets F) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

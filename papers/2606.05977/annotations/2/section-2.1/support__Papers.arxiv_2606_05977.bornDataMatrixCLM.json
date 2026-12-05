@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Subsection 2.1, Eqs. `(2.1)`–`(2.2)` (`\\label{eq:exp_coeff_FF}`, `\\label{eq:forward}`): `shiftScaleContrast`, `unshiftScaleContrast`, `shiftScaleContrastEquiv`, `bornDataMatrix`, `bornDataMatrixCLM`, `bornDataMatrix_eq_hilbertSchmidtRepr`, `bornDataMatrix_eq_integral_ball_arg`, `bornDataMatrix_eq_integral_ball`, `born…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.bornDataMatrixCLM",
+        "module": "Papers.arxiv_2606_05977.BornDataMatrix"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.bornDataMatrixCLM",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L667-L672"
+          },
+          "snippet": {
+            "line": 667,
+            "text": "def bornDataMatrixCLM (R : ℝ) (c : EuclideanSpace ℝ (Fin 2)) (κ : ℝ)\n    (m n : ℤ) : Lp ℂ 2 (volume.restrict (Metric.ball c R)) →L[ℂ] ℂ :=\n  (innerSL ℂ (HilbertBasis.hilbertSchmidtRankOne\n    (MeasureTheory.modulatedCircleFourierBasis κ c)\n    (MeasureTheory.modulatedCircleFourierBasis κ c) (m, n))).comp\n    (bornForwardMap (Metric.ball c R) Metric.isBounded_ball.measure_lt_top.ne κ)"
+          }
+        }
+      }
+    }
+  ]
+}

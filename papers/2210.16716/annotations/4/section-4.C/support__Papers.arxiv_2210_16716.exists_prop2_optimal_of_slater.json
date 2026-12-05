@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section IV-C (`\\label{prop2}`, `\\eqref{P1_opt}`): `reconstructBlockCov`, `nullspaceCompletionFeasible`, `prop2_optimal_iff_nullspaceCompletionFeasible`, `exists_prop2_optimal_of_slater`, `compositeNullity_eq_zero_of_posDef`, `unique_optimal_eq_dualOptCovZeroExt_of_posDef`, `achievableRate_reconstructBlockCov_eq_zeroEx…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.exists_prop2_optimal_of_slater",
+        "module": "Papers.arxiv_2210_16716.PrimalSolution"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.exists_prop2_optimal_of_slater",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1174-L1222",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/PrimalSolution.lean"
+          },
+          "snippet": {
+            "line": 1174,
+            "text": "theorem exists_prop2_optimal_of_slater {NID NEH M : ℕ} (NS : ℕ)\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    (theta : ℝ) (alpha : ℂ) (L : ℕ) {sigmaSSq sigmaIDSq P GammaEH GammaS : ℝ}\n    (hsigmaID : 0 < sigmaIDSq)\n    (hslater : ∃ S₀, IsP1SlaterPoint NS H_EH theta alpha L sigmaSSq P GammaEH GammaS S₀) :\n    ∃ (lam_star nu_star : ℝ) (Z_star : Matrix (Fin 2) (Fin 2) ℂ)\n      (hd : (lam_star, nu_star, Z_star) ∈ p1DualDomain NS H_ID H_EH theta)\n      (S10_opt : Matrix\n        (Fin (compositeRank\n          (isHermitian_compositeMatrix NS H_EH theta lam_star nu_star hd.2.2.1.isHermitian)))\n        (Fin (compositeNullity\n          (isHermitian_compositeMatrix NS H_EH theta lam_star nu_star hd.2.2.1.isHermitian))) ℂ)\n      (S00_opt : Matrix\n        (Fin (compositeNullity\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

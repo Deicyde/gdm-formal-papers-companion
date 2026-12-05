@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Lemma 2.5 Step 2 ($2 \\times 2$ Jordan block)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.twoVarJordan_charFun_second_axis",
+        "module": "Papers.arxiv_2307_01132.JordanBlock"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.twoVarJordan_charFun_second_axis",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L994-L1030",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.01132/Papers/arxiv_2307_01132/JordanBlock.lean"
+          },
+          "snippet": {
+            "line": 994,
+            "text": "theorem twoVarJordan_charFun_second_axis\n    (μ₁ μ₂ : Measure (WithLp 2 (EuclideanSpace ℝ (Fin 1) × EuclideanSpace ℝ (Fin 1))))\n    [IsProbabilityMeasure μ₁] [IsProbabilityMeasure μ₂] (heq : TwoVarJordanEq μ₁ μ₂) :\n    ∃ x : ℝ, ∀ y₂ : ℝ,\n      charFun μ₁ (WithLp.toLp 2 (0, EuclideanSpace.single 0 y₂)) =\n        Complex.exp ((x : ℂ) * (y₂ : ℂ) * I) ∧\n      charFun μ₂ (WithLp.toLp 2 (0, EuclideanSpace.single 0 y₂)) =\n        Complex.exp ((x : ℂ) * (y₂ : ℂ) * I) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

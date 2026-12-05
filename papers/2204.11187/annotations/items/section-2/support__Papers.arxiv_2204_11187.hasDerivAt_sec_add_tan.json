@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_11187.hasDerivAt_sec_add_tan",
+        "module": "Papers.arxiv_2204_11187.SecantIntegrals"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_11187.hasDerivAt_sec_add_tan"
+          },
+          "destination": {
+            "fragment": "L143-L146"
+          },
+          "snippet": {
+            "line": 143,
+            "text": "theorem hasDerivAt_sec_add_tan {x : ℝ} (hx : Real.cos x ≠ 0) :\n    HasDerivAt (fun t => sec t + Real.tan t) (sec x * (sec x + Real.tan x)) x := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.ptcPrefixBlocks",
+        "module": "Papers.arxiv_2107_11708.PTCNext"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.ptcPrefixBlocks",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L733-L736"
+          },
+          "snippet": {
+            "line": 733,
+            "text": "def ptcPrefixBlocks {N ma : ℕ} (B : ℕ → Matrix (Fin N) (Fin ma) ℝ) :\n    ∀ k : ℕ, Matrix (Fin N) (Fin (ptcNlin ma k)) ℝ\n  | 0 => 0\n  | k + 1 => finFromCols (ptcPrefixBlocks B k) (B k)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

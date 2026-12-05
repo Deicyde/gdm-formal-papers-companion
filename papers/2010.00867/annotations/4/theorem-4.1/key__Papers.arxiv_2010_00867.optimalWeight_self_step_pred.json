@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 4, Theorem 4.1, lines 693–747 (explicit binomial formulas at `b = l - 1, l`, specializations at `l = 2` and `l = r - 1`): `Papers.arxiv_2010_00867.optimalWeight_sub_one_eq`, `Papers.arxiv_2010_00867.optimalWeight_self_step_eq`, `Papers.arxiv_2010_00867.optimalWeight_step_two_sub_one`, `Papers.arxiv_2010_00867.…” GDM's formalization notes: ### 5. Boundary Parameter Bounds in Theorem 4.1 (Section 4, Theorem 4.1 / Eq. (21), lines 693–703) ¶ **Source location:** `rational_order_weno_ad.tex`, Section 4, Theorem 4.1, Eq. (21) (lines 693–703 of `arXiv:2010.00867v1`). ¶ **Discrepancy:** Theorem 4.1 states both binomial formulas (`b = l - 1` and `b = l`) uniformly for `1 \\le l \\le r` and `0 \\le k \\le l`. In Definition 3.1, the `(a, b)`-optimal weights require `b \\le r - 1`, so the `b = l` branch requires `l \\le r - 1` (at `l = r`, the denominator `r - k` vanishes at `k = r`, and for `r = 3, l = 3` the weights over `k \\in \\{0, 1, 2\\}` equal `0, 7/16, 21/40`, summing to `77 / 80 \\ne 1`). Similarly, the `b = l - 1` branch carries the factor `(l - k) / (r - k)` and requires `k < r` to avoid the indeterminate `0 / 0` form at `l = k = r` (where the sub-stencil index `k` also leaves the valid range `0 \\le k \\le r - 1`). ¶ ### 6. Intermediate Aitken–Neville Numerator in the Proof of Theorem 4.1 (Section 4, Eq. (22), lines 714–722) ¶ **Source location:** `rational_order_weno_ad.tex`, Section 4, Eq. (22) inside the proof of Theorem 4.1 (lines 716–717 of `arXiv:2010.00867v1`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.optimalWeight_self_step_pred",
+        "module": "Papers.arxiv_2010_00867.OptimalWeights"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.optimalWeight_self_step_pred"
+          },
+          "destination": {
+            "fragment": "L975-L998",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2010.00867/Papers/arxiv_2010_00867/OptimalWeights.lean"
+          },
+          "snippet": {
+            "line": 975,
+            "text": "theorem optimalWeight_self_step_pred {r k : ℕ} (hr : 2 ≤ r) (hk : k < r) :\n    optimalWeight r (2 * r - 2) (r - 1) k =\n      ((2 * (k : ℝ)) / ((r : ℝ) - 1)) * optimalWeight r (2 * r - 1) (r - 1) k := by"
+          }
+        }
+      }
+    }
+  ]
+}

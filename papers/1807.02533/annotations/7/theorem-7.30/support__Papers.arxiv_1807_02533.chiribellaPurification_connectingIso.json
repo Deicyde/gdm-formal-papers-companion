@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…xplicit unitary-extension form of Theorem 7.30: for any matrix algebra `M_n(ℂ)`, any finite-dimensional `ℂ^k`, and any two finite-dimensional Stinespring representations `S₁, S₂` with unitarily equivalent r”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.chiribellaPurification_connectingIso",
+        "module": "Papers.arxiv_1807_02533.Purification"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.chiribellaPurification_connectingIso",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L737-L764",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/Purification.lean"
+          },
+          "snippet": {
+            "line": 737,
+            "text": "theorem chiribellaPurification_connectingIso (k n : ℕ)\n    (φ : CStarMatrix (Fin n) (Fin n) ℂ →CP\n      (EuclideanSpace ℂ (Fin k) →L[ℂ] EuclideanSpace ℂ (Fin k)))\n    (S₁ S₂ : StinespringRep.{0, 0} (A := CAlg.of (CStarMatrix (Fin n) (Fin n) ℂ))\n      ⟨EuclideanSpace ℂ (Fin k), φ⟩)\n    [FiniteDimensional ℂ S₁.hilbert] [FiniteDimensional ℂ S₂.hilbert]\n    (hrep : UnitaryEquivReps S₁.rep S₂.rep) :\n    ∃ U : S₁.hilbert ≃ₗᵢ[ℂ] S₂.hilbert,\n      connectingPartialIsometry S₁ S₂ ≤\n        ⟨U.toLinearIsometry.toContinuousLinearMap, linearIsometryEquiv_isPartialIsometry U⟩ ∧\n      IsConnectingAnRepHom S₁ S₂ U.toLinearIsometry.toContinuousLinearMap := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

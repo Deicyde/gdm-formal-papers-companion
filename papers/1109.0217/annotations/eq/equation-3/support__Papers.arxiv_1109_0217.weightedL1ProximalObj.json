@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Soft-thresholding operator, $\\ell_1$-regularized proximal optimality, and generic tight-frame iteration (Eqs. (3)–(5), lines 304–341): `vecSoftThreshold`, `softThreshold_eq_sign_mul_of_nonneg`, `vecSoftThreshold_apply_eq_sign_mul`, `weightedL1ProximalObj`, `weightedL1ProximalObj_gap`, `weightedL1ProximalObj_le_forall_…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.weightedL1ProximalObj",
+        "module": "Papers.arxiv_1109_0217.Shrinkage"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.weightedL1ProximalObj",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L716-L717"
+          },
+          "snippet": {
+            "line": 716,
+            "text": "noncomputable def weightedL1ProximalObj {M : Type*} [Fintype M] (lam w z : M → ℝ) : ℝ :=\n  (1 / 2) * ∑ k : M, (z k - w k) ^ 2 + ∑ k : M, lam k * |z k|"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

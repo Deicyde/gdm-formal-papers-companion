@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Eq. (27) (lines 948--964): `ptcUGHat`, `ptcUHHat`, `ptcUA1Hat`, `ptcUA2Hat`, `ptcKGdt`, `ptcKHdt`, `ptcKAdt`, `ptc_exact_reconstruction`.” GDM's formalization notes: ### 4. Section 4 (`HrGH.tex` line 961 Eq. (27), plus lines 815, 823, 831, 915, 941, 967): PTC Kernel and Notation ¶ #### Literal statement Eq. (27) (`HrGH.tex` line 961) defines the compressed kernel for `A_k` as $$K_k^{Adt} := \\widehat{U}_{1,k}^A K_k^{Hd} (\\widehat{U}_{2,k}^A)^\\top \\in \\mathbb{R}^{m_k^g \\times m_k^h}$$ with `\\widehat{U}_{1,k}^A = U_k^G \\oplus I_{m^a}` and `\\widehat{U}_{2,k}^A = U_k^H \\oplus I_{m^a}`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.ptcUHHat",
+        "module": "Papers.arxiv_2107_11708.PTC"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.ptcUHHat",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L506-L509",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/PTC.lean"
+          },
+          "snippet": {
+            "line": 506,
+            "text": "def ptcUHHat (nlin ma : ℕ) (UH : Matrix (Fin rh) (Fin m2H) ℝ) :\n    Matrix (Fin (nlin + rh + ma)) (Fin (nlin + m2H + ma)) ℝ :=\n  finFromBlocks (finFromBlocks (1 : Matrix (Fin nlin) (Fin nlin) ℝ) 0 0 UH) 0 0\n    (1 : Matrix (Fin ma) (Fin ma) ℝ)"
+          }
+        }
+      }
+    }
+  ]
+}

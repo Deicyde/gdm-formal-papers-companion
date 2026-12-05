@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Lemma 2.6: `compPositive`, `compCP`, `compCP_map_one`, `positiveLinearMap_map_star`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.compCP_map_one",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.compCP_map_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L245-L250"
+          },
+          "snippet": {
+            "line": 245,
+            "text": "theorem compCP_map_one {A B C : Type*} [CStarAlgebra A] [PartialOrder A] [StarOrderedRing A]\n    [CStarAlgebra B] [PartialOrder B] [StarOrderedRing B]\n    [CStarAlgebra C] [PartialOrder C] [StarOrderedRing C]\n    (ψ : B →CP C) (φ : A →CP B) (hφ : φ 1 = 1) (hψ : ψ 1 = 1) :\n    compCP ψ φ 1 = 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

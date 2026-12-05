@@ -1,0 +1,30 @@
+{
+  "id": "lemma-5",
+  "kind": "lemma",
+  "note": "GDM's module doc says: “**Same-box response lemma (Lemma 5)**: defines `BalancedBoxes` and proves that in any balanced position, whenever Enforcer claims a vertex in box `i`, any winning Avoider response in the `boxPrec`-restricted game (`enforcer_in_box_forces_restricted_avoider_same_box`), the unrestricted subset game (`enforcer_in_box_for…” GDM's formalization note: During the formalization of Tillmann Miltzow and Miloš Stojaković, *\"Avoider-Enforcer Game is NP-hard\"* (`arXiv:2208.06687v1`, `main.tex`), we identified a repairable subset-inclusion direction slip in Section 2 together with two minor typographical/notation points. All downstream results in Section 3 (Lemmas 5 and 6, and Theorem 1) hold unconditionally under the repaired dominance definitions.",
+  "subject": {
+    "location": {
+      "page": 4,
+      "rect": [0.11771, 0.66323, 0.7657, 0.05468]
+    },
+    "title": "Lemma 5",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "lemma-5@0"
+      }
+    }
+  },
+  "object": {
+    "role": "support"
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

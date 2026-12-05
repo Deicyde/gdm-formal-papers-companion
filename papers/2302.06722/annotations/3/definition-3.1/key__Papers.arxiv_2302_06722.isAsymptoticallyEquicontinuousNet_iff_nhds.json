@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Definition 3.1 (lines 305–315)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.isAsymptoticallyEquicontinuousNet_iff_nhds",
+        "module": "Papers.arxiv_2302_06722.AsymptoticEquicontinuity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.isAsymptoticallyEquicontinuousNet_iff_nhds",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L306-L311"
+          },
+          "snippet": {
+            "line": 306,
+            "text": "theorem isAsymptoticallyEquicontinuousNet_iff_nhds [IsDirected ι (· ≤ ·)] [Nonempty ι]\n    (T : ι → X →L[𝕜] Y) :\n    IsAsymptoticallyEquicontinuousNet T ↔\n      ∀ V ∈ 𝓝 (0 : Y), ∃ U ∈ 𝓝 (0 : X), ∀ x ∈ U, ∃ α₀ : ι, ∀ α ≥ α₀, T α x ∈ V := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

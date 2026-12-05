@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.distSignlessLapSpectralRadius_eq_distHongYouBound_of_iso_completeGraph",
+        "module": "Papers.arxiv_1308_3427.DistanceSignlessBounds"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.distSignlessLapSpectralRadius_eq_distHongYouBound_of_iso_completeGraph",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L567-L574"
+          },
+          "snippet": {
+            "line": 567,
+            "text": "theorem distSignlessLapSpectralRadius_eq_distHongYouBound_of_iso_completeGraph {n : ℕ}\n    {G : SimpleGraph (Fin n)} (hiso : Nonempty (G ≃g SimpleGraph.completeGraph (Fin n)))\n    (i : Fin n) :\n    G.distSignlessLapSpectralRadius = distHongYouBound G i := by"
+          }
+        }
+      }
+    }
+  ]
+}

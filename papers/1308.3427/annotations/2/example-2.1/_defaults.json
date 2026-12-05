@@ -1,0 +1,41 @@
+{
+  "id": "example-2.1",
+  "kind": "example",
+  "status": "formalized",
+  "note": "GDM's module doc says: “**Example 2.1 (lines 225–227) and `\\label{cor 2.6}` (lines 230–236)**: For the star graph $S_n$ ($n \\ge 3$) with degree sequence $(n - 1, 1, \\ldots, 1)$, each leaf has neighbor-degree sum $s_v = n - 1$ (`neighborDegreeSum_starGraph_leaf`), rather than $2n - 3$ (`neighborDegreeSum_starGraph_leaf_ne_two_mul_sub_three`).…” GDM's correspondence table lists it as: §2 (`\\label{cor 3.1}`, Example 2.1, lines 132–136, 212–237 & 341–351). GDM's formalization notes: ### 2. Section 2, Proposition 2.7 (`\\label{error1}`, lines 215–221), Example 2.1 (lines 225–227), and Corollary 2.8 (`\\label{cor 2.6}`, lines 230–236): Star Graph Neighbor-Degree Sums and Equality Characterization ¶ Example 2.1 considers the star graph $S_n$ with degree sequence $\\{n - 1, 1, \\dots, 1\\}$, writes $s_1 = n - 1$ and $s_2 = \\dots = s_n = 2n - 3$, evaluates the bound to $2n - 2$, and contrasts it with $q_1(S_n) = n$. ¶ In Example 2.1, each leaf $v_k$ ($2 \\le k \\le n$) of $S_n$ has the center $v_1$ (of degree $n - 1$) as its unique neighbor, so $s_k = \\sum_{v_m \\sim v_k} d_m = d_1 = n - 1$ rather than $2n - 3$ (which differs from $n - 1$ for every $n \\ge 3$). Substituting $s_1 = s_2 = \\dots = s_n = n - 1$ yields ¶ **Star graph evaluations and Example 2.1 leaf sum**: `Papers.arxiv_1308_3427.neighborDegreeSum_starGraph_leaf`, `Papers.arxiv_1308_3427.neighborDegreeSum_starGraph_leaf_ne_two_mul_sub_three`, `Papers.arxiv_1308_3427.signlessLapSpectralRadius_starGraph`, and `Papers.arxiv_1308_3427.signlessMadenBound_starGraph`.",
+  "subject": {
+    "location": {
+      "page": 4,
+      "rect": [0.1122, 0.60017, 0.7756, 0.07492]
+    },
+    "title": "Example 2.1",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "example-2.1@0"
+      }
+    }
+  },
+  "object": {
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1308.3427/Papers/arxiv_1308_3427/SignlessLaplacianBounds.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

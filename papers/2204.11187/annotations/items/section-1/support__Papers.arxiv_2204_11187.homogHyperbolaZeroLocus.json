@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “`secant-arxiv.tex` Sections 1–4 (`arXiv:2204.11187v1`): `Real.sec`, `unitCircleSet`, `unitHyperbolaSet`, `homogHyperbolaZeroLocus`, `projStereographic`, `eucO`–`eucS`, and half-angle identities.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_11187.homogHyperbolaZeroLocus",
+        "module": "Papers.arxiv_2204_11187.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_11187.homogHyperbolaZeroLocus",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L462-L463",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2204.11187/Papers/arxiv_2204_11187/Defs.lean"
+          },
+          "snippet": {
+            "line": 462,
+            "text": "def homogHyperbolaZeroLocus : Set (ℙ ℝ (Fin 3 → ℝ)) :=\n  {L | L.rep 0 ^ 2 - L.rep 1 ^ 2 = L.rep 2 ^ 2}"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Characterization matching Definition 6.23”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.isPartialIsometry_iff_initialSpace",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.isPartialIsometry_iff_initialSpace",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L244-L253"
+          },
+          "snippet": {
+            "line": 244,
+            "text": "theorem isPartialIsometry_iff_initialSpace {H I : Type*} [NormedAddCommGroup H]\n    [InnerProductSpace ℂ H] [CompleteSpace H] [NormedAddCommGroup I] [InnerProductSpace ℂ I]\n    [CompleteSpace I] (L : H →L[ℂ] I) :\n    L.IsPartialIsometry ↔ Isometry (L.comp (initialSpace L).subtypeL) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

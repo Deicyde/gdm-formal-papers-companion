@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…dent channel, 4-bit secret message `[true, false, true, true]`, and `q = 4 ≤ 16`), simultaneously instantiating Protocol 1 and Protocol 2 reliability, Lemma 1, Lemma 2, Theorem 1, multi-bit security, and `TimeM` runtime bounds.” GDM's formalization note: **Counter non-wraparound condition in Theorem 1 (`main.tex:374, 379, 491–492`, `arXiv:1506.04502`)**: In Section 4.1.1 (`main.tex:310`), the pseudorandom function takes a finite `d`-bit counter `N ∈ {0, 1}^d`, and the proof of Lemma 2 (`main.tex:374`) relies on each incremented counter yielding a fresh input `(N, d)` across adversary queries. For a `d`-bit counter incremented modulo `2^d`, freshness holds precisely when the query budget satisfies `q ≤ 2^d` (and, in the multi-bit setting, when the total hidden-bit budget satisfies `l ≤ 2^d`). Theorem 1 (`main.tex:379`) omits this upper bound from its display statement. Under `q ≤ 2^d`, we prove the exact advantage equality (`Papers.arxiv_1506_04502.advantage_oneBitReduction_eq`) and insecurity inequalities (`Papers.arxiv_1506_04502.theorem1_proto1_insec_le`, `Papers.arxiv_1506_04502.theorem1_proto2_insec_le`, plus multi-bit generalizations `Papers.arxiv_1506_04502.proto1_multiBit_insec_le` and `Papers.arxiv_1506_04502.proto2_multiBit_insec_le`). Without `q ≤ 2^d`, the literal inequality fails: `Papers.arxiv_1506_04502.theorem1_proto1_counterexample_counter_wrap` and `Papers.arxiv_1506_04502.theorem1_proto2_counterexample_counter_wrap` construct a concrete 3-query adversary on a uniform 2-document channel with `d = 1` (`q = 3 > 2^1 = 2`) and the ideal random-function family (whose PRF insecurity is `0` for all step budgets `t'`) achieving steganographic distinguishing advantage `1 / 4 > 0`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1506_04502.nonvacuity_proto1_and_proto2",
+        "module": "Papers.arxiv_1506_04502.Witnesses"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1506_04502.nonvacuity_proto1_and_proto2",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L249-L280",
+            "href": "https://github.com/google-deepmind/formal-papers-2015/blob/d1a09f942eaaff36124e16b989eb6fd3aa29d7e9/arxiv/1506.04502/Papers/arxiv_1506_04502/Witnesses.lean"
+          },
+          "snippet": {
+            "line": 249,
+            "text": "theorem nonvacuity_proto1_and_proto2 :\n    let addr1 : Fin 3 := 0\n    let addr2 : Fin 3 := 1\n    let ms : List Bool := [true, false, true, true]\n    let docs : List (Fin 4) := [0, 2, 1, 3]\n    addr1 ≠ addr2 ∧\n      concreteHistoryChannel.IsStepBounded 1 ∧\n      4 ≤ 2 ^ 4 ∧\n      (let mails := proto1EmbedWith (concretePRF 5#4) addr1 addr2 ms 0#4 10 docs\n       proto1Extract (concretePRF 5#4) addr2 0#4\n         (mailboxMails addr1 mails) (mailboxMails addr2 mails) = ms) ∧\n      (let mails := proto2EmbedMultiBitsWith (concretePRF 5#4) addr1 addr2 ms 0#4 10 docs\n       proto2ExtractMultiBits (concretePRF 5#4) addr1 addr2 0#4\n         (mailboxMails addr1 mails) = ms) ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

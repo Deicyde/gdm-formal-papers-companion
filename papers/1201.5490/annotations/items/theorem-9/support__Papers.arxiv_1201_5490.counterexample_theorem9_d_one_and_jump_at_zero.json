@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Necessity of $\\chi(0) = 0$ in the $0 \\le a < F$ form of Theorem 9 and the jump at $s = 0$ of the 2-variable series at $x = 0$: `counterexample_theorem9_d_one_and_jump_at_zero`.” GDM's formalization notes: Corollary 2 / Eq. (3.8) (lines 1119–1133) decomposes $\\widetilde{\\boldsymbol{L}}_q^{(\\alpha,w)}(s \\mid \\chi)$ into $F$-partial zeta functions without assuming $d \\mid F$, and Theorem 9 at $s = 0$ (lines 1181–1189) sums over $0 \\le a < F$ rather than $1 \\le a \\le F$ without requiring $d \\mid F$ and $\\chi(0) = 0$. ¶ **Counterexamples**: [`counterexample_twoVar_one_ne_oneVar_LFunctionSeriesC`](Papers/arxiv_1201_5490/ComplexLCounterexamples.lean), [`counterexample_not_dvd_F_corollary2_and_theorem9`](Papers/arxiv_1201_5490/ComplexLCounterexamples.lean), and [`counterexample_theorem9_d_one_and_jump_at_zero`](Papers/arxiv_1201_5490/ComplexLCounterexamples.lean).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.counterexample_theorem9_d_one_and_jump_at_zero",
+        "module": "Papers.arxiv_1201_5490.ComplexLCounterexamples"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.counterexample_theorem9_d_one_and_jump_at_zero"
+          },
+          "destination": {
+            "fragment": "L241-L287",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ComplexLCounterexamples.lean"
+          },
+          "snippet": {
+            "line": 241,
+            "text": "theorem counterexample_theorem9_d_one_and_jump_at_zero :\n    let χ₁ : DirichletCharacter ℂ 1 := 1\n    modifiedDirichletLFunctionC χ₁ 3 (1 / 2) (1 / 4) (1 / 3) 0 ≠\n      ((1 + (1 / 2 : ℂ)) / (1 + (1 / 3 : ℂ) ^ 3)) *\n        ∑ a ∈ Finset.range 3, (-1 : ℂ) ^ a * χ₁ a * (1 / 3 : ℂ) ^ a ∧\n    modifiedDirichletLSeriesC χ₁ (1 / 2) (1 / 4) (1 / 3) 0 0 = (9 / 8 : ℂ) ∧\n    Tendsto (modifiedDirichletLSeriesC χ₁ (1 / 2) (1 / 4) (1 / 3) 0) (𝓝[≠] 0) (𝓝 (-3 / 8 : ℂ)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

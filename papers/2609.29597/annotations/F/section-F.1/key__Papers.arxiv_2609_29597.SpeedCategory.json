@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.SpeedCategory",
+        "module": "Papers.arxiv_2609_29597.MasterAndDabia"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.SpeedCategory",
+            "kind": "inductive"
+          },
+          "destination": {
+            "fragment": "L599-L606"
+          },
+          "snippet": {
+            "line": 599,
+            "text": "inductive SpeedCategory where\n  /-- Slow congested arc category with speeds `(60, 20, 40, 30, 50) / 60`. -/\n  | slow\n  /-- Normal arc category with speeds `(70, 40, 80, 50, 60) / 60`. -/\n  | normal\n  /-- Fast highway arc category with speeds `(90, 60, 100, 70, 80) / 60`. -/\n  | fast\n  deriving DecidableEq, Repr"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.toWeakDualLp1",
+        "module": "Papers.arxiv_2302_06722.WeakStarCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.toWeakDualLp1",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L75-L77"
+          },
+          "snippet": {
+            "line": 75,
+            "text": "noncomputable def toWeakDualLp1 :\n    lp (fun _ : ℕ ↦ ℝ) ∞ ≃ₗ[ℝ] WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 1) :=\n  (lp.dualEquiv ℝ ℕ ∞ 1 (by norm_num)).toLinearEquiv.trans StrongDual.toWeakDual"
+          }
+        }
+      }
+    }
+  ]
+}

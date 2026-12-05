@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Entire Example 3: Picard's theorem for matrices (lines 207–209)” GDM's formalization note: ### 2. Example 3: Picard's Theorem for Matrices (`main.tex`, lines 207–209) — Non-Constancy Hypothesis for $|C_f| \\le 2$",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1503_04209.infinite_totallyRamifiedValues_const_entire",
+        "module": "Papers.arxiv_1503_04209.Entire"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1503_04209.infinite_totallyRamifiedValues_const_entire"
+          },
+          "destination": {
+            "fragment": "L725-L728",
+            "href": "https://github.com/google-deepmind/formal-papers-2015/blob/d1a09f942eaaff36124e16b989eb6fd3aa29d7e9/arxiv/1503.04209/Papers/arxiv_1503_04209/Entire.lean"
+          },
+          "snippet": {
+            "line": 725,
+            "text": "theorem infinite_totallyRamifiedValues_const_entire (c : ℂ) :\n    Differentiable ℂ (fun _ : ℂ ↦ c) ∧\n      (Complex.totallyRamifiedValues (fun _ : ℂ ↦ c)).Infinite :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (number)"
+      }
+    }
+  }
+}

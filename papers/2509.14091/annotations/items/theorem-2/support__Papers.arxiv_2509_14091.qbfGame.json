@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “`qbfGame` (**Theorem 2**, `main.tex:283–285`)” GDM's correspondence table lists it as: Theorem 2 (`main.tex:283–285`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.qbfGame",
+        "module": "Papers.arxiv_2509_14091.QBFExpanded"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.qbfGame",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L754-L764"
+          },
+          "snippet": {
+            "line": 754,
+            "text": "def qbfGame (qs : List (Bool × ℕ)) (ψ : CNF ℕ) : GenReachGame :=\n  diamondChainArena qs 1 (by omega) 0 ψ.length fun j v =>\n    if hv : v.val < qs.length * 3 then\n      let i := v.val / 3\n      let r := v.val % 3\n      if r = 1 then\n        (ψ[j.val]'j.isLt).any fun l => decide (lastVarIdx qs l.1 = i && l.2 = true)\n      else if r = 2 then\n        (ψ[j.val]'j.isLt).any fun l => decide (lastVarIdx qs l.1 = i && l.2 = false)\n      else false\n    else false"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

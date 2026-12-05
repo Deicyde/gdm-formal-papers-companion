@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 2, Theorem 1 / Eq. (2.3) (lines 655–674) and Corollary 1 (lines 714–716): for $w \\in T_p$, $\\lVert w \\rVert = 1$, so the raw complex series diverges when $\\lVert q^\\alpha \\rVert < 1$ (`not_summable_modifiedDirichletEulerSeriesC_at_isPRootOfUnity`, `not_summable_modifiedDirichletEulerSeriesC_conductor_three`);…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.not_summable_modifiedDirichletEulerSeriesC_conductor_three",
+        "module": "Papers.arxiv_1201_5490.ComplexGeneratingFunctions"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.not_summable_modifiedDirichletEulerSeriesC_conductor_three",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L812-L819",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ComplexGeneratingFunctions.lean"
+          },
+          "snippet": {
+            "line": 812,
+            "text": "theorem not_summable_modifiedDirichletEulerSeriesC_conductor_three (n : ℕ) :\n    Odd 3 ∧ quadCharModThree.IsPrimitive ∧ IsPRootOfUnity 5 (1 : ℂ) ∧\n      ¬ Summable fun m : ℕ ↦ (-1 : ℂ) ^ m * (1 : ℂ) ^ m * quadCharModThree m *\n        complexQBracket (1 / 2 : ℂ) (0 + m) ^ n := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

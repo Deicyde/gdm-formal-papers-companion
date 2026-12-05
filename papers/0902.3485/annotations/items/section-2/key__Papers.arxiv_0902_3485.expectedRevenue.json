@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.expectedRevenue",
+        "module": "Papers.arxiv_0902_3485.Model"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.expectedRevenue",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L654-L655"
+          },
+          "snippet": {
+            "line": 654,
+            "text": "@[expose] noncomputable def expectedRevenue (S₀ : Finset V) (π : AdaptiveStrategy V M.Action) : ℝ :=\n  ∫ ω, totalRevenue M G S₀ π ω ∂M.sampleMeasure V"
+          }
+        }
+      }
+    }
+  ]
+}

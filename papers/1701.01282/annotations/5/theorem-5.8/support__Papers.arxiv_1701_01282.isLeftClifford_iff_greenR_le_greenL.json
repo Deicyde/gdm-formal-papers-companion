@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…quivalence `(1) ↔ (5)` of Theorem 5.8: a regular ordered semigroup $S$ is left Clifford if and only if $\\mathcal{R} \\subseteq \\mathcal{L}$ on $S$.” GDM's correspondence table lists it as: Theorem 5.8 (`L1104-1140`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.isLeftClifford_iff_greenR_le_greenL",
+        "module": "Papers.arxiv_1701_01282.LeftClifford"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.isLeftClifford_iff_greenR_le_greenL"
+          },
+          "destination": {
+            "fragment": "L205-L207"
+          },
+          "snippet": {
+            "line": 205,
+            "text": "theorem isLeftClifford_iff_greenR_le_greenL [IsRegularOrderedSemigroup S] :\n    IsLeftCliffordOrderedSemigroup S ↔ ∀ a b : S, greenR a b → greenL a b :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

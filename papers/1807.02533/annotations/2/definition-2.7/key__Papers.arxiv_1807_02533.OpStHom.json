@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Definition 2.7: `OCP`, `OCPHom`, `OCP.IsOperatorState`, `OpSt`, `OpStHom`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.OpStHom",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.OpStHom",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L328-L331"
+          },
+          "snippet": {
+            "line": 328,
+            "text": "structure OpStHom {A : CAlg.{u}} (X Y : OpSt.{u, v} A) : Type (max u v) where\n  /-- The underlying morphism of OCP maps. -/\n  toOCPHom : X.1 ⟶ Y.1\n  isometry : Isometry toOCPHom.toCLM"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.originWaitClamp",
+        "module": "Papers.arxiv_2609_29597.RouteTreesAndSplice"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.originWaitClamp",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L619-L620"
+          },
+          "snippet": {
+            "line": 619,
+            "text": "def originWaitClamp (e_o l_o a_arc T_arc : ℝ) : ℝ →. ℝ :=\n  PFun.res (fun t ↦ max t e_o) (Set.Icc a_arc (min l_o T_arc))"
+          }
+        }
+      }
+    }
+  ]
+}

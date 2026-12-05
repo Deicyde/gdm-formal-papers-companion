@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “`arXiv:2011.09985v1` (`article.tex`, Section 4.4.2, lines 832–872 and 916–920): (`taylorEigenWeightF`, `deriv_taylorLagrangian_lamF_eq_zero_of_weight`), (`fderiv_taylorLagrangian_vHatF_eq_zero_of_weight`), (`fderiv_taylorLagrangian_uHatF_eq_zero_of_weight`), (`taylorSampleDirectionF`, `fderiv_taylorLagrangian_vF_eq_ze…” GDM's correspondence table lists it as: Section 4.4.2 (`L_2`, `q`-block); Section 4.4.2 (`f`-block); Section 4.4.2 (chain rules); Section 4.4.2 (`eq:vStar`, `eq:gradient_z`); Section 4.4.2 (Alg. 3 specializations).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.deriv_taylorLagrangian_lamF_eq_zero_of_weight",
+        "module": "Papers.arxiv_2011_09985.TaylorFBlock"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.deriv_taylorLagrangian_lamF_eq_zero_of_weight",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L337-L350",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/TaylorFBlock.lean"
+          },
+          "snippet": {
+            "line": 337,
+            "text": "theorem deriv_taylorLagrangian_lamF_eq_zero_of_weight {Mf Nq Nf : ℕ} (q f : U × M × Z → ℝ)\n    (P : Z → ℝ) (R : U × M × Z → StrongDual ℝ V) (Cinv : M →L[ℝ] StrongDual ℝ M) (mBar : M)\n    (mSamples : Fin Mf → M) (β γ α : ℝ) (z : Z) (u : U) (vStar vQ : V) (uQStar : U)\n    (eigQ : EigenBlockPrimal U V M Nq) (eigQStar : EigenBlockDual U V M Nq) (vF : V) (uFStar : U)\n    (eigF : EigenBlockPrimal U V M Nf) (eigFStar : EigenBlockDual U V M Nf) (n : Fin Nf)\n    (hnorm : Cinv (eigF.psi n) (eigF.psi n) = 1)\n    (hpsiStar : eigFStar.psiStar n =\n      taylorEigenWeightF f R Cinv mBar mSamples β γ α u vF eigF.lam eigF.psi z n • eigF.psi n) :\n    deriv (fun lam' ↦ taylorLagrangian q f P R Cinv mBar mSamples β γ α z u vStar vQ uQStar\n      eigQ eigQStar vF uFStar { eigF with lam := Function.update eigF.lam n lam' } eigFStar)\n      (eigF.lam n) = 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

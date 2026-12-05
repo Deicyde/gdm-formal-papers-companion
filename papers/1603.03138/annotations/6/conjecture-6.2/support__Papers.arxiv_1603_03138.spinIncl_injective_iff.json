@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “**Conjecture 6.2 & Equation (20)**: `Papers.arxiv_1603_03138.spinRelSet`, `Papers.arxiv_1603_03138.SpinExtension`, `Papers.arxiv_1603_03138.spinGen`, `Papers.arxiv_1603_03138.spinQ`, `Papers.arxiv_1603_03138.spinProj`, `Papers.arxiv_1603_03138.spinIncl`, `Papers.arxiv_1603_03138.spinProj_surjective`, `Papers.arxiv_160…” GDM's correspondence table lists it as: Section 6 (Conjectures 6.1, 6.2; Equation (20)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.spinIncl_injective_iff",
+        "module": "Papers.arxiv_1603_03138.SpinExtension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.spinIncl_injective_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L415-L437"
+          },
+          "snippet": {
+            "line": 415,
+            "text": "theorem spinIncl_injective_iff (cs : CoxeterSystem M W) (cSign : braidPairs cs → ℤˣ) :\n    Function.Injective (spinIncl cs cSign) ↔ spinQ cs cSign ≠ 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

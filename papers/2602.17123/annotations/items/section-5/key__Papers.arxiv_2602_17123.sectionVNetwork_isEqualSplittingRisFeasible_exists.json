@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.sectionVNetwork_isEqualSplittingRisFeasible_exists",
+        "module": "Papers.arxiv_2602_17123.BenchmarksAndWitnesses"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.sectionVNetwork_isEqualSplittingRisFeasible_exists",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L972-L975"
+          },
+          "snippet": {
+            "line": 972,
+            "text": "theorem sectionVNetwork_isEqualSplittingRisFeasible_exists :\n    ∃ s : SdmaSchedule 10 16, IsEqualSplittingRisFeasible sectionVNetwork s :="
+          }
+        }
+      }
+    }
+  ]
+}

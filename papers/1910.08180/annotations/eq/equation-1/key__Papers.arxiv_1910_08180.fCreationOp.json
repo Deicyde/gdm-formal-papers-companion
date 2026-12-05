@@ -1,0 +1,29 @@
+{
+  "note": "GDM's module doc says: “Section I, Eq. (1): `fAnnihilationOp`, `fCreationOp`, `fNumberOp`, `fHamiltonian`, `adjoint_fAnnihilationOp`, `fHamiltonian_fockKet`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.fCreationOp",
+        "module": "Papers.arxiv_1910_08180.FockSpace"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.fCreationOp",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L525-L594",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/FockSpace.lean"
+          },
+          "snippet": {
+            "line": 525,
+            "text": "def fCreationOp (f : ℕ → ℂ) : BosonicFockSpace →ₗ.[ℂ] BosonicFockSpace where\n  domain :=\n    { carrier := {ψ : BosonicFockSpace | Memℓp (fun n : ℕ ↦\n        if n = 0 then (0 : ℂ) else (Real.sqrt n : ℂ) * starRingEnd ℂ (f n) * ψ (n - 1)) 2}\n      zero_mem' := by\n        refine (memℓp_zero ?_).of_exponent_ge (by simp)\n        simp\n      add_mem' := fun {ψ φ} hψ hφ ↦ by\n        have h : Memℓp\n            ((fun n : ℕ ↦\n                if n = 0 then (0 : ℂ) else (Real.sqrt n : ℂ) * starRingEnd ℂ (f n) * ψ (n - 1)) +\n              (fun n : ℕ ↦\n                if n = 0 then (0 : ℂ) else (Real.sqrt n : ℂ) * starRingEnd ℂ (f n) * φ (n - 1)))\n            2 := hψ.add hφ\n        have heq :\n            (fun n : ℕ ↦\n                if n = 0 then (0 : ℂ)\n                else (Real.sqrt n : ℂ) * starRingEnd ℂ (f n) * (ψ + φ) (n - 1)) =\n              (fun n : ℕ ↦\n                if n = 0 then (0 : ℂ) else (Real.sqrt n : ℂ) * starRingEnd ℂ (f n) * ψ (n - 1)) +\n              (fun n : ℕ ↦\n                if n = 0 then (0 : ℂ)\n                else (Real.sqrt n : ℂ) * starRingEnd ℂ (f n) * φ (n - 1)) := by\n          funext n\n          by_cases hn : n = 0\n          · simp [hn]\n          · simp [hn, mul_add]\n        change Memℓp (fun n : ℕ ↦ if n = 0 then (0 : ℂ)\n            else (Real.sqrt n : ℂ) * starRingEnd ℂ (f n) * (ψ + φ) (n - 1)) 2\n        rwa [heq]\n      smul_mem' := fun c ψ hψ ↦ by\n        have h : Memℓp\n            (c • fun n : ℕ ↦ if n = 0 then (0 : ℂ)\n              else (Real.sqrt n : ℂ) * starRingEnd ℂ (f n) * ψ (n - 1)) 2 :=\n          hψ.const_smul c\n        have heq :\n            (fun n : ℕ ↦\n                if n = 0 then (0 : ℂ)\n                else (Real.sqrt n : ℂ) * starRingEnd ℂ (f n) * (c • ψ) (n - 1)) =\n              c • fun n : ℕ ↦ if n = 0 then (0 : ℂ)\n                else (Real.sqrt n : ℂ) * starRingEnd ℂ (f n) * ψ (n - 1) := by\n          funext n\n          by_cases hn : n = 0\n          · simp [hn]\n          · simp only [hn, ↓reduceIte, Pi.smul_apply, smul_eq_mul, lp.coeFn_smul]\n            ring\n        change Memℓp (fun n : ℕ ↦ if n = 0 then (0 : ℂ)\n            else (Real.sqrt n : ℂ) * starRingEnd ℂ (f n) * (c • ψ) (n - 1)) 2\n        rwa [heq] }\n  toFun :=\n    { toFun := fun ψ ↦\n        ⟨fun n ↦ if n = 0 then 0 else (Real.sqrt n : ℂ) * starRingEnd ℂ (f n) * ψ.1 (n - 1), ψ.2⟩\n      map_add' := fun ψ φ ↦ by\n        ext n\n        by_cases hn : n = 0\n        · subst hn\n          change (0 : ℂ) = (0 : ℂ) + 0\n          ring\n        · simp only [lp.coeFn_add, Pi.add_apply, Submodule.coe_add, hn, ↓reduceIte]\n          change (Real.sqrt n : ℂ) * starRingEnd ℂ (f n) * (ψ.1 (n - 1) + φ.1 (n - 1)) =\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

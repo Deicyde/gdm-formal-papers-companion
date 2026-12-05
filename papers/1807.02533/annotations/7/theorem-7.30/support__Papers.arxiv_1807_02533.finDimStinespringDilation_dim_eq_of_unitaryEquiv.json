@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…etween tensor spaces $\\mathbb{C}^n \\otimes \\mathbb{C}^p$ and $\\mathbb{C}^n \\otimes \\mathbb{C}^q$ with `0 < n` forces equal multiplicities `p = q` (Lemma 7.18 / Theorem 7.30).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.finDimStinespringDilation_dim_eq_of_unitaryEquiv",
+        "module": "Papers.arxiv_1807_02533.Commutants"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.finDimStinespringDilation_dim_eq_of_unitaryEquiv",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L548-L592",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/Commutants.lean"
+          },
+          "snippet": {
+            "line": 548,
+            "text": "theorem finDimStinespringDilation_dim_eq_of_unitaryEquiv {n p q : ℕ} (hn : 0 < n)\n    (U : HilbertTensor ℂ (EuclideanSpace ℂ (Fin n)) (EuclideanSpace ℂ (Fin p)) ≃ₗᵢ[ℂ]\n      HilbertTensor ℂ (EuclideanSpace ℂ (Fin n)) (EuclideanSpace ℂ (Fin q))) :\n    p = q := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

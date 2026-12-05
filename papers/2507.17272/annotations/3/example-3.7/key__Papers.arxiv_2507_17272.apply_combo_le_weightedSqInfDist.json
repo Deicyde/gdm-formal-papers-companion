@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.apply_combo_le_weightedSqInfDist",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.apply_combo_le_weightedSqInfDist",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1152-L1196"
+          },
+          "snippet": {
+            "line": 1152,
+            "text": "theorem apply_combo_le_weightedSqInfDist {m n : ℕ}\n    {S : Fin m → Set (EuclideanSpace ℝ (Fin n))} {w : Fin m → ℝ}\n    {xStar : EuclideanSpace ℝ (Fin n)} (hclosed : ∀ i, IsClosed (S i)) (hw : ∀ i, 0 ≤ w i)\n    (hxStar : xStar ∈ ⋂ i, S i) (hstar : ∀ i, StarConvex ℝ xStar (S i)) :\n    weightedSqInfDist S w xStar = 0 ∧\n      ∀ x, ∀ lam ∈ Set.Icc (0 : ℝ) 1,\n        weightedSqInfDist S w (lam • xStar + (1 - lam) • x) ≤\n          lam * weightedSqInfDist S w xStar + (1 - lam) * weightedSqInfDist S w x := by"
+          }
+        }
+      }
+    }
+  ]
+}

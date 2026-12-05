@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 3, Theorem 8 / Eq. (3.7) (lines 1095–1114): `modifiedPartialZetaC_neg_natCast_eq_eulerPolyC`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedPartialZetaC_neg_natCast_eq_eulerPolyC",
+        "module": "Papers.arxiv_1201_5490.ComplexLValues"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedPartialZetaC_neg_natCast_eq_eulerPolyC",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L95-L167",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ComplexLValues.lean"
+          },
+          "snippet": {
+            "line": 95,
+            "text": "theorem modifiedPartialZetaC_neg_natCast_eq_eulerPolyC {F a : ℕ} (hF : 0 < F) (ha1 : 1 ≤ a)\n    (q w : ℂ) {q_α : ℝ} (hq_pos : 0 < q_α) (hq_lt : q_α < 1) (n : ℕ) :\n    modifiedPartialZetaC F q (q_α : ℂ) w (-(n : ℂ)) a =\n      (QAnalogue.qInt q 2 / QAnalogue.qInt (q ^ F) 2) * (-1 : ℂ) ^ a * w ^ a *\n        (QAnalogue.qInt (q_α : ℂ) F) ^ n *\n        modifiedEulerPolyC (q ^ F) ((q_α : ℂ) ^ F) (w ^ F) n ((a : ℂ) / F) := by"
+          }
+        }
+      }
+    }
+  ]
+}

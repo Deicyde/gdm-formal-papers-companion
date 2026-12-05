@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Discrete splitting & smoothing (`Remarks 3.5`–`3.7`, `Lemma 3.8`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.poissonBracket_hamH00_hamH01",
+        "module": "Papers.arxiv_0802_2211.SobolevDiscreteOperators"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.poissonBracket_hamH00_hamH01",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L570-L576"
+          },
+          "snippet": {
+            "line": 570,
+            "text": "theorem poissonBracket_hamH00_hamH01 {N : ℕ} {s σ : ℝ} (a : ℝ) (z : PhaseSpace N s σ) :\n    (phaseSymplecticForm N s σ).poissonBracket hamH00 (hamH01 a) z =\n      -a * ∑ j : LatticeIdx N, toSiteSeq z.1 j * discreteLaplacian N (toSiteSeq z.2) j := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

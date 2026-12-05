@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “…ullback functor $\\mathbf{OpSt}_f : \\mathbf{OpSt}(\\mathcal{A}) \\to \\mathbf{OpSt}(\\mathcal{A}')$ (Lemma 2.32).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.opStMap",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.opStMap"
+          },
+          "destination": {
+            "fragment": "L1037-L1044"
+          },
+          "snippet": {
+            "line": 1037,
+            "text": "noncomputable def opStMap {A' A : CAlg.{u}} (f : A' ⟶ A) : OpSt.{u, v} A ⥤ OpSt.{u, v} A' where\n  obj X := ⟨(ocpMap f).obj X.1, by\n    change (compCP X.1.map (cpOfStarAlgHom f)) 1 = 1\n    rw [compCP_apply, cpOfStarAlgHom_apply, map_one]\n    exact X.2⟩\n  map {X Y} T := ⟨(ocpMap f).map T.toOCPHom, T.isometry⟩\n  map_id _ := rfl\n  map_comp _ _ := rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

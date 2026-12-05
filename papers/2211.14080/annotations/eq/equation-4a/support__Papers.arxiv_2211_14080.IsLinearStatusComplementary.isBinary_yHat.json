@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsLinearStatusComplementary.isBinary_yHat",
+        "module": "Papers.arxiv_2211_14080.StorageLinearization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsLinearStatusComplementary.isBinary_yHat",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L425-L429"
+          },
+          "snippet": {
+            "line": 425,
+            "text": "theorem IsLinearStatusComplementary.isBinary_yHat {energy level maxEnergy y yHat yBar : ℝ}\n    (h : IsLinearStatusComplementary energy level maxEnergy y yHat yBar) :\n    Optimization.IsBinary yHat := by"
+          }
+        }
+      }
+    }
+  ]
+}

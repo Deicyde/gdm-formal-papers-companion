@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section III-A (C-min vertex): `cminCov`, `isMinOn_crb_cminCov`, `cminVertex`.” GDM's correspondence table lists it as: Section III intro & Section III-A.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.cminVertex",
+        "module": "Papers.arxiv_2210_16716.Vertices"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.cminVertex",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1462-L1468",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/Vertices.lean"
+          },
+          "snippet": {
+            "line": 1462,
+            "text": "noncomputable def cminVertex {NID NEH M : ℕ} (NS : ℕ) (H_ID : Matrix (Fin NID) (Fin M) ℂ)\n    (H_EH : Matrix (Fin NEH) (Fin M) ℂ) (theta : ℝ) (alpha : ℂ) (L : ℕ)\n    (sigmaSSq sigmaIDSq P : ℝ) : ℝ × ℝ × ℝ :=\n  let S_S := cminCov M theta P\n  (crb NS M theta alpha L sigmaSSq S_S,\n    achievableRate H_ID sigmaIDSq S_S,\n    harvestedEnergy H_EH S_S)"
+          }
+        }
+      }
+    }
+  ]
+}

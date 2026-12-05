@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.concaveOn_fdmaRate",
+        "module": "Papers.arxiv_2602_17123.FdmaExtension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.concaveOn_fdmaRate"
+          },
+          "destination": {
+            "fragment": "L264-L281"
+          },
+          "snippet": {
+            "line": 264,
+            "text": "theorem concaveOn_fdmaRate (cfg : StarRisConfig N) (k : Fin K) :\n    ConcaveOn ℝ {x : ℝ × ℝ | 0 ≤ x.1 ∧ 0 ≤ x.2}\n      (fun x ↦ fdmaRate net x.1 x.2 cfg k) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.nonempty_minDisagreementSet",
+        "module": "Papers.arxiv_2408_04406.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.nonempty_minDisagreementSet",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L372-L397"
+          },
+          "snippet": {
+            "line": 372,
+            "text": "theorem nonempty_minDisagreementSet {m : ℕ} {ℋ : Set (Set X)} (hℋ : ℋ.Nonempty)\n    (fSeq : Fin m → Set X) (x : Fin m → X) :\n    (minDisagreementSet ℋ fSeq x).Nonempty := by"
+          }
+        }
+      }
+    }
+  ]
+}

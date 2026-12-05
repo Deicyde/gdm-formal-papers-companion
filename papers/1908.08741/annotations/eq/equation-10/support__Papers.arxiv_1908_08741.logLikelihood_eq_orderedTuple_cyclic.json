@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Equations (10) and (11) (`pglpm190808-evidence_vs_scores.tex`, lines 1066, 1087–1103): `logLikelihood_eq_sum_avg_looLogScore` (exact $k$-subset average) and `logLikelihood_eq_orderedTuple_cyclic` (all-injective-$k$-tuple form with the $(k!)^{-1}$ normalization factor).” GDM's formalization note: In context—Equation (10)'s explicit $i < j$ index ordering, the binomial prefactors $\\binom{d}{k}^{-1}$ and $\\binom{d-1}{k}^{-1}$, the inner sum over cyclic permutations in Equation (11) (which would be redundant over all $k!$ orderings), and the accompanying prose at lines 1100–1103 and 1106–1110 describing averages over the $\\binom{d}{k}$ (respectively $\\binom{d-1}{k}$) subsets of cardinality $k$—\"ordered $k$-tuples\" denotes strictly index-ordered (increasing) $k$-tuples $i_1 < \\dots < i_k$, one per $k$-element subset.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.logLikelihood_eq_orderedTuple_cyclic",
+        "module": "Papers.arxiv_1908_08741.MainEquivalence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.logLikelihood_eq_orderedTuple_cyclic"
+          },
+          "destination": {
+            "fragment": "L449-L506"
+          },
+          "snippet": {
+            "line": 449,
+            "text": "theorem logLikelihood_eq_orderedTuple_cyclic {α : Type*} [DecidableEq α]\n    (b : ℝ) (μ : Measure Ω) [IsFiniteMeasure μ]\n    {D : α → Set Ω} {H I : Set Ω} {S : Finset α}\n    (hD : ∀ i ∈ S, MeasurableSet (D i)) (hH : MeasurableSet H) (hI : MeasurableSet I)\n    (hS : μ (dataEvent D S ∩ H ∩ I) ≠ 0) :\n    logLikelihood b μ (dataEvent D S) H I =\n      ∑ k ∈ (Finset.Icc 1 S.card).attach,\n        ((Nat.choose S.card k.1 * Nat.factorial k.1 : ℝ))⁻¹ *\n          ∑ t ∈ injTuples S k.1,\n            (k.1 : ℝ)⁻¹ *\n              ∑ r : Fin k.1,\n                Real.logb b\n                  (condProb μ (D (t r))\n                    ((⋂ m ∈ (Finset.univ.erase (⟨0, (Finset.mem_Icc.mp k.2).1⟩ : Fin k.1)),\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

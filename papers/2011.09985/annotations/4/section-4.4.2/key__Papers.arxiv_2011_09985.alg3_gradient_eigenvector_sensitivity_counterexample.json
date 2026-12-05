@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Section 4.4.2 (Alg. 3 specializations)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.alg3_gradient_eigenvector_sensitivity_counterexample",
+        "module": "Papers.arxiv_2011_09985.Alg3Gradient"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.alg3_gradient_eigenvector_sensitivity_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L359-L895",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/Alg3Gradient.lean"
+          },
+          "snippet": {
+            "line": 359,
+            "text": "theorem alg3_gradient_eigenvector_sensitivity_counterexample :\n    ∃ (q f : ℝ × EuclideanSpace ℝ (Fin 2) × ℝ → ℝ) (P : ℝ → ℝ)\n      (R : ℝ × EuclideanSpace ℝ (Fin 2) × ℝ → StrongDual ℝ ℝ)\n      (Cinv : EuclideanSpace ℝ (Fin 2) →L[ℝ] StrongDual ℝ (EuclideanSpace ℝ (Fin 2)))\n      (mBar : EuclideanSpace ℝ (Fin 2)) (mSamples : Fin 1 → EuclideanSpace ℝ (Fin 2))\n      (β γ α z : ℝ) (vStar : ℝ) (uQStar uFStar : ℝ)\n      (eigQStar : EigenBlockDual ℝ ℝ (EuclideanSpace ℝ (Fin 2)) 0)\n      (eigFStar : EigenBlockDual ℝ ℝ (EuclideanSpace ℝ (Fin 2)) 1)\n      (uPath : ℝ → ℝ) (vQPath : ℝ → ℝ)\n      (eigQPath : ℝ → EigenBlockPrimal ℝ ℝ (EuclideanSpace ℝ (Fin 2)) 0)\n      (vFPath : ℝ → ℝ)\n      (eigFPath : ℝ → EigenBlockPrimal ℝ ℝ (EuclideanSpace ℝ (Fin 2)) 1)\n      (Du DvQ : ℝ →L[ℝ] ℝ)\n      (DlamQ : Fin 0 → StrongDual ℝ ℝ) (DpsiQ : Fin 0 → ℝ →L[ℝ] EuclideanSpace ℝ (Fin 2))\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

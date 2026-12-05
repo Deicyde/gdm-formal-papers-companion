@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Section II-A and Section II-B (lines 46–66, equations (2)–(5)): `modBpdnObj`, `IsModBpdnGlobalMin`, `IsUniqueModBpdnGlobalMin`, `IsModBpdnSupportMin`, `IsUniqueModBpdnSupportMin`, `existsUnique_isModBpdnSupportMin`, `restrictedModBpdnMin`, `genieLSOn`, `genieLS`, `norm_genieLS_sub_le`, `norm_toLp2_genieLS_sub_le`, `no…” GDM's correspondence table lists it as: Section II-B & Appendix A: Genie-aided least squares $c$ & $\\|c - x\\|$ bounds (eq. (5)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.restrictedModBpdnMin",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.restrictedModBpdnMin",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L425-L430"
+          },
+          "snippet": {
+            "line": 425,
+            "text": "noncomputable def restrictedModBpdnMin [Fintype I] [Fintype J] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T Ne : Finset J) (γ : ℝ) (y : I → 𝕜) : J → 𝕜 := by\n  classical\n  exact if h : ∃ bTilde : J → 𝕜, IsModBpdnSupportMin A T Ne γ y bTilde then\n    Classical.choose h\n  else 0"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

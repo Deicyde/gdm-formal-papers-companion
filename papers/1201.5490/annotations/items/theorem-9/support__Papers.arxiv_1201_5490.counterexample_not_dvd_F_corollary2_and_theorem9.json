@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Necessity of $d \\mid F$ in Corollary 2 / Eq. (3.8) and Theorem 9: `counterexample_not_dvd_F_corollary2_and_theorem9`.” GDM's formalization notes: Corollary 2 / Eq. (3.8) (lines 1119–1133) decomposes $\\widetilde{\\boldsymbol{L}}_q^{(\\alpha,w)}(s \\mid \\chi)$ into $F$-partial zeta functions without assuming $d \\mid F$, and Theorem 9 at $s = 0$ (lines 1181–1189) sums over $0 \\le a < F$ rather than $1 \\le a \\le F$ without requiring $d \\mid F$ and $\\chi(0) = 0$. ¶ **Counterexamples**: [`counterexample_twoVar_one_ne_oneVar_LFunctionSeriesC`](Papers/arxiv_1201_5490/ComplexLCounterexamples.lean), [`counterexample_not_dvd_F_corollary2_and_theorem9`](Papers/arxiv_1201_5490/ComplexLCounterexamples.lean), and [`counterexample_theorem9_d_one_and_jump_at_zero`](Papers/arxiv_1201_5490/ComplexLCounterexamples.lean).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.counterexample_not_dvd_F_corollary2_and_theorem9",
+        "module": "Papers.arxiv_1201_5490.ComplexLCounterexamples"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.counterexample_not_dvd_F_corollary2_and_theorem9"
+          },
+          "destination": {
+            "fragment": "L157-L237",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ComplexLCounterexamples.lean"
+          },
+          "snippet": {
+            "line": 157,
+            "text": "theorem counterexample_not_dvd_F_corollary2_and_theorem9 :\n    Odd 3 ∧ Odd 5 ∧ ¬ (3 ∣ 5) ∧\n    modifiedDirichletLFunctionSeriesC quadCharModThree (1 / 2) (1 / 4) (1 / 3) 0 ≠\n      ∑ a ∈ Finset.range 5,\n        quadCharModThree a * modifiedPartialZetaSeriesC 5 (1 / 2) (1 / 4) (1 / 3) 0 a ∧\n    IsPRootOfUnity 3 (1 : ℂ) ∧\n    modifiedDirichletLFunctionC quadCharModThree 3 (1 / 2) (1 / 4) 1 0 ≠\n      modifiedDirichletLFunctionC quadCharModThree 5 (1 / 2) (1 / 4) 1 0 ∧\n    modifiedDirichletLFunctionC quadCharModThree 3 (1 / 2) (1 / 4) 1 0 ≠\n      ((1 + (1 / 2 : ℂ)) / (1 + (1 : ℂ) ^ 5)) *\n        ∑ a ∈ Finset.range 5, (-1 : ℂ) ^ a * quadCharModThree a * (1 : ℂ) ^ a := by"
+          }
+        }
+      }
+    }
+  ]
+}

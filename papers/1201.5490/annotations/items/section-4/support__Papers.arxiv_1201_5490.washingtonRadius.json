@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 4, lines 1225–1273 (Washington's disc $T$, uniform limit lemma, and binomial series): `washingtonRadius`, `washingtonDisc`, `tendsto_tsum_washingtonDisc`, `tendsto_tsum_washingtonDisc_of_norm_lt`, `norm_ringChoose_le`, `norm_ringChoose_neg_mul_pow_le`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.washingtonRadius",
+        "module": "Papers.arxiv_1201_5490.TeichmullerTwist"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.washingtonRadius",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L498-L499",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/TeichmullerTwist.lean"
+          },
+          "snippet": {
+            "line": 498,
+            "text": "noncomputable def washingtonRadius (p : ℕ) : ℝ :=\n  (p : ℝ) ^ (-((2 - (p : ℝ)) / ((p : ℝ) - 1)))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

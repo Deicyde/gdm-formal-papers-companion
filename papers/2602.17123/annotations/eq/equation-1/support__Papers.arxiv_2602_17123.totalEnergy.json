@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.totalEnergy",
+        "module": "Papers.arxiv_2602_17123.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.totalEnergy",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L565-L566"
+          },
+          "snippet": {
+            "line": 565,
+            "text": "noncomputable def totalEnergy (fL p : Fin K → ℝ) (cfg : StarRisConfig N) (k : Fin K) : ℝ :=\n  localEnergy net fL k + commEnergy net p cfg k"
+          }
+        }
+      }
+    }
+  ]
+}

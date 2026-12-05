@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.sum_centeredLinearWeight",
+        "module": "Papers.arxiv_2010_00867.StencilInterpolation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.sum_centeredLinearWeight",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L646-L651"
+          },
+          "snippet": {
+            "line": 646,
+            "text": "theorem sum_centeredLinearWeight {r : ℕ} (hr : 1 ≤ r) :\n    ∑ ξ ∈ Finset.Icc (-(r : ℤ)) ((r : ℤ) - 1), centeredLinearWeight r ξ = 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

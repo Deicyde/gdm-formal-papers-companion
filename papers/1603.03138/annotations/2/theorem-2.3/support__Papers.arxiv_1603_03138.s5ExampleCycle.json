@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Sections 2 & 5 (Theorem 2.3) and non-vacuity”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.s5ExampleCycle",
+        "module": "Papers.arxiv_1603_03138.MainTheorem"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.s5ExampleCycle",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L261-L293",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1603.03138/Papers/arxiv_1603_03138/MainTheorem.lean"
+          },
+          "snippet": {
+            "line": 261,
+            "text": "noncomputable def s5ExampleCycle :\n    ReducedWordCycle (TauCeti.permCoxeterSystem 5) permS5Example where\n  length := 8\n  vertex j :=\n    ⟨s5ExampleCycleWord (Fin.ofNat 8 j.1),\n      isReduced_s5ExampleCycleWord _,\n      wordProd_s5ExampleCycleWord _⟩\n  color i :=\n    braidColorMk (TauCeti.permCoxeterSystem 5)\n      ⟨((TauCeti.permCoxeterSystem 5).simple (s5ExampleCycleMove i).1,\n        (TauCeti.permCoxeterSystem 5).simple (s5ExampleCycleMove i).2),\n        (simple_mem_braidPairs_iff (TauCeti.permCoxeterSystem 5)).mpr\n          ⟨(s5ExampleCycleMove_spec i).1, (s5ExampleCycleMove_spec i).2⟩⟩\n  closed := by\n    apply Subtype.ext\n    rfl\n  arc i := by\n    rw [reducedWordArc_iff]\n    refine ⟨⟨((TauCeti.permCoxeterSystem 5).simple (s5ExampleCycleMove i).1,\n      (TauCeti.permCoxeterSystem 5).simple (s5ExampleCycleMove i).2),\n      (simple_mem_braidPairs_iff (TauCeti.permCoxeterSystem 5)).mpr\n        ⟨(s5ExampleCycleMove_spec i).1, (s5ExampleCycleMove_spec i).2⟩⟩, rfl, ?_⟩\n    rw [isSimpleBraidMove_iff]\n    refine ⟨(s5ExampleCycleMove i).1, (s5ExampleCycleMove i).2, rfl, rfl, ?_⟩\n    have hleft : Fin.ofNat 8 i.castSucc.1 = i := by\n      ext\n      simp\n    have hright : Fin.ofNat 8 i.succ.1 = i + 1 := mod8_add_one i\n    change IsBraidMoveAt (CoxeterMatrix.A 4) (s5ExampleCycleMove i).1 (s5ExampleCycleMove i).2\n      (s5ExampleCycleWord (Fin.ofNat 8 i.castSucc.1))\n      (s5ExampleCycleWord (Fin.ofNat 8 i.succ.1))\n    rw [hleft, hright]\n    exact isBraidMoveAt_s5ExampleCycle i"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

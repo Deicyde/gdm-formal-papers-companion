@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.continuousOn_oracleGap",
+        "module": "Papers.arxiv_2507_17272.ProblemAndOracle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.continuousOn_oracleGap"
+          },
+          "destination": {
+            "fragment": "L597-L619"
+          },
+          "snippet": {
+            "line": 597,
+            "text": "theorem continuousOn_oracleGap {n : ℕ} {C : Set (EuclideanSpace ℝ (Fin n))} {L : ℝ}\n    {f : EuclideanSpace ℝ (Fin n) → ℝ}\n    {p : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n)}\n    (hcomp : IsCompact C) (hL : HasLipschitzGradOn C L f) (hp : IsLinearOracleOn C f p) :\n    ContinuousOn (oracleGap f p) C := by"
+          }
+        }
+      }
+    }
+  ]
+}

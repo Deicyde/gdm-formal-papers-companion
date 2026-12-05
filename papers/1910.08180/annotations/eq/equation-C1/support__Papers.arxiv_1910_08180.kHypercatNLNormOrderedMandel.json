@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercatNLNormOrderedMandel",
+        "module": "Papers.arxiv_1910_08180.NonlinearNumberStatistics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercatNLNormOrderedMandel",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L322-L325"
+          },
+          "snippet": {
+            "line": 322,
+            "text": "def kHypercatNLNormOrderedMandel {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ) (k j : ℕ) (x : ℝ) :\n    ℝ :=\n  (kHypercatNLNormOrderedVar α β k j x - kHypercatNLMean α β k j x) /\n    kHypercatNLMean α β k j x"
+          }
+        }
+      }
+    }
+  ]
+}

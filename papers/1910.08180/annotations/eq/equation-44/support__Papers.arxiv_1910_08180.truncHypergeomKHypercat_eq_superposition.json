@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.truncHypergeomKHypercat_eq_superposition",
+        "module": "Papers.arxiv_1910_08180.TruncatedHypercats"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.truncHypergeomKHypercat_eq_superposition"
+          },
+          "destination": {
+            "fragment": "L417-L435"
+          },
+          "snippet": {
+            "line": 417,
+            "text": "theorem truncHypergeomKHypercat_eq_superposition {p q : ℕ}\n    {α : Fin p → ℝ} {β : Fin q → ℝ} {N k j : ℕ} (hk : k ∣ N + 1) (hj : j < k)\n    (hα_neg : ∀ i, α i < 0 → α i ≤ -(N : ℝ)) (hα_pos : ∀ i, 0 ≤ α i → 0 < α i)\n    (hβ_neg : ∀ r, β r < 0 → β r ≤ -(N : ℝ)) (hβ_pos : ∀ r, 0 ≤ β r → 0 < β r) (z : ℂ) :\n    truncHypergeomKHypercat α β N k j z =\n      ((1 / (k : ℂ)) *\n          (Real.sqrt (truncHypergeomPolySignComp α β N (‖z‖ ^ 2) /\n            truncHypergeomKHypercatNorm α β N k j (‖z‖ ^ 2)) : ℂ)) •\n        ∑ l ∈ Finset.range k,\n          Complex.exp (-2 * Real.pi * Complex.I * (j : ℂ) * (l : ℂ) / (k : ℂ)) •\n            truncHypergeomCoherentState α β N\n              (z * Complex.exp (2 * Real.pi * Complex.I * (l : ℂ) / (k : ℂ))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

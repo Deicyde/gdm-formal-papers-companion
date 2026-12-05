@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.contrastModeVec",
+        "module": "Papers.arxiv_2606_05977.Reconstruction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.contrastModeVec",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L545-L547"
+          },
+          "snippet": {
+            "line": 545,
+            "text": "def contrastModeVec (R : ℝ) (hR : 0 < R) (c : EuclideanSpace ℝ (Fin 2)) (κ : ℝ)\n    (q : Lp ℂ 2 (volume.restrict (Metric.ball c R))) (j : ℤ) (k : ℕ) : ℂ :=\n  contrastCoeff R hR c κ q j k"
+          }
+        }
+      }
+    }
+  ]
+}

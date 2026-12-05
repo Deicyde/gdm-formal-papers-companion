@@ -1,0 +1,54 @@
+{
+  "id": "section-4",
+  "kind": "section",
+  "note": "GDM's module doc says: “Section 4 (`ll. 478–479`): `MemHardyUh`.”",
+  "subject": [
+    {
+      "location": {
+        "page": 14,
+        "rect": [0.19507, 0.13856, 0.61099, 0.01742]
+      },
+      "title": "Section 4",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-4@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2401_02507.MemHardyUh",
+        "module": "Papers.arxiv_2401_02507.BergmanSpaces"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2401_02507.MemHardyUh",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L438-L442",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2401.02507/Papers/arxiv_2401_02507/BergmanSpaces.lean"
+          },
+          "snippet": {
+            "line": 438,
+            "text": "def MemHardyUh (p : ℝ) (f : ℂ → ℂ) : Prop :=\n  DifferentiableOn ℂ f UpperHalfPlane.upperHalfPlaneSet ∧\n    ⨆ y : {y : ℝ // 0 < y},\n      MeasureTheory.eLpNorm (fun x : ℝ ↦ f ((x : ℂ) + (y.1 : ℂ) * Complex.I))\n        (ENNReal.ofReal p) volume < ∞"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [14]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

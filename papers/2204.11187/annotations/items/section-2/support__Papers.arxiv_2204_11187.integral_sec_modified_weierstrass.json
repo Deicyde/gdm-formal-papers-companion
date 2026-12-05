@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_11187.integral_sec_modified_weierstrass",
+        "module": "Papers.arxiv_2204_11187.SecantIntegrals"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_11187.integral_sec_modified_weierstrass"
+          },
+          "destination": {
+            "fragment": "L533-L539"
+          },
+          "snippet": {
+            "line": 533,
+            "text": "theorem integral_sec_modified_weierstrass {a b : ℝ}\n    (h : ∀ x ∈ Set.uIcc a b, Real.cos x ≠ 0) :\n    (∫ x in a..b, sec x) =\n      (∫ s in (Real.tan (a / 2 + π / 4))..(Real.tan (b / 2 + π / 4)), s⁻¹) ∧\n    (∫ s in (Real.tan (a / 2 + π / 4))..(Real.tan (b / 2 + π / 4)), s⁻¹) =\n      Real.log |Real.tan (b / 2 + π / 4)| - Real.log |Real.tan (a / 2 + π / 4)| :="
+          }
+        }
+      }
+    }
+  ]
+}

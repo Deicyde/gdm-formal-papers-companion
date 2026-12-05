@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Strict equality (Equation (7.8))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.sigma_comp_rest_eq_pRest_comp_upsilon",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.sigma_comp_rest_eq_pRest_comp_upsilon"
+          },
+          "destination": {
+            "fragment": "L738-L759"
+          },
+          "snippet": {
+            "line": 738,
+            "text": "theorem sigma_comp_rest_eq_pRest_comp_upsilon (A : CAlg.{0}) :\n    sigma A ⋙ restPAnRep A = pRest A ⋙ upsilon A := by"
+          }
+        }
+      }
+    }
+  ]
+}

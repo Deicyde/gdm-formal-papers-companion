@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “`lp_threshold_integer_coord_counterexample` (Theorem 7, `V2.tex:265-274`)” GDM's correspondence table lists it as: Section 6 (Theorem 7, `V2.tex:265-274`). GDM's formalization notes: ### 3. Integral and Sub-Unit Semi-Axes in the $L_p$ Stability Threshold (Theorem 7, `V2.tex:265-274`) ¶ **Compiled source statement**: Theorem 7 (`V2.tex:265-274`) states for arbitrary $\\alpha_i > 0$ that $\\operatorname{conv}(K_p \\cap \\mathbb{Z}^d) = \\operatorname{conv}(K_\\infty \\cap \\mathbb{Z}^d)$ for all $p \\ge p_0$, where $$p_0 = \\frac{\\ln d}{\\min_{i : \\alpha_i \\notin \\mathbb{Z}} \\ln(\\alpha_i / \\lfloor \\alpha_i \\rfloor)}.$$",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.lp_threshold_integer_coord_counterexample",
+        "module": "Papers.arxiv_2602_06662.Errata"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.lp_threshold_integer_coord_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L904-L955",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2602.06662/Papers/arxiv_2602_06662/Errata.lean"
+          },
+          "snippet": {
+            "line": 904,
+            "text": "theorem lp_threshold_integer_coord_counterexample :\n    let α : Fin 2 → ℝ := ![1, 3 / 2]\n    have hα : ∀ i, 0 < α i := fun i ↦ by fin_cases i <;> norm_num [α]\n    (∀ i : Fin 2, (¬ ∃ n : ℤ, (n : ℝ) = α i) ↔ i = 1) ∧\n      0 < Real.log 2 / Real.log ((3 / 2) / 1) ∧\n      ∀ p : ℝ, 1 ≤ p →\n        let z : EuclideanSpace ℝ (Fin 2) :=\n          EuclideanSpace.single 0 1 + EuclideanSpace.single 1 1\n        z ∈ (boxBody α hα : Set (EuclideanSpace ℝ (Fin 2))) ∩ (stdLattice 2 : Set _) ∧\n          1 < ∑ i : Fin 2, |z i / α i| ^ p ∧\n          {x : EuclideanSpace ℝ (Fin 2) | ∑ i : Fin 2, |x i / α i| ^ p ≤ 1} ∩\n            (stdLattice 2 : Set _) ≠\n            (boxBody α hα : Set (EuclideanSpace ℝ (Fin 2))) ∩ (stdLattice 2 : Set _) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

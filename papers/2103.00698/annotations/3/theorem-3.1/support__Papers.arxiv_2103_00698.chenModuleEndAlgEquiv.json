@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README says: “**Source discrepancy (Theorem 3.1(2))**: In Theorem 3.1(2) (`main.tex:377`), the printed statement reads `$\\mathrm{End}_K(V_{[p]}) \\cong K$`, omitting the subscript $L_K(E)$. On $R_2$, this literal printed statement is refuted in `Papers.arxiv_2103_00698.isEmpty_chenModule_linearEnd_ringEquiv_weightedRoseTwo` ([`ChenM…” GDM's correspondence table lists it as: Theorem 3.1(1)–(3) (L364–389, incl. L377 repair) & non-FP. GDM's formalization notes: ### 1. Theorem 3.1(2) (`main.tex:377`) — Missing Subscript in Endomorphism Algebra ¶ **Location**: Theorem 3.1(2), `main.tex:377`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.chenModuleEndAlgEquiv",
+        "module": "Papers.arxiv_2103_00698.ChenModules"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.chenModuleEndAlgEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L558-L586"
+          },
+          "snippet": {
+            "line": 558,
+            "text": "noncomputable def chenModuleEndAlgEquiv (p : InfinitePath V) :\n    Module.End (LPAUnitization K V) (ChenModule K p) ≃ₐ[K] K := by\n  classical\n  have : IsSimpleModule (LPAUnitization K V) (ChenModule K p) := isSimpleModule_chenModule K p\n  refine (AlgEquiv.ofBijective (Algebra.ofId K (Module.End (LPAUnitization K V) (ChenModule K p)))\n    ⟨RingHom.injective _, fun φ ↦ ?_⟩).symm\n  let B := chenModuleBasis K p; let pIdx : {q // p.TailEquiv q} := ⟨p, .refl p⟩\n  have hsupp (j : {q // p.TailEquiv q}) (hjp : j.1 ≠ p) : B.repr (φ (chenGen K p)) j = 0 := by\n    by_contra hcj\n    obtain ⟨m, hsep, hm⟩ := exists_ghostPath_prefixPath_smul_eq K p (φ (chenGen K p)) j.1 {p}\n    rw [dite_eq_left j.2] at hm\n    have h0 : (ghostPath (k := K) (j.1.prefixPath m) : LPAUnitization K V) • φ (chenGen K p) = 0 :=\n      by rw [← map_smul φ, chenGen_def, ghostPath_inr_smul_chenBasisElem_eq_zero_of_toTotalList_ne\n          p p _ (j.1.prefixPath m) (j.1.length_prefixPath m)\n          (hsep p (Finset.mem_singleton_self p) hjp.symm), map_zero]\n    rw [hm, smul_eq_zero] at h0; exact chenBasisElem_ne_zero K p _ _ (h0.resolve_left hcj)\n  have hy_eq : φ (chenGen K p) = B.repr (φ (chenGen K p)) pIdx • chenGen K p := by\n    conv_lhs => rw [← B.linearCombination_repr (φ (chenGen K p)), Finsupp.linearCombination_apply]\n    rw [Finsupp.sum, Finset.sum_eq_single pIdx\n      (fun j _ hjp ↦ by rw [hsupp j (fun h ↦ hjp (Subtype.ext h)), zero_smul])\n      (fun hp ↦ by rw [Finsupp.notMem_support_iff.mp hp, zero_smul]), chenModuleBasis_apply]; rfl\n  refine ⟨B.repr (φ (chenGen K p)) pIdx, LinearMap.ext fun z ↦ ?_⟩\n  obtain ⟨x, rfl⟩ :=\n    IsSimpleModule.toSpanSingleton_surjective (LPAUnitization K V) (chenGen_ne_zero K p) z\n  change (algebraMap K (Module.End (LPAUnitization K V) (ChenModule K p)) _) (x • chenGen K p) =\n    φ (x • chenGen K p)\n  rw [Algebra.algebraMap_eq_smul_one, LinearMap.smul_apply, one_apply_eq_self]\n  conv_rhs => rw [map_smul, hy_eq]\n  rw [smul_comm]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

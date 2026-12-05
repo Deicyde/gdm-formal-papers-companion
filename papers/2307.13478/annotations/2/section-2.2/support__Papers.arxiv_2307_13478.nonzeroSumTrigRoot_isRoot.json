@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…or $\\gamma \\in (0, 1)$, each `nonzeroSumTrigRoot γ k` ($k = 0, 1, 2$) is a real root of `nonzeroSumCubic γ` (`\\label{eq:x_k}`, Section 2.2).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_13478.nonzeroSumTrigRoot_isRoot",
+        "module": "Papers.arxiv_2307_13478.NonzeroCirculation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_13478.nonzeroSumTrigRoot_isRoot",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L916-L946",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.13478/Papers/arxiv_2307_13478/NonzeroCirculation.lean"
+          },
+          "snippet": {
+            "line": 916,
+            "text": "theorem nonzeroSumTrigRoot_isRoot {γ : ℝ} (hγ : γ ∈ Set.Ioo 0 1) (k : Fin 3) :\n    nonzeroSumCubic γ (nonzeroSumTrigRoot γ k) = 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (section heading)"
+      }
+    }
+  }
+}

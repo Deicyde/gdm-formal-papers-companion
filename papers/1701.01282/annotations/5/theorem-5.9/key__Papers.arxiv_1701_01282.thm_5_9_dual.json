@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README table says: “Theorem 5.9 (`L1142-1173`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.thm_5_9_dual",
+        "module": "Papers.arxiv_1701_01282.LeftClifford"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.thm_5_9_dual"
+          },
+          "destination": {
+            "fragment": "L680-L749"
+          },
+          "snippet": {
+            "line": 680,
+            "text": "theorem thm_5_9_dual :\n    IsRightCliffordOrderedSemigroup S ↔\n      (∀ a : S, a ∈ downClosure {z : S | ∃ s : S, z = (a * a) * s * a}) ∧\n      (∀ e ∈ orderedIdempotents S, ∀ f ∈ orderedIdempotents S,\n        e * f ∈ downClosure {z : S | ∃ s : S, z = (f * e) * s * (e * f)}) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Equation (4) (lines 286--305): `Real.paperHermiteCoeff`, `MeasureTheory.paperHermiteCoeff_eq_inner_hermiteFunctionLp`, `MeasureTheory.hasSum_paperHermiteCoeff_hermiteFunctionLp`.” GDM's correspondence table lists it as: §2 (Hermite orthogonality and expansion, Equations (3)–(5)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.Real.paperHermiteCoeff",
+        "module": "Papers.arxiv_0805_3795.HermiteExpansion"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.Real.paperHermiteCoeff",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L252-L254"
+          },
+          "snippet": {
+            "line": 252,
+            "text": "noncomputable def paperHermiteCoeff (g : ℝ → ℝ) (n : ℕ) : ℝ :=\n  (1 / Real.sqrt ((n.factorial : ℝ) * 2 ^ n * Real.sqrt Real.pi)) *\n    ∫ x : ℝ, g x * physHermite n x * Real.exp (-(x ^ 2 / 2))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

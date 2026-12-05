@@ -1,0 +1,37 @@
+{
+  "id": "theorem-4.6",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's module doc says: “Section 4, Theorem 4.6, lines 949–1005, and Section 5, lines 1187–1210 (piecewise-smooth functions with an isolated jump discontinuity): `Papers.arxiv_2010_00867.HasIsolatedStencilJump`, `Papers.arxiv_2010_00867.HasIsolatedStencilJump.exists_smooth_branches_of_subinterval`, `Papers.arxiv_2010_00867.HasIsolatedStencilJ…” GDM's formalization note: **Discrepancy:** Specializing Theorem 4.6 (`O(h^{r + l_0})`) to `r = 4` yields `O(h^7)` at `l_0 = 3` (`\\Omega = [x_{j-4}, x_{j-3}]` or `[x_{j+2}, x_{j+3}]`) and `O(h^6)` at `l_0 = 2` (`\\Omega = [x_{j-3}, x_{j-2}]` or `[x_{j+1}, x_{j+2}]`). Lines 1160–1161 swap the two right-hand intervals `[x_{j+1}, x_{j+2}]` and `[x_{j+2}, x_{j+3}]`, claiming `O(h^7)` when `\\Omega = [x_{j+1}, x_{j+2}]` and `O(h^6)` when `\\Omega = [x_{j+2}, x_{j+3}]`. When `\\Omega = [x_{j+1}, x_{j+2}]`, the adaptive rational scheme concentrates onto the 6-point degree-5 interpolant `p_1^5` (Corollary 4.7, line 1145), whose truncation error on degree-6 polynomials is `\\Theta(h^6)` rather than `O(h^7)`.",
+  "subject": {
+    "location": {
+      "page": 10,
+      "rect": [0.07625, 0.7298, 0.84096, 0.05892]
+    },
+    "title": "Theorem 4.6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "theorem-4.6@0"
+      }
+    }
+  },
+  "object": {
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2010.00867/Papers/arxiv_2010_00867/StencilInterpolation.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

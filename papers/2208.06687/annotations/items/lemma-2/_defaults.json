@@ -1,0 +1,41 @@
+{
+  "id": "lemma-2",
+  "kind": "lemma",
+  "status": "formalized",
+  "note": "GDM's module doc says: “`avoiderPrefersWins_iff_avoiderWins` and `enforcerPrefersWins_iff_enforcerWins` (Lemma 2)” GDM's formalization notes: ### 2. Vertex dominance condition in Lemma 2 (`main.tex:150–156`, `arXiv:2208.06687v1`) ¶ **Counterexample under bijection identification**: If $L(a) \\prec L(b)$ is interpreted via the bijection $a \\leftrightarrow b$ (lines 170–172) with the reversed subset inclusion $g \\setminus \\{a, b\\} \\subseteq f \\setminus \\{a, b\\}$ and $i_g \\le i_f$, then Lemma 2 fails even when every pair satisfies $1 \\le i_f \\le |f|$: on $X = \\{0, 1, 2, 3\\}$ with $a = 0$, $b = 1$, and $\\mathcal{F} = \\{(\\{0, 2, 3\\}, 2), (\\{1, 2\\}, 2)\\}$, Avoider wins after claiming $1$ (and wins the unrestricted Avoider-first game), yet loses after claiming $0$ and has no winning strategy that prefers claiming $0$ over $1$ (in either the one-sided or two-sided restricted game). ¶ **Adjusted formulation and literal-inclusion remark**: Reversing the subset inclusion to $f \\setminus \\{a, b\\} \\subseteq g \\setminus \\{a, b\\}$ and $i_g \\le i_f$ (`Combinatorics.SubsetVertexDominates`) restores Lemma 2 in both one-sided (`Papers.arxiv_2208_06687.avoiderPrefersWins_iff_avoiderWins`, `Papers.arxiv_2208_06687.enforcerPrefersWins_iff_enforcerWins`) and two-sided (`Papers.arxiv_2208_06687.avoiderWins_prefer_dominated_iff`, `Papers.arxiv_2208_06687.enforcerWins_prefer_dominated_iff`) forms. Interestingly, if line 150 is instead read literally with $(g, i_g) \\in L(b)$ and $g \\subseteq f$ (without identifying $a \\leftrightarrow b$), then $b \\in g \\subseteq f$ forces $b \\in f$ for every $(f, i_f) \\in L(a)$, which implies `Combinatorics.SubsetVertexDominates` (`Papers.arxiv_2208_06687.subsetVertexDominates_of_literal_inclusion`) and is precisely the condition satisfied in Section 3 (Lemma 6).",
+  "subject": {
+    "location": {
+      "page": 3,
+      "rect": [0.11771, 0.27892, 0.7657, 0.1355]
+    },
+    "title": "Lemma 2",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "lemma-2@0"
+      }
+    }
+  },
+  "object": {
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2208.06687/Papers/arxiv_2208_06687/BoxLemma.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

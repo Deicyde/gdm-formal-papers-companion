@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Lemma 2.3 (entire extension & polydisc bound)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.sliceEntireCharFun",
+        "module": "Papers.arxiv_2307_01132.EntireExtension"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.sliceEntireCharFun",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L63-L69"
+          },
+          "snippet": {
+            "line": 63,
+            "text": "noncomputable def sliceEntireCharFun {p q : ℕ}\n    (μ : Measure (WithLp 2 (EuclideanSpace ℝ (Fin p) × EuclideanSpace ℝ (Fin q))))\n    (s₁ : EuclideanSpace ℝ (Fin p)) (z : Fin q → ℂ) : ℂ :=\n  ∫ x : WithLp 2 (EuclideanSpace ℝ (Fin p) × EuclideanSpace ℝ (Fin q)),\n    Complex.exp\n      ((⟪(WithLp.ofLp x).1, s₁⟫ : ℂ) * I +\n        (∑ j : Fin q, (((WithLp.ofLp x).2 j : ℝ) : ℂ) * z j) * I) ∂μ"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

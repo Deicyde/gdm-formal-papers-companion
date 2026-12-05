@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section III.B (items (1)--(2) following Eq. 39, Figures 4--5, lines 647--682, `arXiv:1910.08180v1`): `nonlinearCoherent_mandel_pos_of_strictAnti`, `nonlinearCoherent_mandel_neg_of_strictMono`, `kHypercatMandel_one_zero_pos_of_strictAnti`, `kHypercatMandel_one_zero_neg_of_strictMono`, `confluent_k1_mandel_pos`, `conflu…” GDM's formalization note: **Compiled location**: Section III.B, items (1)–(2) following Eq. (39) (`GCS190910.tex:666–671`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.nonlinearCoherent_mandel_pos_of_strictAnti",
+        "module": "Papers.arxiv_1910_08180.MonotoneMandel"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.nonlinearCoherent_mandel_pos_of_strictAnti",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L607-L623",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/MonotoneMandel.lean"
+          },
+          "snippet": {
+            "line": 607,
+            "text": "theorem nonlinearCoherent_mandel_pos_of_strictAnti {f : ℕ → ℂ} {z : ℂ}\n    (hf : ∀ n, 1 ≤ n → f n ≠ 0) (hanti : StrictAntiOn (fun n : ℕ ↦ ‖f n‖) (Set.Ici 1))\n    (hz : z ≠ 0)\n    (hsum : Summable (fun n : ℕ ↦\n      ‖z‖ ^ (2 * n) / ((n.factorial : ℝ) * ‖deformedFactorial f n‖ ^ 2)))\n    (hdom : nonlinearCoherentState f z ∈ numberOp.domain) :\n    0 < nonlinearCoherentMandel f (‖z‖ ^ 2) ∧\n      0 < (‖numberOp ⟨nonlinearCoherentState f z, hdom⟩‖ ^ 2 -\n          (⟪nonlinearCoherentState f z,\n            numberOp ⟨nonlinearCoherentState f z, hdom⟩⟫_ℂ).re ^ 2 -\n          (⟪nonlinearCoherentState f z,\n            numberOp ⟨nonlinearCoherentState f z, hdom⟩⟫_ℂ).re) /\n        (⟪nonlinearCoherentState f z,\n          numberOp ⟨nonlinearCoherentState f z, hdom⟩⟫_ℂ).re := by"
+          }
+        }
+      }
+    }
+  ]
+}

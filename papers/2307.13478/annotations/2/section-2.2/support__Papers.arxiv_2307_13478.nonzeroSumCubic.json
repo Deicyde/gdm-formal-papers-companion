@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…ial $$P_\\gamma(x) = x^3 + (2\\gamma - 1) x^2 + [\\gamma(\\gamma - 1) - 1] x + (1 - 2\\gamma)$$ governing collinear ($y = 0$) stagnation points (`\\label{eq:cubic}`, Section 2.2).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_13478.nonzeroSumCubic",
+        "module": "Papers.arxiv_2307_13478.NonzeroCirculation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_13478.nonzeroSumCubic",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L731-L732",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.13478/Papers/arxiv_2307_13478/NonzeroCirculation.lean"
+          },
+          "snippet": {
+            "line": 731,
+            "text": "def nonzeroSumCubic (γ x : ℝ) : ℝ :=\n  x ^ 3 + (2 * γ - 1) * x ^ 2 + (γ * (γ - 1) - 1) * x + (1 - 2 * γ)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (section heading)"
+      }
+    }
+  }
+}

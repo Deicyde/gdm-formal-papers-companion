@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.IsNDLCF",
+        "module": "Papers.arxiv_2609_29597.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.IsNDLCF",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L320-L320"
+          },
+          "snippet": {
+            "line": 320,
+            "text": "def IsNDLCF (h : ℝ →. ℝ) : Prop := IsLCPWL h ∧ MonotoneOn (evalTotal h) h.Dom"
+          }
+        }
+      }
+    }
+  ]
+}

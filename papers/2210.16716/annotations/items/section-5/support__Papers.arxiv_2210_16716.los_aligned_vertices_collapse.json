@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README says: “**Section V analytical benchmarks and Remark 1 structure (with Figs. 2–4 illustrations)**: All analytical claims in Sections IV-C and V are proved formally—including the time-switching benchmark dominance (`timeSwitchingCov`, `timeSwitchingTriple_mem_creRegion`, `timeSwitchingCov_mem_p1Feasible`, `timeSwitchingRate_le…” GDM's correspondence table lists it as: Section V (benchmarks & LoS geometry).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.los_aligned_vertices_collapse",
+        "module": "Papers.arxiv_2210_16716.Benchmarks"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.los_aligned_vertices_collapse",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L533-L554",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/Benchmarks.lean"
+          },
+          "snippet": {
+            "line": 533,
+            "text": "theorem los_aligned_vertices_collapse {M : ℕ} (hM : 0 < M) (NS : ℕ)\n    {theta : ℝ} (alpha : ℂ) (L : ℕ) {sigmaSSq sigmaIDSq P : ℝ}\n    (hsigmaIDSq : 0 < sigmaIDSq) (hP : 0 < P)\n    {alpha_ID alpha_EH : ℂ} (hID : alpha_ID ≠ 0) (hEH : alpha_EH ≠ 0)\n    (H_ID : Matrix (Fin 1) (Fin M) ℂ)\n    (hH_ID : H_ID = Matrix.of (fun (_ : Fin 1) j ↦ alpha_ID * transmitSteering M theta j))\n    (H_EH : Matrix (Fin 1) (Fin M) ℂ)\n    (hH_EH : H_EH = Matrix.of (fun (_ : Fin 1) j ↦ alpha_EH * transmitSteering M theta j)) :\n    rmaxCov H_ID sigmaIDSq P = cminCov M theta P ∧\n      emaxCov H_EH P = cminCov M theta P ∧\n      rmaxVertex NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P =\n        cminVertex NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P ∧\n      emaxVertex NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P =\n        cminVertex NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

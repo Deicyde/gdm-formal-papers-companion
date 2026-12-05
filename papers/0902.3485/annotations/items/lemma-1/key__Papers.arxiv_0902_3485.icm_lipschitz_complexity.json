@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Lemma 1, Part 2 (`\\label{ICMLem}`, `main.tex:414-416`)” GDM's correspondence table lists it as: Lemma 1 (`main.tex:410-422`): complexity of `ICM(C)` (bounded, Lipschitz, step function). GDM's formalization note: **Step-function condition in Lemma 1 Part 3 (`main.tex:417-420`, `arXiv:0902.3485v1`):** The source writes the $n$-step regularity condition on $[0, 1]$ as $C(x) = C(y)$ whenever $\\lfloor x / n \\rfloor = \\lfloor y / n \\rfloor$. Because $\\lfloor x / n \\rfloor = 0$ for every $x \\in [0, 1]$ whenever $n \\ge 2$, the literal condition forces $C$ to be constant on $[0, 1]$, contradicting $C(0) = 1$ and $C(1) = 0$ (witness: `Papers.arxiv_0902_3485.icm_literal_div_step_impossible`). The intended step condition $\\lfloor n x \\rfloor = \\lfloor n y \\rfloor$ is formalized in `Papers.arxiv_0902_3485.icm_step_complexity`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.icm_lipschitz_complexity",
+        "module": "Papers.arxiv_0902_3485.ICM"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.icm_lipschitz_complexity"
+          },
+          "destination": {
+            "fragment": "L853-L877"
+          },
+          "snippet": {
+            "line": 853,
+            "text": "theorem icm_lipschitz_complexity (C : ICMCostFn) {m : ℝ}\n    (hlip : ∀ x ∈ Set.Icc (0 : ℝ) 1, ∀ y ∈ Set.Icc (0 : ℝ) 1, |C.C x - C.C y| ≤ m * |x - y|) :\n    ∃ L f c q : ℝ, HasModelComplexity (icmBuyerModel.{u} C) L f c q ∧\n      modelComplexity L f c q ≤ 8 * m ^ 2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

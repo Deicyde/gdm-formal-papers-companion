@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Phase-factor characterization (Remark 7.3, Example 3.11): every morphism `(T, L)` between `sigma A .obj R₁` and `sigma A .obj R₂` splits as a unit phase `T(1) = exp(θ * I)` times a unique `PRepHom` `(e^{-iθ} • L)`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.PRepHom",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.PRepHom",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L242-L247",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/GNSComparison.lean"
+          },
+          "snippet": {
+            "line": 242,
+            "text": "structure PRepHom {A : CAlg.{0}} (R S : PRep A) : Type where\n  /-- The bounded linear intertwiner `L : R.hilbert →L[ℂ] S.hilbert`. -/\n  hilbertHom : R.hilbert →L[ℂ] S.hilbert\n  isometry : Isometry hilbertHom\n  intertwine : ∀ a : A, hilbertHom.comp (R.rep a) = (S.rep a).comp hilbertHom\n  vec_eq : hilbertHom R.vec = S.vec"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

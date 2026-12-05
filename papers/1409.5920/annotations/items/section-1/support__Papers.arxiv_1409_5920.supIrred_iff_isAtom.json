@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Section 1 (`arXiv:1409.5920v1`, lines 56–72): `isAtom_imp_supIrred`, `supIrred_two_fin3`, `not_isAtom_two_fin3`, `supIrred_iff_isAtom`, `joinIrredEquivAtoms`, `natCard_joinIrred_eq_natCard_atoms`, `maxSet`, `birkhoffOrderIso`, `complementedLattice_lowerSet_iff`, `complementedLattice_iff_forall_joinIrred_le_imp_eq`, `c…” GDM's correspondence table lists it as: Section 1 (*Introduction*, lines 32–73) & Section 2 setup (lines 74–108).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.supIrred_iff_isAtom",
+        "module": "Papers.arxiv_1409_5920.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.supIrred_iff_isAtom",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L534-L539",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1409.5920/Papers/arxiv_1409_5920/Defs.lean"
+          },
+          "snippet": {
+            "line": 534,
+            "text": "@[simp, grind =] theorem supIrred_iff_isAtom {B : Type*} [BooleanAlgebra B] {b : B} :\n    SupIrred b ↔ IsAtom b := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

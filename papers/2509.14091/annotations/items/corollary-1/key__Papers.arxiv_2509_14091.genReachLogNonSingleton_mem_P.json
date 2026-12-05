@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Corollary 1 (`main.tex:532–534`)” GDM's correspondence table lists it as: Corollary 1 (`main.tex:532–534`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.genReachLogNonSingleton_mem_P",
+        "module": "Papers.arxiv_2509_14091.MostlySingletonsFPT"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.genReachLogNonSingleton_mem_P",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L852-L892",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/MostlySingletonsFPT.lean"
+          },
+          "snippet": {
+            "line": 852,
+            "text": "theorem genReachLogNonSingleton_mem_P (c : ℕ) :\n    GenReachLogNonSingleton c ∈ P encGame := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

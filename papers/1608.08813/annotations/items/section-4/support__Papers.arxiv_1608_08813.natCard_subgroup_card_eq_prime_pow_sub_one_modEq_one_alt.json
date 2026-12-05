@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…*Section 5 (Second proof of the Section 4 Lemma via Equations `(1.)`, `(2.)`, `(3.)`)** (`\\label{e:5-1}`–`\\label{e:5-3}`, `main.tex:1531-1595`): Partitioning the subgroups of order $p^{\\lambda-1}$ dist” GDM's correspondence table lists it as: Intro, § 3 & § 4 (`main.tex:132-174, 1156-1470`, Thms I–II).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.natCard_subgroup_card_eq_prime_pow_sub_one_modEq_one_alt",
+        "module": "Papers.arxiv_1608_08813.NormalPSubgroups"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.natCard_subgroup_card_eq_prime_pow_sub_one_modEq_one_alt"
+          },
+          "destination": {
+            "fragment": "L373-L444",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/NormalPSubgroups.lean"
+          },
+          "snippet": {
+            "line": 373,
+            "text": "theorem natCard_subgroup_card_eq_prime_pow_sub_one_modEq_one_alt {H : Type*} [Group H] [Finite H]\n    {p lam : ℕ} (hp : p.Prime) (hlam : 1 ≤ lam) (hH : Nat.card H = p ^ lam) :\n    Nat.card {A : Subgroup H | Nat.card A = p ^ (lam - 1)} ≡ 1 [MOD p] := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (section heading)"
+      }
+    }
+  }
+}

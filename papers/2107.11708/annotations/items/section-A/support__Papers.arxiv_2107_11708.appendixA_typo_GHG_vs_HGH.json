@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “**Appendix A (`HrGH.tex` lines 1467, 1483, 1498, 1511, 1557, 1572)**: `appAWitnessInit`, `appAD0AtGHG`, `appALitDeflateL2G`, `appARepDeflateL2G`, `appALitDeflateL22A`, `appendixA_typo_GHG_vs_HGH`, `appendixA_typo_L22A`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.appendixA_typo_GHG_vs_HGH",
+        "module": "Papers.arxiv_2107_11708.Errata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.appendixA_typo_GHG_vs_HGH",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L281-L319",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/Errata.lean"
+          },
+          "snippet": {
+            "line": 281,
+            "text": "theorem appendixA_typo_GHG_vs_HGH :\n    appAWitnessInit.dG0.PosDef ∧ appAWitnessInit.dH0.PosDef ∧\n      appALitDeflateL2G appAWitnessInit ≠ appARepDeflateL2G appAWitnessInit := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

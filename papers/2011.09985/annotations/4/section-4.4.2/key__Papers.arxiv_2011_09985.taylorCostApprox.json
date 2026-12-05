@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Section 4.4.2 (`L_2`, `q`-block)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.taylorCostApprox",
+        "module": "Papers.arxiv_2011_09985.TaylorLagrangian"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.taylorCostApprox",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L221-L226",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/TaylorLagrangian.lean"
+          },
+          "snippet": {
+            "line": 221,
+            "text": "def taylorCostApprox {Mf Nq Nf : ℕ} (q f : U × M × Z → ℝ) (P : Z → ℝ)\n    (R : U × M × Z → StrongDual ℝ V) (Cinv : M →L[ℝ] StrongDual ℝ M)\n    (mBar : M) (mSamples : Fin Mf → M) (β γ α : ℝ)\n    (u : U) (vF : V) (lamQ : Fin Nq → ℝ) (lamF : Fin Nf → ℝ) (psiF : Fin Nf → M) (z : Z) : ℝ :=\n  q (u, mBar, z) + (1 / 2 : ℝ) * (∑ n : Fin Nq, lamQ n) + P z +\n    quadPenalty γ (taylorSmoothChanceGap f R Cinv mBar mSamples β α u vF lamF psiF z)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section III-A (R-max vertex): `rmaxCov`, `isMaxOn_achievableRate_rmaxCov`, `rmaxVertex`.” GDM's correspondence table lists it as: Section III intro & Section III-A.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.rmaxCov",
+        "module": "Papers.arxiv_2210_16716.Vertices"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.rmaxCov",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L522-L526",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/Vertices.lean"
+          },
+          "snippet": {
+            "line": 522,
+            "text": "noncomputable def rmaxCov {NID M : ℕ} (H_ID : Matrix (Fin NID) (Fin M) ℂ)\n    (sigmaIDSq P : ℝ) : Matrix (Fin M) (Fin M) ℂ :=\n  (idRightUnitary H_ID : Matrix (Fin M) (Fin M) ℂ) *\n    Matrix.diagonal (fun k ↦ (rmaxWaterfillingPower H_ID sigmaIDSq P k : ℂ)) *\n    (idRightUnitary H_ID : Matrix (Fin M) (Fin M) ℂ)ᴴ"
+          }
+        }
+      }
+    }
+  ]
+}

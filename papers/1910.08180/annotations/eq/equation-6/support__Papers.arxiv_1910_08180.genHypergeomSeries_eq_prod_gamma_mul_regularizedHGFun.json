@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section II, Eqs. (4)--(6): `hypergeomDeformation`, `hypergeomRho`, `genHypergeomSeries`, `genHypergeomReal`, `hypergeomCoherentState`, `genHypergeomSeries_eq_prod_gamma_mul_regularizedHGFun`.” GDM's formalization note: **Compiled location**: Section II.A, paragraph following Eq. (6) (`GCS190910.tex:250–251`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.genHypergeomSeries_eq_prod_gamma_mul_regularizedHGFun",
+        "module": "Papers.arxiv_1910_08180.NonlinearOscillator"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.genHypergeomSeries_eq_prod_gamma_mul_regularizedHGFun",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L645-L656",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/NonlinearOscillator.lean"
+          },
+          "snippet": {
+            "line": 645,
+            "text": "theorem genHypergeomSeries_eq_prod_gamma_mul_regularizedHGFun {p q : ℕ}\n    {α : Fin p → ℝ} {β : Fin q → ℝ} (hβ : ∀ j, 0 < β j) (w : ℂ) :\n    genHypergeomSeries α β w =\n      (∏ j : Fin q, Complex.Gamma (β j)) *\n        Complex.regularizedHGFun\n          (Finset.univ.val.map fun i ↦ (α i : ℂ))\n          (Finset.univ.val.map fun j ↦ (β j : ℂ)) w := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "equation-6",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…arseval shell energy identity (`\\label{Dk}`, eq. (6)): $\\|D_{k_0}(f)\\|^2 = \\sum_{\\max\\{k, l\\} = k_0} |\\langle B_k^{\\tilde{\\mathbf{a}}} \\otimes B_l^{\\tilde{\\mathbf{b}}}, f \\rangle|^2$.”",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.50654, 0.78704, 0.41721, 0.0202]
+      },
+      "title": "(6)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-6@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.norm_sq_productAFDShell",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.norm_sq_productAFDShell",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L458-L467",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1710.09277/Papers/arxiv_1710_09277/ProductAFDAndGreedy2D.lean"
+          },
+          "snippet": {
+            "line": 458,
+            "text": "theorem norm_sq_productAFDShell (a b : ℕ → Metric.ball (0 : ℂ) 1) (f : HardySpace2D) (k₀ : ℕ) :\n    ‖productAFDShell a b f k₀‖ ^ 2 =\n      ∑ p ∈ (Finset.univ ×ˢ Finset.univ : Finset (Fin (k₀ + 1) × Fin (k₀ + 1))).filter\n        (fun p ↦ max p.1.1 p.2.1 = k₀),\n        ‖⟪takenakaMalmquist2D (fun i : Fin (k₀ + 1) ↦ a i.1)\n            (fun j : Fin (k₀ + 1) ↦ b j.1) p.1 p.2, f⟫_ℂ‖ ^ 2 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

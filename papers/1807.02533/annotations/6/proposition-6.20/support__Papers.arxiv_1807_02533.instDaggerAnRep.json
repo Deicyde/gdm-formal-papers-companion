@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Proposition 6.20 (part 2)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.instDaggerAnRep",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.instDaggerAnRep",
+            "kind": "instance"
+          },
+          "destination": {
+            "fragment": "L116-L122",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/PartialIsometries.lean"
+          },
+          "snippet": {
+            "line": 116,
+            "text": "noncomputable instance instDaggerAnRep (A : CAlg.{u}) : DaggerCategory (AnRep.{u, v} A) where\n  dagger := AnRepHom.adjoint\n  dagger_id _ := AnRepHom.ext ContinuousLinearMap.adjoint_id ContinuousLinearMap.adjoint_id\n  dagger_comp f g := AnRepHom.ext (ContinuousLinearMap.adjoint_comp g.baseHom f.baseHom)\n    (ContinuousLinearMap.adjoint_comp g.hilbertHom f.hilbertHom)\n  dagger_dagger f := AnRepHom.ext (ContinuousLinearMap.adjoint_adjoint f.baseHom)\n    (ContinuousLinearMap.adjoint_adjoint f.hilbertHom)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

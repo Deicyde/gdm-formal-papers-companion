@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “`\\label{sec:MLSetting}` (`ml_method.tex` lines 3–27): `apply_rkhsCovOp_eq_scalarKer_action`, `c1Del3PtCLM`, `c1Del4PtCLM`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2407_07642.apply_rkhsCovOp_eq_scalarKer_action",
+        "module": "Papers.arxiv_2407_07642.DataDrivenFramework"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2407_07642.apply_rkhsCovOp_eq_scalarKer_action",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L774-L776",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2407.07642/Papers/arxiv_2407_07642/DataDrivenFramework.lean"
+          },
+          "snippet": {
+            "line": 774,
+            "text": "theorem apply_rkhsCovOp_eq_scalarKer_action (Φ Ψ : StrongDual ℝ U) {uΨ : U}\n    (hu : ∀ x : X, uΨ x = Ψ (RKHS.scalarKer U x)) : Φ (rkhsCovOp U Ψ) = Φ uΨ := by"
+          }
+        }
+      }
+    }
+  ]
+}

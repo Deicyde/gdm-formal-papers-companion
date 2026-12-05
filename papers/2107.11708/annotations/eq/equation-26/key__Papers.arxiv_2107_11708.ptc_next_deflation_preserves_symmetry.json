@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.ptc_next_deflation_preserves_symmetry",
+        "module": "Papers.arxiv_2107_11708.PTCNext"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.ptc_next_deflation_preserves_symmetry",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L291-L306"
+          },
+          "snippet": {
+            "line": 291,
+            "text": "theorem ptc_next_deflation_preserves_symmetry {N nlin rg rh ma : ℕ}\n    (df : AsymDeflatedFactors N nlin rg rh ma) {dA dG dH : Matrix (Fin N) (Fin N) ℝ}\n    (hs : (df.toBandedLRState dA dG dH).IsSymmFactors)\n    (huGH : IsUnit (1 + dG * dH))\n    (huCap : IsUnit (1 + fsdaThetaBlk (df.toBandedLRState dA dG dH) *\n      fsdaKBlk (df.toBandedLRState dA dG dH))) :\n    (ptcNextDeflatedFactors df dA dG dH).kGd.IsSymm ∧\n      (ptcNextDeflatedFactors df dA dG dH).kHd.IsSymm := by"
+          }
+        }
+      }
+    }
+  ]
+}

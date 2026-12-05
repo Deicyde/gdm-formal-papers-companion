@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section III-A (R-max vertex): `rmaxCov`, `isMaxOn_achievableRate_rmaxCov`, `rmaxVertex`.” GDM's correspondence table lists it as: Section III intro & Section III-A.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.isMaxOn_achievableRate_rmaxCov",
+        "module": "Papers.arxiv_2210_16716.Vertices"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.isMaxOn_achievableRate_rmaxCov",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L631-L746",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/Vertices.lean"
+          },
+          "snippet": {
+            "line": 631,
+            "text": "theorem isMaxOn_achievableRate_rmaxCov {NID M : ℕ} (H_ID : Matrix (Fin NID) (Fin M) ℂ)\n    {sigmaIDSq P : ℝ} (hsigma : 0 < sigmaIDSq) (hP : 0 ≤ P) :\n    IsMaxOn (achievableRate H_ID sigmaIDSq)\n      {S : Matrix (Fin M) (Fin M) ℂ | S.PosSemidef ∧ (S.trace).re ≤ P}\n      (rmaxCov H_ID sigmaIDSq P) := by"
+          }
+        }
+      }
+    }
+  ]
+}

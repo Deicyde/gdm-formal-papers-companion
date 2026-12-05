@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Phase-factor characterization (Remark 7.3, Example 3.11)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pAnRepHom_sigma_iff_phase",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pAnRepHom_sigma_iff_phase",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L584-L621"
+          },
+          "snippet": {
+            "line": 584,
+            "text": "theorem pAnRepHom_sigma_iff_phase {A : CAlg.{0}} (R₁ R₂ : PRep A)\n    (M : ((sigma A).obj R₁) ⟶ ((sigma A).obj R₂)) :\n    ∃ (θ : ℝ) (L₀ : R₁ ⟶ R₂),\n      M.toAnRepHom.baseHom = Complex.exp (θ * Complex.I) • ContinuousLinearMap.id ℂ ℂ ∧\n        M.toAnRepHom.hilbertHom = Complex.exp (θ * Complex.I) • L₀.hilbertHom := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

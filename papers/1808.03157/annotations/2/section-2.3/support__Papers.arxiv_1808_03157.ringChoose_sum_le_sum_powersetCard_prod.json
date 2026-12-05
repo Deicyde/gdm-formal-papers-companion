@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Subsection 2.3, Lemma 9: `Papers.arxiv_1808_03157.lovaszChoose_sum_le_sum_powersetCard_prod`, `Papers.arxiv_1808_03157.lovaszChoose_sum_le_sum_strictMono_prod`, and `Papers.arxiv_1808_03157.ringChoose_sum_le_sum_powersetCard_prod`.” GDM's correspondence table lists it as: Section 2.3 Lemmas 8–9.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.ringChoose_sum_le_sum_powersetCard_prod",
+        "module": "Papers.arxiv_1808_03157.TechnicalLemmas"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.ringChoose_sum_le_sum_powersetCard_prod",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L944-L952"
+          },
+          "snippet": {
+            "line": 944,
+            "text": "theorem ringChoose_sum_le_sum_powersetCard_prod {k ℓ : ℕ} (hk : k ≤ ℓ)\n    {x : Fin ℓ → ℝ} (hx0 : ∀ i, 0 ≤ x i) (hx1 : ∀ i, x i ≤ 1)\n    (hsum : ((k - 1 : ℕ) : ℝ) ≤ ∑ i : Fin ℓ, x i) :\n    Ring.choose (∑ i : Fin ℓ, x i) k ≤\n      ∑ S ∈ (Finset.univ : Finset (Fin ℓ)).powersetCard k, ∏ i ∈ S, x i := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

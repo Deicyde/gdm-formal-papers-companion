@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 1 (motivating examples in $S_4$, $S_5$, $S_n$)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.permS5Example",
+        "module": "Papers.arxiv_1603_03138.Example"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.permS5Example",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L159-L173"
+          },
+          "snippet": {
+            "line": 159,
+            "text": "def permS5Example : Equiv.Perm (Fin 5) where\n  toFun\n    | 0 => 2\n    | 1 => 1\n    | 2 => 0\n    | 3 => 4\n    | 4 => 3\n  invFun\n    | 0 => 2\n    | 1 => 1\n    | 2 => 0\n    | 3 => 4\n    | 4 => 3\n  left_inv := by decide\n  right_inv := by decide",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

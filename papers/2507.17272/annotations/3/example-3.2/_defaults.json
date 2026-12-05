@@ -1,0 +1,38 @@
+{
+  "id": "example-3.2",
+  "kind": "example",
+  "status": "formalized",
+  "note": "GDM's module doc says: “Example 3.2 (lines 176–178): `Papers.arxiv_2507_17272.absMulOneSubExpNeg`, `Papers.arxiv_2507_17272.differentiable_absMulOneSubExpNeg`, `Papers.arxiv_2507_17272.globalMinSet_absMulOneSubExpNeg`, `Papers.arxiv_2507_17272.isStarConvexFunOn_absMulOneSubExpNeg`, `Papers.arxiv_2507_17272.not_convexOn_univ_absMulOneSubExpNe…” GDM's correspondence table lists it as: Section 3 (Star-Convex Functions, Examples 3.2–3.7). GDM's formalization notes: ### 3. Local convexity near the origin in Example 3.2 (line 177) ¶ **Source statement**: For `f(t) = |t|(1 - e^{-|t|})`, Example 3.2 states that its second derivative changes sign, indicating that `f` is not convex on any interval containing the origin.",
+  "subject": {
+    "location": {
+      "page": 3,
+      "rect": [0.122, 0.48316, 0.75708, 0.05387]
+    },
+    "title": "Example 3.2",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "example-3.2@0"
+      }
+    }
+  },
+  "object": {
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2507.17272/Papers/arxiv_2507_17272/StarConvexExamples.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

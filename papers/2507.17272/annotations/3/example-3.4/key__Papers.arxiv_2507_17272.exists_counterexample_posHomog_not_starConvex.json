@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.exists_counterexample_posHomog_not_starConvex",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.exists_counterexample_posHomog_not_starConvex"
+          },
+          "destination": {
+            "fragment": "L804-L834"
+          },
+          "snippet": {
+            "line": 804,
+            "text": "theorem exists_counterexample_posHomog_not_starConvex :\n    ∃ f : EuclideanSpace ℝ (Fin 2) → ℝ,\n      Continuous f ∧ (∀ x, 0 ≤ f x) ∧ (∀ lam > 0, ∀ x, f (lam • x) = lam ^ (4 : ℝ) * f x) ∧\n        ¬ IsStarConvexFunOn Set.univ f := by"
+          }
+        }
+      }
+    }
+  ]
+}

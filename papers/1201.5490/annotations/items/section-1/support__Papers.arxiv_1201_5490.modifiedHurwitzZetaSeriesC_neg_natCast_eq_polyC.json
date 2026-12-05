@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 1, Eqs. (1.9)–(1.10) (lines 564–584): `modifiedHurwitzZetaSeriesC_eq_mellin`, `modifiedHurwitzZetaSeriesC_neg_natCast_eq_polyC`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedHurwitzZetaSeriesC_neg_natCast_eq_polyC",
+        "module": "Papers.arxiv_1201_5490.ComplexLSeries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedHurwitzZetaSeriesC_neg_natCast_eq_polyC",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L322-L327",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ComplexLSeries.lean"
+          },
+          "snippet": {
+            "line": 322,
+            "text": "theorem modifiedHurwitzZetaSeriesC_neg_natCast_eq_polyC (q : ℂ) {q_α w : ℂ} (hw : ‖w‖ < 1)\n    (hq1 : q_α ≠ 1) (hq0 : q_α ≠ 0) (hq_le : ‖q_α‖ ≤ 1) (n : ℕ) (x : ℂ) :\n    modifiedHurwitzZetaSeriesC q q_α w (-(n : ℂ)) x = modifiedEulerPolyC q q_α w n x := by"
+          }
+        }
+      }
+    }
+  ]
+}

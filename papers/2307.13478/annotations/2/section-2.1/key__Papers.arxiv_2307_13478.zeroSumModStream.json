@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Modified stream function $\\widetilde{\\psi}(x, y) = e^{-2\\psi(x, y)}$ (Section 2.1)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_13478.zeroSumModStream",
+        "module": "Papers.arxiv_2307_13478.ZeroCirculation"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_13478.zeroSumModStream",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L677-L678"
+          },
+          "snippet": {
+            "line": 677,
+            "text": "noncomputable def zeroSumModStream (x y : ℝ) : ℝ :=\n  (x ^ 2 + (y - 1 / 2) ^ 2) * (x ^ 2 + (y + 1 / 2) ^ 2)⁻¹ * Real.exp (2 * y)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

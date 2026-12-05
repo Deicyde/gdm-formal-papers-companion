@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.normRpow",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.normRpow",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1021-L1022"
+          },
+          "snippet": {
+            "line": 1021,
+            "text": "def normRpow {n : ℕ} (r : ℝ) (x : EuclideanSpace ℝ (Fin n)) : ℝ :=\n  ‖x‖ ^ r"
+          }
+        }
+      }
+    }
+  ]
+}

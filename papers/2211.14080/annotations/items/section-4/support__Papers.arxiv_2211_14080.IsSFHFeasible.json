@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsSFHFeasible",
+        "module": "Papers.arxiv_2211_14080.CarrierDispatch"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsSFHFeasible",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L514-L520"
+          },
+          "snippet": {
+            "line": 514,
+            "text": "def IsSFHFeasible (copSH copHW : Fin 2 → ℝ) (s : SFHSchedule) : Prop :=\n  (∀ t, 0 ≤ s.pGrid t) ∧\n    (∀ t, sfhElecDemand t + s.pElSH t + s.pElHW t ≤ s.pGrid t) ∧\n    (∀ t, sfhSpaceHeating.power t ≤ s.qSH t ∧ sfhHotWater.power t ≤ s.qHW t) ∧\n    (∀ t, HeatPumpConversion (s.pElSH t) (s.qSH t) (s.qAnSH t) (copSH t) ∧\n      HeatPumpConversion (s.pElHW t) (s.qHW t) (s.qAnHW t) (copHW t)) ∧\n    sfhAirSource.IsExtractionFeasible sfhDt (fun t ↦ s.qAnSH t + s.qAnHW t)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…niform `N`-, `σ`-, and `a`-independent bound on `X_{H₁^{PBC} ∘ fromRescaledFourier}` for `1 / 2 < s`, `σ ≥ 0`, `a ≥ 0` (Lemma 3.4 & Remark 3.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.norm_hamiltonianVectorField_hamH1PBC_fromRescaledFourier_le",
+        "module": "Papers.arxiv_0802_2211.LatticeNonlinearitySmoothness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.norm_hamiltonianVectorField_hamH1PBC_fromRescaledFourier_le"
+          },
+          "destination": {
+            "fragment": "L486-L510"
+          },
+          "snippet": {
+            "line": 486,
+            "text": "theorem norm_hamiltonianVectorField_hamH1PBC_fromRescaledFourier_le (N : ℕ) {s σ a : ℝ}\n    (hs : 1 / 2 < s) (hσ : 0 ≤ σ) (ha : 0 ≤ a) (α : ℝ) (z : PhaseSpace N s σ) :\n    ‖(phaseSymplecticForm N s σ).hamiltonianVectorField\n        (fun w ↦ hamH1PBC α (fromRescaledFourier N s σ a ha w)) z‖ ≤\n      cubicPBCHamConst s * |α| * ‖z‖ ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

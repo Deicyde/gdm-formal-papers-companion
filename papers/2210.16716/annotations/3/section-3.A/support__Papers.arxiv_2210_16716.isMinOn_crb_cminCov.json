@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section III-A (C-min vertex): `cminCov`, `isMinOn_crb_cminCov`, `cminVertex`.” GDM's correspondence table lists it as: Section III intro & Section III-A.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.isMinOn_crb_cminCov",
+        "module": "Papers.arxiv_2210_16716.Vertices"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.isMinOn_crb_cminCov",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1282-L1459",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/Vertices.lean"
+          },
+          "snippet": {
+            "line": 1282,
+            "text": "theorem isMinOn_crb_cminCov {NS M L : ℕ} (hNM : M < NS) (hM : 0 < M) (hL : 0 < L)\n    {theta : ℝ} (hcos : Real.cos theta ≠ 0) {alpha : ℂ} (halpha : alpha ≠ 0)\n    {sigmaSSq P : ℝ} (hsigma : 0 < sigmaSSq) (hP : 0 < P) :\n    IsMinOn (crb NS M theta alpha L sigmaSSq)\n      {S : Matrix (Fin M) (Fin M) ℂ |\n        S.PosSemidef ∧ (S.trace).re ≤ P ∧\n          0 < (((targetResponse NS M theta)ᴴ * targetResponse NS M theta * S).trace).re}\n      (cminCov M theta P) := by"
+          }
+        }
+      }
+    }
+  ]
+}

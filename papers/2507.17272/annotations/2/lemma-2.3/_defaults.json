@@ -1,0 +1,41 @@
+{
+  "id": "lemma-2.3",
+  "kind": "lemma",
+  "status": "formalized",
+  "note": "GDM's module doc says: “`\\label{lemma taxa2}` (Lemma 2.3, lines 145–150): `Papers.arxiv_2507_17272.seq_rate_quad_descent`, `Papers.arxiv_2507_17272.seq_rate_quad_descent_lt`, `Papers.arxiv_2507_17272.seq_rate_quad_descent_le`, `Papers.arxiv_2507_17272.exists_counterexample_printed_lemma_taxa2`.” GDM's formalization notes: ### 2. Initial index `k = 0` in Lemma 2.3 (lines 145–150) ¶ **Source statement**: Lemma 2.3 states that if `\\{a_k\\}_{k \\in \\mathbb{N}}` is nonnegative and `\\Gamma a_k^2 \\le a_k - a_{k+1}` for `k = 1, \\dots, \\ell` (`\\Gamma > 0`), then `a_\\ell \\le a_0 / (1 + \\ell \\Gamma a_0) < 1 / (\\Gamma \\ell)`.",
+  "subject": {
+    "location": {
+      "page": 2,
+      "rect": [0.122, 0.76094, 0.75708, 0.0766]
+    },
+    "title": "Lemma 2.3",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "lemma-2.3@0"
+      }
+    }
+  },
+  "object": {
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2507.17272/Papers/arxiv_2507_17272/Preliminaries.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 5 (Darcy PDE)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.darcyROI",
+        "module": "Papers.arxiv_2011_09985.DarcyFlow"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.darcyROI",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L84-L85",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/DarcyFlow.lean"
+          },
+          "snippet": {
+            "line": 84,
+            "text": "def darcyROI : Set (EuclideanSpace ℝ (Fin 2)) :=\n  {x | ∀ i : Fin 2, (1 / 4 : ℝ) < x i ∧ x i < 3 / 4}",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

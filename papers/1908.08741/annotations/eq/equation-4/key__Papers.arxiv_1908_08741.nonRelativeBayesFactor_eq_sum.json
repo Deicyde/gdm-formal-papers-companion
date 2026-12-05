@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Non-relative Bayes factor expanded over competing hypotheses (Equation (4), second equality)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.nonRelativeBayesFactor_eq_sum",
+        "module": "Papers.arxiv_1908_08741.ProbabilityRules"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.nonRelativeBayesFactor_eq_sum"
+          },
+          "destination": {
+            "fragment": "L347-L405"
+          },
+          "snippet": {
+            "line": 347,
+            "text": "theorem nonRelativeBayesFactor_eq_sum {ι : Type*} [DecidableEq ι]\n    (μ : Measure Ω) [IsFiniteMeasure μ] {D I : Set Ω}\n    (hD : MeasurableSet D) (hI : MeasurableSet I)\n    (ℋ : Finset ι) (H : ι → Set Ω) {h : ι} (hh : h ∈ ℋ)\n    (hH_meas : ∀ h' ∈ ℋ, MeasurableSet (H h'))\n    (hH_disj : ∀ h₁ ∈ ℋ, ∀ h₂ ∈ ℋ, h₁ ≠ h₂ → μ[H h₁ ∩ H h₂ | I] = 0)\n    (hH_exh : μ[⋃ h' ∈ ℋ, H h' | I] = 1)\n    (hDHI : μ (D ∩ H h ∩ I) ≠ 0) (hDHcI : μ (D ∩ (H h)ᶜ ∩ I) ≠ 0) :\n    condProb μ D (H h ∩ I) / condProb μ D ((H h)ᶜ ∩ I) =\n      condProb μ D (H h ∩ I) * (1 - condProb μ (H h) I) /\n        ∑ h' ∈ ℋ.erase h, condProb μ D (H h' ∩ I) * condProb μ (H h') I := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.trajectoryMomentumLoss",
+        "module": "Papers.arxiv_2410_15201.LieReductionAndIdentifiability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.trajectoryMomentumLoss",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L523-L525"
+          },
+          "snippet": {
+            "line": 523,
+            "text": "def trajectoryMomentumLoss {N : ℕ} {ι : Type*} [Fintype ι]\n    (p_data : Fin (N + 1) → ι → ℝ) (integral_dp : Fin N → ι → ℝ) : ℝ :=\n  ∑ i : Fin N, ∑ m : ι, (integral_dp i m - p_data i.succ m) ^ 2"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “`\\label{eq:oc}` (Section 4, lines 306–310): `Papers.arxiv_2507_17272.IsStationaryPointOn`, `Papers.arxiv_2507_17272.isStationaryPointOn_of_mem_globalMinSet`, `Papers.arxiv_2507_17272.isStationaryPointOn_iff_mem_globalMinSet_of_isStarConvexFunOn`, `Papers.arxiv_2507_17272.exists_isStationaryPointOn_not_mem_globalMinSet…” GDM's correspondence table lists it as: Section 4 (The optimization problem) & Section 5 (Algorithm 1).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.exists_isStationaryPointOn_not_mem_globalMinSet",
+        "module": "Papers.arxiv_2507_17272.ProblemAndOracle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.exists_isStationaryPointOn_not_mem_globalMinSet",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L320-L350",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2507.17272/Papers/arxiv_2507_17272/ProblemAndOracle.lean"
+          },
+          "snippet": {
+            "line": 320,
+            "text": "theorem exists_isStationaryPointOn_not_mem_globalMinSet :\n    ∃ (C : Set (EuclideanSpace ℝ (Fin 1))) (f : EuclideanSpace ℝ (Fin 1) → ℝ)\n      (xBar : EuclideanSpace ℝ (Fin 1)),\n      IsCompact C ∧ Convex ℝ C ∧ Differentiable ℝ f ∧\n        IsStationaryPointOn C f xBar ∧ xBar ∉ globalMinSet C f := by"
+          }
+        }
+      }
+    }
+  ]
+}

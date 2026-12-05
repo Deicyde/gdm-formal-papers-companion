@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.IsOptimalBsStep.exists_isBsKktPoint",
+        "module": "Papers.arxiv_2602_17123.ResourceAllocation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.IsOptimalBsStep.exists_isBsKktPoint"
+          },
+          "destination": {
+            "fragment": "L611-L618"
+          },
+          "snippet": {
+            "line": 611,
+            "text": "theorem IsOptimalBsStep.exists_isBsKktPoint [NeZero K] {tL tC fS : Fin K → ℝ} {t : ℝ}\n    (hopt : IsOptimalBsStep net tL tC fS t) :\n    ∃ a1 : Fin K → ℝ, ∃ a2 : ℝ, IsBsKktPoint net tL tC fS t a1 a2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

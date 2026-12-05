@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sepTotalRxPower",
+        "module": "Papers.arxiv_2101_11957.SeparatedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sepTotalRxPower",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L228-L231"
+          },
+          "snippet": {
+            "line": 228,
+            "text": "noncomputable def sepTotalRxPower {Ntr Ntc K : ℕ} (h : Fin K → Fin Ntc → ℂ)\n    (f : Fin K → Fin Ntr → ℂ) (P : Matrix (Fin Ntc) (Fin K) ℂ)\n    (Rx : Matrix (Fin Ntr) (Fin Ntr) ℂ) (k : Fin K) : ℝ :=\n  (∑ j : Fin K, ‖star (h k) ⬝ᵥ (fun i ↦ P i j)‖ ^ 2) + Matrix.hermQuadForm Rx (f k) + 1"
+          }
+        }
+      }
+    }
+  ]
+}

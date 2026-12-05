@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 5 (benchmark & prior)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.darcyObjective",
+        "module": "Papers.arxiv_2011_09985.DarcyBenchmark"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.darcyObjective",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L105-L106",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/DarcyBenchmark.lean"
+          },
+          "snippet": {
+            "line": 105,
+            "text": "def darcyObjective {L : ℕ} (zBar z : EuclideanSpace ℝ (Fin L)) : ℝ :=\n  (L : ℝ)⁻¹ * ∑ l : Fin L, (z l - zBar l) ^ 2",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

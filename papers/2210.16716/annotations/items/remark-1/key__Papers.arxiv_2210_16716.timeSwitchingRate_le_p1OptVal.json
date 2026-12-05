@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README says: “**Section V analytical benchmarks and Remark 1 structure (with Figs. 2–4 illustrations)**: All analytical claims in Sections IV-C and V are proved formally—including the time-switching benchmark dominance (`timeSwitchingCov`, `timeSwitchingTriple_mem_creRegion`, `timeSwitchingCov_mem_p1Feasible`, `timeSwitchingRate_le…” GDM's correspondence table lists it as: Sections III-B–C, IV & IV-C (Proposition 1, Eqs. (22)–(23); Remark 1).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.timeSwitchingRate_le_p1OptVal",
+        "module": "Papers.arxiv_2210_16716.Benchmarks"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.timeSwitchingRate_le_p1OptVal",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L250-L263",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/Benchmarks.lean"
+          },
+          "snippet": {
+            "line": 250,
+            "text": "theorem timeSwitchingRate_le_p1OptVal {NID NEH M : ℕ} (NS : ℕ)\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    (theta : ℝ) (alpha : ℂ) (L : ℕ)\n    {sigmaSSq sigmaIDSq P GammaEH GammaS t_ID t_EH t_S : ℝ}\n    (hsigmaID : 0 < sigmaIDSq) (hP : 0 ≤ P)\n    (ht_ID : 0 ≤ t_ID) (ht_EH : 0 ≤ t_EH) (ht_S : 0 ≤ t_S) (ht_sum : t_ID + t_EH + t_S = 1)\n    (hfeas : timeSwitchingCov H_ID H_EH theta sigmaIDSq P t_ID t_EH t_S ∈\n      p1Feasible NS H_EH theta alpha L sigmaSSq P GammaEH GammaS) :\n    timeSwitchingRate H_ID sigmaIDSq P t_ID ≤\n      p1OptVal NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P GammaEH GammaS :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 4, Eqs. (4.2)–(4.5) (lines 1314–1367): `modifiedDirichletEulerNumber_eq_distribution_of_dvd`, `sum_filter_dvd_eq_modifiedDirichletEulerSecondNumber`, `modifiedDirichletEulerSecondNumber`, `sum_filter_not_dvd_eq_sub_secondNumber`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedDirichletEulerSecondNumber",
+        "module": "Papers.arxiv_1201_5490.PadicLInterpolation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedDirichletEulerSecondNumber",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L349-L361",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/PadicLInterpolation.lean"
+          },
+          "snippet": {
+            "line": 349,
+            "text": "noncomputable def modifiedDirichletEulerSecondNumber (p : ℕ) [Fact p.Prime] (hp2 : p ≠ 2)\n    {K : Type*} [NormedField K] [IsUltrametricDist K] [NormedAlgebra ℚ_[p] K] [CompleteSpace K]\n    {f : ℕ} (χ : DirichletCharacter K f) (q q_α w : K) (hq : ‖q - 1‖ < 1)\n    (hq_α : ‖1 - q_α‖ < Padic.expRadius p) (hw : ‖w - 1‖ < 1) {F : ℕ} (hpF : p ∣ F)\n    (n : ℕ) : K :=\n  QAnalogue.qInt q_α (F / p) ^ n * ∑ η ∈ (Finset.range (F / p)).attach,\n    (-1 : K) ^ η.1 * (w ^ p) ^ η.1 * twistedPrimitiveChar p χ n η.1 *\n      modifiedEulerPolyRat p hp2 (q ^ F) (q_α ^ F) (w ^ F)\n        (norm_pow_sub_one_lt_one_local' hq F) (Padic.norm_one_sub_pow_lt_expRadius hq_α F)\n        (norm_pow_sub_one_lt_one_local' hw F) n ((η.1 : ℚ) / ((F / p : ℕ) : ℚ))\n        (norm_ratCast_div_mul_pow_lt hq_α η.1\n          (Nat.lt_of_le_of_lt (Nat.zero_le _) (Finset.mem_range.mp η.2)).ne'\n          (Nat.div_dvd_of_dvd hpF))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

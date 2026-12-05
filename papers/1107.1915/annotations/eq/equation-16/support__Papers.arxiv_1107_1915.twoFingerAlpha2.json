@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Eqs. (15)–(24) (`preprint_pre.tex:187-247`): `twoFingerDrivingField1`, `twoFingerDrivingField2`, `twoFingerStationaryLeft`, `twoFingerStationaryRight`, `twoFingerLoewnerField`, `twoFingerZeroPoint`, `twoFingerAlpha1`, `twoFingerAlpha2`, `twoFingerAlpha3`, `twoFingerImplicitLHS`, `twoFingerAsymptoticX1`, `twoFingerAsym…” GDM's correspondence table lists it as: Section II.B (`preprint_pre.tex:186–222`, Eqs. (15)–(20)). GDM's formalization note: **Discrepancy**: Evaluating the Laurent-drift limit of the multifinger Loewner equation Eq. (13) (`preprint_pre.tex:160`) as $\\tilde{g}_t \\to \\tilde{a}_i$ — as well as the paper's own two-finger specialization in Eqs. (15)–(16) (`preprint_pre.tex:188-193`) — produces $d_j(t)$ in the numerator of the interaction term: $$\\dot{\\tilde{a}}_i = -\\frac{\\pi^2}{8} d_i(t) \\tilde{a}_i + \\frac{\\pi^2}{4}(1 - \\tilde{a}_i^2) \\sum_{\\substack{j=1 \\\\ j \\ne i}}^n \\frac{d_j(t)}{\\tilde{a}_i - \\tilde{a}_j}.$$",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.twoFingerAlpha2",
+        "module": "Papers.arxiv_1107_1915.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.twoFingerAlpha2",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L406-L407",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/Defs.lean"
+          },
+          "snippet": {
+            "line": 406,
+            "text": "noncomputable def twoFingerAlpha2 (d1 d2 a1 a2 : ℝ) : ℝ :=\n  (1 - a1) * (1 - a2) / (1 - twoFingerZeroPoint d1 d2 a1 a2)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

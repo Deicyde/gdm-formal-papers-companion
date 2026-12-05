@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.CycleSpace.measurableSet_iff",
+        "module": "Papers.arxiv_2309_10721.CycleSpace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.CycleSpace.measurableSet_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L782-L802"
+          },
+          "snippet": {
+            "line": 782,
+            "text": "theorem measurableSet_iff {B : Set CycleSpace} :\n    MeasurableSet B ↔ ∀ (k : ℕ) (hk : 0 < k), MeasurableSet (levelEmbed k hk ⁻¹' B) := by"
+          }
+        }
+      }
+    }
+  ]
+}

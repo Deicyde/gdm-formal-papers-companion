@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 4.12” GDM's correspondence table lists it as: Theorem 4.12 (`L771-799`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.thm_4_12",
+        "module": "Papers.arxiv_1701_01282.CompletelyRegularStructure"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.thm_4_12",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L160-L214",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/CompletelyRegularStructure.lean"
+          },
+          "snippet": {
+            "line": 160,
+            "text": "theorem thm_4_12 {e : S} (he : e ∈ orderedIdempotents S) :\n    IsGroupLikeSubsemigroup (idempotentGroupComponent e) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

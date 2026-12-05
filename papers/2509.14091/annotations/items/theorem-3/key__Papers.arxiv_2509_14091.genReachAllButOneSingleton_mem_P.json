@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 3 (`\\label{thm:genReachSingletons}`, `main.tex:360–362`)” GDM's correspondence table lists it as: Theorem 3 (`thm:genReachSingletons`, `main.tex:360–362`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.genReachAllButOneSingleton_mem_P",
+        "module": "Papers.arxiv_2509_14091.SingletonsPoly"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.genReachAllButOneSingleton_mem_P",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L625-L701",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/SingletonsPoly.lean"
+          },
+          "snippet": {
+            "line": 625,
+            "text": "theorem genReachAllButOneSingleton_mem_P : GenReachAllButOneSingleton ∈ P encGame := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

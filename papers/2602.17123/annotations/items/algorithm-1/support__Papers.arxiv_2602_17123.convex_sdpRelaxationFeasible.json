@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “**SDP relaxation & Algorithm 1 (Theorem 2)**: `convex_sdpRelaxationFeasible`, `convexOn_algorithm1SurrogateObj`, `algorithm1_penalizedObj_antitone`, `algorithm1_penalizedObj_bddBelow`, `algorithm1_penalizedObj_tendsto`, `algorithm1_rank_one_recovery`, `algorithm1_improves_beamformingStep`.” GDM's correspondence table lists it as: Algorithms 1–3 Trajectory Witnesses. GDM's formalization notes: ### 1. Theorem 2 (Section III-B, Algorithm 1): Rank-2 Stationary Points Under Linearized Penalty Updates ¶ **Statement in source**: Theorem 2 states that Algorithm 1 converges to the optimal rank-1 transmit/reflect coefficient matrix after a finite number of iterations. ¶ **Formal counterexample**: Verified in [`counterexample_theorem2_rank2_stationary`](Papers/arxiv_2602_17123/Errata.lean) on the two-user single-element network `errataAlgorithm1Network` (`K = 2, N = 1`, all physical and budget parameters strictly positive): the stationary rank-2 matrix `diag(1/2, 1)` satisfies `Algorithm1Iterate` for all `j : ℕ` with `(alg.Vt j).rank = 2` and `(alg.Vr j).rank = 2`, whereas rank-1 feasible configurations achieve strictly lower penalized objective. ¶ `algorithm1_penalizedObj_antitone` and `algorithm1_penalizedObj_bddBelow`: monotone non-increasing descent and boundedness below of the penalized objective (16a). ¶ `algorithm1_penalizedObj_tendsto`: convergence of the penalized objective sequence to its infimum as `j → ∞` (yielding finite-iteration `ε`-stationarity for every `ε > 0`). ¶ `algorithm1_rank_one_recovery` and `algorithm1_improves_beamformingStep`: exact rank-1 matrix recovery and descent whenever the penalty residual `∑_i (Tr(V̂_i^{(j)}) - λ_max(V̂_i^{(j)}))` vanishes. ¶ **Note**: Even when every block subproblem of Algorithm 2 is solved to exact **global optimality** — transmit power control (11), passive STAR-RIS beamforming (13) over all `StarRisConfig` configurations as well as its full SDP relaxation (15) and exact rank-1 Algorithm 1 (18) for every penalty parameter `ν > 0`, closed-form local CPU frequency (21), BS computation allocation (24), and the auxiliary update (30) — the non-separable per-user energy budget constraint `E_{l,k}(f_{l,k}) + E_{c,k}(p_k, Γ) ≤ E_{k,max}` couples the local CPU frequency block `f_l` and transmit power block `p`. At a feasible point where this energy budget is active, fixing `f_l` forbids any increase in `p` (since `E_{c,k}` is strictly increasing in `p_k`), while fixing `p` locks `f_l` at its energy-limited upper bound; yet jointly decreasing `f_l` and increasing `p` along the energy boundary strictly reduces the total service latency. ¶ **Formal counterexample**: Verified in [`counterexample_theorem7_suboptimal_stationary`](Papers/arxiv_2602_17123/ErrataTheorem7.lean) (also re-exported by [`Errata.lean`](Papers/arxiv_2602_17123/Errata.lean)) on the single-user single-element network `errataNetwork` (`K = 1, N = 1`, `h_{d,0} = h_r = h_{I,0} = 1`, `f_{0,max} = 2`, `P_{0,max} = 4`, `E_{0,max} = 31/16`, all other physical and budget parameters `1`): the constant trajectory at `f_l = 5/4`, `p = 3/4`, `cfg = StarRisConfig.reflectingOnly 1` (attaining the global channel-gain maximum `4`), `f_s = 1` has tight total energy `25/16 + 6/16 = 31/16` and constant worst-case service latency `23/10 = 2.3`. It satisfies `Algorithm2Iterate` for all `n : ℕ`, achieves the exact global minimum `23/10` over all `StarRisConfig 1` configurations and over the full SDP relaxation (15), and is realized as a constant rank-1 `Algorithm1Iterate` trajectory for every `ν > 0`. Meanwhile, the jointly feasible schedule `sOpt` (`f_l = 1`, `p = 15/4`, `cfg = StarRisConfig.reflectingOnly 1`, `f_s = 1`, total energy `16/16 + 15/16 = 31/16`) achieves strictly lower worst-case service latency `9/4 = 2.25 < 23/10`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.convex_sdpRelaxationFeasible",
+        "module": "Papers.arxiv_2602_17123.StarRisBeamforming"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.convex_sdpRelaxationFeasible",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L693-L780",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2602.17123/Papers/arxiv_2602_17123/StarRisBeamforming.lean"
+          },
+          "snippet": {
+            "line": 693,
+            "text": "theorem convex_sdpRelaxationFeasible {K N : ℕ} (net : StarRisNetwork K N)\n    (fL : Fin K → ℝ) {p : Fin K → ℝ} (hp : ∀ j, 0 ≤ p j) (fS y : Fin K → ℝ) :\n    Convex ℝ {x : Matrix (Fin (N + 1)) (Fin (N + 1)) ℂ ×\n        Matrix (Fin (N + 1)) (Fin (N + 1)) ℂ × (Fin N → ℝ) × (Fin N → ℝ) × ℝ |\n      IsSdpRelaxationFeasible net fL p fS y x.1 x.2.1 x.2.2.1 x.2.2.2.1 x.2.2.2.2} := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

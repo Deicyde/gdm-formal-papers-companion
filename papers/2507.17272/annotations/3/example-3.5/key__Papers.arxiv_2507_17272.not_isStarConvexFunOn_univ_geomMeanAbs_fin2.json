@@ -1,0 +1,49 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.122, 0.82492, 0.75599, 0.07492]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "example-3.5@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.122, 0.09596, 0.75708, 0.10522]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "example-3.5@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.not_isStarConvexFunOn_univ_geomMeanAbs_fin2",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.not_isStarConvexFunOn_univ_geomMeanAbs_fin2",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L989-L1012"
+          },
+          "snippet": {
+            "line": 989,
+            "text": "theorem not_isStarConvexFunOn_univ_geomMeanAbs_fin2 :\n    ¬ IsStarConvexFunOn Set.univ (geomMeanAbs : EuclideanSpace ℝ (Fin 2) → ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

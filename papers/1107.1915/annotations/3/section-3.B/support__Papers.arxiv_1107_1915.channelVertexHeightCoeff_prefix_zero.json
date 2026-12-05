@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.channelVertexHeightCoeff_prefix_zero",
+        "module": "Papers.arxiv_1107_1915.InterfaceExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.channelVertexHeightCoeff_prefix_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L731-L752"
+          },
+          "snippet": {
+            "line": 731,
+            "text": "theorem channelVertexHeightCoeff_prefix_zero {N : ℕ} {a d : Fin N → ℝ} (r : Fin N)\n    (h1 : ∑ k ∈ Finset.univ.filter (· ≤ r), d k = 0)\n    (h2 : ∑ k ∈ Finset.univ.filter (· ≤ r), a k * d k = 0) :\n    channelVertexHeightCoeff a d r = 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

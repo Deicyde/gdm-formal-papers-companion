@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.not_forall_weakStarLp2_nhds_forall_image_univ",
+        "module": "Papers.arxiv_2302_06722.WeakStarCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.not_forall_weakStarLp2_nhds_forall_image_univ",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L424-L429"
+          },
+          "snippet": {
+            "line": 424,
+            "text": "theorem not_forall_weakStarLp2_nhds_forall_image_univ :\n    ¬ (∀ U ∈ 𝓝 (0 : WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 2)),\n      ∀ n : ℕ, weakStarLp2Coord n '' U = Set.univ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

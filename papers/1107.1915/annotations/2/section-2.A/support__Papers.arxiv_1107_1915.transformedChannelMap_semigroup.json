@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “`\\label{eq:f0}`, `\\label{eq:sin}`, `\\label{eq:sinz}`, `\\label{eq:gtil}`, `\\label{eq:c5}` (`preprint_pre.tex:84-118`): `transformedChannelMap_id_of_initial`, `transformedChannelMap_comp_on_upperHalfPlane`, `transformedChannelMap_semigroup`.” GDM's correspondence table lists it as: Section II.A (`preprint_pre.tex:63–108`, Eqs. (1)–(4), Fig. 1); Section II.A (`preprint_pre.tex:76–155`, Eqs. (1), (5)–(12)); Section II.A & II.C (`preprint_pre.tex:158–185, 263–270`, Eqs. (13)–(14), (25)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.transformedChannelMap_semigroup",
+        "module": "Papers.arxiv_1107_1915.ChannelFingers"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.transformedChannelMap_semigroup",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L167-L180",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/ChannelFingers.lean"
+          },
+          "snippet": {
+            "line": 167,
+            "text": "theorem transformedChannelMap_semigroup {g : ℝ → ℂ → ℂ} {F : ℂ → ℂ} {t τ : ℝ}\n    (hmap : ∀ z ∈ Complex.halfChannel, g (t + τ) z ∈ Complex.halfChannel)\n    (hcomp : ∀ z ∈ Complex.halfChannel, g t z = F (g (t + τ) z)) {w : ℂ}\n    (hw : w ∈ UpperHalfPlane.upperHalfPlaneSet) :\n    transformedChannelMap (g t) w =\n      transformedChannelMap F (transformedChannelMap (g (t + τ)) w) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

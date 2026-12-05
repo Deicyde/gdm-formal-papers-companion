@@ -1,0 +1,55 @@
+{
+  "id": "equation-15",
+  "kind": "equation",
+  "note": "GDM's README says: “**WGA remainder recurrence (eq. (15), line 668)**: Printed as $f_j^\\tau = f_j^\\tau - \\langle f_j^\\tau, \\psi_j^\\tau \\rangle \\psi_j^\\tau$ with subscript $j$ instead of $j + 1$ on the left-hand side. As verified in `Papers.arxiv_1710_09277.erratum_wga_remainder_self_eq` (`Errata.lean`), whenever $\\langle f_j^\\tau, \\psi_j…” GDM's formalization notes: ### 3. WGA Remainder Recurrence Typo & Indexing Notes (Section II-B, eqs. (15) & (19), and Section II-C, eq. (25)) ¶ **WGA remainder recurrence (eq. (15), line 668)**: Printed as $f_j^\\tau = f_j^\\tau - \\langle f_j^\\tau, \\psi_j^\\tau \\rangle \\psi_j^\\tau$ with subscript $j$ instead of $j + 1$ on the left-hand side. As verified in `Papers.arxiv_1710_09277.erratum_wga_remainder_self_eq` (`Errata.lean`), whenever $\\langle f_j^\\tau, \\psi_j^\\tau \\rangle \\ne 0$, the literal equality forces $\\psi_j^\\tau = 0$, contradicting $\\|\\psi_j^\\tau\\| = 1$. The standard recurrence $f_{j+1}^\\tau = f_j^\\tau - \\langle f_j^\\tau, \\psi_j^\\tau \\rangle \\psi_j^\\tau$ is formalized in `ErrorBounds.lean`.",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.50654, 0.20707, 0.41721, 0.01684]
+      },
+      "title": "(15)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-15@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.erratum_wga_remainder_self_eq",
+        "module": "Papers.arxiv_1710_09277.Errata"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.erratum_wga_remainder_self_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L237-L244",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1710.09277/Papers/arxiv_1710_09277/Errata.lean"
+          },
+          "snippet": {
+            "line": 237,
+            "text": "theorem erratum_wga_remainder_self_eq {H : Type*} [NormedAddCommGroup H]\n    [InnerProductSpace ℂ H] {f_j ψ : H}\n    (heq : f_j = f_j - ⟪f_j, ψ⟫_ℂ • ψ) (hinner : ⟪f_j, ψ⟫_ℂ ≠ 0) :\n    ψ = 0 ∧ ‖ψ‖ ≠ 1 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "method": "GDM README listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

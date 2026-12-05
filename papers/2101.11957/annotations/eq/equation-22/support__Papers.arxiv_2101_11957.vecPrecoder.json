@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.vecPrecoder",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.vecPrecoder",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L473-L479"
+          },
+          "snippet": {
+            "line": 473,
+            "text": "def vecPrecoder {Nt K : ℕ} : Matrix (Fin Nt) (Fin K) ℂ ≃ₗ[ℂ] (Fin (K * Nt) → ℂ) where\n  toFun P idx := P (finProdFinEquiv.symm idx).2 (finProdFinEquiv.symm idx).1\n  invFun pv := Matrix.of fun i k ↦ pv (finProdFinEquiv (k, i))\n  left_inv P := by ext i k; simp\n  right_inv pv := by ext idx; exact congrArg pv (finProdFinEquiv.apply_symm_apply idx)\n  map_add' P₁ P₂ := by ext idx; simp\n  map_smul' c P := by ext idx; simp"
+          }
+        }
+      }
+    }
+  ]
+}

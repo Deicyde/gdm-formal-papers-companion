@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RepresentsChain",
+        "module": "Papers.arxiv_2609_29597.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RepresentsChain",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L656-L657"
+          },
+          "snippet": {
+            "line": 656,
+            "text": "def RepresentsChain (β : List (ℝ × ℝ)) (f : ℝ →. ℝ) : Prop :=\n  IsBreakpointChain β ∧ selectedFun β = f"
+          }
+        }
+      }
+    }
+  ]
+}

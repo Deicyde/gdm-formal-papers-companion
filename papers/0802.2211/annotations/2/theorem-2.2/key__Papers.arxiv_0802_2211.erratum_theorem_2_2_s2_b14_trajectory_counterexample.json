@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README says: “**Theorem 2.2**: proved in full generality as `O(μ^{1 - b} + μ^{r - s})` on `|t| ≤ T / μ^b` for `1 / 2 < s < r < 5 / 2`, `r ≤ s + 1`, `0 < b < 1` (`theorem_2_2_dbc_general`), and in the pure `O(μ^{1 - b})` form (`theorem_2_2_dbc_analytic`, `theorem_2_2_dbc_sobolev`) for all `0 < b < 1` when `1 / 2 < s ≤ 3 / 2` and for…” GDM's correspondence table lists it as: `Lemma 4.2` & `Theorem 2.2` (`(2.21)`–`(2.22)`). GDM's formalization note: **Short-time asymptotic exponent `μ^{1 - b}` in `Theorem 2.2`** (`BambusiCaratiPenati.tex:533–542` `Theorem 2.2`, `(2.22)`, `arXiv:0802.2211v1`): Theorem `2.2` (`(2.22)`) claims `‖z₁(t) - z₁₀(t)‖_{s,0} ≤ C μ^{1 - b}` on `|t| ≤ T / μ^b` for all `0 < b < 1` and `1 / 2 < s < 5 / 2`, whereas for `3 / 2 < s < 5 / 2` the spatial `H^{r,0}` approximation error contributes `μ^{r - s}` with `r < 5 / 2`, exceeding `μ^{1 - b}` whenever `b ≤ s - 3 / 2`. We prove the full bound `O(μ^{1 - b} + μ^{r - s})` (`theorem_2_2_dbc_general`) and the pure `O(μ^{1 - b})` form for all `0 < b < 1` when `1 / 2 < s ≤ 3 / 2` and for `s - 3 / 2 < b < 1` when `3 / 2 < s < 5 / 2` (`theorem_2_2_dbc_analytic`, `theorem_2_2_dbc_sobolev`). Verified both structurally in `Papers.arxiv_0802_2211.erratum_11_theorem_2_2_short_time_exponent` and on the exact `hamTotal` trajectory at `s = 2, b = 1 / 4` in `Papers.arxiv_0802_2211.erratum_theorem_2_2_s2_b14_trajectory_counterexample`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.erratum_theorem_2_2_s2_b14_trajectory_counterexample",
+        "module": "Papers.arxiv_0802_2211.ErrataTrajectory"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.erratum_theorem_2_2_s2_b14_trajectory_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L960-L1173",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/ErrataTrajectory.lean"
+          },
+          "snippet": {
+            "line": 960,
+            "text": "theorem erratum_theorem_2_2_s2_b14_trajectory_counterexample :\n    let s : ℝ := 2\n    let b : ℝ := 1 / 4\n    let a : ℝ := 1 / 100\n    let T : ℝ := Real.pi / 2\n    let φ₀ : AnalyticCircleSobolev s 1 := phiZeroDatumUnit s 1\n    let φ₀_0 : AnalyticCircleSobolev s 0 := expToSobolevLift s s zero_lt_one φ₀\n    b ≤ s - 3 / 2 ∧\n    ∀ C μ₀ : ℝ, 0 < μ₀ → ∀ N₀ : ℕ, ∃ N ≥ N₀, latticeSpacing N ≤ μ₀ ∧\n      let μ := latticeSpacing N\n      let T_dom := T / μ ^ 2\n      |Real.pi / 2| ≤ T / μ ^ b ∧\n      ∀ (φ : ℝ → ℝ → ℂ) (φ_sob : ℝ → AnalyticCircleSobolev (s + 4) 0),\n        IsTwoSidedPeriodicNLS (nlsGamma a 1 1) (a * T) φ →\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

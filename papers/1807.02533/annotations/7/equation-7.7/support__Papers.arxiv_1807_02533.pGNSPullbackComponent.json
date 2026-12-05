@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…omponent morphism of `pGNSPullbackTrans f` at `ω : StateCat A` (Remark 7.3, Eq. (7.7)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pGNSPullbackComponent",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pGNSPullbackComponent"
+          },
+          "destination": {
+            "fragment": "L939-L971"
+          },
+          "snippet": {
+            "line": 939,
+            "text": "noncomputable def pGNSPullbackComponent {A' A : CAlg.{0}} (f : A' ⟶ A) (ω : StateCat A) :\n    (stateMap f ⋙ pGNS A').obj ω ⟶ (pGNS A ⋙ pRepMap f).obj ω where\n  hilbertHom := pGNSPullbackHilbert f ω\n  isometry := pGNSPullbackHilbert_isometry f ω\n  intertwine a' := ContinuousLinearMap.ext fun v ↦ by\n    let f' : A' →⋆ₐ[ℂ] A := f\n    let ω' := (stateMap f).obj ω\n    dsimp only [CategoryTheory.Functor.comp_obj, pGNS, pGNSObj, pRepMap]\n    refine ω'.down.1.denseRange_toGNS.induction_on v\n      (isClosed_eq\n        ((pGNSPullbackHilbert f ω).comp (ω'.down.1.gnsStarAlgHom a')).continuous\n        (((ω.down.1.gnsStarAlgHom (f' a')).comp (pGNSPullbackHilbert f ω)).continuous))\n      fun b' ↦ ?_\n    change pGNSPullbackHilbert f ω (ω'.down.1.gnsNonUnitalStarAlgHom a' (ω'.down.1.toGNS b')) =\n      ω.down.1.gnsNonUnitalStarAlgHom (f' a') (pGNSPullbackHilbert f ω (ω'.down.1.toGNS b'))\n    have hL : ω'.down.1.gnsNonUnitalStarAlgHom a' (ω'.down.1.toGNS b') =\n        ω'.down.1.toGNS (a' * b') := by\n      rw [PositiveLinearMap.toGNS_apply, PositiveLinearMap.gnsNonUnitalStarAlgHom_apply_coe,\n        PositiveLinearMap.leftMulMapPreGNS_apply, PositiveLinearMap.ofPreGNS_toPreGNS,\n        ← PositiveLinearMap.toGNS_apply]\n    have hR : ω.down.1.gnsNonUnitalStarAlgHom (f' a') (ω.down.1.toGNS (f' b')) =\n        ω.down.1.toGNS (f' a' * f' b') := by\n      rw [PositiveLinearMap.toGNS_apply, PositiveLinearMap.gnsNonUnitalStarAlgHom_apply_coe,\n        PositiveLinearMap.leftMulMapPreGNS_apply, PositiveLinearMap.ofPreGNS_toPreGNS,\n        ← PositiveLinearMap.toGNS_apply]\n    rw [hL, PositiveLinearMap.toGNS_apply, pGNSPullbackHilbert_apply_toGNS]\n    conv_rhs => rw [PositiveLinearMap.toGNS_apply, pGNSPullbackHilbert_apply_toGNS]\n    rw [hR, map_mul f']\n  vec_eq := by\n    let f' : A' →⋆ₐ[ℂ] A := f\n    change pGNSPullbackHilbert f ω ((stateMap f).obj ω).down.1.gnsVector = ω.down.1.gnsVector\n    rw [PositiveLinearMap.gnsVector_def, PositiveLinearMap.gnsVector_def,\n      pGNSPullbackHilbert_apply_toGNS, map_one f', ← PositiveLinearMap.toGNS_apply]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

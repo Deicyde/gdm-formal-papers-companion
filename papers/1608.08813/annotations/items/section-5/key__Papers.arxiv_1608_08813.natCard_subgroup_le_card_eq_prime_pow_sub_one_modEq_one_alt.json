@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Section 5 (Relative variant of the second proof) (`main.tex:1597-1602`)” GDM's correspondence table lists it as: § 5 (`main.tex:1475-1845`, Thms I–II, Eq. `(4.)`); § 5 (`main.tex:1854-2119`, Eq. `(7.)`, Thm III).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.natCard_subgroup_le_card_eq_prime_pow_sub_one_modEq_one_alt",
+        "module": "Papers.arxiv_1608_08813.NormalPSubgroups"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.natCard_subgroup_le_card_eq_prime_pow_sub_one_modEq_one_alt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L449-L453",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/NormalPSubgroups.lean"
+          },
+          "snippet": {
+            "line": 449,
+            "text": "theorem natCard_subgroup_le_card_eq_prime_pow_sub_one_modEq_one_alt {B : Type*} [Group B] [Finite B]\n    {p lam ϑ : ℕ} (hp : p.Prime) (hB : Nat.card B = p ^ lam)\n    (P : Subgroup B) (hP : Nat.card P = p ^ ϑ) (hϑ : ϑ < lam) :\n    Nat.card {A : Subgroup B | Nat.card A = p ^ (lam - 1) ∧ P ≤ A} ≡ 1 [MOD p] :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

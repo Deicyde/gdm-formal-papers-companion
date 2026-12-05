@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.BundledSimpleClosedPath",
+        "module": "Papers.arxiv_2103_00698.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.BundledSimpleClosedPath",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L114-L120"
+          },
+          "snippet": {
+            "line": 114,
+            "text": "structure BundledSimpleClosedPath (V : Type u) [Quiver.{v} V] : Type (max u v) where\n  /-- Base vertex of the simple closed path. -/\n  baseVertex : V\n  /-- Underlying closed path based at `baseVertex`. -/\n  path : Path baseVertex baseVertex\n  /-- Primitivity witness (`c ≠ d^n` for `n ≥ 2` and `0 < c.length`). -/\n  isPrimitiveClosed : path.IsPrimitiveClosed"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README says: “**Summation index in Definition 3.5 (`\\label{defn 2.1}`, line 404)**: The displayed formula prints $T_i = \\sum_{i=1}^n d_{ij}\\mathcal{D}_i$ with repeated index $i$, whereas the standard definition cited from He, Liu, and Zhao (2010) and used throughout Theorems 3.6, 3.8, and 3.9 is $T_i = \\sum_{j=1}^n d_{ij}\\mathcal{D…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.defn21_index_typo_discrepancy",
+        "module": "Papers.arxiv_1308_3427.DistancePreliminaries"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.defn21_index_typo_discrepancy",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L531-L557"
+          },
+          "snippet": {
+            "line": 531,
+            "text": "theorem defn21_index_typo_discrepancy :\n    secondDistanceDegree (SimpleGraph.pathGraph 3) 0 = 8 ∧\n      (∑ v : Fin 3,\n        (SimpleGraph.pathGraph 3).dist 0 v * (SimpleGraph.pathGraph 3).transmission 0) = 9 ∧\n      secondDistanceDegree (SimpleGraph.pathGraph 3) 0 ≠\n        (∑ v : Fin 3,\n          (SimpleGraph.pathGraph 3).dist 0 v * (SimpleGraph.pathGraph 3).transmission 0) ∧\n      (∑ v : Fin 3,\n        (Matrix.diagonal (fun w : Fin 3 ↦ (((SimpleGraph.pathGraph 3).transmission w : ℝ))⁻¹) *\n          (SimpleGraph.pathGraph 3).distSignlessLapMatrix ℝ *\n          Matrix.diagonal (fun w : Fin 3 ↦ ((SimpleGraph.pathGraph 3).transmission w : ℝ))) 0 v) =\n        17 / 3 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

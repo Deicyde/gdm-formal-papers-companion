@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.abs_oracleGap_sub_le",
+        "module": "Papers.arxiv_2507_17272.ProblemAndOracle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.abs_oracleGap_sub_le"
+          },
+          "destination": {
+            "fragment": "L539-L592"
+          },
+          "snippet": {
+            "line": 539,
+            "text": "theorem abs_oracleGap_sub_le {n : ℕ} {C : Set (EuclideanSpace ℝ (Fin n))} {L : ℝ}\n    {f : EuclideanSpace ℝ (Fin n) → ℝ}\n    {p : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n)}\n    (hbdd : Bornology.IsBounded C) (hL : HasLipschitzGradOn C L f)\n    (hp : IsLinearOracleOn C f p) {x y : EuclideanSpace ℝ (Fin n)} (hx : x ∈ C) (hy : y ∈ C) :\n    |oracleGap f p x - oracleGap f p y| ≤\n      (L * Metric.diam C + ‖gradient f x‖) * ‖x - y‖ := by"
+          }
+        }
+      }
+    }
+  ]
+}

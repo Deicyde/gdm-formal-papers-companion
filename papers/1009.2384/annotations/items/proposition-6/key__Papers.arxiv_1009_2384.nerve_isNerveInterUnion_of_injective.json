@@ -1,0 +1,56 @@
+{
+  "note": "GDM's docstring says: “Proposition 6, property `(N5)` sharp repair (general `t ≥ 1`, injective witnesses)” GDM's formalization note: **Proposition 6, property `(N5)` (`eckhoff.tex:245-248, 255-264`)**:",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.14815, 0.79966, 0.70261, 0.12458]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-6@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.14815, 0.11785, 0.70261, 0.13805]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-6@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.nerve_isNerveInterUnion_of_injective",
+        "module": "Papers.arxiv_1009_2384.Nerves"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.nerve_isNerveInterUnion_of_injective"
+          },
+          "destination": {
+            "fragment": "L591-L633"
+          },
+          "snippet": {
+            "line": 591,
+            "text": "theorem nerve_isNerveInterUnion_of_injective {X : Type*} (C : Convex.ClosureSpace X)\n    (P : Set X) {t r : ℕ} (ht : 1 ≤ t) (hr : C.radonNumber t ≤ (r : ℕ∞))\n    (𝔉 : Finset (Set (Set X))) (hcard : 𝔉.card = r)\n    (hsub : (𝔉 : Set (Set (Set X))) ⊆ nerve C P)\n    (q : Set (Set X) → X) (hq_inj : Set.InjOn q (𝔉 : Set (Set (Set X))))\n    (hq_mem : ∀ F ∈ 𝔉, q F ∈ ⋂ S ∈ F, C.hull S) :\n    ∃ parts : Fin t → Set (Set (Set X)), Pairwise (Disjoint on parts) ∧\n      (⋃ i, parts i) = (𝔉 : Set (Set (Set X))) ∧ (∀ i, (parts i).Nonempty) ∧\n        (⋃ i, ⋂₀ parts i) ∈ nerve C P := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

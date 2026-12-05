@@ -1,0 +1,32 @@
+{
+  "note": "GDM's module doc says: “Theorem B (`\\label{A}`, `main.tex:107-111` & `148-149`): `heyde_theorem_B_dual`, `heyde_theorem_B` (using convolution-identity helper `conv_dirac_zero_eq`).” GDM's correspondence table lists it as: Theorem B ($-1 \\notin \\operatorname{Spec}(\\alpha)$ in $\\mathbb{R}^n$).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.conv_dirac_zero_eq",
+        "module": "Papers.arxiv_2307_01132.InvertibleCase"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.conv_dirac_zero_eq"
+          },
+          "destination": {
+            "fragment": "L141-L144"
+          },
+          "snippet": {
+            "line": 141,
+            "text": "theorem conv_dirac_zero_eq {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]\n    [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E]\n    (μ : Measure E) [IsFiniteMeasure μ] : μ ∗ Measure.dirac (0 : E) = μ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

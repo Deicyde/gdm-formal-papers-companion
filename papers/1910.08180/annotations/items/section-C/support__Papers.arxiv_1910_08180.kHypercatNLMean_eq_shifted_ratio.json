@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercatNLMean_eq_shifted_ratio",
+        "module": "Papers.arxiv_1910_08180.NonlinearNumberStatistics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercatNLMean_eq_shifted_ratio",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L729-L793"
+          },
+          "snippet": {
+            "line": 729,
+            "text": "theorem kHypercatNLMean_eq_shifted_ratio {p q : ℕ} {α : Fin p → ℝ} {β : Fin q → ℝ}\n    (hα : ∀ i, 0 < α i) (hβ : ∀ l, 0 < β l) {k j : ℕ} (hk : 1 ≤ k) (hjk : j < k) {x : ℝ}\n    (hx : x ≠ 0 ∨ j = 0) (hpq : p < q + 1 ∨ (p = q + 1 ∧ |x| < 1)) :\n    kHypercatNLMean α β k j x =\n      x * kHypercatNorm α β k ((j + k - 1) % k) x / kHypercatNorm α β k j x := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 1, Eq. (1.4) and Eq. (1.5) (lines 503–519): `parkEulerNumberPadic`, `parkGenFunPadic`, `parkGenFunPadic_eq`, `hasSum_parkGenFunPadic`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.parkEulerNumberPadic",
+        "module": "Papers.arxiv_1201_5490.PadicGeneratingFunctions"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.parkEulerNumberPadic",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L313-L323",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/PadicGeneratingFunctions.lean"
+          },
+          "snippet": {
+            "line": 313,
+            "text": "noncomputable def parkEulerNumberPadic (p : ℕ) [Fact p.Prime] (hp2 : p ≠ 2) {K : Type*}\n    [NormedField K] [IsUltrametricDist K] [NormedAlgebra ℚ_[p] K] [CompleteSpace K]\n    {d : ℕ} (hd : Odd d) (χ : DirichletCharacter K d) (q w : K) (hq : ‖q - 1‖ < 1)\n    (hw : ‖w - 1‖ < 1) (n : ℕ) : K :=\n  fermionicQIntegralXd p d hp2 hd q hq\n    ⟨fun ξ ↦ χ ξ.toZMod * PadicInt.padicQPow p w hw ξ.toPadicInt *\n        algebraMap ℚ_[p] K (ξ.toPadicInt : ℚ_[p]) ^ n,\n      Continuous.mul (by fun_prop)\n        (((TauCeti.continuous_padicIntAlgebraMap (p := p) (K := K)).comp\n          Xd.continuous_toPadicInt).congr\n          (fun ξ ↦ TauCeti.padicIntAlgebraMap_apply ξ.toPadicInt) |>.pow n)⟩"
+          }
+        }
+      }
+    }
+  ]
+}

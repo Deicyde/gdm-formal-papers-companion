@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.fsdaKHGH",
+        "module": "Papers.arxiv_2107_11708.FSDA"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.fsdaKHGH"
+          },
+          "destination": {
+            "fragment": "L425-L427"
+          },
+          "snippet": {
+            "line": 425,
+            "text": "noncomputable def fsdaKHGH (s : BandedLRState N ma₁ ma₂ mg mh) :\n    Matrix (Fin (mh + mg)) (Fin (mh + mg)) ℝ :=\n  finFromBlocks 0 (-(1 : Matrix (Fin mh) (Fin mh) ℝ)) (1 : Matrix (Fin mg) (Fin mg) ℝ) 0 * fsdaKGH s"
+          }
+        }
+      }
+    }
+  ]
+}

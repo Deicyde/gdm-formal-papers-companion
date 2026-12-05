@@ -1,0 +1,58 @@
+{
+  "note": "GDM's docstring says: “…anonical GNS universal morphism `m_{π, V} : ω.GNS →L[ℂ] R.hilbert` induced from the initial Stinespring morphism `R.counitMap` (Example 7.1, Equation (7.2)).”",
+  "subject": [
+    {
+      "location": {
+        "page": 26,
+        "rect": [0.14013, 0.83756, 0.72197, 0.06339]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "example-7.1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 27,
+        "rect": [0.14013, 0.09746, 0.72197, 0.11173]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "example-7.1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.gnsUniversalMap",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.gnsUniversalMap",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L158-L161"
+          },
+          "snippet": {
+            "line": 158,
+            "text": "noncomputable def gnsUniversalMap {A : CAlg.{0}} {ω : A →ₚ[ℂ] ℂ}\n    (R : StinespringRep.{0, 0} ⟨ℂ, cpOfPositiveFunctional ω⟩) :\n    ω.GNS →L[ℂ] R.hilbert :=\n  R.counitMap.comp (gnsStinespringEquiv ω).toLinearIsometry.toContinuousLinearMap"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

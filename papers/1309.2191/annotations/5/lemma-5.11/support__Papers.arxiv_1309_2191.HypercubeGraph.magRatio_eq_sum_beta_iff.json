@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…quality characterization in Lemma 5.11 (`main.tex:577`): `μ_i(G) = ∑_{|I| = i} β_I(X)` iff `X` achieves `μ_i(G)`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph.magRatio_eq_sum_beta_iff",
+        "module": "Papers.arxiv_1309_2191.HypercubeProduct"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph.magRatio_eq_sum_beta_iff"
+          },
+          "destination": {
+            "fragment": "L325-L355"
+          },
+          "snippet": {
+            "line": 325,
+            "text": "theorem magRatio_eq_sum_beta_iff {h : ℕ} (G : HypercubeGraph h) (i : Fin (h + 1))\n    {X : Finset G.V} :\n    G.toLayeredGraph.magRatio i =\n        ∑ I ∈ (Finset.univ : Finset (Fin h)).powerset.filter (fun I ↦ I.card = i.val),\n          G.beta I X ↔\n      G.toLayeredGraph.magRatio i =\n        ((G.im X (G.toLayeredGraph.layerSet i)).card : ℝ) / (X.card : ℝ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

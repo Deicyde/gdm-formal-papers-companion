@@ -1,0 +1,55 @@
+{
+  "id": "proposition-5.7",
+  "kind": "proposition",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Proposition 5.7 (Ruzsa) (`main.tex:507–510`)”",
+  "subject": [
+    {
+      "location": {
+        "page": 14,
+        "rect": [0.09193, 0.52098, 0.81726, 0.04117]
+      },
+      "title": "Proposition 5.7",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-5.7@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph.isSquareCommutative_additionGraph",
+        "module": "Papers.arxiv_1309_2191.AdditionGraph"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph.isSquareCommutative_additionGraph",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L278-L399",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1309.2191/Papers/arxiv_1309_2191/AdditionGraph.lean"
+          },
+          "snippet": {
+            "line": 278,
+            "text": "theorem isSquareCommutative_additionGraph {M : Type*} [AddCommGroup M] [DecidableEq M] {h : ℕ}\n    (A : Finset M) (B : Fin h → Finset M) :\n    (additionGraph A B).IsSquareCommutative := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [14]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

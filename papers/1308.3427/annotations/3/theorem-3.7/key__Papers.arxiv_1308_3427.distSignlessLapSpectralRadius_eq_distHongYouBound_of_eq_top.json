@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.distSignlessLapSpectralRadius_eq_distHongYouBound_of_eq_top",
+        "module": "Papers.arxiv_1308_3427.DistanceSignlessBounds"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.distSignlessLapSpectralRadius_eq_distHongYouBound_of_eq_top",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L555-L563"
+          },
+          "snippet": {
+            "line": 555,
+            "text": "theorem distSignlessLapSpectralRadius_eq_distHongYouBound_of_eq_top {n : ℕ}\n    {G : SimpleGraph (Fin n)} (htop : G = ⊤) (i : Fin n) :\n    G.distSignlessLapSpectralRadius = distHongYouBound G i := by"
+          }
+        }
+      }
+    }
+  ]
+}

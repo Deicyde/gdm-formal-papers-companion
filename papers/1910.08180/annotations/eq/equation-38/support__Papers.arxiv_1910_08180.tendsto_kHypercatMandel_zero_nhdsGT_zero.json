@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.tendsto_kHypercatMandel_zero_nhdsGT_zero",
+        "module": "Papers.arxiv_1910_08180.MandelParameter"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.tendsto_kHypercatMandel_zero_nhdsGT_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L373-L508"
+          },
+          "snippet": {
+            "line": 373,
+            "text": "theorem tendsto_kHypercatMandel_zero_nhdsGT_zero {p q : ℕ} {α : Fin p → ℝ} {β : Fin q → ℝ}\n    (hα : ∀ i, 0 < α i) (hβ : ∀ l, 0 < β l) (hpq : p ≤ q + 1) {k : ℕ} (hk : 1 ≤ k) :\n    Tendsto (kHypercatMandel α β k 0) (𝓝[>] 0) (𝓝 ((k : ℝ) - 1)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

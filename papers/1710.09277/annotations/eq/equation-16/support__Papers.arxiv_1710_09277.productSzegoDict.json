@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…he 2D product-Szegő dictionary $\\mathcal{A} = \\{e_a \\otimes e_b : a, b \\in \\mathbb{D}\\}$ in $H^2(\\mathbb{T}^2)$ (Section II-B, eq. (16) `\\label{psd}`, line 671).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.productSzegoDict",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.productSzegoDict"
+          },
+          "destination": {
+            "fragment": "L161-L162"
+          },
+          "snippet": {
+            "line": 161,
+            "text": "def productSzegoDict : Set HardySpace2D :=\n  {ψ | ∃ a b : Metric.ball (0 : ℂ) 1, ψ = productSzegoAtom a b}"
+          }
+        }
+      }
+    }
+  ]
+}

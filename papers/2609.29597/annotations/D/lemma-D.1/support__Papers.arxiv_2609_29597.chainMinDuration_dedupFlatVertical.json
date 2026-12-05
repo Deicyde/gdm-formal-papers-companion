@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.chainMinDuration_dedupFlatVertical",
+        "module": "Papers.arxiv_2609_29597.ChainNormalization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.chainMinDuration_dedupFlatVertical",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L487-L490",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/ChainNormalization.lean"
+          },
+          "snippet": {
+            "line": 487,
+            "text": "theorem chainMinDuration_dedupFlatVertical {β : List (ℝ × ℝ)} (hβ : IsBreakpointChain β) :\n    chainMinDuration (dedupFlatVertical β) = chainMinDuration β :="
+          }
+        }
+      }
+    }
+  ]
+}

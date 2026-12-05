@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedDirichletEulerPoly_eq_distribution",
+        "module": "Papers.arxiv_1201_5490.Combinatorial"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedDirichletEulerPoly_eq_distribution"
+          },
+          "destination": {
+            "fragment": "L510-L592"
+          },
+          "snippet": {
+            "line": 510,
+            "text": "theorem modifiedDirichletEulerPoly_eq_distribution (hp2 : p ≠ 2) {d : ℕ} (hd : Odd d)\n    (hpd : ¬ p ∣ d) (χ : DirichletCharacter K d) (q q_α w : K) (hq : ‖q - 1‖ < 1)\n    (hq_α : ‖q_α - 1‖ < 1) (hw : ‖w - 1‖ < 1) (n : ℕ) (x : ℤ_[p]) :\n    QAnalogue.qInt (-q) d *\n        modifiedDirichletEulerPoly p hp2 hd χ q q_α w hq hq_α hw n x =\n      QAnalogue.qInt q_α d ^ n * ∑ a ∈ Finset.range d, (-1 : K) ^ a * w ^ a * χ a *\n        modifiedEulerPoly p hp2 (q ^ d) (q_α ^ d) (w ^ d)\n          (by simpa only [zpow_natCast] using PadicInt.norm_zpow_sub_one_lt_one hq d)\n          (by simpa only [zpow_natCast] using PadicInt.norm_zpow_sub_one_lt_one hq_α d)\n          (by simpa only [zpow_natCast] using PadicInt.norm_zpow_sub_one_lt_one hw d)\n          n ((x + (a : ℤ_[p])) * (d : ℤ_[p]).inv) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…bject action of `stateMap f` (Remark 7.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stateMapObj",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stateMapObj",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L319-L329"
+          },
+          "snippet": {
+            "line": 319,
+            "text": "noncomputable def stateMapObj {A' A : CAlg.{0}} (f : A' ⟶ A) (ω : StateCat A) : StateCat A' :=\n  let f' : A' →⋆ₐ[ℂ] A := f\n  ⟨⟨PositiveLinearMap.mk₀\n      (ω.down.1.toLinearMap.comp f'.toLinearMap)\n      fun a' ha' ↦ by\n        obtain ⟨b', rfl⟩ := CStarAlgebra.nonneg_iff_eq_star_mul_self.mp ha'\n        change 0 ≤ ω.down.1 (f' (star b' * b'))\n        rw [map_mul, map_star]\n        exact ω.down.1.map_nonneg\n          (CStarAlgebra.nonneg_iff_eq_star_mul_self.mpr ⟨f' b', rfl⟩),\n    by change ω.down.1 (f' 1) = 1; rw [map_one, ω.down.2]⟩⟩",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

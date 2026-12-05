@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section II.A (`preprint_pre.tex:63–108`, Eqs. (1)–(4), Fig. 1)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Complex.upperHalfPlaneToHalfChannel",
+        "module": "PaperLib.Analysis.Complex.HalfChannelMap"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Complex.upperHalfPlaneToHalfChannel",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L96-L97"
+          },
+          "snippet": {
+            "line": 96,
+            "text": "noncomputable def upperHalfPlaneToHalfChannel (w : ℂ) : ℂ :=\n  (2 / π : ℂ) * arcsin w"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

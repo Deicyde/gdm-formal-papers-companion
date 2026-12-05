@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sepProbingPower",
+        "module": "Papers.arxiv_2101_11957.SystemModel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sepProbingPower",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L330-L332"
+          },
+          "snippet": {
+            "line": 330,
+            "text": "noncomputable def sepProbingPower {Ntr Ntc K : ℕ} (a₁ : Fin Ntr → ℂ) (a₂ : Fin Ntc → ℂ)\n    (Rx : Matrix (Fin Ntr) (Fin Ntr) ℂ) (P : Matrix (Fin Ntc) (Fin K) ℂ) : ℝ :=\n  sepRadarProbingPower a₁ Rx + sepCommProbingPower a₂ P"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Proposition 2.6 (L309–327)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.LeavittAlgebraOneN",
+        "module": "Papers.arxiv_2103_00698.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.LeavittAlgebraOneN",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L292-L293",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2103.00698/Papers/arxiv_2103_00698/Defs.lean"
+          },
+          "snippet": {
+            "line": 292,
+            "text": "abbrev LeavittAlgebraOneN (K : Type w) [CommRing K] (n : ℕ) : Type w :=\n  RingQuot (LeavittOneNRel K n)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

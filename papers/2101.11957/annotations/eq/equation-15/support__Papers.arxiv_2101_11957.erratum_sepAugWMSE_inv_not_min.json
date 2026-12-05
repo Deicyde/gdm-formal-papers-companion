@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “**Base-2 factor in augmented WMSE optimality (Eqs. (14)–(15))**: Section IV.A defines $\\xi_k = w_k \\varepsilon_k - \\log_2(w_k)$ and states $\\min_{w_k, g_k} \\xi_k = 1 - R_k^S$ (Eq. (14)) attained at $w_k^* = (\\varepsilon_k^{\\mathrm{MMSE}})^{-1}$ (Eq. (15)). Differentiating $\\xi_k$ with respect to $w_k$ yields $w_k^* =…” GDM's correspondence table lists it as: Section IV.A (Eqs. (11)–(18), Algorithm 1).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.erratum_sepAugWMSE_inv_not_min",
+        "module": "Papers.arxiv_2101_11957.SeparatedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.erratum_sepAugWMSE_inv_not_min",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1142-L1161",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/SeparatedWMMSE.lean"
+          },
+          "snippet": {
+            "line": 1142,
+            "text": "theorem erratum_sepAugWMSE_inv_not_min :\n    let h : Fin 1 → Fin 1 → ℂ := fun _ _ ↦ 1\n    let f : Fin 1 → Fin 1 → ℂ := fun _ _ ↦ 1\n    IsSepFeasible 1 1 1 1 1 (0 : Matrix (Fin 1) (Fin 1) ℂ) 1 ∧\n      sepAugWMSE h f (0 : Matrix (Fin 1) (Fin 1) ℂ) 1 0 (Real.log 2)⁻¹ 0 <\n        sepAugWMSE h f (0 : Matrix (Fin 1) (Fin 1) ℂ) 1 0\n          (sepMinMSE h f (0 : Matrix (Fin 1) (Fin 1) ℂ) 1 0)⁻¹ 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

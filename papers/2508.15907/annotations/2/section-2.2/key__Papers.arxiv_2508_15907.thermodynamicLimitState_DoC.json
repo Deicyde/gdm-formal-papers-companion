@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “§2.2 Corollary (i)–(iv) thermodynamic limit & KMS”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.thermodynamicLimitState_DoC",
+        "module": "Papers.arxiv_2508_15907.ThermodynamicLimit"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.thermodynamicLimitState_DoC",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L605-L630",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/ThermodynamicLimit.lean"
+          },
+          "snippet": {
+            "line": 605,
+            "text": "theorem thermodynamicLimitState_DoC (X Y : Finset (Lattice D))\n    (hXconn : IsRConnected R X) (hYconn : IsRConnected R Y)\n    (A : LocalAlg X q) (B : LocalAlg Y q) :\n    ‖thermodynamicLimitState R h v hh hfb β hβ (embedLocalSpin X A * embedLocalSpin Y B) -\n      thermodynamicLimitState R h v hh hfb β hβ (embedLocalSpin X A) *\n        thermodynamicLimitState R h v hh hfb β hβ (embedLocalSpin Y B)‖ ≤\n      docC1 D R * ‖A‖ * ‖B‖ * Real.exp (docC2 D R * ((#X + #Y : ℕ) : ℝ)) *\n        Real.exp (-(setDist (X : Set (Lattice D)) (Y : Set (Lattice D)) : ℝ) / docXi D R) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Explicit counterexample to unqualified finite-time global optimality of alternating optimization (`Theorem 7`): there exists a stationary `Algorithm2Iterate` on `errataNetwork` whose worst-case service latency remains `23 / 10` for every iteration `n : ℕ` — with every block solved to exact global optimality, including…” GDM's correspondence table lists it as: Section III-E & III-F, Theorem 7 & eq. (30); Theorem 2 & Theorem 7 Counterexamples. GDM's formalization notes: ### 2. Theorem 7 (Section III-F, Algorithm 2): Suboptimal Coordinatewise-Optimal Stationary Schedules Under Energy-Budget Coupling ¶ **Source location**: `arXiv:2602.17123v1`, Section III-F, Theorem 7 (`main.tex:531–533`, following Algorithm 2). ¶ **Statement in source**: Theorem 7 states that the alternating optimization method (Algorithm 2) converges to the optimal solution within a finite number of iterations. ¶ **Formal counterexample**: Verified in [`counterexample_theorem7_suboptimal_stationary`](Papers/arxiv_2602_17123/ErrataTheorem7.lean) (also re-exported by [`Errata.lean`](Papers/arxiv_2602_17123/Errata.lean)) on the single-user single-element network `errataNetwork` (`K = 1, N = 1`, `h_{d,0} = h_r = h_{I,0} = 1`, `f_{0,max} = 2`, `P_{0,max} = 4`, `E_{0,max} = 31/16`, all other physical and budget parameters `1`): the constant trajectory at `f_l = 5/4`, `p = 3/4`, `cfg = StarRisConfig.reflectingOnly 1` (attaining the global channel-gain maximum `4`), `f_s = 1` has tight total energy `25/16 + 6/16 = 31/16` and constant worst-case service latency `23/10 = 2.3`. It satisfies `Algorithm2Iterate` for all `n : ℕ`, achieves the exact global minimum `23/10` over all `StarRisConfig 1` configurations and over the full SDP relaxation (15), and is realized as a constant rank-1 `Algorithm1Iterate` trajectory for every `ν > 0`. Meanwhile, the jointly feasible schedule `sOpt` (`f_l = 1`, `p = 15/4`, `cfg = StarRisConfig.reflectingOnly 1`, `f_s = 1`, total energy `16/16 + 15/16 = 31/16`) achieves strictly lower worst-case service latency `9/4 = 2.25 < 23/10`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.IsSdpRelaxationFeasible",
+        "module": "Papers.arxiv_2602_17123.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.IsSdpRelaxationFeasible",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L875-L888",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2602.17123/Papers/arxiv_2602_17123/Defs.lean"
+          },
+          "snippet": {
+            "line": 875,
+            "text": "def IsSdpRelaxationFeasible (fL p fS y : Fin K → ℝ)\n    (Vt Vr : Matrix (Fin (N + 1)) (Fin (N + 1)) ℂ) (γt γr : Fin N → ℝ) (t : ℝ) : Prop :=\n  (∀ k, 0 < sdmaRateLifted net p Vt Vr y k) ∧\n  (∀ k, localLatency net fL k + edgeLatency net fS k < t) ∧\n  (∀ k, net.pixelBits * net.modelSize k ^ 2 / (t - localLatency net fL k - edgeLatency net fS k) ≤\n    sdmaRateLifted net p Vt Vr y k) ∧\n  (∀ k, localEnergy net fL k < net.userMaxEnergy k) ∧\n  (∀ k, net.pixelBits * p k * net.modelSize k ^ 2 / (net.userMaxEnergy k - localEnergy net fL k) ≤\n    sdmaRateLifted net p Vt Vr y k) ∧\n  (∀ n, Vt n.castSucc n.castSucc = (γt n : ℂ) ∧ Vr n.castSucc n.castSucc = (γr n : ℂ)) ∧\n  Vt (Fin.last N) (Fin.last N) = 1 ∧ Vr (Fin.last N) (Fin.last N) = 1 ∧\n  Vt.PosSemidef ∧ Vr.PosSemidef ∧\n  (∀ n, γt n + γr n = 1) ∧\n  (∀ n, 0 ≤ γt n ∧ 0 ≤ γr n)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

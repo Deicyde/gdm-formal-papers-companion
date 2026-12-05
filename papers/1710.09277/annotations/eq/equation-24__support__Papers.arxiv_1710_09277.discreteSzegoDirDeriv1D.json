@@ -1,0 +1,55 @@
+{
+  "id": "equation-24",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…of the 1D normalized Szegő atom $e_a(z) = \\sqrt{1 - |a|^2}(1 - \\overline{a} z)^{-1}$ with respect to $a \\in \\mathbb{D}$ along $v \\in \\mathbb{C}$ (Section II-C, eq. (24) `\\label{dirder}`, line 715).” GDM's formalization note: **Note**: The inequality $|\\langle f_n, \\tilde{B}_k \\rangle| \\le \\sup_{\\psi \\in \\mathcal{D}} |\\langle f_n, B_n^\\psi \\rangle|$ holds when $\\tilde{B}_k$ is a tangential directional derivative taken at a base point $\\psi_0 \\in \\mathcal{D} \\cap H_{n-1}$ already lying in the span $H_{n-1}$ of the first $n - 1$ selected atoms (as proved in Section II-C, eqs. (22)–(24)), because in that case $(I - P_{H_{n-1}})(\\psi_0) = 0$ and the normalized difference quotients approach $\\pm (I - P_{H_{n-1}})(\\tilde{B}_k) / \\|(I - P_{H_{n-1}})(\\tilde{B}_k)\\|$. When $\\tilde{B}_k$ is a directional derivative at a base point $\\psi_0 \\notin H_{n-1}$, this projection identity does not hold, and $\\|f_n\\| \\le N / \\sqrt{n}$ can fail.",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.50654, 0.18434, 0.41721, 0.08081]
+      },
+      "title": "(24)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-24@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.discreteSzegoDirDeriv1D",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.discreteSzegoDirDeriv1D",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L818-L824",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1710.09277/Papers/arxiv_1710_09277/ProductAFDAndGreedy2D.lean"
+          },
+          "snippet": {
+            "line": 818,
+            "text": "def discreteSzegoDirDeriv1D (m : ℕ) (v : ℂ) (a : Metric.ball (0 : ℂ) 1) : Fin m → ℂ :=\n  fun p ↦\n    let z : ℂ := Complex.exp (2 * Real.pi * Complex.I * ((p.1 : ℂ) / (m : ℂ)))\n    let r : ℝ := √(1 - ‖(a : ℂ)‖ ^ 2)\n    let denom : ℂ := 1 - starRingEnd ℂ (a : ℂ) * z\n    (-(((starRingEnd ℂ (a : ℂ) * v).re : ℝ) : ℂ) / ((r : ℂ) * denom)) +\n      ((r : ℂ) * starRingEnd ℂ v * z / denom ^ 2)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

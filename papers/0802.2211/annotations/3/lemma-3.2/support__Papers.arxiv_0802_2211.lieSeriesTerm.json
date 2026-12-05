@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Recursive terms `f_l` of the Lie series `f ∘ Φ^1_χ = ∑_{l ≥ 0} f_l` (`\\label{p.l.2}`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.lieSeriesTerm",
+        "module": "Papers.arxiv_0802_2211.LieSeries"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.lieSeriesTerm",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L68-L70"
+          },
+          "snippet": {
+            "line": 68,
+            "text": "noncomputable def lieSeriesTerm {N : ℕ} {s σ : ℝ} (χ f : PhaseSpace N s σ → ℝ) :\n    ℕ → (PhaseSpace N s σ → ℝ) :=\n  Nat.rec f fun l prev ↦ ((l + 1 : ℝ)⁻¹) • (phaseSymplecticForm N s σ).poissonBracket prev χ"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

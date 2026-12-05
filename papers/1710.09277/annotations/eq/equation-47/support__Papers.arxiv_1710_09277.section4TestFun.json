@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “…ointwise evaluation of the 2D Section IV test signal $f(e^{it}, e^{is}) = f_1(e^{it}) f_2(e^{is})$ on `UnitAddTorus (Fin 2)` (eq. (47), line 866).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.section4TestFun",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.section4TestFun"
+          },
+          "destination": {
+            "fragment": "L1123-L1125"
+          },
+          "snippet": {
+            "line": 1123,
+            "text": "def section4TestFun (x : UnitAddTorus (Fin 2)) : ℂ :=\n  section4Factor1 (AddCircle.toCircle (x 0) : ℂ) *\n    section4Factor2 (AddCircle.toCircle (x 1) : ℂ)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

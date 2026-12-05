@@ -1,0 +1,55 @@
+{
+  "id": "proposition-2.1",
+  "kind": "proposition",
+  "note": "GDM's docstring says: “…ounterexample to the literal equivalence in Proposition 2.1 (`JaZw20.tex:202-222`) when infinite-time admissibility of `C` is omitted: on `ℓ²(ℕ, ℂ)` there exist a uniformly exponentially stable (hence strongly stable) c” GDM's formalization note: **Missing infinite-time admissibility hypothesis in Proposition 2.1** (`JaZw20.tex:202-222`, `arXiv:2104.12364v1`)",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.08497, 0.66498, 0.40741, 0.10774]
+      },
+      "title": "Proposition 2.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-2.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2104_12364.erratum_lyap0_counterexample",
+        "module": "Papers.arxiv_2104_12364.ErrataCounterexamples"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2104_12364.erratum_lyap0_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L665-L684",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2104.12364/Papers/arxiv_2104_12364/ErrataCounterexamples.lean"
+          },
+          "snippet": {
+            "line": 665,
+            "text": "theorem erratum_lyap0_counterexample :\n    ∃ (S : StronglyContinuousSemigroup (lp (fun _ : ℕ ↦ ℂ) 2))\n      (hS : S.IsComplexLinear)\n      (C : (S.complexGenerator hS).domain →ₗ[ℂ] lp (fun _ : ℕ ↦ ℂ) 2),\n      S.HasGrowthBound (-1) 1 ∧ S.IsUniformlyExponentiallyStable ∧ S.IsStronglyStable ∧\n        IsGraphBounded (S.complexGenerator hS) C ∧\n        IsExactObservableInfiniteTime S hS C ∧\n        ¬ IsInfiniteTimeAdmissibleObservationOperator S hS C ∧\n        (¬ ∃ (L : lp (fun _ : ℕ ↦ ℂ) 2 →L[ℂ] lp (fun _ : ℕ ↦ ℂ) 2) (δ : ℝ),\n          SatisfiesLyapunovIneq (S.complexGenerator hS) C L δ) ∧\n        ¬ ∃ (L : lp (fun _ : ℕ ↦ ℂ) 2 →L[ℂ] lp (fun _ : ℕ ↦ ℂ) 2) (δ : ℝ),\n          SatisfiesLyapunovEq (S.complexGenerator hS) C L δ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

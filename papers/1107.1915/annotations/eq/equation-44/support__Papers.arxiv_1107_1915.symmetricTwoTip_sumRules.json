@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section III.B (`preprint_pre.tex:428–543`, Eqs. (43)–(46))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.symmetricTwoTip_sumRules",
+        "module": "Papers.arxiv_1107_1915.InterfaceExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.symmetricTwoTip_sumRules",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L556-L561",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/InterfaceExamples.lean"
+          },
+          "snippet": {
+            "line": 556,
+            "text": "theorem symmetricTwoTip_sumRules (a₁ a₂ dEnd dTip dTrough : ℝ)\n    (hbal : 2 * dEnd + 2 * dTip + dTrough = 0) :\n    SatisfiesLinearMomentSumRules ![-a₁, -a₂, 0, a₂, a₁] ![dEnd, dTip, dTrough, dTip, dEnd] := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

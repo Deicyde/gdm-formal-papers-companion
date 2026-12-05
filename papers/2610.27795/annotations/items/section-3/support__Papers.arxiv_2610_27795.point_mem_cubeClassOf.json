@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.point_mem_cubeClassOf",
+        "module": "Papers.arxiv_2610_27795.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.point_mem_cubeClassOf",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L75-L76"
+          },
+          "snippet": {
+            "line": 75,
+            "text": "theorem point_mem_cubeClassOf (T : MMClass) : MMClass.point ∈ cubeClassOf T :="
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Section 4.4.1”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.saaCostApprox_gradient_eq",
+        "module": "Papers.arxiv_2011_09985.CostGradient"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.saaCostApprox_gradient_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L788-L927"
+          },
+          "snippet": {
+            "line": 788,
+            "text": "theorem saaCostApprox_gradient_eq {Mq Mf : ℕ} {q f : U × M × Z → ℝ} {P : Z → ℝ}\n    {R : U × M × Z → StrongDual ℝ V} (mQ : Fin Mq → M) (mF : Fin Mf → M)\n    (β γ α : ℝ) {z : Z} {uQ : Fin Mq → Z → U} {uF : Fin Mf → Z → U}\n    {DuQ : Fin Mq → Z →L[ℝ] U} {DuF : Fin Mf → Z →L[ℝ] U}\n    (vQ : Fin Mq → V) (vF : Fin Mf → V)\n    (hq : ∀ i : Fin Mq, DifferentiableAt ℝ q (uQ i z, mQ i, z))\n    (hf : ∀ i : Fin Mf, DifferentiableAt ℝ f (uF i z, mF i, z))\n    (hP : DifferentiableAt ℝ P z)\n    (hRQ : ∀ i : Fin Mq, DifferentiableAt ℝ R (uQ i z, mQ i, z))\n    (hRF : ∀ i : Fin Mf, DifferentiableAt ℝ R (uF i z, mF i, z))\n    (huQ : ∀ i : Fin Mq, HasFDerivAt (uQ i) (DuQ i) z)\n    (huF : ∀ i : Fin Mf, HasFDerivAt (uF i) (DuF i) z)\n    (hstateQ : ∀ i : Fin Mq, ∀ᶠ z' in 𝓝 z, R (uQ i z', mQ i, z') = 0)\n    (hstateF : ∀ i : Fin Mf, ∀ᶠ z' in 𝓝 z, R (uF i z', mF i, z') = 0)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

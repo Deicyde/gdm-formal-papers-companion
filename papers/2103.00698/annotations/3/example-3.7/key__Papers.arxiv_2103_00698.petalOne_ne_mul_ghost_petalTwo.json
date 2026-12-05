@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README table says: “Examples 3.7(1)–(5) (L557–562)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.petalOne_ne_mul_ghost_petalTwo",
+        "module": "Papers.arxiv_2103_00698.ClassificationAndExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.petalOne_ne_mul_ghost_petalTwo"
+          },
+          "destination": {
+            "fragment": "L467-L504"
+          },
+          "snippet": {
+            "line": 467,
+            "text": "theorem petalOne_ne_mul_ghost_petalTwo (K : Type w) [CommRing K] [Nontrivial K]\n    {n : ℕ} (hn : 2 ≤ n) :\n    arrow (k := K) (petalOne hn) ≠\n      arrow (k := K) (petalOne hn) * ghost (k := K) (petalTwo hn) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

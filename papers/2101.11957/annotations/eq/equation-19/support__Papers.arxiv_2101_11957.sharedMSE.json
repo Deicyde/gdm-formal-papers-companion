@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedMSE",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedMSE",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L167-L170"
+          },
+          "snippet": {
+            "line": 167,
+            "text": "noncomputable def sharedMSE {Nt K : ℕ} (hcheck : Fin K → Fin Nt → ℂ)\n    (Pcheck : Matrix (Fin Nt) (Fin K) ℂ) (k : Fin K) (g : ℂ) : ℝ :=\n  Optimization.mmseAffine (sharedTotalRxPower hcheck Pcheck k)\n    (star (hcheck k) ⬝ᵥ (fun i ↦ Pcheck i k)) g"
+          }
+        }
+      }
+    }
+  ]
+}

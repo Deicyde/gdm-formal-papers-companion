@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “**Conditional implication (Section 6)**: `Papers.arxiv_1603_03138.spinWordProd`, `Papers.arxiv_1603_03138.spinExpressionSign`, `Papers.arxiv_1603_03138.spinExpressionSign_of_isSimpleBraidMove`, `Papers.arxiv_1603_03138.expressionColorParity_of_spinExtensionExactConjecture`, `Papers.arxiv_1603_03138.reducedWordCycle_ev…” GDM's correspondence table lists it as: Section 6 (Conjectures 6.1, 6.2; Equation (20)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.reducedWordCycle_even_countColorPair_of_spinExtensionExactConjecture",
+        "module": "Papers.arxiv_1603_03138.SpinExtension"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.reducedWordCycle_even_countColorPair_of_spinExtensionExactConjecture",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L836-L841"
+          },
+          "snippet": {
+            "line": 836,
+            "text": "theorem reducedWordCycle_even_countColorPair_of_spinExtensionExactConjecture\n    (cs : CoxeterSystem M W) (hconj : SpinExtensionExactConjecture cs)\n    (w : W) (C : ReducedWordCycle cs w) (c : BraidColor cs) :\n    Even (C.countColorPair c) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

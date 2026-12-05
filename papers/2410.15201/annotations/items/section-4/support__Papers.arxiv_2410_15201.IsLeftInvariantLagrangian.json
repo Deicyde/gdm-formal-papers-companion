@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.IsLeftInvariantLagrangian",
+        "module": "Papers.arxiv_2410_15201.LieReductionAndIdentifiability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.IsLeftInvariantLagrangian",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L172-L174"
+          },
+          "snippet": {
+            "line": 172,
+            "text": "def IsLeftInvariantLagrangian (L : (Er × G) × (Er × EG) → ℝ) : Prop :=\n  ∀ (h g : G) (r dr : Er) (vg : TangentSpace I g),\n    L ((r, h * g), (dr, mfderiv I I (h * ·) g vg)) = L ((r, g), (dr, vg))"
+          }
+        }
+      }
+    }
+  ]
+}

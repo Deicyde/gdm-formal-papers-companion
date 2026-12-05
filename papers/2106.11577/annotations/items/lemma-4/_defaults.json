@@ -1,0 +1,28 @@
+{
+  "id": "lemma-4",
+  "kind": "lemma",
+  "status": "formalized",
+  "note": "GDM's README table says: “Lemma 4 (``, `(11)`–`(13)`)” GDM's formalization note: **Resolution**: In SLPMM, Lemma 4 (``, equations `(11)`–`(13)`, lines 454–475) holds for **all** `k ≥ 0` (including `k = 0`, where `λ^0 = 0`). The reusable drift theorems `ProbabilityTheory.integral_le_of_piecewise_drift` and `ProbabilityTheory.measureReal_ge_le_of_piecewise_drift` (`PaperLib/Probability/Martingale/LightTailDrift.lean`) require the step and drift bounds for all `t : ℕ` (`0 ≤ t`), and `integral_norm_slpmmDual_le_psi` / `measureReal_norm_slpmmDual_ge_le` (`Papers/arxiv_2106_11577/BasicProperties.lean`) supply Lemma 4 for all `k : ℕ`, establishing Lemma 6 (``, equations `(17)`–`(18)`) for every `k ≥ 0` with no weakening of the paper's results.",
+  "subject": {
+    "location": {
+      "page": 7,
+      "rect": [0.14238, 0.08796, 0.71749, 0.0832]
+    },
+    "title": "Lemma 4",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "lemma-4@0"
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.truncHypergeomKHypercat",
+        "module": "Papers.arxiv_1910_08180.TruncatedHypercats"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.truncHypergeomKHypercat",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L198-L200"
+          },
+          "snippet": {
+            "line": 198,
+            "text": "def truncHypergeomKHypercat {p q : ℕ}\n    (α : Fin p → ℝ) (β : Fin q → ℝ) (N k j : ℕ) (z : ℂ) : TruncatedFockSpace N :=\n  truncKHypercat (truncHypergeomDeformation α β) N k j z"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 2, first main theorem and proof on $E$ and $F$ (`arXiv:1409.5920v1`, lines 82–89, 109–122): `symmDiff_maxSet_subset_iff_sup_eq`, `lowerSetCongruence`, `congr_bot_of_maxSet_disjoint`, `congr_iff_maxSet_diff`, `congr_Iic_bot_of_congr_bot`, `zeroIdeal`, `congr_bot_iff_le_zeroIdeal`, `lowerSetCongruence_zeroIdeal`…” GDM's correspondence table lists it as: Section 1 (*Introduction*, lines 32–73) & Section 2 setup (lines 74–108); Section 2 (*The Finite Algebras*, Theorem 1, lines 82–123); Section 2 (*The Finite Algebras*, Theorem 2, lines 124–172).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.congr_iff_maxSet_diff",
+        "module": "Papers.arxiv_1409_5920.CongruenceRepresentation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.congr_iff_maxSet_diff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L342-L389",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1409.5920/Papers/arxiv_1409_5920/CongruenceRepresentation.lean"
+          },
+          "snippet": {
+            "line": 342,
+            "text": "theorem congr_iff_maxSet_diff (θ : ternaryBinLanguage.Congruence (LowerSetAlg P))\n    (A B : LowerSetAlg P) :\n    θ A B ↔\n      θ ⟨lowerClosure (maxSet (A.toLowerSet : Set P) \\ maxSet (B.toLowerSet : Set P))⟩\n        ⟨lowerClosure (maxSet (B.toLowerSet : Set P) \\ maxSet (A.toLowerSet : Set P))⟩ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

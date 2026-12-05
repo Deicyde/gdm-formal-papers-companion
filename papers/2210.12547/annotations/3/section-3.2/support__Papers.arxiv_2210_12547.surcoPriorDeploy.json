@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.surcoPriorDeploy",
+        "module": "Papers.arxiv_2210_12547.Formulation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.surcoPriorDeploy",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L629-L634"
+          },
+          "snippet": {
+            "line": 629,
+            "text": "def surcoPriorDeploy {Y Θ : Type*} {n : ℕ}\n    (g : Set (EuclideanSpace ℝ (Fin n)) → EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n))\n    (Ω : Y → Set (EuclideanSpace ℝ (Fin n)))\n    (cHat : Y → Θ → EuclideanSpace ℝ (Fin n)) (θ : Θ) (yTest : Y) :\n    EuclideanSpace ℝ (Fin n) :=\n  g (Ω yTest) (cHat yTest θ)"
+          }
+        }
+      }
+    }
+  ]
+}

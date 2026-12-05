@@ -1,0 +1,60 @@
+{
+  "note": "GDM's module doc says: “Sharpness of the Sobolev threshold `s < 5 / 2` in Lemma 3.6 and Theorem 2.1: for every `s ≥ 5 / 2`, the weighted `H^{s,0}` series of `oddSinSqTrigCoeff` diverges.” GDM's correspondence table lists it as: `Theorem 2.1` & `Remark 2.1`.",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.21569, 0.3569, 0.56863, 0.53535]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.21569, 0.15909, 0.56863, 0.10522]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.oddSinSqTrigCoeff",
+        "module": "Papers.arxiv_0802_2211.OddStepSmoothness"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.oddSinSqTrigCoeff",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L820-L821",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/OddStepSmoothness.lean"
+          },
+          "snippet": {
+            "line": 820,
+            "text": "def oddSinSqTrigCoeff (k : ℤ) : ℝ :=\n  ∫ x in (-Real.pi)..Real.pi, circleSign x * Real.sin x ^ 2 * realTrigBasis k x",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

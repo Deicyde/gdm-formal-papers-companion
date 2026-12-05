@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.lpHullThreshold_pos",
+        "module": "Papers.arxiv_2602_06662.LpStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.lpHullThreshold_pos",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L255-L265"
+          },
+          "snippet": {
+            "line": 255,
+            "text": "theorem lpHullThreshold_pos {d : ℕ} (hd : 2 ≤ d) {α : Fin d → ℝ}\n    (hα_nonint : ∀ i, 1 < α i ∧ ¬∃ n : ℕ, α i = n) :\n    0 < lpHullThreshold (by omega) α := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

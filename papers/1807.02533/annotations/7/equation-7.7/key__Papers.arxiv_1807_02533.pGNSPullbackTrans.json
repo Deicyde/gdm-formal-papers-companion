@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Pullback natural transformation `stateMap f ⋙ pGNS A' ⟶ pGNS A ⋙ pRepMap f` (Remark 7.3, Equation (7.7))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pGNSPullbackTrans",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pGNSPullbackTrans"
+          },
+          "destination": {
+            "fragment": "L979-L985"
+          },
+          "snippet": {
+            "line": 979,
+            "text": "noncomputable def pGNSPullbackTrans {A' A : CAlg.{0}} (f : A' ⟶ A) :\n    stateMap f ⋙ pGNS A' ⟶ pGNS A ⋙ pRepMap f where\n  app := pGNSPullbackComponent f\n  naturality {ω₁ ω₂} h := by\n    obtain ⟨rfl, rfl⟩ := stateCat_only_id h\n    simp only [CategoryTheory.Functor.comp_obj, CategoryTheory.Functor.comp_map, eqToHom_refl,\n      CategoryTheory.Functor.map_id, Category.id_comp, Category.comp_id]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

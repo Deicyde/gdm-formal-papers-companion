@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README says: “**Section II-A & II-B (Modified-BPDN, Lemma 1, Lemma 2, Theorem 1, and BPDN comparison)**: Modified-BPDN convex objective $L(b) = \\frac{1}{2}\\|y - A b\\|_2^2 + \\gamma \\|b_{T^c}\\|_1$ (`modBpdnObj`), existence and uniqueness of the support-restricted minimizer $\\tilde{b}$ on $N_e = T \\cup \\Delta$ when $A_{N_e}$ has full…” GDM's correspondence table lists it as: Section II-B & Appendix A: Subgradient $\\partial(\\|b_{T^c}\\|_1)$, Lemma 1 & formalization note (eqs. (6), (14)–(16)). GDM's formalization notes: Two minor repairable mathematical discrepancies and one set of implicit domain-positivity / convexity parameter guards were recorded while formalizing `ModifiedBPDN.tex` (`arXiv:0910.1623v1`). All three are strictly local or reflect standard sparse-regime conventions and do not affect the validity of Lemma 1 (parts 1–3 bounds), Lemma 2, Theorem 1, or the BPDN specializations. ¶ ### 1. Subgradient $\\ell_\\infty$-Norm Equality in Lemma 1 (`ModifiedBPDN.tex:78`, `ModifiedBPDN.tex:253`) ¶ **Note**: For a subgradient $g \\in \\partial(\\|\\tilde{b}_{T^c}\\|_1)$, coordinates $j \\in \\Delta$ with $\\tilde{b}_j = 0$ only satisfy $\\|g_j\\| \\le 1$, not $\\|g_j\\| = 1$. Whenever $\\tilde{b}_\\Delta = 0$ (for example, when $y = 0$, or whenever $\\gamma$ is sufficiently large that the $\\ell_1$ penalty thresholds $\\tilde{b}_\\Delta$ to zero), the unique subgradient $g_\\Delta$ solving the Lemma 1 block optimality equation satisfies $\\|g_\\Delta\\|_\\infty < 1$ (indeed $g_\\Delta = 0$ when $y = 0$). ¶ **Formalized counterexample**: `Papers.arxiv_0910_1623.lemma1_subgrad_norm_eq_one_false_of_zero_unknown` in `Papers/arxiv_0910_1623/RestrictedMinimizer.lean` exhibits a concrete underdetermined $2 \\times 3$ matrix over any `[RCLike 𝕜]` (`ℝ` or `ℂ`) with disjoint $T = \\{0\\}$, $\\Delta = \\{1\\}$, full column rank on $T \\cup \\Delta$, $\\gamma = 1 > 0$, and $y = 0$, for which $\\tilde{b} = 0$ is the unique support-restricted minimizer and every $g \\in \\partial(\\|\\tilde{b}_{T^c}\\|_1)$ satisfying the Lemma 1 block identity has $g_\\Delta = 0$ and therefore $\\|g_\\Delta\\|_\\infty = 0 \\neq 1$. ¶ **Formalization**: Unconditionally, every $g \\in \\partial(\\|\\tilde{b}_{T^c}\\|_1)$ satisfies $\\|g_\\Delta\\|_\\infty \\le 1$ (`Papers.arxiv_0910_1623.norm_vecSub_le_one_of_mem_subgradL1Compl`), and equality $\\|g_\\Delta\\|_\\infty = 1$ holds under the additional condition $\\tilde{b}_\\Delta \\ne 0$ (`Papers.arxiv_0910_1623.norm_vecSub_eq_one_of_mem_subgradL1Compl`). The inequality $\\|g_\\Delta\\|_\\infty \\le 1$ suffices for all downstream bounds in Lemma 1 (parts 2 and 3), Lemma 2, and Theorem 1. ¶ **Formalization**: `Papers.arxiv_0910_1623.lemma1_l2_rip_bound` explicitly assumes $\\delta_{|T|} < 1$ and $0 < 1 - \\delta_{|\\Delta|} - \\theta_{|T|,|\\Delta|}^2 / (1 - \\delta_{|T|})$; `Papers.arxiv_0910_1623.theorem1_part2_l2_rip_bound` additionally assumes $\\delta_{|N_e|} < 1$ (and `Papers.arxiv_0910_1623.bpdn_l2_rip_bound` assumes $\\delta_{|N|} < 1$); and all optimization and recovery theorems include the standing convexity guard $0 \\le \\gamma$. These explicit hypotheses clarify the domain of the paper's stated bounds without weakening any intended sparse-recovery claim.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.section2b_numerical_comparison",
+        "module": "Papers.arxiv_0910_1623.BpdnComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.section2b_numerical_comparison",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L392-L449",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0910.1623/Papers/arxiv_0910_1623/BpdnComparison.lean"
+          },
+          "snippet": {
+            "line": 392,
+            "text": "theorem section2b_numerical_comparison {δT γMod γBpdn cardN cardΔ : ℝ}\n    (hδT_le : δT ≤ 0.5)\n    (hcardΔ : cardΔ = (1 / 10 : ℝ) * cardN) (hcardN : 0 < cardN)\n    (hγ_pos : 0 < γMod) (hγ_le : γMod ≤ γBpdn) :\n    let δN : ℝ := 0.5\n    let δΔ : ℝ := 0.1\n    let θ : ℝ := 0.2\n    let bpdnFactor : ℝ := 1 / (1 - δN)\n    let modFactor : ℝ :=\n      Real.sqrt (θ ^ 2 / (1 - δT) ^ 2 + 1) * (1 / (1 - δΔ - θ ^ 2 / (1 - δT)))\n    bpdnFactor = 2 ∧\n      modFactor < 1.32 ∧\n      γMod * Real.sqrt cardΔ * modFactor < γBpdn * Real.sqrt cardN * bpdnFactor := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

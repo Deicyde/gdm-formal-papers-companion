@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.strongDualLp1Coord",
+        "module": "Papers.arxiv_2302_06722.WeakStarCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.strongDualLp1Coord",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L153-L155"
+          },
+          "snippet": {
+            "line": 153,
+            "text": "noncomputable def strongDualLp1Coord (n : ℕ) :\n    StrongDual ℝ (lp (fun _ : ℕ ↦ ℝ) 1) →L[ℝ] ℝ :=\n  ContinuousLinearMap.apply ℝ ℝ (lp.single 1 n (1 : ℝ))"
+          }
+        }
+      }
+    }
+  ]
+}

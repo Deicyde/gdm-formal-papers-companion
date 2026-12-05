@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Algorithm 1 (`\\label{2dafd}`, lines 586–605)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.discreteProductAFD",
+        "module": "Papers.arxiv_1710_09277.DiscreteAlgorithms"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.discreteProductAFD",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L357-L364"
+          },
+          "snippet": {
+            "line": 357,
+            "text": "def discreteProductAFD {m n : ℕ} (Nt Ns N : ℕ) (F : Matrix (Fin m) (Fin n) ℂ) :\n    DiscreteProductAFDResult m n :=\n  let poles := discreteProductAFDPoles Nt Ns F N\n  let approx := discreteProductAFDPartialSum N F poles.1 poles.2\n  { polesA := poles.1\n    polesB := poles.2\n    approx := approx\n    residual := F - approx }"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

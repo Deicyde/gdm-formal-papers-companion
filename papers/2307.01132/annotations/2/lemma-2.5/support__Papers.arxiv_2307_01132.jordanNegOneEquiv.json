@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Lemma 2.5 Step 2 ($2 \\times 2$ Jordan block)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.jordanNegOneEquiv",
+        "module": "Papers.arxiv_2307_01132.JordanBlock"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.jordanNegOneEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L97-L114",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.01132/Papers/arxiv_2307_01132/JordanBlock.lean"
+          },
+          "snippet": {
+            "line": 97,
+            "text": "noncomputable def jordanNegOneEquiv (n : ℕ) :\n    EuclideanSpace ℝ (Fin n) ≃ₗ[ℝ] EuclideanSpace ℝ (Fin n) :=\n  have hinj : Function.Injective (jordanNegOneOp n) := by\n    rw [← LinearMap.ker_eq_bot, eq_bot_iff]; intro x hx\n    rw [LinearMap.mem_ker] at hx; rw [Submodule.mem_bot]; ext i\n    suffices hcoord : ∀ d : ℕ, ∀ j : Fin n, n - (j : ℕ) = d → x j = 0 from\n      hcoord (n - (i : ℕ)) i rfl\n    intro d; induction d using Nat.strongRecOn with\n    | ind d ih =>\n        intro j hd\n        have h0 : (jordanNegOneOp n x) j = 0 := by rw [hx]; rfl\n        rw [jordanNegOneOp_apply] at h0\n        split_ifs at h0 with hj\n        · have hnext : x ⟨(j : ℕ) + 1, hj⟩ = 0 :=\n            ih (n - ((j : ℕ) + 1)) (by omega) ⟨(j : ℕ) + 1, hj⟩ rfl\n          rw [hnext, add_zero, neg_eq_zero] at h0; exact h0\n        · exact neg_eq_zero.mp h0\n  LinearEquiv.ofBijective (jordanNegOneOp n) ⟨hinj, LinearMap.injective_iff_surjective.mp hinj⟩",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 2.2 Lemmas 6–7”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.colored_erdos_stone_compl",
+        "module": "Papers.arxiv_1808_03157.ColoredErdosStone"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.colored_erdos_stone_compl"
+          },
+          "destination": {
+            "fragment": "L306-L393"
+          },
+          "snippet": {
+            "line": 306,
+            "text": "theorem colored_erdos_stone_compl {k : ℕ} (hk : 2 ≤ k) (t : ℕ) {δ : ℝ} (hδ : 0 < δ) :\n    ∃ n₀ : ℕ, ∀ {V : Type*} [Fintype V]\n      (G_blue : SimpleGraph V) [DecidableRel G_blue.Adj],\n      n₀ ≤ Fintype.card V →\n      (1 - 1 / ((k : ℝ) - 1) + δ) * ((Fintype.card V).choose 2 : ℝ) ≤\n        (#G_blue.edgeFinset : ℝ) →\n      ∃ P : Fin k → Finset V, IsBlueBlowUpMonoParts G_blueᶜ G_blue k t P := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

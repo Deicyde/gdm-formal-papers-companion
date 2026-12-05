@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Proposition 6.20 (part 1)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.instDaggerOCP",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.instDaggerOCP",
+            "kind": "instance"
+          },
+          "destination": {
+            "fragment": "L79-L83",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/PartialIsometries.lean"
+          },
+          "snippet": {
+            "line": 79,
+            "text": "noncomputable instance instDaggerOCP (A : CAlg.{u}) : DaggerCategory (OCP.{u, v} A) where\n  dagger := OCPHom.adjoint\n  dagger_id _ := OCPHom.ext ContinuousLinearMap.adjoint_id\n  dagger_comp f g := OCPHom.ext (ContinuousLinearMap.adjoint_comp g.toCLM f.toCLM)\n  dagger_dagger f := OCPHom.ext (ContinuousLinearMap.adjoint_adjoint f.toCLM)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README says: “[`Papers/arxiv_1109_0217/Segmentation.lean`](Papers/arxiv_1109_0217/Segmentation.lean) — Section III (Eq. (14), Algorithm 1, Theorem 1): Step (iii) boundary-masked tight-frame update (`boundaryMaskMatrix`, `maskedFrameUpdate`), Algorithm 1 full iteration (`segmentationStep`, `segmentationIterateFrom`, `segmentationIte…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.segmentationIterate2D",
+        "module": "Papers.arxiv_1109_0217.Segmentation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.segmentationIterate2D",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L207-L210",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1109.0217/Papers/arxiv_1109_0217/Segmentation.lean"
+          },
+          "snippet": {
+            "line": 207,
+            "text": "noncomputable def segmentationIterate2D {M : Type*} [Fintype M] {nr nc : ℕ}\n    (A : Matrix M (Fin nr × Fin nc) ℝ) (lam : M → ℝ) (ε : ℝ) (f : Fin nr × Fin nc → ℝ) (k : ℕ) :\n    (Fin nr × Fin nc → ℝ) × Finset (Fin nr × Fin nc) :=\n  segmentationIterateFrom (initialBoundarySet2D ε f) A lam f k",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

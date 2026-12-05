@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2510_13021.sum_planarTorque_tangential_unitSquare_ne_zero",
+        "module": "Papers.arxiv_2510_13021.PolygonalPacking"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2510_13021.sum_planarTorque_tangential_unitSquare_ne_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L804-L819"
+          },
+          "snippet": {
+            "line": 804,
+            "text": "theorem sum_planarTorque_tangential_unitSquare_ne_zero :\n    (∑ i : Fin 4,\n      planarTorque\n        (midpoint ℝ (Polygon.unitSquarePolygon i) (Polygon.unitSquarePolygon (finRotate 4 i)) -\n          !₂[(2 : ℝ)⁻¹, (2 : ℝ)⁻¹])\n        (quarterTurn (polygonOutwardNormal Polygon.unitSquarePolygon i))) ≠ 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

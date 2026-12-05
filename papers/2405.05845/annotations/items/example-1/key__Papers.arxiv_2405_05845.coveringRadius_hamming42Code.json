@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Example 1 (`\\label{example:hamming}`, lines 510–523, 560) and Section IV.3 (lines 681–694): `hamming42Generator`, `hamming42Code`, `hamming42Code_eq_explicit`, `natCard_hamming42Code`, `lowWeightSubcode_hamming42Code`, `natCard_sdiff_lowWeightSubcode_hamming42Code`, `natCard_reducedCode_hamming42Code`, `coveringRadius…” GDM's correspondence table lists it as: **Example 1** & **Sections IV.1–IV.3**: Entire space $\\mathbb{F}_3^i$, ternary repetition code (`TauCeti.repetitionCode`) + Note 2, and $[4, 2]_3$ Hamming code (`Matrix.generatedBy`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.coveringRadius_hamming42Code",
+        "module": "Papers.arxiv_2405_05845.TernaryRepetitionHamming"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.coveringRadius_hamming42Code",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L729-L746"
+          },
+          "snippet": {
+            "line": 729,
+            "text": "theorem coveringRadius_hamming42Code :\n    TauCeti.coveringRadius hamming42Code = 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README table says: “Theorem 5.2 (`L929-986`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.greenL_eq_greenR_of_isClifford",
+        "module": "Papers.arxiv_1701_01282.Clifford"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.greenL_eq_greenR_of_isClifford"
+          },
+          "destination": {
+            "fragment": "L265-L267"
+          },
+          "snippet": {
+            "line": 265,
+            "text": "theorem greenL_eq_greenR_of_isClifford [IsCliffordOrderedSemigroup S] :\n    greenL (S := S) = greenR (S := S) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

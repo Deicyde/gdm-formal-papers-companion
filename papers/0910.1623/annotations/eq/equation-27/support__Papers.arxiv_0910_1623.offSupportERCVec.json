@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Appendix B (lines 256–338, equations (17)–(27)): `onSupportPart`, `offSupportPart`, `vecL1NormCompl_add_of_support_split`, `norm_toLp2_residual_perturbation_split`, `modBpdnObj_perturbation_sub_eq`, `maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_linfty_opNorm`,…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.offSupportERCVec",
+        "module": "Papers.arxiv_0910_1623.GlobalRecovery"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.offSupportERCVec",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L592-L594"
+          },
+          "snippet": {
+            "line": 592,
+            "text": "noncomputable def offSupportERCVec [Fintype I] [DecidableEq I] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T Δ : Finset J) (ω : J) : Δ → 𝕜 :=\n  ((schurComplMatrix A T Δ)⁻¹ * ((colSubmatrix A Δ)ᴴ * projComplMatrix A T)) *ᵥ colVec A ω"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

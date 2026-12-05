@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.erratum_td_timeAvg_benchmark_lt_fd",
+        "module": "Papers.arxiv_2101_11957.TradeoffComparison"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.erratum_td_timeAvg_benchmark_lt_fd",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L618-L663",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/TradeoffComparison.lean"
+          },
+          "snippet": {
+            "line": 618,
+            "text": "theorem erratum_td_timeAvg_benchmark_lt_fd {Rtd : Matrix (Fin 16) (Fin 16) ℂ}\n    (hfeas : IsTDRadarFeasible 16 100 Rtd) :\n    tdProbingPower (51 / 100) (ulaSteeringVec 16 (1 / 2) 0) Rtd ≤ 784 ∧\n      tdProbingPower (51 / 100) (ulaSteeringVec 16 (1 / 2) 0) Rtd <\n        sSup {p : ℝ | ∃ Rfd : Matrix (Fin 16) (Fin 16) ℂ,\n          IsFDRadarFeasible 16 100 Rfd ∧\n            p = fdProbingPower (ulaSteeringVec 16 (1 / 2) 0) Rfd} ∧\n      sSup {p : ℝ | ∃ Rfd : Matrix (Fin 16) (Fin 16) ℂ,\n          IsFDRadarFeasible 16 100 Rfd ∧\n            p = fdProbingPower (ulaSteeringVec 16 (1 / 2) 0) Rfd} = 800 ∧\n      tdProbingPower (51 / 100) (ulaSteeringVec 16 (1 / 2) 0) Rtd <\n        sSup {p : ℝ | ∃ Pshared : Matrix (Fin 16) (Fin 4) ℂ,\n          IsSharedFeasible 16 4 100 Pshared ∧\n            p = sharedProbingPower (ulaSteeringVec 16 (1 / 2) 0) Pshared} ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

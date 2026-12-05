@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section III.A (`preprint_pre.tex:286–427`, Eqs. (26)–(42), Figs. 3–4)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.hasDerivAt_firstOrderSCPrimitive",
+        "module": "Papers.arxiv_1107_1915.InterfaceEvolution"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.hasDerivAt_firstOrderSCPrimitive",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L571-L618"
+          },
+          "snippet": {
+            "line": 571,
+            "text": "theorem hasDerivAt_firstOrderSCPrimitive {N : ℕ} (aTilde alphaTilde : Fin N → ℝ)\n    (hsum : ∑ i : Fin N, alphaTilde i = 0)\n    {ζ : ℂ} (hζ : ζ ∈ UpperHalfPlane.upperHalfPlaneSet) :\n    HasDerivAt (firstOrderSCPrimitive aTilde alphaTilde)\n      (1 - ∑ i : Fin N, (alphaTilde i : ℂ) * log (ζ - (aTilde i : ℂ))) ζ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

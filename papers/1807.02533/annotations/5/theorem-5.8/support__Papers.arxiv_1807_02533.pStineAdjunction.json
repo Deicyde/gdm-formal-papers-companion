@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…estricted pointwise adjunction $\\mathbf{Stine}_{\\mathcal{A}} \\dashv \\mathbf{rest}_{\\mathcal{A}}$ between `OpSt A` and `PAnRep A` (Theorem 5.8 steps (vii)–(viii)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pStineAdjunction",
+        "module": "Papers.arxiv_1807_02533.StinespringCounit"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pStineAdjunction",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L599-L620",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringCounit.lean"
+          },
+          "snippet": {
+            "line": 599,
+            "text": "noncomputable def pStineAdjunction (A : CAlg.{u}) :\n    pStineFunctor.{u, v} A ⊣ restPAnRep.{u, v} A where\n  unit := eqToHom (restPAnRep_comp_pStineFunctor.{u, v} A).symm\n  counit := counitPAnRep.{u, v} A\n  left_triangle_components X := by\n    rw [CategoryTheory.eqToHom_app]\n    refine PAnRepHom.ext ?_\n    change (stineFunctor.{u, v} A).map\n          (eqToHom (Functor.congr_obj (restPAnRep_comp_pStineFunctor.{u, v} A).symm X)).toOCPHom ≫\n        (counitAnRep.{u, v} A).app ((stineFunctor A).obj X.1) =\n      𝟙 ((stineFunctor A).obj X.1)\n    rw [opSt_eqToHom_toOCPHom]\n    exact stine_left_triangle_aux X.1 _\n  right_triangle_components R := by\n    rw [CategoryTheory.eqToHom_app]\n    refine OpStHom.ext ?_\n    change (eqToHom (Functor.congr_obj (restPAnRep_comp_pStineFunctor.{u, v} A).symm\n          ((restPAnRep A).obj R))).toOCPHom ≫\n        (restAnRep A).map ((counitAnRep.{u, v} A).app R.1) =\n      𝟙 ((restAnRep A).obj R.1)\n    rw [opSt_eqToHom_toOCPHom]\n    exact stine_right_triangle_aux R.1 _",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

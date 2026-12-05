@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Lemma 6.24 (e)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.exists_isometry_or_coisometry_extends_partialIsometry",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.exists_isometry_or_coisometry_extends_partialIsometry"
+          },
+          "destination": {
+            "fragment": "L503-L562"
+          },
+          "snippet": {
+            "line": 503,
+            "text": "theorem exists_isometry_or_coisometry_extends_partialIsometry {I J : Type*}\n    [NormedAddCommGroup I] [InnerProductSpace ℂ I] [CompleteSpace I]\n    [NormedAddCommGroup J] [InnerProductSpace ℂ J] [CompleteSpace J]\n    (L : I →L[ℂ] J) (hL : L.IsPartialIsometry) :\n    ∃ U : I →L[ℂ] J, (Isometry U ∨ IsCoisometry U) ∧ ∀ x ∈ initialSpace L, U x = L x := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.integral_taylorPoly_two_hilbertGaussian_sqrt",
+        "module": "Papers.arxiv_2011_09985.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.integral_taylorPoly_two_hilbertGaussian_sqrt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L934-L942"
+          },
+          "snippet": {
+            "line": 934,
+            "text": "theorem integral_taylorPoly_two_hilbertGaussian_sqrt (φ : H → ℝ) (mBar : H) {C C_half : H →L[ℝ] H}\n    (hpos : C.IsPositive)\n    (htc : C ∈ ((TauCeti.OperatorIdealFamily.traceClass ℝ).operatorGauge H H).finiteSubmodule)\n    (hsa : IsSelfAdjoint C_half) (hsqrt : C_half.comp C_half = C)\n    {H_φ : H →L[ℝ] H} (hH : ∀ x y : H, ⟪H_φ x, y⟫_ℝ = iteratedFDeriv ℝ 2 φ mBar ![x, y]) :\n    ∫ m, taylorPoly φ mBar 2 m ∂(hilbertGaussian mBar C) =\n      φ mBar + (1 / 2 : ℝ) * (C_half.comp (H_φ.comp C_half)).operatorTrace := by"
+          }
+        }
+      }
+    }
+  ]
+}

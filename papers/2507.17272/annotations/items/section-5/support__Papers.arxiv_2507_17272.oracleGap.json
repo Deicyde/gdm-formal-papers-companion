@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “`\\label{eq:LO}` and `\\label{eq: opsv}` (Section 4, lines 311–315 & Section 5, lines 348–352): `Papers.arxiv_2507_17272.IsLinearOracleOn`, `Papers.arxiv_2507_17272.canonicalLinearOracle`, `Papers.arxiv_2507_17272.canonicalLinearOracle_spec`, `Papers.arxiv_2507_17272.isLinearOracleOn_canonicalLinearOracle`, `Papers.arxi…” GDM's correspondence table lists it as: Section 4 (The optimization problem) & Section 5 (Algorithm 1); Section 5 (Armijo backtracking) & Subsection 5.1; Section 5 (Adaptive stepsize, Remark 1, Diminishing stepsize) & Subsection 5.2.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.oracleGap",
+        "module": "Papers.arxiv_2507_17272.ProblemAndOracle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.oracleGap",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L449-L452",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2507.17272/Papers/arxiv_2507_17272/ProblemAndOracle.lean"
+          },
+          "snippet": {
+            "line": 449,
+            "text": "def oracleGap {n : ℕ} (f : EuclideanSpace ℝ (Fin n) → ℝ)\n    (p : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n))\n    (x : EuclideanSpace ℝ (Fin n)) : ℝ :=\n  ⟪gradient f x, p x - x⟫_ℝ"
+          }
+        }
+      }
+    }
+  ]
+}

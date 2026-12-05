@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Theorem 3.2 (L398–441) & Remark 3.3(1)–(3) (L445–459)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.simpleClosedEndAlgEquiv",
+        "module": "Papers.arxiv_2103_00698.SimpleClosedModules"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.simpleClosedEndAlgEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L456-L484",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2103.00698/Papers/arxiv_2103_00698/SimpleClosedModules.lean"
+          },
+          "snippet": {
+            "line": 456,
+            "text": "noncomputable def simpleClosedEndAlgEquiv {v : V} {c : Path v v} (hc : c.IsPrimitiveClosed)\n    {f : Polynomial K} (hf : IsConstOneIrreducible f) :\n    Module.End (LPAUnitization K V) (SimpleClosedModule K c f) ≃ₐ[K]\n      (Polynomial K ⧸ Ideal.span ({f} : Set (Polynomial K))) := by\n  obtain ⟨_, hf0⟩ := isConstOneIrreducible_iff.mp hf\n  let I : Ideal (Polynomial K) := Ideal.span ({f} : Set (Polynomial K))\n  let Φ : (Polynomial K ⧸ I) →ₐ[K] Module.End (LPAUnitization K V) (SimpleClosedModule K c f) :=\n    Ideal.Quotient.liftₐ I (evalClosedEndAlgHom c f) fun p hp ↦ by\n      obtain ⟨q, rfl⟩ := Ideal.mem_span_singleton.mp hp\n      exact linearMap_ext_simpleClosedGen (by\n        change evalClosedEnd c f (f * q) (simpleClosedGen K c f) = 0\n        rw [evalClosedEnd_gen, mul_comm, evalClosedPathVal_mul, Unitization.inr_mul, mul_smul,\n          evalClosedPathVal_smul_simpleClosedGen_self c hf0, smul_zero])\n  have hbij : Function.Bijective Φ := by\n    refine ⟨?_, ?_⟩\n    · rw [injective_iff_map_eq_zero]; intro x hx\n      obtain ⟨p, rfl⟩ := Ideal.Quotient.mk_surjective x\n      have hp0 : (evalClosedPathVal K c p : LPAUnitization K V) • simpleClosedGen K c f = 0 := by\n        have h := LinearMap.congr_fun hx (simpleClosedGen K c f)\n        simpa [Φ, evalClosedEndAlgHom, evalClosedEnd_gen] using h\n      exact Ideal.Quotient.eq_zero_iff_mem.mpr (Ideal.mem_span_singleton.mpr\n        ((evalClosedPathVal_smul_simpleClosedGen_eq_zero_iff hc.length_pos hf0 p).mp hp0))\n    · intro ψ\n      by_cases hψ : ψ = 0\n      · exact ⟨0, by rw [map_zero, hψ]⟩\n      · obtain ⟨q, _, hq⟩ := exists_evalClosedPathVal_of_hom_ne_zero hc hf hf ψ hψ\n        refine ⟨Ideal.Quotient.mk I q, linearMap_ext_simpleClosedGen ?_⟩\n        simpa [Φ, evalClosedEndAlgHom, evalClosedEnd_gen] using hq.symm\n  exact (AlgEquiv.ofBijective Φ hbij).symm"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

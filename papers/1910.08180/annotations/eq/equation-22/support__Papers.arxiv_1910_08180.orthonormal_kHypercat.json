@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.orthonormal_kHypercat",
+        "module": "Papers.arxiv_1910_08180.KHypercatStates"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.orthonormal_kHypercat",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1184-L1203"
+          },
+          "snippet": {
+            "line": 1184,
+            "text": "theorem orthonormal_kHypercat {p q : ℕ} {α : Fin p → ℝ} {β : Fin q → ℝ}\n    (hα : ∀ i, 0 < α i) (hβ : ∀ m, 0 < β m) {k : ℕ} (hk : 1 ≤ k) {z : ℂ} (hz0 : z ≠ 0)\n    (hsum : Summable (fun n : ℕ ↦ (‖z‖ ^ 2) ^ n / hypergeomRho α β n)) :\n    Orthonormal ℂ (fun j : Fin k ↦ kHypercat α β k j.1 z) := by"
+          }
+        }
+      }
+    }
+  ]
+}

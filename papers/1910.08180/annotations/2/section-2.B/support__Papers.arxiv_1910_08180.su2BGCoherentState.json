@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Section II.B (Eqs. 20--21) and Table II: `su2BGCoherentState`, `su2PerelomovNorm`, `su2PerelomovCoherentState`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.su2BGCoherentState",
+        "module": "Papers.arxiv_1910_08180.TruncatedCoherentStates"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.su2BGCoherentState",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1206-L1207"
+          },
+          "snippet": {
+            "line": 1206,
+            "text": "def su2BGCoherentState (twoS : ℕ) (z : ℂ) : TruncatedFockSpace twoS :=\n  truncHypergeomCoherentState (![] : Fin 0 → ℝ) ![-(twoS : ℝ)] twoS z"
+          }
+        }
+      }
+    }
+  ]
+}

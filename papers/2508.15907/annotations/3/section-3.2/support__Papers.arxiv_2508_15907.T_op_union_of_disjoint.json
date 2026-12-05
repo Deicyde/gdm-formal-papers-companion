@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “§3.2–3.3, §4.1 cluster operators & trace factorization”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.T_op_union_of_disjoint",
+        "module": "Papers.arxiv_2508_15907.ClusterOperators"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.T_op_union_of_disjoint",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L382-L394",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/ClusterOperators.lean"
+          },
+          "snippet": {
+            "line": 382,
+            "text": "theorem T_op_union_of_disjoint (R : ℕ) (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n    (v : (x : Lattice D) → LocalAlg (latticeBall R x) q) (β : ℝ)\n    {I₁ I₂ Γ₁ Γ₂ : Finset (Lattice D)}\n    (h₁ : ∀ x ∈ I₁, latticeBall R x ⊆ Γ₁) (h₂ : ∀ x ∈ I₂, latticeBall R x ⊆ Γ₂)\n    (hΓ : Disjoint Γ₁ Γ₂) :\n    T_op R h v β (I₁ ∪ I₂) (Γ₁ ∪ Γ₂)\n        (fun x hx ↦ (Finset.mem_union.mp hx).elim\n          (fun hx₁ ↦ (h₁ x hx₁).trans Finset.subset_union_left)\n          (fun hx₂ ↦ (h₂ x hx₂).trans Finset.subset_union_right)) =\n      TauCeti.QuantumSpin.inclusion Finset.subset_union_left (T_op R h v β I₁ Γ₁ h₁) *\n        TauCeti.QuantumSpin.inclusion Finset.subset_union_right (T_op R h v β I₂ Γ₂ h₂) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

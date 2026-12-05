@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Definition 2.7: `OCP`, `OCPHom`, `OCP.IsOperatorState`, `OpSt`, `OpStHom`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.OCPHom",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.OCPHom",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L296-L299"
+          },
+          "snippet": {
+            "line": 296,
+            "text": "structure OCPHom {A : CAlg.{u}} (X Y : OCP.{u, v} A) : Type (max u v) where\n  /-- The underlying bounded linear operator `T : K →L[ℂ] L`. -/\n  toCLM : X.space →L[ℂ] Y.space\n  comm : ∀ a : A, toCLM.comp (X.map a) = (Y.map a).comp toCLM"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

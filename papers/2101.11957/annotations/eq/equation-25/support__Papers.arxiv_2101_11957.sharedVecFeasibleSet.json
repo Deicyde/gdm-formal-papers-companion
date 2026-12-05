@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedVecFeasibleSet",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedVecFeasibleSet",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L563-L566"
+          },
+          "snippet": {
+            "line": 563,
+            "text": "def sharedVecFeasibleSet (Nt K : ℕ) (Pt : ℝ) : Set (Fin (K * Nt) → ℂ) :=\n  {pv | ∀ i : Fin Nt,\n    (∑ k : Fin K, Matrix.vecMulVec (selectionMat k *ᵥ pv) (star (selectionMat k *ᵥ pv))) i i =\n      ((Pt / (Nt : ℝ) : ℝ) : ℂ)}"
+          }
+        }
+      }
+    }
+  ]
+}

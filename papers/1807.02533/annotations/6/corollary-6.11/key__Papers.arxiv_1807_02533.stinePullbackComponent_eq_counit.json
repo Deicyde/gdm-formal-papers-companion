@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Corollary 6.11 (Equation (6.12))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stinePullbackComponent_eq_counit",
+        "module": "Papers.arxiv_1807_02533.UniversalProperties"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stinePullbackComponent_eq_counit"
+          },
+          "destination": {
+            "fragment": "L624-L641"
+          },
+          "snippet": {
+            "line": 624,
+            "text": "theorem stinePullbackComponent_eq_counit {A' A : CAlg.{u}} (f : A' ⟶ A)\n    (X : OCP.{u, v} A) :\n    (∃! 𝒯 : stineObj A' ((ocpMap f).obj X) ⟶ (anRepMap f).obj (stineObj A X),\n      𝒯.baseHom = ContinuousLinearMap.id ℂ X.space) ∧\n    stinePullbackComponent f X =\n      eqToHom (congrArg (stineFunctor A').obj\n        (stinePullbackRep f X).restAnRep_toAnRep.symm) ≫\n        (counitAnRep A').app ((anRepMap f).obj (stineObj A X)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

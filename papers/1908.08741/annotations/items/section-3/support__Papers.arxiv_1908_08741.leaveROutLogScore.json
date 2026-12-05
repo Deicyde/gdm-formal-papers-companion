@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Section 3 (`pglpm190808-evidence_vs_scores.tex`, lines 1149–1156): `leaveROutLogScore`, `leaveROut_oneStep_expansion`, `leaveROutWeight`, `logLikelihood_eq_weighted_leaveROutLogScore`, and `leaveROutWeight_one_eq`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.leaveROutLogScore",
+        "module": "Papers.arxiv_1908_08741.KFoldGeneralization"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.leaveROutLogScore",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L123-L128"
+          },
+          "snippet": {
+            "line": 123,
+            "text": "noncomputable def leaveROutLogScore {α : Type*}\n    (r : ℕ) (b : ℝ) (μ : Measure Ω) (D : α → Set Ω) (H I : Set Ω) (U : Finset α) : ℝ :=\n  let _ := Classical.decEq α\n  (Nat.choose U.card (min r U.card) : ℝ)⁻¹ *\n    ∑ A ∈ U.powersetCard (min r U.card),\n      Real.logb b (condProb μ (dataEvent D A) (dataEvent D (U \\ A) ∩ H ∩ I))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

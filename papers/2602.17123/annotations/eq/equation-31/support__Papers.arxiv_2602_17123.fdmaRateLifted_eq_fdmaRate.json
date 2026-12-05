@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.fdmaRateLifted_eq_fdmaRate",
+        "module": "Papers.arxiv_2602_17123.FdmaExtension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.fdmaRateLifted_eq_fdmaRate"
+          },
+          "destination": {
+            "fragment": "L530-L539"
+          },
+          "snippet": {
+            "line": 530,
+            "text": "@[simp] theorem fdmaRateLifted_eq_fdmaRate (bk pk : ℝ) (cfg : StarRisConfig N) (k : Fin K) :\n    fdmaRateLifted net bk pk (liftedBeamMatrix cfg .transmit)\n      (liftedBeamMatrix cfg .reflect) k = fdmaRate net bk pk cfg k := by"
+          }
+        }
+      }
+    }
+  ]
+}

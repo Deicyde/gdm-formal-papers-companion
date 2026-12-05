@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.isFeasiblePair_of_protocol",
+        "module": "Papers.arxiv_2405_05845.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.isFeasiblePair_of_protocol",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L563-L586"
+          },
+          "snippet": {
+            "line": 563,
+            "text": "theorem isFeasiblePair_of_protocol {A : Set ℝ} {m n₀ ℓ₀ : ℕ} (hm : 0 < m)\n    (P : Protocol A m n₀ ℓ₀) :\n    IsFeasiblePair A ((n₀ : ℝ) / (m : ℝ)) ((ℓ₀ : ℝ) / (m : ℝ)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

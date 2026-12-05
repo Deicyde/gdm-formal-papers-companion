@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.tdSlotProbingPower",
+        "module": "Papers.arxiv_2101_11957.Baselines"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.tdSlotProbingPower",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L307-L309",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/Baselines.lean"
+          },
+          "snippet": {
+            "line": 307,
+            "text": "noncomputable def tdSlotProbingPower {Nt : ℕ} (a : Fin Nt → ℂ)\n    (Rtd : Matrix (Fin Nt) (Fin Nt) ℂ) : ℝ :=\n  Matrix.hermQuadForm Rtd a",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

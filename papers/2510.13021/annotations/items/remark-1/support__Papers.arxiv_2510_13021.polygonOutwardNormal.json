@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2510_13021.polygonOutwardNormal",
+        "module": "Papers.arxiv_2510_13021.PolygonalPacking"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2510_13021.polygonOutwardNormal",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L397-L398"
+          },
+          "snippet": {
+            "line": 397,
+            "text": "def polygonOutwardNormal {n : ℕ} (poly : Polygon (EuclideanSpace ℝ (Fin 2)) n) (i : Fin n) :\n    EuclideanSpace ℝ (Fin 2) := -(poly.edgeLength i)⁻¹ • quarterTurn (poly.edgeVec i)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

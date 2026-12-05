@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.stencilPoly_centered_eval_midpoint",
+        "module": "Papers.arxiv_2010_00867.StencilInterpolation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.stencilPoly_centered_eval_midpoint",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L592-L604"
+          },
+          "snippet": {
+            "line": 592,
+            "text": "theorem stencilPoly_centered_eval_midpoint {f : ℝ → ℝ} {x₀ h : ℝ} {j : ℤ} {r : ℕ}\n    (hr : 1 ≤ r) (hh : h ≠ 0) :\n    (stencilPoly f x₀ h j (2 * r - 1) (r - 1)).eval (gridMidpoint x₀ h j) =\n      ∑ ξ ∈ Finset.Icc (-(r : ℤ)) ((r : ℤ) - 1),\n        centeredLinearWeight r ξ * f (gridNode x₀ h (j + ξ)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

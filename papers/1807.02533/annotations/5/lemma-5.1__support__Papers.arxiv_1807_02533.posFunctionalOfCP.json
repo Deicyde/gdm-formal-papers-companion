@@ -1,0 +1,55 @@
+{
+  "id": "lemma-5.1",
+  "kind": "lemma",
+  "note": "GDM's docstring says: “Lemma 5.1”",
+  "subject": [
+    {
+      "location": {
+        "page": 11,
+        "rect": [0.14013, 0.14659, 0.72197, 0.12599]
+      },
+      "title": "Lemma 5.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-5.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.posFunctionalOfCP",
+        "module": "Papers.arxiv_1807_02533.StinespringFunctor"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.posFunctionalOfCP",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L49-L83",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringFunctor.lean"
+          },
+          "snippet": {
+            "line": 49,
+            "text": "noncomputable def posFunctionalOfCP {A K : Type*} [NonUnitalCStarAlgebra A] [PartialOrder A]\n    [StarOrderedRing A] [NormedAddCommGroup K] [InnerProductSpace ℂ K] [CompleteSpace K]\n    (φ : A →CP (K →L[ℂ] K)) {n : ℕ} (v : Fin n → K) :\n    CStarMatrix (Fin n) (Fin n) A →ₚ[ℂ] ℂ :=\n  PositiveLinearMap.mk₀\n    ({ toFun := fun M ↦ ∑ i : Fin n, ∑ j : Fin n, ⟪v i, φ (M i j) (v j)⟫_ℂ\n       map_add' := fun M₁ M₂ ↦ by\n         simp only [CStarMatrix.add_apply, map_add, add_apply, inner_add_right,\n           Finset.sum_add_distrib]\n       map_smul' := fun c M ↦ by\n         simp only [CStarMatrix.smul_apply, map_smul, smul_apply, inner_smul_right,\n           RingHom.id_apply, smul_eq_mul, ← Finset.mul_sum] } :\n      CStarMatrix (Fin n) (Fin n) A →ₗ[ℂ] ℂ)\n    (fun M hM ↦ by\n      obtain ⟨R, hR⟩ := CStarAlgebra.nonneg_iff_eq_star_mul_self.mp\n        (φ.map_cstarMatrix_nonneg' n M hM)\n      have hterm : ∀ i j : Fin n, ⟪v i, φ (M i j) (v j)⟫_ℂ =\n          ∑ r : Fin n, ⟪R r i (v i), R r j (v j)⟫_ℂ := fun i j ↦ by\n        have hMij : φ (M i j) = (star R * R) i j :=\n          congrArg (fun N : CStarMatrix (Fin n) (Fin n) (K →L[ℂ] K) ↦ N i j) hR\n        rw [hMij]\n        simp only [CStarMatrix.mul_apply, CStarMatrix.star_apply, sum_apply, inner_sum,\n          mul_apply_eq_comp, ContinuousLinearMap.star_eq_adjoint,\n          ContinuousLinearMap.adjoint_inner_right]\n      have hsum : (∑ i : Fin n, ∑ j : Fin n, ⟪v i, φ (M i j) (v j)⟫_ℂ) =\n          ∑ r : Fin n, ⟪∑ j : Fin n, R r j (v j), ∑ j : Fin n, R r j (v j)⟫_ℂ := by\n        simp_rw [hterm]\n        refine ((Finset.sum_congr rfl fun _ _ ↦ Finset.sum_comm).trans Finset.sum_comm).trans\n          (Finset.sum_congr rfl fun r _ ↦ ?_)\n        simp_rw [sum_inner, inner_sum]\n      change 0 ≤ ∑ i : Fin n, ∑ j : Fin n, ⟪v i, φ (M i j) (v j)⟫_ℂ\n      rw [hsum]\n      refine Finset.sum_nonneg fun r _ ↦ ?_\n      rw [inner_self_eq_norm_sq_to_K]\n      exact pow_nonneg (Complex.zero_le_real.mpr (norm_nonneg (∑ j : Fin n, R r j (v j)))) 2)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [11]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

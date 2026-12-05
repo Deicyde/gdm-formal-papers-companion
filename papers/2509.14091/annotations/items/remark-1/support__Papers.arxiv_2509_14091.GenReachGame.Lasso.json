@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Remark 1 (`main.tex:647–649`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.GenReachGame.Lasso",
+        "module": "Papers.arxiv_2509_14091.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.GenReachGame.Lasso",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L957-L973"
+          },
+          "snippet": {
+            "line": 957,
+            "text": "structure Lasso (u₀ : Fin G.numVerts) where\n  /-- Length `m` of the lasso walk (`1 ≤ m ≤ |V|`). -/\n  len : ℕ\n  /-- Loop entry index `i < len`. -/\n  loopIdx : ℕ\n  /-- `loopIdx < len`. -/\n  loopIdx_lt : loopIdx < len\n  /-- `len ≤ G.numVerts`. -/\n  len_le : len ≤ G.numVerts\n  /-- Vertex sequence `v_0, …, v_len`. -/\n  vert : Fin (len + 1) → Fin G.numVerts\n  /-- Starts at `u₀`. -/\n  start_eq : vert ⟨0, Nat.zero_lt_succ _⟩ = u₀\n  /-- Every consecutive pair is an edge. -/\n  step_adj : ∀ j (hj : j < len), G.adj (vert ⟨j, by omega⟩) (vert ⟨j + 1, by omega⟩) = true\n  /-- Loop closes: `v_loopIdx = v_len`. -/\n  loop_eq : vert ⟨loopIdx, by omega⟩ = vert ⟨len, Nat.lt_succ_self _⟩",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

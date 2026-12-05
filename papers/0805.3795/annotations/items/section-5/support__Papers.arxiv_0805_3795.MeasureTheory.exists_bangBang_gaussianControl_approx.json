@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “§5 (Equation (7), bang-bang PDE control)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.exists_bangBang_gaussianControl_approx",
+        "module": "Papers.arxiv_0805_3795.BangBangControl"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.exists_bangBang_gaussianControl_approx",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L725-L748",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0805.3795/Papers/arxiv_0805_3795/BangBangControl.lean"
+          },
+          "snippet": {
+            "line": 725,
+            "text": "theorem exists_bangBang_gaussianControl_approx\n    (f : Lp ℝ 2 (volume : Measure ℝ)) {ε : ℝ} (hε : 0 < ε) :\n    ∃ (T : ℝ) (_ : 0 ≤ T) (c₁ c₂ : ℝ → ℝ) (u : ℝ → ℝ → ℝ)\n      (K : ℕ) (τ : ℕ → ℝ) (hu : ∀ t : ℝ, MemLp (u t) 2 volume),\n      τ 0 = 0 ∧ τ K = T ∧ Monotone τ ∧\n      (∀ t : ℝ, c₁ t ∈ ({-1, 0, 1} : Set ℝ) ∧ c₂ t ∈ ({-1, 0, 1} : Set ℝ)) ∧\n      (∀ x : ℝ, u 0 x = 0) ∧\n      (Continuous fun p : ℝ × ℝ ↦ u p.1 p.2) ∧\n      Continuous (fun t : ℝ ↦ (hu t).toLp (u t)) ∧\n      (∀ k : ℕ, k < K → ∀ t ∈ Set.Ioo (τ k) (τ (k + 1)), ∀ x : ℝ,\n        ∃ ut ux : ℝ,\n          HasDerivAt (fun s ↦ u s x) ut t ∧\n          HasDerivAt (fun y ↦ u t y) ux x ∧\n          ut = c₁ t * ux + c₂ t * Real.exp (-x ^ 2)) ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

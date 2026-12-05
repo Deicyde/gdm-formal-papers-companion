@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…onstruction of the oplax-natural transformation `σ : F ⟶ G` in Proposition B.31.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.oplaxTransOfPointwiseAdjunction",
+        "module": "Papers.arxiv_1807_02533.TwoCategory"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.oplaxTransOfPointwiseAdjunction"
+          },
+          "destination": {
+            "fragment": "L309-L429",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/TwoCategory.lean"
+          },
+          "snippet": {
+            "line": 309,
+            "text": "noncomputable def oplaxTransOfPointwiseAdjunction : F ⟶ G where\n  app := σ₀\n  naturality γ := pointwiseOplaxNaturality ρ σ₀ adj₀ γ\n  naturality_naturality {a b} {γ δ} θ := by\n    have hnat := strongTrans_inv_naturality ρ θ\n    simp only [pointwiseOplaxNaturality_eq]\n    calc\n      F.map₂ θ ▷ σ₀ b ≫ (𝟙 _ ⊗≫ (adj₀ a).unit ▷ F.map δ ▷ σ₀ b ⊗≫\n          σ₀ a ◁ (ρ.naturality δ).inv ▷ σ₀ b ⊗≫ σ₀ a ◁ G.map δ ◁ (adj₀ b).counit ⊗≫ 𝟙 _)\n        = 𝟙 _ ⊗≫ (𝟙 (F.obj a) ◁ F.map₂ θ ≫ (adj₀ a).unit ▷ F.map δ) ▷ σ₀ b ⊗≫\n            σ₀ a ◁ (ρ.naturality δ).inv ▷ σ₀ b ⊗≫ σ₀ a ◁ G.map δ ◁ (adj₀ b).counit ⊗≫ 𝟙 _ := by\n          bicategory\n      _ = 𝟙 _ ⊗≫ (adj₀ a).unit ▷ F.map γ ▷ σ₀ b ⊗≫\n            σ₀ a ◁ (ρ.app a ◁ F.map₂ θ ≫ (ρ.naturality δ).inv) ▷ σ₀ b ⊗≫\n            σ₀ a ◁ G.map δ ◁ (adj₀ b).counit ⊗≫ 𝟙 _ := by\n          rw [whisker_exchange]\n          bicategory\n      _ = 𝟙 _ ⊗≫ (adj₀ a).unit ▷ F.map γ ▷ σ₀ b ⊗≫\n            σ₀ a ◁ ((ρ.naturality γ).inv ≫ G.map₂ θ ▷ ρ.app b) ▷ σ₀ b ⊗≫\n            σ₀ a ◁ G.map δ ◁ (adj₀ b).counit ⊗≫ 𝟙 _ := by\n          rw [hnat]\n      _ = 𝟙 _ ⊗≫ (adj₀ a).unit ▷ F.map γ ▷ σ₀ b ⊗≫\n            σ₀ a ◁ (ρ.naturality γ).inv ▷ σ₀ b ⊗≫\n            σ₀ a ◁ (G.map₂ θ ▷ (ρ.app b ≫ σ₀ b) ≫ G.map δ ◁ (adj₀ b).counit) ⊗≫ 𝟙 _ := by\n          bicategory\n      _ = 𝟙 _ ⊗≫ (adj₀ a).unit ▷ F.map γ ▷ σ₀ b ⊗≫\n            σ₀ a ◁ (ρ.naturality γ).inv ▷ σ₀ b ⊗≫\n            σ₀ a ◁ (G.map γ ◁ (adj₀ b).counit ≫ G.map₂ θ ▷ 𝟙 (G.obj b)) ⊗≫ 𝟙 _ := by\n          rw [whisker_exchange]\n      _ = _ := by\n          bicategory\n  naturality_id a := by\n    have hid := strongTrans_inv_id ρ a\n    simp only [pointwiseOplaxNaturality_eq]\n    calc\n      (𝟙 _ ⊗≫ (adj₀ a).unit ▷ F.map (𝟙 a) ▷ σ₀ a ⊗≫\n          σ₀ a ◁ (ρ.naturality (𝟙 a)).inv ▷ σ₀ a ⊗≫\n          σ₀ a ◁ G.map (𝟙 a) ◁ (adj₀ a).counit ⊗≫ 𝟙 _) ≫ σ₀ a ◁ G.mapId a\n        = 𝟙 _ ⊗≫ (adj₀ a).unit ▷ F.map (𝟙 a) ▷ σ₀ a ⊗≫\n            σ₀ a ◁ (ρ.naturality (𝟙 a)).inv ▷ σ₀ a ⊗≫\n            σ₀ a ◁ ((G.map (𝟙 a) ◁ (adj₀ a).counit) ≫ G.mapId a ▷ 𝟙 (G.obj a)) ⊗≫ 𝟙 _ := by\n          bicategory\n      _ = 𝟙 _ ⊗≫ (adj₀ a).unit ▷ F.map (𝟙 a) ▷ σ₀ a ⊗≫\n            σ₀ a ◁ ((ρ.naturality (𝟙 a)).inv ≫ G.mapId a ▷ ρ.app a) ▷ σ₀ a ⊗≫\n            σ₀ a ◁ (adj₀ a).counit ⊗≫ 𝟙 _ := by\n          rw [whisker_exchange]\n          bicategory\n      _ = 𝟙 _ ⊗≫ (adj₀ a).unit ▷ F.map (𝟙 a) ▷ σ₀ a ⊗≫\n            σ₀ a ◁ (ρ.app a ◁ F.mapId a) ▷ σ₀ a ⊗≫\n            σ₀ a ◁ (adj₀ a).counit ⊗≫ 𝟙 _ := by\n          rw [hid]\n          bicategory\n      _ = 𝟙 _ ⊗≫ ((adj₀ a).unit ▷ F.map (𝟙 a) ≫ (σ₀ a ≫ ρ.app a) ◁ F.mapId a) ▷ σ₀ a ⊗≫\n            σ₀ a ◁ (adj₀ a).counit ⊗≫ 𝟙 _ := by\n          bicategory\n      _ = F.mapId a ▷ σ₀ a ⊗≫ (adj₀ a).unit ▷ σ₀ a ⊗≫ σ₀ a ◁ (adj₀ a).counit ⊗≫ 𝟙 _ := by\n          rw [← whisker_exchange]\n          bicategory\n      _ = F.mapId a ▷ σ₀ a ≫ (λ_ (σ₀ a)).hom ≫ (ρ_ (σ₀ a)).inv := by\n          have htri := (adj₀ a).left_triangle\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

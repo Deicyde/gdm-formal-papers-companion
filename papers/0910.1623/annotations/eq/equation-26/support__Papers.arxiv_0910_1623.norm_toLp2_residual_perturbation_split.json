@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Appendix B (lines 256–338, equations (17)–(27)): `onSupportPart`, `offSupportPart`, `vecL1NormCompl_add_of_support_split`, `norm_toLp2_residual_perturbation_split`, `modBpdnObj_perturbation_sub_eq`, `maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_linfty_opNorm`,…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.norm_toLp2_residual_perturbation_split",
+        "module": "Papers.arxiv_0910_1623.GlobalRecovery"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.norm_toLp2_residual_perturbation_split",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L202-L215"
+          },
+          "snippet": {
+            "line": 202,
+            "text": "theorem norm_toLp2_residual_perturbation_split [Fintype I] [Fintype J]\n    (A : Matrix I J 𝕜) (y : I → 𝕜) (bTilde u v : J → 𝕜) :\n    ‖WithLp.toLp 2 (y - A *ᵥ (bTilde + u) - A *ᵥ v)‖ ^ 2 =\n      ‖WithLp.toLp 2 (y - A *ᵥ (bTilde + u))‖ ^ 2 + ‖WithLp.toLp 2 (A *ᵥ v)‖ ^ 2 -\n        2 * RCLike.re (dotProduct (star (y - A *ᵥ bTilde)) (A *ᵥ v)) +\n        2 * RCLike.re (dotProduct (star (A *ᵥ u)) (A *ᵥ v)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

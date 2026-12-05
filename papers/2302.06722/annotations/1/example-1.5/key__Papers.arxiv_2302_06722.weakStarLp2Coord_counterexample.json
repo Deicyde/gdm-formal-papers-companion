@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.weakStarLp2Coord_counterexample",
+        "module": "Papers.arxiv_2302_06722.WeakStarCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.weakStarLp2Coord_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L623-L636"
+          },
+          "snippet": {
+            "line": 623,
+            "text": "theorem weakStarLp2Coord_counterexample :\n    (∀ φ : WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 2),\n        Tendsto (fun n ↦ weakStarLp2Coord n φ) atTop (𝓝 0)) ∧\n      IsAsymptoticallyEquicontinuousSeq weakStarLp2Coord ∧\n      ¬ LocallyConvex.IsEquicontinuousAtZero (fun n φ ↦ weakStarLp2Coord n φ) ∧\n      ¬ Equicontinuous\n          (fun n (φ : WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 2)) ↦ weakStarLp2Coord n φ) ∧\n      ¬ LocallyConvex.IsEquicontinuousAtZero\n          (fun n (φ : WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 2)) ↦\n            (weakDualRealEquiv.symm.toContinuousLinearMap.comp (weakStarLp2Coord n)) φ) :="
+          }
+        }
+      }
+    }
+  ]
+}

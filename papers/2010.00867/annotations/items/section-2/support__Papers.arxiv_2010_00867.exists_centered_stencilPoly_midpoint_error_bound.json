@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 2, Eq. (3), lines 198–202 (smooth `O(h^{2r})` midpoint accuracy): `Papers.arxiv_2010_00867.exists_stencilPoly_midpoint_error_bound`, `Papers.arxiv_2010_00867.exists_centered_stencilPoly_midpoint_error_bound`, `Papers.arxiv_2010_00867.centered_stencilPoly_midpoint_isBigO`.” GDM's correspondence table lists it as: Sections 2 & 4 (grid & polynomial foundations); Sections 2, 3.1 & 4 (optimal weights); Sections 2 & 3 (smoothness indicators & low-order schemes).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.exists_centered_stencilPoly_midpoint_error_bound",
+        "module": "Papers.arxiv_2010_00867.StencilInterpolation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.exists_centered_stencilPoly_midpoint_error_bound",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L876-L897",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2010.00867/Papers/arxiv_2010_00867/StencilInterpolation.lean"
+          },
+          "snippet": {
+            "line": 876,
+            "text": "theorem exists_centered_stencilPoly_midpoint_error_bound {f : ℝ → ℝ} {A B : ℝ} {r : ℕ}\n    (hAB : A < B) (hr : 1 ≤ r) (hf : ContDiffOn ℝ (2 * r) f (Set.Icc A B)) :\n    ∃ K ≥ 0, ∀ (x₀ h : ℝ) (j : ℤ), 0 < h →\n      Set.Icc (gridNode x₀ h (j - (r : ℤ))) (gridNode x₀ h (j + (r : ℤ) - 1)) ⊆\n        Set.Icc A B →\n      |f (gridMidpoint x₀ h j) -\n          (stencilPoly f x₀ h j (2 * r - 1) (r - 1)).eval (gridMidpoint x₀ h j)| ≤\n        K * h ^ (2 * r) := by"
+          }
+        }
+      }
+    }
+  ]
+}

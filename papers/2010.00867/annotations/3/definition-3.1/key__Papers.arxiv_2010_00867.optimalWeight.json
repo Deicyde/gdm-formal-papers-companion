@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.optimalWeight",
+        "module": "Papers.arxiv_2010_00867.OptimalWeights"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.optimalWeight",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L157-L163"
+          },
+          "snippet": {
+            "line": 157,
+            "text": "noncomputable def optimalWeight (r a b k : ℕ) : ℝ :=\n  if r ≤ a ∧ k ≤ b ∧ b ≤ a - r + k ∧ k < r then\n    ((a - r).choose (b - k) : ℝ) *\n      ((∏ u ∈ Finset.Ico (k + 1) (b + 1), (2 * (u : ℝ) + 1)) *\n        (∏ v ∈ Finset.Ico (r - k) (a - b), (2 * (v : ℝ) + 1))) /\n      ((2 : ℝ) ^ (a - r) * ∏ w ∈ Finset.Ico (r + 1) (a + 1), (w : ℝ))\n  else 0"
+          }
+        }
+      }
+    }
+  ]
+}

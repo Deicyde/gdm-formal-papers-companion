@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.Real.gaussianBumpCoeff_eq_sum_hermiteDerivCoeff",
+        "module": "Papers.arxiv_0805_3795.MainTheorem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.Real.gaussianBumpCoeff_eq_sum_hermiteDerivCoeff"
+          },
+          "destination": {
+            "fragment": "L205-L238"
+          },
+          "snippet": {
+            "line": 205,
+            "text": "theorem gaussianBumpCoeff_eq_sum_hermiteDerivCoeff (f : ℝ → ℝ) (N : ℕ) (t : ℝ) (n : ℕ) :\n    gaussianBumpCoeff f N t n =\n      ∑ k ∈ Finset.Icc n N,\n        hermiteDerivCoeff f k * ((-1 : ℝ) ^ n / t ^ k) * (Nat.choose k n : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.exists_starRisConfig_of_rank_one_posSemidef",
+        "module": "Papers.arxiv_2602_17123.StarRisBeamforming"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.exists_starRisConfig_of_rank_one_posSemidef"
+          },
+          "destination": {
+            "fragment": "L294-L326"
+          },
+          "snippet": {
+            "line": 294,
+            "text": "theorem exists_starRisConfig_of_rank_one_posSemidef {N : ℕ}\n    {Vt Vr : Matrix (Fin (N + 1)) (Fin (N + 1)) ℂ} {γt γr : Fin N → ℝ}\n    (hVt_psd : Vt.PosSemidef) (hVr_psd : Vr.PosSemidef)\n    (hVt_rank : Vt.rank = 1) (hVr_rank : Vr.rank = 1)\n    (hdiag : ∀ n, Vt n.castSucc n.castSucc = (γt n : ℂ) ∧\n      Vr n.castSucc n.castSucc = (γr n : ℂ))\n    (hVt_last : Vt (Fin.last N) (Fin.last N) = 1)\n    (hVr_last : Vr (Fin.last N) (Fin.last N) = 1)\n    (hsum : ∀ n, γt n + γr n = 1)\n    (hnn : ∀ n, 0 ≤ γt n ∧ 0 ≤ γr n) :\n    ∃ cfg : StarRisConfig N,\n      liftedBeamMatrix cfg .transmit = Vt ∧ liftedBeamMatrix cfg .reflect = Vr := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

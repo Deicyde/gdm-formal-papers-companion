@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Restricted Theorem 5.8”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pStinespringAdjunction",
+        "module": "Papers.arxiv_1807_02533.StinespringAdjunction"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pStinespringAdjunction",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1046-L1089",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringAdjunction.lean"
+          },
+          "snippet": {
+            "line": 1046,
+            "text": "noncomputable def pStinespringAdjunction :\n    Bicategory.Adjunction\n      (B := LocallyDiscrete CAlg.{u}ᵒᵖ ⥤ᵒᵖᴸ Cat.{max u v, max u v + 1})\n      pStineOplaxTrans.{u, v} restPAnRepStrongTrans.{u, v}.toOplax where\n  unit := eqToHom pStine_comp_rest_eq.symm\n  counit := pCounitMod.{u, v}\n  left_triangle := by\n    refine OplaxTrans.homCategory.ext fun A ↦ ?_\n    have htri := (pStineAdjunction.{u, v} A.as.unop).toCat.left_triangle\n    have hunit : (eqToHom pStine_comp_rest_eq.{u, v}.symm).as.app A =\n        (pStineAdjunction.{u, v} A.as.unop).toCat.unit := by\n      rw [oplaxTrans_eqToHom_app]\n      apply Cat.Hom₂.ext\n      rw [Cat.Hom₂.eqToHom_toNatTrans]\n      rfl\n    have hcounit : pCounitMod.{u, v}.as.app A =\n        (pStineAdjunction.{u, v} A.as.unop).toCat.counit := rfl\n    dsimp [Bicategory.leftZigzag, bicategoricalComp] at htri ⊢\n    change (eqToHom pStine_comp_rest_eq.{u, v}.symm).as.app A ▷\n          (pStineFunctor A.as.unop).toCatHom ≫\n        ((α_ _ _ _).hom ≫ (Iso.refl _ ▷ᵢ _).hom) ≫\n        (pStineFunctor A.as.unop).toCatHom ◁ pCounitMod.{u, v}.as.app A =\n      (λ_ (pStineFunctor A.as.unop).toCatHom).hom ≫ (ρ_ (pStineFunctor A.as.unop).toCatHom).inv\n    rw [hunit, hcounit]\n    exact htri\n  right_triangle := by\n    refine OplaxTrans.homCategory.ext fun A ↦ ?_\n    have htri := (pStineAdjunction.{u, v} A.as.unop).toCat.right_triangle\n    have hunit : (eqToHom pStine_comp_rest_eq.{u, v}.symm).as.app A =\n        (pStineAdjunction.{u, v} A.as.unop).toCat.unit := by\n      rw [oplaxTrans_eqToHom_app]\n      apply Cat.Hom₂.ext\n      rw [Cat.Hom₂.eqToHom_toNatTrans]\n      rfl\n    have hcounit : pCounitMod.{u, v}.as.app A =\n        (pStineAdjunction.{u, v} A.as.unop).toCat.counit := rfl\n    dsimp [Bicategory.rightZigzag, bicategoricalComp] at htri ⊢\n    change (restPAnRep A.as.unop).toCatHom ◁\n          (eqToHom pStine_comp_rest_eq.{u, v}.symm).as.app A ≫\n        ((α_ _ _ _).inv ≫ (_ ◁ᵢ Iso.refl _).hom) ≫\n        pCounitMod.{u, v}.as.app A ▷ (restPAnRep A.as.unop).toCatHom =\n      (ρ_ (restPAnRep A.as.unop).toCatHom).hom ≫ (λ_ (restPAnRep A.as.unop).toCatHom).inv\n    rw [hunit, hcounit]\n    exact htri",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

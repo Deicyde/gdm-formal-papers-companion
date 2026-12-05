@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Theorem 2 (lines 191–193)” GDM's formalization notes: The notes below record two minor constant-function statement discrepancies encountered while formalizing Shubhodip Mondal, *Surjectivity of maps induced on matrices by polynomials and entire functions* (`main.tex`, `arXiv:1503.04209v2`, dated March 17, 2015). Both occur in auxiliary remarks and examples in the entire-functions section and are resolved by making the standard non-constancy hypothesis of Picard's and Nevanlinna's theorems explicit. All main theorems (Theorem 1 and Theorem 2) hold unconditionally as stated, including for constant polynomials and constant entire functions. ¶ ### 1. Note after Theorem 2 (`main.tex`, line 196) — Non-Constant vs. Non-Zero Hypothesis in Picard's Little Theorem",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1503_04209.range_entireEval_eq_entireEigenvalueTarget_iff",
+        "module": "Papers.arxiv_1503_04209.Entire"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1503_04209.range_entireEval_eq_entireEigenvalueTarget_iff"
+          },
+          "destination": {
+            "fragment": "L500-L507"
+          },
+          "snippet": {
+            "line": 500,
+            "text": "theorem range_entireEval_eq_entireEigenvalueTarget_iff {n : ℕ} (hn : 2 ≤ n) {f : ℂ → ℂ}\n    (hf : Differentiable ℂ f) :\n    Set.range (entireEval f : Matrix (Fin n) (Fin n) ℂ → Matrix (Fin n) (Fin n) ℂ) =\n        entireEigenvalueTarget n f ↔\n      ∀ t ∈ Set.range f, ¬ Complex.IsTotallyRamifiedValue f t := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "equation-6.21",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…agger morphism `T^*` in `OCP A` (Equation (6.21)).”",
+  "subject": [
+    {
+      "location": {
+        "page": 24,
+        "rect": [0.14013, 0.32488, 0.72197, 0.02219]
+      },
+      "title": "(6.21)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-6.21@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.OCPHom.adjoint",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.OCPHom.adjoint",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L71-L73",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/PartialIsometries.lean"
+          },
+          "snippet": {
+            "line": 71,
+            "text": "noncomputable def OCPHom.adjoint {A : CAlg.{u}} {X Y : OCP.{u, v} A} (T : X ⟶ Y) : Y ⟶ X where\n  toCLM := T.toCLM.adjoint\n  comm := opstHom_adjoint_comm T",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [24]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

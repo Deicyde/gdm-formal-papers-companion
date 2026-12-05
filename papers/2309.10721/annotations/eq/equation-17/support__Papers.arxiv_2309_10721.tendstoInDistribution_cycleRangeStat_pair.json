@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.tendstoInDistribution_cycleRangeStat_pair",
+        "module": "Papers.arxiv_2309_10721.CycleRangeStats"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.tendstoInDistribution_cycleRangeStat_pair",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L605-L631"
+          },
+          "snippet": {
+            "line": 605,
+            "text": "theorem tendstoInDistribution_cycleRangeStat_pair {θ : ℕ → ℝ≥0}\n    (hθ : CycleWeightStable θ) {k : ℕ} (hk : 2 ≤ k) :\n    TendstoInDistribution\n      (fun (n : {m : ℕ // 0 < cycleWeightNorm θ m}) (σ : Equiv.Perm (Fin n.1)) ↦\n        ((minCycleRangeStat n.1 k σ : ℝ) / (n.1 : ℝ),\n          (maxCycleRangeStat n.1 k σ : ℝ) / (n.1 : ℝ)))\n      (Filter.comap Subtype.val atTop)\n      (fun μ ↦ (minCycleRangeLimit k (by omega) μ, maxCycleRangeLimit k (by omega) μ))\n      (fun n ↦ (cycleWeightedProbMeasure θ n.1 n.2 : Measure (Equiv.Perm (Fin n.1))))\n      (cyclePoissonLaw θ : Measure (LocallyFiniteMeasure CycleSpace)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

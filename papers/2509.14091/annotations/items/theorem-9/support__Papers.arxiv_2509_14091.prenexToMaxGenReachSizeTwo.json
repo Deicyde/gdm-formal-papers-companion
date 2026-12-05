@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…eduction from `TQBFCNF` to `MaxGenReachSizeTwo` (Theorem 9(1), `main.tex:727–745`).” GDM's correspondence table lists it as: Theorem 9(1) (`main.tex:729`); Theorem 9(2) (`main.tex:730`, `742–752`). GDM's formalization note: **Theorem 9(2) (`main.tex:747`, `arXiv:2509.14091v1`)**: In the proof of Theorem 9(2), the game `vcGame G` built from an undirected graph `G` has exact optimal value equal to the minimum vertex cover size of `G`, as established in `main.tex:749–750` and formalized in `Papers.arxiv_2509_14091.evWinsMaxGenReach_vcGame_iff`: > Eve can reach at least `k` singleton targets in `vcGame G` if and only if every vertex cover of `G` has size at least `k` (equivalently, `G` has no vertex cover of size `≤ k - 1`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.prenexToMaxGenReachSizeTwo",
+        "module": "Papers.arxiv_2509_14091.QBFHardness"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.prenexToMaxGenReachSizeTwo",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1257-L1263",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/QBFHardness.lean"
+          },
+          "snippet": {
+            "line": 1257,
+            "text": "def prenexToMaxGenReachSizeTwo (x : PrenexCNF) : MaxGenReachInstance :=\n  if isValidPrenexCNF x then\n    let p3 := prenexTo3QBF x\n    let p2 := threeQBFToMax2QBF p3.1 p3.2\n    ⟨qbfExpandedGame 2 p2.1 p2.2, 7 * p3.2.length⟩\n  else\n    ⟨noInstGenReach 2 (by omega), 1⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

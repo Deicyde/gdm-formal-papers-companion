@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Periodic cubic NLS & `Remark 2.2`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.nlsGammaTilde",
+        "module": "Papers.arxiv_0802_2211.AnalyticNLSCore"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.nlsGammaTilde",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L74-L74",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/AnalyticNLSCore.lean"
+          },
+          "snippet": {
+            "line": 74,
+            "text": "def nlsGammaTilde (α β : ℝ) : ℝ := (3 / 8) * (β - (10 / 9) * α ^ 2)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

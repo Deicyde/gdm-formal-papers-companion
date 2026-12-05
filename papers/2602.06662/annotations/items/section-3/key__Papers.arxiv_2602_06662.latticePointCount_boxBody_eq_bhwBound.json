@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.latticePointCount_boxBody_eq_bhwBound",
+        "module": "Papers.arxiv_2602_06662.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.latticePointCount_boxBody_eq_bhwBound",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L652-L667"
+          },
+          "snippet": {
+            "line": 652,
+            "text": "theorem latticePointCount_boxBody_eq_bhwBound {d : ℕ} (α : Fin d → ℝ) (hα : ∀ i, 0 < α i)\n    (hanti : Antitone α) (hint : ∀ i, ∃ n : ℕ, α i = n) :\n    latticePointCount (stdLattice d) (boxBody α hα) = bhwBound (stdLattice d) (boxBody α hα) := by"
+          }
+        }
+      }
+    }
+  ]
+}

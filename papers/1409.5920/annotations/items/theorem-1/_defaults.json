@@ -1,0 +1,37 @@
+{
+  "id": "theorem-1",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's README table says: “Section 2 (*The Finite Algebras*, Theorem 1, lines 82–123)” GDM's formalization notes: **Source location**: `arXiv:1409.5920v1`, Section 2 (*The Finite Algebras*), Theorem 1 (`main.tex`, lines 85 and 89–90) and proof (`main.tex`, lines 115–121). ¶ **Note**: Theorem 1 states that for every finite distributive lattice $D$ and finite Boolean lattice $B_n$ with $n = \\lvert J(D) \\rvert$ atoms, there are algebras $E = \\langle D; \\#, \\$, \\vee \\rangle$ and $E' = \\langle B_n; (\\#), (\\$), \\curlyvee \\rangle$ with an onto homomorphism $f : E' \\twoheadrightarrow E$ such that $D \\cong \\mathrm{Con}\\, E \\cong \\mathrm{Con}\\, E'$, and that the congruences of $E'$ are the partitions $\\theta_A'$ indexed by all subsets $A \\subseteq J(B_n)$.",
+  "subject": {
+    "location": {
+      "page": 6,
+      "rect": [0.17756, 0.51515, 0.6427, 0.29209]
+    },
+    "title": "Theorem 1",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "theorem-1@0"
+      }
+    }
+  },
+  "object": {
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1409.5920/Papers/arxiv_1409_5920/CongruenceRepresentation.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6]
+      },
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

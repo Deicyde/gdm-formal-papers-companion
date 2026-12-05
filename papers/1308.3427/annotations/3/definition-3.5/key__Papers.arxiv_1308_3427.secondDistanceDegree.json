@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “`\\label{defn 2.1}` (lines 403–405): `secondDistanceDegree`, `secondDistanceDegree_pos`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.secondDistanceDegree",
+        "module": "Papers.arxiv_1308_3427.DistancePreliminaries"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.secondDistanceDegree",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L474-L475"
+          },
+          "snippet": {
+            "line": 474,
+            "text": "noncomputable def secondDistanceDegree (G : SimpleGraph V) (u : V) : ℕ :=\n  ∑ v : V, G.dist u v * G.transmission v"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

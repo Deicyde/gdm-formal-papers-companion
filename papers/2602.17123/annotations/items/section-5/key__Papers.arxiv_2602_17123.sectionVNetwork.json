@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.sectionVNetwork",
+        "module": "Papers.arxiv_2602_17123.BenchmarksAndWitnesses"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.sectionVNetwork",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L627-L653"
+          },
+          "snippet": {
+            "line": 627,
+            "text": "noncomputable def sectionVNetwork : StarRisNetwork 10 16 where\n  bandwidth := 50 * 10 ^ 6\n  noisePsd := 10 ^ (-13 : ℝ)\n  switchedCap := 10 ^ (-27 : ℝ)\n  pixelBits := 25\n  bsMaxFreq := 20 * 10 ^ 9\n  space := fun k ↦ if (k : ℕ) < 5 then .reflect else .transmit\n  directChannel := fun _ ↦ ricianChannel (10 ^ (-3 : ℝ)) (Real.sqrt 162) 3 3 0\n  bsRisChannel := ricianChannelVec 16 (10 ^ (-3 : ℝ)) (10 * Real.sqrt 2) 2 3 (fun _ ↦ 0)\n  risUserChannel := fun _ ↦ ricianChannelVec 16 (10 ^ (-3 : ℝ)) (Real.sqrt 2) 2 3 (fun _ ↦ 0)\n  workload := fun _ ↦ 5 * 10 ^ 7\n  modelSize := fun _ ↦ 150\n  cyclesPerBit := fun _ ↦ 1000\n  userMaxFreq := fun _ ↦ 10 ^ 9\n  userMaxPower := fun _ ↦ 1\n  userMaxEnergy := fun _ ↦ 2\n  bandwidth_pos := by norm_num\n  noisePsd_pos := by positivity\n  switchedCap_pos := by positivity\n  pixelBits_pos := by norm_num\n  bsMaxFreq_pos := by norm_num\n  workload_pos := fun _ ↦ by norm_num\n  modelSize_pos := fun _ ↦ by norm_num\n  cyclesPerBit_pos := fun _ ↦ by norm_num\n  userMaxFreq_pos := fun _ ↦ by norm_num\n  userMaxPower_pos := fun _ ↦ by norm_num\n  userMaxEnergy_pos := fun _ ↦ by norm_num"
+          }
+        }
+      }
+    }
+  ]
+}

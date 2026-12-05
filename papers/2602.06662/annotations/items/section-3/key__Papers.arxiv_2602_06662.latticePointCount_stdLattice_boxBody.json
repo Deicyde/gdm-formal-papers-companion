@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.latticePointCount_stdLattice_boxBody",
+        "module": "Papers.arxiv_2602_06662.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.latticePointCount_stdLattice_boxBody",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L369-L427"
+          },
+          "snippet": {
+            "line": 369,
+            "text": "theorem latticePointCount_stdLattice_boxBody {d : ℕ} (α : Fin d → ℝ) (hα : ∀ i, 0 < α i) :\n    latticePointCount (stdLattice d) (boxBody α hα) = ∏ i : Fin d, (2 * ⌊α i⌋₊ + 1) := by"
+          }
+        }
+      }
+    }
+  ]
+}

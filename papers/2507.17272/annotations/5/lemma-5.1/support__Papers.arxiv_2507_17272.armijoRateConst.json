@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “**Backtracking factor `\\beta` vs. `\\beta^{-1}` in Lemma 5.1 (`\\label{lem:lambda_lower_bound}`, lines 432 and 447–461)**: for `0 < \\lambda_k = \\beta^{\\ell_k} < 1` (`\\ell_k \\ge 1`), the previous rejected trial stepsize is `\\beta^{\\ell_k - 1} = \\lambda_k / \\beta` rather than `\\beta \\lambda_k`, so the second branch of `\\g…” GDM's formalization notes: ### 8. Unclamped trial stepsizes and backtracking factor `\\beta` in Armijo backtracking (Section 5, Eq. (7), and Lemma 5.1, Eq. (12), lines 371–381, 432, 447–461) ¶ **Source statement**: The Armijo backtracking rule in Section 5 (Eq. (7)) sets `\\bar\\lambda_0 = 1`, `\\lambda_k := \\beta^{\\ell_k} \\bar\\lambda_k`, and `\\bar\\lambda_{k+1} := \\beta^{\\ell_k - 1}\\bar\\lambda_k`. Lemma 5.1 (Eq. (12)) defines `\\gamma = \\min\\{1 / (\\rho \\mathrm{diam}(\\mathcal{C})), 2(1 - \\zeta) / (\\beta L \\mathrm{diam}(\\mathcal{C})^2)\\}` and derives the `0 < \\lambda_k < 1` case from `f(x^k + \\beta \\lambda_k d^k) > f(x^k) + \\zeta \\beta \\lambda_k \\omega(x^k)`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.armijoRateConst",
+        "module": "Papers.arxiv_2507_17272.ArmijoConvergence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.armijoRateConst",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L372-L374"
+          },
+          "snippet": {
+            "line": 372,
+            "text": "def armijoRateConst {n : ℕ} (C : Set (EuclideanSpace ℝ (Fin n))) (L : ℝ)\n    (f : EuclideanSpace ℝ (Fin n) → ℝ) (ζ β : ℝ) : ℝ :=\n  min (1 / (gradSupNorm C f * Metric.diam C)) (2 * β * (1 - ζ) / (L * Metric.diam C ^ 2))"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Remark 5.1 (1), (3) (lines 1289, 1293): `entryThreshold`, `entryThreshold_isBanded`, `entryThreshold_isSymm`, `ptc_threshold_prefix_tail_l1OpNorm_error_le`.” GDM's formalization note: Minor misprints appear in Eq. (30) (line 1177: `\\|I + D_0^H D_k^H\\|` instead of `\\|I + D_0^G D_k^H\\|`), Algorithm FSDA Step 4 (line 1264: `K_k^G, K_k^G, K_k^G` instead of `K_k^G, K_k^H, K_k^A`), Steps 11–12 (lines 1274–1275: `B_RRes < tol`, `LR_RRes < tol` instead of `\\epsilon_b`, `\\epsilon_l`), and Remark 5.1 (1) (line 1289: `D_k^G, D_k^G, D_k^G` instead of `D_k^G, D_k^H, D_k^A`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.entryThreshold",
+        "module": "Papers.arxiv_2107_11708.PTCNext"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.entryThreshold",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L848-L850",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/PTCNext.lean"
+          },
+          "snippet": {
+            "line": 848,
+            "text": "noncomputable def entryThreshold {m n : ℕ} (tol : ℝ) (M : Matrix (Fin m) (Fin n) ℝ) :\n    Matrix (Fin m) (Fin n) ℝ :=\n  Matrix.of fun i j ↦ if |M i j| < tol then 0 else M i j"
+          }
+        }
+      }
+    }
+  ]
+}

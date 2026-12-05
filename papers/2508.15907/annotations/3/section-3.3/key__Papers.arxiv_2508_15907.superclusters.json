@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.superclusters",
+        "module": "Papers.arxiv_2508_15907.ClusterExpansion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.superclusters",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L568-L569"
+          },
+          "snippet": {
+            "line": 568,
+            "text": "noncomputable def superclusters (R : ℕ) (S : Finset (Lattice D)) : Finset (Finset (Lattice D)) :=\n  S.image (rConnComponent R S)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

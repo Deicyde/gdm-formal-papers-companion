@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section III-B–C (Vertex comparisons, C-E edge convexity, Pareto boundary): `crb_cminCov_le_crb_rmaxCov`, `crb_cminCov_le_crb_emaxCov`, `harvestedEnergy_rmaxCov_le_emaxCov`, `achievableRate_emaxCov_le_rmaxCov`, `achievableRate_cminCov_le_rmaxCov`, `ceSchurFeasible_convex`, `isParetoOptimal_of_p1_dual_pos`.” GDM's correspondence table lists it as: Sections III-B–C (Eqs. (9a)–(9d), (10)); Sections III-B–C, IV & IV-C (Proposition 1, Eqs. (22)–(23); Remark 1); Sections III-B–C & IV-C (Edge attainment & Pareto sufficiency).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.harvestedEnergy_rmaxCov_le_emaxCov",
+        "module": "Papers.arxiv_2210_16716.PrimalSolution"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.harvestedEnergy_rmaxCov_le_emaxCov",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1338-L1343",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/PrimalSolution.lean"
+          },
+          "snippet": {
+            "line": 1338,
+            "text": "theorem harvestedEnergy_rmaxCov_le_emaxCov {NID NEH M : ℕ}\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    (sigmaIDSq : ℝ) {P : ℝ} (hP : 0 ≤ P) :\n    harvestedEnergy H_EH (rmaxCov H_ID sigmaIDSq P) ≤ harvestedEnergy H_EH (emaxCov H_EH P) :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

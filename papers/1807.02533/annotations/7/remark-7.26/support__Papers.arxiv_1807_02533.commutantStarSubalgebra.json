@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.commutantStarSubalgebra",
+        "module": "Papers.arxiv_1807_02533.Commutants"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.commutantStarSubalgebra",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L609-L616"
+          },
+          "snippet": {
+            "line": 609,
+            "text": "def commutantStarSubalgebra {A : Type*} [CStarAlgebra A] (S : Set A)\n    (hS : ∀ a ∈ S, star a ∈ S) : StarSubalgebra ℂ A where\n  toSubalgebra := commutantSubalgebra A S\n  star_mem' {a} ha := by\n    rw [Subalgebra.mem_carrier, mem_commutantSubalgebra_iff] at ha ⊢\n    intro s hs\n    have h := congrArg star (ha (star s) (hS s hs))\n    simpa [star_mul] using h.symm"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.levelEnergy_strictMono",
+        "module": "Papers.arxiv_2211_14080.StorageLinearization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.levelEnergy_strictMono",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L142-L144"
+          },
+          "snippet": {
+            "line": 142,
+            "text": "theorem levelEnergy_strictMono {N : ℕ} {cE : ℝ} {pressures : Fin N → ℝ}\n    (hcE : 0 < cE) (hp : StrictMono pressures) : StrictMono (levelEnergy cE pressures) :="
+          }
+        }
+      }
+    }
+  ]
+}

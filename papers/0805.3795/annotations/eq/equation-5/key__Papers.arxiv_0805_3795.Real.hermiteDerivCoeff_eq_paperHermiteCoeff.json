@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Equation (5) and Gaussian-derivative series (lines 255--263, 319--375): `Real.hermiteDerivCoeff`, `Real.hermiteDerivCoeff_eq_paperHermiteCoeff`, `Real.hermiteDerivCoeff_mul_iteratedDeriv_exp_neg_sq`, `MeasureTheory.tendsto_hermiteDerivCoeff_sum_of_memLp`, `MeasureTheory.tendsto_indicator_Icc_lp`, `MeasureTheory.tendst…” GDM's correspondence table lists it as: §2 (Hermite orthogonality and expansion, Equations (3)–(5)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.Real.hermiteDerivCoeff_eq_paperHermiteCoeff",
+        "module": "Papers.arxiv_0805_3795.HermiteExpansion"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.Real.hermiteDerivCoeff_eq_paperHermiteCoeff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L325-L354"
+          },
+          "snippet": {
+            "line": 325,
+            "text": "theorem hermiteDerivCoeff_eq_paperHermiteCoeff (f : ℝ → ℝ) (n : ℕ) :\n    hermiteDerivCoeff f n =\n      paperHermiteCoeff (fun x : ℝ ↦ f x * Real.exp (x ^ 2 / 2)) n *\n        ((-1 : ℝ) ^ n / Real.sqrt ((n.factorial : ℝ) * 2 ^ n * Real.sqrt Real.pi)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

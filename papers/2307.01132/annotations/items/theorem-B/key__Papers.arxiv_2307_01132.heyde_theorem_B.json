@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Theorem B (`\\label{A}`, `main.tex:107-111`).” GDM's correspondence table lists it as: Theorem B ($-1 \\notin \\operatorname{Spec}(\\alpha)$ in $\\mathbb{R}^n$).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.heyde_theorem_B",
+        "module": "Papers.arxiv_2307_01132.InvertibleCase"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.heyde_theorem_B"
+          },
+          "destination": {
+            "fragment": "L539-L565"
+          },
+          "snippet": {
+            "line": 539,
+            "text": "theorem heyde_theorem_B\n    {Ω E : Type*} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]\n    [MeasurableSpace E] [BorelSpace E]\n    (α : E ≃ₗ[ℝ] E)\n    (hinv : Function.Bijective ((LinearMap.id : E →ₗ[ℝ] E) + α.toLinearMap))\n    {ξ₁ ξ₂ : Ω → E} (hξ₁ : Measurable ξ₁) (hξ₂ : Measurable ξ₂)\n    (hind : IndepFun ξ₁ ξ₂ P)\n    (hsymm : IsCondDistribSymmetric (fun ω ↦ ξ₁ ω + ξ₂ ω) (fun ω ↦ ξ₁ ω + α (ξ₂ ω)) P) :\n    IsGaussian (P.map ξ₁) ∧ IsGaussian (P.map ξ₂) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

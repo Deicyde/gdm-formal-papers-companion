@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…regular ordered semigroup $S$ is a *right group-like ordered semigroup* if for all $a, b \\in S$ there exists $y \\in S$ such that $a \\leq b * y$ (Definition 3.3, lines 334–335).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.IsRightGroupLikeOrderedSemigroup",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.IsRightGroupLikeOrderedSemigroup"
+          },
+          "destination": {
+            "fragment": "L509-L511"
+          },
+          "snippet": {
+            "line": 509,
+            "text": "class IsRightGroupLikeOrderedSemigroup (S : Type*) [Semigroup S] [PartialOrder S]\n    [MulLeftMono S] [MulRightMono S] : Prop extends IsRegularOrderedSemigroup S where\n  exists_le_mul : ∀ a b : S, ∃ y : S, a ≤ b * y"
+          }
+        }
+      }
+    }
+  ]
+}

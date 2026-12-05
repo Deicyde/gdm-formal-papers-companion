@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Section 3 (Sylow existence for arbitrary dividing prime power) (`main.tex:1167-1174`, `1219-1255`)” GDM's correspondence table lists it as: Intro, § 3 & § 4 (`main.tex:132-174, 1156-1470`, Thms I–II).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.exists_subgroup_card_prime_pow",
+        "module": "Papers.arxiv_1608_08813.SylowCounting"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.exists_subgroup_card_prime_pow"
+          },
+          "destination": {
+            "fragment": "L311-L324"
+          },
+          "snippet": {
+            "line": 311,
+            "text": "theorem exists_subgroup_card_prime_pow {H : Type*} [Group H] [Finite H]\n    {p κ : ℕ} (hp : p.Prime) (hdvd : p ^ κ ∣ Nat.card H) :\n    ∃ P : Subgroup H, Nat.card P = p ^ κ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

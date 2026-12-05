@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.surcoPriorRegLoss_diag",
+        "module": "Papers.arxiv_2210_12547.Formulation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.surcoPriorRegLoss_diag",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L667-L674"
+          },
+          "snippet": {
+            "line": 667,
+            "text": "theorem surcoPriorRegLoss_diag {Y Θ : Type*} {n N : ℕ}\n    (f : EuclideanSpace ℝ (Fin n) → Y → ℝ)\n    (g : Set (EuclideanSpace ℝ (Fin n)) → EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n))\n    (Ω : Y → Set (EuclideanSpace ℝ (Fin n))) (y : Fin N → Y)\n    (cHat : Y → Θ → EuclideanSpace ℝ (Fin n)) (θ : Θ) (lam : ℝ) :\n    surcoPriorRegLoss f g Ω y cHat θ (fun i ↦ cHat (y i) θ) lam =\n      surcoPriorLoss f g Ω y cHat θ := by"
+          }
+        }
+      }
+    }
+  ]
+}

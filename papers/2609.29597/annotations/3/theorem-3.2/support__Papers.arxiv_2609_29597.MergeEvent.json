@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.MergeEvent",
+        "module": "Papers.arxiv_2609_29597.EventMergeDefs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.MergeEvent",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L139-L145",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/EventMergeDefs.lean"
+          },
+          "snippet": {
+            "line": 139,
+            "text": "structure MergeEvent where\n  /-- Event value on the shared inner-ordinate / outer-abscissa axis. -/\n  ev : ℝ\n  /-- Gathered outer ordinates at `ev` (or single interpolated value `f(ev)`). -/\n  ys : List ℝ\n  /-- Gathered inner abscissae at value `ev` (or single interpolated abscissa). -/\n  ts : List ℝ"
+          }
+        }
+      }
+    }
+  ]
+}

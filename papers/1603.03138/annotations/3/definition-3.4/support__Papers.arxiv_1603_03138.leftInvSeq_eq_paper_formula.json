@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…refix-conjugation formula for the `i`-th entry of `cs.leftInvSeq a` (Definition 3.4): `(cs.leftInvSeq a)[i] = cs.wordProd (a.take i) * cs.simple a[i] * (cs.wordProd (a.take i))⁻¹`.” GDM's correspondence table lists it as: Sections 2–6 definitions (Definitions 2.1, 2.2, 3.1, 3.2, 3.4, 4.1); Section 3 (Propositions 3.3, 3.6, 3.7; Definition 3.4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.leftInvSeq_eq_paper_formula",
+        "module": "Papers.arxiv_1603_03138.Inversions"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.leftInvSeq_eq_paper_formula",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L327-L330",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1603.03138/Papers/arxiv_1603_03138/Inversions.lean"
+          },
+          "snippet": {
+            "line": 327,
+            "text": "theorem leftInvSeq_eq_paper_formula (a : List B) (i : ℕ) (hi : i < a.length) :\n    (cs.leftInvSeq a)[i]'(by simpa using hi) =\n      cs.wordProd (a.take i) * cs.simple a[i] * (cs.wordProd (a.take i))⁻¹ :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

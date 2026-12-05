@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “**Theorem 2.2(ii)**: `vertex_mul_matrixEndomorphism_entries_eq`, `matrixEndomorphism_comp_swap_eq_id`, `matrixEndomorphism_surjective`, `matrixEndomorphism_injective`, `matrixAutomorphism`, and `matrixAutomorphism_symm`.” GDM's correspondence table lists it as: Theorem 2.2(i)–(ii) (L137–257).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.vertex_mul_matrixEndomorphism_entries_eq",
+        "module": "Papers.arxiv_2103_00698.MatrixEndomorphisms"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.vertex_mul_matrixEndomorphism_entries_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L386-L394"
+          },
+          "snippet": {
+            "line": 386,
+            "text": "theorem vertex_mul_matrixEndomorphism_entries_eq\n    (hfix : MatrixEntriesFix e he P Q hwP hwQ hwPQ hwQP) :\n    (∀ i j : Fin n, vertex (k := K) w * matrixEndomorphism e he P Q hwP hwQ hwPQ hwQP (P i j) =\n      vertex w * P i j) ∧\n    (∀ i j : Fin n, vertex (k := K) w * matrixEndomorphism e he P Q hwP hwQ hwPQ hwQP (Q i j) =\n      vertex w * Q i j) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "theorem-1",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Theorem 1 (`\\label{thm:approx}`, `main.tex:778-788`)” GDM's correspondence table lists it as: Theorem 1 (`main.tex:778-782`): `StrategyMaxLeaf` is $O(K)$-competitive ($600 K$).",
+  "subject": [
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.11438, 0.24832, 0.77124, 0.04461]
+      },
+      "title": "Theorem 1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.strategyMaxLeaf_competitive",
+        "module": "Papers.arxiv_0902_3485.ApproxAlg"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.strategyMaxLeaf_competitive",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L680-L706",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0902.3485/Papers/arxiv_0902_3485/ApproxAlg.lean"
+          },
+          "snippet": {
+            "line": 680,
+            "text": "theorem strategyMaxLeaf_competitive {M : BuyerModel.{u}} {L f c q : ℝ}\n    (hM : HasModelComplexity M L f c q) {V : Type u} [Fintype V] [DecidableEq V]\n    (G : SimpleGraph V) [DecidableRel G.Adj] (hconn : G.Connected) (hcard : 2 ≤ Fintype.card V)\n    (T : SimpleGraph V) [DecidableRel T.Adj] (hT : IsTwoApproxMaxLeaf G T) (s : V)\n    (a : M.Action) (ha : HasPaidAction M f c q a) :\n    optAdaptiveRevenue M G {s} ≤\n      600 * modelComplexity L f c q * strategyMaxLeafExpectedRevenue M G T s f a := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

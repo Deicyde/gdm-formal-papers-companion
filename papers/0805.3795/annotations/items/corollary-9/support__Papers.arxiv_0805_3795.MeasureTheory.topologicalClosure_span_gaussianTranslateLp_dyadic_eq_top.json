@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “§2 (Remark 4, Remark 5), §4 (4D non-density), §5 (flows & Corollary 9)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.topologicalClosure_span_gaussianTranslateLp_dyadic_eq_top",
+        "module": "Papers.arxiv_0805_3795.SignalApplications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.topologicalClosure_span_gaussianTranslateLp_dyadic_eq_top",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1172-L1196"
+          },
+          "snippet": {
+            "line": 1172,
+            "text": "theorem topologicalClosure_span_gaussianTranslateLp_dyadic_eq_top {ε : ℝ} (hε : 0 < ε) :\n    (Submodule.span ℝ\n      (gaussianTranslateLp ''\n        ({s : ℝ | ∃ i j : ℕ, s = (i : ℝ) / 2 ^ j} ∩ Set.Ico (0 : ℝ) ε))).topologicalClosure =\n      ⊤ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

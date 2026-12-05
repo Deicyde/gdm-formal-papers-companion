@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.F_slpmmStep_le",
+        "module": "Papers.arxiv_2106_11577.ExpectedRates"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.F_slpmmStep_le"
+          },
+          "destination": {
+            "fragment": "L473-L541"
+          },
+          "snippet": {
+            "line": 473,
+            "text": "theorem F_slpmmStep_le {C : Set (EuclideanSpace ℝ (Fin n))}\n    (hC_ne : C.Nonempty) (hC_comp : IsCompact C) (hC_conv : Convex ℝ C)\n    {F : EuclideanSpace ℝ (Fin n) → Ξ → ℝ}\n    {G : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin p)}\n    {v0 : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin n)}\n    {v : EuclideanSpace ℝ (Fin n) → Ξ → Fin p → EuclideanSpace ℝ (Fin n)}\n    {κf : ℝ} (hv0_bdd : ∀ x ∈ C, ∀ z_ξ, ‖v0 x z_ξ‖ ≤ κf)\n    (hv0_sub : ∀ x ∈ C, ∀ y ∈ C, ∀ z_ξ, F x z_ξ + ⟪v0 x z_ξ, y - x⟫_ℝ ≤ F y z_ξ)\n    (hv_sub : ∀ x ∈ C, ∀ y ∈ C, ∀ z_ξ (i : Fin p),\n      (G x z_ξ).ofLp i + ⟪v x z_ξ i, y - x⟫_ℝ ≤ (G y z_ξ).ofLp i)\n    {σ α : ℝ} (hσ : 0 < σ) (hα : 0 < α)\n    {xk z : EuclideanSpace ℝ (Fin n)} (hxk : xk ∈ C) (hz : z ∈ C)\n    (lamk : EuclideanSpace ℝ (Fin p)) (z_ξ : Ξ) :\n    let xk1 := slpmmStep C σ α xk lamk (v0 xk z_ξ) (G xk z_ξ) (v xk z_ξ)\n  …"
+          }
+        }
+      }
+    }
+  ]
+}

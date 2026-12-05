@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…m_{i=1}^m |\\mathbf{1}_{f_i}(x_i) - \\mathbf{1}_{h_m}(x_i)| \\le \\frac{1}{m}\\sum_{i=1}^m |\\mathbf{1}_{f_i}(x_i) - \\mathbf{1}_{f_{m+1}}(x_i)|$ (`arXiv:2408.04406`, Eq. (17)).” GDM's correspondence table lists it as: Section 3 (`3-FiniteSampleProbabilisticCertificates.tex`, Theorem 3.1, Eqs. (10)–(21)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.sampleDisagreement_le_of_mem_minDisagreementSet",
+        "module": "Papers.arxiv_2408_04406.MovingTargetCertificate"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.sampleDisagreement_le_of_mem_minDisagreementSet",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L257-L261"
+          },
+          "snippet": {
+            "line": 257,
+            "text": "theorem sampleDisagreement_le_of_mem_minDisagreementSet {m : ℕ}\n    {ℋ : Set (Set X)} {fSeq : Fin m → Set X} {fNext h : Set X} {x : Fin m → X}\n    (hh : h ∈ minDisagreementSet ℋ fSeq x) (hfNext : fNext ∈ ℋ) :\n    sampleDisagreement fSeq h x ≤ sampleDisagreement fSeq fNext x :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

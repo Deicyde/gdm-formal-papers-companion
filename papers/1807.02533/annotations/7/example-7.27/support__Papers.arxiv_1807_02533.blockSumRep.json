@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…lock-diagonal representation of $\\bigoplus_{j=1}^t M_{n_j}(\\mathbb{C})$ sending $(A_1, \\dots, A_t) \\mapsto \\bigboxplus_{j=1}^t (A_j \\otimes \\mathds{1}_{c_j})$ (Example 7.27).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.blockSumRep",
+        "module": "Papers.arxiv_1807_02533.Commutants"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.blockSumRep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1064-L1087"
+          },
+          "snippet": {
+            "line": 1064,
+            "text": "noncomputable def blockSumRep {t : ℕ} (n c : Fin t → ℕ) :\n    (∀ j : Fin t, CStarMatrix (Fin (n j)) (Fin (n j)) ℂ) →⋆ₐ[ℂ]\n      (BlockSpace n c →L[ℂ] BlockSpace n c) where\n  toFun A := blockDiagOp (fun j ↦ matrixTensorLeftRep (n j) (c j) (A j))\n  map_one' := by\n    ext x j\n    simp only [blockDiagOp_apply, Pi.one_apply, map_one, one_apply_eq_self]\n  map_mul' A B := by\n    ext x j\n    simp only [blockDiagOp_apply, Pi.mul_apply, map_mul, mul_apply_eq_comp]\n  map_zero' := by\n    ext x j\n    simp only [blockDiagOp_apply, Pi.zero_apply, map_zero, zero_apply, PiLp.zero_apply]\n  map_add' A B := by\n    ext x j\n    simp only [blockDiagOp_apply, Pi.add_apply, map_add, add_apply, PiLp.add_apply]\n  commutes' z := by\n    ext x j\n    simp only [blockDiagOp_apply, Pi.algebraMap_apply, Algebra.algebraMap_eq_smul_one,\n      map_smul, map_one, smul_apply, one_apply_eq_self, PiLp.smul_apply]\n  map_star' A := by\n    rw [ContinuousLinearMap.star_eq_adjoint, blockDiagOp_adjoint]\n    ext x j\n    simp only [blockDiagOp_apply, Pi.star_apply, map_star, ContinuousLinearMap.star_eq_adjoint]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

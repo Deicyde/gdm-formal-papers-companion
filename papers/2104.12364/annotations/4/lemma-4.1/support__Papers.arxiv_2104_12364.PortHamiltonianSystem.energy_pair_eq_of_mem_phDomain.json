@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…nergy identity for `sys.phOperator` on `D(A)` (Lemma 4.1, `JaZw20.tex:420-428`).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2104_12364.PortHamiltonianSystem.energy_pair_eq_of_mem_phDomain",
+        "module": "Papers.arxiv_2104_12364.Section4"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2104_12364.PortHamiltonianSystem.energy_pair_eq_of_mem_phDomain"
+          },
+          "destination": {
+            "fragment": "L474-L571"
+          },
+          "snippet": {
+            "line": 474,
+            "text": "theorem energy_pair_eq_of_mem_phDomain (hWBC : IsUnit sys.W_BC)\n    (x : sys.phOperator.domain) :\n    ⟪sys.phOperator x, (x : EnergyVec sys)⟫_ℂ + ⟪(x : EnergyVec sys), sys.phOperator x⟫_ℂ =\n      (1 / 2 : ℂ) *\n        (star (Sum.elim (0 : Fin n → ℂ) (sys.phOutput x).ofLp) ⬝ᵥ\n          (sys.P_mat *ᵥ Sum.elim (0 : Fin n → ℂ) (sys.phOutput x).ofLp)) +\n      (((∫ ζ in Ioo (0 : ℝ) 1,\n        ⟪sys.phRep ⟨x.1, sys.phOperator_domain ▸ x.2⟩ ζ,\n          Matrix.toEuclideanCLM (𝕜 := ℂ) sys.G₀\n            (sys.phRep ⟨x.1, sys.phOperator_domain ▸ x.2⟩ ζ)⟫_ℂ).re : ℝ) : ℂ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

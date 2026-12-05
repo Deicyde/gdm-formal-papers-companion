@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Sections 2–4 Bridge 1”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.radonNumber_nerveToSpace_le_of_isNerveInterUnion",
+        "module": "Papers.arxiv_1009_2384.Nerves"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.radonNumber_nerveToSpace_le_of_isNerveInterUnion"
+          },
+          "destination": {
+            "fragment": "L850-L883"
+          },
+          "snippet": {
+            "line": 850,
+            "text": "theorem radonNumber_nerveToSpace_le_of_isNerveInterUnion {P : Type*} {𝒩 : Set (Set (Set P))}\n    (hProp : IsNerveProper 𝒩) {t r : ℕ} (ht : 1 ≤ t) (hN5 : IsNerveInterUnion 𝒩 t r) :\n    (nerveToSpace hProp).radonNumber t ≤ (r : ℕ∞) := by"
+          }
+        }
+      }
+    }
+  ]
+}

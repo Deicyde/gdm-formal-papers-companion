@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “The Section IV 2D test signal $f = f_1 \\otimes f_2$ in $L^2(\\mathbb{T}^2)$ (Section IV, eqs”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.section4TestSignal",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.section4TestSignal"
+          },
+          "destination": {
+            "fragment": "L1158-L1159"
+          },
+          "snippet": {
+            "line": 1158,
+            "text": "def section4TestSignal : L2Torus2 :=\n  memLp_section4TestFun.toLp section4TestFun"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

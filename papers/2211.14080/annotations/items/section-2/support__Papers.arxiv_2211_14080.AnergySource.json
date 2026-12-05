@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Sec. 2 (Energy Carrier, lines 128–244) & Sec. 4 `Example` (lines 434–642)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.AnergySource",
+        "module": "Papers.arxiv_2211_14080.CarrierDispatch"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.AnergySource",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L255-L261"
+          },
+          "snippet": {
+            "line": 255,
+            "text": "@[ext] structure AnergySource (T : ℕ) where\n  /-- Source temperature time series (e.g. ambient air or ground temperature). -/\n  sourceTemp : Fin T → ℝ\n  /-- Optional upper bound on extracted thermal power at each interval. -/\n  powerLimit : Fin T → Option ℝ\n  /-- Optional upper bound on total extracted thermal energy across the horizon. -/\n  totalEnergyLimit : Option ℝ",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

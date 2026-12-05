@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.dFin_comm",
+        "module": "Papers.arxiv_2610_27795.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.dFin_comm",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L179-L180"
+          },
+          "snippet": {
+            "line": 179,
+            "text": "theorem dFin_comm (A B : DownwardFamily) : dFin A B = dFin B A := by"
+          }
+        }
+      }
+    }
+  ]
+}

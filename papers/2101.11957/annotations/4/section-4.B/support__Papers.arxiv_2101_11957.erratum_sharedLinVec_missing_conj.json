@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.erratum_sharedLinVec_missing_conj",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.erratum_sharedLinVec_missing_conj",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L863-L908"
+          },
+          "snippet": {
+            "line": 863,
+            "text": "theorem erratum_sharedLinVec_missing_conj :\n    let Nt : ℕ := 1\n    let K : ℕ := 1\n    let Pt : ℝ := 1\n    let ρ : ℝ := 1\n    let μ : Fin K → ℝ := fun _ ↦ 1\n    let w : Fin K → ℝ := fun _ ↦ 1\n    let g : Fin K → ℂ := fun _ ↦ Complex.I\n    let hcheck : Fin K → Fin Nt → ℂ := fun _ _ ↦ 1\n    let pv : Fin (K * Nt) → ℂ := ![Complex.I]\n    let q_unconj : Fin (K * Nt) → ℂ :=\n      ∑ k : Fin K, (((ρ * μ k * w k : ℝ) : ℂ) * g k) • ((selectionMat k)ᴴ *ᵥ hcheck k)\n    pv ∈ sharedVecFeasibleSet Nt K Pt ∧\n      RCLike.re (star pv ⬝ᵥ q_unconj) = 1 ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

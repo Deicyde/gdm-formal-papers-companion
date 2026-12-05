@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.radialBasisUnnormedFun",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.radialBasisUnnormedFun",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L92-L97"
+          },
+          "snippet": {
+            "line": 92,
+            "text": "def radialBasisUnnormedFun (κ R : ℝ) (j : ℤ) (k : ℕ) : ℝ → ℝ :=\n  Nat.strongRecOn k fun n ih r ↦\n    radialBesselProdFun κ R |j| ((n : ℤ) + ⌈(|j| : ℝ) / 2⌉) r -\n      ∑ m ∈ (Finset.range n).attach,\n        Complex.re ⟪radialBasisNormed κ R j m.1, radialInitSeq κ R j n⟫_ℂ *\n          (‖radialBasisUnnormed κ R j m.1‖⁻¹ * ih m.1 (Finset.mem_range.mp m.2) r)"
+          }
+        }
+      }
+    }
+  ]
+}

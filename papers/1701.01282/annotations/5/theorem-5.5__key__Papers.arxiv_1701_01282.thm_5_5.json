@@ -1,0 +1,56 @@
+{
+  "id": "theorem-5.5",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Theorem 5.5” GDM's correspondence table lists it as: Theorem 5.5 (`L1037-1065`).",
+  "subject": [
+    {
+      "location": {
+        "page": 14,
+        "rect": [0.09804, 0.67677, 0.84205, 0.01599]
+      },
+      "title": "Theorem 5.5",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-5.5@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.thm_5_5",
+        "module": "Papers.arxiv_1701_01282.Clifford"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.thm_5_5",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L421-L508",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/Clifford.lean"
+          },
+          "snippet": {
+            "line": 421,
+            "text": "theorem thm_5_5 :\n    IsCliffordOrderedSemigroup S ↔\n      IsCompletelyRegularOrderedSemigroup S ∧ IsInverseOrderedSemigroup S := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [14]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

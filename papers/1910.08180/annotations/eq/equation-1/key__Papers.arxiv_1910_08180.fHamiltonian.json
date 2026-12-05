@@ -1,0 +1,29 @@
+{
+  "note": "GDM's module doc says: “Section I, Eq. (1): `fAnnihilationOp`, `fCreationOp`, `fNumberOp`, `fHamiltonian`, `adjoint_fAnnihilationOp`, `fHamiltonian_fockKet`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.fHamiltonian",
+        "module": "Papers.arxiv_1910_08180.FockSpace"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.fHamiltonian",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L857-L858",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/FockSpace.lean"
+          },
+          "snippet": {
+            "line": 857,
+            "text": "def fHamiltonian (ω : ℝ) (f : ℕ → ℂ) : BosonicFockSpace →ₗ.[ℂ] BosonicFockSpace :=\n  (ω : ℂ) • fNumberOp f",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

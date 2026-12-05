@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.hasVCDimLe_symmDiff",
+        "module": "Papers.arxiv_2408_04406.ConcentrationAndPAC"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.hasVCDimLe_symmDiff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L130-L149"
+          },
+          "snippet": {
+            "line": 130,
+            "text": "theorem hasVCDimLe_symmDiff {X : Type*} {ℋ : Set (Set X)} {d : ℕ}\n    (hvc : ProbabilityTheory.HasVCDimLe ℋ d) (F : Set X) :\n    ProbabilityTheory.HasVCDimLe ((fun H ↦ F ∆ H) '' ℋ) d := by"
+          }
+        }
+      }
+    }
+  ]
+}

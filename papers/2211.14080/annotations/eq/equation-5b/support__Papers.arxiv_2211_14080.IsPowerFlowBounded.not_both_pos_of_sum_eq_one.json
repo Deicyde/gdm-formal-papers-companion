@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsPowerFlowBounded.not_both_pos_of_sum_eq_one",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsPowerFlowBounded.not_both_pos_of_sum_eq_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L245-L252"
+          },
+          "snippet": {
+            "line": 245,
+            "text": "theorem IsPowerFlowBounded.not_both_pos_of_sum_eq_one {y yBar pOut pIn pOutMax pInMax : ℝ}\n    (h : IsPowerFlowBounded y yBar pOut pIn pOutMax pInMax)\n    (hy : Optimization.IsBinary y) (hsum : y + yBar = 1) :\n    ¬ (0 < pOut ∧ 0 < pIn) := by"
+          }
+        }
+      }
+    }
+  ]
+}

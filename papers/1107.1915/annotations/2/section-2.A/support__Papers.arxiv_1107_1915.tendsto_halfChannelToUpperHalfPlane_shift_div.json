@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README says: “**Hydrodynamic capacity and infinity-scaling scope (Section II.A, Eq. (1))**: `SatisfiesChannelHydrodynamicCondition g C` formalizes Eq. (1) (`g(z) = z - i C + O(1/|z|)` as `Im z → +∞` in `Complex.halfChannel`). `tendsto_halfChannelToUpperHalfPlane_comp_div_of_hydrodynamic`, `tendsto_transformedChannelMap_div_cobounde…” GDM's correspondence table lists it as: Section II.A (`preprint_pre.tex:63–108`, Eqs. (1)–(4), Fig. 1); Section II.A (`preprint_pre.tex:76–155`, Eqs. (1), (5)–(12)); Section II.A & II.C (`preprint_pre.tex:158–185, 263–270`, Eqs. (13)–(14), (25)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.tendsto_halfChannelToUpperHalfPlane_shift_div",
+        "module": "Papers.arxiv_1107_1915.ChannelFingers"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.tendsto_halfChannelToUpperHalfPlane_shift_div",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L816-L848",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/ChannelFingers.lean"
+          },
+          "snippet": {
+            "line": 816,
+            "text": "theorem tendsto_halfChannelToUpperHalfPlane_shift_div (x t : ℝ) :\n    Tendsto (fun y : ℝ ↦\n      Complex.halfChannelToUpperHalfPlane ((x : ℂ) + (y : ℂ) * I - I * ((π * t / 2 : ℝ) : ℂ)) /\n        Complex.halfChannelToUpperHalfPlane ((x : ℂ) + (y : ℂ) * I))\n      atTop (𝓝 ((Real.exp (-(π ^ 2 * t / 4)) : ℝ) : ℂ)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

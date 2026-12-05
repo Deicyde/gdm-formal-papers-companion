@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.lem_split_two_clusters",
+        "module": "Papers.arxiv_2508_15907.ClusterExpansion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.lem_split_two_clusters",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L340-L399"
+          },
+          "snippet": {
+            "line": 340,
+            "text": "theorem lem_split_two_clusters (R : ℕ) (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n    (v : (x : Lattice D) → LocalAlg (latticeBall R x) q) (β : ℝ)\n    (Λ : Finset (Lattice D)) {I₁ I₂ Ω₁ Ω₂ : Finset (Lattice D)}\n    (hI₁ : I₁ ⊆ regionInterior R Λ) (hI₂ : I₂ ⊆ regionInterior R Λ)\n    (hsep : ¬ IsRConnectedSets R (I₁ ∪ Ω₁) (I₂ ∪ Ω₂))\n    (O₁ : LocalAlg Ω₁ q) (O₂ : LocalAlg Ω₂ q) :\n    obsConfigWeight R h v β Λ (I₁ ∪ I₂) (Ω₁ ∪ Ω₂) (Finset.union_subset hI₁ hI₂)\n        (TauCeti.QuantumSpin.inclusion Finset.subset_union_left O₁ *\n          TauCeti.QuantumSpin.inclusion Finset.subset_union_right O₂) =\n      obsConfigWeight R h v β Λ I₁ Ω₁ hI₁ O₁ * obsConfigWeight R h v β Λ I₂ Ω₂ hI₂ O₂ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

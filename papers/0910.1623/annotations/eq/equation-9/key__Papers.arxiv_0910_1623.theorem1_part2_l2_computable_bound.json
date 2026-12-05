@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 1, Part 2 (Computable $\\ell_2$ bound) (Section II-B lines 123–124, equation (9))” GDM's correspondence table lists it as: Section II-B & Appendix B: Lemma 2 & Theorem 1 (eqs. (7)–(10), (25)–(27)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.theorem1_part2_l2_computable_bound",
+        "module": "Papers.arxiv_0910_1623.GlobalRecovery"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.theorem1_part2_l2_computable_bound",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L879-L919"
+          },
+          "snippet": {
+            "line": 879,
+            "text": "theorem theorem1_part2_l2_computable_bound [Fintype I] [DecidableEq I]\n    [Fintype J] [DecidableEq J] {A : Matrix I J 𝕜} {T Δ : Finset J} (hdisj : Disjoint T Δ)\n    (hfull : HasFullColRank A (T ∪ Δ)) {γ : ℝ} (hγ : 0 ≤ γ)\n    {x : J → 𝕜} (hx : ∀ j ∉ T ∪ Δ, x j = 0) (w : I → 𝕜)\n    (hcond :\n      ‖Aᴴ *ᵥ (noisyMeasurement A x w -\n        colSubmatrix A (T ∪ Δ) *ᵥ genieLSOn A (T ∪ Δ) (noisyMeasurement A x w))‖ <\n        γ * (1 - maxOffSupportERC A T Δ))\n    {bTilde : J → 𝕜} (hmin : IsModBpdnGlobalMin A T γ (noisyMeasurement A x w) bTilde) :\n    ‖WithLp.toLp 2 (bTilde - x)‖ ≤\n      Matrix.l2OpNorm ((gramSubmatrix A (T ∪ Δ))⁻¹ * (colSubmatrix A (T ∪ Δ))ᴴ) *\n        ‖WithLp.toLp 2 w‖ +\n      γ * Real.sqrt Δ.card *\n        Real.sqrt\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

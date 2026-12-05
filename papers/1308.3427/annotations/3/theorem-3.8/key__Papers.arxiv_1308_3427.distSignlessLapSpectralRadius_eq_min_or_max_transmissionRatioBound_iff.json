@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.distSignlessLapSpectralRadius_eq_min_or_max_transmissionRatioBound_iff",
+        "module": "Papers.arxiv_1308_3427.DistanceSignlessBounds"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.distSignlessLapSpectralRadius_eq_min_or_max_transmissionRatioBound_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L772-L778"
+          },
+          "snippet": {
+            "line": 772,
+            "text": "theorem distSignlessLapSpectralRadius_eq_min_or_max_transmissionRatioBound_iff [Nontrivial V]\n    {G : SimpleGraph V} (hG : G.Connected) :\n    (G.distSignlessLapSpectralRadius = minTransmissionRatioBound G ∨\n      G.distSignlessLapSpectralRadius = maxTransmissionRatioBound G) ↔\n      ∀ u v : V, transmissionRatioTerm G u = transmissionRatioTerm G v := by"
+          }
+        }
+      }
+    }
+  ]
+}

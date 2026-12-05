@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section II.A (`preprint_pre.tex:63–108`, Eqs. (1)–(4), Fig. 1)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Complex.halfChannelToUpperHalfPlane",
+        "module": "PaperLib.Analysis.Complex.HalfChannelMap"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Complex.halfChannelToUpperHalfPlane",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L82-L83"
+          },
+          "snippet": {
+            "line": 82,
+            "text": "noncomputable def halfChannelToUpperHalfPlane (z : ℂ) : ℂ :=\n  sin ((π / 2 : ℂ) * z)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

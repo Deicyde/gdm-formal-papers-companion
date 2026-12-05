@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…ecision language for **Theorem 2** (`\\label{lem:twocoupon}`, `main.tex:1138-1140`): instances `(G, s, pNum/pDen, targetNum/targetDen)` with `s ∈ V(G)`, `p ∈ (0, 1)`, `targetDen > 0`, for which” GDM's correspondence table lists it as: Theorem 2 (`main.tex:1138-1140`): NP-hardness of optimal two-coupon `ICM` pricing. GDM's formalization note: **Regularity hypothesis in Appendix 6.1 / Lemma 8 (`main.tex:1014, 1020-1022, 1042, 1108-1132`, `arXiv:0902.3485v1`):** The proof of Lemma 8 (`main.tex:1042, 1126-1128`) assumes every vertex $v \\in V_1$ has exact degree $d$ in $G'$, whereas the setup (`main.tex:1014, 1059`) states only bounded degree $d$. Without $d$-regularity, Lemma 8 does not hold: on an explicit 11-vertex graph of maximum degree $4$, a non-minimum vertex cover of size $4$ strictly outperforms the unique minimum vertex cover of size $3$ (witness: `Papers.arxiv_0902_3485.lemma8_fails_nonregular_bounded_degree`). We therefore prove Lemma 8 (`fourLayer_opt_isMinVertexCover` and `fourLayer_optNonAdaptiveRevenue_eq`) for $d$-regular graphs ($d \\ge 1$) and compose the NP-hardness reduction for Theorem 2 (`twoCouponOptimalStrategy_npHard`) with an explicit polynomial-time $4$-regularization (`FourRegularize.fourRegularize`, using two copies of $H$ linked by `K_{3,4} + (2,3)` gadgets) starting from `ThreeSATThree`. Two minor typographical slips in Appendix 6.1—the swapped `< p` / `≥ p` branches in `main.tex:1020-1022` (compared to the prose at `main.tex:1029-1030`) and \"minimized\" for \"maximized\" at `main.tex:1131`—are likewise aligned with the intended definitions in `twoCouponCostFn` and `fourLayer_opt_isMinVertexCover`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.TwoCouponOptimalStrategy",
+        "module": "Papers.arxiv_0902_3485.Hardness"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.TwoCouponOptimalStrategy",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L228-L236"
+          },
+          "snippet": {
+            "line": 228,
+            "text": "def TwoCouponOptimalStrategy : Set TwoCouponPricingInstance :=\n  {x | ∃ (hs : x.seed ∈ x.graph.vertices)\n      (hp0 : 0 < (x.pNum : ℝ) / (x.pDen : ℝ))\n      (hp1 : (x.pNum : ℝ) / (x.pDen : ℝ) < 1),\n    0 < x.targetDen ∧\n    (x.targetNum : ℝ) / (x.targetDen : ℝ) ≤\n      optNonAdaptiveRevenue\n        (icmBuyerModel.{0} (twoCouponCostFn ((x.pNum : ℝ) / (x.pDen : ℝ)) hp0 hp1))\n        x.graph.induced {⟨x.seed, hs⟩}}"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

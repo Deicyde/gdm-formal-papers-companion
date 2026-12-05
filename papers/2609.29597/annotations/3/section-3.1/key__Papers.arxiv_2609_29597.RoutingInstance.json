@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance",
+        "module": "Papers.arxiv_2609_29597.RoutingDefs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L106-L132"
+          },
+          "snippet": {
+            "line": 106,
+            "text": "structure RoutingInstance (C : Type*) where\n  /-- Planning horizon upper endpoint $T$ defining $\\mathcal{T} = [0, T]$. -/\n  horizon : ℝ\n  /-- Arc-departure domain lower endpoint $a_{\\mathrm{arc}}$. -/\n  arcLower : ℝ\n  /-- Arc-departure domain upper endpoint $T_{\\mathrm{arc}}$. -/\n  arcUpper : ℝ\n  /-- Maximum fleet size $K$. -/\n  fleetBound : ℕ\n  /-- Homogeneous vehicle capacity $Q$. -/\n  capacity : ℝ\n  /-- Upper bound $p$ on the breakpoint count of each arc representation. -/\n  bpBound : ℕ\n  /-- Fixed per-route cost $c_{\\mathrm{fleet}}$ for the fleet-cost duration objective. -/\n  fleetCost : ℝ\n  /-- Demand $q_v$ of vertex `v`. -/\n  demand : Vertex C → ℝ\n  /-- Service duration $s_v$ of vertex `v`. -/\n  service : Vertex C → ℝ\n  /-- Earliest start-of-service timestamp $e_v$ of vertex `v`. -/\n  earliest : Vertex C → ℝ\n  /-- Latest start-of-service timestamp $l_v$ of vertex `v`. -/\n  latest : Vertex C → ℝ\n  /-- Directed arc set $\\mathcal{A} \\subseteq \\mathcal{V} \\times \\mathcal{V}$. -/\n  arcs : Finset (Vertex C × Vertex C)\n  /-- Arc travel time function $\\tau_{ij}$ for vertices `i` and `j`. -/\n  ttf : Vertex C → Vertex C → (ℝ →. ℝ)"
+          }
+        }
+      }
+    }
+  ]
+}

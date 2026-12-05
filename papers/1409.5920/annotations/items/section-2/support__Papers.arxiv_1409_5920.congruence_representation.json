@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 2, first main theorem and proof on $E$ and $F$ (`arXiv:1409.5920v1`, lines 82–89, 109–122): `symmDiff_maxSet_subset_iff_sup_eq`, `lowerSetCongruence`, `congr_bot_of_maxSet_disjoint`, `congr_iff_maxSet_diff`, `congr_Iic_bot_of_congr_bot`, `zeroIdeal`, `congr_bot_iff_le_zeroIdeal`, `lowerSetCongruence_zeroIdeal`…” GDM's correspondence table lists it as: Section 1 (*Introduction*, lines 32–73) & Section 2 setup (lines 74–108); Section 2 (*The Finite Algebras*, Theorem 1, lines 82–123); Section 2 (*The Finite Algebras*, Theorem 2, lines 124–172).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.congruence_representation",
+        "module": "Papers.arxiv_1409_5920.CongruenceRepresentation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.congruence_representation",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L706-L723",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1409.5920/Papers/arxiv_1409_5920/CongruenceRepresentation.lean"
+          },
+          "snippet": {
+            "line": 706,
+            "text": "theorem congruence_representation\n    (hcard : Nat.card {b : B // IsAtom b} = Nat.card (JoinIrred D)) :\n    ∃ m : {b : B // IsAtom b} ≃ JoinIrred D,\n      Nonempty (D ≃o ternaryBinLanguage.Congruence (DistribAlg D)) ∧\n        Function.Surjective (quotientHom m) ∧\n        (∀ x y : DistribAlg D, algSharp x y = algSharp y x ∧\n          algDollar x y = algDollar y x ∧ algJoin x y = algJoin y x) ∧\n        (∀ x y : BoolAtomAlg m, algSharp x y = algSharp y x ∧\n          algDollar x y = algDollar y x ∧ algJoin x y = algJoin y x) ∧\n        (∀ x : DistribAlg D, algSharp x x = x ∧ algDollar x x = x) ∧\n        (∀ x y z : DistribAlg D, algSharp (algSharp x y) z = algSharp x (algSharp y z)) ∧\n        (∀ x y z : BoolAtomAlg m, algSharp (algSharp x y) z = algSharp x (algSharp y z)) ∧\n        (∀ a : BoolAtomAlg m, algSharp (algSharp a a) a = algSharp a a ∧\n          algSharp a a = algDollar a a ∧ algDollar a a = algDollar (algDollar a a) a) ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

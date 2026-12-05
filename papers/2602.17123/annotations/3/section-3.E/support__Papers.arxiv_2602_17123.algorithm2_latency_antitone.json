@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.algorithm2_latency_antitone",
+        "module": "Papers.arxiv_2602_17123.ConvergenceComplexity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.algorithm2_latency_antitone"
+          },
+          "destination": {
+            "fragment": "L258-L261"
+          },
+          "snippet": {
+            "line": 258,
+            "text": "theorem algorithm2_latency_antitone [NeZero K] (alg : Algorithm2Iterate K N net) :\n    Antitone (fun n ↦ maxServiceLatency net (alg.schedule n)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…utput bundle of Algorithm 1: selected pole lists `polesA`, `polesB`, $N$-step approximation `approx` ($\\mathbf{F}_N$), and residual `residual` ($r_N$).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.DiscreteProductAFDResult",
+        "module": "Papers.arxiv_1710_09277.DiscreteAlgorithms"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.DiscreteProductAFDResult",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L337-L345"
+          },
+          "snippet": {
+            "line": 337,
+            "text": "structure DiscreteProductAFDResult (m n : ℕ) where\n  /-- Selected poles $\\mathbf{a} = [a_1, \\dots, a_N]$ in the open unit disc. -/\n  polesA : List (Metric.ball (0 : ℂ) 1)\n  /-- Selected poles $\\mathbf{b} = [b_1, \\dots, b_N]$ in the open unit disc. -/\n  polesB : List (Metric.ball (0 : ℂ) 1)\n  /-- The $N$-level Product AFD approximation matrix $\\mathbf{F}_N$. -/\n  approx : Matrix (Fin m) (Fin n) ℂ\n  /-- The residual matrix $r_N = \\mathbf{F} - \\mathbf{F}_N$. -/\n  residual : Matrix (Fin m) (Fin n) ℂ"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section II.A, Eq. (7): `hypergeomCanonicalCreationTerm`, `hasSum_hypergeomCoherentState_canonicalCreation`, `hasSum_hypergeomCoherentState_canonicalCreation_iff`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.hasSum_hypergeomCoherentState_canonicalCreation",
+        "module": "Papers.arxiv_1910_08180.HypergeomSpecializations"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.hasSum_hypergeomCoherentState_canonicalCreation",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L154-L169",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/HypergeomSpecializations.lean"
+          },
+          "snippet": {
+            "line": 154,
+            "text": "theorem hasSum_hypergeomCoherentState_canonicalCreation {p q : ℕ} {α : Fin p → ℝ} {β : Fin q → ℝ}\n    (hα : ∀ i, 0 < α i) (hβ : ∀ j, 0 < β j)\n    (hprod : ∀ n : ℕ, ∏ i, (ascPochhammer ℝ n).eval (α i) =\n      ∏ j, (ascPochhammer ℝ n).eval (β j)) (z : ℂ) :\n    HasSum (fun n : ℕ ↦ ((Real.sqrt (genHypergeomReal α β (‖z‖ ^ 2)))⁻¹ : ℂ) •\n        hypergeomCanonicalCreationTerm α β z n) (hypergeomCoherentState α β z) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

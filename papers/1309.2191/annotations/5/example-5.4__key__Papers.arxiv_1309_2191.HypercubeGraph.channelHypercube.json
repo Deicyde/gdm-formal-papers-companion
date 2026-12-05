@@ -1,0 +1,55 @@
+{
+  "id": "example-5.4",
+  "kind": "example",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Example 5.4 (`main.tex:464–476`)”",
+  "subject": [
+    {
+      "location": {
+        "page": 13,
+        "rect": [0.09193, 0.19161, 0.81726, 0.06176]
+      },
+      "title": "Example 5.4",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "example-5.4@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph.channelHypercube",
+        "module": "Papers.arxiv_1309_2191.AdditionGraph"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph.channelHypercube",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L573-L604",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1309.2191/Papers/arxiv_1309_2191/AdditionGraph.lean"
+          },
+          "snippet": {
+            "line": 573,
+            "text": "noncomputable def channelHypercube {h : ℕ} (G : HypercubeGraph h)\n    {I I' : Finset (Fin h)} (X Y : Finset G.V)\n    (hX : X ⊆ G.piece I) (hY : Y ⊆ G.piece I') :\n    HypercubeGraph (I' \\ I).card where\n  toDirectedGraph := G.toDirectedGraph.channel X Y\n  idx v := by\n    classical\n    exact Finset.univ.filter fun m : Fin (I' \\ I).card ↦\n      ((channelDiffEquiv I I').symm m).1 ∈ G.idx v.1\n  adj_idx {u v} huv := by\n    classical\n    obtain ⟨i, hi_not, hi_ins⟩ := G.adj_idx huv\n    have hu_btwn := channelVerts_idx_between hX hY u.2\n    have hv_btwn := channelVerts_idx_between hX hY v.2\n    have hi_notI : i ∉ I := fun hmem ↦ hi_not (hu_btwn.1 hmem)\n    have hi_inI' : i ∈ I' := hv_btwn.2 (by rw [hi_ins]; exact Finset.mem_insert_self _ _)\n    let e := channelDiffEquiv I I'\n    let m : Fin (I' \\ I).card := e ⟨i, Finset.mem_sdiff.mpr ⟨hi_inI', hi_notI⟩⟩\n    have hm_val : (e.symm m).1 = i := congrArg Subtype.val (e.symm_apply_apply _)\n    refine ⟨m, ?_, ?_⟩\n    · simp only [Finset.mem_filter, Finset.mem_univ, true_and]\n      rwa [hm_val]\n    · ext k\n      simp only [Finset.mem_insert, Finset.mem_filter, Finset.mem_univ, true_and, hi_ins]\n      constructor\n      · rintro (rfl | hk)\n        · left\n          exact e.symm.injective (Subtype.ext hm_val.symm)\n        · right; exact hk\n      · rintro (rfl | hk)\n        · left; exact hm_val\n        · right; exact hk"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [13]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

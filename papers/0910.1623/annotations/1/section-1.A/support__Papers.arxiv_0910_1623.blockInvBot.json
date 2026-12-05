@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section I-A & Appendix A: Full column rank, $M$, Schur complement & RIP bounds”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.blockInvBot",
+        "module": "Papers.arxiv_0910_1623.Setup"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.blockInvBot",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L773-L775"
+          },
+          "snippet": {
+            "line": 773,
+            "text": "noncomputable def blockInvBot [Fintype I] [DecidableEq I] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T Δ : Finset J) : Matrix Δ Δ 𝕜 :=\n  (schurComplMatrix A T Δ)⁻¹"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

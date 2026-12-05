@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Piecewise linear B-spline tight frame (Eqs. (1)–(2), lines 218–256): `bSpline1DFilter`, `bSpline1DAnalysisMatrix`, `isTightFrameAnalysis_bSpline1DAnalysisMatrix`, `bSpline2DAnalysisMatrix`, `isTightFrameAnalysis_bSpline2DAnalysisMatrix`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.isTightFrameAnalysis_bSpline2DAnalysisMatrix",
+        "module": "Papers.arxiv_1109_0217.Shrinkage"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.isTightFrameAnalysis_bSpline2DAnalysisMatrix",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L588-L592"
+          },
+          "snippet": {
+            "line": 588,
+            "text": "theorem isTightFrameAnalysis_bSpline2DAnalysisMatrix (nr nc : ℕ) :\n    IsTightFrameAnalysis (bSpline2DAnalysisMatrix nr nc) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

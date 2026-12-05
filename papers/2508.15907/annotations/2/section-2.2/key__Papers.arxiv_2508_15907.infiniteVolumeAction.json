@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “§2.2 Corollary (i) infinite-volume dynamics”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.infiniteVolumeAction",
+        "module": "Papers.arxiv_2508_15907.FiniteRangeDynamics"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.infiniteVolumeAction",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L880-L889",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/FiniteRangeDynamics.lean"
+          },
+          "snippet": {
+            "line": 880,
+            "text": "noncomputable def infiniteVolumeAction [NeZero q] (R : ℕ)\n    (h : Lattice D → Matrix (Fin q) (Fin q) ℂ) (hh : ∀ x, (h x).IsHermitian)\n    (v : (x : Lattice D) → LocalAlg (latticeBall R x) q) (hv : ∀ x, (v x).IsHermitian)\n    {C_int : ℝ} (hCint : 0 < C_int)\n    (hnorm_h : ∀ x, ‖h x‖ ≤ C_int) (hnorm_v : ∀ x, ‖v x‖ ≤ C_int) :\n    TauCeti.CStarAction (Multiplicative ℝ)\n      (CStarAlgebra.QuasiLocalSpinAlgebra (Lattice D) (Fin q)) :=\n  CStarAlgebra.cstarActionOfUniformCauchyOnDense\n    (CStarAlgebra.dense_iUnion_range_embedLocalSpin (L := Lattice D) (S := Fin q))\n    (fun a _ T ↦ uniformCauchySeqOn_finiteVolumeAction R h hh v hv hCint hnorm_h hnorm_v a T)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

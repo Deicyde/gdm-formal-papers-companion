@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README says: “**Eq. (32)**: ${}_1^k F_0^j(1, \\cdot; |z|^2) = \\frac{|z|^{2j}}{1 - |z|^{2k}}$ requires $0 \\le j < k$ and $|z| < 1$ (`susskindGlogower_kHypercatNorm_eq_div`).” GDM's formalization notes: ### 7. Normalization prefactors in Section III.A (Eq. 30, $k = 2$ Perelomov, and Eq. 32) ¶ **Compiled location**: Section III.A, Eq. (30) (`GCS190910.tex:508–510`), unnumbered $k = 2$ Perelomov display (`GCS190910.tex:521–529`), and Eq. (32) (`GCS190910.tex:531–533`). ¶ **Eq. (32)**: ${}_1^k F_0^j(1, \\cdot; |z|^2) = \\frac{|z|^{2j}}{1 - |z|^{2k}}$ requires $0 \\le j < k$ and $|z| < 1$ (`susskindGlogower_kHypercatNorm_eq_div`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.susskindGlogower_kHypercatNorm_eq_div",
+        "module": "Papers.arxiv_1910_08180.KHypercatAppendixB"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.susskindGlogower_kHypercatNorm_eq_div"
+          },
+          "destination": {
+            "fragment": "L828-L841"
+          },
+          "snippet": {
+            "line": 828,
+            "text": "theorem susskindGlogower_kHypercatNorm_eq_div {k : ℕ} (hk : 1 ≤ k) (j : ℕ) {x : ℝ}\n    (hx0 : 0 ≤ x) (hx1 : x < 1) :\n    kHypercatNorm ![1] ![] k j x = x ^ j / (1 - x ^ k) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

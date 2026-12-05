@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section V, lines 346–352 (Time-switching benchmark): `timeSwitchingCov`, `timeSwitchingRate`, `timeSwitchingEnergy`, `timeSwitchingCrb`, `timeSwitchingTriple_mem_creRegion`, `timeSwitchingCov_mem_p1Feasible`, `timeSwitchingRate_le_p1OptVal`, `timeSwitchingRate_le_p1OptVal_of_crb_le_energy_ge`.” GDM's correspondence table lists it as: Section V (benchmarks & LoS geometry).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.timeSwitchingCrb",
+        "module": "Papers.arxiv_2210_16716.Benchmarks"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.timeSwitchingCrb",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L136-L139",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/Benchmarks.lean"
+          },
+          "snippet": {
+            "line": 136,
+            "text": "noncomputable def timeSwitchingCrb {NID NEH M : ℕ} (NS : ℕ)\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    (theta : ℝ) (alpha : ℂ) (L : ℕ) (sigmaSSq sigmaIDSq P t_ID t_EH t_S : ℝ) : ℝ :=\n  crb NS M theta alpha L sigmaSSq (timeSwitchingCov H_ID H_EH theta sigmaIDSq P t_ID t_EH t_S)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.erratum_td_timeAvg_lt_fd",
+        "module": "Papers.arxiv_2101_11957.TradeoffComparison"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.erratum_td_timeAvg_lt_fd",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L593-L612",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/TradeoffComparison.lean"
+          },
+          "snippet": {
+            "line": 593,
+            "text": "theorem erratum_td_timeAvg_lt_fd {Nt K : ℕ} {Pt α : ℝ} (hNt : 0 < Nt) (hK : 0 < K)\n    (hPt : 0 < Pt) (hα_gt : 1 / 2 < α) (hα_le : α ≤ 1) (δ θm : ℝ) :\n    sSup {p : ℝ | ∃ Rtd : Matrix (Fin Nt) (Fin Nt) ℂ, IsTDRadarFeasible Nt Pt Rtd ∧\n        p = tdProbingPower α (ulaSteeringVec Nt δ θm) Rtd} <\n      sSup {p : ℝ | ∃ Rfd : Matrix (Fin Nt) (Fin Nt) ℂ, IsFDRadarFeasible Nt Pt Rfd ∧\n        p = fdProbingPower (ulaSteeringVec Nt δ θm) Rfd} ∧\n    sSup {p : ℝ | ∃ Rtd : Matrix (Fin Nt) (Fin Nt) ℂ, IsTDRadarFeasible Nt Pt Rtd ∧\n        p = tdProbingPower α (ulaSteeringVec Nt δ θm) Rtd} <\n      sSup {p : ℝ | ∃ Pshared : Matrix (Fin Nt) (Fin K) ℂ, IsSharedFeasible Nt K Pt Pshared ∧\n        p = sharedProbingPower (ulaSteeringVec Nt δ θm) Pshared} := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "theorem-4.5",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Theorem 4.5” GDM's correspondence table lists it as: Theorem 4.5 (`L595-610`).",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.09804, 0.33249, 0.84205, 0.10859]
+      },
+      "title": "Theorem 4.5",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-4.5@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.thm_4_5",
+        "module": "Papers.arxiv_1701_01282.CompletelyRegular"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.thm_4_5",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L144-L199",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/CompletelyRegular.lean"
+          },
+          "snippet": {
+            "line": 144,
+            "text": "theorem thm_4_5 :\n    List.TFAE\n      [ IsCompletelyRegularOrderedSemigroup S,\n        ∀ a : S,\n          a ∈ downClosure {z : S | ∃ s : S, z = (a * a) * s * a} ∩\n            downClosure {z : S | ∃ s : S, z = a * s * (a * a)},\n        ∀ a : S,\n          a ∈ downClosure {z : S | ∃ s : S, z = (a * a) * s * a} ∩\n            downClosure {z : S | ∃ s : S, z = s * (a * a)},\n        ∀ a : S,\n          a ∈ downClosure {z : S | ∃ s : S, z = a * s * (a * a)} ∩\n            downClosure {z : S | ∃ s : S, z = (a * a) * s},\n        IsRegularOrderedSemigroup S ∧\n          ∀ a : S,\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

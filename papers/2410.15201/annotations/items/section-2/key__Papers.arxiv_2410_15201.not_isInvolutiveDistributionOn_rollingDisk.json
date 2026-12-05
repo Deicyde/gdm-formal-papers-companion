@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.not_isInvolutiveDistributionOn_rollingDisk",
+        "module": "Papers.arxiv_2410_15201.EhresmannAndConstraints"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.not_isInvolutiveDistributionOn_rollingDisk",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1039-L1063"
+          },
+          "snippet": {
+            "line": 1039,
+            "text": "theorem not_isInvolutiveDistributionOn_rollingDisk {R : ℝ} (hR : R ≠ 0)\n    {U : Set (Fin 4 → ℝ)} (hU : IsOpen U) (hUne : U.Nonempty) :\n    ¬ IsInvolutiveDistributionOn 𝓘(ℝ, Fin 4 → ℝ) (rollingDiskDistribution R) U := by"
+          }
+        }
+      }
+    }
+  ]
+}

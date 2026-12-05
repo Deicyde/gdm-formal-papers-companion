@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “`\\label{lem 2.3}` (lines 385–389): `two_mul_card_sub_one_le_distSignlessLapSpectralRadius`, `card_sub_two_le_distSignlessLapEigenvalues`, `distSignlessLapEigenvalues_one_eq_card_sub_two_iff_eq_top`, `distSignlessLapEigenvalues_one_eq_card_sub_two_iff_iso_completeGraph`.” GDM's formalization notes: ### 4. Section 3, Lemma 3.3 (`\\label{lem 2.3}`, lines 385–389): Typographical `\\geq` in the Second-Eigenvalue Rigidity of $K_n$ ¶ Lemma 3.3 (citing Aouchiche and Hansen, *Linear Algebra Appl.* 439 (2013) 21–33) states that for a connected graph $G$ on $n \\ge 2$ vertices, $\\delta_1^Q(G) \\ge 2(n - 1)$ and $\\delta_i^Q(G) \\ge n - 2$ for all $2 \\le i \\le n$, followed by: ¶ In the `\"Moreover\"` clause, `\\geq` is printed in place of `=`. Because $\\delta_2^Q(G) \\ge n - 2$ holds for every connected graph on $n \\ge 2$ vertices by the first sentence of Lemma 3.3, any connected non-complete graph such as $P_3$ (`SimpleGraph.pathGraph 3`, where $\\delta_2^Q(P_3) = \\frac{7 - \\sqrt{17}}{2} > 1 = 3 - 2$) satisfies $\\delta_2^Q(P_3) \\ge n - 2$ without being complete.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.distSignlessLapEigenvalues_one_eq_card_sub_two_iff_iso_completeGraph",
+        "module": "Papers.arxiv_1308_3427.DistancePreliminaries"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.distSignlessLapEigenvalues_one_eq_card_sub_two_iff_iso_completeGraph"
+          },
+          "destination": {
+            "fragment": "L1326-L1336"
+          },
+          "snippet": {
+            "line": 1326,
+            "text": "theorem distSignlessLapEigenvalues_one_eq_card_sub_two_iff_iso_completeGraph [DecidableEq V]\n    {G : SimpleGraph V} (hG : G.Connected) (hn : 2 ≤ Fintype.card V) :\n    distSignlessLapEigenvalues G ⟨1, hn⟩ = (Fintype.card V : ℝ) - 2 ↔\n      Nonempty (G ≃g SimpleGraph.completeGraph (Fin (Fintype.card V))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

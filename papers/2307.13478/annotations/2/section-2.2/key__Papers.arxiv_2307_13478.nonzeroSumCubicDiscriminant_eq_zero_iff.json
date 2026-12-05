@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “The discriminant $\\Delta(\\gamma)$ vanishes iff $\\gamma = 0$ or $\\gamma = 1$ (Section 2.2)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_13478.nonzeroSumCubicDiscriminant_eq_zero_iff",
+        "module": "Papers.arxiv_2307_13478.NonzeroCirculation"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_13478.nonzeroSumCubicDiscriminant_eq_zero_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L812-L816",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.13478/Papers/arxiv_2307_13478/NonzeroCirculation.lean"
+          },
+          "snippet": {
+            "line": 812,
+            "text": "theorem nonzeroSumCubicDiscriminant_eq_zero_iff (γ : ℝ) :\n    nonzeroSumCubicDiscriminant γ = 0 ↔ γ = 0 ∨ γ = 1 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

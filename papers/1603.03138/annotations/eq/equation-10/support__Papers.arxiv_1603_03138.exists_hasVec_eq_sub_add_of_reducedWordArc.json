@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…rc-colored form of Theorem 4.2 (Equation (10)): along any color-`c` arc from `a` to `b` in the reduced-expression graph, there exists `p' ∈ colorToConjClass cs c` such that `hasVec cs b.1 = hasVec cs a.1 -” GDM's correspondence table lists it as: Section 4 main identity (Theorem 4.2, Equation (10)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.exists_hasVec_eq_sub_add_of_reducedWordArc",
+        "module": "Papers.arxiv_1603_03138.HasVector"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.exists_hasVec_eq_sub_add_of_reducedWordArc"
+          },
+          "destination": {
+            "fragment": "L375-L386"
+          },
+          "snippet": {
+            "line": 375,
+            "text": "theorem exists_hasVec_eq_sub_add_of_reducedWordArc {w : W} {a b : ReducedWord cs w}\n    {c : BraidColor cs} (harc : ReducedWordArc cs a b c) :\n    ∃ p' : conjBraidPairs cs,\n      p' ∈ colorToConjClass cs c ∧\n      hasVec cs b.1 =\n        hasVec cs a.1 - Finsupp.single p' 1 +\n          Finsupp.single ⟨p'.1.swap, (conjBraidPairs_swap_iff cs).mpr p'.2⟩ 1 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

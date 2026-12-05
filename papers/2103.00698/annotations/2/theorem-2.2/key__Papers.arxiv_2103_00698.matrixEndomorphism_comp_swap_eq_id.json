@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “**Theorem 2.2(ii)**: `vertex_mul_matrixEndomorphism_entries_eq`, `matrixEndomorphism_comp_swap_eq_id`, `matrixEndomorphism_surjective`, `matrixEndomorphism_injective`, `matrixAutomorphism`, and `matrixAutomorphism_symm`.” GDM's correspondence table lists it as: Theorem 2.2(i)–(ii) (L137–257).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.matrixEndomorphism_comp_swap_eq_id",
+        "module": "Papers.arxiv_2103_00698.MatrixEndomorphisms"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.matrixEndomorphism_comp_swap_eq_id",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L398-L448"
+          },
+          "snippet": {
+            "line": 398,
+            "text": "theorem matrixEndomorphism_comp_swap_eq_id (hfix : MatrixEntriesFix e he P Q hwP hwQ hwPQ hwQP) :\n    (matrixEndomorphism e he P Q hwP hwQ hwPQ hwQP).comp\n      (matrixEndomorphism e he Q P hwQ hwP hwQP hwPQ) =\n        NonUnitalAlgHom.id K (RowFiniteLeavittPathAlgebra K V) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

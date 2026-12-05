@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README table says: “Lemma 4.11 (`L745-766`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.exists_mem_idempotentGroupComponent",
+        "module": "Papers.arxiv_1701_01282.CompletelyRegularStructure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.exists_mem_idempotentGroupComponent"
+          },
+          "destination": {
+            "fragment": "L151-L154"
+          },
+          "snippet": {
+            "line": 151,
+            "text": "theorem exists_mem_idempotentGroupComponent [IsCompletelyRegularOrderedSemigroup S] (a : S) :\n    ∃ e ∈ orderedIdempotents S, a ∈ idempotentGroupComponent e := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

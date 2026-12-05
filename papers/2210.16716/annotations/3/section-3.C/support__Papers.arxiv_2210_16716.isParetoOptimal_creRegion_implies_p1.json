@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section III-C (`\\label{R}`–`\\label{Rc}`): `p1Feasible`, `p1SchurFeasible`, `p1OptVal`, `p1_optimal_achieves_boundary`, `isParetoOptimal_creRegion_implies_p1`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.isParetoOptimal_creRegion_implies_p1",
+        "module": "Papers.arxiv_2210_16716.EdgesAndP1"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.isParetoOptimal_creRegion_implies_p1",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L808-L847",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/EdgesAndP1.lean"
+          },
+          "snippet": {
+            "line": 808,
+            "text": "theorem isParetoOptimal_creRegion_implies_p1 {NID NEH M : ℕ} (NS : ℕ)\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    (theta : ℝ) (alpha : ℂ) (L : ℕ) (sigmaSSq sigmaIDSq P : ℝ)\n    {pt : ℝ × ℝ × ℝ}\n    (hpareto : IsParetoOptimal (creRegion NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P) pt) :\n    ∃ S_opt ∈ p1Feasible NS H_EH theta alpha L sigmaSSq P pt.2.2 pt.1,\n      IsMaxOn (achievableRate H_ID sigmaIDSq)\n        (p1Feasible NS H_EH theta alpha L sigmaSSq P pt.2.2 pt.1) S_opt ∧\n      pt.2.1 = achievableRate H_ID sigmaIDSq S_opt ∧\n      pt.2.1 = p1OptVal NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P pt.2.2 pt.1 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

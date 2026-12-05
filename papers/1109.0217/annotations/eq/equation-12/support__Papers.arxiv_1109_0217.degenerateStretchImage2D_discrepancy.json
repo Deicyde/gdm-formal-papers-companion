@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “**Step (ii) contrast-stretch degeneracy and exterior pixels (Eqs. (11)–(13))**: $M_i$ and $m_i$ in Eq. (11) are taken over $j \\in \\Lambda^{(i)}$ in $[\\alpha_i, \\beta_i]$, whereas Eq. (12) applies $(f^{(i)}_j - m_i) / (M_i - m_i)$ to all $j \\in \\Omega$ in $[\\alpha_i, \\beta_i]$. A nonempty active slice in $\\Lambda^{(i)}…” GDM's formalization note: ### 1. Step (ii) Contrast-Stretch Degeneracy and Exterior Pixels (Eqs. (11)–(13), lines 439–473)",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.degenerateStretchImage2D_discrepancy",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.degenerateStretchImage2D_discrepancy",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L803-L828"
+          },
+          "snippet": {
+            "line": 803,
+            "text": "theorem degenerateStretchImage2D_discrepancy :\n    let Λ₀ := initialBoundarySet2D (3 / 1000) degenerateStretchImage2D\n    HasUnitDynamicRange degenerateStretchImage2D ∧\n      (∃ p, degenerateStretchImage2D p = 0) ∧ (∃ p, degenerateStretchImage2D p = 1) ∧\n      Λ₀.Nonempty ∧\n      (∃ p ∈ Λ₀, boundaryAlpha Λ₀ degenerateStretchImage2D < degenerateStretchImage2D p ∧\n        degenerateStretchImage2D p < boundaryBeta Λ₀ degenerateStretchImage2D) ∧\n      (activeRangeSet Λ₀ degenerateStretchImage2D).Nonempty ∧\n      boundaryMin Λ₀ degenerateStretchImage2D = 1 / 2 ∧\n      boundaryMax Λ₀ degenerateStretchImage2D = 1 / 2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

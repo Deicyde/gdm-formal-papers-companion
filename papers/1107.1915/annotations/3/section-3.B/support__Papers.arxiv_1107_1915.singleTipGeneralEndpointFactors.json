@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.singleTipGeneralEndpointFactors",
+        "module": "Papers.arxiv_1107_1915.InterfaceExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.singleTipGeneralEndpointFactors",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L233-L250"
+          },
+          "snippet": {
+            "line": 233,
+            "text": "theorem singleTipGeneralEndpointFactors {a d : Fin 3 → ℝ}\n    (ha01 : a 0 < a 1) (ha12 : a 1 < a 2) (hd1 : d 1 = -1)\n    (hsum : SatisfiesLinearMomentSumRules a d) :\n    d 0 = (a 2 - a 1) / (a 2 - a 0) ∧\n      d 2 = (a 1 - a 0) / (a 2 - a 0) ∧\n      0 < d 0 ∧ 0 < d 2 ∧ d 0 + d 2 = 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

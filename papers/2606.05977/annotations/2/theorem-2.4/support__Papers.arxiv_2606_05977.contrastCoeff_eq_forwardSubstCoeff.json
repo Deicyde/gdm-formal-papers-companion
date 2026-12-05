@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.contrastCoeff_eq_forwardSubstCoeff",
+        "module": "Papers.arxiv_2606_05977.Reconstruction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.contrastCoeff_eq_forwardSubstCoeff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L612-L619"
+          },
+          "snippet": {
+            "line": 612,
+            "text": "theorem contrastCoeff_eq_forwardSubstCoeff {κ R : ℝ} (hκ : 0 < κ) (hR : 0 < R)\n    (c : EuclideanSpace ℝ (Fin 2)) (q : Lp ℂ 2 (volume.restrict (Metric.ball c R)))\n    (j : ℤ) (k : ℕ) :\n    contrastCoeff R hR c κ q j k =\n      forwardSubstCoeff κ R (bornDataMatrix R c κ q) j k :="
+          }
+        }
+      }
+    }
+  ]
+}

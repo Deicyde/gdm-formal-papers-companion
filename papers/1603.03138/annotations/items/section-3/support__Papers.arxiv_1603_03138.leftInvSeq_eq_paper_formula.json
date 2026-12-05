@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.leftInvSeq_eq_paper_formula",
+        "module": "Papers.arxiv_1603_03138.Inversions"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.leftInvSeq_eq_paper_formula"
+          },
+          "destination": {
+            "fragment": "L327-L330"
+          },
+          "snippet": {
+            "line": 327,
+            "text": "theorem leftInvSeq_eq_paper_formula (a : List B) (i : ℕ) (hi : i < a.length) :\n    (cs.leftInvSeq a)[i]'(by simpa using hi) =\n      cs.wordProd (a.take i) * cs.simple a[i] * (cs.wordProd (a.take i))⁻¹ :="
+          }
+        }
+      }
+    }
+  ]
+}

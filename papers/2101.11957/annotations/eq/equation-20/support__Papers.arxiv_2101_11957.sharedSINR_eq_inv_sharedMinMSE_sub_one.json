@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedSINR_eq_inv_sharedMinMSE_sub_one",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedSINR_eq_inv_sharedMinMSE_sub_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L241-L245"
+          },
+          "snippet": {
+            "line": 241,
+            "text": "theorem sharedSINR_eq_inv_sharedMinMSE_sub_one {Nt K : ℕ} (hcheck : Fin K → Fin Nt → ℂ)\n    (Pcheck : Matrix (Fin Nt) (Fin K) ℂ) (k : Fin K) :\n    sharedSINR hcheck Pcheck k = (sharedMinMSE hcheck Pcheck k)⁻¹ - 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

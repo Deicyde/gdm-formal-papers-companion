@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…ormalized discrete 2D inner product $\\frac{1}{mn} \\sum_{p, q} \\overline{\\mathbf{A}[p, q]} \\mathbf{B}[p, q]$ on `Matrix (Fin m) (Fin n) ℂ` (Section II-A, eq. (7) `\\label{innp2}`).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.discreteMatrixInner",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.discreteMatrixInner"
+          },
+          "destination": {
+            "fragment": "L766-L767",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1710.09277/Papers/arxiv_1710_09277/ProductAFDAndGreedy2D.lean"
+          },
+          "snippet": {
+            "line": 766,
+            "text": "def discreteMatrixInner {m n : ℕ} (A B : Matrix (Fin m) (Fin n) ℂ) : ℂ :=\n  ((m * n : ℂ))⁻¹ * ∑ p : Fin m, ∑ q : Fin n, starRingEnd ℂ (A p q) * B p q"
+          }
+        }
+      }
+    }
+  ]
+}

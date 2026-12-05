@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…ontravariant functor $\\mathbf{States} : \\mathbf{C^*\\text{-}Alg}^{\\mathrm{op}} \\to \\mathcal{CAT}$ (Remark 7.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.StateFunctor",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.StateFunctor",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L370-L384"
+          },
+          "snippet": {
+            "line": 370,
+            "text": "noncomputable def StateFunctor : CAlg.{0}ᵒᵖ ⥤ Cat.{0, 1} where\n  obj A := Cat.of (StateCat A.unop)\n  map f := (stateMap f.unop).toCatHom\n  map_id _ := by\n    apply Cat.ext\n    refine Functor.hext (fun ω ↦ ?_) (fun {ω₁ ω₂} h ↦ ?_)\n    · exact StateCat.ext (StateObj.ext (DFunLike.ext _ _ fun _ ↦ rfl))\n    · exact heq_stateHom (StateCat.ext (StateObj.ext (DFunLike.ext _ _ fun _ ↦ rfl)))\n        (StateCat.ext (StateObj.ext (DFunLike.ext _ _ fun _ ↦ rfl))) _ _\n  map_comp _ _ := by\n    apply Cat.ext\n    refine Functor.hext (fun ω ↦ ?_) (fun {ω₁ ω₂} h ↦ ?_)\n    · exact StateCat.ext (StateObj.ext (DFunLike.ext _ _ fun _ ↦ rfl))\n    · exact heq_stateHom (StateCat.ext (StateObj.ext (DFunLike.ext _ _ fun _ ↦ rfl)))\n        (StateCat.ext (StateObj.ext (DFunLike.ext _ _ fun _ ↦ rfl))) _ _",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

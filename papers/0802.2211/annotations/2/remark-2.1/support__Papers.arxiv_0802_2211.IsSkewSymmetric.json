@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “**Remark 2.1 (`\\label{r.2}`, DBC as a subcase of PBC for `α = 0`)**: when `α = 0` and `φ₀` is odd, the periodic Theorem 2.1 trajectory `z` in `PhaseSpace N s 0` preserves `IsSkewSymmetric` on `[-T / μ², T / μ²]` and projects via `dbcProject` to the unique exact solution `dbcProject ∘ z` of the intrinsic Dirichlet Hami…” GDM's correspondence table lists it as: `Theorem 2.1` & `Remark 2.1`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.IsSkewSymmetric",
+        "module": "Papers.arxiv_0802_2211.KleinGordonHamiltonian"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.IsSkewSymmetric",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L370-L372",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/KleinGordonHamiltonian.lean"
+          },
+          "snippet": {
+            "line": 370,
+            "text": "def IsSkewSymmetric {N : ℕ} {s σ : ℝ} (z : PhaseSpace N s σ) : Prop :=\n  ∀ j : LatticeIdx N, toSiteSeq z.1 (reflectIdx N j) = -toSiteSeq z.1 j ∧\n    toSiteSeq z.2 (reflectIdx N j) = -toSiteSeq z.2 j",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

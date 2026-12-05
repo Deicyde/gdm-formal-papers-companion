@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.exists_gaussianTranslateLp_sum_lt",
+        "module": "Papers.arxiv_0805_3795.MainTheorem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.exists_gaussianTranslateLp_sum_lt"
+          },
+          "destination": {
+            "fragment": "L631-L641"
+          },
+          "snippet": {
+            "line": 631,
+            "text": "theorem exists_gaussianTranslateLp_sum_lt\n    (f : Lp ℝ 2 (volume : Measure ℝ)) {ε : ℝ} (hε : 0 < ε) :\n    ∃ t > 0, ∃ N : ℕ, ∃ a : ℕ → ℝ,\n      ‖f - ∑ n ∈ Finset.range (N + 1), a n • gaussianTranslateLp ((n : ℝ) * t)‖ < ε := by"
+          }
+        }
+      }
+    }
+  ]
+}

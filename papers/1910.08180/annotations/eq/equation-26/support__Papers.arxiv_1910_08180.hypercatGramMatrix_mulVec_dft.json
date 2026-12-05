@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.hypercatGramMatrix_mulVec_dft",
+        "module": "Papers.arxiv_1910_08180.KHypercatStates"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.hypercatGramMatrix_mulVec_dft",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L536-L744"
+          },
+          "snippet": {
+            "line": 536,
+            "text": "theorem hypercatGramMatrix_mulVec_dft {p q : ℕ} {α : Fin p → ℝ} {β : Fin q → ℝ}\n    (hα : ∀ i, 0 < α i) (hβ : ∀ m, 0 < β m) {k : ℕ} (hk : 1 ≤ k) {z : ℂ}\n    (hsum : Summable (fun n : ℕ ↦ (‖z‖ ^ 2) ^ n / hypergeomRho α β n)) (j : Fin k) :\n    (hypercatGramMatrix α β k z).mulVec (dftVector k j) =\n      ((k : ℂ) * (kHypercatNorm α β k j.1 (‖z‖ ^ 2) : ℂ) /\n          (genHypergeomReal α β (‖z‖ ^ 2) : ℂ)) •\n        dftVector k j := by"
+          }
+        }
+      }
+    }
+  ]
+}

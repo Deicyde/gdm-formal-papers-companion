@@ -1,0 +1,40 @@
+{
+  "id": "equation-13",
+  "kind": "equation",
+  "note": "GDM's module doc says: “Received power, MSE, MMSE equalizer, and MMSE (Eqs. (11)–(13)): `sepTotalRxPower`, `sepMSE`, `sepMMSEEqualizer`, `sepMinMSE`, `isLeast_range_sepMSE`, `sepSINR_eq_inv_sepMinMSE_sub_one`, `sepRate_eq_neg_logb_sepMinMSE`.” GDM's correspondence table lists it as: Section IV.A (Eqs. (11)–(18), Algorithm 1).",
+  "subject": {
+    "location": {
+      "page": 4,
+      "rect": [0.51273, 0.46167, 0.42708, 0.02215]
+    },
+    "title": "(13)",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "equation-13@0"
+      }
+    }
+  },
+  "object": {
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/SeparatedWMMSE.lean"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

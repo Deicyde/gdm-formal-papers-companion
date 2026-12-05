@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.canonical_projectorSymbol_secondDeriv_eq_zero_iff",
+        "module": "Papers.arxiv_1910_08180.StatisticalProperties"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.canonical_projectorSymbol_secondDeriv_eq_zero_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L569-L577"
+          },
+          "snippet": {
+            "line": 569,
+            "text": "theorem canonical_projectorSymbol_secondDeriv_eq_zero_iff {k : ℕ} (hk : 2 ≤ k) {x : ℝ}\n    (hx : 0 < x) :\n    iteratedDeriv 2 (projectorSymbol (![] : Fin 0 → ℝ) (![] : Fin 0 → ℝ) k) x = 0 ↔\n      x = (k : ℝ) - 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

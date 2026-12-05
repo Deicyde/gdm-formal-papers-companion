@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.signlessMadenBound_starGraph",
+        "module": "Papers.arxiv_1308_3427.SignlessLaplacianBounds"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.signlessMadenBound_starGraph"
+          },
+          "destination": {
+            "fragment": "L672-L678"
+          },
+          "snippet": {
+            "line": 672,
+            "text": "theorem signlessMadenBound_starGraph {n : ℕ} [NeZero n] (hn : 2 ≤ n) :\n    signlessMadenBound (SimpleGraph.starGraph (0 : Fin n)) = (n : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

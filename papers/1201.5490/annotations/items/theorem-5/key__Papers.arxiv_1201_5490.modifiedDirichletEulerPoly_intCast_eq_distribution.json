@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedDirichletEulerPoly_intCast_eq_distribution",
+        "module": "Papers.arxiv_1201_5490.Combinatorial"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedDirichletEulerPoly_intCast_eq_distribution"
+          },
+          "destination": {
+            "fragment": "L619-L724"
+          },
+          "snippet": {
+            "line": 619,
+            "text": "theorem modifiedDirichletEulerPoly_intCast_eq_distribution (hp2 : p ≠ 2) {d : ℕ} (hd : Odd d)\n    (χ : DirichletCharacter K d) (q q_α w : K) (hq : ‖q - 1‖ < 1)\n    (hq_α : ‖1 - q_α‖ < Padic.expRadius p) (hw : ‖w - 1‖ < 1) (n : ℕ) (m : ℤ)\n    (hm : ∀ a ∈ Finset.range d,\n      ‖((((m + a : ℚ) / d : ℚ) : K))‖ * ‖1 - q_α ^ d‖ < Padic.expRadius p) :\n    QAnalogue.qInt (-q) d *\n        modifiedDirichletEulerPoly p hp2 hd χ q q_α w hq\n          (by rw [norm_sub_rev]; exact hq_α.trans Padic.expRadius_lt_one) hw n (m : ℤ_[p]) =\n      QAnalogue.qInt q_α d ^ n * ∑ a ∈ (Finset.range d).attach, (-1 : K) ^ a.1 * w ^ a.1 *\n        χ a.1 *\n        modifiedEulerPolyRat p hp2 (q ^ d) (q_α ^ d) (w ^ d)\n          (by simpa only [zpow_natCast] using PadicInt.norm_zpow_sub_one_lt_one hq d)\n          (Padic.norm_one_sub_pow_lt_expRadius hq_α d)\n          (by simpa only [zpow_natCast] using PadicInt.norm_zpow_sub_one_lt_one hw d)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

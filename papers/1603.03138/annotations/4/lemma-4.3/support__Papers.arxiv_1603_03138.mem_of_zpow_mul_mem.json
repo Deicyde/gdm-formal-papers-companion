@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 4 lemmas (Lemmas 4.3, 4.4)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.mem_of_zpow_mul_mem",
+        "module": "Papers.arxiv_1603_03138.DihedralLemmas"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.mem_of_zpow_mul_mem"
+          },
+          "destination": {
+            "fragment": "L46-L66"
+          },
+          "snippet": {
+            "line": 46,
+            "text": "theorem mem_of_zpow_mul_mem {G : Type*} [Group G] (H : Subgroup G) {u v : G} {g : ℤ}\n    (h1 : (u * v) ^ (g - 1) * u ∈ H) (h2 : (u * v) ^ g * u ∈ H) :\n    u ∈ H ∧ v ∈ H := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

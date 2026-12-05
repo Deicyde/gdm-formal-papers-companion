@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “**Universal encoding protocols (Theorem 3 & Section IV binary comparison)**: `Protocol.ofHasAPSumsetCover`, `Protocol.toUniversal`, `Protocol.toUniversalWorstCase`, `exists_universalEncodingSeq_of_coeffSetFp`, `isFeasiblePair_mul_pComplexity`, `isFeasiblePair_mul_ncard_sub_one`, plus the $p = 2$ `{-1, 1}` universal sc…” GDM's correspondence table lists it as: **Section III-B, Proposition 1** & **Section IV** 3-AP equivalence; **Section III-B, Def. 2**, **Example 2**, **Lemma 1**, **Theorem 3**, **Section IV** complexity evaluations; **Section IV.4, Proposition 2**, amalgamated codes $\\mathcal{C}_i$ + Note 3, and **Section IV / Figure 1** comparisons.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.Protocol.ofHasAPSumsetCover",
+        "module": "Papers.arxiv_2405_05845.CoefficientComplexity"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.Protocol.ofHasAPSumsetCover",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L526-L553",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2405.05845/Papers/arxiv_2405_05845/CoefficientComplexity.lean"
+          },
+          "snippet": {
+            "line": 526,
+            "text": "noncomputable def Protocol.ofHasAPSumsetCover {p k n ℓ θ : ℕ} {A : Set ℝ} (hp : Odd p)\n    (hcov : HasAPSumsetCover p A θ) (P : Protocol (coeffSetFp p) k n ℓ) :\n    Protocol A k (n + 1) (θ * ℓ + 1) where\n  encodingMatrix := adjoinOnesMatrix P.encodingMatrix\n  isSystematic := P.isSystematic.adjoinOnes\n  recover := by\n    classical\n    intro w hw\n    obtain ⟨-, S_ap, hS_ap, hA_sub⟩ := hcov\n    have hdecomp : ∀ j : Fin k, ∃ f : Fin θ → ℝ, (∀ t, f t ∈ S_ap t) ∧ w j = ∑ t, f t :=\n      fun j ↦ mem_sumsetCover.mp (hA_sub (hw j))\n    choose f hf_mem hf_sum using hdecomp\n    have hap : ∀ t : Fin θ, ∃ a d : ℝ, 0 < d ∧ S_ap t =\n        Set.range (fun i : Fin p ↦ a + (i.1 : ℝ) * d) :=\n      fun t ↦ isArithmeticProgressionOfCard_iff.mp (hS_ap t)\n    choose a d _ hSt_eq using hap\n    have hidx : ∀ t : Fin θ, ∀ j : Fin k, ∃ i : Fin p, a t + (i.1 : ℝ) * d t = f j t :=\n      fun t j ↦ Set.mem_range.mp (hSt_eq t ▸ hf_mem j t)\n    choose idx hidx_eq using fun t j ↦ hidx t j\n    let w_comp : Fin θ → Fin k → ℝ := fun t j ↦ -(((p - 1 : ℕ) : ℝ) / 2) + ((idx t j).1 : ℝ)\n    refine canRecoverWithinAccess_adjoinOnes_of_affine_sum P w w_comp\n      (fun t j ↦ coeff_sub_half_mem_coeffSetFp hp (idx t j)) d\n      (∑ t : Fin θ, (a t + (((p - 1 : ℕ) : ℝ) / 2) * d t)) fun j ↦ ?_\n    rw [hf_sum j, ← Finset.sum_add_distrib]\n    refine Finset.sum_congr rfl fun t _ ↦ ?_\n    dsimp [w_comp]\n    rw [← hidx_eq t j]\n    ring"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

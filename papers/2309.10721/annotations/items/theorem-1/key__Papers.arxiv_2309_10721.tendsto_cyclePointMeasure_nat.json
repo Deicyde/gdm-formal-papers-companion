@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.tendsto_cyclePointMeasure_nat",
+        "module": "Papers.arxiv_2309_10721.CyclePointProcess"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.tendsto_cyclePointMeasure_nat"
+          },
+          "destination": {
+            "fragment": "L708-L716"
+          },
+          "snippet": {
+            "line": 708,
+            "text": "theorem tendsto_cyclePointMeasure_nat {θ : ℕ → ℝ≥0} (hθ : CycleWeightStable θ)\n    (hpos : ∀ n, 0 < cycleWeightNorm θ n) :\n    Tendsto\n      (fun n : ℕ ↦ ProbabilityMeasure.map (cycleWeightedProbMeasure θ n (hpos n))\n        (cyclePointMeasure n))\n      atTop (𝓝 (cyclePoissonLaw θ)) :="
+          }
+        }
+      }
+    }
+  ]
+}

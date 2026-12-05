@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.masterMatrix",
+        "module": "Papers.arxiv_2609_29597.MasterAndDabia"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.masterMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L173-L177"
+          },
+          "snippet": {
+            "line": 173,
+            "text": "def masterMatrix {C : Type*} [DecidableEq C] (pool : Finset (List C)) :\n    Matrix (C ⊕ Unit) (pool ⊕ Unit) ℝ :=\n  Matrix.of fun row col ↦ match row, col with\n    | .inl v, .inl r => routeServes r.1 v | .inl _, .inr () => 0\n    | .inr (), .inl _ => 1 | .inr (), .inr () => 1"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "proposition-2.2",
+  "kind": "proposition",
+  "status": "formalized",
+  "note": "GDM's module doc says: “`\\label{pr:DescentLemma}` (Proposition 2.2, lines 135–140): `Papers.arxiv_2507_17272.apply_add_smul_le_of_hasLipschitzGradOn`, `Papers.arxiv_2507_17272.apply_add_smul_le_of_convex`, `Papers.arxiv_2507_17272.exists_counterexample_descentLemma_disconnected`.” GDM's formalization notes: ### 1. Segment inclusion in Proposition 2.2 (lines 135–140) ¶ **Source statement**: Proposition 2.2 assumes `f : \\mathbb{R}^n \\to \\mathbb{R}` is differentiable with `L`-Lipschitz gradient on an arbitrary subset `\\mathcal{C} \\subseteq \\mathbb{R}^n`, `x \\in \\mathcal{C}`, `v \\in \\mathbb{R}^n`, `\\lambda \\in [0, 1]`, and `x + \\lambda v \\in \\mathcal{C}`, and concludes `f(x + \\lambda v) \\le f(x) + \\nabla f(x)^\\top v \\lambda + \\frac{L}{2}\\|v\\|^2 \\lambda^2`.",
+  "subject": {
+    "location": {
+      "page": 2,
+      "rect": [0.122, 0.66246, 0.75708, 0.03956]
+    },
+    "title": "Proposition 2.2",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "proposition-2.2@0"
+      }
+    }
+  },
+  "object": {
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2507.17272/Papers/arxiv_2507_17272/Preliminaries.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

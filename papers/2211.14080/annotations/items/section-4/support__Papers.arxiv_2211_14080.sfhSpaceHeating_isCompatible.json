@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.sfhSpaceHeating_isCompatible",
+        "module": "Papers.arxiv_2211_14080.CarrierDispatch"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.sfhSpaceHeating_isCompatible",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L464-L475"
+          },
+          "snippet": {
+            "line": 464,
+            "text": "theorem sfhSpaceHeating_isCompatible : sfhSpaceHeating.IsCompatibleWith sfhHeatCarrier := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

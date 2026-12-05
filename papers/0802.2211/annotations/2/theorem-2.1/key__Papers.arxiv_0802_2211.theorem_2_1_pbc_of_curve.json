@@ -1,0 +1,60 @@
+{
+  "note": "GDM's README says: “**Theorem 2.1 (Periodic BC)**: proved for all `1 / 2 < s` and arbitrary coupling `(α, β : ℝ)` in a strictly positive analytic strip `0 < σ' < σ` (`PhaseSpace N s σ'`), both for unit-ball data `‖φ₀‖ ≤ 1` (`theorem_2_1_pbc_analytic`) and for arbitrary radius `‖φ₀‖ ≤ B₀` (`theorem_2_1_pbc_sobolev`); the curve-level versi…” GDM's correspondence table lists it as: `Theorem 2.1` & `Remark 2.1`.",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.21569, 0.3569, 0.56863, 0.53535]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.21569, 0.15909, 0.56863, 0.10522]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.theorem_2_1_pbc_of_curve",
+        "module": "Papers.arxiv_0802_2211.MainTheorems"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.theorem_2_1_pbc_of_curve",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L89-L210",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/MainTheorems.lean"
+          },
+          "snippet": {
+            "line": 89,
+            "text": "theorem theorem_2_1_pbc_of_curve {s σ' a α β T B_φ : ℝ} (hs : 1 / 2 < s) (hσ' : 0 ≤ σ')\n    (ha0 : 0 < a) (ha1 : a < 1 / 3) (hT : 0 ≤ T) (hB_φ : 0 ≤ B_φ)\n    (φ_curve : ℝ → AnalyticCircleSobolev (s + 4) σ') (hφ_cont : Continuous φ_curve)\n    (hφ_der : ∀ τ ∈ Set.Icc (-(a * T)) (a * T), HasDerivAt\n      (fun τ' : ℝ ↦ AnalyticCircleSobolev.inclusion (by linarith : s + 2 ≤ s + 4) le_rfl\n        (φ_curve τ'))\n      (-(Complex.I / 2) • laplacianAnalytic (by linarith : (s + 2) + 2 ≤ s + 4) (φ_curve τ) +\n        (Complex.I * (nlsGamma a α β : ℂ)) •\n          AnalyticCircleSobolev.inclusion (by linarith : s + 2 ≤ s + 4) le_rfl\n            (analyticCubic (by linarith : 1 / 2 < s + 4) hσ' (φ_curve τ))) τ)\n    (hφ_bd : ∀ τ ∈ Set.Icc (-(a * T)) (a * T), ‖φ_curve τ‖ ≤ B_φ) :\n    ∃ μ_star C : ℝ, 0 < μ_star ∧ 0 ≤ C ∧\n      ∀ N : ℕ, latticeSpacing N ≤ μ_star →\n        (let μ := latticeSpacing N\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

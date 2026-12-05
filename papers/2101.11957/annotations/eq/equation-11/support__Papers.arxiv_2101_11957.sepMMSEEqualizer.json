@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sepMMSEEqualizer",
+        "module": "Papers.arxiv_2101_11957.SeparatedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sepMMSEEqualizer",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L290-L293"
+          },
+          "snippet": {
+            "line": 290,
+            "text": "noncomputable def sepMMSEEqualizer {Ntr Ntc K : ℕ} (h : Fin K → Fin Ntc → ℂ)\n    (f : Fin K → Fin Ntr → ℂ) (P : Matrix (Fin Ntc) (Fin K) ℂ)\n    (Rx : Matrix (Fin Ntr) (Fin Ntr) ℂ) (k : Fin K) : ℂ :=\n  Optimization.mmseOptEqualizer (sepTotalRxPower h f P Rx k) (star (h k) ⬝ᵥ fun i ↦ P i k)"
+          }
+        }
+      }
+    }
+  ]
+}

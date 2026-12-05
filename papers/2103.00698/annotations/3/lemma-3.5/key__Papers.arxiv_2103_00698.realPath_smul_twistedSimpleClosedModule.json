@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Lemma 3.5(1) (`\\label{Scalarmult}`, `main.tex` line 472)” GDM's correspondence table lists it as: Lemma 3.5(1)–(2) (L469–486).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.realPath_smul_twistedSimpleClosedModule",
+        "module": "Papers.arxiv_2103_00698.TwistedSimpleModules"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.realPath_smul_twistedSimpleClosedModule",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L366-L390"
+          },
+          "snippet": {
+            "line": 366,
+            "text": "theorem realPath_smul_twistedSimpleClosedModule\n    {stem c : Path (@WeightedRoseQuiver.base n) WeightedRoseQuiver.base}\n    (hstem : ∀ (i : ℕ) (hi : i < stem.length), stem.arrowAt hi ≠ petalTwo hn)\n    (hc : c = stem.cons (petalTwo hn))\n    (f : Polynomial K) (p : anickRoseSubalgebra K hn)\n    (y : TwistedSimpleClosedModule K hn c f p) :\n    realPath (k := K) c • y =\n      Algebra.TwistModule.of (anickRoseAutomorphism hn p.2).toAlgHom (SimpleClosedModule K c f)\n          (realPath (k := K) c •\n            (Algebra.TwistModule.of (anickRoseAutomorphism hn p.2).toAlgHom\n              (SimpleClosedModule K c f)).symm y) +\n        (realPath (k := K) (stem.cons (petalOne hn)) * p.1) • y := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

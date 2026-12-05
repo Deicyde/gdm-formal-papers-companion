@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2510_13021.PolygonalPackingMesh.IsNonInterpenetrating",
+        "module": "Papers.arxiv_2510_13021.PrimalEnergy"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2510_13021.PolygonalPackingMesh.IsNonInterpenetrating",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L282-L283",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2510.13021/Papers/arxiv_2510_13021/PrimalEnergy.lean"
+          },
+          "snippet": {
+            "line": 282,
+            "text": "def IsNonInterpenetrating (u : M.CellDisp) : Prop :=\n  ∀ e ∈ M.interiorEdges, 0 ≤ ⟪M.edgeJump e u, M.edgeNormal e⟫_ℝ"
+          }
+        }
+      }
+    }
+  ]
+}

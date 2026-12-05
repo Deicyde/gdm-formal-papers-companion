@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Corrected Duhamel representation (Lemma 5.2 of Jacob–Zwart)” GDM's formalization note: **Duhamel integral sign and domain-ordering condition in Lemma 5.2** (`JaZw20.tex:526-544`, `arXiv:2104.12364v1`)",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2104_12364.PortHamiltonianSystem.lemma_lsgode_duhamel",
+        "module": "Papers.arxiv_2104_12364.Section5ODE"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2104_12364.PortHamiltonianSystem.lemma_lsgode_duhamel"
+          },
+          "destination": {
+            "fragment": "L623-L903",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2104.12364/Papers/arxiv_2104_12364/Section5ODE.lean"
+          },
+          "snippet": {
+            "line": 623,
+            "text": "theorem lemma_lsgode_duhamel (s : ℂ) {u u' f : ℝ → EuclideanSpace ℂ (Fin n)}\n    (hu : SemigroupTheory.IsW1pInterval 2 1 u u')\n    (hf : MemLp f 2 (volume.restrict (Ioo (0 : ℝ) 1)))\n    (hode : ∀ᵐ ζ ∂volume.restrict (Ioo (0 : ℝ) 1),\n      s • (Matrix.toEuclideanCLM (𝕜 := ℂ) (sys.Hsmooth ζ)⁻¹ (u ζ)) =\n        Matrix.toEuclideanCLM (𝕜 := ℂ) sys.P₁ (u' ζ) +\n          Matrix.toEuclideanCLM (𝕜 := ℂ) sys.G₀ (u ζ) + f ζ) :\n    ∀ ζ ∈ Icc (0 : ℝ) 1,\n      Matrix.toEuclideanCLM (𝕜 := ℂ) (sys.Hsmooth ζ)⁻¹ (u ζ) =\n        sys.propagator s ζ 0 (Matrix.toEuclideanCLM (𝕜 := ℂ) (sys.Hsmooth 0)⁻¹ (u 0)) -\n          ∫ τ in (0 : ℝ)..ζ, sys.propagator s ζ τ\n            (Matrix.toEuclideanCLM (𝕜 := ℂ) (sys.Hsmooth τ)⁻¹\n              (Matrix.toEuclideanCLM (𝕜 := ℂ) sys.P₁⁻¹ (f τ))) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

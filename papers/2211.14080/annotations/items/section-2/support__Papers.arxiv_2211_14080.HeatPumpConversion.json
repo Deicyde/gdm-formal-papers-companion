@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Sec. 2 (Energy Carrier, lines 128–244) & Sec. 4 `Example` (lines 434–642)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.HeatPumpConversion",
+        "module": "Papers.arxiv_2211_14080.CarrierDispatch"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.HeatPumpConversion",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L315-L316"
+          },
+          "snippet": {
+            "line": 315,
+            "text": "def HeatPumpConversion (pEl qHeat qAn cop : ℝ) : Prop :=\n  0 ≤ pEl ∧ qHeat = cop * pEl ∧ qAn = (cop - 1) * pEl",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

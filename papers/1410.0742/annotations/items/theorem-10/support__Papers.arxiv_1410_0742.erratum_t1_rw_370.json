@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…ounterexample to Theorem 10 (`main.tex:370`, with `n` on the LHS and `-ρ` on the RHS) at `(n, m, k, α, β, ρ, q) = (1, 1, 2, 0, 1, 1, 2)`, giving `0 ≠ 2`.” GDM's formalization notes: *Discrepancy*: Under that literal convention (`jCDLiteral`), $J^{1,0}_2$ has pre-weight $0$ (rather than $1$) in its only cell $(1,0)$, violating Remark 5 ($J^{1,0}_n = J_n$, `main.tex:346`), Proposition 9 (`main.tex:354`), Theorem 10 (`main.tex:366`), and its proof (`main.tex:375-381`), and giving `rookWeightSum (jCDLiteral 2 1 0) _ 0 2 1 = 0 ≠ 1 = S_{0,2}[2,1]`. ¶ *Repair*: Formalized `jCD` in [`Defs.lean`](Papers/arxiv_1410_0742/Defs.lean) with bottom cell pre-weight $c + d$ and non-bottom cell pre-weight $c$, restoring $J^{1,0}_n = J_n$ (`genStirlingCD_one_zero_eq`) and matching Remark 5, Proposition 9, and Theorem 10 (`main.tex:346-354, 375-381`). ¶ **Theorem 10 (`main.tex:366`) and Theorem 12 (`main.tex:397`): two-parameter convolutions at $m = 0$**",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.erratum_t1_rw_370",
+        "module": "Papers.arxiv_1410_0742.Errata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.erratum_t1_rw_370"
+          },
+          "destination": {
+            "fragment": "L671-L697"
+          },
+          "snippet": {
+            "line": 671,
+            "text": "theorem erratum_t1_rw_370 :\n    let n : ℕ := 1\n    let m : ℕ := 1\n    let k : ℕ := 2\n    let α : ℝ := 0\n    let β : ℝ := 1\n    let ρ : ℝ := 1\n    let q : ℝ := 2\n    rwStirling1 α β ρ q n k ≠\n      ∑ r ∈ Finset.range (n + 1), ∑ j ∈ Finset.range (m + 1),\n        if j ≤ k then\n          rwStirling1 α β ρ q m j *\n            q ^ ((r : ℝ) * (β * (j : ℝ) - α * (m : ℝ) - ρ)) *\n            QAnalogue.qBinom (q ^ (-α)) n r *\n  …"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.modBpdnObj_eq_reducedSupportObj_add",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.modBpdnObj_eq_reducedSupportObj_add",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L590-L601"
+          },
+          "snippet": {
+            "line": 590,
+            "text": "theorem modBpdnObj_eq_reducedSupportObj_add [Fintype I] [Fintype J] [DecidableEq J]\n    {A : Matrix I J 𝕜} (T : Finset J) {Ne : Finset J} (hfull : HasFullColRank A Ne)\n    (γ : ℝ) (y : I → 𝕜) {b : J → 𝕜} (hb : ∀ j ∉ Ne, b j = 0) :\n    modBpdnObj A T γ y b =\n      reducedSupportObj A T Ne γ y b +\n        (1 / 2 : ℝ) * ‖WithLp.toLp 2 (y - colSubmatrix A Ne *ᵥ genieLSOn A Ne y)‖ ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

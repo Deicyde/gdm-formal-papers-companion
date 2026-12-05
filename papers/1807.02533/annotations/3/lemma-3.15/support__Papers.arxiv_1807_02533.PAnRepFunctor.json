@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…ontravariant functor $\\mathbf{PAnRep} : \\mathbf{C^*\\text{-}Alg}^{\\mathrm{op}} \\to \\mathcal{CAT}$ (Lemma 3.15).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.PAnRepFunctor",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.PAnRepFunctor",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L493-L507"
+          },
+          "snippet": {
+            "line": 493,
+            "text": "noncomputable def PAnRepFunctor : CAlg.{u}ᵒᵖ ⥤ Cat.{max u v, max u v + 1} where\n  obj A := Cat.of (PAnRep.{u, v} A.unop)\n  map f := (pAnRepMap f.unop).toCatHom\n  map_id _ := by\n    apply Cat.ext\n    refine Functor.hext (fun R ↦ ?_) (fun {R S} T ↦ ?_)\n    · rcases R with ⟨R, hR⟩; refine Subtype.ext ?_; cases R; congr 1\n    · refine heq_pAnRepHom ?_ ?_ _ _ HEq.rfl HEq.rfl <;>\n        (rcases ‹_› with ⟨R₀, hR₀⟩; refine Subtype.ext ?_; cases R₀; congr 1)\n  map_comp _ _ := by\n    apply Cat.ext\n    refine Functor.hext (fun R ↦ ?_) (fun {R S} T ↦ ?_)\n    · rcases R with ⟨R, hR⟩; refine Subtype.ext ?_; cases R; congr 1\n    · refine heq_pAnRepHom ?_ ?_ _ _ HEq.rfl HEq.rfl <;>\n        (rcases ‹_› with ⟨R₀, hR₀⟩; refine Subtype.ext ?_; cases R₀; congr 1)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

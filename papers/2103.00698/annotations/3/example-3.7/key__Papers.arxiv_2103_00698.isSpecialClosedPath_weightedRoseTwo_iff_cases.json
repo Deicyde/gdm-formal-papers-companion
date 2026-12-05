@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Examples 3.7(1) (explicit $\\{e_2\\} \\cup \\{e_1^m e_2 \\mid m \\ge 1\\}$ phrasing matching `main.tex` line 559)” GDM's correspondence table lists it as: Examples 3.7(1)–(5) (L557–562).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.isSpecialClosedPath_weightedRoseTwo_iff_cases",
+        "module": "Papers.arxiv_2103_00698.ClassificationAndExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.isSpecialClosedPath_weightedRoseTwo_iff_cases"
+          },
+          "destination": {
+            "fragment": "L167-L180"
+          },
+          "snippet": {
+            "line": 167,
+            "text": "theorem isSpecialClosedPath_weightedRoseTwo_iff_cases\n    {c : Path (@WeightedRoseQuiver.base 2) WeightedRoseQuiver.base} :\n    IsSpecialClosedPath (le_refl 2) c ↔\n      c = (petalTwo (le_refl 2)).toPath ∨\n        ∃ m : ℕ, 1 ≤ m ∧\n          c = ((petalOne (le_refl 2)).toPath.loopPow m).cons (petalTwo (le_refl 2)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

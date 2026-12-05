@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…\\frac{5(\\rho + \\varepsilon)}{\\varepsilon^2} \\big(\\ln\\frac{4}{\\delta} + d\\ln\\frac{40(\\rho + \\varepsilon)}{\\varepsilon^2}\\big)$ in Theorem 1 (`arXiv:2408.04406`, Eq. (7)).” GDM's correspondence table lists it as: Section 2.2 (`2-LearningMovingTargets.tex`, Proposition 1, Eq. (5), Theorem 2.1, Eqs. (6)–(7)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.relativeVCSampleBound",
+        "module": "Papers.arxiv_2408_04406.ConcentrationAndPAC"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.relativeVCSampleBound",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L838-L839"
+          },
+          "snippet": {
+            "line": 838,
+            "text": "def relativeVCSampleBound (d : ℕ) (ε δ ρ : ℝ) : ℝ :=\n  (5 * (ρ + ε) / ε ^ 2) * (Real.log (4 / δ) + d * Real.log (40 * (ρ + ε) / ε ^ 2))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

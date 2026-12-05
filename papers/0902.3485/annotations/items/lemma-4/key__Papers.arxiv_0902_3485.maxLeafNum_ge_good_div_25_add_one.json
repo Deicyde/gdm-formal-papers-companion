@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Lemma 4 (exact max-leaf bound) (`main.tex:674-705`)” GDM's correspondence table lists it as: Lemma 4 (`main.tex:667-670`): spanning tree with $\\ge g / 25 + 1$ leaves.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.maxLeafNum_ge_good_div_25_add_one",
+        "module": "Papers.arxiv_0902_3485.GoodVertices"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.maxLeafNum_ge_good_div_25_add_one"
+          },
+          "destination": {
+            "fragment": "L809-L1292"
+          },
+          "snippet": {
+            "line": 809,
+            "text": "theorem maxLeafNum_ge_good_div_25_add_one (hconn : G.Connected) (hcard : 2 ≤ Fintype.card V) :\n    (goodVertices G).card + 25 ≤ 25 * maxLeafNum G := by"
+          }
+        }
+      }
+    }
+  ]
+}

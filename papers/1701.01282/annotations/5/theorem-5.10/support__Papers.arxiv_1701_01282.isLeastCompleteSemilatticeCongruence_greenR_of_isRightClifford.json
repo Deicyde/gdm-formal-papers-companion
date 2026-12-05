@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…orward direction of the dual of **Theorem 5.10**: in any right Clifford ordered semigroup $S$, Green's relation $\\mathcal{R}$ is the least complete semilattice congruence on $S$.” GDM's correspondence table lists it as: Theorem 5.10 (`L1176-1236`). GDM's formalization notes: ### Theorem 5.10 (`main.tex:1176-1180`): missing regularity hypothesis in the converse ¶ **Clarified hypothesis**: Assuming that $S$ is a regular ordered semigroup (`[IsRegularOrderedSemigroup S]`) restores the exact equivalence, formalized as `Papers.arxiv_1701_01282.thm_5_10` (with its right-sided dual `Papers.arxiv_1701_01282.thm_5_10_dual`). Downstream Theorem 5.11 (`main.tex:1237-1241`) already explicitly assumes that $S$ is a regular ordered semigroup and relies only on the forward implication of Theorem 5.10.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.isLeastCompleteSemilatticeCongruence_greenR_of_isRightClifford",
+        "module": "Papers.arxiv_1701_01282.LeftClifford"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.isLeastCompleteSemilatticeCongruence_greenR_of_isRightClifford"
+          },
+          "destination": {
+            "fragment": "L753-L812"
+          },
+          "snippet": {
+            "line": 753,
+            "text": "theorem isLeastCompleteSemilatticeCongruence_greenR_of_isRightClifford\n    [IsRightCliffordOrderedSemigroup S] :\n    IsLeastCompleteSemilatticeCongruence (greenR (S := S)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

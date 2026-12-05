@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Lemma 3.2 (`\\label{p.l.2}`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.isHomogHamClass_lieSeriesTerm",
+        "module": "Papers.arxiv_0802_2211.LieSeries"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.isHomogHamClass_lieSeriesTerm",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L82-L91"
+          },
+          "snippet": {
+            "line": 82,
+            "text": "theorem isHomogHamClass_lieSeriesTerm {N : ℕ} {s σ : ℝ} {r r₁ : ℕ}\n    {χ f : PhaseSpace N s σ → ℝ} (hχ : IsHomogHamClass N s σ r χ)\n    (hf : IsHomogHamClass N s σ r₁ f) :\n    ∀ l : ℕ, IsHomogHamClass N s σ (r₁ + l * r) (lieSeriesTerm χ f l)\n  | 0 => by simpa [lieSeriesTerm_zero] using hf\n  | l + 1 => by\n      have ih := isHomogHamClass_lieSeriesTerm hχ hf l\n      have hpb := ih.poissonBracket hχ\n      rw [show r₁ + l * r + r = r₁ + (l + 1) * r by ring] at hpb\n      rw [lieSeriesTerm_succ]; exact hpb.smul _"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

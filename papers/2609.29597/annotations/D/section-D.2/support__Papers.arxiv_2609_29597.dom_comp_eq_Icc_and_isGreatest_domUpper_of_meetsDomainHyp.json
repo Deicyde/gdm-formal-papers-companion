@@ -1,0 +1,27 @@
+{
+  "note": "GDM's README table says: “Section 3.3 & Appendix D.2 (Theorem 3.1, Propositions 3.3–3.4)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.dom_comp_eq_Icc_and_isGreatest_domUpper_of_meetsDomainHyp",
+        "module": "Papers.arxiv_2609_29597.CompositionClosure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.dom_comp_eq_Icc_and_isGreatest_domUpper_of_meetsDomainHyp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L695-L717",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/CompositionClosure.lean"
+          },
+          "snippet": {
+            "line": 695,
+            "text": "theorem dom_comp_eq_Icc_and_isGreatest_domUpper_of_meetsDomainHyp {f g : ℝ →. ℝ}\n    (hf : IsNDLCF f) (hg : IsNDLCF g) (hH : MeetsDomainHyp f g)\n    (hne_comp : (f.comp g).Dom.Nonempty) :\n    (f.comp g).Dom = Set.Icc (domLower g) (domUpper (f.comp g)) ∧\n      IsGreatest { t ∈ g.Dom | evalTotal g t ≤ domUpper f } (domUpper (f.comp g)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

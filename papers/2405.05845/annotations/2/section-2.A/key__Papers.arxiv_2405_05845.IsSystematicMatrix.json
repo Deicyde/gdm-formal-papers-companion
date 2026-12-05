@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.IsSystematicMatrix",
+        "module": "Papers.arxiv_2405_05845.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.IsSystematicMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L104-L105"
+          },
+          "snippet": {
+            "line": 104,
+            "text": "def IsSystematicMatrix {k n : ℕ} (M : Matrix (Fin k) (Fin n) ℝ) : Prop :=\n  ∀ i : Fin k, ∃ j : Fin n, ∀ x : Fin k → ℝ, (x ᵥ* M) j = x i"
+          }
+        }
+      }
+    }
+  ]
+}

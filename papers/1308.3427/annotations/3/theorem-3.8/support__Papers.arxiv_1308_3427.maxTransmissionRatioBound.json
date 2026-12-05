@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.maxTransmissionRatioBound",
+        "module": "Papers.arxiv_1308_3427.DistanceSignlessBounds"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.maxTransmissionRatioBound",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L666-L667"
+          },
+          "snippet": {
+            "line": 666,
+            "text": "noncomputable def maxTransmissionRatioBound [Nonempty V] (G : SimpleGraph V) : ℝ :=\n  Finset.univ.sup' Finset.univ_nonempty (transmissionRatioTerm G)"
+          }
+        }
+      }
+    }
+  ]
+}

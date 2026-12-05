@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_10968.exists_isAdaptedColoring_iff_hasCooperativeColoring",
+        "module": "Papers.arxiv_2204_10968.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_10968.exists_isAdaptedColoring_iff_hasCooperativeColoring"
+          },
+          "destination": {
+            "fragment": "L922-L930"
+          },
+          "snippet": {
+            "line": 922,
+            "text": "theorem exists_isAdaptedColoring_iff_hasCooperativeColoring (endpoints : E → Sym2 V)\n    (hloopless : ∀ e : E, ¬ (endpoints e).IsDiag) (φ : E → ι) :\n    (∃ σ : V → ι, IsAdaptedColoring endpoints φ σ) ↔\n      HasCooperativeColoring (monoMultigraphSubgraph endpoints φ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

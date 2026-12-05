@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…uantitative core of Lemma 1 (`\\label{ICMLem}`, `main.tex:425-473`): if `C` satisfies the local slope bounds `C(x) ≥ 1 - m x` on `[0, ε]` and `C(x) ≤ m (1 - x)` on `[1 - ε, 1]` with `m ≥ 1” GDM's correspondence table lists it as: Lemma 1 (`main.tex:410-422`): complexity of `ICM(C)` (bounded, Lipschitz, step function). GDM's formalization note: **Step-function condition in Lemma 1 Part 3 (`main.tex:417-420`, `arXiv:0902.3485v1`):** The source writes the $n$-step regularity condition on $[0, 1]$ as $C(x) = C(y)$ whenever $\\lfloor x / n \\rfloor = \\lfloor y / n \\rfloor$. Because $\\lfloor x / n \\rfloor = 0$ for every $x \\in [0, 1]$ whenever $n \\ge 2$, the literal condition forces $C$ to be constant on $[0, 1]$, contradicting $C(0) = 1$ and $C(1) = 0$ (witness: `Papers.arxiv_0902_3485.icm_literal_div_step_impossible`). The intended step condition $\\lfloor n x \\rfloor = \\lfloor n y \\rfloor$ is formalized in `Papers.arxiv_0902_3485.icm_step_complexity`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.icm_hasModelComplexity_of_slope",
+        "module": "Papers.arxiv_0902_3485.ICM"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.icm_hasModelComplexity_of_slope"
+          },
+          "destination": {
+            "fragment": "L660-L777"
+          },
+          "snippet": {
+            "line": 660,
+            "text": "theorem icm_hasModelComplexity_of_slope (C : ICMCostFn) {m ε : ℝ} (hm : 1 ≤ m)\n    (hε0 : 0 < ε) (hε1 : ε ≤ 1)\n    (h0 : ∀ x ∈ Set.Icc (0 : ℝ) ε, 1 - m * x ≤ C.C x)\n    (h1 : ∀ x ∈ Set.Icc (1 - ε) 1, C.C x ≤ m * (1 - x)) :\n    let L := 2 * max (1 / ε) m\n    let q := min ε (1 / (2 * m))\n    let c := C.C q\n    HasModelComplexity (icmBuyerModel.{u} C) L 0 c q ∧\n      modelComplexity L 0 c q ≤ 8 * max (1 / ε) m ^ 2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

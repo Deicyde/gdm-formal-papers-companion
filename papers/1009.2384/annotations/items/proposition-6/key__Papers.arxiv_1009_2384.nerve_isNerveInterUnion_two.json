@@ -1,0 +1,56 @@
+{
+  "note": "GDM's docstring says: “Proposition 6, property `(N5)` sharp repair (`t = 2`, unconditional)” GDM's formalization note: **Proposition 6, property `(N5)` (`eckhoff.tex:245-248, 255-264`)**:",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.14815, 0.79966, 0.70261, 0.12458]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-6@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.14815, 0.11785, 0.70261, 0.13805]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-6@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.nerve_isNerveInterUnion_two",
+        "module": "Papers.arxiv_1009_2384.Nerves"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.nerve_isNerveInterUnion_two"
+          },
+          "destination": {
+            "fragment": "L638-L688"
+          },
+          "snippet": {
+            "line": 638,
+            "text": "theorem nerve_isNerveInterUnion_two {X : Type*} (C : Convex.ClosureSpace X) (P : Set X) {r : ℕ}\n    (hr : C.radonNumber 2 ≤ (r : ℕ∞)) : IsNerveInterUnion (nerve C P) 2 r := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

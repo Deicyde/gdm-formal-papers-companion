@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 4 (`4-HypothesisComputation.tex`, Eqs. (22)–(36), Remark 4)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.convexPolytope",
+        "module": "Papers.arxiv_2408_04406.PolytopeMILP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.convexPolytope",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L98-L100"
+          },
+          "snippet": {
+            "line": 98,
+            "text": "def convexPolytope (A : Fin nf → EuclideanSpace ℝ (Fin n)) (b : Fin nf → ℝ) :\n    Set (EuclideanSpace ℝ (Fin n)) :=\n  {x : EuclideanSpace ℝ (Fin n) | ∀ j : Fin nf, inner ℝ (A j) x + b j ≤ 0}"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

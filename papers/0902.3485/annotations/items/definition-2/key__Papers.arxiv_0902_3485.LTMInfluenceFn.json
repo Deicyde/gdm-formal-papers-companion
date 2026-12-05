@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.LTMInfluenceFn",
+        "module": "Papers.arxiv_0902_3485.LTM"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.LTMInfluenceFn",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L59-L67"
+          },
+          "snippet": {
+            "line": 59,
+            "text": "structure LTMInfluenceFn where\n  /-- Max influence `B(x) ∈ [0, 1]` exerted at positive price `x ∈ (0, 1]`. -/\n  B : ℝ → ℝ\n  /-- Influence values are nonnegative on `(0, 1]`. -/\n  B_nonneg : ∀ x ∈ Set.Ioc (0 : ℝ) 1, 0 ≤ B x\n  /-- Influence values are at most `1` on `(0, 1]`. -/\n  B_le_one : ∀ x ∈ Set.Ioc (0 : ℝ) 1, B x ≤ 1\n  /-- `B` is not uniformly `0` on `(0, 1]`. -/\n  not_identically_zero : ∃ x ∈ Set.Ioc (0 : ℝ) 1, 0 < B x"
+          }
+        }
+      }
+    }
+  ]
+}

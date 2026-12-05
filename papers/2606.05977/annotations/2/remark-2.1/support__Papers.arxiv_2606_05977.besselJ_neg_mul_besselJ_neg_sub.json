@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Subsec. 2.1 (`\\eqref{eq:def_Psi}`, `\\eqref{eq:matrix_coeff}`, `\\label{rem:propertiesLS}`): `bornPolarMode`, `orthonormal_bornPolarMode`, `systemMatrixEntry`, `besselJ_neg_mul_besselJ_neg_sub`, `systemMatrixEntry_symm`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.besselJ_neg_mul_besselJ_neg_sub",
+        "module": "Papers.arxiv_2606_05977.RadialGramSchmidt"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.besselJ_neg_mul_besselJ_neg_sub",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L148-L151",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2606.05977/Papers/arxiv_2606_05977/RadialGramSchmidt.lean"
+          },
+          "snippet": {
+            "line": 148,
+            "text": "theorem besselJ_neg_mul_besselJ_neg_sub (m j : ℤ) (x : ℝ) :\n    Real.besselJ (-(m : ℝ)) x * Real.besselJ (-((m - j : ℤ) : ℝ)) x =\n      (-1 : ℝ) ^ j * (Real.besselJ (m : ℝ) x * Real.besselJ ((m - j : ℤ) : ℝ) x) := by"
+          }
+        }
+      }
+    }
+  ]
+}

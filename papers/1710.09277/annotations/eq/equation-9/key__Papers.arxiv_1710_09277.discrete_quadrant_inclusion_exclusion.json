@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Four-quadrant discrete inclusion–exclusion identity (`\\label{Fc0}`, eq”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.discrete_quadrant_inclusion_exclusion",
+        "module": "Papers.arxiv_1710_09277.DiscreteAlgorithms"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.discrete_quadrant_inclusion_exclusion"
+          },
+          "destination": {
+            "fragment": "L943-L1043"
+          },
+          "snippet": {
+            "line": 943,
+            "text": "theorem discrete_quadrant_inclusion_exclusion {m n : ℕ} [NeZero m] [NeZero n]\n    (F : Matrix (ZMod m) (ZMod n) ℂ) :\n    F = discreteQuadrantPP F + discreteQuadrantPM F + discreteQuadrantMP F +\n      discreteQuadrantMM F - discreteRowMean F - discreteColMean F - discreteGlobalMean F := by"
+          }
+        }
+      }
+    }
+  ]
+}

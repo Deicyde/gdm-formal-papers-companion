@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 4, Eq. (4.1) (lines 1296–1305) and Theorem 10 first equality (lines 1390–1395): `padicEulerLFunction`, `padicEulerLFunction_eq_sum_Icc`, `padicEulerLFunctionNormalized`, `summable_padicEulerLFunction_term`, `exists_powerSeries_padicEulerLFunction`, `continuousOn_padicEulerLFunction`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.padicEulerLFunction_eq_sum_Icc",
+        "module": "Papers.arxiv_1201_5490.PadicLFunction"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.padicEulerLFunction_eq_sum_Icc",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L191-L220",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/PadicLFunction.lean"
+          },
+          "snippet": {
+            "line": 191,
+            "text": "theorem padicEulerLFunction_eq_sum_Icc (p : ℕ) [Fact p.Prime] (hp2 : p ≠ 2) {K : Type*}\n    [NormedField K] [IsUltrametricDist K] [NormedAlgebra ℚ_[p] K] [CompleteSpace K] {f : ℕ}\n    (χ : DirichletCharacter K f) (q q_α w : K) (hq : ‖q - 1‖ < 1)\n    (hq_α : ‖1 - q_α‖ ≤ (p : ℝ)⁻¹) (hw : ‖w - 1‖ < 1) {F : ℕ} (hpF : p ∣ F) (s : K) :\n    let _ : CharZero K := charZero_of_injective_algebraMap (algebraMap ℚ_[p] K).injective\n    padicEulerLFunction p hp2 χ q q_α w hq hq_α hw F s =\n      ∑ a ∈ (Finset.Icc 1 F).filter (fun a ↦ ¬ p ∣ a),\n        χ a * (-1 : K) ^ a * w ^ a * Padic.qPow (padicQDiamond p q_α a) (-s) *\n          ∑' l : ℕ, Ring.choose (-s) l * q_α ^ (a * l) *\n            (Padic.qBracket q_α (F : K) / Padic.qBracket q_α (a : K)) ^ l *\n            modifiedEulerNumber p hp2 (q ^ F) (q_α ^ F) (w ^ F) (norm_pow_sub_one_lt_one hq F)\n              (norm_pow_sub_one_lt_one (norm_sub_one_lt_one_of_one_sub_le hp2 hq_α) F)\n              (norm_pow_sub_one_lt_one hw F) l := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

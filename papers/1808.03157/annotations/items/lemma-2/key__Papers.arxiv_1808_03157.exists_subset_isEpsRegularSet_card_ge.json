@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Lemma 2 (lines 149–151): `Papers.arxiv_1808_03157.exists_pos_forall_exists_isEpsRegularSet`, `Papers.arxiv_1808_03157.exists_subset_isEpsRegularSet_card_ge`.” GDM's correspondence table lists it as: Section 2.1 Lemmas 1–3.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.exists_subset_isEpsRegularSet_card_ge",
+        "module": "Papers.arxiv_1808_03157.Regularity"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.exists_subset_isEpsRegularSet_card_ge",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L799-L827"
+          },
+          "snippet": {
+            "line": 799,
+            "text": "theorem exists_subset_isEpsRegularSet_card_ge {ε : ℝ} (hε0 : 0 < ε) (hε1 : ε < 1) :\n    ∃ δ > 0, δ ≤ 1 / 2 ∧ ∀ {V : Type*} [Fintype V] [DecidableEq V] (G : SimpleGraph V)\n      [DecidableRel G.Adj] (S : Finset V),\n      ∃ W ⊆ S, IsEpsRegularSet G ε W ∧ δ * (#S : ℝ) ≤ (#W : ℝ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Remark 7.41 (general statement)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.droppingEquivalenceDirectSum_maximal_extension",
+        "module": "Papers.arxiv_1807_02533.FiniteDimPurification"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.droppingEquivalenceDirectSum_maximal_extension"
+          },
+          "destination": {
+            "fragment": "L1106-L1132",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/FiniteDimPurification.lean"
+          },
+          "snippet": {
+            "line": 1106,
+            "text": "theorem droppingEquivalenceDirectSum_maximal_extension {t : ℕ} (n c d : Fin t → ℕ)\n    (hn : ∀ j, 0 < n j)\n    {K : Type} [NormedAddCommGroup K] [InnerProductSpace ℂ K] [CompleteSpace K]\n    (φ : (∀ j : Fin t, CStarMatrix (Fin (n j)) (Fin (n j)) ℂ) →CP (K →L[ℂ] K))\n    (S₁ : StinespringRep.{0, 0}\n      (A := CAlg.of (∀ j : Fin t, CStarMatrix (Fin (n j)) (Fin (n j)) ℂ)) ⟨K, φ⟩)\n    (S₂ : StinespringRep.{0, 0}\n      (A := CAlg.of (∀ j : Fin t, CStarMatrix (Fin (n j)) (Fin (n j)) ℂ)) ⟨K, φ⟩)\n    (e₁ : S₁.hilbert ≃ₗᵢ[ℂ] BlockSpace n c)\n    (e₂ : S₂.hilbert ≃ₗᵢ[ℂ] BlockSpace n d)\n    (he₁ : ∀ A, (e₁ : _ →L[ℂ] _) ∘L S₁.rep A ∘L (e₁.symm : _ →L[ℂ] _) = blockSumRep n c A)\n    (he₂ : ∀ A, (e₂ : _ →L[ℂ] _) ∘L S₂.rep A ∘L (e₂.symm : _ →L[ℂ] _) = blockSumRep n d A) :\n    (∀ M : IntertwiningPartialIsometry S₁.rep S₂.rep,\n      ∃ Q : ∀ j : Fin t, EuclideanSpace ℂ (Fin (c j)) →L[ℂ] EuclideanSpace ℂ (Fin (d j)),\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 3.1 (`03_methodology.tex:23-44`, `SurCo-zero` and Vertex Limitation): `milpFeasibleSet`, `IsLinearSurrogateMinimizer`, `IsSurrogateOptimizer`, `canonicalSurrogateOptimizer`, `exists_extremePoint_linearSurrogateMinimizer_of_isCompact`, `extremeSurrogateOptimizer`, `surrogateOptimizer_mem`, `not_unique_linearSur…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.IsLinearSurrogateMinimizer",
+        "module": "Papers.arxiv_2210_12547.Formulation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.IsLinearSurrogateMinimizer",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L152-L154",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.12547/Papers/arxiv_2210_12547/Formulation.lean"
+          },
+          "snippet": {
+            "line": 152,
+            "text": "def IsLinearSurrogateMinimizer {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]\n    (Ω : Set E) (c x : E) : Prop :=\n  x ∈ Ω ∧ ∀ x' ∈ Ω, ⟪c, x⟫_ℝ ≤ ⟪c, x'⟫_ℝ"
+          }
+        }
+      }
+    }
+  ]
+}

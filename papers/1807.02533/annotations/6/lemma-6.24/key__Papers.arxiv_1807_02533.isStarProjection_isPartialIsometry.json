@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Lemma 6.24 (b3)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.isStarProjection_isPartialIsometry",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.isStarProjection_isPartialIsometry"
+          },
+          "destination": {
+            "fragment": "L276-L281"
+          },
+          "snippet": {
+            "line": 276,
+            "text": "theorem isStarProjection_isPartialIsometry {I : Type*} [NormedAddCommGroup I]\n    [InnerProductSpace ℂ I] [CompleteSpace I] {P : I →L[ℂ] I} (hP : IsStarProjection P) :\n    P.IsPartialIsometry := by"
+          }
+        }
+      }
+    }
+  ]
+}

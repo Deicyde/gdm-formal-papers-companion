@@ -1,0 +1,38 @@
+{
+  "id": "definition-3.1",
+  "kind": "definition",
+  "status": "formalized",
+  "note": "GDM's module doc says: “Definition 3.1 (`\\label{def:star-conv}`, `\\eqref{eq:star-conv}`): `Papers.arxiv_2507_17272.globalMinSet` and `Papers.arxiv_2507_17272.IsStarConvexFunOn`, together with the implication from convex functions with nonempty global minimizer set noted immediately following the definition (`Papers.arxiv_2507_17272.isStarCon…” GDM's formalization note: **Discrepancy**: Definition 3.1 requires the secant inequality with respect to *every* global minimizer `x^* \\in X^*`. If `f` vanishes away from `0`, `X^*` need not be convex.",
+  "subject": {
+    "location": {
+      "page": 3,
+      "rect": [0.122, 0.34259, 0.75599, 0.03535]
+    },
+    "title": "Definition 3.1",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "definition-3.1@0"
+      }
+    }
+  },
+  "object": {
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2507.17272/Papers/arxiv_2507_17272/StarConvex.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

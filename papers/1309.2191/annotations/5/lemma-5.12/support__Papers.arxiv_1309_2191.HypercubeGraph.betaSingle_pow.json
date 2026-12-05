@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…β_i(Z^(n+1)) = β_i(Z)^(n+1)` by induction on `n` via Lemma 5.12.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph.betaSingle_pow",
+        "module": "Papers.arxiv_1309_2191.PlunneckeSquare"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph.betaSingle_pow"
+          },
+          "destination": {
+            "fragment": "L140-L149",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1309.2191/Papers/arxiv_1309_2191/PlunneckeSquare.lean"
+          },
+          "snippet": {
+            "line": 140,
+            "text": "theorem betaSingle_pow {h : ℕ} (G : HypercubeGraph.{u} h) (i : Fin h)\n    {Z : Finset G.V} (hZ : Z ⊆ G.toLayeredGraph.layerSet 0) (n : ℕ) :\n    (G.pow n).betaSingle i (powLayerZero Z n) = G.betaSingle i Z ^ (n + 1) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

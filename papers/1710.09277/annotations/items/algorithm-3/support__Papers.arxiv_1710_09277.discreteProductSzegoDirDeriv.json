@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…ivative $\\partial_{(v_1, v_2)} \\psi_{(a, b)} = (\\partial_{v_1} e_a) \\otimes e_b + e_a \\otimes (\\partial_{v_2} e_b)$ of the 2D product-Szegő atom (Section II-C, Algorithm 3 `\\label{poga}`, line 745).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.discreteProductSzegoDirDeriv",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.discreteProductSzegoDirDeriv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L829-L832"
+          },
+          "snippet": {
+            "line": 829,
+            "text": "def discreteProductSzegoDirDeriv (m n : ℕ) (v : ℂ × ℂ) (a b : Metric.ball (0 : ℂ) 1) :\n    Matrix (Fin m) (Fin n) ℂ :=\n  discreteRankOne 1 (discreteSzegoDirDeriv1D m v.1 a) (discreteTMVector n [b] 0) +\n    discreteRankOne 1 (discreteTMVector m [a] 0) (discreteSzegoDirDeriv1D n v.2 b)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

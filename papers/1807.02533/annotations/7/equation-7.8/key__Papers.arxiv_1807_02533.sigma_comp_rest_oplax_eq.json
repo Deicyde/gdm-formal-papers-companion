@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Equation (7.8) in the functor 2-category”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.sigma_comp_rest_oplax_eq",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.sigma_comp_rest_oplax_eq"
+          },
+          "destination": {
+            "fragment": "L868-L892"
+          },
+          "snippet": {
+            "line": 868,
+            "text": "theorem sigma_comp_rest_oplax_eq :\n    sigmaOplaxTrans ≫ pRestPAnRepOplaxTrans = pRestOplaxTrans ≫ upsilonOplaxTrans := by"
+          }
+        }
+      }
+    }
+  ]
+}

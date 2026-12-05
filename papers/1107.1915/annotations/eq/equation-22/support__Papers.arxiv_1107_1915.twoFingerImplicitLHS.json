@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Eqs. (15)–(24) (`preprint_pre.tex:187-247`): `twoFingerDrivingField1`, `twoFingerDrivingField2`, `twoFingerStationaryLeft`, `twoFingerStationaryRight`, `twoFingerLoewnerField`, `twoFingerZeroPoint`, `twoFingerAlpha1`, `twoFingerAlpha2`, `twoFingerAlpha3`, `twoFingerImplicitLHS`, `twoFingerAsymptoticX1`, `twoFingerAsym…” GDM's correspondence table lists it as: Section II.B (`preprint_pre.tex:225–261`, Eqs. (21)–(24)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.twoFingerImplicitLHS",
+        "module": "Papers.arxiv_1107_1915.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.twoFingerImplicitLHS",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L428-L432",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/Defs.lean"
+          },
+          "snippet": {
+            "line": 428,
+            "text": "noncomputable def twoFingerImplicitLHS (d1 d2 a1 a2 : ℝ) (z w : ℂ) : ℂ :=\n  ((w + 1) / (z + 1)) ^ (twoFingerAlpha1 d1 d2 a1 a2 : ℂ) *\n    ((w - 1) / (z - 1)) ^ (twoFingerAlpha2 d1 d2 a1 a2 : ℂ) *\n    ((w - (twoFingerZeroPoint d1 d2 a1 a2 : ℂ)) /\n      (z - (twoFingerZeroPoint d1 d2 a1 a2 : ℂ))) ^ (twoFingerAlpha3 d1 d2 a1 a2 : ℂ)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

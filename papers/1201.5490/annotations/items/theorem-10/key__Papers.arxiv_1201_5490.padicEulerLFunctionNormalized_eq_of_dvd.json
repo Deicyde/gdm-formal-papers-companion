@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 4, Theorem 10 (lines 1382–1405): `padicEulerLFunction_neg_natCast`, `padicEulerLFunctionNormalized_neg_natCast`, `padicEulerLFunctionNormalized_eq_of_dvd`.” GDM's formalization notes: Eq. (4.1) (lines 1295–1302) sums over $0 \\le a < F$ and Theorem 10 (lines 1382–1396) sums over $1 \\le a \\le F$, omitting the $p \\nmid a$ restriction required for $\\langle a \\rangle_{q^\\alpha}$ to lie in $1 + p\\mathbb{Z}_p$ and for the Euler factor at $p$ to be removed. ¶ Omitted $p \\nmid a$ filter in Eq. (4.1) and Theorem 10: [`exists_counterexample_eq24_unfiltered`](Papers/arxiv_1201_5490/PadicLCounterexamples.lean).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.padicEulerLFunctionNormalized_eq_of_dvd",
+        "module": "Papers.arxiv_1201_5490.PadicLInterpolation"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.padicEulerLFunctionNormalized_eq_of_dvd",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L765-L805",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/PadicLInterpolation.lean"
+          },
+          "snippet": {
+            "line": 765,
+            "text": "theorem padicEulerLFunctionNormalized_eq_of_dvd {p : ℕ} [hp : Fact p.Prime] (hp2 : p ≠ 2)\n    {K : Type*} [NormedField K] [IsUltrametricDist K] [NormedAlgebra ℚ_[p] K] [CompleteSpace K]\n    {f : ℕ} (hf : Odd f) (χ : DirichletCharacter K f) (hχ : χ.IsPrimitive) (q q_α w : K)\n    (hq : ‖q - 1‖ < 1) (hq_α : ‖1 - q_α‖ ≤ (p : ℝ)⁻¹) (hw : ‖w - 1‖ < 1)\n    {F₁ F₂ : ℕ} (hF₁_odd : Odd F₁) (hfF₁ : f ∣ F₁) (hpF₁ : p ∣ F₁)\n    (hF₂_odd : Odd F₂) (hfF₂ : f ∣ F₂) (hpF₂ : p ∣ F₂) :\n    ∀ s ∈ washingtonDisc p K,\n      padicEulerLFunctionNormalized p hp2 χ q q_α w hq hq_α hw F₁ s =\n        padicEulerLFunctionNormalized p hp2 χ q q_α w hq hq_α hw F₂ s := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Section 5 (Intersection of two distinct subgroups of order $p^{\\lambda-1}$) (`main.tex:1491-1523`)” GDM's correspondence table lists it as: § 5 (`main.tex:1475-1845`, Thms I–II, Eq. `(4.)`); § 5 (`main.tex:1854-2119`, Eq. `(7.)`, Thm III).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.natCard_subgroup_le_inf_eq_prime_add_one",
+        "module": "Papers.arxiv_1608_08813.NormalPSubgroups"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.natCard_subgroup_le_inf_eq_prime_add_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L239-L365",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/NormalPSubgroups.lean"
+          },
+          "snippet": {
+            "line": 239,
+            "text": "theorem natCard_subgroup_le_inf_eq_prime_add_one {H : Type*} [Group H] [Finite H]\n    {p lam : ℕ} (hp : p.Prime) (hlam : 2 ≤ lam) (hH : Nat.card H = p ^ lam)\n    {A B : Subgroup H} (hA : Nat.card A = p ^ (lam - 1))\n    (hB : Nat.card B = p ^ (lam - 1)) (hAB : A ≠ B) :\n    (A ⊓ B).Normal ∧ Nat.card (A ⊓ B : Subgroup H) = p ^ (lam - 2) ∧\n      (∀ [(A ⊓ B).Normal], ¬ IsCyclic (H ⧸ (A ⊓ B))) ∧\n      Nat.card {C : Subgroup H | Nat.card C = p ^ (lam - 1) ∧ A ⊓ B ≤ C} = p + 1 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

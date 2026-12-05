@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Example 3: surjective polynomials of every degree $d > 2$ in $\\mathrm{char}\\,k = p$ (line 56)” GDM's formalization note: ### 2. Example 3: Picard's Theorem for Matrices (`main.tex`, lines 207–209) — Non-Constancy Hypothesis for $|C_f| \\le 2$",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1503_04209.surjective_matrixMap_pow_sub_mul_X_of_coprime_ringChar",
+        "module": "Papers.arxiv_1503_04209.Polynomial"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1503_04209.surjective_matrixMap_pow_sub_mul_X_of_coprime_ringChar"
+          },
+          "destination": {
+            "fragment": "L1094-L1108",
+            "href": "https://github.com/google-deepmind/formal-papers-2015/blob/d1a09f942eaaff36124e16b989eb6fd3aa29d7e9/arxiv/1503.04209/Papers/arxiv_1503_04209/Polynomial.lean"
+          },
+          "snippet": {
+            "line": 1094,
+            "text": "theorem surjective_matrixMap_pow_sub_mul_X_of_coprime_ringChar {d n : ℕ} (hd : 2 < d)\n    (hn : 2 ≤ n) (hp : (ringChar k).Prime) (hcop : Nat.Coprime (ringChar k) (d * (d - 1))) :\n    (X ^ d - C (d : k) * X : k[X]).natDegree = d ∧\n      Function.Surjective (matrixMap n (X ^ d - C (d : k) * X : k[X])) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (number)"
+      }
+    }
+  }
+}

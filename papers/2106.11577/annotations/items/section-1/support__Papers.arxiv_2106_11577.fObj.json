@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.fObj",
+        "module": "Papers.arxiv_2106_11577.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.fObj",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L99-L101"
+          },
+          "snippet": {
+            "line": 99,
+            "text": "noncomputable def fObj (Pξ : Measure Ξ)\n    (F : EuclideanSpace ℝ (Fin n) → Ξ → ℝ) (x : EuclideanSpace ℝ (Fin n)) : ℝ :=\n  ∫ z, F x z ∂Pξ"
+          }
+        }
+      }
+    }
+  ]
+}

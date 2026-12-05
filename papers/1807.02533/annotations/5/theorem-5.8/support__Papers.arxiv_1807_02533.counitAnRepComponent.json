@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…ounit component `(id, m_{π,V})` in `AnRep A` (Theorem 5.8 step (v)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.counitAnRepComponent",
+        "module": "Papers.arxiv_1807_02533.StinespringCounit"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.counitAnRepComponent",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L340-L346",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringCounit.lean"
+          },
+          "snippet": {
+            "line": 340,
+            "text": "noncomputable def counitAnRepComponent {A : CAlg.{u}} (R : AnRep.{u, v} A) :\n    (stineFunctor.{u, v} A).obj ((restAnRep A).obj R) ⟶ R where\n  baseHom := ContinuousLinearMap.id ℂ R.base\n  hilbertHom := counitAnchorMap R\n  intertwine := counitAnchorMap_intertwine R\n  anchor_comm := counitAnchorMap_anchor_comm R\n  anchor_adjoint_comm := counitAnchorMap_anchor_adjoint_comm R",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

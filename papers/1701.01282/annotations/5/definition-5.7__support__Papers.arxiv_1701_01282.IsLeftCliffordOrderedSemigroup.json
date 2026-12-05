@@ -1,0 +1,55 @@
+{
+  "id": "definition-5.7",
+  "kind": "definition",
+  "note": "GDM's docstring says: “…regular ordered semigroup $S$ is a *left Clifford ordered semigroup* if $(a S] \\subseteq (S a]$ for all $a \\in S$ (Definition 5.7, lines 1097–1101).” GDM's formalization note: **Observation**: The forward implication holds for every left Clifford ordered semigroup (`Papers.arxiv_1701_01282.isLeastCompleteSemilatticeCongruence_greenL_of_isLeftClifford`), because left Clifford ordered semigroups are regular by Definition 5.7 (`main.tex:1097-1101`). However, the converse does not hold for an arbitrary ordered semigroup without a zero element (`main.tex:155-161`): $\\mathcal{L}$ being the least complete semilattice congruence does not imply that $S$ is regular.",
+  "subject": [
+    {
+      "location": {
+        "page": 15,
+        "rect": [0.09804, 0.43939, 0.84205, 0.0463]
+      },
+      "title": "Definition 5.7",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "definition-5.7@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.IsLeftCliffordOrderedSemigroup",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.IsLeftCliffordOrderedSemigroup",
+            "kind": "class"
+          },
+          "destination": {
+            "fragment": "L675-L678",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/Defs.lean"
+          },
+          "snippet": {
+            "line": 675,
+            "text": "class IsLeftCliffordOrderedSemigroup (S : Type*) [Semigroup S] [PartialOrder S]\n    [MulLeftMono S] [MulRightMono S] : Prop extends IsRegularOrderedSemigroup S where\n  downClosure_mul_subset :\n    ∀ a : S, downClosure {z : S | ∃ s : S, z = a * s} ⊆ downClosure {z : S | ∃ s : S, z = s * a}",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [15]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

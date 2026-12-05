@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…ounterexample to Proposition 9 (`main.tex:358`), $S^{\\beta-\\alpha, -\\rho}_{-\\beta+1, q}[n, k] = S^{1,1,q}_{n,k}(\\alpha,\\beta,\\rho)$, at `(α, β, ρ, q, n, k) = (0, 1, 1, 2, 1, 0)`: `0 ≠ 1`.” GDM's formalization notes: *Discrepancy*: Under that literal convention (`jCDLiteral`), $J^{1,0}_2$ has pre-weight $0$ (rather than $1$) in its only cell $(1,0)$, violating Remark 5 ($J^{1,0}_n = J_n$, `main.tex:346`), Proposition 9 (`main.tex:354`), Theorem 10 (`main.tex:366`), and its proof (`main.tex:375-381`), and giving `rookWeightSum (jCDLiteral 2 1 0) _ 0 2 1 = 0 ≠ 1 = S_{0,2}[2,1]`. ¶ *Repair*: Formalized `jCD` in [`Defs.lean`](Papers/arxiv_1410_0742/Defs.lean) with bottom cell pre-weight $c + d$ and non-bottom cell pre-weight $c$, restoring $J^{1,0}_n = J_n$ (`genStirlingCD_one_zero_eq`) and matching Remark 5, Proposition 9, and Theorem 10 (`main.tex:346-354, 375-381`). ¶ **Proposition 9 (`main.tex:354`): triangular recurrence for $S^{c,d}_{s,q}[n, k]$ at $n = 1$**",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.erratum_genStirlingCD_rwStirling1_358",
+        "module": "Papers.arxiv_1410_0742.Errata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.erratum_genStirlingCD_rwStirling1_358"
+          },
+          "destination": {
+            "fragment": "L662-L667"
+          },
+          "snippet": {
+            "line": 662,
+            "text": "theorem erratum_genStirlingCD_rwStirling1_358 :\n    genStirlingCD (1 - 0) (-1) (1 - 1) 2 1 0 ≠ rwStirling1 0 1 1 2 1 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

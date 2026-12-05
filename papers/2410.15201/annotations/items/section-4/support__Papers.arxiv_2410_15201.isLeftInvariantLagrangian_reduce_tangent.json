@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.isLeftInvariantLagrangian_reduce_tangent",
+        "module": "Papers.arxiv_2410_15201.LieReductionAndIdentifiability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.isLeftInvariantLagrangian_reduce_tangent",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L189-L196"
+          },
+          "snippet": {
+            "line": 189,
+            "text": "theorem isLeftInvariantLagrangian_reduce_tangent [ContMDiffMul I 1 G]\n    {L : (Er × G) × (Er × EG) → ℝ}\n    (hL : IsLeftInvariantLagrangian I L) (r dr : Er) (g : G)\n    (vg : TangentSpace I g) :\n    L ((r, g), (dr, vg)) = L ((r, 1), (dr, mfderiv I I (g⁻¹ * ·) g vg)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

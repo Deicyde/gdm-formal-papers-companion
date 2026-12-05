@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…harp contraction `‖toRescaledFourier ⟨p, 0⟩‖ ≤ ‖p‖` on momentum-only vectors in Remark 3.3 (`\\label{re.non}`), uniform in `a ≥ 0` and `N`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.norm_toRescaledFourier_momentum_le",
+        "module": "Papers.arxiv_0802_2211.LatticeNonlinearitySmoothness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.norm_toRescaledFourier_momentum_le"
+          },
+          "destination": {
+            "fragment": "L357-L369"
+          },
+          "snippet": {
+            "line": 357,
+            "text": "theorem norm_toRescaledFourier_momentum_le (N : ℕ) (s σ : ℝ) {a : ℝ} (ha : 0 ≤ a)\n    (p : WeightedSeq N s σ) :\n    ‖toRescaledFourier N s σ a ha ⟨p, 0⟩‖ ≤ ‖p‖ := by"
+          }
+        }
+      }
+    }
+  ]
+}

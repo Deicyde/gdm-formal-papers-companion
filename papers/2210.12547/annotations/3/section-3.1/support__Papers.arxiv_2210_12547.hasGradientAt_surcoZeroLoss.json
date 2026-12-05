@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 3.1 (`03_methodology.tex:23-44`, `SurCo-zero` and Vertex Limitation): `milpFeasibleSet`, `IsLinearSurrogateMinimizer`, `IsSurrogateOptimizer`, `canonicalSurrogateOptimizer`, `exists_extremePoint_linearSurrogateMinimizer_of_isCompact`, `extremeSurrogateOptimizer`, `surrogateOptimizer_mem`, `not_unique_linearSur…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.hasGradientAt_surcoZeroLoss",
+        "module": "Papers.arxiv_2210_12547.Formulation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.hasGradientAt_surcoZeroLoss",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L505-L522",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.12547/Papers/arxiv_2210_12547/Formulation.lean"
+          },
+          "snippet": {
+            "line": 505,
+            "text": "theorem hasGradientAt_surcoZeroLoss {n : ℕ} {f : EuclideanSpace ℝ (Fin n) → ℝ}\n    {g : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n)}\n    {c : EuclideanSpace ℝ (Fin n)}\n    {g' : EuclideanSpace ℝ (Fin n) →L[ℝ] EuclideanSpace ℝ (Fin n)}\n    (hf : DifferentiableAt ℝ f (g c)) (hg : HasFDerivAt g g' c) :\n    HasGradientAt (surcoZeroLoss f g) (g'.adjoint (gradient f (g c))) c := by"
+          }
+        }
+      }
+    }
+  ]
+}

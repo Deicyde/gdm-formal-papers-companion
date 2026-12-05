@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “§2.1, §3.6 WLOG `v_x ≤ 0` shift & truncated shift”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.H_shiftedTrunc_eq",
+        "module": "Papers.arxiv_2508_15907.WlogShift"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.H_shiftedTrunc_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L187-L213",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/WlogShift.lean"
+          },
+          "snippet": {
+            "line": 187,
+            "text": "theorem H_shiftedTrunc_eq (R : ℕ) {Λ' Λ : Finset (Lattice D)} (hΛ' : Λ' ⊆ Λ)\n    (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n    (v : (x : Lattice D) → LocalAlg (latticeBall R x) q) (a : ℝ) :\n    H R (shiftedH R Λ h a) (shiftedVTrunc R Λ' h v a) Λ =\n      H0 h Λ + TauCeti.QuantumSpin.inclusion hΛ' (V R v Λ') := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “…econd 1D test factor $f_2(w) = \\frac{4 w^2 (1 + 0.02 w)}{1 + 0.7 w}$ (Section IV, eq. (48), line 870).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.section4Factor2",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.section4Factor2"
+          },
+          "destination": {
+            "fragment": "L1052-L1053"
+          },
+          "snippet": {
+            "line": 1052,
+            "text": "def section4Factor2 (w : ℂ) : ℂ :=\n  4 * w ^ 2 * (1 + (2 / 100 : ℂ) * w) / (1 + (7 / 10 : ℂ) * w)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

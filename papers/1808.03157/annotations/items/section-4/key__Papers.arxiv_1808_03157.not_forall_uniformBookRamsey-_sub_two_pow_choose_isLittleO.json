@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Section 4 multicolour & hypergraph books and disproofs”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.not_forall_uniformBookRamsey₂_sub_two_pow_choose_isLittleO",
+        "module": "Papers.arxiv_1808_03157.ConcludingDisproofs"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.not_forall_uniformBookRamsey₂_sub_two_pow_choose_isLittleO",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L951-L961",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/ConcludingDisproofs.lean"
+          },
+          "snippet": {
+            "line": 951,
+            "text": "theorem not_forall_uniformBookRamsey₂_sub_two_pow_choose_isLittleO {s : ℕ} (hs : 4 ≤ s) :\n    ¬ ∀ k : ℕ,\n      (fun n : ℕ ↦ (uniformBookRamsey₂ s k n : ℝ) - (2 : ℝ) ^ (k.choose (s - 1)) * (n : ℝ))\n        =o[Filter.atTop] (fun n : ℕ ↦ (n : ℝ)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

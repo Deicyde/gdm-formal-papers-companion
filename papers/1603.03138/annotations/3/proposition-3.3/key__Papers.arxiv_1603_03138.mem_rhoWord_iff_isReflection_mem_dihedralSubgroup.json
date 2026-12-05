@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Proposition 3.3(a)” GDM's correspondence table lists it as: Section 3 (Propositions 3.3, 3.6, 3.7; Definition 3.4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.mem_rhoWord_iff_isReflection_mem_dihedralSubgroup",
+        "module": "Papers.arxiv_1603_03138.Inversions"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.mem_rhoWord_iff_isReflection_mem_dihedralSubgroup"
+          },
+          "destination": {
+            "fragment": "L309-L313"
+          },
+          "snippet": {
+            "line": 309,
+            "text": "theorem mem_rhoWord_iff_isReflection_mem_dihedralSubgroup {s t r : W} (hs : cs.IsReflection s)\n    (ht : cs.IsReflection t) (hord : orderOf (s * t) ≠ 0) :\n    r ∈ rhoWord s t ↔ cs.IsReflection r ∧ r ∈ dihedralSubgroup s t :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

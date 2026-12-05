@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 2 $\\mathbb{R}^2$ Case 1B (Jordan cell & $-I$)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.plane_case1B_jordan",
+        "module": "Papers.arxiv_2307_01132.PlaneCases"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.plane_case1B_jordan",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L429-L476",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.01132/Papers/arxiv_2307_01132/PlaneCases.lean"
+          },
+          "snippet": {
+            "line": 429,
+            "text": "theorem plane_case1B_jordan\n    {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]\n    {ξ₁ ξ₂ : Ω → EuclideanSpace ℝ (Fin 2)} (hξ₁ : Measurable ξ₁) (hξ₂ : Measurable ξ₂)\n    (hind : IndepFun ξ₁ ξ₂ P)\n    (hsymm : IsCondDistribSymmetric\n      (fun ω ↦ ξ₁ ω + jordanNegOneEquiv 2 (ξ₂ ω)) (fun ω ↦ ξ₁ ω + ξ₂ ω) P) :\n    Module.finrank ℝ (LinearMap.ker\n      ((LinearMap.id : EuclideanSpace ℝ (Fin 2) →ₗ[ℝ] EuclideanSpace ℝ (Fin 2)) +\n        jordanNegOneOp 2)) = 1 ∧\n    ∃ (ω : Measure (EuclideanSpace ℝ (Fin 2))) (x₁ x₂ : EuclideanSpace ℝ (Fin 2)),\n      IsProbabilityMeasure ω ∧\n      ω ((LinearMap.ker\n        ((LinearMap.id : EuclideanSpace ℝ (Fin 2) →ₗ[ℝ] EuclideanSpace ℝ (Fin 2)) +\n          jordanNegOneOp 2) : Set (EuclideanSpace ℝ (Fin 2)))ᶜ) = 0 ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

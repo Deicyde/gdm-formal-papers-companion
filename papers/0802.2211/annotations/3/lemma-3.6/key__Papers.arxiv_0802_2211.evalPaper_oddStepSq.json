@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Fractional step multiplier `sgn(x)` & `s_j φ²` (`Lemma 3.6`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.evalPaper_oddStepSq",
+        "module": "Papers.arxiv_0802_2211.OddStepSmoothness"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.evalPaper_oddStepSq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L760-L764",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/OddStepSmoothness.lean"
+          },
+          "snippet": {
+            "line": 760,
+            "text": "theorem evalPaper_oddStepSq {s : ℝ} (hs1 : 1 / 2 < s) (hs2 : s < 5 / 2)\n    (u : AnalyticCircleSobolev s 0) (x : ℝ) :\n    evalPaper hs1 le_rfl (oddStepSq hs1 hs2 u) x =\n      circleSign x * (evalPaper hs1 le_rfl (oddProj u) x) ^ 2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…*Theorem 2.1** (`\\label{T0.1}`, Section 2.2): The determinant factor $(1 + \\varphi)(1 - \\varphi) = \\det DF(\\widetilde{x}, 0)$ is strictly negative at each of the three collinear stagnation points $x_k$ (”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_13478.nonzeroSum_collinear_stability_sign",
+        "module": "Papers.arxiv_2307_13478.NonzeroCirculationStability"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_13478.nonzeroSum_collinear_stability_sign",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L423-L530",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.13478/Papers/arxiv_2307_13478/NonzeroCirculationStability.lean"
+          },
+          "snippet": {
+            "line": 423,
+            "text": "theorem nonzeroSum_collinear_stability_sign :\n    (∀ {γ : ℝ}, γ ∈ Set.Ioo 0 1 → ∀ k : Fin 3,\n      (1 + nonzeroSumPhi γ (nonzeroSumTrigRoot γ k)) *\n        (1 - nonzeroSumPhi γ (nonzeroSumTrigRoot γ k)) < 0) ∧\n    (∀ {γ : ℝ}, γ ∉ Set.Icc 0 1 →\n      0 < (1 + nonzeroSumPhi γ (nonzeroSumHypRoot γ)) *\n        (1 - nonzeroSumPhi γ (nonzeroSumHypRoot γ))) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (section heading)"
+      }
+    }
+  }
+}

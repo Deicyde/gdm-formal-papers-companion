@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…itness showing the literal `O(L · g)` phrasing of Lemma 6 (`main.tex:754-758`) fails when `g = 0`: on the connected 2-vertex graph `K₂`, `goodVertices K₂ = ∅` (`g = 0`), yet positive expected revenue `1/2` is achieved” GDM's correspondence table lists it as: Lemma 6 (`main.tex:754-758`): optimal adaptive revenue upper bound. GDM's formalization notes: **Edge cases in Lemma 6 (`main.tex:754-773`, `arXiv:0902.3485v1`):** The source states the optimal adaptive revenue upper bound as $O(L \\cdot g)$ via the intermediate estimate $n_3 + (g - n_3) L$, which omits two boundary regimes: ¶ On connected graphs with no degree-$\\ge 3$ vertices (such as $K_2$ or cycles), $g = 0$ while optimal revenue can be strictly positive (witness: `Papers.arxiv_0902_3485.lemma6_literal_fails_zero_good`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.lemma6_literal_fails_zero_good",
+        "module": "Papers.arxiv_0902_3485.ApproxAlg"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.lemma6_literal_fails_zero_good"
+          },
+          "destination": {
+            "fragment": "L800-L858"
+          },
+          "snippet": {
+            "line": 800,
+            "text": "theorem lemma6_literal_fails_zero_good :\n    let M := icmBuyerModel.{0} (twoCouponCostFn (1 / 2) (by norm_num) (by norm_num))\n    let G : SimpleGraph (Fin 2) := ⊤\n    G.Connected ∧ (goodVertices G).card = 0 ∧\n      0 < optAdaptiveRevenue M G {0} := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

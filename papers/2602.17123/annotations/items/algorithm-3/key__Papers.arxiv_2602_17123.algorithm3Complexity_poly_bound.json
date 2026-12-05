@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Degree-7 polynomial upper bound on `algorithm3Complexity` in `(K + N + 1)^7` for any iteration counts `(N₃, N₁)` and tolerances `0 < ε₄, ε₂,” GDM's correspondence table lists it as: Section IV, Algorithm 3 & eqs. (31)–(34); Algorithms 1–3 Trajectory Witnesses.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.algorithm3Complexity_poly_bound",
+        "module": "Papers.arxiv_2602_17123.FdmaExtension"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.algorithm3Complexity_poly_bound",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L840-L876",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2602.17123/Papers/arxiv_2602_17123/FdmaExtension.lean"
+          },
+          "snippet": {
+            "line": 840,
+            "text": "theorem algorithm3Complexity_poly_bound (N₃ N₁ K N : ℕ) {ε₄ ε₂ ε₃ : ℝ}\n    (hε₄ : 0 < ε₄ ∧ ε₄ < 1) (hε₂ : 0 < ε₂ ∧ ε₂ < 1) (hε₃ : 0 < ε₃ ∧ ε₃ < 1) :\n    algorithm3Complexity N₃ N₁ K N ε₄ ε₂ ε₃ ≤\n      (N₃ : ℝ) * (84 * Real.log (1 / ε₄) + 189 * (N₁ : ℝ) * Real.log (1 / ε₂) +\n        9 * Real.log (1 / ε₃) + 1) * ((K : ℝ) + N + 1) ^ 7 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

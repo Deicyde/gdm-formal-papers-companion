@@ -1,0 +1,56 @@
+{
+  "id": "lemma-2.4",
+  "kind": "lemma",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Lemma 2.4 (`lem3`).” GDM's correspondence table lists it as: Lemma 2.4 ($\\alpha = -I$).",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.13508, 0.71633, 0.79412, 0.05303]
+      },
+      "title": "Lemma 2.4",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.4@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.isCondDistribSymmetric_sub_iff_eq",
+        "module": "Papers.arxiv_2307_01132.Basic"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.isCondDistribSymmetric_sub_iff_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L430-L465",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.01132/Papers/arxiv_2307_01132/Basic.lean"
+          },
+          "snippet": {
+            "line": 430,
+            "text": "theorem isCondDistribSymmetric_sub_iff_eq {Ω E : Type*} [MeasurableSpace Ω]\n    {P : Measure Ω} [IsProbabilityMeasure P] [NormedAddCommGroup E] [InnerProductSpace ℝ E]\n    [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E]\n    {ξ₁ ξ₂ : Ω → E} (hξ₁ : Measurable ξ₁) (hξ₂ : Measurable ξ₂)\n    (hind : IndepFun ξ₁ ξ₂ P) :\n    IsCondDistribSymmetric (fun ω ↦ ξ₁ ω - ξ₂ ω) (fun ω ↦ ξ₁ ω + ξ₂ ω) P ↔\n      P.map ξ₁ = P.map ξ₂ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

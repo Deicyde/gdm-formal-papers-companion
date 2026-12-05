@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 4 Exact Product-DP Characterization (`main.tex:501–524`)” GDM's correspondence table lists it as: Theorem 4 (`main.tex:469–471`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.evWinsGenReach_prodDP_iff",
+        "module": "Papers.arxiv_2509_14091.MostlySingletons"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.evWinsGenReach_prodDP_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L395-L895",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/MostlySingletons.lean"
+          },
+          "snippet": {
+            "line": 395,
+            "text": "theorem evWinsGenReach_prodDP_iff (G : GenReachGame) (u₀ : Fin G.numVerts)\n    (ns : List (Finset (Fin G.numVerts))) (ts : List (Fin G.numVerts))\n    (hstrict : ∀ i j (hi : i < ts.length) (hj : j < ts.length), i < j →\n      (G.attr {ts[i]'hi}).card < (G.attr {ts[j]'hj}).card)\n    (hstart : ∀ i (hi : i < ts.length), u₀ ∈ G.attr {ts[i]'hi}) :\n    G.EvWinsGenReachFamilyFrom u₀ (ns.toFinset ∪ ts.toFinset.image fun t => {t}) ↔\n      prodVert G ns u₀ ⟨hitMask ns u₀, hitMask_lt ns u₀⟩ ∈ prodDP G ns ts := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

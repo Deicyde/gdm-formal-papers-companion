@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Remark 3.7 (`\\label{C.r.1}`, `X_{H₀₁}` estimate)” GDM's formalization note: **Discrete Laplacian eigenvalue and operator norm** (`BambusiCaratiPenati.tex:1445–1457` `Remark 3.7`, `(3.65)`, `arXiv:0802.2211v1`): Remark `3.7` and `(3.65)` state that `Δ₁` acts on mode `k` by `sin²(k μ)` with operator norm `≤ 1`. In fact `(Δ₁ q)_j = 2 q_j - q_{j+1} - q_{j-1}` has eigenvalue `4 sin²(k μ / 2)`, giving `‖Δ₁ q‖_{s - s₁, σ} ≤ 4 μ^{s₁} ‖q‖_{s, σ}` for `0 ≤ s₁ ≤ 2` (`norm_cast_discreteLaplacianSeq_le`), attaining norm `4` at the Nyquist mode `k = -(N + 1)`. Verified in `Papers.arxiv_0802_2211.erratum_05_discrete_laplacian_eigenvalue_norm`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.norm_cast_hamiltonianVectorField_hamH01_le",
+        "module": "Papers.arxiv_0802_2211.SobolevDiscreteOperators"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.norm_cast_hamiltonianVectorField_hamH01_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L679-L709",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/SobolevDiscreteOperators.lean"
+          },
+          "snippet": {
+            "line": 679,
+            "text": "theorem norm_cast_hamiltonianVectorField_hamH01_le (N : ℕ) {s σ s₁ : ℝ} (hs0 : 0 ≤ s₁)\n    (hs2 : s₁ ≤ 2) (a : ℝ) (z : PhaseSpace N s σ) :\n    ‖phaseCast N s σ (s - s₁) σ\n        ((phaseSymplecticForm N s σ).hamiltonianVectorField (hamH01 a) z)‖ ≤\n      4 * |a| * (latticeSpacing N) ^ s₁ * ‖z‖ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

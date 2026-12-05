@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.representsChain_canonicalChain",
+        "module": "Papers.arxiv_2609_29597.CanonicalChains"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.representsChain_canonicalChain",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L650-L854",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/CanonicalChains.lean"
+          },
+          "snippet": {
+            "line": 650,
+            "text": "theorem representsChain_canonicalChain {h : ℝ →. ℝ} (hh : IsNDLCF h) :\n    RepresentsChain (canonicalChain h) h := by"
+          }
+        }
+      }
+    }
+  ]
+}

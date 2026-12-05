@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.thm_compact_attainment",
+        "module": "Papers.arxiv_2610_27795.FiniteMetric"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.thm_compact_attainment"
+          },
+          "destination": {
+            "fragment": "L163-L171"
+          },
+          "snippet": {
+            "line": 163,
+            "text": "theorem thm_compact_attainment (A : DownwardFamily) {T : MMClass} (hT : T.IsFinite) :\n    ∃ Z ∈ (A : Set MMClass) ∩ cubeClassOf T,\n      dist T Z = boxInfDist T (A : Set MMClass) ∧\n        ∀ W ∈ (A : Set MMClass) ∩ cubeClassOf T, dist T Z ≤ dist T W := by"
+          }
+        }
+      }
+    }
+  ]
+}

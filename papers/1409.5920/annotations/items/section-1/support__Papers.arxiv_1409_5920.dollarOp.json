@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 1 (*Introduction*, lines 32–73) & Section 2 setup (lines 74–108)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.dollarOp",
+        "module": "Papers.arxiv_1409_5920.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.dollarOp",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1105-L1106",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1409.5920/Papers/arxiv_1409_5920/Defs.lean"
+          },
+          "snippet": {
+            "line": 1105,
+            "text": "noncomputable def dollarOp (c d : D) : D :=\n  (birkhoffOrderIso D).symm (lowerSetDollar (birkhoffOrderIso D c) (birkhoffOrderIso D d))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.thm35_bidegreed_counterexample",
+        "module": "Papers.arxiv_1308_3427.NonnegMatrixBounds"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.thm35_bidegreed_counterexample"
+          },
+          "destination": {
+            "fragment": "L1429-L1477"
+          },
+          "snippet": {
+            "line": 1429,
+            "text": "theorem thm35_bidegreed_counterexample :\n    ∃ A : Matrix (Fin 4) (Fin 4) ℝ,\n      A.IsIrreducible ∧ Antitone (matrixRowSum A) ∧ matrixRowSum A 1 < matrixRowSum A 0 ∧\n      A.realSpectralRadius = hongYouBound A 1 ∧ ¬ IsHongYouPaperCondition A 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

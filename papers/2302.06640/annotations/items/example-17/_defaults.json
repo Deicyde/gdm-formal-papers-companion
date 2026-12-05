@@ -1,0 +1,40 @@
+{
+  "id": "example-17",
+  "kind": "example",
+  "note": "GDM's module doc says: “`\\label{Example17}`, `\\label{e:76}`: `intervalIntegrable_log_cube_add_one_div_add_one`, `integral_unit_log_cube_add_one_div_add_one`.” GDM's formalization notes: **Section 4, Example 17, Second Equality `(4.30)` (`main.tex:988, 1012-1018`)** ¶ **Lean declarations (`Papers.arxiv_2302_06640` in `DilogarithmIntegralExamples.lean`)**: - Disproof: `summable_batir_example17_printed_series`, `integral_unit_log_cube_add_one_div_add_one_ne_printed_series` - Adjusted formulation: `summable_batir_example17_series_repaired`, `integral_unit_log_cube_add_one_div_add_one_eq_series_repaired` (alongside the exact dilogarithmic equality `(4.29)`, `integral_unit_log_cube_add_one_div_add_one`)",
+  "subject": {
+    "location": {
+      "page": 29,
+      "rect": [0.2037, 0.10017, 0.59259, 0.01852]
+    },
+    "title": "Example 17",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "example-17@0"
+      }
+    }
+  },
+  "object": {
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2302.06640/Papers/arxiv_2302_06640/DilogarithmIntegralExamples.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [29]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

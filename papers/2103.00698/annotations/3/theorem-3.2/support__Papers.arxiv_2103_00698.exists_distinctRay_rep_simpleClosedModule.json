@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Theorem 3.2 (L398–441) & Remark 3.3(1)–(3) (L445–459)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.exists_distinctRay_rep_simpleClosedModule",
+        "module": "Papers.arxiv_2103_00698.SimpleClosedBasis"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.exists_distinctRay_rep_simpleClosedModule",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L810-L826",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2103.00698/Papers/arxiv_2103_00698/SimpleClosedBasis.lean"
+          },
+          "snippet": {
+            "line": 810,
+            "text": "theorem exists_distinctRay_rep_simpleClosedModule {v : V} {c : Path v v} (hc : c.IsPrimitiveClosed)\n    {f : Polynomial K} (hf0 : f.coeff 0 = 1) (y : SimpleClosedModule K c f) :\n    ∃ (d : ℕ) (β : Fin d → Σ u : V, Path u v) (p : Fin d → Polynomial K),\n      Function.Injective (prependPeriodicRay c hc.length_pos ∘ β) ∧ (∀ i : Fin d, ¬ f ∣ p i) ∧\n      y = ∑ i : Fin d,\n        ((realPath (k := K) (β i).2 * evalClosedPathVal K c (p i) :\n          RowFiniteLeavittPathAlgebra K V) : LPAUnitization K V) • simpleClosedGen K c f := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

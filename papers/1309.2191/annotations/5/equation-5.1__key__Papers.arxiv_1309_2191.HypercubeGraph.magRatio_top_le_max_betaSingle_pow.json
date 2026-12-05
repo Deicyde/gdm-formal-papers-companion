@@ -1,0 +1,55 @@
+{
+  "id": "equation-5.1",
+  "kind": "equation",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Claim 5.16 (Eq. (5.1), `main.tex:685–702`)”",
+  "subject": [
+    {
+      "location": {
+        "page": 19,
+        "rect": [0.09193, 0.19398, 0.81726, 0.03246]
+      },
+      "title": "(5.1)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-5.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph.magRatio_top_le_max_betaSingle_pow",
+        "module": "Papers.arxiv_1309_2191.PlunneckeSquare"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph.magRatio_top_le_max_betaSingle_pow",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L153-L216",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1309.2191/Papers/arxiv_1309_2191/PlunneckeSquare.lean"
+          },
+          "snippet": {
+            "line": 153,
+            "text": "theorem magRatio_top_le_max_betaSingle_pow {h : ℕ} (hh : 1 ≤ h) (G : HypercubeGraph.{u} h)\n    (hsq : G.IsSquareCommutative) {Z : Finset G.V} (hZ_ne : Z.Nonempty)\n    (hZ_sub : Z ⊆ G.toLayeredGraph.layerSet 0) :\n    G.toLayeredGraph.magRatio ⟨h, Nat.lt_succ_self h⟩ ≤\n      (Finset.univ.sup' ⟨⟨0, hh⟩, Finset.mem_univ _⟩ (fun i : Fin h ↦ G.betaSingle i Z)) ^ h := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [19]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

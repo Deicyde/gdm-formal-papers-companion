@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.tendsto_continuationParam_atTop",
+        "module": "Papers.arxiv_2011_09985.SmoothingPenalty"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.tendsto_continuationParam_atTop",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L804-L819"
+          },
+          "snippet": {
+            "line": 804,
+            "text": "theorem tendsto_continuationParam_atTop {p0 σ : ℝ} (hp0 : 0 < p0) (hσ : 1 < σ) :\n    Tendsto (continuationParam p0 σ) atTop atTop := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Corollary 7 on `[a, b]` and dyadic frequency consequence (via Remark 5, lines 1278–1319): `MeasureTheory.exists_lowFreqTrig_interval_lt`, `MeasureTheory.exists_dyadic_lowFreqTrig_interval_lt`, `MeasureTheory.lowFreqTrigCoeff`, `MeasureTheory.lowFreqTrigCoeff_eq_complexGaussianBumpCoeff`, `MeasureTheory.exists_lowFreqT…” GDM's correspondence table lists it as: §4 (Theorem 6, Corollary 7, Proposition 8). GDM's formalization notes: #### 4. Coefficient prefactor and integrability hypothesis in Section 4 (proof of Corollary 7) ¶ **Source location**: Section 4, proof of Corollary 7 (lines 1300–1313 of `arXiv:0805.3795v1`). ¶ **Formalization**: `MeasureTheory.lowFreqTrigCoeff` (with `(-1)^n / (n! √2 π)`), `MeasureTheory.exists_lowFreqTrigCoeff_gaussianWeightedNorm_lt_of_memLp`, `MeasureTheory.exists_cutoff_lowFreqTrigCoeff_interval_lt`, and the unconditional Corollary 7 `MeasureTheory.exists_lowFreqTrig_interval_lt` in `Papers/arxiv_0805_3795/LowFrequencyTrig.lean`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.lowFreqTrigCoeff_ne_two_pi_formula_of_memLp",
+        "module": "Papers.arxiv_0805_3795.LowFrequencyTrig"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.lowFreqTrigCoeff_ne_two_pi_formula_of_memLp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1246-L1293"
+          },
+          "snippet": {
+            "line": 1246,
+            "text": "theorem lowFreqTrigCoeff_ne_two_pi_formula_of_memLp (t : ℝ) :\n    ∃ f : Lp ℂ 2 (volume : Measure ℝ),\n      f ≠ 0 ∧\n      MemLp (fun x : ℝ ↦\n        (gaussianConvLp (paperFourierTransformLp.symm f) : ℝ → ℂ) x *\n          (Real.exp (x ^ 2 / 2) : ℂ)) 2 volume ∧\n      lowFreqTrigCoeff f 0 t 0 ≠\n        ((1 / (2 * (Real.pi : ℂ))) *\n          ∫ x : ℝ,\n            (∫ y : ℝ,\n              (paperFourierTransformLp.symm f : ℝ → ℂ) (x - y) * (Real.exp (-y ^ 2) : ℂ)) *\n              (Real.exp (x ^ 2) : ℂ) *\n              ((iteratedDeriv 0 (fun y : ℝ ↦ Real.exp (-y ^ 2)) x : ℝ) : ℂ)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

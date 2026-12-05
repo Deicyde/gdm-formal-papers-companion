@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.integral_exp_neg_cycleSumLimit",
+        "module": "Papers.arxiv_2309_10721.CycleAdditiveStats"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.integral_exp_neg_cycleSumLimit",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L920-L929"
+          },
+          "snippet": {
+            "line": 920,
+            "text": "theorem integral_exp_neg_cycleSumLimit (θ : ℕ → ℝ≥0) {k : ℕ} (hk : 0 < k)\n    {t : ℝ} (ht : 0 < t) :\n    ∫ μ, Real.exp (-t * cycleSumLimit k μ)\n        ∂(cyclePoissonLaw θ : Measure (LocallyFiniteMeasure CycleSpace)) =\n      Real.exp (((θ k : ℝ) / (k : ℝ)) * (((1 - Real.exp (-t)) / t) ^ k - 1)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

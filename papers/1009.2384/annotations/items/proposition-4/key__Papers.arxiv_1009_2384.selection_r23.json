@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Proposition 4 (Selection theorem, `eckhoff.tex:189-195`)” GDM's formalization notes: **Proposition 4 (`eckhoff.tex:189-195, 597-603`)**: ¶ *Counterexample & Repair*: `Papers.arxiv_1009_2384.prop_r23sel_proof_false_nonT1` (`RadonThree.lean`) exhibits a $T_0$ space on `Fin 5` with `radonNumber 2 = 3` and $P = \\{0, 1, 2\\}$ where `p ∉ C.hull {q, r}` for all distinct `p, q, r ∈ P`. `Papers.arxiv_1009_2384.selection_r23`, `selection_r23_of_nonempty`, and `selection_r23_of_finset_nonempty` prove Proposition 4 for finite `P` directly via `(J1)`–`(J2)` and witness points, establishing `P.card.choose 2 + 2 * (P.card - 1) ≤ 3 * #ℋ` and `(1 / 3 : ℝ) * (P.card.choose 2 : ℝ) ≤ (#ℋ : ℝ)`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.selection_r23",
+        "module": "Papers.arxiv_1009_2384.RadonThree"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.selection_r23"
+          },
+          "destination": {
+            "fragment": "L816-L824"
+          },
+          "snippet": {
+            "line": 816,
+            "text": "theorem selection_r23 {X : Type*} (C : Convex.ClosureSpace X)\n    (hC : C.radonNumber 2 = 3) (P : Finset X) :\n    ∃ x : X,\n      P.card.choose 2 + 2 * (P.card - 1) ≤\n        3 * ({S : Finset X | S ∈ P.powersetCard 2 ∧ x ∈ C.hull (S : Set X)}).ncard ∧\n      (1 / 3 : ℝ) * (P.card.choose 2 : ℝ) ≤\n        (({S : Finset X | S ∈ P.powersetCard 2 ∧ x ∈ C.hull (S : Set X)}).ncard : ℝ) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

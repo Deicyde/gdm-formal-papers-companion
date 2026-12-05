@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Lemma 1”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1506_04502.lemma1_proto1_doc_dist",
+        "module": "Papers.arxiv_1506_04502.Security"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1506_04502.lemma1_proto1_doc_dist",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L186-L190",
+            "href": "https://github.com/google-deepmind/formal-papers-2015/blob/d1a09f942eaaff36124e16b989eb6fd3aa29d7e9/arxiv/1506.04502/Papers/arxiv_1506_04502/Security.lean"
+          },
+          "snippet": {
+            "line": 186,
+            "text": "theorem lemma1_proto1_doc_dist {d : ℕ} {Doc Addr : Type*} (C : Channel Doc)\n    (f : BitVec d × Doc → Bool) (addr1 addr2 : Addr) (m : Bool) (N : BitVec d) (h : List Doc)\n    (t : ℕ) :\n    (proto1EmbedOneBitPMF C f addr1 addr2 m N h t).map extractDocument = C h :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

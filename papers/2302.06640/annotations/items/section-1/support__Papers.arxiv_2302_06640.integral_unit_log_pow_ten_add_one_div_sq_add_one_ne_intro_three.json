@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06640.integral_unit_log_pow_ten_add_one_div_sq_add_one_ne_intro_three",
+        "module": "Papers.arxiv_2302_06640.IntegralExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06640.integral_unit_log_pow_ten_add_one_div_sq_add_one_ne_intro_three"
+          },
+          "destination": {
+            "fragment": "L513-L543"
+          },
+          "snippet": {
+            "line": 513,
+            "text": "theorem integral_unit_log_pow_ten_add_one_div_sq_add_one_ne_intro_three :\n    (∫ x in (0 : ℝ)..1, log (x ^ 10 + 1) / (x ^ 2 + 1)) ≠\n      -π / 2 * log ((72 - 32 * √5) / 5) - 3 * catalanConstant := by"
+          }
+        }
+      }
+    }
+  ]
+}

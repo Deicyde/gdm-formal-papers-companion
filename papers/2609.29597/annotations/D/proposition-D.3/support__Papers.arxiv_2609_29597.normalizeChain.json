@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.normalizeChain",
+        "module": "Papers.arxiv_2609_29597.ChainNormalization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.normalizeChain",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L536-L537",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/ChainNormalization.lean"
+          },
+          "snippet": {
+            "line": 536,
+            "text": "noncomputable def normalizeChain (β : List (ℝ × ℝ)) : List (ℝ × ℝ) :=\n  dropRedundantCollinear (dropTrailingVertical (dedupFlatVertical β))"
+          }
+        }
+      }
+    }
+  ]
+}

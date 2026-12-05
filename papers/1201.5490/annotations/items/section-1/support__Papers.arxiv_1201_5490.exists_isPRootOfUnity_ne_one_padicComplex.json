@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 1, lines 488–495 ($T_p$ in $\\mathbb{C}_p$): `exists_isPRootOfUnity_ne_one_padicComplex`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.exists_isPRootOfUnity_ne_one_padicComplex",
+        "module": "Papers.arxiv_1201_5490.PadicGeneratingFunctions"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.exists_isPRootOfUnity_ne_one_padicComplex",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L768-L773",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/PadicGeneratingFunctions.lean"
+          },
+          "snippet": {
+            "line": 768,
+            "text": "theorem exists_isPRootOfUnity_ne_one_padicComplex (p : ℕ) [hp : Fact p.Prime] :\n    ∃ w : ℂ_[p], IsPRootOfUnity p w ∧ w ≠ 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

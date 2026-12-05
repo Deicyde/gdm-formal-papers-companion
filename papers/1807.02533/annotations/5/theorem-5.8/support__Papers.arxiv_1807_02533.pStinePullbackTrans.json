@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…omponent natural transformation of `pStineOplaxTrans` for preserving anchored representations (Theorem 5.8 step (iii)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pStinePullbackTrans",
+        "module": "Papers.arxiv_1807_02533.StinespringAdjunction"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pStinePullbackTrans",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L438-L441",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringAdjunction.lean"
+          },
+          "snippet": {
+            "line": 438,
+            "text": "noncomputable def pStinePullbackTrans {A' A : CAlg.{u}} (f : A' ⟶ A) :\n    opStMap.{u, v} f ⋙ pStineFunctor A' ⟶ pStineFunctor A ⋙ pAnRepMap f where\n  app X := ⟨stinePullbackComponent f X.1, isometry_id, stinePullbackHilbert_isometry f X.1.map⟩\n  naturality {_X _Y} T := PAnRepHom.ext ((stinePullbackTrans f).naturality T.toOCPHom)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

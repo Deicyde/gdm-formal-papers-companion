@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “**DM-TDVRPTW function taxonomy (Proposition 3.4)**: `isNDCPWLF_and_isOuterTemporal_vertexRTF_cust`, `isNDCPWLF_and_isOuterTemporal_vertexRTF_dest`, `isNDCPWLF_and_isInnerTemporal_vertexRTF_orig`, `isNDLCF_and_isAnchoredTemporal_arcATF`, `isNDLCF_and_isAnchoredTemporal_arcRTF`, `isInnerTemporal_pathRTF`, `isInnerTempor…” GDM's correspondence table lists it as: Section 3.3 & Appendix D.2 (Theorem 3.1, Propositions 3.3–3.4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.isNDLCF_and_isAnchoredTemporal_arcATF",
+        "module": "Papers.arxiv_2609_29597.CompositionClosure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.isNDLCF_and_isAnchoredTemporal_arcATF"
+          },
+          "destination": {
+            "fragment": "L574-L589",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/CompositionClosure.lean"
+          },
+          "snippet": {
+            "line": 574,
+            "text": "theorem isNDLCF_and_isAnchoredTemporal_arcATF {C : Type*} (I : RoutingInstance C)\n    (hI : I.IsWellPosed) {i j : Vertex C} (hij : (i, j) ∈ I.arcs) :\n    IsNDLCF (I.arcATF i j) ∧ IsAnchoredTemporal I.arcLower (I.arcATF i j) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

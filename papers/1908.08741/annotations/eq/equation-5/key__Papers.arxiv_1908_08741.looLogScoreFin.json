@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Leave-one-out cross-validation log-score on `Fin d` (Equation (5))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.looLogScoreFin",
+        "module": "Papers.arxiv_1908_08741.LogScores"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.looLogScoreFin",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L220-L222"
+          },
+          "snippet": {
+            "line": 220,
+            "text": "noncomputable def looLogScoreFin (d : ℕ) (b : ℝ) (μ : Measure Ω)\n    (D : Fin d → Set Ω) (H I : Set Ω) : ℝ :=\n  looLogScore b μ D H I Finset.univ"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

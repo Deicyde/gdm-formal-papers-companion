@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README says: “[`Papers/arxiv_1109_0217/Segmentation.lean`](Papers/arxiv_1109_0217/Segmentation.lean) — Section III (Eq. (14), Algorithm 1, Theorem 1): Step (iii) boundary-masked tight-frame update (`boundaryMaskMatrix`, `maskedFrameUpdate`), Algorithm 1 full iteration (`segmentationStep`, `segmentationIterateFrom`, `segmentationIte…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.maskedFrameUpdate",
+        "module": "Papers.arxiv_1109_0217.Segmentation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.maskedFrameUpdate",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L98-L101"
+          },
+          "snippet": {
+            "line": 98,
+            "text": "noncomputable def maskedFrameUpdate {M Ω : Type*} [Fintype M] [Fintype Ω] [DecidableEq Ω]\n    (Λ : Finset Ω) (A : Matrix M Ω ℝ) (lam : M → ℝ) (fHalf : Ω → ℝ) : Ω → ℝ :=\n  Matrix.mulVec ((1 : Matrix Ω Ω ℝ) - boundaryMaskMatrix Λ) fHalf +\n    Matrix.mulVec (boundaryMaskMatrix Λ) (frameShrinkage A lam fHalf)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

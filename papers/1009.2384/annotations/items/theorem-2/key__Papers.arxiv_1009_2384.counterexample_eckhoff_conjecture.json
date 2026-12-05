@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 2 (`eckhoff.tex:137-140`)” GDM's formalization note: **Theorem 2 proof, single-`Â` subcase (`eckhoff.tex:365-370`)**:",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.counterexample_eckhoff_conjecture",
+        "module": "Papers.arxiv_1009_2384.Counterexample"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.counterexample_eckhoff_conjecture",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L891-L895",
+            "href": "https://github.com/google-deepmind/formal-papers-2010/blob/8ef21e87ee9c53c1abf525ad7743b416cadc8419/arxiv/1009.2384/Papers/arxiv_1009_2384/Counterexample.lean"
+          },
+          "snippet": {
+            "line": 891,
+            "text": "theorem counterexample_eckhoff_conjecture : ∀ {k : ℕ}, 3 ≤ k →\n    ∃ (X : Type) (C : Convex.ClosureSpace X),\n      C.radonNumber 2 = 4 ∧ ((3 * (k - 1) + 2 : ℕ) : ℕ∞) ≤ C.radonNumber k := fun hk ↦"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

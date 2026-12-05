@@ -1,0 +1,32 @@
+{
+  "note": "GDM's module doc says: “Lemma 2.30, Lemma 2.32, Lemma 2.34: `OCPFunctor`, `OpStFunctor`, `opStToOCP`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.opStToOCP",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.opStToOCP"
+          },
+          "destination": {
+            "fragment": "L351-L355"
+          },
+          "snippet": {
+            "line": 351,
+            "text": "noncomputable def opStToOCP (A : CAlg.{u}) : OpSt.{u, v} A ⥤ OCP.{u, v} A where\n  obj X := X.1\n  map T := T.toOCPHom\n  map_id _ := rfl\n  map_comp _ _ := rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

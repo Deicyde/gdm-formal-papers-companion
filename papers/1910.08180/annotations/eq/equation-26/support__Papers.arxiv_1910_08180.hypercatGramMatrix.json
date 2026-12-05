@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.hypercatGramMatrix",
+        "module": "Papers.arxiv_1910_08180.KHypercatStates"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.hypercatGramMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L405-L409"
+          },
+          "snippet": {
+            "line": 405,
+            "text": "def hypercatGramMatrix {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ) (k : ℕ) (z : ℂ) :\n    Matrix (Fin k) (Fin k) ℂ :=\n  fun j l ↦\n    ⟪hypergeomCoherentState α β (z * Complex.exp (2 * Real.pi * Complex.I * j / k)),\n      hypergeomCoherentState α β (z * Complex.exp (2 * Real.pi * Complex.I * l / k))⟫_ℂ"
+          }
+        }
+      }
+    }
+  ]
+}

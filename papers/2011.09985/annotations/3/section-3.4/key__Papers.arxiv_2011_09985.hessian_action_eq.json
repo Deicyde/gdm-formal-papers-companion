@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.hessian_action_eq",
+        "module": "Papers.arxiv_2011_09985.AdjointDerivatives"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.hessian_action_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L873-L897"
+          },
+          "snippet": {
+            "line": 873,
+            "text": "theorem hessian_action_eq {q : U × M → ℝ} {R : U × M → StrongDual ℝ V}\n    {uSol : M → U} {uBar : U} {vBar : V} {mBar : M} {uHat : U} {vHat : V} {mHat : M}\n    (huBar : uSol mBar = uBar)\n    (hq : ContDiffAt ℝ 2 q (uBar, mBar))\n    (hR : ContDiffAt ℝ 2 R (uBar, mBar))\n    (hu : ContDiffAt ℝ 2 uSol mBar)\n    (hstate : ∀ᶠ m in 𝓝 mBar, R (uSol m, m) = 0)\n    (hadj : ∀ uTilde : U,\n      partialFDerivU R (uBar, mBar) uTilde vBar = -partialFDerivU q (uBar, mBar) uTilde)\n    (huHat : uHat = fderiv ℝ uSol mBar mHat)\n    (hincAdj : ∀ uTilde : U,\n      partialFDerivU R (uBar, mBar) uTilde vHat =\n        -(secondPartialUU (fun p ↦ R p vBar) (uBar, mBar) uHat uTilde +\n          secondPartialUU q (uBar, mBar) uHat uTilde +\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

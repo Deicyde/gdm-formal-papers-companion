@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Lemma 5 (lines 145–154, 178)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1503_04209.upperJordanBlock_notMem_range_matrixMap_of_isCriticalValue",
+        "module": "Papers.arxiv_1503_04209.Polynomial"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1503_04209.upperJordanBlock_notMem_range_matrixMap_of_isCriticalValue",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L516-L592",
+            "href": "https://github.com/google-deepmind/formal-papers-2015/blob/d1a09f942eaaff36124e16b989eb6fd3aa29d7e9/arxiv/1503.04209/Papers/arxiv_1503_04209/Polynomial.lean"
+          },
+          "snippet": {
+            "line": 516,
+            "text": "theorem upperJordanBlock_notMem_range_matrixMap_of_isCriticalValue {n : ℕ} (hn : 2 ≤ n) (f : k[X])\n    {t : k} (ht : IsCriticalValue f t) :\n    Matrix.upperJordanBlock n t ∉ Set.range (matrixMap n f) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

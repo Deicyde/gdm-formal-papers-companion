@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “**Section III-B, Proposition 1** & **Section IV** 3-AP equivalence”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.Protocol.toArithmeticProgression_of_exists_col_ones",
+        "module": "Papers.arxiv_2405_05845.FpEquivalence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.Protocol.toArithmeticProgression_of_exists_col_ones",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L349-L369",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2405.05845/Papers/arxiv_2405_05845/FpEquivalence.lean"
+          },
+          "snippet": {
+            "line": 349,
+            "text": "noncomputable def Protocol.toArithmeticProgression_of_exists_col_ones {p k n ℓ : ℕ}\n    {A : Set ℝ} (hp : Odd p) (hA : IsArithmeticProgressionOfCard A p)\n    (P : Protocol (coeffSetFp p) k n ℓ)\n    (h1 : ∃ j₀ : Fin n, (fun i ↦ P.encodingMatrix i j₀) = 1) :\n    Protocol A k n (ℓ + 1) where\n  encodingMatrix := P.encodingMatrix\n  isSystematic := P.isSystematic\n  recover := by\n    classical\n    intro w hw\n    obtain ⟨a, d, -, hA_eq⟩ := hA\n    obtain ⟨j₀, hj₀⟩ := h1\n    have hidx : ∀ j : Fin k, ∃ i : Fin p, a + (i.1 : ℝ) * d = w j := fun j ↦\n      (hA_eq ▸ hw j : w j ∈ Set.range (fun i : Fin p ↦ a + (i.1 : ℝ) * d))\n    choose idx hidx_eq using hidx\n    let w' : Fin k → ℝ := fun j ↦ -(((p - 1 : ℕ) : ℝ) / 2) + ((idx j).1 : ℝ)\n    have hw' : ∀ j : Fin k, w' j ∈ coeffSetFp p :=\n      fun j ↦ coeff_sub_half_mem_coeffSetFp hp (idx j)\n    exact recover_add_ones_node P.encodingMatrix j₀ hj₀ w\n      d ((((p - 1 : ℕ) : ℝ) / 2) * d + a)\n      (fun j ↦ by dsimp [w']; rw [← hidx_eq j]; ring) (P.recover w' hw')"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

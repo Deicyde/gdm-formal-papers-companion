@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Section 1 (`arXiv:1409.5920v1`, lines 48, 60): `Incomp`, `not_incomp_iff`, `boolean_characterization_tfae`.” GDM's correspondence table lists it as: Section 1 (*Introduction*, lines 32–73) & Section 2 setup (lines 74–108).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.not_incomp_iff",
+        "module": "Papers.arxiv_1409_5920.OrderCharacterizations"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.not_incomp_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L134-L136",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1409.5920/Papers/arxiv_1409_5920/OrderCharacterizations.lean"
+          },
+          "snippet": {
+            "line": 134,
+            "text": "theorem not_incomp_iff {x y : P} : ¬ Incomp x y ↔ x ≤ y ∨ y ≤ x := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

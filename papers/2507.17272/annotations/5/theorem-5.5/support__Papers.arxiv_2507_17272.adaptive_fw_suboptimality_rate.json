@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.adaptive_fw_suboptimality_rate",
+        "module": "Papers.arxiv_2507_17272.AdaptiveConvergence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.adaptive_fw_suboptimality_rate"
+          },
+          "destination": {
+            "fragment": "L800-L818"
+          },
+          "snippet": {
+            "line": 800,
+            "text": "theorem adaptive_fw_suboptimality_rate {n : ℕ} {C : Set (EuclideanSpace ℝ (Fin n))} {L L₀ : ℝ}\n    {f : EuclideanSpace ℝ (Fin n) → ℝ}\n    {p : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n)}\n    {x : ℕ → EuclideanSpace ℝ (Fin n)} {Lseq : ℕ → ℝ}\n    (hbdd : Bornology.IsBounded C) (hC : Convex ℝ C) (hL : HasLipschitzGradOn C L f)\n    (hstar : IsStarConvexFunOn C f) (hL₀ : 0 < L₀)\n    (htraj : IsAdaptiveFWTrajectoryOn C f p L₀ x Lseq)\n    (hnonstat : ∀ k, oracleGap f p (x k) < 0) {k : ℕ} (hk : 1 ≤ k) :\n    f (x k) - optimalValue C f ≤ 4 * (L + L₀) * Metric.diam C ^ 2 / (k : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

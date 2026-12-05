@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.sdaNextH",
+        "module": "Papers.arxiv_2107_11708.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.sdaNextH"
+          },
+          "destination": {
+            "fragment": "L337-L339"
+          },
+          "snippet": {
+            "line": 337,
+            "text": "noncomputable def sdaNextH (A G H : Matrix (Fin N) (Fin N) ℝ) :\n    Matrix (Fin N) (Fin N) ℝ :=\n  H + Aᵀ * H * (1 + G * H)⁻¹ * A"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 4, Eqs. (4.2)–(4.5) (lines 1314–1367): Eq. (4.2) omits the factor `[F]_{-q}` on the left, omits `w^a` in the summand, and writes `(q, w)` instead of `(q^F, w^F)` (`exists_counterexample_eq25_literal`); similarly Eqs. (4.3)–(4.5) omit `w^a` / `(w^p)^η`, use `(q, w)` instead of `(q^F, w^F)`, and sum `η` over `Fi…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.exists_counterexample_eq25_literal",
+        "module": "Papers.arxiv_1201_5490.PadicLCounterexamples"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.exists_counterexample_eq25_literal",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L302-L426",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/PadicLCounterexamples.lean"
+          },
+          "snippet": {
+            "line": 302,
+            "text": "theorem exists_counterexample_eq25_literal :\n    ∃ (hp2 : (5 : ℕ) ≠ 2) (f : ℕ) (hf : Odd f) (χ : DirichletCharacter ℂ_[5] f)\n      (q q_α w : ℂ_[5]) (hq : ‖q - 1‖ < 1) (hq_α : ‖1 - q_α‖ < Padic.expRadius 5)\n      (hw : ‖w - 1‖ < 1) (F : ℕ) (n : ℕ)\n      (hx : ∀ a : ℕ, ‖(((a : ℚ) / F : ℚ) : ℂ_[5])‖ * ‖1 - q_α‖ < Padic.expRadius 5),\n      Odd F ∧ χ.IsPrimitive ∧ f ∣ F ∧ 5 ∣ F ∧ IsPRootOfUnity 5 w ∧ w ≠ 1 ∧\n        modifiedDirichletEulerNumber 5 hp2 (odd_twistedConductor hp2 hf χ n)\n            (twistedPrimitiveChar 5 χ n) q q_α w hq (norm_sub_one_lt_one_of_expRadius hq_α) hw n ≠\n          QAnalogue.qInt q_α F ^ n * ∑ a ∈ (Finset.range F).attach,\n            (-1 : ℂ_[5]) ^ a.1 * twistedPrimitiveChar 5 χ n a.1 *\n              modifiedEulerPolyRat 5 hp2 q q_α w hq hq_α hw n ((a.1 : ℚ) / F) (hx a.1) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

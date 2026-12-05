@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Section II-B & Section III: Standard BPDN ($T = \\emptyset$), known support ($\\Delta = \\emptyset$), $\\gamma^*$, formalization note & real/complex witnesses (eqs. (11)–(13))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.theorem1_rip_intended_domain_nonvacuous",
+        "module": "Papers.arxiv_0910_1623.BpdnComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.theorem1_rip_intended_domain_nonvacuous",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L919-L997"
+          },
+          "snippet": {
+            "line": 919,
+            "text": "theorem theorem1_rip_intended_domain_nonvacuous :\n    let A := ripWitnessMatrix ℂ\n    let T : Finset (Fin 5) := {0}\n    let Δ : Finset (Fin 5) := {1}\n    let Δe : Finset (Fin 5) := {0}\n    let x := ripWitnessSignal\n    let w := ripWitnessNoise\n    let γ : ℝ := 1\n    let y := noisyMeasurement A x w\n    let bTilde := restrictedModBpdnMin A T (T ∪ Δ) γ y\n    Fintype.card (Fin 4) < Fintype.card (Fin 5) ∧\n      T.Nonempty ∧ Δ.Nonempty ∧ Δe.Nonempty ∧\n      (trueSupport T Δ Δe).Nonempty ∧ (T ∪ Δ)ᶜ.Nonempty ∧\n      x ≠ 0 ∧ (x 1).im ≠ 0 ∧ w ≠ 0 ∧ (w 2).im ≠ 0 ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

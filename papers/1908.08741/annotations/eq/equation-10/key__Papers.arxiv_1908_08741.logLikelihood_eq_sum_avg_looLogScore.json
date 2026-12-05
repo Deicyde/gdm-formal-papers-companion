@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Main Subset-Averaged Equivalence (Equation (10) and subset form of Equation (11), Section 2, lines 1066–1103)” GDM's formalization note: In context—Equation (10)'s explicit $i < j$ index ordering, the binomial prefactors $\\binom{d}{k}^{-1}$ and $\\binom{d-1}{k}^{-1}$, the inner sum over cyclic permutations in Equation (11) (which would be redundant over all $k!$ orderings), and the accompanying prose at lines 1100–1103 and 1106–1110 describing averages over the $\\binom{d}{k}$ (respectively $\\binom{d-1}{k}$) subsets of cardinality $k$—\"ordered $k$-tuples\" denotes strictly index-ordered (increasing) $k$-tuples $i_1 < \\dots < i_k$, one per $k$-element subset.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.logLikelihood_eq_sum_avg_looLogScore",
+        "module": "Papers.arxiv_1908_08741.MainEquivalence"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.logLikelihood_eq_sum_avg_looLogScore"
+          },
+          "destination": {
+            "fragment": "L242-L316"
+          },
+          "snippet": {
+            "line": 242,
+            "text": "theorem logLikelihood_eq_sum_avg_looLogScore {α : Type*}\n    (b : ℝ) (μ : Measure Ω) [IsFiniteMeasure μ]\n    {D : α → Set Ω} {H I : Set Ω} {S : Finset α}\n    (hD : ∀ i ∈ S, MeasurableSet (D i)) (hH : MeasurableSet H) (hI : MeasurableSet I)\n    (hS : μ (dataEvent D S ∩ H ∩ I) ≠ 0) :\n    logLikelihood b μ (dataEvent D S) H I =\n      ∑ k ∈ Finset.Icc 1 S.card,\n        ((Nat.choose S.card k : ℝ))⁻¹ *\n          ∑ U ∈ S.powersetCard k, looLogScore b μ D H I U := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.perelomovSU11_coherentState_apply",
+        "module": "Papers.arxiv_1910_08180.HypergeomSpecializations"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.perelomovSU11_coherentState_apply",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L315-L328"
+          },
+          "snippet": {
+            "line": 315,
+            "text": "theorem perelomovSU11_coherentState_apply {s : ℝ} (hs : 0 < s) {z : ℂ} (hz : ‖z‖ < 1) (n : ℕ) :\n    hypergeomCoherentState ![2 * s] ![] z n = (((1 - ‖z‖ ^ 2) ^ s : ℝ) : ℂ) *\n      (Real.sqrt ((ascPochhammer ℝ n).eval (2 * s) / n.factorial) : ℂ) * z ^ n := by"
+          }
+        }
+      }
+    }
+  ]
+}

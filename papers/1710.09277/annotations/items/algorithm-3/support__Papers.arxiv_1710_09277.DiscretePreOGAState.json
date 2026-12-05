@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…utable state of Algorithm 3 (`\\label{poga}`, lines 732–748) at iteration `k`: selected parameter set $\\mathbf{P}$, pole lists $\\mathbf{a}, \\mathbf{b}$, Gram–Schmidt orthonormal sequence $”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.DiscretePreOGAState",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.DiscretePreOGAState",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L847-L859"
+          },
+          "snippet": {
+            "line": 847,
+            "text": "structure DiscretePreOGAState (m n : ℕ) where\n  /-- Set of distinct selected parameter pairs $\\mathbf{P} \\subseteq \\widetilde{\\mathbb{D}}^2$. -/\n  selectedSet : Finset (Metric.ball (0 : ℂ) 1 × Metric.ball (0 : ℂ) 1)\n  /-- Selected first-coordinate poles $\\mathbf{a}$. -/\n  polesA : List (Metric.ball (0 : ℂ) 1)\n  /-- Selected second-coordinate poles $\\mathbf{b}$. -/\n  polesB : List (Metric.ball (0 : ℂ) 1)\n  /-- Gram–Schmidt orthonormalized atoms $\\{\\xi_1, \\dots, \\xi_k\\}$. -/\n  orthonormalAtoms : List (Matrix (Fin m) (Fin n) ℂ)\n  /-- Current dictionary $\\mathcal{A}$ (updated via directional derivatives on repeats). -/\n  dict : Metric.ball (0 : ℂ) 1 × Metric.ball (0 : ℂ) 1 → Matrix (Fin m) (Fin n) ℂ\n  /-- Current $k$-term approximation matrix $\\mathbf{F}_k$. -/\n  approx : Matrix (Fin m) (Fin n) ℂ"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

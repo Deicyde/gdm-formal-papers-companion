@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…omplex `(ψ, ψ̄)` identity for `chi10` (`Theorem 3.1` item 2, repaired signs & no `i`): `χ₁₀ = (α / (6 √2)) ∑_j s_j ((1/3) ψ_j³ - 3 ψ_j² ψ̄_j - 3 ψ_j ψ̄_j² + (1/3) ψ̄_j³)`.” GDM's correspondence table lists it as: Klein–Gordon normal form (`Theorem 3.1`). GDM's formalization notes: **Explicit formula for `χ₁₀` in complex coordinates** (`BambusiCaratiPenati.tex:761–766` `Theorem 3.1` item 2, `(3.15)`; `BambusiCaratiPenati.tex:1470–1492` `Lemma 3.7`, `arXiv:0802.2211v1`): Item 2 of Theorem `3.1` (`(3.15)`) prints an overall minus sign and exchanges `(ξ, η)` with `(ψ, ψ̄)`, yielding a non-real expression, while the statement of Lemma `3.7` omits `s_j`. Formalized with the exact real-valued `χ₁₀` (`chi10`, `chi10_eq_sum_psi`, `chi10_eq_sum_xi_eta`). Verified in `Papers.arxiv_0802_2211.erratum_07_theorem_3_1_chi10_formula`. ¶ **Cubic `O(‖z‖³)` term in the first-order transformation remainder of `Theorem 3.1`** (`BambusiCaratiPenati.tex:759–772` `Theorem 3.1` item 2, `(3.16)`, `arXiv:0802.2211v1`): Equation `(3.16)` bounds `R_T(z) = T(z) - (z + X_{χ₁₀}(z))` by `C μ^{s₁} ‖z‖²_{s,σ}` alone. Splitting `T(z) - (z + X_{χ₁₀}(z)) = (T(z) - (z + X_{χ₁}(z))) + X_{χ₁ᵣ}(z)`, the second term satisfies `O(μ^{s₁} ‖z‖²)` while the Lie-transform Taylor remainder `T(z) - (z + X_{χ₁}(z))` contributes a `μ`-independent `O(‖z‖³)` term. Both `theorem_3_1_pbc` and `theorem_3_1_dbc` explicitly retain the sharp bound `C₁ μ^{s₁} ‖z‖² + C₂ ‖z‖³`. ¶ **Globally `C^∞` radial-cutoff symplectic flows vs. real analyticity in `Theorems 3.1`–`3.2`** (`BambusiCaratiPenati.tex:730–799` `Theorem 3.1`, `BambusiCaratiPenati.tex:850–870` `Theorem 3.2`, `arXiv:0802.2211v1`): Theorems `3.1` and `3.2` state that the canonical transformation `T` is analytic in a neighborhood of the origin. The formalization constructs `lieFlow` (`LieFlow.lean`) as the global flow of a smooth radial cutoff (`Real.smoothTransition`) agreeing identically with the polynomial generator `χ` on `Metric.ball 0 (lieOuterRadius r M)`. This yields global `ContDiff ℝ ∞` symplectomorphisms (`birkhoffTransform`, `kgTransformPBC`, `kgTransformSkew`, `kgTransformDBC`) that coincide identically with the exact untruncated polynomial Lie flows on the `N, s, σ`-independent balls `Metric.ball 0 (birkhoffRadius ...)` and `Metric.ball 0 (kgRadius ...)`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.chi10_eq_sum_psi",
+        "module": "Papers.arxiv_0802_2211.KleinGordonExplicitChi1"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.chi10_eq_sum_psi",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L474-L483",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/KleinGordonExplicitChi1.lean"
+          },
+          "snippet": {
+            "line": 474,
+            "text": "theorem chi10_eq_sum_psi {N : ℕ} {s σ : ℝ} (α : ℝ) (z : PhaseSpace N s σ) :\n    (chi10 α z : ℂ) = ((α : ℂ) / (6 * Real.sqrt 2)) * ∑ j : LatticeIdx N,\n      (stepSeq j.1 : ℂ) * ((1 / 3 : ℂ) * toPsiSite z j ^ 3 -\n        3 * toPsiSite z j ^ 2 * star (toPsiSite z j) -\n        3 * toPsiSite z j * star (toPsiSite z j) ^ 2 +\n        (1 / 3 : ℂ) * star (toPsiSite z j) ^ 3) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

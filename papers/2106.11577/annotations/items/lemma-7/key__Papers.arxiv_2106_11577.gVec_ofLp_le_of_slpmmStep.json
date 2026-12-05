@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.gVec_ofLp_le_of_slpmmStep",
+        "module": "Papers.arxiv_2106_11577.ExpectedRates"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.gVec_ofLp_le_of_slpmmStep"
+          },
+          "destination": {
+            "fragment": "L244-L287"
+          },
+          "snippet": {
+            "line": 244,
+            "text": "theorem gVec_ofLp_le_of_slpmmStep {C : Set (EuclideanSpace ℝ (Fin n))}\n    (hC_ne : C.Nonempty) (hC_comp : IsCompact C) (hC_conv : Convex ℝ C)\n    {σ α : ℝ} (hσ : 0 < σ) (hα : 0 < α)\n    {xk : EuclideanSpace ℝ (Fin n)} (hxk : xk ∈ C)\n    {κf νg κg : ℝ}\n    (lamk : EuclideanSpace ℝ (Fin p)) (v0k : EuclideanSpace ℝ (Fin n))\n    (gk : EuclideanSpace ℝ (Fin p)) (vk : Fin p → EuclideanSpace ℝ (Fin n))\n    (hv0k : ‖v0k‖ ≤ κf) (hgk : ‖gk‖ ≤ νg) (hvk : ∀ i : Fin p, ‖vk i‖ ≤ κg)\n    (hκg : 0 ≤ κg) (i : Fin p) :\n    let xk1 := slpmmStep C σ α xk lamk v0k gk vk\n    let lamk1 := slpmmDualStep σ lamk gk vk xk xk1\n    gk.ofLp i ≤\n      (1 / σ) * (lamk1.ofLp i - lamk.ofLp i) +\n        (κg / α) * (κf + Real.sqrt (p : ℝ) * κg * ‖lamk‖ + Real.sqrt (p : ℝ) * νg * κg * σ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

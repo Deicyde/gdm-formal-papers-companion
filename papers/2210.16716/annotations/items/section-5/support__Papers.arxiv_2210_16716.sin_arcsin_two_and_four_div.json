@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section V, lines 344–346 (`γ = 1` orthogonal-channel competing objectives): `star_dotProduct_transmitSteering_eq_zero_of_sin_sub`, `sin_arcsin_two_and_four_div`, `los_orthogonal_competing_objectives`.” GDM's correspondence table lists it as: Section V (benchmarks & LoS geometry).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.sin_arcsin_two_and_four_div",
+        "module": "Papers.arxiv_2210_16716.Benchmarks"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.sin_arcsin_two_and_four_div",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L829-L838",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/Benchmarks.lean"
+          },
+          "snippet": {
+            "line": 829,
+            "text": "theorem sin_arcsin_two_and_four_div {M : ℕ} (hM : 4 ≤ M) :\n    Real.sin (Real.arcsin (2 / (M : ℝ))) = 2 / (M : ℝ) ∧\n      Real.sin (Real.arcsin (4 / (M : ℝ))) = 4 / (M : ℝ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

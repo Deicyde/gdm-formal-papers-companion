@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Appendix B (lines 256–338, equations (17)–(27)): `onSupportPart`, `offSupportPart`, `vecL1NormCompl_add_of_support_split`, `norm_toLp2_residual_perturbation_split`, `modBpdnObj_perturbation_sub_eq`, `maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_linfty_opNorm`,…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.offSupportPart",
+        "module": "Papers.arxiv_0910_1623.GlobalRecovery"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.offSupportPart",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L138-L139"
+          },
+          "snippet": {
+            "line": 138,
+            "text": "def offSupportPart [DecidableEq J] (Ne : Finset J) (h : J → 𝕜) : J → 𝕜 :=\n  fun j ↦ if j ∈ Ne then 0 else h j"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

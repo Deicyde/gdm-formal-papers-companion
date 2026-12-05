@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Trigonometric Fourier coefficients of `oddStepSq (phiZeroDatum s)` equal `-oddSinSqTrigCoeff k` (`(2.20)` `\\label{ne.2}`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.coeff_trigToExpCoeff_symm_oddStepSq_phiZeroDatum",
+        "module": "Papers.arxiv_0802_2211.OddStepSmoothness"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.coeff_trigToExpCoeff_symm_oddStepSq_phiZeroDatum",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1055-L1067"
+          },
+          "snippet": {
+            "line": 1055,
+            "text": "theorem coeff_trigToExpCoeff_symm_oddStepSq_phiZeroDatum {s : ℝ} (hs1 : 1 / 2 < s)\n    (hs2 : s < 5 / 2) (k : ℤ) :\n    (trigToExpCoeff.symm (oddStepSq hs1 hs2 (phiZeroDatum s))).coeff k =\n      -(oddSinSqTrigCoeff k : ℂ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (section heading)"
+      }
+    }
+  }
+}

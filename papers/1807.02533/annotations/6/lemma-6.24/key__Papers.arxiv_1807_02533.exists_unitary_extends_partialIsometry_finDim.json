@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Lemma 6.24 (f)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.exists_unitary_extends_partialIsometry_finDim",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.exists_unitary_extends_partialIsometry_finDim"
+          },
+          "destination": {
+            "fragment": "L566-L613"
+          },
+          "snippet": {
+            "line": 566,
+            "text": "theorem exists_unitary_extends_partialIsometry_finDim {I J : Type*}\n    [NormedAddCommGroup I] [InnerProductSpace ℂ I] [CompleteSpace I] [FiniteDimensional ℂ I]\n    [NormedAddCommGroup J] [InnerProductSpace ℂ J] [CompleteSpace J] [FiniteDimensional ℂ J]\n    (hdim : Module.finrank ℂ I = Module.finrank ℂ J)\n    (L : I →L[ℂ] J) (hL : L.IsPartialIsometry) :\n    ∃ U : I ≃ₗᵢ[ℂ] J, ∀ x ∈ initialSpace L, U x = L x := by"
+          }
+        }
+      }
+    }
+  ]
+}

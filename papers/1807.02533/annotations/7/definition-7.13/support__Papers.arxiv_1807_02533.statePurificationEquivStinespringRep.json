@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…quivalence identifying purifications of a state `ω` with Stinespring representations of `(ℂ, ω̃)` (Definition 7.13).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.statePurificationEquivStinespringRep",
+        "module": "Papers.arxiv_1807_02533.Purification"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.statePurificationEquivStinespringRep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L159-L191"
+          },
+          "snippet": {
+            "line": 159,
+            "text": "noncomputable def statePurificationEquivStinespringRep {A : CAlg.{0}} (ω : StateObj A) :\n    StatePurification ω ≃ StinespringRep.{0, 0} ⟨ℂ, cpOfPositiveFunctional ω.toPositiveLinearMap⟩\n    where\n  toFun P :=\n    { hilbert := P.hilbert\n      rep := P.rep\n      anchor := pointedRepAnchor P.vec\n      compress_eq := statePurification_compress_eq P }\n  invFun S :=\n    { hilbert := S.hilbert\n      rep := S.rep\n      vec := S.anchor 1\n      norm_vec := anchor_one_norm_eq_one ω S\n      expect_eq := anchor_one_expect_eq ω S }\n  left_inv P := by\n    cases P\n    simp [pointedRepAnchor_apply]\n  right_inv S := by\n    have hV : pointedRepAnchor (S.anchor 1) = S.anchor := ContinuousLinearMap.ext fun z ↦ by\n      rw [pointedRepAnchor_apply, ← map_smul, smul_eq_mul, mul_one]\n    have hEq : ∀ {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]\n        {π : A →⋆ₐ[ℂ] (H →L[ℂ] H)} {W V : ℂ →L[ℂ] H}\n        (hW : ∀ a : A, W.adjoint.comp ((π a).comp W) =\n          cpOfPositiveFunctional ω.toPositiveLinearMap a)\n        (hV' : ∀ a : A, V.adjoint.comp ((π a).comp V) =\n          cpOfPositiveFunctional ω.toPositiveLinearMap a),\n        W = V →\n        (StinespringRep.mk (X := ⟨ℂ, cpOfPositiveFunctional ω.toPositiveLinearMap⟩)\n          (hilbert := H) π W hW) =\n        (StinespringRep.mk (X := ⟨ℂ, cpOfPositiveFunctional ω.toPositiveLinearMap⟩)\n          (hilbert := H) π V hV') := by\n      rintro H _ _ _ π W V hW hV' rfl; rfl\n    exact hEq _ S.compress_eq hV"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.isStarConvexFunOn_univ_weightedSqInfDist",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.isStarConvexFunOn_univ_weightedSqInfDist",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1202-L1239"
+          },
+          "snippet": {
+            "line": 1202,
+            "text": "theorem isStarConvexFunOn_univ_weightedSqInfDist {m n : ℕ}\n    {S : Fin m → Set (EuclideanSpace ℝ (Fin n))} {w : Fin m → ℝ}\n    (hne : (⋂ i, S i).Nonempty) (hclosed : ∀ i, IsClosed (S i))\n    (hstar : ∀ xStar ∈ ⋂ i, S i, ∀ i, StarConvex ℝ xStar (S i))\n    (hsum : ∑ i, w i = 1) (hw : ∀ i, 0 < w i) :\n    globalMinSet Set.univ (weightedSqInfDist S w) = ⋂ i, S i ∧\n      IsStarConvexFunOn Set.univ (weightedSqInfDist S w) := by"
+          }
+        }
+      }
+    }
+  ]
+}

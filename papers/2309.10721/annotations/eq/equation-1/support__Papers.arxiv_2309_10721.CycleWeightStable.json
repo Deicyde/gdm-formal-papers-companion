@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.CycleWeightStable",
+        "module": "Papers.arxiv_2309_10721.CycleWeightedPerm"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.CycleWeightStable",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1014-L1016"
+          },
+          "snippet": {
+            "line": 1014,
+            "text": "def CycleWeightStable (θ : ℕ → ℝ≥0) : Prop :=\n  Filter.Tendsto (fun n : ℕ ↦ (cycleWeightNorm θ (n - 1) : ℝ) / (cycleWeightNorm θ n : ℝ))\n    Filter.atTop (𝓝 1)"
+          }
+        }
+      }
+    }
+  ]
+}

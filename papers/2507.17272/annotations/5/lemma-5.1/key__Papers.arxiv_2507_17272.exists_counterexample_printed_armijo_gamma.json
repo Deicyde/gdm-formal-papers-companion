@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “`\\label{lem:lambda_lower_bound}` (Lemma 5.1, lines 439–462): `Papers.arxiv_2507_17272.armijoStepsize_ge_mul_abs_oracleGap`, `Papers.arxiv_2507_17272.exists_counterexample_printed_armijo_gamma`.” GDM's formalization notes: ### 8. Unclamped trial stepsizes and backtracking factor `\\beta` in Armijo backtracking (Section 5, Eq. (7), and Lemma 5.1, Eq. (12), lines 371–381, 432, 447–461) ¶ **Source statement**: The Armijo backtracking rule in Section 5 (Eq. (7)) sets `\\bar\\lambda_0 = 1`, `\\lambda_k := \\beta^{\\ell_k} \\bar\\lambda_k`, and `\\bar\\lambda_{k+1} := \\beta^{\\ell_k - 1}\\bar\\lambda_k`. Lemma 5.1 (Eq. (12)) defines `\\gamma = \\min\\{1 / (\\rho \\mathrm{diam}(\\mathcal{C})), 2(1 - \\zeta) / (\\beta L \\mathrm{diam}(\\mathcal{C})^2)\\}` and derives the `0 < \\lambda_k < 1` case from `f(x^k + \\beta \\lambda_k d^k) > f(x^k) + \\zeta \\beta \\lambda_k \\omega(x^k)`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.exists_counterexample_printed_armijo_gamma",
+        "module": "Papers.arxiv_2507_17272.ArmijoConvergence"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.exists_counterexample_printed_armijo_gamma",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L771-L939"
+          },
+          "snippet": {
+            "line": 771,
+            "text": "theorem exists_counterexample_printed_armijo_gamma :\n    ∃ (C : Set (EuclideanSpace ℝ (Fin 1))) (f : EuclideanSpace ℝ (Fin 1) → ℝ)\n      (p : EuclideanSpace ℝ (Fin 1) → EuclideanSpace ℝ (Fin 1))\n      (x : EuclideanSpace ℝ (Fin 1)),\n      IsCompact C ∧ Convex ℝ C ∧ HasLipschitzGradOn C 4 f ∧\n        IsStarConvexFunOn C f ∧ IsLinearOracleOn C f p ∧\n        x ∈ C ∧ oracleGap f p x < 0 ∧\n        let γPrinted := min (1 / (gradSupNorm C f * Metric.diam C))\n          (2 * (1 - (4 / 5 : ℝ)) / ((1 / 2 : ℝ) * 4 * Metric.diam C ^ 2))\n        armijoStepsize f p (4 / 5) (1 / 2) x < γPrinted * |oracleGap f p x| := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "note": "GDM's module doc says: “`\\label{Y}`: `targetResponse`.” GDM's correspondence table lists it as: Section II (Eqs. (2)–(8)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.targetResponse",
+        "module": "Papers.arxiv_2210_16716.SystemModel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.targetResponse"
+          },
+          "destination": {
+            "fragment": "L175-L176"
+          },
+          "snippet": {
+            "line": 175,
+            "text": "noncomputable def targetResponse (NS M : ℕ) (theta : ℝ) : Matrix (Fin NS) (Fin M) ℂ :=\n  Matrix.vecMulVec (receiveSteering NS theta) (transmitSteering M theta)"
+          }
+        }
+      }
+    }
+  ]
+}

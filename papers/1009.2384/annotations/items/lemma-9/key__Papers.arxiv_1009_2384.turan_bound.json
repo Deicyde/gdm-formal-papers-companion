@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Lemma 9 (repaired hypergraph Turán bound, `eckhoff.tex:420-424`)” GDM's formalization note: **Lemma 9 (`eckhoff.tex:420-424`)**:",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.turan_bound",
+        "module": "Papers.arxiv_1009_2384.UpperBoundLemmas"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.turan_bound"
+          },
+          "destination": {
+            "fragment": "L112-L129"
+          },
+          "snippet": {
+            "line": 112,
+            "text": "theorem turan_bound {V : Type*} [Fintype V] [DecidableEq V] {s l : ℕ}\n    (hs : 2 ≤ s) (hsl : s < l) (hlV : l ≤ Fintype.card V)\n    (H : TauCeti.UniformHypergraph s V)\n    (hlt : (#H.edges : ℝ) <\n      (((l - 1).choose (s - 1) : ℝ))⁻¹ *\n        ((Fintype.card V - l + 1 : ℝ) / (Fintype.card V - s + 1 : ℝ)) *\n        ((Fintype.card V).choose s : ℝ)) :\n    l ≤ H.indepNum := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

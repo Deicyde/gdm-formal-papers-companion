@@ -1,0 +1,54 @@
+{
+  "id": "definition-5.6",
+  "kind": "definition",
+  "note": "GDM's docstring says: “…pward and downward **square commutativity** for `Q_h`-hypercube graphs (Definition 5.6, `main.tex:495–502`).”",
+  "subject": [
+    {
+      "location": {
+        "page": 14,
+        "rect": [0.09193, 0.1156, 0.81726, 0.04117]
+      },
+      "title": "Definition 5.6",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "definition-5.6@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph.IsSquareCommutative",
+        "module": "Papers.arxiv_1309_2191.GraphCore"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph.IsSquareCommutative",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L235-L249",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1309.2191/Papers/arxiv_1309_2191/GraphCore.lean"
+          },
+          "snippet": {
+            "line": 235,
+            "text": "def IsSquareCommutative {h : ℕ} (G : HypercubeGraph h) : Prop :=\n  (∀ ⦃I I' I'' : Finset (Fin h)⦄, CubeEdge I I' → CubeEdge I' I'' →\n    ∀ ⦃v v' : G.V⦄, v ∈ G.piece I → v' ∈ G.piece I' → G.adj v v' →\n    ∀ (n : ℕ) (v'' : Fin n → G.V), Function.Injective v'' →\n      (∀ k, v'' k ∈ G.piece I'') → (∀ k, G.adj v' (v'' k)) →\n      ∃ w : Fin n → G.V, Function.Injective w ∧\n        (∀ k, w k ∈ G.piece (cubeComplement I I' I'')) ∧\n        (∀ k, G.adj v (w k) ∧ G.adj (w k) (v'' k))) ∧\n  (∀ ⦃I I' I'' : Finset (Fin h)⦄, CubeEdge I I' → CubeEdge I' I'' →\n    ∀ (n : ℕ) (v : Fin n → G.V), Function.Injective v →\n    ∀ ⦃v' v'' : G.V⦄, v' ∈ G.piece I' → v'' ∈ G.piece I'' →\n      (∀ k, v k ∈ G.piece I) → (∀ k, G.adj (v k) v') → G.adj v' v'' →\n      ∃ w : Fin n → G.V, Function.Injective w ∧\n        (∀ k, w k ∈ G.piece (cubeComplement I I' I'')) ∧\n        (∀ k, G.adj (v k) (w k) ∧ G.adj (w k) v''))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [14]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

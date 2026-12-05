@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Appendix B (lines 256–338, equations (17)–(27)): `onSupportPart`, `offSupportPart`, `vecL1NormCompl_add_of_support_split`, `norm_toLp2_residual_perturbation_split`, `modBpdnObj_perturbation_sub_eq`, `maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_linfty_opNorm`,…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.norm_dotProduct_star_mulVec_le_linfty_opNorm",
+        "module": "Papers.arxiv_0910_1623.GlobalRecovery"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.norm_dotProduct_star_mulVec_le_linfty_opNorm",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L347-L361"
+          },
+          "snippet": {
+            "line": 347,
+            "text": "theorem norm_dotProduct_star_mulVec_le_linfty_opNorm [Fintype I] [Fintype J]\n    (A : Matrix I J 𝕜) (u v : J → 𝕜) :\n    ‖dotProduct (star (A *ᵥ u)) (A *ᵥ v)‖ ≤\n      ‖(Aᴴ * A) *ᵥ u‖ * ‖WithLp.toLp 1 v‖ ∧\n    ‖(Aᴴ * A) *ᵥ u‖ * ‖WithLp.toLp 1 v‖ ≤\n      ‖u‖ * ‖Aᴴ * A‖ * ‖WithLp.toLp 1 v‖ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

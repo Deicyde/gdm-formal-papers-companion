@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.susskindGlogowerV",
+        "module": "Papers.arxiv_1910_08180.HypergeomSpecializations"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.susskindGlogowerV",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L366-L373"
+          },
+          "snippet": {
+            "line": 366,
+            "text": "def susskindGlogowerV : BosonicFockSpace →L[ℂ] BosonicFockSpace :=\n  LinearMap.mkContinuous\n    { toFun := fun ψ ↦ ⟨fun n ↦ ψ (n + 1), memℓp_shift_succ ψ⟩\n      map_add' := fun _ _ ↦ by ext; rfl\n      map_smul' := fun _ _ ↦ by ext; rfl } 1 fun ψ ↦ by\n    rw [one_mul]; refine lp_norm_le_of_tsum_le ?_\n    rw [((lp.memℓp ψ).summable (by norm_num : 0 < (2 : ENNReal).toReal)).tsum_eq_zero_add]\n    exact le_add_of_nonneg_left (by positivity)"
+          }
+        }
+      }
+    }
+  ]
+}

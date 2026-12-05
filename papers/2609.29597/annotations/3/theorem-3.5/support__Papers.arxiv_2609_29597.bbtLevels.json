@@ -1,0 +1,50 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 27,
+        "rect": [0.09081, 0.91838, 0.81839, 0.02139]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3.5@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 28,
+        "rect": [0.09081, 0.06656, 0.82063, 0.06418]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3.5@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.bbtLevels",
+        "module": "Papers.arxiv_2609_29597.RouteTreesAndSplice"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.bbtLevels",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L75-L76"
+          },
+          "snippet": {
+            "line": 75,
+            "text": "noncomputable def bbtLevels (leaves : List (List (ℝ × ℝ))) : List (List (List (ℝ × ℝ))) :=\n  buildBBTLevels (Nat.clog 2 leaves.length) leaves"
+          }
+        }
+      }
+    }
+  ]
+}

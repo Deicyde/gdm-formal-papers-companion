@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section II.A (`preprint_pre.tex:63–108`, Eqs. (1)–(4), Fig. 1)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Complex.hasDerivAt_halfChannelToUpperHalfPlane",
+        "module": "PaperLib.Analysis.Complex.HalfChannelMap"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Complex.hasDerivAt_halfChannelToUpperHalfPlane",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L181-L190"
+          },
+          "snippet": {
+            "line": 181,
+            "text": "theorem hasDerivAt_halfChannelToUpperHalfPlane (z : ℂ) :\n    HasDerivAt halfChannelToUpperHalfPlane ((π / 2 : ℂ) * cos ((π / 2 : ℂ) * z)) z := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

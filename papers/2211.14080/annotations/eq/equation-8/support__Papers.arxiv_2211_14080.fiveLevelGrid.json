@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Sec. 3, Eqs. (5a)–(8) & 5-level grid (lines 349–433)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.fiveLevelGrid",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.fiveLevelGrid",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L722-L732"
+          },
+          "snippet": {
+            "line": 722,
+            "text": "noncomputable def fiveLevelGrid\n    (cE Emax pOutMax pInMax wOut wIn totalOutMax totalInMax : ℝ) : StorageGrid 5 where\n  cE := cE\n  maxEnergy := Emax\n  pressureLevels := fun n ↦ (Emax / cE) * fiveLevelPressures n\n  outPowerMax := fun _ ↦ pOutMax\n  inPowerMax := fun _ ↦ pInMax\n  outWeight := fun _ ↦ wOut\n  inWeight := fun _ ↦ wIn\n  totalOutMax := totalOutMax\n  totalInMax := totalInMax"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

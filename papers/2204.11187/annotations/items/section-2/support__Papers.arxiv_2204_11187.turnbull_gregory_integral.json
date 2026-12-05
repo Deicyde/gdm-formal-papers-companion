@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_11187.turnbull_gregory_integral",
+        "module": "Papers.arxiv_2204_11187.SecantIntegrals"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_11187.turnbull_gregory_integral"
+          },
+          "destination": {
+            "fragment": "L209-L214"
+          },
+          "snippet": {
+            "line": 209,
+            "text": "theorem turnbull_gregory_integral {α : ℝ} (hα : α ∈ Set.Ioo (-(π / 2)) (π / 2)) :\n    (∫ θ in (0 : ℝ)..α, sec θ) =\n      (∫ u in (1 / √2)..((sec α + Real.tan α) / √2), u⁻¹) ∧\n    (∫ u in (1 / √2)..((sec α + Real.tan α) / √2), u⁻¹) =\n      Real.log (sec α + Real.tan α) :="
+          }
+        }
+      }
+    }
+  ]
+}

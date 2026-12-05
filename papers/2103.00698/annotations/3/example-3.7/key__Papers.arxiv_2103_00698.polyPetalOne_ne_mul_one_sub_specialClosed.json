@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Examples 3.7(3) (`main.tex` line 560)” GDM's correspondence table lists it as: Examples 3.7(1)–(5) (L557–562).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.polyPetalOne_ne_mul_one_sub_specialClosed",
+        "module": "Papers.arxiv_2103_00698.ClassificationAndExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.polyPetalOne_ne_mul_one_sub_specialClosed"
+          },
+          "destination": {
+            "fragment": "L320-L409"
+          },
+          "snippet": {
+            "line": 320,
+            "text": "theorem polyPetalOne_ne_mul_one_sub_specialClosed {K : Type w} [Field K] {n : ℕ} (hn : 2 ≤ n)\n    {c : Path (@WeightedRoseQuiver.base n) WeightedRoseQuiver.base}\n    (hc : IsSpecialClosedPath hn c) {P : Polynomial K} (hP : P ≠ 0)\n    (r : RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver n)) :\n    Polynomial.aeval (arrow (k := K) (petalOne hn)) P ≠\n      r * evalClosedPathVal K c (1 - Polynomial.X) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

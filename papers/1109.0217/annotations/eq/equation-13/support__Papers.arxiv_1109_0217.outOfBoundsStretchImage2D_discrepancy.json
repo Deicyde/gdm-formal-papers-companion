@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “**Step (ii) contrast-stretch degeneracy and exterior pixels (Eqs. (11)–(13))**: $M_i$ and $m_i$ in Eq. (11) are taken over $j \\in \\Lambda^{(i)}$ in $[\\alpha_i, \\beta_i]$, whereas Eq. (12) applies $(f^{(i)}_j - m_i) / (M_i - m_i)$ to all $j \\in \\Omega$ in $[\\alpha_i, \\beta_i]$. A nonempty active slice in $\\Lambda^{(i)}…” GDM's formalization notes: ### 1. Step (ii) Contrast-Stretch Degeneracy and Exterior Pixels (Eqs. (11)–(13), lines 439–473) ¶ ### 2. Initial-Step ($i = 0$) Candidate-Boundary Cardinality Non-Monotonicity (Eq. (6), Eq. (13), and Theorem 1, lines 391, 468, 546–559)",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.outOfBoundsStretchImage2D_discrepancy",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.outOfBoundsStretchImage2D_discrepancy",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L843-L881"
+          },
+          "snippet": {
+            "line": 843,
+            "text": "theorem outOfBoundsStretchImage2D_discrepancy :\n    let Λ₀ := initialBoundarySet2D (3 / 20) outOfBoundsStretchImage2D\n    HasUnitDynamicRange outOfBoundsStretchImage2D ∧\n      (∃ p, outOfBoundsStretchImage2D p = 0) ∧ (∃ p, outOfBoundsStretchImage2D p = 1) ∧\n      Λ₀.Nonempty ∧\n      boundaryMin Λ₀ outOfBoundsStretchImage2D < boundaryMax Λ₀ outOfBoundsStretchImage2D ∧\n      literalPaperThresholdStep Λ₀ outOfBoundsStretchImage2D (0, 4) = -1 / 2 ∧\n      ¬ IsBinaryImage (literalPaperThresholdStep Λ₀ outOfBoundsStretchImage2D) ∧\n      Finset.univ.filter (fun p ↦\n        0 < literalPaperThresholdStep Λ₀ outOfBoundsStretchImage2D p ∧\n          literalPaperThresholdStep Λ₀ outOfBoundsStretchImage2D p < 1) = ∅ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Section 5 (Bijection of conjugacy classes of first-kind subgroups) (`main.tex:1964-1970, 2061-2119`)” GDM's correspondence table lists it as: § 5 (`main.tex:1475-1845`, Thms I–II, Eq. `(4.)`); § 5 (`main.tex:1854-2119`, Eq. `(7.)`, Thm III).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.normalSylowOrbitEquivFirstKindOrbit",
+        "module": "Papers.arxiv_1608_08813.SylowConjugacy"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.normalSylowOrbitEquivFirstKindOrbit",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L477-L684",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/SylowConjugacy.lean"
+          },
+          "snippet": {
+            "line": 477,
+            "text": "noncomputable def normalSylowOrbitEquivFirstKindOrbit {H : Type*} [Group H] [Finite H]\n    {p κ : ℕ} (hp : p.Prime) (P : Sylow p H) :\n    {ω : MulAction.orbitRel.Quotient (ConjAct (Subgroup.normalizer (P : Set H)))\n          (Subgroup (Subgroup.normalizer (P : Set H))) |\n        ∃ Q : Subgroup (Subgroup.normalizer (P : Set H)),\n          Quotient.mk (MulAction.orbitRel (ConjAct (Subgroup.normalizer (P : Set H)))\n            (Subgroup (Subgroup.normalizer (P : Set H)))) Q = ω ∧\n          Nat.card Q = p ^ κ ∧\n          Q ≤ (P : Subgroup H).subgroupOf (Subgroup.normalizer (P : Set H)) ∧\n          (Q.subgroupOf ((P : Subgroup H).subgroupOf\n            (Subgroup.normalizer (P : Set H)))).Normal} ≃\n      {ω : MulAction.orbitRel.Quotient (ConjAct H) (Subgroup H) |\n        ∃ Q : Subgroup H,\n          Quotient.mk (MulAction.orbitRel (ConjAct H) (Subgroup H)) Q = ω ∧\n          Nat.card Q = p ^ κ ∧ IsFirstKind p Q} := by\n  let _ : Fact p.Prime := ⟨hp⟩\n  let P' := Subgroup.normalizer (P : Set H)\n  let P_in_P' : Subgroup P' := (P : Subgroup H).subgroupOf P'\n  let lam := (Nat.card H).factorization p\n  have hlam : p ^ lam ∣ Nat.card H := Nat.ordProj_dvd (Nat.card H) p\n  have hmax : ¬ p ^ (lam + 1) ∣ Nat.card H :=\n    Nat.pow_succ_factorization_not_dvd Nat.card_pos.ne' hp\n  have hP_card : Nat.card (P : Subgroup H) = p ^ lam := P.card_eq_multiplicity\n  let Dom := {ω : MulAction.orbitRel.Quotient (ConjAct P') (Subgroup P') |\n    ∃ Q : Subgroup P',\n      Quotient.mk (MulAction.orbitRel (ConjAct P') (Subgroup P')) Q = ω ∧\n      Nat.card Q = p ^ κ ∧ Q ≤ P_in_P' ∧ (Q.subgroupOf P_in_P').Normal}\n  let Cod := {ω : MulAction.orbitRel.Quotient (ConjAct H) (Subgroup H) |\n    ∃ Q : Subgroup H,\n      Quotient.mk (MulAction.orbitRel (ConjAct H) (Subgroup H)) Q = ω ∧\n      Nat.card Q = p ^ κ ∧ IsFirstKind p Q}\n  let f : Subgroup P' → Subgroup H := fun Q ↦ Q.map P'.subtype\n  have hP_le_P' : (P : Subgroup H) ≤ P' := Subgroup.le_normalizer\n  let eP : P_in_P' ≃* (P : Subgroup H) := Subgroup.subgroupOfEquivOfLe hP_le_P'\n  have hnorm_iff : ∀ Q : Subgroup P', Q ≤ P_in_P' →\n      ((Q.subgroupOf P_in_P').Normal ↔ ((f Q).subgroupOf (P : Subgroup H)).Normal) := by\n    intro Q hQP'\n    have hmap_eq : (Q.subgroupOf P_in_P').map eP.toMonoidHom =\n        (f Q).subgroupOf (P : Subgroup H) := by\n      ext ⟨x, hxP⟩\n      simp only [eP, f, Subgroup.mem_map, Subgroup.mem_subgroupOf, Subgroup.coe_subtype]\n      refine ⟨?_, ?_⟩\n      · rintro ⟨⟨y, hyP'⟩, hyQ, hyx⟩\n        have hyx' : (y : H) = x := congrArg Subtype.val hyx\n        subst hyx'\n        exact ⟨y, hyQ, rfl⟩\n      · rintro ⟨y, hyQ, hyx⟩\n        subst hyx\n        exact ⟨⟨⟨y, hP_le_P' hxP⟩, hxP⟩, hyQ, rfl⟩\n    rw [← hmap_eq]\n    refine ⟨fun h ↦ ?_, fun h ↦ ?_⟩\n    · have hcomap : (Q.subgroupOf P_in_P').comap eP.symm.toMonoidHom =\n          (Q.subgroupOf P_in_P').map eP.toMonoidHom := by\n        ext y\n        simp only [Subgroup.mem_comap, Subgroup.mem_map, MulEquiv.coe_toMonoidHom]\n        constructor\n        · intro hy\n          exact ⟨⟨⟨y.1, hP_le_P' y.2⟩, y.2⟩, hy, Subtype.ext rfl⟩\n        · rintro ⟨a, haQ, rfl⟩\n          exact haQ\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

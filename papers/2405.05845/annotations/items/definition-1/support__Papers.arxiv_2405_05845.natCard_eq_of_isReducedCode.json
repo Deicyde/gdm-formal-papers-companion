@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “**Weight- and sign-reduced subcode (Definition 1)**: `lowWeightSubcode`, `IsReducedCode`, `reducedCode`, `isReducedCode_reducedCode`, `natCard_eq_of_isReducedCode`, `two_mul_natCard_reducedCode_of_neg_mem`.” GDM's correspondence table lists it as: **Section III-A, Theorem 1**, **Eq. (1)**, **Def. 1**, **Theorem 2**, **Corollary 1**: General and reduced $\\mathbb{F}_p$/$\\mathbb{F}_3$ covering-code schemes + Note 1. GDM's formalization notes: By Definition 1 (`\\label{def:hatC}`, `arXiv.tex` lines 503–507), $\\mathcal{S} = \\{\\bar{\\mathbf{c}} \\in \\mathcal{C} \\mid w_{\\mathrm{H}}(\\bar{\\mathbf{c}}) \\le 1\\}$ removes all codewords of Hamming weight at most $1$ before pairing $\\pm \\bar{\\mathbf{c}}$ into $\\tilde{\\mathcal{C}}$: ¶ By Definition 1 (`\\label{def:hatC}`, `arXiv.tex` lines 503–507; see also line 672), $\\mathcal{S} = \\{\\bar{\\mathbf{c}} \\in \\mathcal{C}_i \\mid w_{\\mathrm{H}}(\\bar{\\mathbf{c}}) \\le 1\\}$ consists of the codewords of Hamming weight at most $1$, and $\\tilde{c} = |\\tilde{\\mathcal{C}}_i| = |\\mathcal{C}_i \\setminus \\mathcal{S}| / 2$. ¶ When $i \\ge 2$, however, the two codewords $(\\bar{0}, \\bar{0}, \\bar{0}, \\bar{0}, \\bar{1}^i)$ and $(\\bar{0}, \\bar{0}, \\bar{0}, \\bar{0}, \\bar{2}^i)$ have Hamming weight $i \\ge 2 > 1$, so they do not belong to $\\mathcal{S}$. Consequently $\\mathcal{S} = \\{\\bar{0}\\}$ has cardinality $1$, $|\\mathcal{C}_i \\setminus \\mathcal{S}| = 26$, and Definition 1 yields $\\tilde{c} = |\\tilde{\\mathcal{C}}_i| = 26 / 2 = 13 \\ne 12$, so Theorem 2 / Corollary 1 gives the redundancy ratio $\\frac{(i+4) + 13}{i+4} = \\frac{i+17}{i+4}$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.natCard_eq_of_isReducedCode",
+        "module": "Papers.arxiv_2405_05845.CoveringSchemes"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.natCard_eq_of_isReducedCode",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L518-L540"
+          },
+          "snippet": {
+            "line": 518,
+            "text": "theorem natCard_eq_of_isReducedCode {p m : ℕ} {C C₁ C₂ : Set (Fin m → ZMod p)}\n    (h₁ : IsReducedCode C C₁) (h₂ : IsReducedCode C C₂) :\n    Nat.card C₁ = Nat.card C₂ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

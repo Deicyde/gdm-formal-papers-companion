@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…n Theorem 2.2(ii) (`main.tex` line 214), $w \\phi_{P, Q}(P) = w P$ implies $w \\phi_{P, Q}(Q) = w Q$.” GDM's correspondence table lists it as: Theorem 2.2(i)–(ii) (L137–257).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.vertex_mul_map_Q_eq_of_vertex_mul_map_P_eq",
+        "module": "Papers.arxiv_2103_00698.MatrixEndomorphisms"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.vertex_mul_map_Q_eq_of_vertex_mul_map_P_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L371-L375"
+          },
+          "snippet": {
+            "line": 371,
+            "text": "theorem vertex_mul_map_Q_eq_of_vertex_mul_map_P_eq (hP : ∀ i j : Fin n,\n    vertex (k := K) w * matrixEndomorphism e he P Q hwP hwQ hwPQ hwQP (P i j) = vertex w * P i j) :\n    ∀ i j : Fin n, vertex (k := K) w * matrixEndomorphism e he P Q hwP hwQ hwPQ hwQP (Q i j) =\n      vertex w * Q i j :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

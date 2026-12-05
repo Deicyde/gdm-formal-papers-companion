@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.bandedProdLeft",
+        "module": "Papers.arxiv_2107_11708.PTCNext"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.bandedProdLeft",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L722-L724"
+          },
+          "snippet": {
+            "line": 722,
+            "text": "def bandedProdLeft {N : ℕ} (M : ℕ → Matrix (Fin N) (Fin N) ℝ) : ℕ → Matrix (Fin N) (Fin N) ℝ\n  | 0 => 1\n  | k + 1 => M k * bandedProdLeft M k",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

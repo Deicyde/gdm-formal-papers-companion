@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.AnRepHom",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.AnRepHom",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L122-L129"
+          },
+          "snippet": {
+            "line": 122,
+            "text": "structure AnRepHom {A : CAlg.{u}} (R S : AnRep.{u, v} A) : Type (max u v) where\n  /-- The bounded linear map `T : K →L[ℂ] L` between base spaces. -/\n  baseHom : R.base →L[ℂ] S.base\n  /-- The bounded linear map `L : H →L[ℂ] I` between representation spaces. -/\n  hilbertHom : R.hilbert →L[ℂ] S.hilbert\n  intertwine : ∀ a : A, hilbertHom.comp (R.rep a) = (S.rep a).comp hilbertHom\n  anchor_comm : hilbertHom.comp R.anchor = S.anchor.comp baseHom\n  anchor_adjoint_comm : baseHom.comp R.anchor.adjoint = S.anchor.adjoint.comp hilbertHom"
+          }
+        }
+      }
+    }
+  ]
+}

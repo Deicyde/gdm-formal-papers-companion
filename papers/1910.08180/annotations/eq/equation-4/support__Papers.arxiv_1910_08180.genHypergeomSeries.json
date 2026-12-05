@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.genHypergeomSeries",
+        "module": "Papers.arxiv_1910_08180.NonlinearOscillator"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.genHypergeomSeries",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L505-L506"
+          },
+          "snippet": {
+            "line": 505,
+            "text": "def genHypergeomSeries {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ) (w : ℂ) : ℂ :=\n  ∑' n : ℕ, w ^ n / (hypergeomRho α β n : ℂ)"
+          }
+        }
+      }
+    }
+  ]
+}

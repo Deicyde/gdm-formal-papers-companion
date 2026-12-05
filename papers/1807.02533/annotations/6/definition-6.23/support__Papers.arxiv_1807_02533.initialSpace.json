@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…he initial space `(ker L)ᗮ` of a bounded linear map `L : H →L[ℂ] I` (Definition 6.23).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.initialSpace",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.initialSpace",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L228-L230"
+          },
+          "snippet": {
+            "line": 228,
+            "text": "noncomputable def initialSpace {H I : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]\n    [NormedAddCommGroup I] [InnerProductSpace ℂ I] (L : H →L[ℂ] I) : Submodule ℂ H :=\n  L.kerᗮ"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

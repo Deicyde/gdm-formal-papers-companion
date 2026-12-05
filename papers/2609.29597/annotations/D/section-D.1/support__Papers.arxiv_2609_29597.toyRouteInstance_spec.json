@@ -1,0 +1,27 @@
+{
+  "note": "GDM's README table says: “Section 3.3, Figure 1 & Appendix D.1”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.toyRouteInstance_spec",
+        "module": "Papers.arxiv_2609_29597.ContinuousAndTaxonomy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.toyRouteInstance_spec",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1033-L1177",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/ContinuousAndTaxonomy.lean"
+          },
+          "snippet": {
+            "line": 1033,
+            "text": "theorem toyRouteInstance_spec :\n    toyRouteInstance.IsWellPosed ∧ toyRouteInstance.IsFeasibleRoute [0, 1] ∧\n      RepresentsChain [(0, 8), (2, 8), (3, 11)] (toyRouteInstance.routeRTF [0, 1]) ∧\n      (toyRouteInstance.routeRTF [0, 1]).Dom = Set.Icc 0 3 ∧\n      ¬ MonotoneOn (evalTotal (toyRouteInstance.routeRDF [0, 1])) (Set.Icc 0 3) ∧\n      toyRouteInstance.routeMinDuration [0, 1] = 6 ∧\n      toyRouteInstance.routeDispatchTime [0, 1] = 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

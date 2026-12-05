@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.measureReal_exists_empDisagreement_le_and_probDisagreement_gt_le",
+        "module": "Papers.arxiv_2408_04406.ConcentrationAndPAC"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.measureReal_exists_empDisagreement_le_and_probDisagreement_gt_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L853-L1338"
+          },
+          "snippet": {
+            "line": 853,
+            "text": "theorem measureReal_exists_empDisagreement_le_and_probDisagreement_gt_le\n    {X : Type*} [MeasurableSpace X] (P : Measure X) [IsProbabilityMeasure P]\n    {m d : ℕ} {ℋ : Set (Set X)} (hcount : ℋ.Countable)\n    (hmeas : ∀ H ∈ ℋ, MeasurableSet H) (hvc : ProbabilityTheory.HasVCDimLe ℋ d)\n    {f : Set X} (hf : MeasurableSet f)\n    {ε δ ρ : ℝ} (hε0 : 0 < ε) (hδ0 : 0 < δ) (hδ1 : δ < 1) (hρ0 : 0 ≤ ρ)\n    (hm : relativeVCSampleBound d ε δ ρ ≤ (m : ℝ)) :\n    (Measure.pi fun _ : Fin m ↦ P).real\n        {x : Fin m → X | ∃ H ∈ ℋ, empDisagreement f H x ≤ ρ ∧ ρ + ε < probDisagreement P f H} ≤\n      δ := by"
+          }
+        }
+      }
+    }
+  ]
+}

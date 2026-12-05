@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Sec. 3 boundary & complementarity checks (lines 317–417)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.exists_maxLevel_y_one_discrete",
+        "module": "Papers.arxiv_2211_14080.ErrataDisproofs"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.exists_maxLevel_y_one_discrete",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L305-L364",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2211.14080/Papers/arxiv_2211_14080/ErrataDisproofs.lean"
+          },
+          "snippet": {
+            "line": 305,
+            "text": "theorem exists_maxLevel_y_one_discrete :\n    let g := fiveLevelGrid 1 10 5 5 1 1 10 10\n    g.IsWellFormed ∧\n      (∃ s : DiscreteStorageSchedule 5 1,\n        IsDiscreteStorageFeasible g s ∧\n          s.energy 0 = g.maxEnergy ∧\n          s.energy 1 = g.maxEnergy ∧\n          s.y (Fin.last 4) 0 = 1 ∧\n          s.yBar (Fin.last 4) 0 = 0) ∧\n      (∀ {T : ℕ} (s' : DiscreteStorageSchedule 5 T) (t : Fin T),\n        IsDiscreteStorageFeasible g s' → s'.pOut (Fin.last 4) t = 0) := by"
+          }
+        }
+      }
+    }
+  ]
+}

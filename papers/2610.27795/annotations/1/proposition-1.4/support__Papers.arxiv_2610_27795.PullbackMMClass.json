@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.PullbackMMClass",
+        "module": "Papers.arxiv_2610_27795.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.PullbackMMClass",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L405-L407",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2610.27795/Papers/arxiv_2610_27795/Defs.lean"
+          },
+          "snippet": {
+            "line": 405,
+            "text": "structure PullbackMMClass : Type 1 where\n  /-- The underlying mm-isomorphism class. -/\n  toMMClass : MMClass"
+          }
+        }
+      }
+    }
+  ]
+}

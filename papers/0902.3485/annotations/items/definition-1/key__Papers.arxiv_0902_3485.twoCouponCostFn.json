@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.twoCouponCostFn",
+        "module": "Papers.arxiv_0902_3485.ICM"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.twoCouponCostFn",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L86-L104"
+          },
+          "snippet": {
+            "line": 86,
+            "text": "noncomputable def twoCouponCostFn (p : ℝ) (hp0 : 0 < p) (hp1 : p < 1) : ICMCostFn where\n  C x := if x ≤ p then 1 else 0\n  C_zero := by simp [hp0.le]\n  C_one := by simp [not_le.mpr hp1]\n  C_nonneg x _ := by split_ifs <;> norm_num\n  C_le_one x _ := by split_ifs <;> norm_num\n  diff_zero := by\n    have hev : (fun x : ℝ ↦ if x ≤ p then (1 : ℝ) else 0) =ᶠ[nhdsWithin 0 (Set.Icc 0 1)]\n        fun _ ↦ (1 : ℝ) := by\n      filter_upwards [nhdsWithin_le_nhds (Iio_mem_nhds hp0)] with x hx\n      simp [le_of_lt hx]\n    exact (differentiableWithinAt_const (1 : ℝ)).congr_of_eventuallyEq hev (by simp [hp0.le])\n  diff_one := by\n    have hev : (fun x : ℝ ↦ if x ≤ p then (1 : ℝ) else 0) =ᶠ[nhdsWithin 1 (Set.Icc 0 1)]\n        fun _ ↦ (0 : ℝ) := by\n      filter_upwards [nhdsWithin_le_nhds (Ioi_mem_nhds hp1)] with x hx\n      simp [not_le.mpr hx]\n    exact (differentiableWithinAt_const (0 : ℝ)).congr_of_eventuallyEq hev\n      (by simp [not_le.mpr hp1])"
+          }
+        }
+      }
+    }
+  ]
+}

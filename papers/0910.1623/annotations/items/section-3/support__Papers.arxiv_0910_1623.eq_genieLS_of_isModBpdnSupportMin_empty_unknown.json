@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README says: “**Section III (Simulation Results — analytical definitions & limit cases)**: Critical regularization threshold $\\gamma^* = \\frac{\\|A^H(y - A_{N_e} c_{N_e})\\|_\\infty}{1 - \\max_{\\omega \\notin N_e} \\|(A_\\Delta^H M A_\\Delta)^{-1} A_\\Delta^H M A_\\omega\\|_1}$ (`criticalGamma`), its equivalence with condition (7) (`erc_cond_…” GDM's correspondence table lists it as: Section II-B & Section III: Standard BPDN ($T = \\emptyset$), known support ($\\Delta = \\emptyset$), $\\gamma^*$, formalization note & real/complex witnesses (eqs. (11)–(13)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.eq_genieLS_of_isModBpdnSupportMin_empty_unknown",
+        "module": "Papers.arxiv_0910_1623.BpdnComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.eq_genieLS_of_isModBpdnSupportMin_empty_unknown",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L306-L321"
+          },
+          "snippet": {
+            "line": 306,
+            "text": "theorem eq_genieLS_of_isModBpdnSupportMin_empty_unknown [Fintype I]\n    [Fintype J] [DecidableEq J] {A : Matrix I J 𝕜} {T : Finset J} (hfull : HasFullColRank A T)\n    {γ : ℝ} (hγ : 0 ≤ γ) {y : I → 𝕜} {bTilde : J → 𝕜}\n    (hmin : IsModBpdnSupportMin A T T γ y bTilde) :\n    ‖bTilde - genieLS A T y‖ = 0 ∧ bTilde = genieLS A T y := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

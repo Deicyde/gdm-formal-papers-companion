@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.not_summable_inverseBosonic_of_ne_zero",
+        "module": "Papers.arxiv_1910_08180.HypergeomSpecializations"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.not_summable_inverseBosonic_of_ne_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L594-L604"
+          },
+          "snippet": {
+            "line": 594,
+            "text": "theorem not_summable_inverseBosonic_of_ne_zero {z : ℂ} (hz : z ≠ 0) :\n    ¬ Summable (fun n : ℕ ↦ (‖z‖ ^ 2) ^ n / hypergeomRho ![(1 : ℝ), 1] ![] n) := fun hsum ↦ by"
+          }
+        }
+      }
+    }
+  ]
+}

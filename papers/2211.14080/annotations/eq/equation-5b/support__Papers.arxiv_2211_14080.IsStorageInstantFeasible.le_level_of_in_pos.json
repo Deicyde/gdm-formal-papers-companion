@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsStorageInstantFeasible.le_level_of_in_pos",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsStorageInstantFeasible.le_level_of_in_pos",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L382-L389"
+          },
+          "snippet": {
+            "line": 382,
+            "text": "theorem IsStorageInstantFeasible.le_level_of_in_pos {N : ℕ} {g : StorageGrid N} {energy : ℝ}\n    {y yHat yBar pOut pIn : Fin N → ℝ}\n    (h : IsStorageInstantFeasible g energy y yHat yBar pOut pIn)\n    {j : Fin N} (hj : 0 ≤ g.levelEnergy j) (hp : 0 < pIn j) :\n    energy ≤ g.levelEnergy j := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…quivalent formulation of Conjecture 6.2 in terms of $|\\mathrm{Ker}\\,\\pi| = 2$.” GDM's correspondence table lists it as: Section 6 (Conjectures 6.1, 6.2; Equation (20)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.spinExtensionExactConjecture_iff_natCard_ker_eq_two",
+        "module": "Papers.arxiv_1603_03138.SpinExtension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.spinExtensionExactConjecture_iff_natCard_ker_eq_two",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L526-L538"
+          },
+          "snippet": {
+            "line": 526,
+            "text": "theorem spinExtensionExactConjecture_iff_natCard_ker_eq_two (cs : CoxeterSystem M W) :\n    SpinExtensionExactConjecture cs ↔\n      ∀ (cSign : braidPairs cs → ℤˣ),\n        (∀ p p' : braidPairs cs, (braidPairSetoid cs).r p p' → cSign p = cSign p') →\n        (∀ p : braidPairs cs,\n          cSign p = cSign ⟨p.1.swap, (braidPairs_swap_iff cs).mpr p.2⟩) →\n        Nat.card (spinProj cs cSign).ker = 2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

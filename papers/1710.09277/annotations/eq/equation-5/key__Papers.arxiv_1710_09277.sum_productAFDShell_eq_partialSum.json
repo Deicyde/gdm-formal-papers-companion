@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Telescoping shell decomposition $\\sum_{k < N} D_k(f) = S_N(f)$ (`\\label{sn}`, eq”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.sum_productAFDShell_eq_partialSum",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.sum_productAFDShell_eq_partialSum",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L342-L347"
+          },
+          "snippet": {
+            "line": 342,
+            "text": "theorem sum_productAFDShell_eq_partialSum (a b : ℕ → Metric.ball (0 : ℂ) 1) (f : HardySpace2D)\n    (N : ℕ) :\n    ∑ k ∈ Finset.range N, productAFDShell a b f k = productAFDPartialSum a b f N := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

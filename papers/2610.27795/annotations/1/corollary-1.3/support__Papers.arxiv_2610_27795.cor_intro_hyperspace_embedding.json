@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.cor_intro_hyperspace_embedding",
+        "module": "Papers.arxiv_2610_27795.Hyperspace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.cor_intro_hyperspace_embedding"
+          },
+          "destination": {
+            "fragment": "L262-L267"
+          },
+          "snippet": {
+            "line": 262,
+            "text": "theorem cor_intro_hyperspace_embedding :\n    (@Topology.IsEmbedding Pyramid (TopologicalSpace.NonemptyCloseds MMClass) Pyramid.weakTop\n      (TopologicalSpace.NonemptyCloseds.fell MMClass) (fun P ↦ P.toCloseds)) ∧\n    (@Topology.IsEmbedding Pyramid (TopologicalSpace.NonemptyCloseds MMClass) Pyramid.weakTop\n      (TopologicalSpace.NonemptyCloseds.wijsman MMClass) (fun P ↦ P.toCloseds)) :="
+          }
+        }
+      }
+    }
+  ]
+}

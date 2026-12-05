@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.volume_cycleLevelSet",
+        "module": "Papers.arxiv_2309_10721.CycleSpace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.volume_cycleLevelSet",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L252-L281"
+          },
+          "snippet": {
+            "line": 252,
+            "text": "theorem volume_cycleLevelSet (k : ℕ) (hk : 0 < k) :\n    (volume : Measure (EuclideanSpace ℝ (Fin k))) (cycleLevelSet k) = (k : ℝ≥0∞)⁻¹ := by"
+          }
+        }
+      }
+    }
+  ]
+}

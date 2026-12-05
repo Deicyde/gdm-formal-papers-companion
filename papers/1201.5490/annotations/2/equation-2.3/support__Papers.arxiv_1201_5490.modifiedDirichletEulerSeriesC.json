@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Section 2, Definition 1 / Eqs. (2.1)–(2.2) (lines 617–643), Theorem 1 / Eq. (2.3) (lines 655–674), Corollary 1 (lines 700–722), Eq. (2.6) (lines 676–696, 770): `modifiedDirichletGenFunC`, `hasSum_modifiedDirichletGenFunC`, `modifiedDirichletEulerSeriesC`, `modifiedDirichletEulerPolyC`, `modifiedDirichletEulerSeriesC_e…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedDirichletEulerSeriesC",
+        "module": "Papers.arxiv_1201_5490.ComplexGeneratingFunctions"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedDirichletEulerSeriesC",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L370-L372"
+          },
+          "snippet": {
+            "line": 370,
+            "text": "noncomputable def modifiedDirichletEulerSeriesC {d : ℕ} (χ : DirichletCharacter ℂ d)\n    (q q_α w : ℂ) (n : ℕ) (x : ℂ) : ℂ :=\n  (1 + q) * ∑' m : ℕ, (-1 : ℂ) ^ m * w ^ m * χ m * complexQBracket q_α (x + m) ^ n"
+          }
+        }
+      }
+    }
+  ]
+}

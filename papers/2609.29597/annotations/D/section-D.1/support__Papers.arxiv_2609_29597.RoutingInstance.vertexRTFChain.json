@@ -1,0 +1,27 @@
+{
+  "note": "GDM's README table says: “Section 3.3, Figure 1 & Appendix D.1”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.vertexRTFChain",
+        "module": "Papers.arxiv_2609_29597.ContinuousAndTaxonomy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.vertexRTFChain",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L588-L600",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/ContinuousAndTaxonomy.lean"
+          },
+          "snippet": {
+            "line": 588,
+            "text": "noncomputable def vertexRTFChain (I : RoutingInstance C) : Vertex C → List (ℝ × ℝ)\n  | .orig => by\n    classical\n    let a₀ := max (I.earliest .orig) I.arcLower; let u₀ := min (I.latest .orig) I.arcUpper\n    exact if u₀ < a₀ then [] else if a₀ = u₀ then [(a₀, a₀)] else [(a₀, a₀), (u₀, u₀)]\n  | .dest => by\n    classical\n    exact if I.latest .dest = 0 then [(0, 0)] else [(0, 0), (I.latest .dest, I.latest .dest)]\n  | .cust c => by\n    classical\n    let e := I.earliest (.cust c); let l := I.latest (.cust c); let s := I.service (.cust c)\n    exact if e = 0 ∧ l = 0 then [(0, s)] else if e = 0 then [(0, s), (l, l + s)]\n      else if e = l then [(0, e + s), (e, e + s)] else [(0, e + s), (e, e + s), (l, l + s)]"
+          }
+        }
+      }
+    }
+  ]
+}

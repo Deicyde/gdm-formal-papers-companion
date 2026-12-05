@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.su2PerelomovCoherentState",
+        "module": "Papers.arxiv_1910_08180.TruncatedCoherentStates"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.su2PerelomovCoherentState"
+          },
+          "destination": {
+            "fragment": "L1376-L1377"
+          },
+          "snippet": {
+            "line": 1376,
+            "text": "def su2PerelomovCoherentState (twoS : ℕ) (z : ℂ) : TruncatedFockSpace twoS :=\n  truncNonlinearCoherentState (su2PerelomovDeformation twoS) twoS z"
+          }
+        }
+      }
+    }
+  ]
+}

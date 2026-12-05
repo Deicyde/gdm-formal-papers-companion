@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…orphisms in the category of Stinespring representations of `(K, φ)` are morphisms of anchored representations of the form `(id_K, L)` (Remark 6.8).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.StinespringRepHom",
+        "module": "Papers.arxiv_1807_02533.UniversalProperties"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.StinespringRepHom",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L194-L200"
+          },
+          "snippet": {
+            "line": 194,
+            "text": "structure StinespringRepHom {A : CAlg.{u}} {X : OCP.{u, v} A}\n    (R S : StinespringRep X) : Type (max u v) where\n  /-- The bounded linear intertwiner `L : R.hilbert →L[ℂ] S.hilbert`. -/\n  hilbertHom : R.hilbert →L[ℂ] S.hilbert\n  intertwine : ∀ a : A, hilbertHom.comp (R.rep a) = (S.rep a).comp hilbertHom\n  anchor_comm : hilbertHom.comp R.anchor = S.anchor\n  anchor_adjoint_comm : R.anchor.adjoint = S.anchor.adjoint.comp hilbertHom"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

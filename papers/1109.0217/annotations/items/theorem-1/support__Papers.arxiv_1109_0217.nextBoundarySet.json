@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Step (ii), stopping criterion, and cardinality decrease (Eqs. (11)–(13) and Theorem 1, lines 428–475, 517–560): `activeRangeSet`, `boundaryMin`, `boundaryMax`, `contrastThresholdStep`, `nextBoundarySet`, `isBinaryImage_contrastThresholdStep_iff_nextBoundarySet_eq_empty`, `nextBoundarySet_subset_of_outside_extreme`, `c…” GDM's formalization notes: ### 2. Initial-Step ($i = 0$) Candidate-Boundary Cardinality Non-Monotonicity (Eq. (6), Eq. (13), and Theorem 1, lines 391, 468, 546–559) ¶ In the proof of Theorem 1 (lines 550–559), the paper argues that at every non-binary step $i \\ge 0$, at least one pixel $j \\in \\Lambda^{(i)}$ with $f^{(i)}_j = M_i$ is mapped to $1$ and excluded from $\\Lambda^{(i+1)}$, concluding $|\\Lambda^{(i+1)}| < |\\Lambda^{(i)}|$ for all $i \\ge 0$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.nextBoundarySet",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.nextBoundarySet",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L610-L611",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1109.0217/Papers/arxiv_1109_0217/Thresholding.lean"
+          },
+          "snippet": {
+            "line": 610,
+            "text": "noncomputable def nextBoundarySet (Λ : Finset Ω) (f : Ω → ℝ) : Finset Ω :=\n  Finset.univ.filter fun j ↦ 0 < contrastThresholdStep Λ f j ∧ contrastThresholdStep Λ f j < 1",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

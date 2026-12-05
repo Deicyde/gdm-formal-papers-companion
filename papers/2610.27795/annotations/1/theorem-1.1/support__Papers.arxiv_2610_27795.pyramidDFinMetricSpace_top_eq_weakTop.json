@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.pyramidDFinMetricSpace_top_eq_weakTop",
+        "module": "Papers.arxiv_2610_27795.FiniteMetric"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.pyramidDFinMetricSpace_top_eq_weakTop"
+          },
+          "destination": {
+            "fragment": "L429-L476"
+          },
+          "snippet": {
+            "line": 429,
+            "text": "theorem pyramidDFinMetricSpace_top_eq_weakTop :\n    pyramidDFinMetricSpace.toUniformSpace.toTopologicalSpace = Pyramid.weakTop := by"
+          }
+        }
+      }
+    }
+  ]
+}

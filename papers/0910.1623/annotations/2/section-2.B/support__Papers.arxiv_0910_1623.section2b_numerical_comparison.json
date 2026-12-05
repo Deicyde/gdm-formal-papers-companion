@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “**Known support ($\\Delta = \\emptyset$), critical $\\gamma^*$, and Section II-B comparison**: `modBpdnLInfFactor_empty_unknown`, `modBpdnL2MatrixFactor_empty_unknown`, `maxOffSupportERC_empty_unknown`, `eq_genieLS_of_isModBpdnSupportMin_empty_unknown`, `restrictedModBpdnMin_empty_unknown_eq_genieLS`, `criticalGamma`, `e…” GDM's correspondence table lists it as: Section II-B & Appendix A: Genie-aided least squares $c$ & $\\|c - x\\|$ bounds (eq. (5)); Section II-B & Appendix A: Subgradient $\\partial(\\|b_{T^c}\\|_1)$, Lemma 1 & formalization note (eqs. (6), (14)–(16)); Section II-B & Appendix B: Lemma 2 & Theorem 1 (eqs. (7)–(10), (25)–(27)); Section II-B & Section III: Standard BPDN ($T = \\emptyset$), known support ($\\Delta = \\emptyset$), $\\gamma^*$, formalization note & real/complex witnesses (eqs. (11)–(13)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.section2b_numerical_comparison",
+        "module": "Papers.arxiv_0910_1623.BpdnComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.section2b_numerical_comparison",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L392-L449",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0910.1623/Papers/arxiv_0910_1623/BpdnComparison.lean"
+          },
+          "snippet": {
+            "line": 392,
+            "text": "theorem section2b_numerical_comparison {δT γMod γBpdn cardN cardΔ : ℝ}\n    (hδT_le : δT ≤ 0.5)\n    (hcardΔ : cardΔ = (1 / 10 : ℝ) * cardN) (hcardN : 0 < cardN)\n    (hγ_pos : 0 < γMod) (hγ_le : γMod ≤ γBpdn) :\n    let δN : ℝ := 0.5\n    let δΔ : ℝ := 0.1\n    let θ : ℝ := 0.2\n    let bpdnFactor : ℝ := 1 / (1 - δN)\n    let modFactor : ℝ :=\n      Real.sqrt (θ ^ 2 / (1 - δT) ^ 2 + 1) * (1 / (1 - δΔ - θ ^ 2 / (1 - δT)))\n    bpdnFactor = 2 ∧\n      modFactor < 1.32 ∧\n      γMod * Real.sqrt cardΔ * modFactor < γBpdn * Real.sqrt cardN * bpdnFactor := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

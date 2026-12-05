@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Witness showing Lemma 8 (`main.tex:1108-1132`) fails on a non-regular graph of maximum degree `d = 4` (`p = 1/16`, `k = 80`)” GDM's correspondence table lists it as: Lemma 8 (`main.tex:1108-1110`): optimal free subset of $V_1$ is a minimum vertex cover. GDM's formalization note: **Regularity hypothesis in Appendix 6.1 / Lemma 8 (`main.tex:1014, 1020-1022, 1042, 1108-1132`, `arXiv:0902.3485v1`):** The proof of Lemma 8 (`main.tex:1042, 1126-1128`) assumes every vertex $v \\in V_1$ has exact degree $d$ in $G'$, whereas the setup (`main.tex:1014, 1059`) states only bounded degree $d$. Without $d$-regularity, Lemma 8 does not hold: on an explicit 11-vertex graph of maximum degree $4$, a non-minimum vertex cover of size $4$ strictly outperforms the unique minimum vertex cover of size $3$ (witness: `Papers.arxiv_0902_3485.lemma8_fails_nonregular_bounded_degree`). We therefore prove Lemma 8 (`fourLayer_opt_isMinVertexCover` and `fourLayer_optNonAdaptiveRevenue_eq`) for $d$-regular graphs ($d \\ge 1$) and compose the NP-hardness reduction for Theorem 2 (`twoCouponOptimalStrategy_npHard`) with an explicit polynomial-time $4$-regularization (`FourRegularize.fourRegularize`, using two copies of $H$ linked by `K_{3,4} + (2,3)` gadgets) starting from `ThreeSATThree`. Two minor typographical slips in Appendix 6.1—the swapped `< p` / `≥ p` branches in `main.tex:1020-1022` (compared to the prose at `main.tex:1029-1030`) and \"minimized\" for \"maximized\" at `main.tex:1131`—are likewise aligned with the intended definitions in `twoCouponCostFn` and `fourLayer_opt_isMinVertexCover`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.lemma8_fails_nonregular_bounded_degree",
+        "module": "Papers.arxiv_0902_3485.FourLayerReduction"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.lemma8_fails_nonregular_bounded_degree",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1185-L1264"
+          },
+          "snippet": {
+            "line": 1185,
+            "text": "theorem lemma8_fails_nonregular_bounded_degree :\n    let G' := nonRegularCounterexampleGraph\n    let p : ℝ := 1 / 16\n    have hp0 : 0 < p := by norm_num\n    have hp1 : p < 1 := by norm_num\n    let C_min : Finset (Fin 11) := {0, 3, 4}\n    let C_alt : Finset (Fin 11) := {1, 2, 3, 4}\n    (∀ v : Fin 11, G'.degree v ≤ 4) ∧\n      IsVertexCover G' C_min ∧ C_min.card = minVertexCoverCard G' ∧\n      IsVertexCover G' C_alt ∧ C_min.card < C_alt.card ∧\n      expectedRevenue (icmBuyerModel.{0} (twoCouponCostFn p hp0 hp1))\n          (fourLayerGraph G' 80) {.seed}\n          (NonAdaptiveStrategy.toAdaptive\n            (twoCouponStrategy p hp0 hp1 (vertexCoverBoolStrategy G' 80 C_min))) <\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Lemma 3.7” GDM's correspondence table lists it as: Lemma 3.7 (`L386-418`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.lemma_3_7",
+        "module": "Papers.arxiv_1701_01282.GroupLike"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.lemma_3_7"
+          },
+          "destination": {
+            "fragment": "L480-L489"
+          },
+          "snippet": {
+            "line": 480,
+            "text": "theorem lemma_3_7 {L R : Set S} (hL : IsLeftSemigroupIdeal L) (hR : IsRightSemigroupIdeal R) :\n    ∀ e ∈ orderedIdempotents S, ∀ f ∈ orderedIdempotents S,\n      L ∩ downClosure {z : S | ∃ s : S, z = e * s} =\n        downClosure {z : S | ∃ l ∈ L, z = e * l} ∧\n      R ∩ downClosure {z : S | ∃ s : S, z = s * e} =\n        downClosure {z : S | ∃ r ∈ R, z = r * e} ∧\n      downClosure {z : S | ∃ s : S, z = s * f} ∩\n        downClosure {z : S | ∃ s : S, z = e * s} =\n        downClosure {z : S | ∃ s : S, z = e * s * f} :="
+          }
+        }
+      }
+    }
+  ]
+}

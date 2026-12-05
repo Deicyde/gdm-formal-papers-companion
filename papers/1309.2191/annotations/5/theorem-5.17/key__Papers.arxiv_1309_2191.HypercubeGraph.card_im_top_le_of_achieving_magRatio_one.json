@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Theorem 5.17 (`main.tex:758–813`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph.card_im_top_le_of_achieving_magRatio_one",
+        "module": "Papers.arxiv_1309_2191.StrongerPlunnecke"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph.card_im_top_le_of_achieving_magRatio_one"
+          },
+          "destination": {
+            "fragment": "L523-L550"
+          },
+          "snippet": {
+            "line": 523,
+            "text": "theorem card_im_top_le_of_achieving_magRatio_one {h : ℕ} (hh : 1 ≤ h) (G : HypercubeGraph.{u} h)\n    (hsq : G.IsSquareCommutative) {X : Finset G.V} (hX_ne : X.Nonempty)\n    (hX_sub : X ⊆ G.toLayeredGraph.layerSet 0)\n    (hX_ach : G.toLayeredGraph.magRatio ⟨1, Nat.succ_le_succ hh⟩ =\n      ((G.im X (G.toLayeredGraph.layerSet ⟨1, Nat.succ_le_succ hh⟩)).card : ℝ) / (X.card : ℝ)) :\n    ((G.im X (G.toLayeredGraph.layerSet ⟨h, Nat.lt_succ_self h⟩)).card : ℝ) ≤\n      (G.toLayeredGraph.magRatio ⟨1, Nat.succ_le_succ hh⟩ / (h : ℝ)) ^ h * (X.card : ℝ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

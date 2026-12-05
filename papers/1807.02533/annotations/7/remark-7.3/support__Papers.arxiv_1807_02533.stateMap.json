@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…ullback functor $\\mathbf{States}_f : \\mathbf{States}(\\mathcal{A}) \\to \\mathbf{States}(\\mathcal{A}')$ (Remark 7.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stateMap",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stateMap",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L333-L337"
+          },
+          "snippet": {
+            "line": 333,
+            "text": "noncomputable def stateMap {A' A : CAlg.{0}} (f : A' ⟶ A) : StateCat A ⥤ StateCat A' where\n  obj := stateMapObj f\n  map h := eqToHom (congrArg (stateMapObj f) h.down)\n  map_id _ := stateCatHom_ext _ _\n  map_comp _ _ := stateCatHom_ext _ _",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

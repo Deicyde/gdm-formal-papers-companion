@@ -1,0 +1,59 @@
+{
+  "note": "GDM's docstring says: “Corollary 2.5 (`\\label{Anicktype2}`, `main.tex` lines 287–305)” GDM's correspondence table lists it as: Corollary 2.5 (L287–306).",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.19507, 0.68409, 0.65135, 0.15914]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-2.5@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.18946, 0.11243, 0.65022, 0.01584]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-2.5@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.anickAutomorphism",
+        "module": "Papers.arxiv_2103_00698.AnickAutomorphisms"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.anickAutomorphism",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L410-L414",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2103.00698/Papers/arxiv_2103_00698/AnickAutomorphisms.lean"
+          },
+          "snippet": {
+            "line": 410,
+            "text": "noncomputable def anickAutomorphism :\n    RowFiniteLeavittPathAlgebra K V ≃ₐ[K] RowFiniteLeavittPathAlgebra K V :=\n  unitMatrixAutomorphism (twoEdgePair e₁ e₂) (twoEdgePair_injective hne)\n    (upperTriangularUnit p) (upperTriangularUnit_comm_vertexDiag hwp)\n    (unitMatrixEndomorphism_upperTriangular_fixes_entries hne hp hwp)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

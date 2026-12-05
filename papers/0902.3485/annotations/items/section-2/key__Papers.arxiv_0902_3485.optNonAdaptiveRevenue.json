@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.optNonAdaptiveRevenue",
+        "module": "Papers.arxiv_0902_3485.Model"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.optNonAdaptiveRevenue",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L781-L783"
+          },
+          "snippet": {
+            "line": 781,
+            "text": "noncomputable def optNonAdaptiveRevenue (S₀ : Finset V) : ℝ :=\n  sSup {x : ℝ | ∃ σ : NonAdaptiveStrategy V M.Action,\n    x = expectedRevenue M G S₀ (NonAdaptiveStrategy.toAdaptive σ)}"
+          }
+        }
+      }
+    }
+  ]
+}

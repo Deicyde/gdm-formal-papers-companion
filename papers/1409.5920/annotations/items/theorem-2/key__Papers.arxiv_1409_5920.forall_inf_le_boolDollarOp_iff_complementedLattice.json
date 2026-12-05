@@ -1,0 +1,50 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.17756, 0.58502, 0.64161, 0.30724]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.17756, 0.16077, 0.64161, 0.22306]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.forall_inf_le_boolDollarOp_iff_complementedLattice",
+        "module": "Papers.arxiv_1409_5920.OrderCharacterizations"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.forall_inf_le_boolDollarOp_iff_complementedLattice",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L736-L745"
+          },
+          "snippet": {
+            "line": 736,
+            "text": "theorem forall_inf_le_boolDollarOp_iff_complementedLattice :\n    (∀ a b : B, a ⊓ b ≤ boolDollarOp m a b) ↔ ComplementedLattice D := by"
+          }
+        }
+      }
+    }
+  ]
+}

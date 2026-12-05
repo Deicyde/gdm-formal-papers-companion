@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 2 $\\mathbb{R}^2$ Case 2B ($x_0 \\pm i y_0$)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.plane_case2B_complex",
+        "module": "Papers.arxiv_2307_01132.PlaneCases"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.plane_case2B_complex",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1054-L1110",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.01132/Papers/arxiv_2307_01132/PlaneCases.lean"
+          },
+          "snippet": {
+            "line": 1054,
+            "text": "theorem plane_case2B_complex\n    {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]\n    {x₀ y₀ : ℝ} (hy₀ : y₀ ≠ 0)\n    {ξ₁ ξ₂ : Ω → EuclideanSpace ℝ (Fin 2)} (hξ₁ : Measurable ξ₁) (hξ₂ : Measurable ξ₂)\n    (hind : IndepFun ξ₁ ξ₂ P)\n    (hsymm : IsCondDistribSymmetric\n      (fun ω ↦ ξ₁ ω + rotScaleEquiv₂ x₀ y₀ hy₀ (ξ₂ ω))\n      (fun ω ↦ ξ₁ ω + ξ₂ ω) P) :\n    ∃ x₁ x₂ : EuclideanSpace ℝ (Fin 2),\n      P.map ξ₁ = Measure.dirac x₁ ∧ P.map ξ₂ = Measure.dirac x₂ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

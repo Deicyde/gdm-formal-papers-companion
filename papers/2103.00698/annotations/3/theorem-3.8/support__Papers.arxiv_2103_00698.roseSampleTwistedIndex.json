@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…on-vacuity witness for the twisted simple-closed branch of Theorem 3.8 on $R_n$ (`n ≥ 2`).” GDM's correspondence table lists it as: Relation $\\equiv_{f,c}$ (L564–565) & Theorem 3.8 (L569–582).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.roseSampleTwistedIndex",
+        "module": "Papers.arxiv_2103_00698.ClassificationAndExamples"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.roseSampleTwistedIndex",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L774-L782"
+          },
+          "snippet": {
+            "line": 774,
+            "text": "noncomputable def roseSampleTwistedIndex (K : Type w) [Field K] {n : ℕ} (hn : 2 ≤ n) :\n    RoseSimpleFamilyIndex K hn :=\n  .twistedSimpleClosed\n    ⟨(petalTwo hn).toPath,\n      isSpecialClosedPath_iff.mpr ⟨Path.nil, fun _ hi ↦ absurd hi (Nat.not_lt_zero _), rfl⟩⟩\n    ⟨(1 : Polynomial K) - Polynomial.X, isConstOneIrreducible_one_sub_X⟩\n    (Quotient.mk (anickModSetoid K hn (petalTwo hn).toPath (1 - Polynomial.X))\n      (polyPetalOneElement K hn Polynomial.X))\n    (roseSampleTwisted_ne_zero K hn)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

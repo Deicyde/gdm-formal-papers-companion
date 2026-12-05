@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 3, Theorem 9 (lines 1181–1189): `modifiedPartialZetaC_zero`, `modifiedDirichletLFunctionC_zero_eq`, `modifiedDirichletLFunctionC_zero_eq_range`.” GDM's formalization notes: Corollary 2 / Eq. (3.8) (lines 1119–1133) decomposes $\\widetilde{\\boldsymbol{L}}_q^{(\\alpha,w)}(s \\mid \\chi)$ into $F$-partial zeta functions without assuming $d \\mid F$, and Theorem 9 at $s = 0$ (lines 1181–1189) sums over $0 \\le a < F$ rather than $1 \\le a \\le F$ without requiring $d \\mid F$ and $\\chi(0) = 0$. ¶ **Counterexamples**: [`counterexample_twoVar_one_ne_oneVar_LFunctionSeriesC`](Papers/arxiv_1201_5490/ComplexLCounterexamples.lean), [`counterexample_not_dvd_F_corollary2_and_theorem9`](Papers/arxiv_1201_5490/ComplexLCounterexamples.lean), and [`counterexample_theorem9_d_one_and_jump_at_zero`](Papers/arxiv_1201_5490/ComplexLCounterexamples.lean).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedPartialZetaC_zero",
+        "module": "Papers.arxiv_1201_5490.ComplexLValues"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedPartialZetaC_zero"
+          },
+          "destination": {
+            "fragment": "L303-L311",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ComplexLValues.lean"
+          },
+          "snippet": {
+            "line": 303,
+            "text": "theorem modifiedPartialZetaC_zero {F : ℕ} (q q_α w : ℂ) (hqF : 1 + q ^ F ≠ 0)\n    (hwF : w ^ F ≠ -1) (a : ℕ) :\n    modifiedPartialZetaC F q q_α w 0 a = ((1 + q) / (1 + w ^ F)) * ((-1 : ℂ) ^ a * w ^ a) := by"
+          }
+        }
+      }
+    }
+  ]
+}

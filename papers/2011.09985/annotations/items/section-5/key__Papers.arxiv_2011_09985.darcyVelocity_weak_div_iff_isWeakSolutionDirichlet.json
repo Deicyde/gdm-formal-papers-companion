@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 5 (Darcy PDE)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.darcyVelocity_weak_div_iff_isWeakSolutionDirichlet",
+        "module": "Papers.arxiv_2011_09985.DarcyFlow"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.darcyVelocity_weak_div_iff_isWeakSolutionDirichlet",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L519-L555",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/DarcyFlow.lean"
+          },
+          "snippet": {
+            "line": 519,
+            "text": "theorem darcyVelocity_weak_div_iff_isWeakSolutionDirichlet {L : ℕ} (μ ε : ℝ)\n    (wells : Fin L → EuclideanSpace ℝ (Fin 2)) (m : darcyDomain →ᵇ ℝ)\n    (z : EuclideanSpace ℝ (Fin L)) (u : TauCeti.W1p0 volume darcyDomainOpens 2) :\n    (∀ φ : TauCeti.W1p0 volume darcyDomainOpens 2,\n      -∫ x in darcyDomain,\n        ⟪darcyVelocity μ m u x,\n         TauCeti.W1p.gradient (φ : TauCeti.W1p volume darcyDomainOpens 2) x⟫_ℝ =\n        ∫ x in darcyDomain,\n          darcySource ε wells z x *\n            TauCeti.W1p.value (φ : TauCeti.W1p volume darcyDomainOpens 2) x) ↔\n      TauCeti.PDE.IsWeakSolutionDirichlet (darcyDiffusivity μ (extendParam m)) 0 0\n        (darcySourceLp ε wells z) u := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

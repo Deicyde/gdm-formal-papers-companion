@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README says: “**Section 4, proof of Proposition 8 (line 1348 of `arXiv:0805.3795v1`)**: The odd-part formula `(g(x) - g(-x)) / 2` is printed with subscript `g_e` instead of `g_o`. Formalized cleanly as `Real.evenPart` and `Real.oddPart` (`Papers/arxiv_0805_3795/LowFrequencyTrig.lean`).” GDM's correspondence table lists it as: §2 (Remark 4, Remark 5), §4 (4D non-density), §5 (flows & Corollary 9); §4 (Gaussian-weighted Fourier & convolution bounds); §4 (Theorem 6, Corollary 7, Proposition 8).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.Real.oddPart",
+        "module": "Papers.arxiv_0805_3795.LowFrequencyTrig"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.Real.oddPart",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1311-L1311",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0805.3795/Papers/arxiv_0805_3795/LowFrequencyTrig.lean"
+          },
+          "snippet": {
+            "line": 1311,
+            "text": "noncomputable def oddPart (g : ℝ → ℝ) (x : ℝ) : ℝ := (g x - g (-x)) / 2"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

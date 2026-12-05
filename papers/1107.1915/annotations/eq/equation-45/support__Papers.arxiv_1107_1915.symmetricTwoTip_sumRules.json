@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section III.B (`preprint_pre.tex:428–543`, Eqs. (43)–(46))” GDM's formalization notes: ### 2. Factor of $1/2$ in the Symmetric Single-Tip Driving Equation (Eq. (45), `preprint_pre.tex:448`) ¶ **Compiled source statement**: In Section III.B.1 (`preprint_pre.tex:434-450`), with symmetric single-tip parameters $(a_1, a_2, a_3) = (-a, 0, a)$, $\\tilde{a}_1 = -\\tilde{a}$, $\\tilde{a}_2 = 0$, $\\tilde{a}_3 = \\tilde{a}$, $(\\tilde{d}_1, \\tilde{d}_2, \\tilde{d}_3) = (\\tilde{d}/2, -\\tilde{d}, \\tilde{d}/2)$, and $\\tilde{d} = |\\tilde{d}_2|$, Eq. (43) (`preprint_pre.tex:437`) carries an overall factor of $\\frac{1}{2}\\tilde{d}(t)$, whereas Eq. (45) (`preprint_pre.tex:448`) writes $$\\dot{\\tilde{a}}(t) = \\tilde{d}(t)(2 \\ln 2 - A_s)\\tilde{a}.$$ ¶ `symmetricSingleTipDrivingFieldPrinted` retains Eq. (45) verbatim, and `errata_eq_ast_counterexample` (`Papers/arxiv-1107.1915/InterfaceExamples.lean`) proves at $\\tilde{d} = 1$, $\\tilde{a} = 1/2$ that it differs from both `symmetricSingleTipDrivingField` and `interfaceDrivingField ![-(1 / 2), 0, 1 / 2] ![1 / 2, -1, 1 / 2] 2`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.symmetricTwoTip_sumRules",
+        "module": "Papers.arxiv_1107_1915.InterfaceExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.symmetricTwoTip_sumRules",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L556-L561",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/InterfaceExamples.lean"
+          },
+          "snippet": {
+            "line": 556,
+            "text": "theorem symmetricTwoTip_sumRules (a₁ a₂ dEnd dTip dTrough : ℝ)\n    (hbal : 2 * dEnd + 2 * dTip + dTrough = 0) :\n    SatisfiesLinearMomentSumRules ![-a₁, -a₂, 0, a₂, a₁] ![dEnd, dTip, dTrough, dTip, dEnd] := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

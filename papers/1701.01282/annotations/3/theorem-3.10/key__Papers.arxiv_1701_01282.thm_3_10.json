@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Theorem 3.10” GDM's correspondence table lists it as: Theorem 3.10 (`L463-496`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.thm_3_10",
+        "module": "Papers.arxiv_1701_01282.GroupLike"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.thm_3_10"
+          },
+          "destination": {
+            "fragment": "L609-L658"
+          },
+          "snippet": {
+            "line": 609,
+            "text": "theorem thm_3_10 :\n    (∀ a : S, ∀ a' ∈ orderedInverses a, ∀ a'' ∈ orderedInverses a, greenH a' a'') ↔\n      ∀ e ∈ orderedIdempotents S, ∀ f ∈ orderedIdempotents S, ∃ x : S, e * f ≤ f * x * e := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

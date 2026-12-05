@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.routeMasterCost",
+        "module": "Papers.arxiv_2609_29597.MasterAndDabia"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.routeMasterCost",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L243-L244"
+          },
+          "snippet": {
+            "line": 243,
+            "text": "noncomputable def routeMasterCost (I : RoutingInstance C) (cFleet : ℝ) (rC : List C) : ℝ :=\n  cFleet + I.routeMinDuration rC"
+          }
+        }
+      }
+    }
+  ]
+}

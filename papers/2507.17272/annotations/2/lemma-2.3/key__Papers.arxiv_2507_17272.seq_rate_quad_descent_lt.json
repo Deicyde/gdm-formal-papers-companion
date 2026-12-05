@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.seq_rate_quad_descent_lt",
+        "module": "Papers.arxiv_2507_17272.Preliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.seq_rate_quad_descent_lt"
+          },
+          "destination": {
+            "fragment": "L419-L424"
+          },
+          "snippet": {
+            "line": 419,
+            "text": "theorem seq_rate_quad_descent_lt {a : ℕ → ℝ} {Γ : ℝ} {ℓ : ℕ}\n    (ha : ∀ k, 0 ≤ a k) (hΓ : 0 < Γ) (hℓ : 1 ≤ ℓ)\n    (hstep : ∀ k < ℓ, Γ * (a k) ^ 2 ≤ a k - a (k + 1)) :\n    a ℓ < 1 / (Γ * (ℓ : ℝ)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

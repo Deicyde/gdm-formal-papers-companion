@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.inner_gradient_le_sub_of_isStarConvexFunOn",
+        "module": "Papers.arxiv_2507_17272.StarConvex"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.inner_gradient_le_sub_of_isStarConvexFunOn"
+          },
+          "destination": {
+            "fragment": "L393-L399"
+          },
+          "snippet": {
+            "line": 393,
+            "text": "theorem inner_gradient_le_sub_of_isStarConvexFunOn {n : ℕ}\n    {C : Set (EuclideanSpace ℝ (Fin n))} {f : EuclideanSpace ℝ (Fin n) → ℝ}\n    {x xStar : EuclideanSpace ℝ (Fin n)} (hf : Differentiable ℝ f)\n    (hstar : IsStarConvexFunOn C f) (hx : x ∈ C) (hxStar : xStar ∈ globalMinSet C f) :\n    ⟪gradient f x, xStar - x⟫_ℝ ≤ sInf (f '' C) - f x := by"
+          }
+        }
+      }
+    }
+  ]
+}

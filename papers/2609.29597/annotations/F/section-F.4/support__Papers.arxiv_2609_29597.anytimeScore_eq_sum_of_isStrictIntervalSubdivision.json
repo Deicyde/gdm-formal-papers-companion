@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.anytimeScore_eq_sum_of_isStrictIntervalSubdivision",
+        "module": "Papers.arxiv_2609_29597.AnytimeMetrics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.anytimeScore_eq_sum_of_isStrictIntervalSubdivision",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L633-L640"
+          },
+          "snippet": {
+            "line": 633,
+            "text": "theorem anytimeScore_eq_sum_of_isStrictIntervalSubdivision {m : ℕ}\n    {s : Fin (m + 1) → ℝ} {Γ zRef : ℝ} {z : ℝ → WithTop ℝ} {v : Fin m → WithTop ℝ}\n    (hs : Order.IsStrictIntervalSubdivision s 0 Γ)\n    (hv : ∀ k : Fin m, ∀ t ∈ Set.Ioo (s k.castSucc) (s k.succ), z t = v k) :\n    anytimeScore z zRef Γ =\n      Γ⁻¹ * ∑ k : Fin m, (s k.succ - s k.castSucc) * squeezedGap (v k) zRef := by"
+          }
+        }
+      }
+    }
+  ]
+}

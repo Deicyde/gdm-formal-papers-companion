@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Example 2.4: `cpOfStarAlgHom`, `adjointActionCP`, `adjointActionCP_comp`, `adjointActionCP_unital_iff`, `nonnegCombAdjointActionCP`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.nonnegCombAdjointActionCP",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.nonnegCombAdjointActionCP",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L179-L201"
+          },
+          "snippet": {
+            "line": 179,
+            "text": "noncomputable def nonnegCombAdjointActionCP {K L : Type*} {ι : Type*} (s : Finset ι)\n    [NormedAddCommGroup K] [InnerProductSpace ℂ K] [CompleteSpace K]\n    [NormedAddCommGroup L] [InnerProductSpace ℂ L] [CompleteSpace L]\n    (c : ι → ℝ) (hc : ∀ i ∈ s, 0 ≤ c i) (T : ι → (K →L[ℂ] L)) :\n    (K →L[ℂ] K) →CP (L →L[ℂ] L) where\n  toLinearMap := ∑ i ∈ s, (c i : ℂ) • (adjointActionCP (T i)).toLinearMap\n  map_cstarMatrix_nonneg' k M hM := by\n    have hmap : M.map (⇑(∑ i ∈ s, (c i : ℂ) • (adjointActionCP (T i)).toLinearMap)) =\n        ∑ i ∈ s, (c i : ℂ) • M.map (adjointActionCP (T i)) := by\n      classical\n      clear hc\n      induction s using Finset.induction_on with\n      | empty => ext p q; simp [CStarMatrix.map_apply]\n      | insert a s ha ih =>\n        refine CStarMatrix.ext fun p q ↦ ?_\n        rw [Finset.sum_insert ha, Finset.sum_insert ha, CStarMatrix.map_apply,\n          LinearMap.add_apply, CStarMatrix.add_apply]\n        refine congrArg₂ (· + ·) rfl ?_\n        simpa [CStarMatrix.map_apply] using\n          congrArg (fun N : CStarMatrix (Fin k) (Fin k) (L →L[ℂ] L) ↦ N p q) ih\n    rw [hmap]\n    exact Finset.sum_nonneg fun i hi ↦\n      cstarMatrix_smul_nonneg (hc i hi) ((adjointActionCP (T i)).map_cstarMatrix_nonneg _ hM)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

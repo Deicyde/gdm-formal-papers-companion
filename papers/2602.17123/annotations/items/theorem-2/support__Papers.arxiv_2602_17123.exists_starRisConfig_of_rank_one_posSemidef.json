@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Section III-B, Theorem 2 & eqs. (12)–(19)” GDM's formalization notes: ### 1. Theorem 2 (Section III-B, Algorithm 1): Rank-2 Stationary Points Under Linearized Penalty Updates ¶ **Statement in source**: Theorem 2 states that Algorithm 1 converges to the optimal rank-1 transmit/reflect coefficient matrix after a finite number of iterations. ¶ **Formal counterexample**: Verified in [`counterexample_theorem2_rank2_stationary`](Papers/arxiv_2602_17123/Errata.lean) on the two-user single-element network `errataAlgorithm1Network` (`K = 2, N = 1`, all physical and budget parameters strictly positive): the stationary rank-2 matrix `diag(1/2, 1)` satisfies `Algorithm1Iterate` for all `j : ℕ` with `(alg.Vt j).rank = 2` and `(alg.Vr j).rank = 2`, whereas rank-1 feasible configurations achieve strictly lower penalized objective.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.exists_starRisConfig_of_rank_one_posSemidef",
+        "module": "Papers.arxiv_2602_17123.StarRisBeamforming"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.exists_starRisConfig_of_rank_one_posSemidef",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L294-L326",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2602.17123/Papers/arxiv_2602_17123/StarRisBeamforming.lean"
+          },
+          "snippet": {
+            "line": 294,
+            "text": "theorem exists_starRisConfig_of_rank_one_posSemidef {N : ℕ}\n    {Vt Vr : Matrix (Fin (N + 1)) (Fin (N + 1)) ℂ} {γt γr : Fin N → ℝ}\n    (hVt_psd : Vt.PosSemidef) (hVr_psd : Vr.PosSemidef)\n    (hVt_rank : Vt.rank = 1) (hVr_rank : Vr.rank = 1)\n    (hdiag : ∀ n, Vt n.castSucc n.castSucc = (γt n : ℂ) ∧\n      Vr n.castSucc n.castSucc = (γr n : ℂ))\n    (hVt_last : Vt (Fin.last N) (Fin.last N) = 1)\n    (hVr_last : Vr (Fin.last N) (Fin.last N) = 1)\n    (hsum : ∀ n, γt n + γr n = 1)\n    (hnn : ∀ n, 0 ≤ γt n ∧ 0 ≤ γr n) :\n    ∃ cfg : StarRisConfig N,\n      liftedBeamMatrix cfg .transmit = Vt ∧ liftedBeamMatrix cfg .reflect = Vr := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

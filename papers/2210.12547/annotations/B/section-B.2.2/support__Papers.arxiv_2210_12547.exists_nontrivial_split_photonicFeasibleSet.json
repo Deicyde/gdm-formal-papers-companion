@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Section 5.2 (`05_settings.tex:114-116`) and Appendix B.2.2 (`00_main.tex:360`): `crossBrush3x3`, `IsExactCrossBrushUnion`, `not_isExactCrossBrushUnion_singleton_zero`, `photonicFeasibleSet`, `photonicFeasibleSet_subset_extremePoints`, `isCompact_photonicFeasibleSet`, `splitWaveguideDesign`, `exists_nontrivial_split_ph…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.exists_nontrivial_split_photonicFeasibleSet",
+        "module": "Papers.arxiv_2210_12547.Applications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.exists_nontrivial_split_photonicFeasibleSet",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L388-L394"
+          },
+          "snippet": {
+            "line": 388,
+            "text": "theorem exists_nontrivial_split_photonicFeasibleSet {H W k : ℕ}\n    (hk1 : 1 ≤ k) (hkH : k < H) (hW : 0 < W) :\n    ∃ x ∈ photonicFeasibleSet H W,\n      (∃ p₁ : Fin H × Fin W, x p₁ = 1) ∧ (∃ p₀ : Fin H × Fin W, x p₀ = 0) := by"
+          }
+        }
+      }
+    }
+  ]
+}

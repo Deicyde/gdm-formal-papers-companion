@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 3.2(1c) (Unital Endomorphism Algebra)” GDM's correspondence table lists it as: Theorem 3.2 (L398–441) & Remark 3.3(1)–(3) (L445–459).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.simpleClosedUnitalEndAlgEquiv",
+        "module": "Papers.arxiv_2103_00698.SimpleClosedModules"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.simpleClosedUnitalEndAlgEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L489-L507",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2103.00698/Papers/arxiv_2103_00698/SimpleClosedModules.lean"
+          },
+          "snippet": {
+            "line": 489,
+            "text": "noncomputable def simpleClosedUnitalEndAlgEquiv [Finite V] {v : V} {c : Path v v}\n    (hc : c.IsPrimitiveClosed) {f : Polynomial K} (hf : IsConstOneIrreducible f) :\n    Module.End (RowFiniteLeavittPathAlgebra K V) (SimpleClosedModule K c f) ≃ₐ[K]\n      (Polynomial K ⧸ Ideal.span ({f} : Set (Polynomial K))) :=\n  let toUnit : Module.End (RowFiniteLeavittPathAlgebra K V) (SimpleClosedModule K c f) ≃ₐ[K]\n      Module.End (LPAUnitization K V) (SimpleClosedModule K c f) :=\n    { toFun := fun φ ↦\n        { toFun := φ, map_add' := φ.map_add\n          map_smul' := fun x y ↦ by\n            rw [RingHom.id_apply, ← unitizationToLPA_smul_simpleClosedModule x y,\n              ← unitizationToLPA_smul_simpleClosedModule x (φ y), φ.map_smul] }\n      invFun := fun ψ ↦\n        { toFun := ψ, map_add' := ψ.map_add\n          map_smul' := fun a y ↦ by\n            rw [RingHom.id_apply, lpa_smul_simpleClosedModule_def, lpa_smul_simpleClosedModule_def,\n              ψ.map_smul] }\n      left_inv := fun _ ↦ rfl, right_inv := fun _ ↦ rfl\n      map_mul' := fun _ _ ↦ rfl, map_add' := fun _ _ ↦ rfl, commutes' := fun _ ↦ rfl }\n  toUnit.trans (simpleClosedEndAlgEquiv hc hf)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

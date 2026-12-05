@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “**Inverse Photonic Design** (Section 5.2, Appendix B.2.2): 3-by-3 cross brush `crossBrush3x3`, exact cross-brush unions `IsExactCrossBrushUnion` on `ℤ × ℤ`, feasible pixel designs `photonicFeasibleSet H W`, extreme-point and compactness properties, manufacturable split waveguides, and non-manufacturability of single-p…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.IsExactCrossBrushUnion",
+        "module": "Papers.arxiv_2210_12547.Applications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.IsExactCrossBrushUnion",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L258-L259"
+          },
+          "snippet": {
+            "line": 258,
+            "text": "def IsExactCrossBrushUnion (S : Set (ℤ × ℤ)) : Prop :=\n  ∃ C : Set (ℤ × ℤ), S = ⋃ c ∈ C, (fun q ↦ (c.1 + q.1, c.2 + q.2)) '' crossBrush3x3"
+          }
+        }
+      }
+    }
+  ]
+}

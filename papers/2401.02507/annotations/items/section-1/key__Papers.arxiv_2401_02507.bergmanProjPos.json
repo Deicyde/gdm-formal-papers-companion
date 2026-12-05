@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 1 definitions (`ll. 93–158`, `190–194`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2401_02507.bergmanProjPos",
+        "module": "Papers.arxiv_2401_02507.BergmanSpaces"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2401_02507.bergmanProjPos"
+          },
+          "destination": {
+            "fragment": "L430-L431",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2401.02507/Papers/arxiv_2401_02507/BergmanSpaces.lean"
+          },
+          "snippet": {
+            "line": 430,
+            "text": "def bergmanProjPos (β : ℝ) (f : ℂ → ℝ) (z : ℂ) : ℝ :=\n  ∫ w in UpperHalfPlane.upperHalfPlaneSet, ‖bergmanKernel β z w‖ * f w * w.im ^ β"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

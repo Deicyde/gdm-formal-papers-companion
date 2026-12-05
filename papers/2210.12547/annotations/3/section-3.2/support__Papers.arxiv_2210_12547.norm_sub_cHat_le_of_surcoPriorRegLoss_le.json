@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.norm_sub_cHat_le_of_surcoPriorRegLoss_le",
+        "module": "Papers.arxiv_2210_12547.Formulation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.norm_sub_cHat_le_of_surcoPriorRegLoss_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L694-L717"
+          },
+          "snippet": {
+            "line": 694,
+            "text": "theorem norm_sub_cHat_le_of_surcoPriorRegLoss_le {Y Θ : Type*} {n N : ℕ}\n    {f : EuclideanSpace ℝ (Fin n) → Y → ℝ}\n    {g : Set (EuclideanSpace ℝ (Fin n)) → EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n)}\n    {Ω : Y → Set (EuclideanSpace ℝ (Fin n))} {y : Fin N → Y}\n    {cHat : Y → Θ → EuclideanSpace ℝ (Fin n)} {θ : Θ}\n    {cVec : Fin N → EuclideanSpace ℝ (Fin n)} {B M lam : ℝ} (hlam : 0 < lam)\n    (hB : ∀ j : Fin N, B ≤ f (g (Ω (y j)) (cVec j)) (y j))\n    (hM : surcoPriorRegLoss f g Ω y cHat θ cVec lam ≤ M) (i : Fin N) :\n    ‖cVec i - cHat (y i) θ‖ ≤ (M - (N : ℝ) * B) / lam := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Theorem 5.6” GDM's correspondence table lists it as: Theorem 5.6 (`L1067-1087`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.thm_5_6",
+        "module": "Papers.arxiv_1701_01282.Clifford"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.thm_5_6"
+          },
+          "destination": {
+            "fragment": "L554-L597"
+          },
+          "snippet": {
+            "line": 554,
+            "text": "theorem thm_5_6 :\n    IsCliffordOrderedSemigroup S ↔\n      IsCompleteSemilatticeOf (S := S) IsGroupLikeSubsemigroup := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

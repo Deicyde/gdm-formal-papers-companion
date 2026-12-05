@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…emma 6.24 (c), two-isometry form used in Theorem 6.29: for isometries `V : K →L[ℂ] I` and `W : K →L[ℂ] J`, the composite `W ∘ V† : I →L[ℂ] J` is a partial isometry.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.isometry_comp_adjoint_isPartialIsometry",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.isometry_comp_adjoint_isPartialIsometry",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L309-L322",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/PartialIsometries.lean"
+          },
+          "snippet": {
+            "line": 309,
+            "text": "theorem isometry_comp_adjoint_isPartialIsometry {K I J : Type*} [NormedAddCommGroup K]\n    [InnerProductSpace ℂ K] [CompleteSpace K] [NormedAddCommGroup I] [InnerProductSpace ℂ I]\n    [CompleteSpace I] [NormedAddCommGroup J] [InnerProductSpace ℂ J] [CompleteSpace J]\n    {V : K →L[ℂ] I} {W : K →L[ℂ] J} (hV : Isometry V) (hW : Isometry W) :\n    (W.comp V.adjoint).IsPartialIsometry := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

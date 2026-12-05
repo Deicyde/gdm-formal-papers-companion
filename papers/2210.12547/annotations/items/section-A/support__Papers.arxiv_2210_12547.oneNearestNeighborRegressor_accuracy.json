@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 4.1 Lemma 1 & Appendix A (`04_theoretical_understandings.tex:36-39`, `00_main.tex:296-306`, ): `IsOneNearestNeighbor`, `oneNearestNeighborRegressor`, `isOneNearestNeighbor_oneNearestNeighborRegressor`, `oneNearestNeighbor_accuracy_of_isDeltaCover`, `oneNearestNeighborRegressor_accuracy`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.oneNearestNeighborRegressor_accuracy",
+        "module": "Papers.arxiv_2210_12547.CoveringComplexity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.oneNearestNeighborRegressor_accuracy",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L172-L180",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.12547/Papers/arxiv_2210_12547/CoveringComplexity.lean"
+          },
+          "snippet": {
+            "line": 172,
+            "text": "theorem oneNearestNeighborRegressor_accuracy {d m N : ℕ} [NeZero N]\n    {φ : EuclideanSpace ℝ (Fin d) → EuclideanSpace ℝ (Fin m)}\n    {Y : Set (EuclideanSpace ℝ (Fin d))}\n    {yData : Fin N → EuclideanSpace ℝ (Fin d)} (hyData : ∀ i, yData i ∈ Y)\n    {L : ℝ≥0} (hL : 0 < L) (hLip : LipschitzOnWith L φ Y)\n    {ε : ℝ} (hcov : IsDeltaCover Y yData (ε / (L : ℝ))) :\n    ∀ y ∈ Y, ‖oneNearestNeighborRegressor yData (φ ∘ yData) y - φ y‖ ≤ ε :="
+          }
+        }
+      }
+    }
+  ]
+}

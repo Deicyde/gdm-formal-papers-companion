@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.neighborDegreeSum_starGraph_leaf",
+        "module": "Papers.arxiv_1308_3427.SignlessLaplacianBounds"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.neighborDegreeSum_starGraph_leaf"
+          },
+          "destination": {
+            "fragment": "L603-L610"
+          },
+          "snippet": {
+            "line": 603,
+            "text": "theorem neighborDegreeSum_starGraph_leaf {n : ℕ} [NeZero n] {v : Fin n} (hv : v ≠ 0) :\n    neighborDegreeSum (SimpleGraph.starGraph (0 : Fin n)) v = n - 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

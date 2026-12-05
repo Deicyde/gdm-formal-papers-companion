@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.coeFn_radialBasisNormed_eq_fun",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.coeFn_radialBasisNormed_eq_fun",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L225-L232"
+          },
+          "snippet": {
+            "line": 225,
+            "text": "theorem coeFn_radialBasisNormed_eq_fun (κ R : ℝ) (j : ℤ) (k : ℕ) :\n    ∀ᵐ r ∂radialDiskMeasure,\n      radialBasisNormed κ R j k r = (radialBasisNormedFun κ R j k r : ℂ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Example 2.4: `cpOfStarAlgHom`, `adjointActionCP`, `adjointActionCP_comp`, `adjointActionCP_unital_iff`, `nonnegCombAdjointActionCP`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.adjointActionCP_unital_iff",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.adjointActionCP_unital_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L152-L157"
+          },
+          "snippet": {
+            "line": 152,
+            "text": "theorem adjointActionCP_unital_iff {K L : Type*} [NormedAddCommGroup K] [InnerProductSpace ℂ K]\n    [CompleteSpace K] [NormedAddCommGroup L] [InnerProductSpace ℂ L] [CompleteSpace L]\n    (T : K →L[ℂ] L) :\n    adjointActionCP T 1 = 1 ↔ Isometry T.adjoint := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

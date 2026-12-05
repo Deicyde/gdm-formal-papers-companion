@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.perelomov_k1_meanPhoton",
+        "module": "Papers.arxiv_1910_08180.PhotonMomentsMandel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.perelomov_k1_meanPhoton",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L891-L902"
+          },
+          "snippet": {
+            "line": 891,
+            "text": "theorem perelomov_k1_meanPhoton {s x : ℝ} (hs : 0 < s) (hx0 : 0 ≤ x) (hx1 : x < 1) :\n    kHypercatMeanPhoton ![2 * s] (![] : Fin 0 → ℝ) 1 0 x = 2 * s * x / (1 - x) := by"
+          }
+        }
+      }
+    }
+  ]
+}

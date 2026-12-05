@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Example 1 (`fig:qbf`, `main.tex:287–351`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.example1Quantifiers",
+        "module": "Papers.arxiv_2509_14091.QBFExpanded"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.example1Quantifiers",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L943-L944"
+          },
+          "snippet": {
+            "line": 943,
+            "text": "def example1Quantifiers : List (Bool × ℕ) :=\n  [(false, 0), (true, 1), (false, 2), (true, 3)]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Proposition 1 (`\\label{proposition:equivalence}`, lines 571–601): `IsArithmeticProgressionOfCard`, `adjoinOnesMatrix`, `Protocol.toArithmeticProgression`, `Protocol.toArithmeticProgression_of_exists_col_ones`, `exists_protocol_toArithmeticProgression_at_most_one`, `Protocol.ofArithmeticProgression`, `isFeasiblePair_if…” GDM's correspondence table lists it as: **Section III-B, Proposition 1** & **Section IV** 3-AP equivalence.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.adjoinOnesMatrix",
+        "module": "Papers.arxiv_2405_05845.FpEquivalence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.adjoinOnesMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L210-L212",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2405.05845/Papers/arxiv_2405_05845/FpEquivalence.lean"
+          },
+          "snippet": {
+            "line": 210,
+            "text": "def adjoinOnesMatrix {k n : ℕ} (M : Matrix (Fin k) (Fin n) ℝ) :\n    Matrix (Fin k) (Fin (n + 1)) ℝ :=\n  fun i ↦ Fin.snoc (M i) 1"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

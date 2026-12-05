@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Non-relative Bayes factor as an odds ratio (Equation (4), first equality)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.nonRelativeBayesFactor_eq_oddsRatio",
+        "module": "Papers.arxiv_1908_08741.ProbabilityRules"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.nonRelativeBayesFactor_eq_oddsRatio"
+          },
+          "destination": {
+            "fragment": "L303-L339"
+          },
+          "snippet": {
+            "line": 303,
+            "text": "theorem nonRelativeBayesFactor_eq_oddsRatio\n    (μ : Measure Ω) [IsFiniteMeasure μ] {D H I : Set Ω}\n    (hD : MeasurableSet D) (hH : MeasurableSet H) (hI : MeasurableSet I)\n    (hDHI : μ (D ∩ H ∩ I) ≠ 0) (hDHcI : μ (D ∩ Hᶜ ∩ I) ≠ 0) :\n    condProb μ D (H ∩ I) / condProb μ D (Hᶜ ∩ I) =\n      odds (condProb μ H (D ∩ I)) / odds (condProb μ H I) := by"
+          }
+        }
+      }
+    }
+  ]
+}

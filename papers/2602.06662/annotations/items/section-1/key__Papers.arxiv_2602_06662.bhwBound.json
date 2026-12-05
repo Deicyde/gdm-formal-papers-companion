@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.bhwBound",
+        "module": "Papers.arxiv_2602_06662.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.bhwBound"
+          },
+          "destination": {
+            "fragment": "L215-L217"
+          },
+          "snippet": {
+            "line": 215,
+            "text": "@[expose] noncomputable def bhwBound {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    (L : Submodule ℤ E) (K : ConvexBody E) : ℕ :=\n  ∏ i : Fin (Module.finrank ℝ E), ⌊2 / ZLattice.successiveMin L K i + 1⌋₊"
+          }
+        }
+      }
+    }
+  ]
+}

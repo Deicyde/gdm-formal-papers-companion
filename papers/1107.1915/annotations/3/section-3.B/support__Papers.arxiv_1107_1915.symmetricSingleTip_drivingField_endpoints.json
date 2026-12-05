@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.symmetricSingleTip_drivingField_endpoints",
+        "module": "Papers.arxiv_1107_1915.InterfaceExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.symmetricSingleTip_drivingField_endpoints",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L374-L423"
+          },
+          "snippet": {
+            "line": 374,
+            "text": "theorem symmetricSingleTip_drivingField_endpoints {aTilde : ℝ} (ha0 : 0 < aTilde) (dTilde : ℝ) :\n    interfaceDrivingField ![-aTilde, 0, aTilde] ![dTilde / 2, -dTilde, dTilde / 2] 0 =\n      -symmetricSingleTipDrivingField dTilde aTilde ∧\n    interfaceDrivingField ![-aTilde, 0, aTilde] ![dTilde / 2, -dTilde, dTilde / 2] 1 = 0 ∧\n    interfaceDrivingField ![-aTilde, 0, aTilde] ![dTilde / 2, -dTilde, dTilde / 2] 2 =\n      symmetricSingleTipDrivingField dTilde aTilde := by"
+          }
+        }
+      }
+    }
+  ]
+}

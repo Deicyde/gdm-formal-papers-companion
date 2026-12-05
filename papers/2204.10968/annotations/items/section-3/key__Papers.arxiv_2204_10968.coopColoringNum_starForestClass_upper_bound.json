@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 3: Direct star-forest upper bound”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_10968.coopColoringNum_starForestClass_upper_bound",
+        "module": "Papers.arxiv_2204_10968.PartitionLemma"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_10968.coopColoringNum_starForestClass_upper_bound"
+          },
+          "destination": {
+            "fragment": "L934-L941",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2204.10968/Papers/arxiv_2204_10968/PartitionLemma.lean"
+          },
+          "snippet": {
+            "line": 934,
+            "text": "theorem coopColoringNum_starForestClass_upper_bound :\n    ∀ γ : ℝ, 0 < γ → ∀ᶠ d : ℕ in atTop,\n      (coopColoringNum starForestClass d : ℝ) ≤\n        (1 + γ) * (Real.log (d : ℝ) / Real.log (Real.log (d : ℝ))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

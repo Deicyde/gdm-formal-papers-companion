@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…ounit anchor map $m_{\\pi,V} : \\mathcal{H}_{\\mathrm{Ad}_{V^*} \\circ \\pi} \\to \\mathcal{H}$ sending $\\sum [a_i \\otimes v_i] \\mapsto \\sum \\pi(a_i) V v_i$ (Theorem 5.8 step (v)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.counitAnchorMap",
+        "module": "Papers.arxiv_1807_02533.StinespringCounit"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.counitAnchorMap",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L277-L290",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringCounit.lean"
+          },
+          "snippet": {
+            "line": 277,
+            "text": "noncomputable def counitAnchorMap {A : CAlg.{u}} (R : AnRep.{u, v} A) :\n    (compCP (adjointActionCP R.anchor.adjoint) (cpOfStarAlgHom R.rep)).StinespringSpace →L[ℂ]\n      R.hilbert :=\n  stinespringMapOfInner\n    (compCP (adjointActionCP R.anchor.adjoint) (cpOfStarAlgHom R.rep))\n    (counitAnchorLinMap R)\n    (fun a b v w ↦ by\n      change ⟪R.rep a (R.anchor v), R.rep b (R.anchor w)⟫_ℂ = _\n      rw [compCP_apply, cpOfStarAlgHom_apply, adjointActionCP_apply,\n        ContinuousLinearMap.adjoint_adjoint, map_mul, map_star,\n        ContinuousLinearMap.star_eq_adjoint, ContinuousLinearMap.mul_def,\n        ContinuousLinearMap.comp_apply, ContinuousLinearMap.comp_apply,\n        ContinuousLinearMap.comp_apply, ContinuousLinearMap.adjoint_inner_right,\n        ContinuousLinearMap.adjoint_inner_right])",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

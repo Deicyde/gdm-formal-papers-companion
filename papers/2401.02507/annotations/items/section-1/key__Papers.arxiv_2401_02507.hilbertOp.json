@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 1 definitions (`ll. 93–158`, `190–194`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2401_02507.hilbertOp",
+        "module": "Papers.arxiv_2401_02507.HilbertOperator"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2401_02507.hilbertOp"
+          },
+          "destination": {
+            "fragment": "L321-L322",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2401.02507/Papers/arxiv_2401_02507/HilbertOperator.lean"
+          },
+          "snippet": {
+            "line": 321,
+            "text": "def hilbertOp (β : ℝ) (f : ℝ → ℂ) (x : ℝ) : ℂ :=\n  ∫ y in Set.Ioi 0, f y * ((y ^ β / (x + y) ^ (1 + β) : ℝ) : ℂ)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

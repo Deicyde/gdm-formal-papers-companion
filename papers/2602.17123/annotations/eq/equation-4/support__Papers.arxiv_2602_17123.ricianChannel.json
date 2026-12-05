@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.ricianChannel",
+        "module": "Papers.arxiv_2602_17123.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.ricianChannel",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L314-L316"
+          },
+          "snippet": {
+            "line": 314,
+            "text": "noncomputable def ricianChannel (ρ d ι ς : ℝ) (nlos : ℂ) : ℂ :=\n  ((Real.sqrt (ρ * d ^ (-ι)) : ℝ) : ℂ) *\n    (((Real.sqrt (ς / (ς + 1)) : ℝ) : ℂ) + ((Real.sqrt (1 / (ς + 1)) : ℝ) : ℂ) * nlos)"
+          }
+        }
+      }
+    }
+  ]
+}

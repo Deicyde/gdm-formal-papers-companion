@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Lemma 6.24 (a)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.isPartialIsometry_isometry_on_initialSpace",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.isPartialIsometry_isometry_on_initialSpace"
+          },
+          "destination": {
+            "fragment": "L256-L260"
+          },
+          "snippet": {
+            "line": 256,
+            "text": "theorem isPartialIsometry_isometry_on_initialSpace {I J : Type*} [NormedAddCommGroup I]\n    [InnerProductSpace ℂ I] [CompleteSpace I] [NormedAddCommGroup J] [InnerProductSpace ℂ J]\n    [CompleteSpace J] {L : I →L[ℂ] J} (hL : L.IsPartialIsometry) :\n    Isometry (L.comp (initialSpace L).subtypeL) :="
+          }
+        }
+      }
+    }
+  ]
+}

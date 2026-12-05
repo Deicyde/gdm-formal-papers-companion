@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 1 (`main.tex:195`)” GDM's correspondence table lists it as: Theorem 1 (`main.tex:194–196`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.genReach_pspaceComplete",
+        "module": "Papers.arxiv_2509_14091.PSPACEUpper"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.genReach_pspaceComplete",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1453-L1454",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/PSPACEUpper.lean"
+          },
+          "snippet": {
+            "line": 1453,
+            "text": "theorem genReach_pspaceComplete : PSPACEComplete encGame GenReach :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

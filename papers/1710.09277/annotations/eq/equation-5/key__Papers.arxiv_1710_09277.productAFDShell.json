@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “The $k_0$-th continuous Product AFD shell $D_{k_0}(f) = S_{k_0 + 1}(f) - S_{k_0}(f)$ (`\\label{sn}`, eq”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.productAFDShell",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.productAFDShell",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L331-L333"
+          },
+          "snippet": {
+            "line": 331,
+            "text": "def productAFDShell (a b : ℕ → Metric.ball (0 : ℂ) 1) (f : HardySpace2D) (k₀ : ℕ) :\n    HardySpace2D :=\n  productAFDPartialSum a b f (k₀ + 1) - productAFDPartialSum a b f k₀"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

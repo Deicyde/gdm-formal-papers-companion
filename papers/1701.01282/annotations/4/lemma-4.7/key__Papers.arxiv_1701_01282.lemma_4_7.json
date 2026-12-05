@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Lemma 4.7” GDM's correspondence table lists it as: Lemma 4.7 (`L641-662`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.lemma_4_7",
+        "module": "Papers.arxiv_1701_01282.CompletelyRegular"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.lemma_4_7"
+          },
+          "destination": {
+            "fragment": "L373-L379"
+          },
+          "snippet": {
+            "line": 373,
+            "text": "theorem lemma_4_7 [IsCompletelyRegularOrderedSemigroup S] (c : S) :\n    (∀ ⦃a b : S⦄, a ∈ relClass greenH c → b ∈ relClass greenH c → a * b ∈ relClass greenH c) ∧\n      ∀ ⦃a : S⦄, a ∈ relClass greenH c →\n        ∃ h ∈ relClass greenH c, a ≤ a * h * a ∧ a ≤ (a * a) * h ∧ a ≤ h * (a * a) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

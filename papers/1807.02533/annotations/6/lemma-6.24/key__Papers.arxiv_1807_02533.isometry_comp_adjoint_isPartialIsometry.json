@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Lemma 6.24 (c), two-isometry form used in Theorem 6.29”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.isometry_comp_adjoint_isPartialIsometry",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.isometry_comp_adjoint_isPartialIsometry"
+          },
+          "destination": {
+            "fragment": "L309-L322"
+          },
+          "snippet": {
+            "line": 309,
+            "text": "theorem isometry_comp_adjoint_isPartialIsometry {K I J : Type*} [NormedAddCommGroup K]\n    [InnerProductSpace ℂ K] [CompleteSpace K] [NormedAddCommGroup I] [InnerProductSpace ℂ I]\n    [CompleteSpace I] [NormedAddCommGroup J] [InnerProductSpace ℂ J] [CompleteSpace J]\n    {V : K →L[ℂ] I} {W : K →L[ℂ] J} (hV : Isometry V) (hW : Isometry W) :\n    (W.comp V.adjoint).IsPartialIsometry := by"
+          }
+        }
+      }
+    }
+  ]
+}

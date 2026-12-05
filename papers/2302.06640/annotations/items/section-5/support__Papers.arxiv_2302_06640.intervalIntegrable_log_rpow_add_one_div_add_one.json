@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Section 5, Remark 5 (`main.tex:1160-1173`): `herglotzF`, `herglotzF_def`, `summable_herglotzF_term`, `intervalIntegrable_log_rpow_add_one_div_add_one`, `integral_unit_log_rpow_add_one_div_add_one_eq_herglotzF`, `integral_unit_log_rpow_add_one_div_add_one_eq_herglotzF_zeta`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06640.intervalIntegrable_log_rpow_add_one_div_add_one",
+        "module": "Papers.arxiv_2302_06640.HypergeometricHerglotz"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06640.intervalIntegrable_log_rpow_add_one_div_add_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L651-L654"
+          },
+          "snippet": {
+            "line": 651,
+            "text": "theorem intervalIntegrable_log_rpow_add_one_div_add_one {q : ℝ} (hq : 0 ≤ q) :\n    IntervalIntegrable (fun x : ℝ ↦ log (x ^ q + 1) / (x + 1)) volume 0 1 :="
+          }
+        }
+      }
+    }
+  ]
+}

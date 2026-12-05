@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_10968.coopColoringNum_starForestClass_lower_bound",
+        "module": "Papers.arxiv_2204_10968.LowerBound"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_10968.coopColoringNum_starForestClass_lower_bound"
+          },
+          "destination": {
+            "fragment": "L654-L735"
+          },
+          "snippet": {
+            "line": 654,
+            "text": "theorem coopColoringNum_starForestClass_lower_bound :\n    ∀ ε : ℝ, 0 < ε → ∀ᶠ d : ℕ in Filter.atTop,\n      (1 - ε) * (Real.log (d : ℝ) / Real.log (Real.log (d : ℝ))) ≤\n        (coopColoringNum starForestClass d : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

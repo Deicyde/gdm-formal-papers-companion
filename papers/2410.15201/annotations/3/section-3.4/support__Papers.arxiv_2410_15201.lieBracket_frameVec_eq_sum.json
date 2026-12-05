@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.lieBracket_frameVec_eq_sum",
+        "module": "Papers.arxiv_2410_15201.HamelFormalism"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.lieBracket_frameVec_eq_sum",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L129-L134"
+          },
+          "snippet": {
+            "line": 129,
+            "text": "theorem lieBracket_frameVec_eq_sum [Fintype ι] [DecidableEq ι]\n    {ψ : (ι → ℝ) → Matrix ι ι ℝ} {q : ι → ℝ}\n    (hdet : IsUnit (ψ q).det) (j i : ι) :\n    VectorField.lieBracket ℝ (frameVec ψ j) (frameVec ψ i) q =\n      ∑ m : ι, structureCoeff ψ j i m q • frameVec ψ m q :="
+          }
+        }
+      }
+    }
+  ]
+}

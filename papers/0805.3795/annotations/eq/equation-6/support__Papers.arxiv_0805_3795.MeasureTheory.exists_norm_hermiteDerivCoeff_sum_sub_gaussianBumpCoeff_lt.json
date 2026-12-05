@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.exists_norm_hermiteDerivCoeff_sum_sub_gaussianBumpCoeff_lt",
+        "module": "Papers.arxiv_0805_3795.MainTheorem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.exists_norm_hermiteDerivCoeff_sum_sub_gaussianBumpCoeff_lt"
+          },
+          "destination": {
+            "fragment": "L382-L461"
+          },
+          "snippet": {
+            "line": 382,
+            "text": "theorem exists_norm_hermiteDerivCoeff_sum_sub_gaussianBumpCoeff_lt\n    (f : ℝ → ℝ) (N : ℕ) {ε : ℝ} (hε : 0 < ε) :\n    ∃ t₀ > 0, ∀ t : ℝ, t ≠ 0 → |t| < t₀ →\n      ‖(∑ k ∈ Finset.range (N + 1), Real.hermiteDerivCoeff f k • gaussianDerivLp k) -\n          ∑ n ∈ Finset.range (N + 1),\n            Real.gaussianBumpCoeff f N t n • gaussianTranslateLp ((n : ℝ) * t)‖ < ε := by"
+          }
+        }
+      }
+    }
+  ]
+}

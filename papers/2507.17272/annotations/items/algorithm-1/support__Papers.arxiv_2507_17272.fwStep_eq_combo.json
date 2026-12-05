@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.fwStep_eq_combo",
+        "module": "Papers.arxiv_2507_17272.ProblemAndOracle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.fwStep_eq_combo",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L707-L711"
+          },
+          "snippet": {
+            "line": 707,
+            "text": "theorem fwStep_eq_combo {n : ℕ} (p : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n))\n    (x : EuclideanSpace ℝ (Fin n)) (lam : ℝ) :\n    fwStep p x lam = (1 - lam) • x + lam • p x := by"
+          }
+        }
+      }
+    }
+  ]
+}

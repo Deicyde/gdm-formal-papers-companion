@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…ormalized matrix trace positive linear functional $\\frac{1}{m}\\mathrm{tr} : M_m(\\mathbb{C}) \\to \\mathbb{C}$ (Example 2.14).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.normalizedTracePositive",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.normalizedTracePositive",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L495-L524"
+          },
+          "snippet": {
+            "line": 495,
+            "text": "noncomputable def normalizedTracePositive (m : ℕ) :\n    CStarMatrix (Fin m) (Fin m) ℂ →ₚ[ℂ] ℂ :=\n  PositiveLinearMap.mk₀\n    ({ toFun := fun M : CStarMatrix (Fin m) (Fin m) ℂ ↦\n        ((m : ℂ)⁻¹) * (CStarMatrix.ofMatrix.symm M).trace\n       map_add' := fun M₁ M₂ ↦ by\n         change ((m : ℂ)⁻¹) *\n           (CStarMatrix.ofMatrix.symm M₁ + CStarMatrix.ofMatrix.symm M₂).trace = _\n         rw [Matrix.trace_add, mul_add]\n       map_smul' := fun c M ↦ by\n         change ((m : ℂ)⁻¹) * (c • CStarMatrix.ofMatrix.symm M).trace =\n           c • (((m : ℂ)⁻¹) * (CStarMatrix.ofMatrix.symm M).trace)\n         rw [Matrix.trace_smul, smul_eq_mul, smul_eq_mul, mul_left_comm] } :\n      CStarMatrix (Fin m) (Fin m) ℂ →ₗ[ℂ] ℂ)\n    (fun M hM ↦ by\n      obtain ⟨R, rfl⟩ := CStarAlgebra.nonneg_iff_eq_star_mul_self.mp hM\n      have htr : (CStarMatrix.ofMatrix.symm (star R * R)).trace =\n          ∑ i : Fin m, ∑ j : Fin m, ((Complex.normSq (R j i) : ℝ) : ℂ) := by\n        simp only [Matrix.trace, Matrix.diag, CStarMatrix.mul_apply, CStarMatrix.star_apply,\n          CStarMatrix.ofMatrix_symm_apply]\n        simp_rw [Complex.star_def, mul_comm (starRingEnd ℂ (R _ _)), Complex.mul_conj]\n      change 0 ≤ ((m : ℂ)⁻¹) * (CStarMatrix.ofMatrix.symm (star R * R)).trace\n      rw [htr]\n      have hnonneg : (0 : ℂ) ≤ ∑ i : Fin m, ∑ j : Fin m, ((Complex.normSq (R j i) : ℝ) : ℂ) :=\n        Finset.sum_nonneg fun _ _ ↦ Finset.sum_nonneg fun _ _ ↦\n          Complex.zero_le_real.mpr (Complex.normSq_nonneg _)\n      have hinv : (0 : ℂ) ≤ ((m : ℂ)⁻¹) := by\n        rw [← Complex.ofReal_natCast, ← Complex.ofReal_inv]\n        exact Complex.zero_le_real.mpr (inv_nonneg.mpr (Nat.cast_nonneg m))\n      exact mul_nonneg hinv hnonneg)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

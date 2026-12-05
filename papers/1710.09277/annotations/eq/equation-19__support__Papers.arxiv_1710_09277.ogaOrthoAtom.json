@@ -1,0 +1,55 @@
+{
+  "id": "equation-19",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…he unnormalized Gram–Schmidt vector $u_k = \\varphi_k - P_{H_{k-1}}(\\varphi_k)$ in OGA (Section II-B, eq. (19), line 681).” GDM's formalization note: **OGA Gram–Schmidt summation index (eq. (19), line 681)**: Printed with lower summation limit $l = 0$ ($\\sum_{l=0}^{k-1}$) although $u_1$ is the first element; the sum runs over $1 \\le l \\le k - 1$.",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.50654, 0.84764, 0.41721, 0.05303]
+      },
+      "title": "(19)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-19@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.ogaOrthoAtom",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.ogaOrthoAtom",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L520-L521",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1710.09277/Papers/arxiv_1710_09277/ProductAFDAndGreedy2D.lean"
+          },
+          "snippet": {
+            "line": 520,
+            "text": "def ogaOrthoAtom (φ : ℕ → H) (k : ℕ) : H :=\n  φ k - (prefixSpan φ k).starProjection (φ k)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

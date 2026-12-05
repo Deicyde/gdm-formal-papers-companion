@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “…*Theorem 6** (Section III-D, eq.” GDM's correspondence table lists it as: Section III-D, Theorems 4–6 & eqs. (24)–(28).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.isOptimalBsStep_freq_eq",
+        "module": "Papers.arxiv_2602_17123.ResourceAllocation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.isOptimalBsStep_freq_eq"
+          },
+          "destination": {
+            "fragment": "L648-L656"
+          },
+          "snippet": {
+            "line": 648,
+            "text": "theorem isOptimalBsStep_freq_eq [NeZero K] {tL tC fS : Fin K → ℝ} {t : ℝ}\n    (hopt : IsOptimalBsStep net tL tC fS t) :\n    ∃ a1 : Fin K → ℝ, ∃ a2 : ℝ,\n      IsBsKktPoint net tL tC fS t a1 a2 ∧\n      (∀ k, 0 < a1 k) ∧ 0 < a2 ∧\n      ∀ k, fS k = net.modelSize k * Real.sqrt (a1 k * net.pixelBits * net.cyclesPerBit k / a2) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

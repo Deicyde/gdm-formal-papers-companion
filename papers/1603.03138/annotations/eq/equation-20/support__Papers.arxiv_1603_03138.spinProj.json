@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…he canonical projection $\\pi : W' \\to W$ sending each generator $s_i$ to `cs.simple i` and the central involution $q$ to `1` (Conjecture 6.2, Equation (20)).” GDM's correspondence table lists it as: Section 6 (Conjectures 6.1, 6.2; Equation (20)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.spinProj",
+        "module": "Papers.arxiv_1603_03138.SpinExtension"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.spinProj",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L274-L281"
+          },
+          "snippet": {
+            "line": 274,
+            "text": "def spinProj (cs : CoxeterSystem M W) (cSign : braidPairs cs → ℤˣ) :\n    SpinExtension cs cSign →* W :=\n  PresentedGroup.toGroup (f := Option.elim' (1 : W) cs.simple) <| by\n    rintro r (⟨i, rfl⟩ | rfl | ⟨i, rfl⟩ | ⟨i, j, hij, hM, rfl⟩)\n    · simp [cs.simple_sq]\n    · simp\n    · simp\n    · split_ifs <;> simp [cs.simple_mul_simple_pow]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

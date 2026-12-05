@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…nder Theorem 2.2(ii), $\\phi_{Q, P}$ also satisfies entrywise vertex-stabilized invariance.” GDM's correspondence table lists it as: Theorem 2.2(i)–(ii) (L137–257).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.vertex_mul_matrixEndomorphism_swap_entries_eq",
+        "module": "Papers.arxiv_2103_00698.MatrixEndomorphisms"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.vertex_mul_matrixEndomorphism_swap_entries_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L739-L749"
+          },
+          "snippet": {
+            "line": 739,
+            "text": "theorem vertex_mul_matrixEndomorphism_swap_entries_eq\n    (hfix : MatrixEntriesFix e he P Q hwP hwQ hwPQ hwQP) :\n    MatrixEntriesFix e he Q P hwQ hwP hwQP hwPQ := Or.inl fun i j ↦ by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

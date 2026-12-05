@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.isStarConvexFunOn_of_convexOn",
+        "module": "Papers.arxiv_2507_17272.StarConvex"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.isStarConvexFunOn_of_convexOn",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L330-L335"
+          },
+          "snippet": {
+            "line": 330,
+            "text": "theorem isStarConvexFunOn_of_convexOn {n : ℕ} {C : Set (EuclideanSpace ℝ (Fin n))}\n    {f : EuclideanSpace ℝ (Fin n) → ℝ} (hC : Convex ℝ C) (hf : ConvexOn ℝ C f)\n    (hne : (globalMinSet C f).Nonempty) :\n    IsStarConvexFunOn C f :="
+          }
+        }
+      }
+    }
+  ]
+}

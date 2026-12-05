@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.isStarConvexFunOn_univ_normRpow_of_one_le",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.isStarConvexFunOn_univ_normRpow_of_one_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1084-L1097"
+          },
+          "snippet": {
+            "line": 1084,
+            "text": "theorem isStarConvexFunOn_univ_normRpow_of_one_le {n : ℕ} {r : ℝ} (hr : 1 ≤ r) :\n    IsStarConvexFunOn Set.univ (normRpow r : EuclideanSpace ℝ (Fin n) → ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

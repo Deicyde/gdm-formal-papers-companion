@@ -1,0 +1,56 @@
+{
+  "id": "remark-2.7",
+  "kind": "remark",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Remark 2.7 (`re1`, `main.tex:366-369`).” GDM's correspondence table lists it as: Remark 2.7 (singularity when $K \\subsetneq V_{-1}$).",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.13508, 0.62458, 0.79412, 0.06902]
+      },
+      "title": "Remark 2.7",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "remark-2.7@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.singular_of_ker_lt_rootSubspace",
+        "module": "Papers.arxiv_2307_01132.MainTheorem"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.singular_of_ker_lt_rootSubspace",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L452-L487",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.01132/Papers/arxiv_2307_01132/MainTheorem.lean"
+          },
+          "snippet": {
+            "line": 452,
+            "text": "theorem singular_of_ker_lt_rootSubspace\n    {Ω E : Type*} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]\n    [MeasurableSpace E] [BorelSpace E]\n    (α : E ≃ₗ[ℝ] E)\n    (hK : LinearMap.ker ((LinearMap.id : E →ₗ[ℝ] E) + α.toLinearMap) ≠ ⊥)\n    (hlt : LinearMap.ker ((LinearMap.id : E →ₗ[ℝ] E) + α.toLinearMap) <\n      LinearMap.ker (((LinearMap.id : E →ₗ[ℝ] E) + α.toLinearMap) ^ Module.finrank ℝ E))\n    {ξ₁ ξ₂ : Ω → E} (hξ₁ : Measurable ξ₁) (hξ₂ : Measurable ξ₂)\n    (hind : IndepFun ξ₁ ξ₂ P)\n    (hsymm : IsCondDistribSymmetric (fun ω ↦ ξ₁ ω + α (ξ₂ ω)) (fun ω ↦ ξ₁ ω + ξ₂ ω) P) :\n    ∃ (W : Submodule ℝ E) (t₁ t₂ : E),\n      W < ⊤ ∧\n      ((P.map ξ₁) ∗ Measure.dirac t₁) (W : Set E)ᶜ = 0 ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

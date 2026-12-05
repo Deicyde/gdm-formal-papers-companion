@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Definition 3.1 (lines 305–315)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.liminfNet",
+        "module": "Papers.arxiv_2302_06722.AsymptoticEquicontinuity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.liminfNet",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L266-L267"
+          },
+          "snippet": {
+            "line": 266,
+            "text": "def liminfNet {X : Type*} (F : ι → Set X) : Set X :=\n  Filter.liminf F atTop"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

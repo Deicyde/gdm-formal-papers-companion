@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.mem_finAmalgamatedDirectSum",
+        "module": "Papers.arxiv_2405_05845.AmalgamatedBridge"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.mem_finAmalgamatedDirectSum",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L184-L216"
+          },
+          "snippet": {
+            "line": 184,
+            "text": "theorem mem_finAmalgamatedDirectSum {m₁ m₂ : ℕ} {α : Type*}\n    {U : Set (Fin (m₁ + 1) → α)} {V : Set (Fin (m₂ + 1) → α)} {w : Fin (m₁ + m₂ + 1) → α} :\n    w ∈ finAmalgamatedDirectSum U V ↔\n      ∃ (u : Fin m₁ → α) (z : α) (v : Fin m₂ → α),\n        Fin.snoc u z ∈ U ∧ Fin.cons z v ∈ V ∧ w = finAmalgamatedWord u z v := by"
+          }
+        }
+      }
+    }
+  ]
+}

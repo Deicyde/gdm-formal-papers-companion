@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.norm_interpSeq_eq",
+        "module": "Papers.arxiv_0802_2211.SobolevInterpolation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.norm_interpSeq_eq"
+          },
+          "destination": {
+            "fragment": "L548-L564"
+          },
+          "snippet": {
+            "line": 548,
+            "text": "theorem norm_interpSeq_eq (N : ℕ) (s σ : ℝ) {q : WeightedSeq N s σ}\n    (hq : q.coeff ⟨-(N : ℤ) - 1, by omega⟩ = 0) :\n    ‖interpSeq N s σ q‖ = ‖q‖ := by"
+          }
+        }
+      }
+    }
+  ]
+}

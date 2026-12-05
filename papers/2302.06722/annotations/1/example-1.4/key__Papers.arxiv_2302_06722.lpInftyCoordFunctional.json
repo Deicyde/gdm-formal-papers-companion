@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.lpInftyCoordFunctional",
+        "module": "Papers.arxiv_2302_06722.WeakStarCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.lpInftyCoordFunctional",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L108-L116"
+          },
+          "snippet": {
+            "line": 108,
+            "text": "noncomputable def lpInftyCoordFunctional (n : ℕ) : lp (fun _ : ℕ ↦ ℝ) ∞ →L[ℝ] ℝ :=\n  LinearMap.mkContinuous\n    { toFun := fun x ↦ (x : ℕ → ℝ) n\n      map_add' := fun _ _ ↦ rfl\n      map_smul' := fun _ _ ↦ rfl }\n    1\n    (fun x ↦ by\n      rw [one_mul]\n      exact lp.norm_apply_le_norm ENNReal.top_ne_zero x n)"
+          }
+        }
+      }
+    }
+  ]
+}

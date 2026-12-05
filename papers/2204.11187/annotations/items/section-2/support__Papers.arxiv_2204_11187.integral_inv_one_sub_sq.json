@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_11187.integral_inv_one_sub_sq",
+        "module": "Papers.arxiv_2204_11187.SecantIntegrals"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_11187.integral_inv_one_sub_sq"
+          },
+          "destination": {
+            "fragment": "L304-L326"
+          },
+          "snippet": {
+            "line": 304,
+            "text": "theorem integral_inv_one_sub_sq {u₀ u₁ : ℝ}\n    (h1 : (1 : ℝ) ∉ Set.uIcc u₀ u₁) (hm1 : (-1 : ℝ) ∉ Set.uIcc u₀ u₁) :\n    ∫ u in u₀..u₁, (1 - u ^ 2)⁻¹ =\n      (1 / 2 : ℝ) * Real.log |(1 + u₁) / (1 - u₁)| -\n        (1 / 2 : ℝ) * Real.log |(1 + u₀) / (1 - u₀)| := by"
+          }
+        }
+      }
+    }
+  ]
+}

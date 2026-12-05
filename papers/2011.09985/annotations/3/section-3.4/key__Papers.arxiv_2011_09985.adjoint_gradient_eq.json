@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.adjoint_gradient_eq",
+        "module": "Papers.arxiv_2011_09985.AdjointDerivatives"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.adjoint_gradient_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L453-L466"
+          },
+          "snippet": {
+            "line": 453,
+            "text": "theorem adjoint_gradient_eq {q : U × M → ℝ} {R : U × M → StrongDual ℝ V}\n    {uSol : M → U} {Du : M →L[ℝ] U} {uBar : U} {vBar : V} {mBar : M}\n    (huBar : uSol mBar = uBar)\n    (hq : DifferentiableAt ℝ q (uBar, mBar))\n    (hR : DifferentiableAt ℝ R (uBar, mBar))\n    (hu : HasFDerivAt uSol Du mBar)\n    (hstate : ∀ᶠ m in 𝓝 mBar, R (uSol m, m) = 0)\n    (hadj : ∀ uTilde : U,\n      partialFDerivU R (uBar, mBar) uTilde vBar = -partialFDerivU q (uBar, mBar) uTilde)\n    (mTilde : M) :\n    fderiv ℝ (fun m ↦ q (uSol m, m)) mBar mTilde =\n      partialFDerivM q (uBar, mBar) mTilde + partialFDerivM R (uBar, mBar) mTilde vBar := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

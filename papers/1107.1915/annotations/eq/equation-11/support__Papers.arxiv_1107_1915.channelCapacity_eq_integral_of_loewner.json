@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…(1)), the channel tripolar Loewner ODE (Eq. (11)), and vanishing time-derivative of the `O(1 / ‖z‖)` hydrodynamic remainder.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.channelCapacity_eq_integral_of_loewner",
+        "module": "Papers.arxiv_1107_1915.ChannelFingers"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.channelCapacity_eq_integral_of_loewner"
+          },
+          "destination": {
+            "fragment": "L963-L976"
+          },
+          "snippet": {
+            "line": 963,
+            "text": "theorem channelCapacity_eq_integral_of_loewner {g : ℝ → ℂ → ℂ} {C d a : ℝ → ℝ} {t : ℝ}\n    (hC0 : C 0 = 0)\n    (hHydro : ∀ s ∈ uIcc 0 t, SatisfiesChannelHydrodynamicCondition (g s) (C s))\n    (hCdiff : ∀ s ∈ uIcc 0 t, DifferentiableAt ℝ C s)\n    (hOde : ∀ s ∈ uIcc 0 t, ∀ᶠ z in comap Complex.im atTop ⊓ 𝓟 Complex.halfChannel,\n      HasDerivAt (fun r : ℝ ↦ g r z) (tripolarChannelFingerField (d s) (a s) (g s z)) s)\n    (hRem : ∀ s ∈ uIcc 0 t,\n      Tendsto (fun z : ℂ ↦ deriv (fun r : ℝ ↦ g r z - (z - I * (C r : ℂ))) s)\n        (comap Complex.im atTop ⊓ 𝓟 Complex.halfChannel) (𝓝 0))\n    (hdInt : IntervalIntegrable d volume 0 t) :\n    C t = π / 2 * ∫ s in (0 : ℝ)..t, d s :="
+          }
+        }
+      }
+    }
+  ]
+}

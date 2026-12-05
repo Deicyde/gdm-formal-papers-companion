@@ -1,0 +1,63 @@
+{
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1506.04502v1",
+    "sha256": "583d4d27735bc4121f99dd625deb707ab445d49053e7e903702110a9c0bb4061",
+    "citation": {
+      "type": "article",
+      "URL": "https://arxiv.org/abs/1506.04502v1",
+      "author": [
+        {
+          "family": "Tachago",
+          "given": "Fabrice P."
+        },
+        {
+          "family": "Ekodeck",
+          "given": "Stephane G. R."
+        },
+        {
+          "family": "Ndoundam",
+          "given": "René"
+        }
+      ],
+      "id": "arxiv-1506.04502v1",
+      "issued": {
+        "date-parts": [
+          [2015]
+        ]
+      },
+      "title": "Steganography and Broadcasting"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1506.04502v1"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 174342,
+        "physical_page_count": 10,
+        "source_id": "arxiv-1506.04502v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers-2015",
+    "version": "d1a09f942eaaff36124e16b989eb6fd3aa29d7e9",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

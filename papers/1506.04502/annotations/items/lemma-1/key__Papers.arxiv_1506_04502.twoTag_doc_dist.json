@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Generic two-tag Lemma 1 (`main.tex:364-369`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1506_04502.twoTag_doc_dist",
+        "module": "Papers.arxiv_1506_04502.Security"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1506_04502.twoTag_doc_dist",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L175-L182",
+            "href": "https://github.com/google-deepmind/formal-papers-2015/blob/d1a09f942eaaff36124e16b989eb6fd3aa29d7e9/arxiv/1506.04502/Papers/arxiv_1506_04502/Security.lean"
+          },
+          "snippet": {
+            "line": 175,
+            "text": "theorem twoTag_doc_dist {d : ℕ} {Doc Addr : Type*} (C : Channel Doc) (f : BitVec d × Doc → Bool)\n    (tag0 tag1 : List Addr) (m : Bool) (N : BitVec d) (h : List Doc) (t : ℕ) :\n    (twoTagEmbedOneBitPMF C f tag0 tag1 m N h t).map extractDocument = C h := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

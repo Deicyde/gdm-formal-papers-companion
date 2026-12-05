@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.feasibleSet",
+        "module": "Papers.arxiv_2106_11577.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.feasibleSet",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L131-L134"
+          },
+          "snippet": {
+            "line": 131,
+            "text": "def feasibleSet (C : Set (EuclideanSpace ℝ (Fin n))) (Pξ : Measure Ξ)\n    (G : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin p)) :\n    Set (EuclideanSpace ℝ (Fin n)) :=\n  {x ∈ C | ∀ i : Fin p, (gVec Pξ G x).ofLp i ≤ 0}"
+          }
+        }
+      }
+    }
+  ]
+}

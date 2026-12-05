@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.maxEigenvalue_subgradient",
+        "module": "Papers.arxiv_2602_17123.StarRisBeamforming"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.maxEigenvalue_subgradient"
+          },
+          "destination": {
+            "fragment": "L458-L482"
+          },
+          "snippet": {
+            "line": 458,
+            "text": "theorem maxEigenvalue_subgradient {m : ℕ}\n    (A B : Matrix (Fin (m + 1)) (Fin (m + 1)) ℂ)\n    (hA : A.IsHermitian) (hB : B.IsHermitian)\n    {u : Fin (m + 1) → ℂ} (hu : ‖WithLp.toLp 2 u‖ = 1)\n    (heig : B *ᵥ u = (maxEigenvalue B hB : ℂ) • u) :\n    maxEigenvalue B hB + (star u ⬝ᵥ (A - B) *ᵥ u).re ≤ maxEigenvalue A hA := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

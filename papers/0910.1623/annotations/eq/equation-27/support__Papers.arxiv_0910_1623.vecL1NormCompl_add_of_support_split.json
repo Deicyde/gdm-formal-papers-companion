@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Appendix B (lines 256–338, equations (17)–(27)): `onSupportPart`, `offSupportPart`, `vecL1NormCompl_add_of_support_split`, `norm_toLp2_residual_perturbation_split`, `modBpdnObj_perturbation_sub_eq`, `maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_linfty_opNorm`,…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.vecL1NormCompl_add_of_support_split",
+        "module": "Papers.arxiv_0910_1623.GlobalRecovery"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.vecL1NormCompl_add_of_support_split",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L188-L196"
+          },
+          "snippet": {
+            "line": 188,
+            "text": "theorem vecL1NormCompl_add_of_support_split [Fintype J] [DecidableEq J] (T : Finset J)\n    {Ne : Finset J} {w v : J → 𝕜} (hw : ∀ j ∉ Ne, w j = 0) (hv : ∀ j ∈ Ne, v j = 0) :\n    vecL1NormCompl T (w + v) = vecL1NormCompl T w + vecL1NormCompl T v := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

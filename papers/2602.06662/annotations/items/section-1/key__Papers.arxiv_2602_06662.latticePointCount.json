@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.latticePointCount",
+        "module": "Papers.arxiv_2602_06662.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.latticePointCount"
+          },
+          "destination": {
+            "fragment": "L171-L173"
+          },
+          "snippet": {
+            "line": 171,
+            "text": "@[expose] noncomputable def latticePointCount {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    (L : Submodule ℤ E) (K : ConvexBody E) : ℕ :=\n  ((K : Set E) ∩ (L : Set E)).ncard"
+          }
+        }
+      }
+    }
+  ]
+}

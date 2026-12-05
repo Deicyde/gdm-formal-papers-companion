@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “`\\label{lem:lambda_lower_bound}` (Lemma 5.1, lines 439–462): `Papers.arxiv_2507_17272.armijoStepsize_ge_mul_abs_oracleGap`, `Papers.arxiv_2507_17272.exists_counterexample_printed_armijo_gamma`.” GDM's formalization notes: ### 8. Unclamped trial stepsizes and backtracking factor `\\beta` in Armijo backtracking (Section 5, Eq. (7), and Lemma 5.1, Eq. (12), lines 371–381, 432, 447–461) ¶ **Source statement**: The Armijo backtracking rule in Section 5 (Eq. (7)) sets `\\bar\\lambda_0 = 1`, `\\lambda_k := \\beta^{\\ell_k} \\bar\\lambda_k`, and `\\bar\\lambda_{k+1} := \\beta^{\\ell_k - 1}\\bar\\lambda_k`. Lemma 5.1 (Eq. (12)) defines `\\gamma = \\min\\{1 / (\\rho \\mathrm{diam}(\\mathcal{C})), 2(1 - \\zeta) / (\\beta L \\mathrm{diam}(\\mathcal{C})^2)\\}` and derives the `0 < \\lambda_k < 1` case from `f(x^k + \\beta \\lambda_k d^k) > f(x^k) + \\zeta \\beta \\lambda_k \\omega(x^k)`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.armijoStepsize_ge_mul_abs_oracleGap",
+        "module": "Papers.arxiv_2507_17272.ArmijoConvergence"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.armijoStepsize_ge_mul_abs_oracleGap",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L404-L473"
+          },
+          "snippet": {
+            "line": 404,
+            "text": "theorem armijoStepsize_ge_mul_abs_oracleGap {n : ℕ} {C : Set (EuclideanSpace ℝ (Fin n))} {L : ℝ}\n    {f : EuclideanSpace ℝ (Fin n) → ℝ}\n    {p : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n)}\n    {x : EuclideanSpace ℝ (Fin n)} {ζ β : ℝ}\n    (hcomp : IsCompact C) (hC : Convex ℝ C) (hL : HasLipschitzGradOn C L f)\n    (hp : IsLinearOracleOn C f p) (hx : x ∈ C) (hgap : oracleGap f p x < 0)\n    (hζ1 : ζ < 1) (hβ0 : 0 < β) (hβ1 : β < 1) :\n    armijoRateConst C L f ζ β * |oracleGap f p x| ≤ armijoStepsize f p ζ β x := by"
+          }
+        }
+      }
+    }
+  ]
+}

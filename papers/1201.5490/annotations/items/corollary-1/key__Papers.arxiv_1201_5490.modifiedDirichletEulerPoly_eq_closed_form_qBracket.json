@@ -1,0 +1,29 @@
+{
+  "note": "GDM's module doc says: “Section 2, Corollary 1 (lines 700–722): `modifiedDirichletEulerPoly_eq_closed_form_qBracket`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedDirichletEulerPoly_eq_closed_form_qBracket",
+        "module": "Papers.arxiv_1201_5490.PadicGeneratingFunctions"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedDirichletEulerPoly_eq_closed_form_qBracket",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L730-L764",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/PadicGeneratingFunctions.lean"
+          },
+          "snippet": {
+            "line": 730,
+            "text": "theorem modifiedDirichletEulerPoly_eq_closed_form_qBracket {p : ℕ} [Fact p.Prime] (hp2 : p ≠ 2)\n    {K : Type*} [NormedField K] [IsUltrametricDist K] [NormedAlgebra ℚ_[p] K] [CompleteSpace K]\n    {d : ℕ} (hd : Odd d) (χ : DirichletCharacter K d) {q w : K}\n    (hq_rad : ‖1 - q‖ < Padic.expRadius p) (hq1 : q ≠ 1) (α : ℚ)\n    (hα : ‖(α : K)‖ * ‖1 - q‖ < Padic.expRadius p) (hbr : Padic.qBracket q (α : K) ≠ 0)\n    (hw : ‖w - 1‖ < 1) (n : ℕ) (x : ℤ_[p]) :\n    modifiedDirichletEulerPoly p hp2 hd χ q (Padic.qPow q (α : K)) w\n        (by rw [norm_sub_rev]; exact hq_rad.trans Padic.expRadius_lt_one)\n        (by\n          have hz : ‖(α : K) * Padic.qLog q‖ < Padic.expRadius p := by\n            rwa [norm_mul, Padic.norm_qLog_eq hq_rad]\n          rw [Padic.qPow_def, Padic.norm_exp_sub_one_eq hz]\n          exact hz.trans Padic.expRadius_lt_one)\n        hw n x =\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

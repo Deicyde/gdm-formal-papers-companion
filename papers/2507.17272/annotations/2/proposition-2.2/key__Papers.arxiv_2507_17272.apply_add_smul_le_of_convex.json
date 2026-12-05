@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.apply_add_smul_le_of_convex",
+        "module": "Papers.arxiv_2507_17272.Preliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.apply_add_smul_le_of_convex"
+          },
+          "destination": {
+            "fragment": "L294-L299"
+          },
+          "snippet": {
+            "line": 294,
+            "text": "theorem apply_add_smul_le_of_convex {n : ℕ} {C : Set (EuclideanSpace ℝ (Fin n))} {L : ℝ}\n    {f : EuclideanSpace ℝ (Fin n) → ℝ} {x v : EuclideanSpace ℝ (Fin n)} {lam : ℝ}\n    (hC : Convex ℝ C) (hL : HasLipschitzGradOn C L f) (hx : x ∈ C)\n    (hlam : lam ∈ Set.Icc (0 : ℝ) 1) (hx_mem : x + lam • v ∈ C) :\n    f (x + lam • v) ≤ f x + ⟪gradient f x, v⟫_ℝ * lam + L / 2 * ‖v‖ ^ 2 * lam ^ 2 :="
+          }
+        }
+      }
+    }
+  ]
+}

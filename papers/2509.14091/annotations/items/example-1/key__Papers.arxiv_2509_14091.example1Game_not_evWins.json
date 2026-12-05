@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Example 1 (`main.tex:287–351`)” GDM's correspondence table lists it as: Example 1 (`fig:qbf`, `main.tex:287–351`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.example1Game_not_evWins",
+        "module": "Papers.arxiv_2509_14091.QBFExpanded"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.example1Game_not_evWins",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L958-L971"
+          },
+          "snippet": {
+            "line": 958,
+            "text": "theorem example1Game_not_evWins : ¬ example1Game.EvWinsGenReach := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

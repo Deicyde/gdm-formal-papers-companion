@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…MaxGenReach` restricted to target sets of size `2` (Theorem 9(1)).” GDM's correspondence table lists it as: Theorem 9(1) (`main.tex:729`); Theorem 9(2) (`main.tex:730`, `742–752`). GDM's formalization note: **Theorem 9(2) (`main.tex:747`, `arXiv:2509.14091v1`)**: In the proof of Theorem 9(2), the game `vcGame G` built from an undirected graph `G` has exact optimal value equal to the minimum vertex cover size of `G`, as established in `main.tex:749–750` and formalized in `Papers.arxiv_2509_14091.evWinsMaxGenReach_vcGame_iff`: > Eve can reach at least `k` singleton targets in `vcGame G` if and only if every vertex cover of `G` has size at least `k` (equivalently, `G` has no vertex cover of size `≤ k - 1`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.MaxGenReachSizeTwo",
+        "module": "Papers.arxiv_2509_14091.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.MaxGenReachSizeTwo",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1206-L1207",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/Defs.lean"
+          },
+          "snippet": {
+            "line": 1206,
+            "text": "def MaxGenReachSizeTwo : Set MaxGenReachInstance :=\n  {x | x.game.AllTargetsCard 2 ∧ x.game.EvWinsMaxGenReach x.threshold}"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

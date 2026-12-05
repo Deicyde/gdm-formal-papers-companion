@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Mean Structural Similarity Index (`QA` / `MSSIM`, Section V, line 1169) averaging `ssimPatch` over all valid $11 \\times 11$ sliding windows”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.imageMSSIM",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.imageMSSIM"
+          },
+          "destination": {
+            "fragment": "L1266-L1277",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1710.09277/Papers/arxiv_1710_09277/ProductAFDAndGreedy2D.lean"
+          },
+          "snippet": {
+            "line": 1266,
+            "text": "def imageMSSIM {M N : ℕ} (w : Fin 11 × Fin 11 → ℝ) (C₁ C₂ : ℝ)\n    (F F_approx : Matrix (Fin M) (Fin N) ℝ) : ℝ :=\n  if h : 11 ≤ M ∧ 11 ≤ N then\n    let M' := M - 10\n    let N' := N - 10\n    ((M' * N' : ℝ))⁻¹ * ∑ p : Fin M', ∑ q : Fin N',\n      ssimPatch w C₁ C₂\n        (fun u : Fin 11 × Fin 11 ↦\n          F ⟨p.1 + u.1.1, by omega⟩ ⟨q.1 + u.2.1, by omega⟩)\n        (fun u : Fin 11 × Fin 11 ↦\n          F_approx ⟨p.1 + u.1.1, by omega⟩ ⟨q.1 + u.2.1, by omega⟩)\n  else 0"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

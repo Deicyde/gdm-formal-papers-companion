@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Appendix B (lines 256–338, equations (17)–(27)): `onSupportPart`, `offSupportPart`, `vecL1NormCompl_add_of_support_split`, `norm_toLp2_residual_perturbation_split`, `modBpdnObj_perturbation_sub_eq`, `maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_linfty_opNorm`,…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.maxOffSupportCorr_sub_genieLS_eq_norm",
+        "module": "Papers.arxiv_0910_1623.GlobalRecovery"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.maxOffSupportCorr_sub_genieLS_eq_norm",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L732-L746"
+          },
+          "snippet": {
+            "line": 732,
+            "text": "theorem maxOffSupportCorr_sub_genieLS_eq_norm [Fintype I] [Fintype J] [DecidableEq J]\n    {A : Matrix I J 𝕜} {Ne : Finset J} (hfull : HasFullColRank A Ne) (y : I → 𝕜) :\n    maxOffSupportCorr A Ne (y - colSubmatrix A Ne *ᵥ genieLSOn A Ne y) =\n      ‖Aᴴ *ᵥ (y - colSubmatrix A Ne *ᵥ genieLSOn A Ne y)‖ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

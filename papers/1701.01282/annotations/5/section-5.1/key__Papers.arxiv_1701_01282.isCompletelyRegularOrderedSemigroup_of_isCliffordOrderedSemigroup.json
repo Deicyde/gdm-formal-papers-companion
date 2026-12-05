@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.isCompletelyRegularOrderedSemigroup_of_isCliffordOrderedSemigroup",
+        "module": "Papers.arxiv_1701_01282.Clifford"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.isCompletelyRegularOrderedSemigroup_of_isCliffordOrderedSemigroup"
+          },
+          "destination": {
+            "fragment": "L315-L319"
+          },
+          "snippet": {
+            "line": 315,
+            "text": "theorem isCompletelyRegularOrderedSemigroup_of_isCliffordOrderedSemigroup\n    [IsCliffordOrderedSemigroup S] :\n    IsCompletelyRegularOrderedSemigroup S := by"
+          }
+        }
+      }
+    }
+  ]
+}

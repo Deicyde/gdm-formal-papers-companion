@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…sto (1 - \\overline{a} w)^{-1}$ on $\\mathbb{D}$: $\\frac{d^m}{dz^m} (1 - \\overline{a} z)^{-1} = m!\\, \\overline{a}^m (1 - \\overline{a} z)^{-(m+1)}$ (Section II-C, eq. (25), line 723).” GDM's formalization notes: ### 3. WGA Remainder Recurrence Typo & Indexing Notes (Section II-B, eqs. (15) & (19), and Section II-C, eq. (25)) ¶ **Completed Szegő basis subscript (eq. (25), line 723)**: The final term is printed as $(1 - \\overline{a_1} z)^{-m_n}$ instead of $(1 - \\overline{a_n} z)^{-m_n}$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.iteratedDeriv_inv_one_sub_conj_mul",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.iteratedDeriv_inv_one_sub_conj_mul",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L710-L732"
+          },
+          "snippet": {
+            "line": 710,
+            "text": "theorem iteratedDeriv_inv_one_sub_conj_mul (a : Metric.ball (0 : ℂ) 1) (m : ℕ)\n    {z : ℂ} (hz : ‖z‖ < 1) :\n    iteratedDeriv m (fun w : ℂ ↦ (1 - starRingEnd ℂ (a : ℂ) * w)⁻¹) z =\n      (m.factorial : ℂ) * (starRingEnd ℂ (a : ℂ)) ^ m *\n        ((1 - starRingEnd ℂ (a : ℂ) * z)⁻¹) ^ (m + 1) := by"
+          }
+        }
+      }
+    }
+  ]
+}

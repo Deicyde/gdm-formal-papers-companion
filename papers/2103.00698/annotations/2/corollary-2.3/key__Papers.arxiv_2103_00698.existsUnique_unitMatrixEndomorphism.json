@@ -1,0 +1,58 @@
+{
+  "note": "GDM's docstring says: “Corollary 2.3(i) uniqueness (`main.tex` `\\label{Anicktype1}`)” GDM's correspondence table lists it as: Corollary 2.3(i)–(ii) (L261–278).",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.18946, 0.77989, 0.65022, 0.06334]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-2.3@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.19507, 0.11006, 0.65135, 0.18448]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-2.3@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.existsUnique_unitMatrixEndomorphism",
+        "module": "Papers.arxiv_2103_00698.AnickAutomorphisms"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.existsUnique_unitMatrixEndomorphism",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L128-L155"
+          },
+          "snippet": {
+            "line": 128,
+            "text": "theorem existsUnique_unitMatrixEndomorphism (e : Fin n → (v ⟶ w)) (he : Function.Injective e)\n    (P : (Matrix (Fin n) (Fin n) (RowFiniteLeavittPathAlgebra K V))ˣ)\n    (hwP : vertexDiag K n w * P.val = P.val * vertexDiag K n w) :\n    ∃! φ : RowFiniteLeavittPathAlgebra K V →ₐ[K] RowFiniteLeavittPathAlgebra K V,\n      (∀ u : V, φ (vertex u) = vertex u) ∧\n      (∀ ⦃a b : V⦄ (f : a ⟶ b),\n        (∀ i : Fin n, (⟨a, b, f⟩ : Quiver.Total V) ≠ ⟨v, w, e i⟩) →\n        φ (arrow f) = arrow f ∧ φ (ghost f) = ghost f) ∧\n      (∀ i : Fin n, φ (arrow (e i)) = ∑ k : Fin n, arrow (e k) * P.val k i) ∧\n      (∀ i : Fin n,\n        φ (ghost (e i)) = ∑ k : Fin n, (↑P⁻¹ : Matrix (Fin n) (Fin n) _) i k * ghost (e k)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

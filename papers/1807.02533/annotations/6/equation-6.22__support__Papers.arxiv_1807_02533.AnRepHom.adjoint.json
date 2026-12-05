@@ -1,0 +1,55 @@
+{
+  "id": "equation-6.22",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…agger morphism `(T^*, L^*)` in `AnRep A` (Equation (6.22)).”",
+  "subject": [
+    {
+      "location": {
+        "page": 24,
+        "rect": [0.14013, 0.3851, 0.72197, 0.02298]
+      },
+      "title": "(6.22)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-6.22@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.AnRepHom.adjoint",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.AnRepHom.adjoint",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L86-L107",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/PartialIsometries.lean"
+          },
+          "snippet": {
+            "line": 86,
+            "text": "noncomputable def AnRepHom.adjoint {A : CAlg.{u}} {R S : AnRep.{u, v} A} (T : R ⟶ S) :\n    S ⟶ R where\n  baseHom := T.baseHom.adjoint\n  hilbertHom := T.hilbertHom.adjoint\n  intertwine a := by\n    have h := congrArg ContinuousLinearMap.adjoint (T.intertwine (star a))\n    have h1 : R.rep (star a) = (R.rep a).adjoint :=\n      (map_star R.rep a).trans (ContinuousLinearMap.star_eq_adjoint (R.rep a))\n    have h2 : S.rep (star a) = (S.rep a).adjoint :=\n      (map_star S.rep a).trans (ContinuousLinearMap.star_eq_adjoint (S.rep a))\n    rw [ContinuousLinearMap.adjoint_comp, ContinuousLinearMap.adjoint_comp, h1, h2,\n      ContinuousLinearMap.adjoint_adjoint, ContinuousLinearMap.adjoint_adjoint] at h\n    exact h.symm\n  anchor_comm := by\n    have h := congrArg ContinuousLinearMap.adjoint T.anchor_adjoint_comm\n    rw [ContinuousLinearMap.adjoint_comp, ContinuousLinearMap.adjoint_comp,\n      ContinuousLinearMap.adjoint_adjoint, ContinuousLinearMap.adjoint_adjoint] at h\n    exact h.symm\n  anchor_adjoint_comm := by\n    have h := congrArg ContinuousLinearMap.adjoint T.anchor_comm\n    rw [ContinuousLinearMap.adjoint_comp, ContinuousLinearMap.adjoint_comp] at h\n    exact h.symm",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [24]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

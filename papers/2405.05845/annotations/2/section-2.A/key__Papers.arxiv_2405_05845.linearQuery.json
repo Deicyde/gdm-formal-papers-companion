@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.linearQuery",
+        "module": "Papers.arxiv_2405_05845.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.linearQuery",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L77-L77"
+          },
+          "snippet": {
+            "line": 77,
+            "text": "def linearQuery {k : ℕ} (w x : Fin k → ℝ) : ℝ := w ⬝ᵥ x"
+          }
+        }
+      }
+    }
+  ]
+}

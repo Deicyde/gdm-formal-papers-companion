@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 1, lines 436–441 ($\\lim_{q \\to 1} [x]_q = x$): `complexQBracket`, `tendsto_complexQBracket_one`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.tendsto_complexQBracket_one",
+        "module": "Papers.arxiv_1201_5490.ComplexGeneratingFunctions"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.tendsto_complexQBracket_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L178-L192",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ComplexGeneratingFunctions.lean"
+          },
+          "snippet": {
+            "line": 178,
+            "text": "theorem tendsto_complexQBracket_one (z : ℂ) :\n    Tendsto (fun u : ℂ ↦ complexQBracket u z) (𝓝 1) (𝓝 z) := by"
+          }
+        }
+      }
+    }
+  ]
+}

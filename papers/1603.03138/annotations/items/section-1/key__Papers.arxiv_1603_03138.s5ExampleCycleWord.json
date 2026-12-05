@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 1 (motivating examples in $S_4$, $S_5$, $S_n$)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.s5ExampleCycleWord",
+        "module": "Papers.arxiv_1603_03138.Example"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.s5ExampleCycleWord",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L197-L205"
+          },
+          "snippet": {
+            "line": 197,
+            "text": "def s5ExampleCycleWord : Fin 8 → List (Fin 4)\n  | 0 => [1, 3, 0, 1]\n  | 1 => [3, 1, 0, 1]\n  | 2 => [3, 0, 1, 0]\n  | 3 => [0, 3, 1, 0]\n  | 4 => [0, 1, 3, 0]\n  | 5 => [0, 1, 0, 3]\n  | 6 => [1, 0, 1, 3]\n  | 7 => [1, 0, 3, 1]",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

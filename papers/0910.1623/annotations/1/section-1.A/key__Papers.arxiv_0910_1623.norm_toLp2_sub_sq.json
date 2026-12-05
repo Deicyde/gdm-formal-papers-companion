@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section I-A: Subvectors, submatrices & canonical norm helpers”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.norm_toLp2_sub_sq",
+        "module": "Papers.arxiv_0910_1623.Setup"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.norm_toLp2_sub_sq",
+            "kind": "lemma"
+          },
+          "destination": {
+            "fragment": "L436-L442"
+          },
+          "snippet": {
+            "line": 436,
+            "text": "lemma norm_toLp2_sub_sq [Fintype K] (u v : K → 𝕜) :\n    ‖WithLp.toLp 2 (u - v)‖ ^ 2 =\n      ‖WithLp.toLp 2 u‖ ^ 2 - 2 * RCLike.re (dotProduct (star u) v) + ‖WithLp.toLp 2 v‖ ^ 2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

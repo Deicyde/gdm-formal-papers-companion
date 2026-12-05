@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.map_uniformSpacings_extrema_eq_expRatio",
+        "module": "Papers.arxiv_2309_10721.SukhatmeRenyi"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.map_uniformSpacings_extrema_eq_expRatio",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L523-L549"
+          },
+          "snippet": {
+            "line": 523,
+            "text": "theorem map_uniformSpacings_extrema_eq_expRatio (r : ℕ) :\n    (Measure.pi fun _ : Fin r ↦ uniformMeasure 0 1).map\n        (fun u ↦ (minUniformSpacing r u, maxUniformSpacing r u)) =\n      (Measure.pi fun _ : Fin (r + 1) ↦ expMeasure 1).map\n        (fun x ↦ (expMinSpacingRatio r x, expMaxSpacingRatio r x)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

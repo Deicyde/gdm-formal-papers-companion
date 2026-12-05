@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.hasGradientAt_surcoZeroLoss_of_hasDifferentiableCost",
+        "module": "Papers.arxiv_2210_12547.Formulation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.hasGradientAt_surcoZeroLoss_of_hasDifferentiableCost",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L526-L535"
+          },
+          "snippet": {
+            "line": 526,
+            "text": "theorem hasGradientAt_surcoZeroLoss_of_hasDifferentiableCost {Y : Type*} {n : ℕ}\n    {f : EuclideanSpace ℝ (Fin n) → Y → ℝ} {Y_set : Set Y}\n    (hf : HasDifferentiableCost f Y_set) {y : Y} (hy : y ∈ Y_set)\n    {g : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n)}\n    {c : EuclideanSpace ℝ (Fin n)}\n    {g' : EuclideanSpace ℝ (Fin n) →L[ℝ] EuclideanSpace ℝ (Fin n)}\n    (hg : HasFDerivAt g g' c) :\n    HasGradientAt (surcoZeroLoss (fun x ↦ f x y) g)\n      (g'.adjoint (gradient (fun x ↦ f x y) (g c))) c :="
+          }
+        }
+      }
+    }
+  ]
+}

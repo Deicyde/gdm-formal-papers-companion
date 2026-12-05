@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “§2 (Remark 4, Remark 5), §4 (4D non-density), §5 (flows & Corollary 9)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.funTranslationFlow",
+        "module": "Papers.arxiv_0805_3795.SignalApplications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.funTranslationFlow",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L133-L138"
+          },
+          "snippet": {
+            "line": 133,
+            "text": "noncomputable def funTranslationFlow (t : ℝ) :\n    Lp ℝ 2 (volume : Measure ℝ) ≃ₗᵢ[ℝ] Lp ℝ 2 (volume : Measure ℝ) :=\n  Lp.compMeasurePreservingₗᵢEquiv ℝ\n    (measurePreserving_add_right (volume : Measure ℝ) t)\n    (measurePreserving_add_right (volume : Measure ℝ) (-t))\n    (add_right_comp_sub_ae t)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

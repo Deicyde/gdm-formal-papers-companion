@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Theorem 3 (``)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.theta5",
+        "module": "Papers.arxiv_2106_11577.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.theta5",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1211-L1212",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/Defs.lean"
+          },
+          "snippet": {
+            "line": 1211,
+            "text": "noncomputable def theta5 (νg κf R : ℝ) : ℝ :=\n  (κf ^ 2 + νg ^ 2 + R ^ 2) / 2",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

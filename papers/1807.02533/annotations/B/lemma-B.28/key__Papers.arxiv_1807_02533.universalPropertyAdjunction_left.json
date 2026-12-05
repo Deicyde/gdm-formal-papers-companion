@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Lemma B.28: `universalPropertyAdjunction_left`, `universalPropertyAdjunction_right`, `adjunctionOfUniversalLeft`, `adjunction_iff_universalPropertyLeft`, `adjunctionOfUniversalRight`, `adjunction_iff_universalPropertyRight`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.universalPropertyAdjunction_left",
+        "module": "Papers.arxiv_1807_02533.TwoCategory"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.universalPropertyAdjunction_left",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L80-L92"
+          },
+          "snippet": {
+            "line": 80,
+            "text": "theorem universalPropertyAdjunction_left (adj : F ⊣ G) (c : C) (d : D) (g : c ⟶ G.obj d) :\n    ∃! f : F.obj c ⟶ d, adj.unit.app c ≫ G.map f = g := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

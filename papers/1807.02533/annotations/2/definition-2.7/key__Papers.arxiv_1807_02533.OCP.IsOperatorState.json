@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Predicate asserting that an OCP map `(K, φ)` is unital, i.e., an operator state (Definition 2.7)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.OCP.IsOperatorState",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.OCP.IsOperatorState",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L290-L291"
+          },
+          "snippet": {
+            "line": 290,
+            "text": "def OCP.IsOperatorState {A : CAlg.{u}} (X : OCP.{u, v} A) : Prop :=\n  X.map 1 = 1"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

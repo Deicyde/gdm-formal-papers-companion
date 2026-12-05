@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.sub_optimalValue_le_abs_oracleGap",
+        "module": "Papers.arxiv_2507_17272.ProblemAndOracle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.sub_optimalValue_le_abs_oracleGap",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L923-L937"
+          },
+          "snippet": {
+            "line": 923,
+            "text": "theorem sub_optimalValue_le_abs_oracleGap {n : ℕ} {C : Set (EuclideanSpace ℝ (Fin n))}\n    {f : EuclideanSpace ℝ (Fin n) → ℝ}\n    {p : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n)}\n    {x : EuclideanSpace ℝ (Fin n)}\n    (hf : Differentiable ℝ f) (hstar : IsStarConvexFunOn C f)\n    (hp : IsLinearOracleOn C f p) (hx : x ∈ C) :\n    0 ≤ f x - optimalValue C f ∧ f x - optimalValue C f ≤ |oracleGap f p x| := by"
+          }
+        }
+      }
+    }
+  ]
+}

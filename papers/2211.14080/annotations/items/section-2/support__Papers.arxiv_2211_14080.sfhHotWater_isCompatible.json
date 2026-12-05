@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Sec. 2 (Energy Carrier, lines 128–244) & Sec. 4 `Example` (lines 434–642)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.sfhHotWater_isCompatible",
+        "module": "Papers.arxiv_2211_14080.CarrierDispatch"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.sfhHotWater_isCompatible",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L479-L490"
+          },
+          "snippet": {
+            "line": 479,
+            "text": "theorem sfhHotWater_isCompatible : sfhHotWater.IsCompatibleWith sfhHeatCarrier := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

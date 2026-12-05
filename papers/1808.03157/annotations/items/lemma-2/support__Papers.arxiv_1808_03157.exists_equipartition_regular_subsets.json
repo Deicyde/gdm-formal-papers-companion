@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 2.1 Lemmas 1–3”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.exists_equipartition_regular_subsets",
+        "module": "Papers.arxiv_1808_03157.Regularity"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.exists_equipartition_regular_subsets",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L987-L1002"
+          },
+          "snippet": {
+            "line": 987,
+            "text": "theorem exists_equipartition_regular_subsets {η : ℝ} (hη0 : 0 < η) (hη1 : η < 1)\n    (m₀ : ℕ) :\n    ∃ M : ℕ, ∀ {V : Type*} [Fintype V] [DecidableEq V] (G : SimpleGraph V)\n      [DecidableRel G.Adj], m₀ ≤ Fintype.card V →\n      ∃ (m : ℕ) (P W : Fin m → Finset V),\n        m₀ ≤ m ∧ m ≤ M ∧ IsIndexedEquipartition P ∧\n        (∀ i, W i ⊆ P i) ∧ (∀ i, (W i).Nonempty) ∧ (∀ i, IsEpsRegularSet G η (W i)) ∧\n        ((Finset.univ.offDiag.filter fun ij : Fin m × Fin m ↦\n          ¬ IsGoodRegSubpair G η P W ij.1 ij.2).card : ℝ) ≤ η * (m : ℝ) ^ 2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

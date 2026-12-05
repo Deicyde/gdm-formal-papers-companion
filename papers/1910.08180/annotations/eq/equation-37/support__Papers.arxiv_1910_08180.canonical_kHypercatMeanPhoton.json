@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.canonical_kHypercatMeanPhoton",
+        "module": "Papers.arxiv_1910_08180.PhotonMomentsMandel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.canonical_kHypercatMeanPhoton",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L764-L770"
+          },
+          "snippet": {
+            "line": 764,
+            "text": "theorem canonical_kHypercatMeanPhoton {k j : ℕ} (hk : 1 ≤ k) (hjk : j < k) {x : ℝ}\n    (hx : x ≠ 0 ∨ j = 0) :\n    kHypercatMeanPhoton (![] : Fin 0 → ℝ) (![] : Fin 0 → ℝ) k j x =\n      x * kHypercatNorm (![] : Fin 0 → ℝ) (![] : Fin 0 → ℝ) k ((j + k - 1) % k) x /\n        kHypercatNorm (![] : Fin 0 → ℝ) (![] : Fin 0 → ℝ) k j x := by"
+          }
+        }
+      }
+    }
+  ]
+}

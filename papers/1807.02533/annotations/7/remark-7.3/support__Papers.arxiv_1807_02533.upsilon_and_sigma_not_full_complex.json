@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…oncrete non-fullness witness on `A = ℂ` for both `upsilon` and `sigma` (Remark 7.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.upsilon_and_sigma_not_full_complex",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.upsilon_and_sigma_not_full_complex",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L665-L688"
+          },
+          "snippet": {
+            "line": 665,
+            "text": "theorem upsilon_and_sigma_not_full_complex :\n    let A := CAlg.of ℂ\n    ¬ (upsilon A).Full ∧ ¬ (sigma A).Full := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

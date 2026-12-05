@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “§2 (Proposition 2), §6 (Appendix, Equations (8)–(9))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.Real.exists_iteratedDeriv_eq_backwardDiff_sub_error",
+        "module": "Papers.arxiv_0805_3795.FiniteDifference"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.Real.exists_iteratedDeriv_eq_backwardDiff_sub_error",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L612-L632"
+          },
+          "snippet": {
+            "line": 612,
+            "text": "theorem exists_iteratedDeriv_eq_backwardDiff_sub_error {n : ℕ} {f : ℝ → ℝ}\n    (hf : ContDiff ℝ (n + 1) f) {t : ℝ} (ht : t ≠ 0) (x : ℝ) :\n    ∃ ξ : Fin (n + 1) → ℝ,\n      (∀ i : Fin (n + 1), ξ i ∈ Set.uIcc x (x - (i : ℝ) * t)) ∧\n      iteratedDeriv n f x =\n        (1 / t ^ n) * ∑ i : Fin (n + 1),\n          (-1 : ℝ) ^ (i : ℕ) * (Nat.choose n i : ℝ) * f (x - (i : ℝ) * t) -\n        (t / ((n + 1).factorial : ℝ)) * ∑ i : Fin (n + 1),\n          (-1 : ℝ) ^ (i : ℕ) * (Nat.choose n i : ℝ) * (-(i : ℝ)) ^ (n + 1) *\n            iteratedDeriv (n + 1) f (ξ i) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

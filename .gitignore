@@ -1,0 +1,18 @@
+# PDFs and anything else local: never committed.
+*.pdf
+.lake/
+.cache/
+_preview/
+_library/
+# Inventories and logs that harvest.py and batch.py regenerate.
+data/works.json
+data/arxiv-works.json
+data/results.json
+data/pilot-ids.txt
+data/*.log
+# What build_site.py publishes into each paper's site.
+papers/*/site/pdf-overlay/
+papers/*/site/annotations/
+__pycache__/
+*.pyc
+.DS_Store

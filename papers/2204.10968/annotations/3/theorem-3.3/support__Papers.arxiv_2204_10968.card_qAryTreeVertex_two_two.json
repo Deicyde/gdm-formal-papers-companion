@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “**Star forest corollary via Theorem 3.3**: `card_qAryTreeVertex_two_two`, `ncard_leaves_qAryTree_two_two`, `starForestClass_subset_subgraphFreeClass_binaryTree_two`, `coopListColoringNum_starForestClass_upper_bound_via_forbidden`.” GDM's correspondence table lists it as: Theorem 3.3 (forbidden $q$-ary tree upper bound). GDM's formalization note: **Forbidden $q$-ary Tree (`ForbiddenTree.lean`, Theorem 3.3)**: In `CC.tex` (line 269), the proof text writes \"height $h$\" where \"height $h - 1$\" is intended, as established in lines 263–267 and used immediately in the induction hypothesis on line 269.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_10968.card_qAryTreeVertex_two_two",
+        "module": "Papers.arxiv_2204_10968.ForbiddenTree"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_10968.card_qAryTreeVertex_two_two",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L133-L135"
+          },
+          "snippet": {
+            "line": 133,
+            "text": "theorem card_qAryTreeVertex_two_two : Fintype.card (QAryTreeVertex 2 2) = 7 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

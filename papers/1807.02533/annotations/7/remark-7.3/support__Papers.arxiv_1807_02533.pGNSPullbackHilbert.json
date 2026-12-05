@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Pullback Hilbert map `(ω ∘ f).GNS →L[ℂ] ω.GNS` sending `[a']_{ω ∘ f} ↦ [f a']_ω` (Remark 7.3)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pGNSPullbackHilbert",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pGNSPullbackHilbert",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L896-L912"
+          },
+          "snippet": {
+            "line": 896,
+            "text": "noncomputable def pGNSPullbackHilbert {A' A : CAlg.{0}} (f : A' ⟶ A) (ω : StateCat A) :\n    ((stateMap f).obj ω).down.1.GNS →L[ℂ] ω.down.1.GNS :=\n  let f' : A' →⋆ₐ[ℂ] A := f\n  let ω' := (stateMap f).obj ω\n  let L₀ : ω'.down.1.PreGNS →ₗ[ℂ] ω.down.1.GNS :=\n    { toFun := fun x ↦ ω.down.1.toGNS (f' (ω'.down.1.ofPreGNS x))\n      map_add' := fun x y ↦ by\n        simp only [map_add, PositiveLinearMap.toGNS_apply]\n      map_smul' := fun c x ↦ by\n        simp only [map_smul, PositiveLinearMap.toGNS_apply, RingHom.id_apply] }\n  (LinearMap.mkContinuous L₀ 1 fun x ↦ by\n    rw [one_mul]\n    change ‖ω.down.1.toGNS (f' (ω'.down.1.ofPreGNS x))‖ ≤ ‖x‖\n    rw [PositiveLinearMap.toGNS_apply, UniformSpace.Completion.norm_coe,\n      PositiveLinearMap.preGNS_norm_def, PositiveLinearMap.preGNS_norm_def,\n      PositiveLinearMap.ofPreGNS_toPreGNS, ← map_star f', ← map_mul f']\n    rfl).fromCompletion",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “**Remark 1 (`main.tex:647–649`)**: in any one-player Adam game, for every play `π` of Adam there exists a lasso play `L.unroll` (with `L.len ≤ |V|`) visiting a subset of the target sets visited by `π`; consequently Adam has optimal lasso strategies for `GenReach`, `MaxGenReach`, and `MaxGenReachPromise`.” GDM's correspondence table lists it as: Remark 1 (`main.tex:647–649`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.MaxGenReachPromise",
+        "module": "Papers.arxiv_2509_14091.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.MaxGenReachPromise",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1246-L1247"
+          },
+          "snippet": {
+            "line": 1246,
+            "text": "def MaxGenReachPromise : Set MaxGenReachInstance :=\n  {x | x.game.EvWinsMaxGenReachPromise x.threshold}",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

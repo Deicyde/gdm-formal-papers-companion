@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.quadTransmissionTerm",
+        "module": "Papers.arxiv_1308_3427.DistanceSignlessBounds"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.quadTransmissionTerm",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L862-L863"
+          },
+          "snippet": {
+            "line": 862,
+            "text": "noncomputable def quadTransmissionTerm (G : SimpleGraph V) (u : V) : ℝ :=\n  Real.sqrt (2 * (secondDistanceDegree G u : ℝ) + 2 * (G.transmission u : ℝ) ^ 2)"
+          }
+        }
+      }
+    }
+  ]
+}

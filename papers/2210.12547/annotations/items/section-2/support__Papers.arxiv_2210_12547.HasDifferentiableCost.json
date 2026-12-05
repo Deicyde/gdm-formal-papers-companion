@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.HasDifferentiableCost",
+        "module": "Papers.arxiv_2210_12547.Formulation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.HasDifferentiableCost",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L135-L137"
+          },
+          "snippet": {
+            "line": 135,
+            "text": "def HasDifferentiableCost {Y : Type*} {n : ℕ}\n    (f : EuclideanSpace ℝ (Fin n) → Y → ℝ) (Y_set : Set Y) : Prop :=\n  ∀ y ∈ Y_set, Differentiable ℝ (fun x : EuclideanSpace ℝ (Fin n) ↦ f x y)"
+          }
+        }
+      }
+    }
+  ]
+}

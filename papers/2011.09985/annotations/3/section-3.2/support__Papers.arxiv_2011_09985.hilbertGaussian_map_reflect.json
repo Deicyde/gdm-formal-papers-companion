@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.hilbertGaussian_map_reflect",
+        "module": "Papers.arxiv_2011_09985.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.hilbertGaussian_map_reflect",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L685-L708"
+          },
+          "snippet": {
+            "line": 685,
+            "text": "theorem hilbertGaussian_map_reflect (mBar : H) (C : H →L[ℝ] H) :\n    (hilbertGaussian mBar C).map (fun m : H ↦ (2 : ℝ) • mBar - m) = hilbertGaussian mBar C := by"
+          }
+        }
+      }
+    }
+  ]
+}

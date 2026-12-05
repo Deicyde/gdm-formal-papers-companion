@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 2.1 Lemmas 1–3”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.exists_equipartition_nonEpsRegular_le",
+        "module": "Papers.arxiv_1808_03157.Regularity"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.exists_equipartition_nonEpsRegular_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L120-L151"
+          },
+          "snippet": {
+            "line": 120,
+            "text": "theorem exists_equipartition_nonEpsRegular_le {ε : ℝ} (hε0 : 0 < ε) (hε1 : ε < 1)\n    (m₀ : ℕ) :\n    ∃ M : ℕ, ∀ {V : Type*} [Fintype V] [DecidableEq V] (G : SimpleGraph V)\n      [DecidableRel G.Adj], m₀ ≤ Fintype.card V →\n      ∃ Q : Finpartition (Finset.univ : Finset V),\n        Q.IsEquipartition ∧ m₀ ≤ #Q.parts ∧ #Q.parts ≤ M ∧\n        ((Q.parts.offDiag.filter fun uv : Finset V × Finset V ↦\n          ¬ IsEpsRegular G ε uv.1 uv.2).card : ℝ) ≤ ε * (#Q.parts : ℝ) ^ 2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

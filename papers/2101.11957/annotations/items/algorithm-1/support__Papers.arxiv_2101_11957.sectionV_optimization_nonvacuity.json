@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…oint intended-domain witness verifying global attainment (with saturated separated communication trace) and monotone Algorithm 1 (`wmmseSdpIter`) and Algorithm 2 (`wmmseMmOuterIter`) trajectories on the 16-antenna / 4-user benchmark.” GDM's correspondence table lists it as: Section IV.A (Eqs. (11)–(18), Algorithm 1). GDM's formalization notes: All entries below apply strictly to the compiled LaTeX source `access.tex` of `arXiv:2101.11957v1` prior to `\\end{document}` and excluding commented-out material. Entries 1, 2, 4, and 5 document repairable algebraic/typographical discrepancies or implicit convention clarifications accompanied by compiling Lean 4 counterexamples and proved repaired statements. Entry 3 documents a refutation of the claimed equivalence between Eq. (16) and the convex SDP Eq. (18) under the inequality constraint $\\mathrm{tr}(\\mathbf{P}\\mathbf{P}^H) \\le P_{\\mathrm{c}}$: enforcing trace equality $\\mathrm{tr}(\\mathbf{P}\\mathbf{P}^H) = P_{\\mathrm{c}}$ restores equivalence only on the non-convex boundary sphere, so under the SDP inequality constraint Algorithm 1 is monotone for the penalized objective `sepPenalizedObjective` rather than for `sepObjective` in general. ¶ **Verified boundary equivalence and Algorithm 1 guarantees**: `sepSDPObj_eq_sepWMMSEObj_add` and `sepSDPObj_eq_on_trace_eq` (exact equivalence on the non-convex boundary $\\mathrm{tr}(\\mathbf{P}\\mathbf{P}^H) = P_{\\mathrm{c}}$), `monotone_sepPenalizedObjective_wmmseSdpIter` (unconditional monotonicity of `sepPenalizedObjective` along Algorithm 1), and `sepObjective_wmmseSdpStep_le_of_trace_le` (conditional improvement of `sepObjective` whenever communication trace does not decrease) ([`SeparatedWMMSE.lean`](Papers/arxiv_2101_11957/SeparatedWMMSE.lean)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sectionV_optimization_nonvacuity",
+        "module": "Papers.arxiv_2101_11957.TradeoffComparison"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sectionV_optimization_nonvacuity",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L812-L852",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/TradeoffComparison.lean"
+          },
+          "snippet": {
+            "line": 812,
+            "text": "theorem sectionV_optimization_nonvacuity :\n    let μ : Fin 4 → ℝ := fun _ ↦ 1\n    let f : Fin 4 → Fin 8 → ℂ := fun _ _ ↦ 1\n    let h : Fin 4 → Fin 8 → ℂ := fun _ ↦ ulaSteeringComm 8 8 (1 / 2) 0\n    let a₁ := ulaSteeringRadar 8 (1 / 2) 0\n    let a₂ := ulaSteeringComm 8 8 (1 / 2) 0\n    let a := ulaSteeringVec 16 (1 / 2) 0\n    let hcheck := matchedChannel f h\n    ∃ (Psep : Matrix (Fin 8) (Fin 4) ℂ) (Rxsep : Matrix (Fin 8) (Fin 8) ℂ)\n      (Pshared : Matrix (Fin 16) (Fin 4) ℂ),\n      IsSepFeasible 8 8 4 50 50 Psep Rxsep ∧\n      IsMaxOn (fun x ↦ sepObjective 1 μ h f a₁ a₂ x.1 x.2)\n        {x | IsSepFeasible 8 8 4 50 50 x.1 x.2} (Psep, Rxsep) ∧\n      ((Psep * Psepᴴ).trace).re = 50 ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

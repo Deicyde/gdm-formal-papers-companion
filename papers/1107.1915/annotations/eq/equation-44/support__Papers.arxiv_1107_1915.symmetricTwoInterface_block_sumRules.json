@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section III.B (`preprint_pre.tex:428–543`, Eqs. (43)–(46))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.symmetricTwoInterface_block_sumRules",
+        "module": "Papers.arxiv_1107_1915.InterfaceExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.symmetricTwoInterface_block_sumRules",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L757-L787",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/InterfaceExamples.lean"
+          },
+          "snippet": {
+            "line": 757,
+            "text": "theorem symmetricTwoInterface_block_sumRules (b₀ b₁ b₂ dOuter dTip dInner : ℝ)\n    (h1 : dOuter + dTip + dInner = 0)\n    (h2 : b₂ * dOuter + b₁ * dTip + b₀ * dInner = 0) :\n    let a : Fin 6 → ℝ := ![-b₂, -b₁, -b₀, b₀, b₁, b₂]\n    let d : Fin 6 → ℝ := ![dOuter, dTip, dInner, dInner, dTip, dOuter]\n    (∑ i ∈ ({0, 1, 2} : Finset (Fin 6)), d i = 0) ∧\n      (∑ i ∈ ({0, 1, 2} : Finset (Fin 6)), a i * d i = 0) ∧\n      (∑ i ∈ ({3, 4, 5} : Finset (Fin 6)), d i = 0) ∧\n      (∑ i ∈ ({3, 4, 5} : Finset (Fin 6)), a i * d i = 0) ∧\n      SatisfiesLinearMomentSumRules a d := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

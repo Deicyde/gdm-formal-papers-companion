@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…xact symmetric single-tip driving velocity `(d̃ / 2) (2 ln 2 - A_s(ã)) ã` obtained by specializing Eq. (38) at `(ã₁, ã₂, ã₃) = (-ã, 0, ã)` and `(d̃₁, d̃₂, d̃₃) = (d̃ / 2, -d̃, d̃ / 2)`.” GDM's formalization note: **Discrepancy**: Substituting $(-\\tilde{a}, 0, \\tilde{a})$ and $(\\tilde{d}/2, -\\tilde{d}, \\tilde{d}/2)$ directly into the general driving ODE Eq. (38) (`preprint_pre.tex:390`) — equivalently, evaluating the right-hand side of Eq. (43) at $\\tilde{g}_t = \\tilde{a}$ with $2\\tilde{a}\\ln(2\\tilde{a}) - 2\\tilde{a}\\ln\\tilde{a} = 2\\tilde{a}\\ln 2$ — yields the factor $\\frac{1}{2}\\tilde{d}(t)$ matching Eq. (43): $$\\dot{\\tilde{a}}(t) = \\frac{1}{2}\\tilde{d}(t)(2 \\ln 2 - A_s)\\tilde{a}.$$",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.symmetricSingleTipDrivingField",
+        "module": "Papers.arxiv_1107_1915.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.symmetricSingleTipDrivingField",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L709-L710",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/Defs.lean"
+          },
+          "snippet": {
+            "line": 709,
+            "text": "noncomputable def symmetricSingleTipDrivingField (dTilde aTilde : ℝ) : ℝ :=\n  (dTilde / 2) * (2 * Real.log 2 - symmetricInterfaceCoeffA aTilde) * aTilde"
+          }
+        }
+      }
+    }
+  ]
+}

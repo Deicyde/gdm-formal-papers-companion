@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “Verification that for $\\Gamma_1 = \\Gamma_2 = \\pi$, $z_{1,0} = 1$, $z_{2,0} = -1$ (so $C_{\\mathrm{vort}} = 0$, $d = 2$, $\\theta = 1/4$, $\\gam”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_13478.erratum_corotating_vortex₁_ode",
+        "module": "Papers.arxiv_2307_13478.ErrataCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_13478.erratum_corotating_vortex₁_ode",
+            "kind": "lemma"
+          },
+          "destination": {
+            "fragment": "L232-L274",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.13478/Papers/arxiv_2307_13478/ErrataCounterexamples.lean"
+          },
+          "snippet": {
+            "line": 232,
+            "text": "lemma erratum_corotating_vortex₁_ode (t : ℝ) :\n    HasDerivAt (fun s : ℝ ↦ Complex.exp (((1 / 4 * s : ℝ) : ℂ) * Complex.I))\n      (star (twoVortexConjugateVelocity₁ Real.pi\n        (Complex.exp (((1 / 4 * t : ℝ) : ℂ) * Complex.I))\n        (-Complex.exp (((1 / 4 * t : ℝ) : ℂ) * Complex.I)))) t := by"
+          }
+        }
+      }
+    }
+  ]
+}

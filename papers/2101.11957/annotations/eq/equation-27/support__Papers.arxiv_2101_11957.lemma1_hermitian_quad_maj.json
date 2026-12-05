@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Lemma 1 and Eqs. (26)–(30): `lemma1_hermitian_quad_maj`, `sharedMaxEig`, `sharedMajorant`, `isMajorizerOn_sharedMajorant`, `mmLinearVec`, `sharedMajorant_eq_sub_two_re_dotProduct`.” GDM's formalization notes: **Omitted regularization parameter $\\rho$, weight-log term, and conjugation in vectorized shared WMMSE** (Section IV.B, Eq. (23) and the definition of $\\mathbf{q}$ following Eq. (27), `arXiv:2101.11957v1`): ¶ **Discrepancy**: Eq. (23) omits $\\rho$ in the linear term of $f(\\mathbf{p}_{\\mathrm{v}})$ and omits $-\\rho \\sum_{k \\in \\mathcal{K}} \\mu_k \\log_2(\\check{w}_k)$ from Eq. (19); the definition of $\\mathbf{q}$ following Eq. (27) writes $\\mathbf{q} = \\sum_{k \\in \\mathcal{K}} \\mu_k \\check{w}_k \\check{g}_k \\mathbf{D}_{\\mathrm{p},k}^H \\check{\\mathbf{h}}_k$, omitting $\\rho$ and complex conjugation on $\\check{g}_k$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.lemma1_hermitian_quad_maj",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.lemma1_hermitian_quad_maj",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L918-L928"
+          },
+          "snippet": {
+            "line": 918,
+            "text": "theorem lemma1_hermitian_quad_maj {n : ℕ} {L M : Matrix (Fin n) (Fin n) ℂ}\n    (hL : L.IsHermitian) (hM : M.IsHermitian) (hLM : L ≤ M) :\n    Optimization.IsMajorizerOn (Matrix.hermQuadForm L)\n      (fun x x₀ ↦\n        Matrix.hermQuadForm M x + 2 * RCLike.re (star x ⬝ᵥ (L - M) *ᵥ x₀) +\n          Matrix.hermQuadForm (M - L) x₀)\n      Set.univ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

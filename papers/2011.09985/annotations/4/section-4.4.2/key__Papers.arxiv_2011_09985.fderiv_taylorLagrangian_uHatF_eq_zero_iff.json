@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Section 4.4.2 (`f`-block)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.fderiv_taylorLagrangian_uHatF_eq_zero_iff",
+        "module": "Papers.arxiv_2011_09985.TaylorFBlock"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.fderiv_taylorLagrangian_uHatF_eq_zero_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L434-L454",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/TaylorFBlock.lean"
+          },
+          "snippet": {
+            "line": 434,
+            "text": "theorem fderiv_taylorLagrangian_uHatF_eq_zero_iff {Mf Nq Nf : ℕ} (q : U × M × Z → ℝ)\n    {f : U × M × Z → ℝ} (P : Z → ℝ) {R : U × M × Z → StrongDual ℝ V}\n    (Cinv : M →L[ℝ] StrongDual ℝ M) (mBar : M) (mSamples : Fin Mf → M) (β γ α : ℝ)\n    {z : Z} {u : U} (vStar vQ : V) (uQStar : U)\n    (eigQ : EigenBlockPrimal U V M Nq) (eigQStar : EigenBlockDual U V M Nq) (vF : V) (uFStar : U)\n    (eigF : EigenBlockPrimal U V M Nf) (eigFStar : EigenBlockDual U V M Nf) (n : Fin Nf)\n    (hf : ContDiffAt ℝ 2 f (u, mBar, z)) (hR : ContDiffAt ℝ 2 R (u, mBar, z)) :\n    fderiv ℝ (fun uHat' ↦ taylorLagrangian q f P R Cinv mBar mSamples β γ α z u vStar vQ uQStar\n        eigQ eigQStar vF uFStar { eigF with uHat := Function.update eigF.uHat n uHat' } eigFStar)\n        (eigF.uHat n) = 0 ↔\n      ∀ uTilde : U, partial3U R u mBar z uTilde (eigFStar.vHatStar n) =\n        -(secondDir R (u, mBar, z) (eigFStar.uHatStar n, 0, 0) (uTilde, 0, 0) vF +\n          secondDir f (u, mBar, z) (eigFStar.uHatStar n, 0, 0) (uTilde, 0, 0) +\n          secondDir R (u, mBar, z) (0, eigFStar.psiStar n, 0) (uTilde, 0, 0) vF +\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

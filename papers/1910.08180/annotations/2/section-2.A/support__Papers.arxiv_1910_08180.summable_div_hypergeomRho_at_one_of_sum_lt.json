@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section II.A (paragraph following Eq. 6, `arXiv:1910.08180v1`): the text states that for $p = q + 1$ the normalization series $\\mathcal{N}_f(|z|) = {}_p F_q(\\alpha, \\beta; |z|^2)$ converges at $|z| = 1$ whenever $0 \\le \\eta < 1$ and $z \\ne 1$, where $\\eta = \\sum_{i=1}^p \\alpha_i - \\sum_{j=1}^q \\beta_j$. Because the ar…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.summable_div_hypergeomRho_at_one_of_sum_lt",
+        "module": "Papers.arxiv_1910_08180.NonlinearOscillator"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.summable_div_hypergeomRho_at_one_of_sum_lt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L739-L813",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/NonlinearOscillator.lean"
+          },
+          "snippet": {
+            "line": 739,
+            "text": "theorem summable_div_hypergeomRho_at_one_of_sum_lt {p q : ℕ} {α : Fin p → ℝ} {β : Fin q → ℝ}\n    (hα : ∀ i, 0 < α i) (hβ : ∀ j, 0 < β j) (hpq : p = q + 1)\n    (hη : ∑ i, α i - ∑ j, β j < 0) :\n    Summable (fun n : ℕ ↦ (1 : ℝ) / hypergeomRho α β n) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

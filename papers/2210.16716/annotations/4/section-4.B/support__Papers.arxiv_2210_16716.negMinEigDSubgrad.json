@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “**Section IV-B, lines 294, 299, and 304 (`ISACSWIPT.tex`)**: in the fourth (`z_2`) entry of each subgradient vector, the source writes `+ j tr(Ȧ^H A S^* - A^H Ȧ S^*)` (and `+ j q_1^H (Ȧ^H A - A^H Ȧ) q_1`, `- j (q_{2,1}^† q_{2,2} - q_{2,2}^† q_{2,1})`). Because `w - w^† = 2 j Im(w)` already carries an imaginary fac…” GDM's correspondence table lists it as: Section IV-B (subgradients).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.negMinEigDSubgrad",
+        "module": "Papers.arxiv_2210_16716.DualSubgradients"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.negMinEigDSubgrad",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L215-L224",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/DualSubgradients.lean"
+          },
+          "snippet": {
+            "line": 215,
+            "text": "noncomputable def negMinEigDSubgrad {NEH M : ℕ} (NS : ℕ)\n    (H_EH : Matrix (Fin NEH) (Fin M) ℂ) (theta : ℝ) (q₁ : Fin M → ℂ) :\n    ℝ × ℝ × ℝ × ℂ × ℝ :=\n  let A := targetResponse NS M theta\n  let Adot := targetResponseDeriv NS M theta\n  ((star q₁ ⬝ᵥ ((H_EHᴴ * H_EH) *ᵥ q₁)).re,\n    -1,\n    (star q₁ ⬝ᵥ ((Adotᴴ * Adot) *ᵥ q₁)).re,\n    2 * (star q₁ ⬝ᵥ ((Aᴴ * Adot) *ᵥ q₁)),\n    (star q₁ ⬝ᵥ ((Aᴴ * A) *ᵥ q₁)).re)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

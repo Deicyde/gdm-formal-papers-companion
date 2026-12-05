@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 4, Eq. (4.1) (lines 1296–1305) and Theorem 10 first equality (lines 1390–1395): `padicEulerLFunction`, `padicEulerLFunction_eq_sum_Icc`, `padicEulerLFunctionNormalized`, `summable_padicEulerLFunction_term`, `exists_powerSeries_padicEulerLFunction`, `continuousOn_padicEulerLFunction`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.continuousOn_padicEulerLFunction",
+        "module": "Papers.arxiv_1201_5490.PadicLFunction"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.continuousOn_padicEulerLFunction",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L574-L614",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/PadicLFunction.lean"
+          },
+          "snippet": {
+            "line": 574,
+            "text": "theorem continuousOn_padicEulerLFunction {p : ℕ} [Fact p.Prime] (hp2 : p ≠ 2) {K : Type*}\n    [NormedField K] [IsUltrametricDist K] [NormedAlgebra ℚ_[p] K] [CompleteSpace K] {f : ℕ}\n    (χ : DirichletCharacter K f) (q q_α w : K) (hq : ‖q - 1‖ < 1)\n    (hq_α : ‖1 - q_α‖ ≤ (p : ℝ)⁻¹) (hw : ‖w - 1‖ < 1) {F : ℕ} (hpF : p ∣ F) :\n    ContinuousOn (padicEulerLFunction p hp2 χ q q_α w hq hq_α hw F) (washingtonDisc p K) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

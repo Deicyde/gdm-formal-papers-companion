@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “**Theorem 7(2) DAG + Pathwidth-2 Strengthening (`main.tex:687, 811`)**: `AdamMaxGenReachSizeTwoDAGPW2` is `coNP`-hard.” GDM's correspondence table lists it as: Theorem 7 (`thm:maxgrad`, `main.tex:682–689`, `811`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.AdamMaxGenReachSizeTwoDAGPW2",
+        "module": "Papers.arxiv_2509_14091.MaxGenReachAdam"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.AdamMaxGenReachSizeTwoDAGPW2",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L481-L483",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/MaxGenReachAdam.lean"
+          },
+          "snippet": {
+            "line": 481,
+            "text": "def AdamMaxGenReachSizeTwoDAGPW2 : Set MaxGenReachInstance :=\n  {x | x.game.IsAdamOnly ∧ x.game.IsDAGWithSinkLoops ∧ x.game.simpleGraph.pathwidth ≤ 2 ∧\n    x.game.AllTargetsCard 2 ∧ x.game.EvWinsMaxGenReach x.threshold}"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

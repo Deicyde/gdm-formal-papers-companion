@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…xplicit concrete counterexample for Remark 7.41: for $A = M_1(\\mathbb{C}) \\oplus M_1(\\mathbb{C})$ (`t = 2`, `n = ![1, 1]`), `c = ![1, 2]`, `d = ![2, 1]`, and `K = EuclideanSpace ℂ (Fin 1)`, there exist two S”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.droppingEquivalenceDirectSum_counterexample",
+        "module": "Papers.arxiv_1807_02533.FiniteDimPurification"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.droppingEquivalenceDirectSum_counterexample"
+          },
+          "destination": {
+            "fragment": "L1290-L1309",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/FiniteDimPurification.lean"
+          },
+          "snippet": {
+            "line": 1290,
+            "text": "theorem droppingEquivalenceDirectSum_counterexample :\n    let n : Fin 2 → ℕ := ![1, 1]\n    let c : Fin 2 → ℕ := ![1, 2]\n    let d : Fin 2 → ℕ := ![2, 1]\n    let A := CAlg.of (∀ j : Fin 2, CStarMatrix (Fin (n j)) (Fin (n j)) ℂ)\n    let K := EuclideanSpace ℂ (Fin 1)\n    ∃ (φ : A →CP (K →L[ℂ] K))\n      (S₁ S₂ : StinespringRep.{0, 0} (A := A) ⟨K, φ⟩)\n      (U : IntertwiningPartialIsometry S₁.rep S₂.rep),\n      S₁.hilbert = BlockSpace n c ∧\n      S₂.hilbert = BlockSpace n d ∧\n      connectingPartialIsometry S₁ S₂ ≤ U.toPI ∧\n      IsConnectingAnRepHom S₁ S₂ U.toPI.toCLM ∧\n      (∀ N : IntertwiningPartialIsometry S₁.rep S₂.rep, U ≤ N → N = U) ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

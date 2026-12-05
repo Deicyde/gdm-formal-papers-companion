@@ -1,0 +1,56 @@
+{
+  "id": "lemma-2.2",
+  "kind": "lemma",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Lemma 2.2 (`lem1`).” GDM's formalization note: **Regular conditional distributions (`IsCondDistribSymmetric`)**: On any finite-dimensional real inner-product space $E$ equipped with its Borel $\\sigma$-algebra, `ProbabilityTheory.condDistrib` provides a canonical regular conditional probability kernel of $L_2 = \\xi_1 + \\alpha \\xi_2$ given $L_1 = \\xi_1 + \\xi_2$. Conditional symmetry is formalized by invariance of `condDistrib L₂ L₁ P` under pushforward by negation (`Measure.map (-id)`), matching the paper's analytic formulation via characteristic functions (`isCondDistribSymmetric_iff_satisfiesHeydeEq`, Lemma 2.2).",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.13508, 0.10185, 0.79412, 0.09933]
+      },
+      "title": "Lemma 2.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.isCondDistribSymmetric_iff_satisfiesHeydeEq",
+        "module": "Papers.arxiv_2307_01132.Basic"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.isCondDistribSymmetric_iff_satisfiesHeydeEq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L298-L425",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.01132/Papers/arxiv_2307_01132/Basic.lean"
+          },
+          "snippet": {
+            "line": 298,
+            "text": "theorem isCondDistribSymmetric_iff_satisfiesHeydeEq {Ω E : Type*} [MeasurableSpace Ω]\n    {P : Measure Ω} [IsProbabilityMeasure P] [NormedAddCommGroup E] [InnerProductSpace ℝ E]\n    [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E]\n    (α : E ≃ₗ[ℝ] E) {ξ₁ ξ₂ : Ω → E} (hξ₁ : Measurable ξ₁) (hξ₂ : Measurable ξ₂)\n    (hind : IndepFun ξ₁ ξ₂ P) :\n    IsCondDistribSymmetric (fun ω ↦ ξ₁ ω + α (ξ₂ ω)) (fun ω ↦ ξ₁ ω + ξ₂ ω) P ↔\n      SatisfiesHeydeEq α.toLinearMap (P.map ξ₁) (P.map ξ₂) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

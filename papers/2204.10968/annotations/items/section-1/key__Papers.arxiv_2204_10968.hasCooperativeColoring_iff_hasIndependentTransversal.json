@@ -1,0 +1,26 @@
+{
+  "note": "GDM's README table says: “Section 1: Independent transversal equivalence”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_10968.hasCooperativeColoring_iff_hasIndependentTransversal",
+        "module": "Papers.arxiv_2204_10968.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_10968.hasCooperativeColoring_iff_hasIndependentTransversal"
+          },
+          "destination": {
+            "fragment": "L205-L223",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2204.10968/Papers/arxiv_2204_10968/Defs.lean"
+          },
+          "snippet": {
+            "line": 205,
+            "text": "theorem hasCooperativeColoring_iff_hasIndependentTransversal (G : ι → SimpleGraph V) :\n    HasCooperativeColoring G ↔\n      HasIndependentTransversal (coopColoringAuxGraph G) (fun v ↦ {p : V × ι | p.1 = v}) := by"
+          }
+        }
+      }
+    }
+  ]
+}

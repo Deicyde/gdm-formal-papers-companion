@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…he formula printed for `p₂ = ∂l/∂ξ¹` in Eq. (25) (`eq:p`, `main.tex:301`), which erroneously writes `x ξ² + ξ³` (`q 2 * ξ 1 + ξ 2`) in the last term.” GDM's correspondence table lists it as: Theorem 2, Appendix B & Eq. (25) counterexamples. GDM's formalization notes: ### 2. Index Typo in the Rolling-Disk Momentum Formula (`Eq. (25)` / `eq:p`, `main.tex:301`) ¶ **Source statement**: For the reduced rolling-disk Lagrangian (`main.tex:296`) $$l(\\theta, \\dot{\\theta}, \\xi^1, \\xi^2, \\xi^3) = \\frac{1}{2} I \\dot{\\theta}^2 + \\frac{1}{2} J (\\xi^1)^2 + \\frac{1}{2} m \\bigl((-y\\xi^1 + \\xi^2)^2 + (x\\xi^1 + \\xi^3)^2\\bigr),$$ `Eq. (25)` (`main.tex:301`, `\\label{eq:p}`) writes $$p_2 = \\frac{\\partial l}{\\partial \\Omega^1} = \\frac{\\partial l}{\\partial \\xi^1} = J\\xi^1 - my(-y\\xi^1 + \\xi^2) + mx(x\\xi^2 + \\xi^3).$$ ¶ [`UniqueDynamicsCounterexamples.lean`](Papers/arxiv_2410_15201/UniqueDynamicsCounterexamples.lean): `fderiv_paperReducedRollingDiskLagrangian_zero` computes the exact partial derivative, `paperEq22Printed_sub_fderiv` proves the exact discrepancy $m x^2 (\\xi^2 - \\xi^1)$, and `paperEq22Printed_counterexample` evaluates both at $I = J = m = 1$, $q = (0, 0, 1, 0)$, $\\dot{\\theta} = 0$, $\\xi = (0, 1, 0)$ (giving $0$ vs. $1$). (The Lean identifiers retain `Eq22` for stability while referring to `Eq. (25)` / `\\label{eq:p}`.)",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.paperEq22Printed",
+        "module": "Papers.arxiv_2410_15201.UniqueDynamicsCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.paperEq22Printed",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L578-L579"
+          },
+          "snippet": {
+            "line": 578,
+            "text": "noncomputable def paperEq22Printed (J m : ℝ) (q : Fin 4 → ℝ) (ξ : Fin 3 → ℝ) : ℝ :=\n  J * ξ 0 - m * q 3 * (-q 3 * ξ 0 + ξ 1) + m * q 2 * (q 2 * ξ 1 + ξ 2)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

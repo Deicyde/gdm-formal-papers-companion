@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Subsection 2.1, Lemma 5 (lines 173–190) and its five applications in Section 3 (lines 257–294): `Papers.arxiv_1808_03157.exists_eta_exists_partiteClique_sum_extensions_ge`, `Papers.arxiv_1808_03157.exists_eta_exists_partiteClique_sum_extensions_ge_of_two_le`, `Papers.arxiv_1808_03157.exists_eta_exists_partiteClique_ex…” GDM's correspondence table lists it as: Section 2.1 Lemmas 4–5. GDM's formalization notes: One minor statement discrepancy in Subsection 2.1, Lemma 5 is recorded below together with a concrete counterexample on $K_{10, 10, 10}$ and both sharp amended formulations. It does not affect Section 3 or Theorem 1, because every application of Lemma 5 in Section 3 uses pairwise disjoint parts of an equitable vertex partition as the extension sets. ¶ ### 1. Overlapping Extension Sets vs. Set-Theoretic Union in Lemma 5 ¶ **Source location**: `Books.tex` (`arXiv:1808.03157v2`, *Advances in Combinatorics* 2019:3, published 30 October 2019), Subsection 2.1, Lemma 5, lines 173–190: > For any $\\delta > 0$ and any natural number $k$, there is $\\eta > 0$ such that if $U_1, \\dots, U_k$, $U_{k+1}, \\dots, U_{k+\\ell}$ are (not necessarily distinct) vertex sets with $(U_i, U_{i'})$ $\\eta$-regular of density $d_{i,i'}$ for all $1 \\leq i < i' \\leq k$ and $1 \\leq i \\leq k < i' \\leq k + \\ell$ and $d_{i,i'} \\geq \\delta$ for all $1 \\leq i < i' \\leq k$, then there is a copy of $K_k$ with vertex $i$ in $U_i$ for each $1 \\leq i \\leq k$ which is contained in at least > $$\\sum_{j=1}^\\ell \\left(\\prod_{i=1}^k d_{i, k+j} - \\delta\\right) |U_{k+j}|$$ > copies of $K_{k+1}$ with vertex $k+1$ in $\\cup_{j=1}^\\ell U_{k+j}$. ¶ **Explanation of discrepancy**: The clause \"(not necessarily distinct) vertex sets\" is needed in Section 3 for the spine sets $U_1, \\dots, U_k$ (for instance $U_1 = \\dots = U_k = W_a$ on lines 257 and 265, and not-necessarily-distinct $W_{d_1}, \\dots, W_{d_k}$ on line 291), but Lemma 5 applies it uniformly to $U_1, \\dots, U_k, U_{k+1}, \\dots, U_{k+\\ell}$. In the proof (lines 182–188), $(k+1)$-cliques are summed across $j = 1, \\dots, \\ell$. When the extension sets $U_{k+1}, \\dots, U_{k+\\ell}$ overlap (for example $U_{k+1} = U_{k+2}$), a common neighbour $v$ belonging to multiple sets $U_{k+j}$ contributes once per index $j$ to the sum $\\sum_{j=1}^\\ell (\\prod_{i=1}^k d_{i, k+j} - \\delta) |U_{k+j}|$, whereas it yields only a single $(k+1)$-clique with $(k+1)$-st vertex in the set-theoretic union $\\bigcup_{j=1}^\\ell U_{k+j}$. ¶ **Pairwise-disjoint extension union bound** (`Papers.arxiv_1808_03157.exists_eta_exists_partiteClique_extensions_biUnion_ge` and, for $k \\ge 2$, `Papers.arxiv_1808_03157.exists_eta_exists_partiteClique_extensions_biUnion_ge_of_two_le`): assumes $W_1, \\dots, W_\\ell$ are pairwise disjoint while leaving $U_1, \\dots, U_k$ unrestricted (not necessarily distinct or disjoint), yielding at least $\\sum_{j=1}^\\ell (\\prod_{i=1}^k d(U_i, W_j) - \\delta) |W_j|$ extensions in $\\bigcup_{j=1}^\\ell W_j$. In all five applications of Lemma 5 in Section 3 (lines 257, 265, 278, 286, and 292), the extension sets are distinct parts of an equitable vertex partition and therefore pairwise disjoint.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.exists_eta_exists_partiteClique_extensions_biUnion_ge",
+        "module": "Papers.arxiv_1808_03157.CountingLemmas"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.exists_eta_exists_partiteClique_extensions_biUnion_ge"
+          },
+          "destination": {
+            "fragment": "L919-L937"
+          },
+          "snippet": {
+            "line": 919,
+            "text": "theorem exists_eta_exists_partiteClique_extensions_biUnion_ge {δ : ℝ} (hδ : 0 < δ) (k : ℕ) :\n    ∃ η > 0, ∀ {V : Type*} [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]\n      {ℓ : ℕ} (U : Fin k → Finset V) (W : Fin ℓ → Finset V),\n      (∀ i : Fin k, (U i).Nonempty) →\n      Pairwise (fun j₁ j₂ : Fin ℓ ↦ Disjoint (W j₁) (W j₂)) →\n      (∀ i i' : Fin k, i < i' → IsEpsRegular G η (U i) (U i')) →\n      (∀ (i : Fin k) (j : Fin ℓ), IsEpsRegular G η (U i) (W j)) →\n      (∀ i i' : Fin k, i < i' → δ ≤ (G.edgeDensity (U i) (U i') : ℝ)) →\n      ∃ x ∈ partiteCliques G U,\n        (∑ j : Fin ℓ,\n          ((∏ i : Fin k, (G.edgeDensity (U i) (W j) : ℝ)) - δ) * (#(W j) : ℝ)) ≤\n          (#(cliqueExtensionsIn G x (Finset.univ.biUnion W)) : ℝ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

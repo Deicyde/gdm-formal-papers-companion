@@ -1,0 +1,55 @@
+{
+  "id": "equation-8",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…points $x + i y$ with $x = \\tilde{t}/N_t$, $y = \\tilde{s}/N_s$, $1 - N_t \\le \\tilde{t} \\le N_t - 1$, $1 - N_s \\le \\tilde{s} \\le N_s - 1$, and $x^2 + y^2 < 1$ (eq. (8)).”",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.07625, 0.26431, 0.41721, 0.04882]
+      },
+      "title": "(8)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-8@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.discreteDiskGrid",
+        "module": "Papers.arxiv_1710_09277.DiscreteAlgorithms"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.discreteDiskGrid",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L82-L84",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1710.09277/Papers/arxiv_1710_09277/DiscreteAlgorithms.lean"
+          },
+          "snippet": {
+            "line": 82,
+            "text": "def discreteDiskGrid (Nt Ns : ℕ) : Finset (Metric.ball (0 : ℂ) 1) :=\n  (rawGridPairs Nt Ns).attach.image fun p ↦\n    ⟨gridCoord Nt Ns p.1, mem_ball_zero_iff.mpr (norm_gridCoord_lt_one_of_mem p.2)⟩",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

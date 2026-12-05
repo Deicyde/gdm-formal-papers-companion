@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.IsTransmissionRegularOf",
+        "module": "Papers.arxiv_1308_3427.DistancePreliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.IsTransmissionRegularOf",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L390-L391"
+          },
+          "snippet": {
+            "line": 390,
+            "text": "def IsTransmissionRegularOf (G : SimpleGraph V) (k : ℕ) : Prop :=\n  ∀ v : V, G.transmission v = k"
+          }
+        }
+      }
+    }
+  ]
+}

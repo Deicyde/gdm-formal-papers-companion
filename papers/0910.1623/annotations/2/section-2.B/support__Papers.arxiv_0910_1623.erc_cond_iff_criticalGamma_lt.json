@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “**Known support ($\\Delta = \\emptyset$), critical $\\gamma^*$, and Section II-B comparison**: `modBpdnLInfFactor_empty_unknown`, `modBpdnL2MatrixFactor_empty_unknown`, `maxOffSupportERC_empty_unknown`, `eq_genieLS_of_isModBpdnSupportMin_empty_unknown`, `restrictedModBpdnMin_empty_unknown_eq_genieLS`, `criticalGamma`, `e…” GDM's correspondence table lists it as: Section II-B & Appendix A: Genie-aided least squares $c$ & $\\|c - x\\|$ bounds (eq. (5)); Section II-B & Appendix A: Subgradient $\\partial(\\|b_{T^c}\\|_1)$, Lemma 1 & formalization note (eqs. (6), (14)–(16)); Section II-B & Appendix B: Lemma 2 & Theorem 1 (eqs. (7)–(10), (25)–(27)); Section II-B & Section III: Standard BPDN ($T = \\emptyset$), known support ($\\Delta = \\emptyset$), $\\gamma^*$, formalization note & real/complex witnesses (eqs. (11)–(13)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.erc_cond_iff_criticalGamma_lt",
+        "module": "Papers.arxiv_0910_1623.BpdnComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.erc_cond_iff_criticalGamma_lt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L352-L361",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0910.1623/Papers/arxiv_0910_1623/BpdnComparison.lean"
+          },
+          "snippet": {
+            "line": 352,
+            "text": "theorem erc_cond_iff_criticalGamma_lt [Fintype I] [DecidableEq I] [Fintype J] [DecidableEq J]\n    {A : Matrix I J 𝕜} {T Δ : Finset J}\n    (herc : maxOffSupportERC A T Δ < 1) (y : I → 𝕜) (γ : ℝ) :\n    0 ≤ criticalGamma A T Δ y ∧\n      (‖Aᴴ *ᵥ (y - colSubmatrix A (T ∪ Δ) *ᵥ genieLSOn A (T ∪ Δ) y)‖ <\n        γ * (1 - maxOffSupportERC A T Δ) ↔\n        criticalGamma A T Δ y < γ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.weakStarLp2_nhds_exists_image_univ",
+        "module": "Papers.arxiv_2302_06722.WeakStarCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.weakStarLp2_nhds_exists_image_univ",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L498-L511"
+          },
+          "snippet": {
+            "line": 498,
+            "text": "theorem weakStarLp2_nhds_exists_image_univ\n    {U : Set (WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 2))}\n    (hU : U ∈ 𝓝 (0 : WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 2))) :\n    ∃ n : ℕ, weakStarLp2Coord n '' U = Set.univ := by"
+          }
+        }
+      }
+    }
+  ]
+}

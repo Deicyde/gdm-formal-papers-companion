@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Main moving-target error probability bound (`arXiv:2408.04406`, Theorem 2 / Eq. (11))” GDM's correspondence table lists it as: Section 3 (`3-FiniteSampleProbabilisticCertificates.tex`, Theorem 3.1, Eqs. (10)–(21)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.movingTarget_pac_error_le",
+        "module": "Papers.arxiv_2408_04406.MovingTargetCertificate"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.movingTarget_pac_error_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L307-L352"
+          },
+          "snippet": {
+            "line": 307,
+            "text": "theorem movingTarget_pac_error_le (P : Measure X) [IsProbabilityMeasure P]\n    {m d : ℕ} {ℋ : Set (Set X)} (hcount : ℋ.Countable)\n    (hmeas : ∀ H ∈ ℋ, MeasurableSet H) (hvc : ProbabilityTheory.HasVCDimLe ℋ d)\n    {fSeq : Fin m → Set X} (hfSeq : ∀ i, fSeq i ∈ ℋ)\n    {fNext : Set X} (hfNext : fNext ∈ ℋ)\n    {μUnder μBar ε δ : ℝ}\n    (hdrift : TargetDriftBounds P fSeq fNext μUnder μBar)\n    (hε0 : 0 < ε) (hδ0 : 0 < δ) (hδ1 : δ < 1)\n    (hm : movingTargetSampleBound d ε δ μUnder μBar ≤ (m : ℝ))\n    (hSeq : (Fin m → X) → Set X)\n    (hh : ∀ x : Fin m → X, hSeq x ∈ minDisagreementSet ℋ fSeq x) :\n    (Measure.pi fun _ : Fin m ↦ P).real (errorEvent P fNext hSeq μBar ε) ≤ δ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

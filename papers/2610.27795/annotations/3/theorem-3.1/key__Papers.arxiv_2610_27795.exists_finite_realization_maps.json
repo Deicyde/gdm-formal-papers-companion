@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.exists_finite_realization_maps",
+        "module": "Papers.arxiv_2610_27795.FiniteMetric"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.exists_finite_realization_maps"
+          },
+          "destination": {
+            "fragment": "L72-L141"
+          },
+          "snippet": {
+            "line": 72,
+            "text": "theorem exists_finite_realization_maps {X T : FullProbMMSpace} (hT : Finite T.carrier)\n    {ε : ℝ} (hε0 : 0 < ε) (hε1 : ε < 1)\n    (hbox : orientedBoxEDist X T < ENNReal.ofReal ε) :\n    ∃ (π : TauCeti.Coupling X.probMeasure T.probMeasure)\n      (S : Set (X.carrier × T.carrier))\n      (u : Fin (Nat.card T.carrier) → X.carrier → ℝ),\n      IsClosed S ∧\n      1 - ENNReal.ofReal ε < (π : Measure (X.carrier × T.carrier)) S ∧\n      (∀ i, LipschitzWith 1 (u i)) ∧\n      (∀ i x, u i x ∈ Set.Icc (0 : ℝ) (FullProbMMSpace.diam T)) ∧\n      (∀ p ∈ S, ∀ q ∈ S, dist p.2 q.2 ≤ (⨆ i, |u i p.1 - u i q.1|) + ε) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedAugWMSEScaled",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedAugWMSEScaled",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L324-L326"
+          },
+          "snippet": {
+            "line": 324,
+            "text": "noncomputable def sharedAugWMSEScaled {Nt K : ℕ} (hcheck : Fin K → Fin Nt → ℂ)\n    (Pcheck : Matrix (Fin Nt) (Fin K) ℂ) (k : Fin K) (w : ℝ) (g : ℂ) : ℝ :=\n  (Real.log 2)⁻¹ * Optimization.wmseNat w (sharedMSE hcheck Pcheck k g)"
+          }
+        }
+      }
+    }
+  ]
+}

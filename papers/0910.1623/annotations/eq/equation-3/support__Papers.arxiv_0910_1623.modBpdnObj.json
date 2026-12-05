@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.modBpdnObj",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.modBpdnObj",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L120-L122"
+          },
+          "snippet": {
+            "line": 120,
+            "text": "noncomputable def modBpdnObj [Fintype I] [Fintype J] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T : Finset J) (γ : ℝ) (y : I → 𝕜) (b : J → 𝕜) : ℝ :=\n  (1 / 2 : ℝ) * ‖WithLp.toLp 2 (y - A *ᵥ b)‖ ^ 2 + γ * vecL1NormCompl T b"
+          }
+        }
+      }
+    }
+  ]
+}

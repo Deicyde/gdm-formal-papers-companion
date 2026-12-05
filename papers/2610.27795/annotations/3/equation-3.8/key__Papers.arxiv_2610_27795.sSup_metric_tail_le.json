@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.sSup_metric_tail_le",
+        "module": "Papers.arxiv_2610_27795.FiniteMetric"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.sSup_metric_tail_le"
+          },
+          "destination": {
+            "fragment": "L269-L275"
+          },
+          "snippet": {
+            "line": 269,
+            "text": "theorem sSup_metric_tail_le (A B : DownwardFamily) {k : ℕ} (hk : 1 ≤ k) :\n    sSup {r : ℝ | ∃ T : MMClass, T.IsFinite ∧ (k < T.supportCard ∨ (k : ℝ) < T.diam) ∧\n      r = |boxInfDist T (A : Set MMClass) - boxInfDist T (B : Set MMClass)| /\n        ((T.supportCard : ℝ) + T.diam)} ≤ (1 : ℝ) / k := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 5.2 & Appendix F.4”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.exists_strictSubdivision_anytimeScore_incumbentEnvelope",
+        "module": "Papers.arxiv_2609_29597.AnytimeMetrics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.exists_strictSubdivision_anytimeScore_incumbentEnvelope",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L645-L662"
+          },
+          "snippet": {
+            "line": 645,
+            "text": "theorem exists_strictSubdivision_anytimeScore_incumbentEnvelope (stream : List (ℝ × ℝ))\n    {zRef Γ : ℝ} (hΓ : 0 < Γ) :\n    ∃ (m : ℕ) (s : Fin (m + 1) → ℝ), 0 < m ∧ Order.IsStrictIntervalSubdivision s 0 Γ ∧\n      (∀ k : Fin m, ∀ t ∈ Set.Ico (s k.castSucc) (s k.succ),\n        incumbentEnvelope stream t = incumbentEnvelope stream (s k.castSucc)) ∧\n      anytimeScore (incumbentEnvelope stream) zRef Γ =\n        Γ⁻¹ * ∑ k : Fin m, (s k.succ - s k.castSucc) *\n          squeezedGap (incumbentEnvelope stream (s k.castSucc)) zRef := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

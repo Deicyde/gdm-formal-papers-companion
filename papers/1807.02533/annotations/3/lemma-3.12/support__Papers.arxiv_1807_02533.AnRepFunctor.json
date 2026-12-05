@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Lemma 3.12, Lemma 3.13, Lemma 3.15: `instCategoryAnRep`, `instCategoryPAnRep`, `pAnRepToAnRep`, `anRepMap`, `pAnRepMap`, `AnRepFunctor`, `PAnRepFunctor`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.AnRepFunctor",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.AnRepFunctor",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L476-L488"
+          },
+          "snippet": {
+            "line": 476,
+            "text": "noncomputable def AnRepFunctor : CAlg.{u}ᵒᵖ ⥤ Cat.{max u v, max u v + 1} where\n  obj A := Cat.of (AnRep.{u, v} A.unop)\n  map f := (anRepMap f.unop).toCatHom\n  map_id _ := by\n    apply Cat.ext\n    refine Functor.hext (fun R ↦ ?_) (fun {R S} T ↦ ?_)\n    · cases R; congr 1\n    · refine heq_anRepHom ?_ ?_ _ _ HEq.rfl HEq.rfl <;> (cases ‹_›; congr 1)\n  map_comp _ _ := by\n    apply Cat.ext\n    refine Functor.hext (fun R ↦ ?_) (fun {R S} T ↦ ?_)\n    · cases R; congr 1\n    · refine heq_anRepHom ?_ ?_ _ _ HEq.rfl HEq.rfl <;> (cases ‹_›; congr 1)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

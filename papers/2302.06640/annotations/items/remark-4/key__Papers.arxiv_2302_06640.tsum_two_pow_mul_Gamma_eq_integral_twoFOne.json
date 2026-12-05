@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06640.tsum_two_pow_mul_Gamma_eq_integral_twoFOne",
+        "module": "Papers.arxiv_2302_06640.HypergeometricHerglotz"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06640.tsum_two_pow_mul_Gamma_eq_integral_twoFOne"
+          },
+          "destination": {
+            "fragment": "L398-L408"
+          },
+          "snippet": {
+            "line": 398,
+            "text": "theorem tsum_two_pow_mul_Gamma_eq_integral_twoFOne {q : ℝ} (hq : 1 < q) :\n    (∑' k : ℕ,\n      (2 : ℝ) ^ (k + 1) / ((k + 1 : ℕ) : ℝ) *\n        (Gamma ((k + 1 : ℝ) + 1 / q) * Gamma ((k + 1 : ℝ) + 1 - 1 / q) /\n          ((2 * (k + 1)).factorial : ℝ))) =\n      π / sin (π / q) *\n        ∫ x in (0 : ℝ)..(1 / 2), (₂F₁ (1 / q) (1 - 1 / q) (1 / 2) x - 1) / x := by"
+          }
+        }
+      }
+    }
+  ]
+}

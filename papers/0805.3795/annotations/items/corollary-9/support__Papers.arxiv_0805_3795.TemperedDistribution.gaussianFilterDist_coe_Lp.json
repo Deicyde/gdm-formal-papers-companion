@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Section 5, Gaussian filter and Corollary 9 (lines 1453–1478): `Real.gaussianFilterKernel`, `Real.integral_gaussianFilterKernel`, `MeasureTheory.gaussianFilter`, `SchwartzMap.gaussianFilterTestFun`, `TemperedDistribution.gaussianFilterDist`, `TemperedDistribution.gaussianFilterDist_delta`, `TemperedDistribution.gaussia…” GDM's correspondence table lists it as: §2 (Remark 4, Remark 5), §4 (4D non-density), §5 (flows & Corollary 9).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.TemperedDistribution.gaussianFilterDist_coe_Lp",
+        "module": "Papers.arxiv_0805_3795.SignalApplications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.TemperedDistribution.gaussianFilterDist_coe_Lp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L457-L474"
+          },
+          "snippet": {
+            "line": 457,
+            "text": "theorem gaussianFilterDist_coe_Lp (f : Lp ℝ 2 (volume : Measure ℝ)) (x : ℝ) :\n    gaussianFilterDist\n        ((((Lp.memLp f).ofReal (K := ℂ)).toLp fun y : ℝ ↦ ((f y : ℝ) : ℂ)) : 𝓢'(ℝ, ℂ)) x =\n      ((MeasureTheory.gaussianFilter f x : ℝ) : ℂ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

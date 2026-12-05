@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 6 (Conjectures 6.1, 6.2; Equation (20))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.SpinExtension",
+        "module": "Papers.arxiv_1603_03138.SpinExtension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.SpinExtension",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L155-L156"
+          },
+          "snippet": {
+            "line": 155,
+            "text": "abbrev SpinExtension (cs : CoxeterSystem M W) (cSign : braidPairs cs → ℤˣ) : Type _ :=\n  PresentedGroup (spinRelSet cs cSign)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.boolThetaPartition_not_congruence_fin3",
+        "module": "Papers.arxiv_1409_5920.CongruenceRepresentation"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.boolThetaPartition_not_congruence_fin3",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1168-L1212"
+          },
+          "snippet": {
+            "line": 1168,
+            "text": "theorem boolThetaPartition_not_congruence_fin3\n    (θ : ternaryBinLanguage.Congruence (BoolAtomAlg fin3AtomEquiv)) :\n    boolThetaPartition fin3AtomEquiv {fin3AtomTwo} ≠ θ.toSetoid.classes := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

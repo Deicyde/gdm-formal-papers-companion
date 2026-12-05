@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.AnRep.IsPreserving",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.AnRep.IsPreserving",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L114-L115"
+          },
+          "snippet": {
+            "line": 114,
+            "text": "def AnRep.IsPreserving {A : CAlg.{u}} (R : AnRep.{u, v} A) : Prop :=\n  Isometry R.anchor"
+          }
+        }
+      }
+    }
+  ]
+}

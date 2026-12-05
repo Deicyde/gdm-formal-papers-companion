@@ -1,0 +1,56 @@
+{
+  "id": "definition-2.2",
+  "kind": "definition",
+  "status": "formalized",
+  "note": "GDM's module doc says: “Definition 2.2: `isPositiveElement_iff_nonneg`, `CompletelyPositiveMap`.”",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.14013, 0.43661, 0.72197, 0.09192]
+      },
+      "title": "Definition 2.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "definition-2.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.isPositiveElement_iff_nonneg",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.isPositiveElement_iff_nonneg",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L114-L117",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/OCP.lean"
+          },
+          "snippet": {
+            "line": 114,
+            "text": "theorem isPositiveElement_iff_nonneg {A : Type*} [NonUnitalCStarAlgebra A]\n    [PartialOrder A] [StarOrderedRing A] (a : A) :\n    (∃ b : A, a = star b * b) ↔ 0 ≤ a := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

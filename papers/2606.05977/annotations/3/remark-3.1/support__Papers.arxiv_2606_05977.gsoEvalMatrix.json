@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.gsoEvalMatrix",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.gsoEvalMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L547-L549"
+          },
+          "snippet": {
+            "line": 547,
+            "text": "def gsoEvalMatrix (κ R : ℝ) (N Nr : ℕ) (r : Fin Nr → ℝ) (j : ℕ) :\n    Matrix (Fin Nr) (Fin (radialTruncDim N (j : ℤ))) ℝ :=\n  Matrix.of fun p k ↦ radialBasisNormedFun κ R (j : ℤ) k.1 (r p)"
+          }
+        }
+      }
+    }
+  ]
+}

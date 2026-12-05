@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “**Definition 3.4 & Proposition 3.6**: `Papers.arxiv_1603_03138.leftInvSeq_eq_paper_formula`, `Papers.arxiv_1603_03138.prop_Invsles_a`, `Papers.arxiv_1603_03138.leftInvSeq_append`, `Papers.arxiv_1603_03138.leftInvSeq_leftAlternatingWord`, `Papers.arxiv_1603_03138.leftInvSeq_leftBraidWord`, `Papers.arxiv_1603_03138.left…” GDM's correspondence table lists it as: Section 3 (Propositions 3.3, 3.6, 3.7; Definition 3.4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.leftInvSeq_of_isBraidMoveAt",
+        "module": "Papers.arxiv_1603_03138.Inversions"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.leftInvSeq_of_isBraidMoveAt"
+          },
+          "destination": {
+            "fragment": "L396-L415"
+          },
+          "snippet": {
+            "line": 396,
+            "text": "theorem leftInvSeq_of_isBraidMoveAt {i j : B} {a b : List B} (h : IsBraidMoveAt M i j a b) :\n    ∃ pre suf : List B,\n      a = pre ++ leftBraidWord M i j ++ suf ∧\n      b = pre ++ leftBraidWord M j i ++ suf ∧\n      cs.leftInvSeq a =\n        cs.leftInvSeq pre ++\n          conjWord (cs.wordProd pre) (rhoWord (cs.simple i) (cs.simple j)) ++\n          conjWord (cs.wordProd pre * cs.wordProd (leftBraidWord M i j)) (cs.leftInvSeq suf) ∧\n      cs.leftInvSeq b =\n        cs.leftInvSeq pre ++\n          (conjWord (cs.wordProd pre) (rhoWord (cs.simple i) (cs.simple j))).reverse ++\n          conjWord (cs.wordProd pre * cs.wordProd (leftBraidWord M i j)) (cs.leftInvSeq suf) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

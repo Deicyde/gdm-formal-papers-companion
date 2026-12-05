@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.exists_dabia_floor_truncation_infeasibility_flip",
+        "module": "Papers.arxiv_2609_29597.MasterAndDabia"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.exists_dabia_floor_truncation_infeasibility_flip",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L994-L1193"
+          },
+          "snippet": {
+            "line": 994,
+            "text": "theorem exists_dabia_floor_truncation_infeasibility_flip :\n    ∃ (coord : Vertex Unit → ℤ × ℤ) (I_trunc I_full : RoutingInstance Unit),\n      (∀ u v, (u, v) ∈ I_trunc.arcs →\n        (∀ t ∈ I_trunc.arcDomain,\n          evalTotal (I_trunc.ttf u v) t =\n            dabiaTravelTime I_trunc.horizon .slow (dabiaTruncDist (coord u) (coord v)) t) ∧\n        ∀ t ∈ I_full.arcDomain,\n          evalTotal (I_full.ttf u v) t =\n            dabiaTravelTime I_full.horizon .slow (fullScaledDist (coord u) (coord v)) t) ∧\n      I_trunc.IsWellPosed ∧ I_full.IsWellPosed ∧\n      I_trunc.IsTravelTimeLowerBound I_full ∧\n      I_trunc.IsFeasibleRoute [()] ∧ I_trunc.IsFeasibleSolution {[()]} ∧\n      ¬ I_full.IsFeasibleRoute [()] := by"
+          }
+        }
+      }
+    }
+  ]
+}

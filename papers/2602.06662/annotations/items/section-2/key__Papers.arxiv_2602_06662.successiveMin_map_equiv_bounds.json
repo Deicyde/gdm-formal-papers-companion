@@ -1,0 +1,27 @@
+{
+  "note": "GDM's README table says: “Section 2 (`lem:lipschitz`, `V2.tex:123-141`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.successiveMin_map_equiv_bounds",
+        "module": "Papers.arxiv_2602_06662.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.successiveMin_map_equiv_bounds"
+          },
+          "destination": {
+            "fragment": "L564-L623",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2602.06662/Papers/arxiv_2602_06662/Basic.lean"
+          },
+          "snippet": {
+            "line": 564,
+            "text": "theorem successiveMin_map_equiv_bounds {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    (L : Submodule ℤ E) [DiscreteTopology L] [IsZLattice ℝ L] {K : ConvexBody E}\n    (hsymm : IsOriginSymmetric K) (hK₀ : 0 ∈ interior (K : Set E)) {r R : ℝ} (hr : 0 < r)\n    (hR : 0 < R) (hball_in : Metric.closedBall (0 : E) r ⊆ (K : Set E))\n    (hball_out : (K : Set E) ⊆ Metric.closedBall (0 : E) R) (e : E ≃L[ℝ] E)\n    (i : Fin (Module.finrank ℝ E)) :\n    (1 + (R / r) * ‖(e : E →L[ℝ] E) - ContinuousLinearMap.id ℝ E‖)⁻¹ *\n        ZLattice.successiveMin L K i ≤\n      ZLattice.successiveMin L (K.map (e : E →L[ℝ] E)) i ∧\n    ZLattice.successiveMin L (K.map (e : E →L[ℝ] E)) i ≤\n      (1 + (R / r) * ‖(e.symm : E →L[ℝ] E) - ContinuousLinearMap.id ℝ E‖) *\n        ZLattice.successiveMin L K i := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

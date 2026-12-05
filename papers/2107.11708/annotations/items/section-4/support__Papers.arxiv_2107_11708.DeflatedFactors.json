@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Formalization of Section 4 (`HrGH.tex`, lines 790--964) in `namespace Papers.arxiv_2107_11708`: operator-norm helpers for block matrices and telescoping bounds, three-part / two-part deflated factor structures (`DeflatedFactors`, `AsymDeflatedFactors`) with assembly and reconstruction APIs, partial truncation and comp…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.DeflatedFactors",
+        "module": "Papers.arxiv_2107_11708.PTC"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.DeflatedFactors",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L325-L325",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/PTC.lean"
+          },
+          "snippet": {
+            "line": 325,
+            "text": "abbrev DeflatedFactors (N nlin m2 ma : ℕ) := AsymDeflatedFactors N nlin m2 m2 ma"
+          }
+        }
+      }
+    }
+  ]
+}

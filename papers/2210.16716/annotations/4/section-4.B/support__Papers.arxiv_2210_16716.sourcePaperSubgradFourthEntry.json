@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section IV-B, lines 294, 299, 304 (Fourth subgradient coordinate): `sourcePaperSubgradFourthEntry`, `erratum_subgradient_fourth_coord_counterexample`.” GDM's correspondence table lists it as: Section IV-B (subgradients).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.sourcePaperSubgradFourthEntry",
+        "module": "Papers.arxiv_2210_16716.WitnessesAndErrata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.sourcePaperSubgradFourthEntry",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1019-L1020",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/WitnessesAndErrata.lean"
+          },
+          "snippet": {
+            "line": 1019,
+            "text": "noncomputable def sourcePaperSubgradFourthEntry (w : ℂ) : ℂ :=\n  (w + star w) + Complex.I * (w - star w)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

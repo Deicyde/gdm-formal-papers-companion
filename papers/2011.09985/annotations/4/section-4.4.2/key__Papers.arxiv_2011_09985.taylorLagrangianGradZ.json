@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Section 4.4.2 (`eq:vStar`, `eq:gradient_z`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.taylorLagrangianGradZ",
+        "module": "Papers.arxiv_2011_09985.TaylorGradient"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.taylorLagrangianGradZ",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L221-L235",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/TaylorGradient.lean"
+          },
+          "snippet": {
+            "line": 221,
+            "text": "def taylorLagrangianGradZ {Mf Nq Nf : ℕ} (q f : U × M × Z → ℝ) (P : Z → ℝ)\n    (R : U × M × Z → StrongDual ℝ V) (Cinv : M →L[ℝ] StrongDual ℝ M)\n    (mBar : M) (mSamples : Fin Mf → M) (β γ α : ℝ)\n    (z : Z) (u : U) (vStar vQ : V) (uQStar : U)\n    (eigQ : EigenBlockPrimal U V M Nq) (eigQStar : EigenBlockDual U V M Nq)\n    (vF : V) (uFStar : U)\n    (eigF : EigenBlockPrimal U V M Nf) (eigFStar : EigenBlockDual U V M Nf) : StrongDual ℝ Z :=\n  let dF := taylorMeanWeightF f R Cinv mBar mSamples β γ α u vF eigF.lam eigF.psi z\n  let mF := taylorSampleDirectionF f R Cinv mBar mSamples β γ α u vF eigF.lam eigF.psi z\n  partial3Z q u mBar z + fderiv ℝ P z + dF • partial3Z f u mBar z +\n    d2SliceR (inj3Z U M Z) R (u, mBar, z) vF (0, mF, 0) +\n    d2Slice (inj3Z U M Z) f (u, mBar, z) (0, mF, 0) +\n    (apply ℝ ℝ vStar).comp (partial3Z R u mBar z) +\n    eigenBlockZGrad q R u vQ mBar z uQStar eigQ eigQStar +\n    eigenBlockZGrad f R u vF mBar z uFStar eigF eigFStar",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

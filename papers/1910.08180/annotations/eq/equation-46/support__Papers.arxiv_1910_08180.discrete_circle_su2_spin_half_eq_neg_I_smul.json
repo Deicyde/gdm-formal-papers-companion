@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Section III.D, Corollary 5 (Eq. 46, `arXiv:1910.08180v1`): at $k = N + 1$ and $j = n$, the single-term hypercat state carries the complex phase of $z^n / f(n)!$ whereas the square-root normalization uses $|z|^n$ and $\\sqrt{|{}_p\\rho_q(n)|} = \\sqrt{n!}\\,|f(n)!|$, leaving the relative phase factor $(z / |z|)^n \\cdot (|f…” GDM's formalization notes: ### 13. Relative phase in Corollary 5 (Eq. 46) ¶ **Compiled location**: Section III.D, Corollary 5, Eq. (46) (`GCS190910.tex:763–769`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.discrete_circle_su2_spin_half_eq_neg_I_smul",
+        "module": "Papers.arxiv_1910_08180.TruncatedHypercats"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.discrete_circle_su2_spin_half_eq_neg_I_smul",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L611-L644"
+          },
+          "snippet": {
+            "line": 611,
+            "text": "theorem discrete_circle_su2_spin_half_eq_neg_I_smul :\n    discreteCircleSuperposition (![] : Fin 0 → ℝ) ![(-1 : ℝ)] 1 1 1 =\n      (-Complex.I) • truncFockKet 1 1 ∧\n    discreteCircleSuperposition (![] : Fin 0 → ℝ) ![(-1 : ℝ)] 1 1 1 ≠ truncFockKet 1 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

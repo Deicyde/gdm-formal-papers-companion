@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.fleetDescentAttempt_all_or_nothing",
+        "module": "Papers.arxiv_2609_29597.SearchAndSqueeze"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.fleetDescentAttempt_all_or_nothing",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L927-L944"
+          },
+          "snippet": {
+            "line": 927,
+            "text": "theorem fleetDescentAttempt_all_or_nothing {C : Type*} [DecidableEq C] (I : RoutingInstance C)\n    {S : Finset (List C)} (hS : I.IsFeasibleSolution S) (victim : List C) (budget : ℕ) :\n    I.fleetDescentAttempt S victim budget = S ∨\n      (I.IsFeasibleSolution (I.fleetDescentAttempt S victim budget) ∧\n        (I.fleetDescentAttempt S victim budget).card + 1 = S.card) := by"
+          }
+        }
+      }
+    }
+  ]
+}

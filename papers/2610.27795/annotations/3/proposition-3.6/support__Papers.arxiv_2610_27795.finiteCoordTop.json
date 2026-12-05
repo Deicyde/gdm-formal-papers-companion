@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Equation (1.1), Definition 3.5, Proposition 3.6: `finiteWeight`, `dFin`, `dFin_self`, `dFin_comm`, `dFin_triangle`, `dFin_eq_zero_iff`, `dFinMetricSpace`, `dFinTop`, `finiteCoordTop`.” GDM's correspondence table lists it as: Theorem 1.1, Proposition 3.6.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.finiteCoordTop",
+        "module": "Papers.arxiv_2610_27795.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.finiteCoordTop",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L261-L263",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2610.27795/Papers/arxiv_2610_27795/Defs.lean"
+          },
+          "snippet": {
+            "line": 261,
+            "text": "def finiteCoordTop : TopologicalSpace DownwardFamily :=\n  .induced (fun A : DownwardFamily ↦ fun T : {T : MMClass // T.IsFinite} ↦\n    boxInfDist T.1 (A : Set MMClass)) inferInstance"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Theorem 5.15 (second inequality) (`main.tex:671–675, 729–734`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph.magRatio_top_le_magRatio_one_div_pow",
+        "module": "Papers.arxiv_1309_2191.PlunneckeSquare"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph.magRatio_top_le_magRatio_one_div_pow"
+          },
+          "destination": {
+            "fragment": "L539-L576"
+          },
+          "snippet": {
+            "line": 539,
+            "text": "theorem magRatio_top_le_magRatio_one_div_pow {h : ℕ} (hh : 1 ≤ h) (G : HypercubeGraph.{u} h)\n    (hsq : G.IsSquareCommutative) :\n    G.toLayeredGraph.magRatio ⟨h, Nat.lt_succ_self h⟩ ≤\n      (G.toLayeredGraph.magRatio ⟨1, Nat.succ_le_succ hh⟩ / (h : ℝ)) ^ h := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.AdaptiveStrategy",
+        "module": "Papers.arxiv_0902_3485.Model"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.AdaptiveStrategy",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L72-L73"
+          },
+          "snippet": {
+            "line": 72,
+            "text": "abbrev AdaptiveStrategy (V : Type u) (Action : Type) : Type u :=\n  List (Finset V) → V → Action"
+          }
+        }
+      }
+    }
+  ]
+}

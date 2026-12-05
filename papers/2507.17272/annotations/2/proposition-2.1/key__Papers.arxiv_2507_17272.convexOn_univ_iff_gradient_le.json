@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.convexOn_univ_iff_gradient_le",
+        "module": "Papers.arxiv_2507_17272.Preliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.convexOn_univ_iff_gradient_le"
+          },
+          "destination": {
+            "fragment": "L208-L213"
+          },
+          "snippet": {
+            "line": 208,
+            "text": "theorem convexOn_univ_iff_gradient_le {n : ℕ} {f : EuclideanSpace ℝ (Fin n) → ℝ}\n    (hf : Differentiable ℝ f) :\n    ConvexOn ℝ Set.univ f ↔\n      ∀ x y : EuclideanSpace ℝ (Fin n), f x + ⟪gradient f x, y - x⟫_ℝ ≤ f y := by"
+          }
+        }
+      }
+    }
+  ]
+}

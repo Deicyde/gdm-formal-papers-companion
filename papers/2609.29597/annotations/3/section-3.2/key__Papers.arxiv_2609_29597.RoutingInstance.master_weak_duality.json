@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.master_weak_duality",
+        "module": "Papers.arxiv_2609_29597.MasterAndDabia"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.master_weak_duality",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L486-L495"
+          },
+          "snippet": {
+            "line": 486,
+            "text": "theorem master_weak_duality [Fintype C] [DecidableEq C] (I : RoutingInstance C) (cFleet : ℝ)\n    {pool : Finset (List C)} {lam : pool → ℝ} {s : ℝ}\n    (hP : LinearProgramming.IsPrimalFeasible (masterMatrix pool) I.masterRHS\n      (Sum.elim lam (fun _ ↦ s)))\n    {π : C → ℝ} {μ : ℝ} (hμ : μ ≤ 0) (hrc : ∀ r ∈ pool, 0 ≤ I.reducedCost cFleet π μ r) :\n    (∑ v : C, π v) + (I.fleetBound : ℝ) * μ ≤\n      ∑ r : pool, I.routeMasterCost cFleet r.1 * lam r := by"
+          }
+        }
+      }
+    }
+  ]
+}

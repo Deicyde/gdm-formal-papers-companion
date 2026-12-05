@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Lemma 5.11 (`main.tex:570–590`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph.magRatio_le_sum_beta",
+        "module": "Papers.arxiv_1309_2191.HypercubeProduct"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph.magRatio_le_sum_beta"
+          },
+          "destination": {
+            "fragment": "L289-L321"
+          },
+          "snippet": {
+            "line": 289,
+            "text": "theorem magRatio_le_sum_beta {h : ℕ} (G : HypercubeGraph h) (i : Fin (h + 1))\n    {X : Finset G.V} (hX_ne : X.Nonempty) (hX_sub : X ⊆ G.toLayeredGraph.layerSet 0) :\n    G.toLayeredGraph.magRatio i ≤\n      ∑ I ∈ (Finset.univ : Finset (Fin h)).powerset.filter (fun I ↦ I.card = i.val),\n        G.beta I X := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

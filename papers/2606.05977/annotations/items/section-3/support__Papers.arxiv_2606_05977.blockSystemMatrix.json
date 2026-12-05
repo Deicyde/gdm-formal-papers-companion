@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.blockSystemMatrix",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.blockSystemMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L706-L707"
+          },
+          "snippet": {
+            "line": 706,
+            "text": "def blockSystemMatrix (κ R : ℝ) (N : ℕ) : Matrix (BlockSystemIndex N) (BlockSystemIndex N) ℂ :=\n  Matrix.blockDiagonal' fun j : TruncatedAngularIndex N ↦ truncatedSystemMatrix κ R N j.1"
+          }
+        }
+      }
+    }
+  ]
+}

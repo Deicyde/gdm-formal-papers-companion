@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.IsFeasiblePair.convexCombo",
+        "module": "Papers.arxiv_2405_05845.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.IsFeasiblePair.convexCombo",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L626-L706"
+          },
+          "snippet": {
+            "line": 626,
+            "text": "theorem IsFeasiblePair.convexCombo {A : Set ℝ} {α₁ β₁ α₂ β₂ t : ℝ}\n    (ht0 : 0 ≤ t) (ht1 : t ≤ 1) (h₁ : IsFeasiblePair A α₁ β₁) (h₂ : IsFeasiblePair A α₂ β₂) :\n    IsFeasiblePair A ((1 - t) * α₁ + t * α₂) ((1 - t) * β₁ + t * β₂) := by"
+          }
+        }
+      }
+    }
+  ]
+}

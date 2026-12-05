@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 1” GDM's correspondence table lists it as: **Section III-A, Theorem 1**, **Eq. (1)**, **Def. 1**, **Theorem 2**, **Corollary 1**: General and reduced $\\mathbb{F}_p$/$\\mathbb{F}_3$ covering-code schemes + Note 1.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.isFeasiblePair_of_coveringCode",
+        "module": "Papers.arxiv_2405_05845.CoveringSchemes"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.isFeasiblePair_of_coveringCode",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L238-L243",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2405.05845/Papers/arxiv_2405_05845/CoveringSchemes.lean"
+          },
+          "snippet": {
+            "line": 238,
+            "text": "theorem isFeasiblePair_of_coveringCode {α : Type*} [Fintype α] [DecidableEq α]\n    {m : ℕ} (hm : 0 < m) {C : Set (Fin m → α)} (hC : C.Nonempty)\n    {A : Set ℝ} (hA_fin : A.Finite) (hA_card : A.ncard = Fintype.card α) :\n    IsFeasiblePair A (((m : ℝ) + (Nat.card C : ℝ)) / (m : ℝ))\n      (((TauCeti.coveringRadius C : ℝ) + 1) / (m : ℝ)) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

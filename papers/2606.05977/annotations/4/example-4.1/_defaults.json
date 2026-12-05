@@ -1,0 +1,37 @@
+{
+  "id": "example-4.1",
+  "kind": "example",
+  "note": "GDM's module doc says: “Section 2, Example 2.5 (`\\label{exa:analytic_example}`) and Section 4, Example 4.1 (`\\label{exa:three_discs}`): `discContrastLp`, `bornFarFieldPattern_discContrastLp_eq`, `hasSum_bornFarFieldPattern_discContrastLp`, `threeDiscsCenter`, `threeDiscsRadius`, `threeDiscsWeight`, `threeDiscsContrast`, `threeDiscs_subset_un…” GDM's formalization notes: ### 1. Section 4, Example 4.1: Analytical Born Far-Field Series for the Three-Disc Contrast ¶ **Compiled source statement (`arXiv:2606.05977v2`, Section 4, Example 4.1)**: For the piecewise constant three-disc contrast $$q = \\chi_{B_{r_1}(c_1)} - 0.25 \\chi_{B_{r_2}(c_2)} + 0.5 \\chi_{B_{r_3}(c_3)}$$ enclosed in $B_1(0)$ with $c_1 = (-0.35, 0.4)^\\top$, $c_2 = (-0.1, -0.45)^\\top$, $c_3 = (0.45, 0.1)^\\top$, $r_1 = r_2 = 0.3$, and $r_3 = 0.2$, the displayed formula writes the Born far-field pattern at equiangular directions $\\widehat{x}_m, d_n \\in S^1$ as $$u_B^\\infty(\\widehat{x}_m, d_n) = \\sum_{i=1}^3 \\sum_{l=1}^\\infty 2\\pi^2 (\\kappa r_i)^2 \\bigl(J_{l-1}^2(\\kappa r_i) - J_{l-2}(\\kappa r_i) J_l(\\kappa r_i)\\bigr) \\mathbf{e}_l^{c_i}(\\widehat{x}_m - d_n).$$ ¶ `Papers.arxiv_2606_05977.summable_threeDiscsSourceFormula_term` proves that the literal displayed series (`Papers.arxiv_2606_05977.threeDiscsSourceFormula`) is absolutely summable for every inclusion $i$, wavenumber $\\kappa$, and pair of directions, and `Papers.arxiv_2606_05977.equiangularDir_62_sub_63_ne_zero` verifies that at the Example 4.1 grid parameter $L = 125$ the adjacent equiangular directions at `Fin` indices `62` and `63` have a nonzero difference vector (so no origin convention for $\\arg$ is involved). ¶ `Papers.arxiv_2606_05977.threeDiscs_sourceFormula_ne_bornFarFieldPattern` proves under standard Lean axioms that at the Example 4.1 parameters $\\kappa = 30$ and $L = 125$, the real part of `threeDiscsSourceFormula` at indices `(62, 63)` exceeds $450$, whereas the norm of the true `bornFarFieldPattern` of `threeDiscsContrast` is strictly less than $380$, establishing that the two values are unequal.",
+  "subject": {
+    "location": {
+      "page": 17,
+      "rect": [0.11771, 0.61441, 0.7657, 0.01584]
+    },
+    "title": "Example 4.1",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "example-4.1@0"
+      }
+    }
+  },
+  "object": {
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2606.05977/Papers/arxiv_2606_05977/SamplingExamples.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [17]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

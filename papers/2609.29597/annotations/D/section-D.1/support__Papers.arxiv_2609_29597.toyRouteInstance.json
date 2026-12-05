@@ -1,0 +1,27 @@
+{
+  "note": "GDM's README table says: “Section 3.3, Figure 1 & Appendix D.1”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.toyRouteInstance",
+        "module": "Papers.arxiv_2609_29597.ContinuousAndTaxonomy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.toyRouteInstance",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L967-L975",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/ContinuousAndTaxonomy.lean"
+          },
+          "snippet": {
+            "line": 967,
+            "text": "noncomputable def toyRouteInstance : RoutingInstance (Fin 2) where\n  horizon := 12; arcLower := 0; arcUpper := 12; fleetBound := 1; capacity := 10; bpBound := 5\n  fleetCost := 0; demand := fun | .cust _ => 1 | _ => 0; service := fun _ ↦ 0\n  earliest := fun | .cust 0 => 4 | .cust 1 => 6 | _ => 0\n  latest := fun | .cust 0 => 9 | .cust 1 => 9 | _ => 12\n  arcs := {(.orig, .cust 0), (.cust 0, .cust 1), (.cust 1, .dest)}\n  ttf := fun i j ↦\n    if i = .orig ∧ j = .cust 0 then durationFun (selectedFun rushHourChain)\n    else durationFun (selectedFun constTwoChain)"
+          }
+        }
+      }
+    }
+  ]
+}

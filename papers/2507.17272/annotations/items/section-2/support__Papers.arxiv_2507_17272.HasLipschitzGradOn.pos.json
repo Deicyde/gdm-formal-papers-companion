@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.HasLipschitzGradOn.pos",
+        "module": "Papers.arxiv_2507_17272.Preliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.HasLipschitzGradOn.pos",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L158-L160"
+          },
+          "snippet": {
+            "line": 158,
+            "text": "theorem HasLipschitzGradOn.pos {n : ℕ} {C : Set (EuclideanSpace ℝ (Fin n))} {L : ℝ}\n    {f : EuclideanSpace ℝ (Fin n) → ℝ} (h : HasLipschitzGradOn C L f) : 0 < L :="
+          }
+        }
+      }
+    }
+  ]
+}

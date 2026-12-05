@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.expectedNetProfit",
+        "module": "Papers.arxiv_0902_3485.Model"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.expectedNetProfit",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L661-L663"
+          },
+          "snippet": {
+            "line": 661,
+            "text": "@[expose] noncomputable def expectedNetProfit (S₀ : Finset V) (r : ℝ)\n    (π : AdaptiveStrategy V M.Action) : ℝ :=\n  ∫ ω, netProfit M G S₀ r π ω ∂M.sampleMeasure V"
+          }
+        }
+      }
+    }
+  ]
+}

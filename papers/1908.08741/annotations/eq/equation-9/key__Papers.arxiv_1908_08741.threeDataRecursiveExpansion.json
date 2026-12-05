@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Explicit $d = 3$ recursive expansion (Equation (9), multiplicative form)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.threeDataRecursiveExpansion",
+        "module": "Papers.arxiv_1908_08741.LogScores"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.threeDataRecursiveExpansion"
+          },
+          "destination": {
+            "fragment": "L388-L485"
+          },
+          "snippet": {
+            "line": 388,
+            "text": "theorem threeDataRecursiveExpansion\n    (μ : Measure Ω) [IsFiniteMeasure μ] {D₁ D₂ D₃ H I : Set Ω}\n    (hD₁ : MeasurableSet D₁) (hD₂ : MeasurableSet D₂) (hD₃ : MeasurableSet D₃)\n    (hH : MeasurableSet H) (hI : MeasurableSet I)\n    (hD : μ (D₁ ∩ D₂ ∩ D₃ ∩ H ∩ I) ≠ 0) :\n    condProb μ (D₁ ∩ D₂ ∩ D₃) (H ∩ I) =\n      ((condProb μ D₁ (D₂ ∩ D₃ ∩ H ∩ I) *\n          (condProb μ D₂ (D₃ ∩ H ∩ I) * condProb μ D₃ (H ∩ I) *\n            condProb μ D₃ (D₂ ∩ H ∩ I) * condProb μ D₂ (H ∩ I)) ^ ((1 : ℝ) / 2)) *\n        (condProb μ D₂ (D₁ ∩ D₃ ∩ H ∩ I) *\n          (condProb μ D₁ (D₃ ∩ H ∩ I) * condProb μ D₃ (H ∩ I) *\n            condProb μ D₃ (D₁ ∩ H ∩ I) * condProb μ D₁ (H ∩ I)) ^ ((1 : ℝ) / 2)) *\n        (condProb μ D₃ (D₁ ∩ D₂ ∩ H ∩ I) *\n          (condProb μ D₁ (D₂ ∩ H ∩ I) * condProb μ D₂ (H ∩ I) *\n  …"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

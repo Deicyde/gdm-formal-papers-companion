@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.BetkeHenkWillsConjecture",
+        "module": "Papers.arxiv_2602_06662.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.BetkeHenkWillsConjecture"
+          },
+          "destination": {
+            "fragment": "L260-L264"
+          },
+          "snippet": {
+            "line": 260,
+            "text": "@[expose] def BetkeHenkWillsConjecture (d : ℕ) : Prop :=\n  ∀ (L : Submodule ℤ (EuclideanSpace ℝ (Fin d))) [DiscreteTopology L] [IsZLattice ℝ L]\n    (K : ConvexBody (EuclideanSpace ℝ (Fin d))),\n    IsOriginSymmetric K → 0 ∈ interior (K : Set (EuclideanSpace ℝ (Fin d))) →\n    BetkeHenkWillsHolds L K"
+          }
+        }
+      }
+    }
+  ]
+}

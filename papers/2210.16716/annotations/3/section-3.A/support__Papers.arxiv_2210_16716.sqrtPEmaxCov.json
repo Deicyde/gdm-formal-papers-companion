@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section III-A, line 157 (`S_EH = √P v_max v_max^H`): `sqrtPEmaxCov`, `erratum_emax_sqrtP_counterexample`.” GDM's correspondence table lists it as: Section III intro & Section III-A.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.sqrtPEmaxCov",
+        "module": "Papers.arxiv_2210_16716.WitnessesAndErrata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.sqrtPEmaxCov",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L947-L950",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/WitnessesAndErrata.lean"
+          },
+          "snippet": {
+            "line": 947,
+            "text": "noncomputable def sqrtPEmaxCov {NEH M : ℕ} (H_EH : Matrix (Fin NEH) (Fin M) ℂ) (P : ℝ) :\n    Matrix (Fin M) (Fin M) ℂ :=\n  ((Real.sqrt P : ℝ) : ℂ) •\n    Matrix.vecMulVec (dominantRightSingularVec H_EH) (star (dominantRightSingularVec H_EH))"
+          }
+        }
+      }
+    }
+  ]
+}

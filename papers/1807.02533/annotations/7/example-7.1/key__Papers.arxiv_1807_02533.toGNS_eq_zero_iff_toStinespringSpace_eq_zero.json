@@ -1,0 +1,58 @@
+{
+  "note": "GDM's docstring says: “Null-space agreement (Example 7.1)”",
+  "subject": [
+    {
+      "location": {
+        "page": 26,
+        "rect": [0.14013, 0.83756, 0.72197, 0.06339]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "example-7.1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 27,
+        "rect": [0.14013, 0.09746, 0.72197, 0.11173]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "example-7.1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.toGNS_eq_zero_iff_toStinespringSpace_eq_zero",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.toGNS_eq_zero_iff_toStinespringSpace_eq_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L149-L154"
+          },
+          "snippet": {
+            "line": 149,
+            "text": "theorem toGNS_eq_zero_iff_toStinespringSpace_eq_zero {A : Type*} [CStarAlgebra A]\n    [PartialOrder A] [StarOrderedRing A] (ω : A →ₚ[ℂ] ℂ) (a : A) :\n    ω.toGNS a = 0 ↔\n      (cpOfPositiveFunctional ω).toStinespringSpace (a ⊗ₜ[ℂ] (1 : ℂ)) = 0 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

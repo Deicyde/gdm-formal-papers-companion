@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_11187.hasDerivAt_half_log_avoid_pf",
+        "module": "Papers.arxiv_2204_11187.SecantIntegrals"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_11187.hasDerivAt_half_log_avoid_pf"
+          },
+          "destination": {
+            "fragment": "L278-L299"
+          },
+          "snippet": {
+            "line": 278,
+            "text": "theorem hasDerivAt_half_log_avoid_pf {u : ℝ} (hu1 : u ≠ 1) (hum1 : u ≠ -1) :\n    HasDerivAt (fun t => (1 / 2 : ℝ) * (2 * Real.log |1 + t| - Real.log |1 - t ^ 2|))\n      (1 - u ^ 2)⁻¹ u ∧\n    (1 / 2 : ℝ) * (2 * Real.log |1 + u| - Real.log |1 - u ^ 2|) =\n      (1 / 2 : ℝ) * Real.log |(1 + u) / (1 - u)| := by"
+          }
+        }
+      }
+    }
+  ]
+}

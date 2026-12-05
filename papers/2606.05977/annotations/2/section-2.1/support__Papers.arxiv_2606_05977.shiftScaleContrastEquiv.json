@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Subsection 2.1, Eqs. `(2.1)`–`(2.2)` (`\\label{eq:exp_coeff_FF}`, `\\label{eq:forward}`): `shiftScaleContrast`, `unshiftScaleContrast`, `shiftScaleContrastEquiv`, `bornDataMatrix`, `bornDataMatrixCLM`, `bornDataMatrix_eq_hilbertSchmidtRepr`, `bornDataMatrix_eq_integral_ball_arg`, `bornDataMatrix_eq_integral_ball`, `born…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.shiftScaleContrastEquiv",
+        "module": "Papers.arxiv_2606_05977.BornDataMatrix"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.shiftScaleContrastEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L239-L255"
+          },
+          "snippet": {
+            "line": 239,
+            "text": "def shiftScaleContrastEquiv (R : ℝ) (hR : 0 < R) (c : EuclideanSpace ℝ (Fin 2)) :\n    Lp ℂ 2 (volume.restrict (Metric.ball c R)) ≃L[ℂ] Lp ℂ 2 MeasureTheory.unitDiskMeasure :=\n  ContinuousLinearEquiv.equivOfInverse (shiftScaleContrast R hR c) (unshiftScaleContrast R hR c)\n    (fun q ↦ Lp.ext <| by\n      have hqmp := (memLp_of_measurePreserving_smul (inv_pos.mpr hR)\n        (measurePreserving_diskAffineInv hR c) (shiftScaleContrast R hR c q)).1\n      filter_upwards [coeFn_unshiftScaleContrast R hR c (shiftScaleContrast R hR c q),\n        hqmp.ae_eq_comp (coeFn_shiftScaleContrast R hR c q)] with z hz hcomp\n      simp only [Function.comp_apply] at hcomp\n      rw [hz, hcomp]; simp [smul_smul, mul_inv_cancel₀ hR.ne'])\n    (fun f ↦ Lp.ext <| by\n      have hqmp := (memLp_of_measurePreserving_smul hR (measurePreserving_diskAffine hR c)\n        (unshiftScaleContrast R hR c f)).1\n      filter_upwards [coeFn_shiftScaleContrast R hR c (unshiftScaleContrast R hR c f),\n        hqmp.ae_eq_comp (coeFn_unshiftScaleContrast R hR c f)] with y hy hcomp\n      simp only [Function.comp_apply, diskAffine] at hcomp\n      rw [hy, hcomp]; simp [smul_smul, inv_mul_cancel₀ hR.ne'])"
+          }
+        }
+      }
+    }
+  ]
+}

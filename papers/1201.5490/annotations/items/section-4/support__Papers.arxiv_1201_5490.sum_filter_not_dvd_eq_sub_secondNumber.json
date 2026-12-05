@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 4, Eqs. (4.2)–(4.5) (lines 1314–1367): `modifiedDirichletEulerNumber_eq_distribution_of_dvd`, `sum_filter_dvd_eq_modifiedDirichletEulerSecondNumber`, `modifiedDirichletEulerSecondNumber`, `sum_filter_not_dvd_eq_sub_secondNumber`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.sum_filter_not_dvd_eq_sub_secondNumber",
+        "module": "Papers.arxiv_1201_5490.PadicLInterpolation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.sum_filter_not_dvd_eq_sub_secondNumber",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L511-L549",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/PadicLInterpolation.lean"
+          },
+          "snippet": {
+            "line": 511,
+            "text": "theorem sum_filter_not_dvd_eq_sub_secondNumber {p : ℕ} [Fact p.Prime] (hp2 : p ≠ 2) {K : Type*}\n    [NormedField K] [IsUltrametricDist K] [NormedAlgebra ℚ_[p] K] [CompleteSpace K] {f : ℕ}\n    (hf : Odd f) (χ : DirichletCharacter K f) (q q_α w : K) (hq : ‖q - 1‖ < 1)\n    (hq_α : ‖1 - q_α‖ < Padic.expRadius p) (hw : ‖w - 1‖ < 1) {F : ℕ} (hF_odd : Odd F)\n    (hfF : f ∣ F) (hpF : p ∣ F) (n : ℕ) :\n    QAnalogue.qInt q_α F ^ n * ∑ a ∈ ((Finset.range F).filter (fun a ↦ ¬ p ∣ a)).attach,\n        (-1 : K) ^ a.1 * w ^ a.1 * twistedPrimitiveChar p χ n a.1 *\n          modifiedEulerPolyRat p hp2 (q ^ F) (q_α ^ F) (w ^ F)\n            (by simpa only [zpow_natCast] using PadicInt.norm_zpow_sub_one_lt_one hq F)\n            (Padic.norm_one_sub_pow_lt_expRadius hq_α F)\n            (by simpa only [zpow_natCast] using PadicInt.norm_zpow_sub_one_lt_one hw F)\n            n ((a.1 : ℚ) / F)\n            (norm_ratCast_div_mul_pow_lt hq_α a.1 hF_odd.pos.ne' dvd_rfl) =\n      QAnalogue.qInt (-q) F *\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

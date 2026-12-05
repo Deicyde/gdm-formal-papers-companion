@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 4.2 Theorem & Appendix A (`04_theoretical_understandings.tex:96-99`, `00_main.tex:317-340`, ): `numConnectedComponents`, `componentInterDist`, `HasInfiniteLipschitzOn`, `numConnectedComponents_image_le_of_continuousOn`, `infiniteLipschitz_of_lt_numConnectedComponents`, `infiniteLipschitz_of_lt_numConnectedComp…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.exists_pair_dist_ge_componentInterDist_of_lipschitz_curve",
+        "module": "Papers.arxiv_2210_12547.ConnectedComponentsLipschitz"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.exists_pair_dist_ge_componentInterDist_of_lipschitz_curve",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L289-L356",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.12547/Papers/arxiv_2210_12547/ConnectedComponentsLipschitz.lean"
+          },
+          "snippet": {
+            "line": 289,
+            "text": "theorem exists_pair_dist_ge_componentInterDist_of_lipschitz_curve\n    {X Z : Type*} [PseudoMetricSpace X] [PseudoMetricSpace Z]\n    {φ : X → Z} {Y : Set X} {γ : ℝ → X} {C : ℝ≥0}\n    (hγY : ∀ t ∈ Set.Icc (0 : ℝ) 1, γ t ∈ Y)\n    (hγLip : LipschitzOnWith C γ (Set.Icc (0 : ℝ) 1))\n    (hcomp :\n      (ConnectedComponents.mk ⟨φ (γ 0), ⟨γ 0, hγY 0 ⟨le_rfl, zero_le_one⟩, rfl⟩⟩ :\n        ConnectedComponents (φ '' Y)) ≠\n      ConnectedComponents.mk ⟨φ (γ 1), ⟨γ 1, hγY 1 ⟨zero_le_one, le_rfl⟩, rfl⟩⟩)\n    {ε : ℝ} (hε_pos : 0 < ε) :\n    ∃ y₁ ∈ Y, ∃ y₂ ∈ Y,\n      dist y₁ y₂ ≤ 2 * (C : ℝ) * ε ∧\n      componentInterDist (φ '' Y) ≤ dist (φ y₁) (φ y₂) := by"
+          }
+        }
+      }
+    }
+  ]
+}

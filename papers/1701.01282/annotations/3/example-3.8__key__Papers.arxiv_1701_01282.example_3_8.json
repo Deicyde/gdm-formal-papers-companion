@@ -1,0 +1,56 @@
+{
+  "id": "example-3.8",
+  "kind": "example",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Example 3.8” GDM's correspondence table lists it as: Example 3.8 (`L427-430`).",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.09804, 0.81313, 0.84205, 0.03956]
+      },
+      "title": "Example 3.8",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "example-3.8@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.example_3_8",
+        "module": "Papers.arxiv_1701_01282.GroupLike"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.example_3_8",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L498-L525",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/GroupLike.lean"
+          },
+          "snippet": {
+            "line": 498,
+            "text": "theorem example_3_8 :\n    IsGroupLikeOrderedSemigroup {x : ℝ // 0 < x} ∧\n      (∀ a : {x : ℝ // 0 < x}, (1 : ℝ) ≤ a.1 → a ∈ orderedIdempotents {x : ℝ // 0 < x}) ∧\n      (∀ (n : ℕ) (hn : 0 < n),\n        (⟨(n : ℝ), Nat.cast_pos.mpr hn⟩ : {x : ℝ // 0 < x}) ∈\n          orderedIdempotents {x : ℝ // 0 < x}) ∧\n      (orderedIdempotents {x : ℝ // 0 < x}).Infinite := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

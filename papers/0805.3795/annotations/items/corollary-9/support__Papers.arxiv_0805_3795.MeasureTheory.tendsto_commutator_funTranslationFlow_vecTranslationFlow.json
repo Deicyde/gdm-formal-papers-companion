@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “§2 (Remark 4, Remark 5), §4 (4D non-density), §5 (flows & Corollary 9)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.tendsto_commutator_funTranslationFlow_vecTranslationFlow",
+        "module": "Papers.arxiv_0805_3795.SignalApplications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.tendsto_commutator_funTranslationFlow_vecTranslationFlow",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L264-L299"
+          },
+          "snippet": {
+            "line": 264,
+            "text": "theorem tendsto_commutator_funTranslationFlow_vecTranslationFlow\n    (f : Lp ℝ 2 (volume : Measure ℝ)) :\n    Tendsto\n      (fun t : ℝ ↦\n        (1 / t ^ 2) •\n          (funTranslationFlow t (vecTranslationFlow (gaussianTranslateLp 0) t f) -\n            vecTranslationFlow (gaussianTranslateLp 0) t (funTranslationFlow t f)))\n      (nhdsWithin 0 {0}ᶜ) (𝓝 (gaussianDerivLp 1)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

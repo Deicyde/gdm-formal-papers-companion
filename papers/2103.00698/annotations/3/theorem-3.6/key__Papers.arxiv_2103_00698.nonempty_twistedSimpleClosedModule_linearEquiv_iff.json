@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Theorem 3.6(2) (`\\label{Irrrep1}`, `main.tex` line 493)” GDM's correspondence table lists it as: Theorem 3.6(1)–(5) (L487–553) & FP (L578).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.nonempty_twistedSimpleClosedModule_linearEquiv_iff",
+        "module": "Papers.arxiv_2103_00698.TwistedSimpleModules"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.nonempty_twistedSimpleClosedModule_linearEquiv_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1000-L1015"
+          },
+          "snippet": {
+            "line": 1000,
+            "text": "theorem nonempty_twistedSimpleClosedModule_linearEquiv_iff\n    {c d : Path (@WeightedRoseQuiver.base n) WeightedRoseQuiver.base}\n    (hc : IsSpecialClosedPath hn c) (hd : IsSpecialClosedPath hn d)\n    {f g : Polynomial K} (hf : IsConstOneIrreducible f) (hg : IsConstOneIrreducible g)\n    (p q : anickRoseSubalgebra K hn) :\n    Nonempty (TwistedSimpleClosedModule K hn c f p ≃ₗ[\n        RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver n)]\n      TwistedSimpleClosedModule K hn d g q) ↔\n      f = g ∧ c = d ∧\n        ∃ r : RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver n),\n          p.1 - q.1 = r * evalClosedPathVal K c f := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

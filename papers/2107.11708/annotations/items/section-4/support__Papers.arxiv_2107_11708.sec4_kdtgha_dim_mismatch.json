@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “**Section 4 Eq. (27) (`HrGH.tex` line 961)**: `sec4_kdtgha_dim_mismatch`, `sec4WitnessDf`, `sec4_kdtgha_lit_counterexample`, `sec4_kdtgha_repaired`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.sec4_kdtgha_dim_mismatch",
+        "module": "Papers.arxiv_2107_11708.Errata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.sec4_kdtgha_dim_mismatch",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L537-L540",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/Errata.lean"
+          },
+          "snippet": {
+            "line": 537,
+            "text": "theorem sec4_kdtgha_dim_mismatch :\n    (2 + 1 : ℕ) ≠ 1 + 2 + 1 ∧\n      ∀ {nlin m2 ma : ℕ}, 0 < nlin → m2 + ma ≠ nlin + m2 + ma :="
+          }
+        }
+      }
+    }
+  ]
+}

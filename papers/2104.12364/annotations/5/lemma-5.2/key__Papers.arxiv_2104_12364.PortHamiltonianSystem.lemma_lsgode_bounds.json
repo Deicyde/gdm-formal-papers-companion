@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Uniform two-sided exponential bounds (Lemma 5.2 of Jacob–Zwart) for `0 ≤ τ ≤ ζ ≤ 1`” GDM's formalization note: **Duhamel integral sign and domain-ordering condition in Lemma 5.2** (`JaZw20.tex:526-544`, `arXiv:2104.12364v1`)",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2104_12364.PortHamiltonianSystem.lemma_lsgode_bounds",
+        "module": "Papers.arxiv_2104_12364.Section5ODE"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2104_12364.PortHamiltonianSystem.lemma_lsgode_bounds"
+          },
+          "destination": {
+            "fragment": "L1101-L1343",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2104.12364/Papers/arxiv_2104_12364/Section5ODE.lean"
+          },
+          "snippet": {
+            "line": 1101,
+            "text": "theorem lemma_lsgode_bounds :\n    ∃ M M_low c₀ c_low : ℝ, 0 < M ∧ 0 < M_low ∧ 0 ≤ c₀ ∧ 0 ≤ c_low ∧\n      ∀ (s : ℂ) (ζ τ : ℝ), 0 ≤ τ → τ ≤ ζ → ζ ≤ 1 →\n        ∀ v : EuclideanSpace ℂ (Fin n),\n          M_low * Real.exp (-|s.re| * c_low * (ζ - τ)) * ‖v‖ ≤ ‖sys.propagator s ζ τ v‖ ∧\n          ‖sys.propagator s ζ τ v‖ ≤ M * Real.exp (|s.re| * c₀ * (ζ - τ)) * ‖v‖ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

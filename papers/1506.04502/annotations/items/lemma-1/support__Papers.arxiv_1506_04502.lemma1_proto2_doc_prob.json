@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…ointwise probability form of **Lemma 1** for Protocol 2 (`main.tex:369, 491-492`).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1506_04502.lemma1_proto2_doc_prob",
+        "module": "Papers.arxiv_1506_04502.Security"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1506_04502.lemma1_proto2_doc_prob",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L209-L213",
+            "href": "https://github.com/google-deepmind/formal-papers-2015/blob/d1a09f942eaaff36124e16b989eb6fd3aa29d7e9/arxiv/1506.04502/Papers/arxiv_1506_04502/Security.lean"
+          },
+          "snippet": {
+            "line": 209,
+            "text": "theorem lemma1_proto2_doc_prob {d : ℕ} {Doc Addr : Type*} (C : Channel Doc)\n    (f : BitVec d × Doc → Bool) (addr1 addr2 : Addr) (m : Bool) (N : BitVec d) (h : List Doc)\n    (t : ℕ) (doc : Doc) :\n    ((proto2EmbedOneBitPMF C f addr1 addr2 m N h t).map extractDocument) doc = C h doc :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

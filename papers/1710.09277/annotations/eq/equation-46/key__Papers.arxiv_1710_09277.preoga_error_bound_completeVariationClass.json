@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Pre-OGA error bound (`\\label{poganeb}`, eq”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.preoga_error_bound_completeVariationClass",
+        "module": "Papers.arxiv_1710_09277.ErrorBounds"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.preoga_error_bound_completeVariationClass"
+          },
+          "destination": {
+            "fragment": "L1088-L1123"
+          },
+          "snippet": {
+            "line": 1088,
+            "text": "theorem preoga_error_bound_completeVariationClass {D : Set H} (hD : IsUnitDictionary D)\n    {N : ℝ} (hN : 0 < N) {f : H} (hf : f ∈ completeVariationClass D N)\n    {ψ : ℕ → H} (hwpre : IsWPreOGARealization D (fun _ ↦ 1) f ψ) (n : ℕ)\n    (hdom : ∀ k < n, ∀ B ∈ completeDictionary D,\n      ‖⟪B, orthoRemainder ψ f k⟫_ℂ‖ ≤\n        ⨆ d : D, ‖⟪preOrthogonalCandidate (prefixSpan ψ k) (d : H),\n          orthoRemainder ψ f k⟫_ℂ‖) :\n    ‖orthoRemainder ψ f n‖ ≤ N / Real.sqrt ((n : ℝ) + 1) := by"
+          }
+        }
+      }
+    }
+  ]
+}

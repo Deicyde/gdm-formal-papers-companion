@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.opStHom_tfae_of_unitary",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.opStHom_tfae_of_unitary"
+          },
+          "destination": {
+            "fragment": "L403-L426"
+          },
+          "snippet": {
+            "line": 403,
+            "text": "theorem opStHom_tfae_of_unitary {A : CAlg.{u}} (X Y : OCP.{u, v} A)\n    (T : X.space →L[ℂ] Y.space) (hT : Isometry T) (hTadj : Isometry T.adjoint) :\n    List.TFAE\n      [ ∀ a : A, adjointActionCP T (X.map a) = Y.map a,\n        ∀ a : A, T.comp (X.map a) = (Y.map a).comp T,\n        ∀ a : A, X.map a = adjointActionCP T.adjoint (Y.map a) ] := by"
+          }
+        }
+      }
+    }
+  ]
+}

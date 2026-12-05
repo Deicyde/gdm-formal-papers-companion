@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section III.B (`preprint_pre.tex:428–543`, Eqs. (43)–(46))” GDM's formalization notes: ### 3. Symmetric Single-Tip Transformed Growth Factor (Eq. (46), `preprint_pre.tex:452-454`) ¶ **Compiled source statement**: In Eq. (46) (`preprint_pre.tex:452-454`), substituting the symmetric single-tip data ($N = 3$, $a_1 = -a$, $a_2 = 0$, $a_3 = a$, $d_2 = -1$, $d_1 = d_3 = 1/2$) into Eq. (39) (`preprint_pre.tex:409`) and Eq. (40) (`preprint_pre.tex:414`), the text writes $$\\tilde{d}(t) = \\frac{\\pi}{2} \\tan\\!\\left[\\frac{\\pi}{2} a(t)\\right] = \\frac{\\pi}{2}\\frac{\\tilde{a}(t)}{\\sqrt{1 - \\tilde{a}^2(t)}}.$$",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.symmetricTwoInterface_transformedGrowthFactors_symm",
+        "module": "Papers.arxiv_1107_1915.InterfaceExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.symmetricTwoInterface_transformedGrowthFactors_symm",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L791-L892",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/InterfaceExamples.lean"
+          },
+          "snippet": {
+            "line": 791,
+            "text": "theorem symmetricTwoInterface_transformedGrowthFactors_symm\n    (b₀ b₁ b₂ dOuter dTip dInner : ℝ)\n    (h1 : dOuter + dTip + dInner = 0)\n    (h2 : b₂ * dOuter + b₁ * dTip + b₀ * dInner = 0) :\n    let a : Fin 6 → ℝ := ![-b₂, -b₁, -b₀, b₀, b₁, b₂]\n    let d : Fin 6 → ℝ := ![dOuter, dTip, dInner, dInner, dTip, dOuter]\n    let dTilde := transformedGrowthFactorVec a d\n    dTilde 5 = dTilde 0 ∧ dTilde 4 = dTilde 1 ∧ dTilde 3 = dTilde 2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…odification naturality for the counit $m : \\mathbf{Stine} \\circ \\mathbf{rest} \\Rrightarrow \\mathrm{id}_{\\mathbf{AnRep}}$ (Equation (5.50), Theorem 5.8 step (vi)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.counit_mod_naturality",
+        "module": "Papers.arxiv_1807_02533.StinespringAdjunction"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.counit_mod_naturality",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L638-L701",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringAdjunction.lean"
+          },
+          "snippet": {
+            "line": 638,
+            "text": "theorem counit_mod_naturality {A B : CAlg.{u}ᵒᵖ} (f : A ⟶ B) :\n    AnRepFunctor.{u, v}.toOplaxFunctor'.map ⟨f⟩ ◁\n        (counitAnRep.{u, v} B.unop).toCatHom₂ ≫\n      (OplaxTrans.id AnRepFunctor.{u, v}.toOplaxFunctor').naturality ⟨f⟩ =\n    (restAnRepStrongTrans.{u, v}.toOplax ≫ stineOplaxTrans.{u, v}).naturality ⟨f⟩ ≫\n      (counitAnRep.{u, v} A.unop).toCatHom₂ ▷\n        AnRepFunctor.{u, v}.toOplaxFunctor'.map ⟨f⟩ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

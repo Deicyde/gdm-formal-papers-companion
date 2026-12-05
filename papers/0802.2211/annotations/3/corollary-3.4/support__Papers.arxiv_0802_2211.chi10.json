@@ -1,0 +1,60 @@
+{
+  "note": "GDM's README table says: “Explicit `χ₁₀`, `H₂₀`, `Z = Z₀ + Z_r` (`Lemma 3.7`, `Corollaries 3.4`–`3.5`)” GDM's formalization note: **Spurious factor `i` in `H₂₀(ψ, ψ̄)`** (`BambusiCaratiPenati.tex:1582–1597` `Corollary 3.4`, `(3.72)`, `arXiv:0802.2211v1`): Substituting `i η_j = ψ̄_j` into the unnumbered `(ξ, η)` expansion directly following `(3.69)` (`BambusiCaratiPenati.tex:1530–1536`) leaves spurious factors `i` on the `ψ³ ψ̄` and `ψ ψ̄³` terms in `(3.72)` (making `(3.72)` non-real in general). Repaired in `hamH20PBC_eq_sum_psi` and `hamH20_eq_sum_psi_of_isSkewSymmetric`. Verified in `Papers.arxiv_0802_2211.erratum_08_corollary_3_4_spurious_i` (refuting compiled `Corollary 3.4`, `(3.72)`).",
+  "subject": [
+    {
+      "location": {
+        "page": 21,
+        "rect": [0.21569, 0.77609, 0.56863, 0.11616]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-3.4@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 22,
+        "rect": [0.21569, 0.15909, 0.56863, 0.06987]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-3.4@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.chi10",
+        "module": "Papers.arxiv_0802_2211.KleinGordonExplicitChi1"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.chi10",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L148-L150",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/KleinGordonExplicitChi1.lean"
+          },
+          "snippet": {
+            "line": 148,
+            "text": "noncomputable def chi10 {N : ℕ} {s σ : ℝ} (α : ℝ) (z : PhaseSpace N s σ) : ℝ :=\n  -(α / 9) * ∑ j : LatticeIdx N,\n    stepSeq j.1 * (2 * toSiteSeq z.1 j ^ 3 + 3 * toSiteSeq z.1 j * toSiteSeq z.2 j ^ 2)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

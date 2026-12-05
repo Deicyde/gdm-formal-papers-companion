@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.continuationBFGSIter",
+        "module": "Papers.arxiv_2011_09985.SmoothingPenalty"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.continuationBFGSIter",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L843-L854"
+          },
+          "snippet": {
+            "line": 843,
+            "text": "noncomputable def continuationBFGSIter {Z : Type*} (innerSolve : ℝ → ℝ → Z → Z)\n    (fHat : Z → ℝ) (α ε_out σβ σγ : ℝ) (l_max : ℕ) :\n    ℕ → Z → ℝ → ℝ → ℕ → Z × ℝ × ℝ × ℕ\n  | 0, z, β, γ, l => (z, β, γ, l)\n  | rem + 1, z, β, γ, l =>\n      by\n        classical\n        exact if l ≤ l_max ∧ ε_out ≤ |fHat z - α| then\n          continuationBFGSIter innerSolve fHat α ε_out σβ σγ l_max rem\n            (innerSolve β γ z) (σβ ^ (l + 1) * β) (σγ ^ (l + 1) * γ) (l + 1)\n        else\n          (z, β, γ, l)"
+          }
+        }
+      }
+    }
+  ]
+}

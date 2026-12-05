@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Theorem 2 (`\\label{lem:twocoupon}`, `main.tex:1138-1140`)” GDM's correspondence table lists it as: Theorem 2 (`main.tex:1138-1140`): NP-hardness of optimal two-coupon `ICM` pricing. GDM's formalization note: **Regularity hypothesis in Appendix 6.1 / Lemma 8 (`main.tex:1014, 1020-1022, 1042, 1108-1132`, `arXiv:0902.3485v1`):** The proof of Lemma 8 (`main.tex:1042, 1126-1128`) assumes every vertex $v \\in V_1$ has exact degree $d$ in $G'$, whereas the setup (`main.tex:1014, 1059`) states only bounded degree $d$. Without $d$-regularity, Lemma 8 does not hold: on an explicit 11-vertex graph of maximum degree $4$, a non-minimum vertex cover of size $4$ strictly outperforms the unique minimum vertex cover of size $3$ (witness: `Papers.arxiv_0902_3485.lemma8_fails_nonregular_bounded_degree`). We therefore prove Lemma 8 (`fourLayer_opt_isMinVertexCover` and `fourLayer_optNonAdaptiveRevenue_eq`) for $d$-regular graphs ($d \\ge 1$) and compose the NP-hardness reduction for Theorem 2 (`twoCouponOptimalStrategy_npHard`) with an explicit polynomial-time $4$-regularization (`FourRegularize.fourRegularize`, using two copies of $H$ linked by `K_{3,4} + (2,3)` gadgets) starting from `ThreeSATThree`. Two minor typographical slips in Appendix 6.1—the swapped `< p` / `≥ p` branches in `main.tex:1020-1022` (compared to the prose at `main.tex:1029-1030`) and \"minimized\" for \"maximized\" at `main.tex:1131`—are likewise aligned with the intended definitions in `twoCouponCostFn` and `fourLayer_opt_isMinVertexCover`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.twoCouponOptimalStrategy_npHard",
+        "module": "Papers.arxiv_0902_3485.Hardness"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.twoCouponOptimalStrategy_npHard",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1170-L1174"
+          },
+          "snippet": {
+            "line": 1170,
+            "text": "theorem twoCouponOptimalStrategy_npHard :\n    NPHard encTwoCouponPricingInstance TwoCouponOptimalStrategy :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

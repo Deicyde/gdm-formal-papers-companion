@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Eqs. (7a)–(8) (lines 393–419): `DiscreteStorageSchedule`, `IsDiscreteStorageFeasible`, `IsDiscreteStorageFeasible.level_le_endEnergy_of_out_pos`, `IsDiscreteStorageFeasible.endEnergy_le_level_of_in_pos`, `IsDiscreteStorageFeasible.in_eq_zero_of_level_zero`, `IsDiscreteStorageFeasible.out_eq_zero_at_maxEnergy_of_no_inf…” GDM's correspondence table lists it as: Sec. 3, Eqs. (5a)–(8) & 5-level grid (lines 349–433).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsDiscreteStorageFeasible.level_le_endEnergy_of_out_pos",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsDiscreteStorageFeasible.level_le_endEnergy_of_out_pos",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L599-L603"
+          },
+          "snippet": {
+            "line": 599,
+            "text": "theorem IsDiscreteStorageFeasible.level_le_endEnergy_of_out_pos {N T : ℕ} {g : StorageGrid N}\n    {s : DiscreteStorageSchedule N T} (h : IsDiscreteStorageFeasible g s)\n    {n : Fin N} {t : Fin T} (hn : 0 < g.levelEnergy n) (hp : 0 < s.pOut n t) :\n    g.levelEnergy n ≤ s.energy t.succ :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

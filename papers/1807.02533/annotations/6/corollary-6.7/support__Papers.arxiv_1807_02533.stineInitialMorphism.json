@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…anonical initial morphism `(stineRep A X) ⟶ S` in `StinespringRep X` with Hilbert map `S.counitMap` (Corollary 6.7).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stineInitialMorphism",
+        "module": "Papers.arxiv_1807_02533.UniversalProperties"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stineInitialMorphism",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L456-L461"
+          },
+          "snippet": {
+            "line": 456,
+            "text": "noncomputable def stineInitialMorphism {A : CAlg.{u}} {X : OCP.{u, v} A}\n    (S : StinespringRep X) : stineRep A X ⟶ S where\n  hilbertHom := S.counitMap\n  intertwine := S.counitMap_intertwine\n  anchor_comm := S.counitMap_anchor_comm\n  anchor_adjoint_comm := S.counitMap_anchor_adjoint_comm"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

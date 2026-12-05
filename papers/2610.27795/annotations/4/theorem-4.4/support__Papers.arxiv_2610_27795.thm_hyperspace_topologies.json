@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.thm_hyperspace_topologies",
+        "module": "Papers.arxiv_2610_27795.Hyperspace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.thm_hyperspace_topologies"
+          },
+          "destination": {
+            "fragment": "L218-L220"
+          },
+          "snippet": {
+            "line": 218,
+            "text": "theorem thm_hyperspace_topologies :\n    relFellTop = restrWijsmanTop ∧ restrWijsmanTop = dFinTop :="
+          }
+        }
+      }
+    }
+  ]
+}

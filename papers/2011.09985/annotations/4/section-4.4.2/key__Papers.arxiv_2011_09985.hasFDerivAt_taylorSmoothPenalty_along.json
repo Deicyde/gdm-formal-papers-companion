@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Section 4.4.2 (chain rules)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.hasFDerivAt_taylorSmoothPenalty_along",
+        "module": "Papers.arxiv_2011_09985.TaylorBlockGrads"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.hasFDerivAt_taylorSmoothPenalty_along",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L612-L859",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/TaylorBlockGrads.lean"
+          },
+          "snippet": {
+            "line": 612,
+            "text": "theorem hasFDerivAt_taylorSmoothPenalty_along {Mf Nf : ℕ}\n    {f : U × M × Z → ℝ} {R : U × M × Z → StrongDual ℝ V}\n    (Cinv : M →L[ℝ] StrongDual ℝ M) (mBar : M) (mSamples : Fin Mf → M) (β γ α : ℝ)\n    {uPath : X → U} {vFPath : X → V} {lamFPath : Fin Nf → X → ℝ} {psiFPath : Fin Nf → X → M}\n    {zPath : X → Z} {Du : X →L[ℝ] U} {DvF : X →L[ℝ] V}\n    {DlamF : Fin Nf → StrongDual ℝ X} {DpsiF : Fin Nf → X →L[ℝ] M} {Dz : X →L[ℝ] Z} {x₀ : X}\n    (hf : ContDiffAt ℝ 2 f (uPath x₀, mBar, zPath x₀))\n    (hR : ContDiffAt ℝ 2 R (uPath x₀, mBar, zPath x₀))\n    (hu : HasFDerivAt uPath Du x₀) (hvF : HasFDerivAt vFPath DvF x₀)\n    (hlamF : ∀ n, HasFDerivAt (lamFPath n) (DlamF n) x₀)\n    (hpsiF : ∀ n, HasFDerivAt (psiFPath n) (DpsiF n) x₀)\n    (hz : HasFDerivAt zPath Dz x₀) :\n    let u₀ := uPath x₀\n    let vF₀ := vFPath x₀\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

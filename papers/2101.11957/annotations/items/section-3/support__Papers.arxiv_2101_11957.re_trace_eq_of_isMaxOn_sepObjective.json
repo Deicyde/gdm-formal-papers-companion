@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.re_trace_eq_of_isMaxOn_sepObjective",
+        "module": "Papers.arxiv_2101_11957.SystemModel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.re_trace_eq_of_isMaxOn_sepObjective",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L793-L908"
+          },
+          "snippet": {
+            "line": 793,
+            "text": "theorem re_trace_eq_of_isMaxOn_sepObjective {Ntr Ntc K : ℕ} {ρ : ℝ} {μ : Fin K → ℝ}\n    {h : Fin K → Fin Ntc → ℂ} {f : Fin K → Fin Ntr → ℂ} {a₁ : Fin Ntr → ℂ} {a₂ : Fin Ntc → ℂ}\n    {Pr Pc : ℝ} {Popt : Matrix (Fin Ntc) (Fin K) ℂ} {Rxopt : Matrix (Fin Ntr) (Fin Ntr) ℂ}\n    (hK : 0 < K) (hPc : 0 < Pc) (hρ : 0 ≤ ρ) (hμ : ∀ k, 0 ≤ μ k) (ha₂ : a₂ ≠ 0)\n    (hfeas : IsSepFeasible Ntr Ntc K Pr Pc Popt Rxopt)\n    (hmax : IsMaxOn (fun x ↦ sepObjective ρ μ h f a₁ a₂ x.1 x.2)\n      {x | IsSepFeasible Ntr Ntc K Pr Pc x.1 x.2} (Popt, Rxopt)) :\n    ((Popt * Poptᴴ).trace).re = Pc := by"
+          }
+        }
+      }
+    }
+  ]
+}

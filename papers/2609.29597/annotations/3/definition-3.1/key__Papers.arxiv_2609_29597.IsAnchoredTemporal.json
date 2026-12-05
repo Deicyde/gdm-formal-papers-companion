@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.IsAnchoredTemporal",
+        "module": "Papers.arxiv_2609_29597.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.IsAnchoredTemporal",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L497-L497"
+          },
+          "snippet": {
+            "line": 497,
+            "text": "def IsAnchoredTemporal (a : ℝ) (f : ℝ →. ℝ) : Prop := IsOuterTemporal a f ∧ IsInnerTemporal a f"
+          }
+        }
+      }
+    }
+  ]
+}

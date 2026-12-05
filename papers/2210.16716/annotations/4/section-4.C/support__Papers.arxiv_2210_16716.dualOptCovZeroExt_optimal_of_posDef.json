@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section IV-C (`\\label{prop2}`, `\\eqref{P1_opt}`): `exists_isMaxOn_p1Feasible`, `prop2_optimal_p1Feasible_iff_nullspaceCompletionFeasible`, `exists_prop2_optimal_p1Feasible_of_slater`, `dualOptCovZeroExt_optimal_of_posDef`, `dualOptCovZeroExt_p1Feasible_optimal_of_posDef`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.dualOptCovZeroExt_optimal_of_posDef",
+        "module": "Papers.arxiv_2210_16716.ParetoAndDuality"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.dualOptCovZeroExt_optimal_of_posDef",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L374-L410",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/ParetoAndDuality.lean"
+          },
+          "snippet": {
+            "line": 374,
+            "text": "theorem dualOptCovZeroExt_optimal_of_posDef {NID NEH M : ℕ} (NS : ℕ)\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    (theta : ℝ) (alpha : ℂ) (L : ℕ) {sigmaSSq sigmaIDSq P GammaEH GammaS : ℝ}\n    (hsigmaID : 0 < sigmaIDSq)\n    (hslater : ∃ S₀, IsP1SlaterPoint NS H_EH theta alpha L sigmaSSq P GammaEH GammaS S₀)\n    {lam_star nu_star : ℝ} {Z_star : Matrix (Fin 2) (Fin 2) ℂ}\n    (hd : (lam_star, nu_star, Z_star) ∈ p1DualDomain NS H_ID H_EH theta)\n    (hgap : p1DualFunc NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P GammaEH GammaS\n      lam_star nu_star Z_star =\n      p1SchurOptVal NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P GammaEH GammaS)\n    (hD_pd : (compositeMatrix NS H_EH theta lam_star nu_star Z_star).PosDef) :\n    let hDh := hD_pd.isHermitian\n    dualOptCovZeroExt H_ID sigmaIDSq hDh ∈\n      p1SchurFeasible NS H_EH theta alpha L sigmaSSq P GammaEH GammaS ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

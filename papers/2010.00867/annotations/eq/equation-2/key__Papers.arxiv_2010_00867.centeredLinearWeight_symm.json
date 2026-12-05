@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.centeredLinearWeight_symm",
+        "module": "Papers.arxiv_2010_00867.StencilInterpolation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.centeredLinearWeight_symm",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L608-L643"
+          },
+          "snippet": {
+            "line": 608,
+            "text": "theorem centeredLinearWeight_symm {r : ℕ} {ξ : ℤ} (hr : 1 ≤ r) (hξ₁ : 1 ≤ ξ)\n    (hξ₂ : ξ ≤ (r : ℤ)) :\n    centeredLinearWeight r (-ξ) = centeredLinearWeight r (ξ - 1) := by"
+          }
+        }
+      }
+    }
+  ]
+}

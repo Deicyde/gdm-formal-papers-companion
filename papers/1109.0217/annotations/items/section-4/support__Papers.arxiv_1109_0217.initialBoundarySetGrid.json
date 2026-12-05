@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.initialBoundarySetGrid",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.initialBoundarySetGrid"
+          },
+          "destination": {
+            "fragment": "L225-L227"
+          },
+          "snippet": {
+            "line": 225,
+            "text": "noncomputable def initialBoundarySetGrid {d : ℕ} {N : Fin d → ℕ} (ε : ℝ)\n    (f : (∀ a : Fin d, Fin (N a)) → ℝ) : Finset (∀ a : Fin d, Fin (N a)) :=\n  Finset.univ.filter fun j ↦ ε ≤ discreteGradL1NormGrid f j"
+          }
+        }
+      }
+    }
+  ]
+}

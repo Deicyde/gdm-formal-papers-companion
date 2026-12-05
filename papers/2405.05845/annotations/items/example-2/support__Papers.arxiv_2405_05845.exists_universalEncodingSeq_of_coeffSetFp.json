@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “**Section III-B, Def. 2**, **Example 2**, **Lemma 1**, **Theorem 3**, **Section IV** complexity evaluations”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.exists_universalEncodingSeq_of_coeffSetFp",
+        "module": "Papers.arxiv_2405_05845.CoefficientComplexity"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.exists_universalEncodingSeq_of_coeffSetFp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L619-L623"
+          },
+          "snippet": {
+            "line": 619,
+            "text": "theorem exists_universalEncodingSeq_of_coeffSetFp {p : ℕ} (hp : Nat.Prime p) (hp2 : 2 < p)\n    {α β : ℝ} (hfeas : IsFeasiblePair (coeffSetFp p) α β) :\n    ∃ (k n : ℕ → ℕ) (M : ∀ i, Matrix (Fin (k i)) (Fin (n i)) ℝ),\n      IsUniversalEncodingSeq α (fun A ↦ (pComplexity p A : ℝ) * β) k n M :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

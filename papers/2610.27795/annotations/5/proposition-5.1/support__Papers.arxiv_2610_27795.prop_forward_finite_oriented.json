@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.prop_forward_finite_oriented",
+        "module": "Papers.arxiv_2610_27795.Concentration"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.prop_forward_finite_oriented"
+          },
+          "destination": {
+            "fragment": "L358-L368"
+          },
+          "snippet": {
+            "line": 358,
+            "text": "theorem prop_forward_finite_oriented (X Y : MMClass) {T : MMClass} (hT : T.IsFinite) :\n    |X.orientedBoxDist T - Y.orientedBoxDist T| ≤ (T.supportCard : ℝ) * X.obsDist Y := by"
+          }
+        }
+      }
+    }
+  ]
+}

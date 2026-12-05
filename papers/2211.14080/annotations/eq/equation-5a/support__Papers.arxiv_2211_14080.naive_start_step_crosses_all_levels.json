@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Sec. 3, Eqs. (5a)–(8) & 5-level grid (lines 349–433)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.naive_start_step_crosses_all_levels",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.naive_start_step_crosses_all_levels",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L794-L872"
+          },
+          "snippet": {
+            "line": 794,
+            "text": "theorem naive_start_step_crosses_all_levels :\n    ∃ (g : StorageGrid 5) (s : DiscreteStorageSchedule 5 1),\n      g.IsWellFormed ∧\n      g.maxEnergy = 10 ∧\n      IsNaiveStartStepFeasible g s ∧\n      ¬ IsDiscreteStorageFeasible g s ∧\n      s.energy 0 = g.maxEnergy ∧\n      s.energy 1 = 0 ∧\n      0 < s.pOut (Fin.last 4) 0 ∧\n      (∀ n : Fin 5, n ≠ Fin.last 4 → s.pOut n 0 = 0) ∧\n      (∀ n : Fin 5, s.pIn n 0 = 0) ∧\n      (∀ n : Fin 5, 0 < g.levelEnergy n →\n        s.energy 1 < g.levelEnergy n ∧ g.levelEnergy n ≤ s.energy 0) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

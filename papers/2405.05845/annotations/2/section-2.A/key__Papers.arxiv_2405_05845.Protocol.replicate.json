@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.Protocol.replicate",
+        "module": "Papers.arxiv_2405_05845.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.Protocol.replicate",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L347-L398"
+          },
+          "snippet": {
+            "line": 347,
+            "text": "noncomputable def Protocol.replicate {A : Set ℝ} {m n₀ ℓ₀ : ℕ}\n    (P : Protocol A m n₀ ℓ₀) (t : ℕ) : Protocol A (t * m) (t * n₀) (t * ℓ₀) where\n  encodingMatrix := replicateMatrix t P.encodingMatrix\n  isSystematic := by\n    intro r\n    let b : Fin t := (finProdFinEquiv.symm r).1\n    let i : Fin m := (finProdFinEquiv.symm r).2\n    obtain ⟨j, hj⟩ := P.isSystematic i\n    refine ⟨finProdFinEquiv (b, j), fun x ↦ ?_⟩\n    rw [vecMul_replicateMatrix_apply, hj]\n    have hbi : (b, i) = finProdFinEquiv.symm r := Prod.mk.eta\n    rw [hbi, Equiv.apply_symm_apply]\n  recover := by\n    classical\n    intro w hw\n    have hblock : ∀ b : Fin t, CanRecoverWithinAccess P.encodingMatrix ℓ₀\n        (fun i : Fin m ↦ w (finProdFinEquiv (b, i))) :=\n      fun b ↦ P.recover _ fun i ↦ hw (finProdFinEquiv (b, i))\n    choose S_b hS_b c_b hc_b using hblock\n    let emb (b : Fin t) : Fin n₀ ↪ Fin (t * n₀) :=\n      ⟨fun j ↦ finProdFinEquiv (b, j), fun j₁ j₂ h ↦\n        (Prod.ext_iff.mp (finProdFinEquiv.injective h)).2⟩\n    let S : Finset (Fin (t * n₀)) := Finset.univ.biUnion fun b : Fin t ↦ (S_b b).map (emb b)\n    refine ⟨S, ?_, fun col ↦ c_b (finProdFinEquiv.symm col).1 (finProdFinEquiv.symm col).2,\n      fun x ↦ ?_⟩\n    · calc\n        S.card ≤ ∑ b : Fin t, ((S_b b).map (emb b)).card := Finset.card_biUnion_le\n        _ = ∑ b : Fin t, (S_b b).card := by simp\n        _ ≤ ∑ _b : Fin t, ℓ₀ := Finset.sum_le_sum fun b _ ↦ hS_b b\n        _ = t * ℓ₀ := by simp\n    · have hdisj : ((Finset.univ : Finset (Fin t)) : Set (Fin t)).PairwiseDisjoint\n          (fun b : Fin t ↦ (S_b b).map (emb b)) := by\n        intro b₁ _ b₂ _ hne\n        refine Finset.disjoint_left.mpr ?_\n        intro col h₁ h₂\n        rcases Finset.mem_map.mp h₁ with ⟨j₁, -, rfl⟩\n        rcases Finset.mem_map.mp h₂ with ⟨j₂, -, h₂eq⟩\n        have hpair := finProdFinEquiv.injective h₂eq\n        exact hne (Prod.ext_iff.mp hpair).1.symm\n      rw [Finset.sum_biUnion hdisj]\n      have hdot : w ⬝ᵥ x = ∑ b : Fin t,\n          (fun i : Fin m ↦ w (finProdFinEquiv (b, i))) ⬝ᵥ\n            (fun i : Fin m ↦ x (finProdFinEquiv (b, i))) := by\n        simp only [dotProduct]\n        rw [← finProdFinEquiv.sum_comp, Fintype.sum_prod_type]\n      rw [hdot]\n      refine Finset.sum_congr rfl fun b _ ↦ ?_\n      rw [hc_b b (fun i : Fin m ↦ x (finProdFinEquiv (b, i))), Finset.sum_map]\n      refine Finset.sum_congr rfl fun j _ ↦ ?_\n      have hemb : emb b j = finProdFinEquiv (b, j) := rfl\n      dsimp only\n      rw [hemb, Equiv.symm_apply_apply, vecMul_replicateMatrix_apply]"
+          }
+        }
+      }
+    }
+  ]
+}

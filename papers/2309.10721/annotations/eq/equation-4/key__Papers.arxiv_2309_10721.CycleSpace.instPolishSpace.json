@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.CycleSpace.instPolishSpace",
+        "module": "Papers.arxiv_2309_10721.CycleSpace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.CycleSpace.instPolishSpace",
+            "kind": "instance"
+          },
+          "destination": {
+            "fragment": "L742-L742"
+          },
+          "snippet": {
+            "line": 742,
+            "text": "instance instPolishSpace : PolishSpace CycleSpace := inferInstance"
+          }
+        }
+      }
+    }
+  ]
+}

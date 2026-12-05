@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…pecialization of Proposition B.31 (Remark B.40): given strict functors `F G : I ⥤ C` into a strict bicategory `C`, a strict transformation `ρ : G ⟶ F` (`G.map γ ≫ ρ b = ρ a ≫ F.map γ`), and poi”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.adjunctionFunctorCatOfPointwise",
+        "module": "Papers.arxiv_1807_02533.TwoCategory"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.adjunctionFunctorCatOfPointwise"
+          },
+          "destination": {
+            "fragment": "L616-L626",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/TwoCategory.lean"
+          },
+          "snippet": {
+            "line": 616,
+            "text": "noncomputable def adjunctionFunctorCatOfPointwise {F G : I ⥤ C}\n    (ρ₀ : ∀ x : I, G.obj x ⟶ F.obj x)\n    (hnat : ∀ {a b : I} (γ : a ⟶ b), G.map γ ≫ ρ₀ b = ρ₀ a ≫ F.map γ)\n    (σ₀ : ∀ x : I, F.obj x ⟶ G.obj x)\n    (adj₀ : ∀ x : I, σ₀ x ⊣ ρ₀ x) :\n    Bicategory.Adjunction (B := LocallyDiscrete I ⥤ᵒᵖᴸ C)\n      (oplaxTransOfPointwiseAdjunction (strongTransOfStrictNatTrans ρ₀ hnat)\n        (fun x ↦ σ₀ x.as) (fun x ↦ adj₀ x.as))\n      (strongTransOfStrictNatTrans ρ₀ hnat).toOplax :=\n  adjunctionOfPointwise (strongTransOfStrictNatTrans ρ₀ hnat)\n    (fun x ↦ σ₀ x.as) (fun x ↦ adj₀ x.as)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

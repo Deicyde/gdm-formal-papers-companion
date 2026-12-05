@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.CanRecoverByCombiner",
+        "module": "Papers.arxiv_2405_05845.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.CanRecoverByCombiner",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L184-L187"
+          },
+          "snippet": {
+            "line": 184,
+            "text": "def CanRecoverByCombiner {k n : ℕ} (M : Matrix (Fin k) (Fin n) ℝ) (ℓ : ℕ)\n    (w : Fin k → ℝ) : Prop :=\n  ∃ S : Finset (Fin n), S.card ≤ ℓ ∧ ∃ φ : (S → ℝ) → ℝ, ∀ x : Fin k → ℝ,\n    w ⬝ᵥ x = φ (fun j ↦ (x ᵥ* M) j.1)"
+          }
+        }
+      }
+    }
+  ]
+}

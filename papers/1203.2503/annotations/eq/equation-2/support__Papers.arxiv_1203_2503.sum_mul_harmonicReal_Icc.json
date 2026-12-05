@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…ℝ`-cast version of Identity (2) of Lemma `lem:sumharm`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1203_2503.sum_mul_harmonicReal_Icc",
+        "module": "Papers.arxiv_1203_2503.HarmonicIdentities"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1203_2503.sum_mul_harmonicReal_Icc"
+          },
+          "destination": {
+            "fragment": "L468-L473"
+          },
+          "snippet": {
+            "line": 468,
+            "text": "theorem sum_mul_harmonicReal_Icc {n : ℕ} (hn : 2 ≤ n) :\n    ∑ k ∈ Finset.Icc 1 (n - 1), (k : ℝ) * harmonicReal k =\n      (1 / 4 : ℝ) * (n : ℝ) * ((n : ℝ) - 1) * (2 * harmonicReal n - 1) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

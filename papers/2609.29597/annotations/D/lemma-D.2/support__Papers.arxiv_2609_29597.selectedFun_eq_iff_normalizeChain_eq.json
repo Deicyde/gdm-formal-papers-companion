@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Appendix D.2–D.3 (Lemmas D.1–D.2, Proposition D.3)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.selectedFun_eq_iff_normalizeChain_eq",
+        "module": "Papers.arxiv_2609_29597.ChainNormalization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.selectedFun_eq_iff_normalizeChain_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1032-L1039",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/ChainNormalization.lean"
+          },
+          "snippet": {
+            "line": 1032,
+            "text": "theorem selectedFun_eq_iff_normalizeChain_eq {β₁ β₂ : List (ℝ × ℝ)}\n    (h₁ : IsBreakpointChain β₁) (h₂ : IsBreakpointChain β₂) :\n    selectedFun β₁ = selectedFun β₂ ↔ normalizeChain β₁ = normalizeChain β₂ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

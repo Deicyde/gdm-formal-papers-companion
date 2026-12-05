@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…niform `N`- and `a`-independent bound on `X_{hamH1Skew ∘ fromRescaledFourier}` across the entire `PhaseSpace N s 0` for `1 / 2 < s < 5 / 2` and `a ≥ 0` (Lemma 3.4 & Remark 3.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.norm_hamiltonianVectorField_hamH1Skew_fromRescaledFourier_le",
+        "module": "Papers.arxiv_0802_2211.LatticeNonlinearitySmoothness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.norm_hamiltonianVectorField_hamH1Skew_fromRescaledFourier_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L591-L621"
+          },
+          "snippet": {
+            "line": 591,
+            "text": "theorem norm_hamiltonianVectorField_hamH1Skew_fromRescaledFourier_le (N : ℕ) {s a : ℝ}\n    (hs1 : 1 / 2 < s) (hs2 : s < 5 / 2) (ha : 0 ≤ a) (α : ℝ) (z : PhaseSpace N s 0) :\n    ‖(phaseSymplecticForm N s 0).hamiltonianVectorField\n        (fun w ↦ hamH1Skew α (fromRescaledFourier N s 0 a ha w)) z‖ ≤\n      cubicDBCHamConst s * |α| * ‖z‖ ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section II.A, Eqs. (9)--(10) (`arXiv:1910.08180v1`): positive parameters $\\alpha_i, \\beta_j > 0$ do not by themselves guarantee an integrable nonnegative Lebesgue density ${}_p\\omega_q(x)$ on $(0, R)$ solving Eq. (10). Both the Susskind--Glogower constant-moment case ($p = 1, q = 0, \\alpha = (1)$ on $(0, 1)$, `not_exi…” GDM's formalization notes: **Compiled location**: Section II.A, Eqs. (9)–(10) (`GCS190910.tex:264–282`). ¶ **Printed statement**: Gives the planar resolution of the identity Eq. (9) via an integral weight ${}_p\\omega_q(x)$ solving the Stieltjes/Hausdorff moment problem Eq. (10), $\\int_0^R {}_p\\omega_q(x) x^n\\,dx = {}_p\\rho_q(n)$, for positive parameters $\\alpha_i, \\beta_j > 0$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.not_exists_nonneg_moment_weight_confluent_quarter_two",
+        "module": "Papers.arxiv_1910_08180.MomentWeightExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.not_exists_nonneg_moment_weight_confluent_quarter_two",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L796-L827",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/MomentWeightExamples.lean"
+          },
+          "snippet": {
+            "line": 796,
+            "text": "theorem not_exists_nonneg_moment_weight_confluent_quarter_two :\n    ¬ ∃ w : ℝ → ℝ, (∀ x ∈ Ioi (0 : ℝ), 0 ≤ w x) ∧\n      (∀ n ≤ 2, IntegrableOn (fun x : ℝ ↦ w x * x ^ n) (Ioi 0)) ∧\n      (∀ n ≤ 2, ∫ x in Ioi (0 : ℝ), w x * x ^ n =\n        hypergeomRho ![(1 / 4 : ℝ)] ![(2 : ℝ)] n) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

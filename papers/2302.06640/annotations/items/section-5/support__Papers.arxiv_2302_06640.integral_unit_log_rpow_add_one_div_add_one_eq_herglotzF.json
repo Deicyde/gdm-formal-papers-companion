@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Section 5, Remark 5 (`main.tex:1160-1173`): `herglotzF`, `herglotzF_def`, `summable_herglotzF_term`, `intervalIntegrable_log_rpow_add_one_div_add_one`, `integral_unit_log_rpow_add_one_div_add_one_eq_herglotzF`, `integral_unit_log_rpow_add_one_div_add_one_eq_herglotzF_zeta`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06640.integral_unit_log_rpow_add_one_div_add_one_eq_herglotzF",
+        "module": "Papers.arxiv_2302_06640.HypergeometricHerglotz"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06640.integral_unit_log_rpow_add_one_div_add_one_eq_herglotzF",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L658-L758"
+          },
+          "snippet": {
+            "line": 658,
+            "text": "theorem integral_unit_log_rpow_add_one_div_add_one_eq_herglotzF {q : ℝ} (hq : 0 < q) :\n    (∫ x in (0 : ℝ)..1, log (x ^ q + 1) / (x + 1)) =\n      herglotzF (2 * q) - 2 * herglotzF q + herglotzF (q / 2) + π ^ 2 / (12 * q) := by"
+          }
+        }
+      }
+    }
+  ]
+}

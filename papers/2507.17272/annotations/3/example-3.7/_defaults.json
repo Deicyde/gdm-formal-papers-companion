@@ -1,0 +1,38 @@
+{
+  "id": "example-3.7",
+  "kind": "example",
+  "status": "formalized",
+  "note": "GDM's module doc says: “Example 3.7 (`\\label{ex:star_convex_sets}`, lines 236–274): `Papers.arxiv_2507_17272.weightedSqInfDist`, `Papers.arxiv_2507_17272.apply_combo_le_weightedSqInfDist`, `Papers.arxiv_2507_17272.isStarConvexFunOn_univ_weightedSqInfDist`, `Papers.arxiv_2507_17272.exists_nonconvex_starConvex_weightedSqInfDist`, `Papers.arxiv…” GDM's correspondence table lists it as: Section 3 (Star-Convex Functions, Examples 3.2–3.7). GDM's formalization notes: ### 7. Zero weights `\\omega_i = 0` in Example 3.7 (lines 236–270) ¶ **Source statement**: Example 3.7 takes nonnegative weights `\\omega_i` with `\\sum_{i=1}^m \\omega_i = 1` and defines `f(x) := \\sum_{i=1}^m \\omega_i d_{\\mathcal{C}_i}^2(x)`, concluding `f` is star-convex with respect to `X^* = \\bigcap_{i=1}^m \\mathcal{C}_i`.",
+  "subject": {
+    "location": {
+      "page": 4,
+      "rect": [0.122, 0.35269, 0.75708, 0.03535]
+    },
+    "title": "Example 3.7",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "example-3.7@0"
+      }
+    }
+  },
+  "object": {
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2507.17272/Papers/arxiv_2507_17272/StarConvexExamples.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

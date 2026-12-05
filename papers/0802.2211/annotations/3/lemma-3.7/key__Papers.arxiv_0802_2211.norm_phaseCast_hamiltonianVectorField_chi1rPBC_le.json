@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Pointwise **Lemma 3.7 (`\\label{C.l.1}`, PBC)**” GDM's correspondence table lists it as: Explicit `χ₁₀`, `H₂₀`, `Z = Z₀ + Z_r` (`Lemma 3.7`, `Corollaries 3.4`–`3.5`). GDM's formalization notes: **Homological inverse norm bounds (`L₀⁻¹` and `(L₀ + L₁)⁻¹`) and harmonic flow period** (`BambusiCaratiPenati.tex:947–1012` `Lemma 3.3`, `(3.32)`, `(3.34)`–`(3.40)`; `BambusiCaratiPenati.tex:1508` unnumbered display in the proof of `Lemma 3.7`, `arXiv:0802.2211v1`): Lemma `3.3` uses period `T = 1` instead of the true `2π`-period of `harmonicFlow` in `(3.34)`–`(3.40)`, concluding `‖L₀⁻¹‖ ≤ 1/2` (`(3.40)` and the unnumbered `‖X_{χ₁₀}‖ ≤ (1/2) ‖X_{H₁}‖` display in the proof of Lemma `3.7`) and `‖X_{(L₀ + L₁)⁻¹ f}‖ ≤ (1 / (2 (1 - 3 a))) ‖X_f‖` (`(3.32)`). Integrating over `[0, π]` via the half-period symmetry `Ψ^π(z) = -z` yields the unperturbed bounds `‖X_{L₀⁻¹ f}‖ ≤ (π / 2) ‖X_f‖` for degree `3` (`hamVecNorm_homologL0Inv1_le`) and `‖X_{L₀⁻¹ f}‖ ≤ (π / 4) ‖X_f‖` for degree `4` (`hamVecNorm_homologL0Inv2_le`). For the full perturbed inverse `(L₀ + L₁)⁻¹` across `0 ≤ a < 1 / 3`, centering the frequency split around the midpoint `(1 + √(1 + 4 a)) / 2` gives a convergent Neumann series with contraction ratio `q(a) = (3 π / 2) (√(1 + 4 a) - 1) / (√(1 + 4 a) + 1) < 1` (`homologicalRatio`) and `‖X_{(L₀ + L₁)⁻¹ f}‖ ≤ homologicalConst a * ‖X_f‖` (`hamVecNorm_homologSol1_le`, `hamVecNorm_homologSol2_le`), where `homologicalConst a = (π / (1 + √(1 + 4 a))) / (1 - (3 π / 2) (√(1 + 4 a) - 1) / (√(1 + 4 a) + 1))`. Moreover, at `a = 0, α = 1`, both `hamVecNorm (chi10PBC 1)` and `hamVecNorm (chi10Skew 1)` are at least `(2/3) ‖X_{H₁}‖` (`> (1/2) ‖X_{H₁}‖`). Verified in `Papers.arxiv_0802_2211.erratum_06_homological_inverse_norm_bound`. ¶ **Explicit formula for `χ₁₀` in complex coordinates** (`BambusiCaratiPenati.tex:761–766` `Theorem 3.1` item 2, `(3.15)`; `BambusiCaratiPenati.tex:1470–1492` `Lemma 3.7`, `arXiv:0802.2211v1`): Item 2 of Theorem `3.1` (`(3.15)`) prints an overall minus sign and exchanges `(ξ, η)` with `(ψ, ψ̄)`, yielding a non-real expression, while the statement of Lemma `3.7` omits `s_j`. Formalized with the exact real-valued `χ₁₀` (`chi10`, `chi10_eq_sum_psi`, `chi10_eq_sum_xi_eta`). Verified in `Papers.arxiv_0802_2211.erratum_07_theorem_3_1_chi10_formula`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.norm_phaseCast_hamiltonianVectorField_chi1rPBC_le",
+        "module": "Papers.arxiv_0802_2211.KleinGordonChi1Splitting"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.norm_phaseCast_hamiltonianVectorField_chi1rPBC_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L731-L744",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/KleinGordonChi1Splitting.lean"
+          },
+          "snippet": {
+            "line": 731,
+            "text": "theorem norm_phaseCast_hamiltonianVectorField_chi1rPBC_le (N : ℕ) {s σ a s₁ : ℝ}\n    (hs' : 1 / 2 < s - s₁) (hσ : 0 ≤ σ) (ha0 : 0 ≤ a) (ha1 : a < 1 / 3) (hs0 : 0 ≤ s₁)\n    (hs2 : s₁ ≤ 2) (α : ℝ) (z : PhaseSpace N s σ) :\n    ‖phaseCast N s σ (s - s₁) σ\n        ((phaseSymplecticForm N s σ).hamiltonianVectorField (chi1rPBC ha0 ha1 α) z)‖ ≤\n      chi1rPBCConst s s₁ a * |α| * (latticeSpacing N) ^ s₁ * ‖z‖ ^ 2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

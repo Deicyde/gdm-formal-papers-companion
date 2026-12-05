@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.sigma_natural",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.sigma_natural"
+          },
+          "destination": {
+            "fragment": "L702-L706"
+          },
+          "snippet": {
+            "line": 702,
+            "text": "theorem sigma_natural {A' A : CAlg.{0}} (f : A' ⟶ A) :\n    pRepMap f ⋙ sigma A' = sigma A ⋙ pAnRepMap f := by"
+          }
+        }
+      }
+    }
+  ]
+}

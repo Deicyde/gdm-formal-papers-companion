@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README says: “[`Papers/arxiv_1109_0217/Segmentation.lean`](Papers/arxiv_1109_0217/Segmentation.lean) — Section III (Eq. (14), Algorithm 1, Theorem 1): Step (iii) boundary-masked tight-frame update (`boundaryMaskMatrix`, `maskedFrameUpdate`), Algorithm 1 full iteration (`segmentationStep`, `segmentationIterateFrom`, `segmentationIte…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.segmentationStep",
+        "module": "Papers.arxiv_1109_0217.Segmentation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.segmentationStep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L165-L168"
+          },
+          "snippet": {
+            "line": 165,
+            "text": "noncomputable def segmentationStep {M Ω : Type*} [Fintype M] [Fintype Ω] [DecidableEq Ω]\n    (A : Matrix M Ω ℝ) (lam : M → ℝ) (state : (Ω → ℝ) × Finset Ω) : (Ω → ℝ) × Finset Ω :=\n  let Λ' := nextBoundarySet state.2 state.1\n  (maskedFrameUpdate Λ' A lam (contrastThresholdStep state.2 state.1), Λ')",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

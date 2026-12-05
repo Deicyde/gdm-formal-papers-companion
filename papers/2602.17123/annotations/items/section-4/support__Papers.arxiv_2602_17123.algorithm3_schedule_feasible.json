@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “**Algorithm 3 convergence & complexity (Section IV)**: `algorithm3_latency_step`, `algorithm3_schedule_feasible`, `algorithm3_latency_antitone`, `algorithm3_latency_bddBelow`, `algorithm3_latency_tendsto`, `fdmaPowerBwIpmComplexity`, `algorithm3Complexity`, `algorithm3Complexity_eq_sum_steps`, `algorithm3Complexity_po…” GDM's correspondence table lists it as: Section IV, Algorithm 3 & eqs. (31)–(34).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.algorithm3_schedule_feasible",
+        "module": "Papers.arxiv_2602_17123.FdmaExtension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.algorithm3_schedule_feasible",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L686-L690"
+          },
+          "snippet": {
+            "line": 686,
+            "text": "theorem algorithm3_schedule_feasible [NeZero K] (alg : Algorithm3Iterate K N net) (n : ℕ) :\n    IsFdmaFeasible net (alg.schedule n) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

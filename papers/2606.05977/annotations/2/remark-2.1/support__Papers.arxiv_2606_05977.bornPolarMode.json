@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Subsec. 2.1 (`\\eqref{eq:def_Psi}`, `\\eqref{eq:matrix_coeff}`, `\\label{rem:propertiesLS}`): `bornPolarMode`, `orthonormal_bornPolarMode`, `systemMatrixEntry`, `besselJ_neg_mul_besselJ_neg_sub`, `systemMatrixEntry_symm`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.bornPolarMode",
+        "module": "Papers.arxiv_2606_05977.RadialGramSchmidt"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.bornPolarMode",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L350-L351",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2606.05977/Papers/arxiv_2606_05977/RadialGramSchmidt.lean"
+          },
+          "snippet": {
+            "line": 350,
+            "text": "def bornPolarMode (κ R : ℝ) (j : ℤ) (k : ℕ) : Lp ℂ 2 unitDiskMeasure :=\n  polarDiskMode (radialBasisNormed κ R) j k"
+          }
+        }
+      }
+    }
+  ]
+}

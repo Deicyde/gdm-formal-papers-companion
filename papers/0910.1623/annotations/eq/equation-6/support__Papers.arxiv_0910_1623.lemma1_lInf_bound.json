@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Section II-B (lines 67–93, Lemma 1 and equation (6)) and Appendix A (lines 216–255, equations (14)–(16)): `reducedSupportObj`, `modBpdnObj_eq_reducedSupportObj_add`, `subgradL1Compl`, `isModBpdnSupportMin_iff_exists_subgrad_gram_eq`, `lemma1_unique_support_min_iff_block_subgrad`, `lemma1_exists_subgrad_and_mulVec_sub_…” GDM's correspondence table lists it as: Section II-B & Appendix A: Subgradient $\\partial(\\|b_{T^c}\\|_1)$, Lemma 1 & formalization note (eqs. (6), (14)–(16)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.lemma1_lInf_bound",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.lemma1_lInf_bound",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1192-L1202"
+          },
+          "snippet": {
+            "line": 1192,
+            "text": "theorem lemma1_lInf_bound [Fintype I] [DecidableEq I] [Fintype J] [DecidableEq J]\n    {A : Matrix I J 𝕜} {T Δ : Finset J} (hdisj : Disjoint T Δ)\n    (hfull : HasFullColRank A (T ∪ Δ)) {γ : ℝ} (hγ : 0 ≤ γ) {y : I → 𝕜} {bTilde : J → 𝕜}\n    (hmin : IsModBpdnSupportMin A T (T ∪ Δ) γ y bTilde) :\n    ‖bTilde - genieLS A (T ∪ Δ) y‖ ≤\n      γ * max\n        ‖(gramSubmatrix A T)⁻¹ * (colSubmatrix A T)ᴴ * colSubmatrix A Δ *\n          (schurComplMatrix A T Δ)⁻¹‖\n        ‖(schurComplMatrix A T Δ)⁻¹‖ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

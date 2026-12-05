@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…ointed representation `(H, π, Ω)` with `‖Ω‖ = 1` (Remark 7.3), anchored over `ℂ`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.PRep",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.PRep",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L215-L228"
+          },
+          "snippet": {
+            "line": 215,
+            "text": "structure PRep (A : CAlg.{0}) : Type 1 where\n  /-- The underlying Hilbert space `H`. -/\n  hilbert : Type\n  /-- `NormedAddCommGroup` structure on `hilbert`. -/\n  [instNormedAddCommGroup : NormedAddCommGroup hilbert]\n  /-- `InnerProductSpace` structure on `hilbert`. -/\n  [instInnerProductSpace : InnerProductSpace ℂ hilbert]\n  /-- `CompleteSpace` structure on `hilbert`. -/\n  [instCompleteSpace : CompleteSpace hilbert]\n  /-- The unital `C*`-algebra representation `π : A →⋆ₐ[ℂ] B(H)`. -/\n  rep : A →⋆ₐ[ℂ] (hilbert →L[ℂ] hilbert)\n  /-- The distinguished unit vector `Ω ∈ H`. -/\n  vec : hilbert\n  norm_vec : ‖vec‖ = 1",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

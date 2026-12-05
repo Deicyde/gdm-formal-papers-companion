@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…(α, β)` and `nlsGamma (1/6) 3 1 ≠ 0` (without tuning `β`), yielding `0 < σ' < 1` and simultaneously witnessing all analytic-strip hypotheses and conclusions of Theorems 2.1 and 2.2 plus the mode-`3` spectral lower bound.” GDM's correspondence table lists it as: `Lemma 4.2` & `Theorem 2.2` (`(2.21)`–`(2.22)`). GDM's formalization note: **Short-time asymptotic exponent `μ^{1 - b}` in `Theorem 2.2`** (`BambusiCaratiPenati.tex:533–542` `Theorem 2.2`, `(2.22)`, `arXiv:0802.2211v1`): Theorem `2.2` (`(2.22)`) claims `‖z₁(t) - z₁₀(t)‖_{s,0} ≤ C μ^{1 - b}` on `|t| ≤ T / μ^b` for all `0 < b < 1` and `1 / 2 < s < 5 / 2`, whereas for `3 / 2 < s < 5 / 2` the spatial `H^{r,0}` approximation error contributes `μ^{r - s}` with `r < 5 / 2`, exceeding `μ^{1 - b}` whenever `b ≤ s - 3 / 2`. We prove the full bound `O(μ^{1 - b} + μ^{r - s})` (`theorem_2_2_dbc_general`) and the pure `O(μ^{1 - b})` form for all `0 < b < 1` when `1 / 2 < s ≤ 3 / 2` and for `s - 3 / 2 < b < 1` when `3 / 2 < s < 5 / 2` (`theorem_2_2_dbc_analytic`, `theorem_2_2_dbc_sobolev`). Verified both structurally in `Papers.arxiv_0802_2211.erratum_11_theorem_2_2_short_time_exponent` and on the exact `hamTotal` trajectory at `s = 2, b = 1 / 4` in `Papers.arxiv_0802_2211.erratum_theorem_2_2_s2_b14_trajectory_counterexample`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.joint_nonvacuity_analytic",
+        "module": "Papers.arxiv_0802_2211.SpectralOptimality"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.joint_nonvacuity_analytic",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L659-L724",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/SpectralOptimality.lean"
+          },
+          "snippet": {
+            "line": 659,
+            "text": "theorem joint_nonvacuity_analytic :\n    ∃ (σ' : ℝ) (hσ' : 0 < σ') (hσσ' : σ' < 1)\n      (φ : ℝ → ℝ → ℂ) (φ_an : ℝ → AnalyticCircleSobolev (1 + 5 - (1 / 2)) σ')\n      (μ_star C_1 C : ℝ),\n      0 < μ_star ∧ 0 ≤ C_1 ∧ 0 ≤ C ∧\n      nlsGamma (1 / 6) 3 1 ≠ 0 ∧\n      IsTwoSidedPeriodicNLS (nlsGamma (1 / 6) 3 1) ((1 / 6) * (Real.pi / 2)) φ ∧\n      (∀ x : ℝ, φ 0 x =\n        evalPaper (by norm_num : 1 / 2 < (1 : ℝ)) zero_le_one (phiZeroDatumUnit 1 1) x) ∧\n      (∀ τ ∈ Set.Icc (-((1 / 6) * (Real.pi / 2))) ((1 / 6) * (Real.pi / 2)), ∀ x : ℝ,\n        evalPaper (by norm_num : (1 / 2 : ℝ) < 1 + 5 - (1 / 2)) hσ'.le (φ_an τ) x = φ τ x) ∧\n      (∀ τ ∈ Set.Icc (-((1 / 6) * (Real.pi / 2))) ((1 / 6) * (Real.pi / 2)),\n        IsOddAnalytic (φ_an τ) ∧ ∀ x : ℝ, φ τ (-x) = -φ τ x) ∧\n      ∀ N : ℕ, latticeSpacing N ≤ min μ_star 1 →\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

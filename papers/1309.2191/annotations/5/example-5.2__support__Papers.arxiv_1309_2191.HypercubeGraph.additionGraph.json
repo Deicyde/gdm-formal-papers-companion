@@ -1,0 +1,54 @@
+{
+  "id": "example-5.2",
+  "kind": "example",
+  "note": "GDM's docstring says: “…he addition graph `G_+(A, B_1, ..., B_h)` in an abelian group `M` (Example 5.2, `main.tex:451–457`).”",
+  "subject": [
+    {
+      "location": {
+        "page": 12,
+        "rect": [0.09193, 0.73476, 0.81726, 0.1053]
+      },
+      "title": "Example 5.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "example-5.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph.additionGraph",
+        "module": "Papers.arxiv_1309_2191.AdditionGraph"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph.additionGraph",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L64-L70",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1309.2191/Papers/arxiv_1309_2191/AdditionGraph.lean"
+          },
+          "snippet": {
+            "line": 64,
+            "text": "def additionGraph {M : Type*} [AddCommGroup M] [DecidableEq M] {h : ℕ}\n    (A : Finset M) (B : Fin h → Finset M) : HypercubeGraph h where\n  V := Σ I : Finset (Fin h), ↥(A + I.sum B)\n  digraph := ⟨fun u v ↦ ∃ i : Fin h, ∃ (_ : i ∉ u.1), v.1 = insert i u.1 ∧\n    ∃ b ∈ B i, v.2.1 = u.2.1 + b⟩\n  idx u := u.1\n  adj_idx := by rintro u v ⟨i, hi, hv, _⟩; exact ⟨i, hi, hv⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [12]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

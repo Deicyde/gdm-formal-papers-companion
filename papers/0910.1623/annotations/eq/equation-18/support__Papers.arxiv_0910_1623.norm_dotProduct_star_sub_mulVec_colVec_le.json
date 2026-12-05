@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Appendix B (lines 256–338, equations (17)–(27)): `onSupportPart`, `offSupportPart`, `vecL1NormCompl_add_of_support_split`, `norm_toLp2_residual_perturbation_split`, `modBpdnObj_perturbation_sub_eq`, `maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_linfty_opNorm`,…” GDM's correspondence table lists it as: Appendix B: Perturbation splitting & local-to-global convexity (eqs. (17)–(24)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.norm_dotProduct_star_sub_mulVec_colVec_le",
+        "module": "Papers.arxiv_0910_1623.GlobalRecovery"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.norm_dotProduct_star_sub_mulVec_colVec_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L688-L700"
+          },
+          "snippet": {
+            "line": 688,
+            "text": "theorem norm_dotProduct_star_sub_mulVec_colVec_le [Fintype I] [DecidableEq I]\n    [Fintype J] [DecidableEq J] {A : Matrix I J 𝕜} {T Δ : Finset J} {γ : ℝ} (hγ : 0 ≤ γ)\n    {y : I → 𝕜} {bTilde g : J → 𝕜} (hb : ∀ j ∉ T ∪ Δ, bTilde j = 0)\n    (hres : colSubmatrix A (T ∪ Δ) *ᵥ (genieLSOn A (T ∪ Δ) y - vecSub (T ∪ Δ) bTilde) =\n      (γ : 𝕜) • ((projComplMatrix A T * colSubmatrix A Δ * (schurComplMatrix A T Δ)⁻¹) *ᵥ\n        vecSub Δ g))\n    (ω : J) :\n    ‖dotProduct (star (colVec A ω)) (y - A *ᵥ bTilde)‖ ≤\n      ‖dotProduct (star (colVec A ω)) (y - colSubmatrix A (T ∪ Δ) *ᵥ genieLSOn A (T ∪ Δ) y)‖ +\n        γ * ‖dotProduct (star (offSupportERCVec A T Δ ω)) (vecSub Δ g)‖ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

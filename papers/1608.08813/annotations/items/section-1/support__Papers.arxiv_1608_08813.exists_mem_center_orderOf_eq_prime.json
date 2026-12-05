@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.exists_mem_center_orderOf_eq_prime",
+        "module": "Papers.arxiv_1608_08813.PGroupNormal"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.exists_mem_center_orderOf_eq_prime"
+          },
+          "destination": {
+            "fragment": "L120-L136"
+          },
+          "snippet": {
+            "line": 120,
+            "text": "theorem exists_mem_center_orderOf_eq_prime {H : Type*} [Group H] [Finite H] {p k : ℕ}\n    (hp : p.Prime) (hk : 1 ≤ k) (hH : Nat.card H = p ^ k) :\n    ∃ z ∈ Subgroup.center H, orderOf z = p := by"
+          }
+        }
+      }
+    }
+  ]
+}

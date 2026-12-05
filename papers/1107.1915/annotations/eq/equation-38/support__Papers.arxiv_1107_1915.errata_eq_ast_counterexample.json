@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…(45) (`symmetricSingleTipDrivingFieldPrinted`) omits the factor `1 / 2` present in Eq. (38) and `symmetricSingleTipDrivingField`.” GDM's formalization note: **Discrepancy**: Substituting $(-\\tilde{a}, 0, \\tilde{a})$ and $(\\tilde{d}/2, -\\tilde{d}, \\tilde{d}/2)$ directly into the general driving ODE Eq. (38) (`preprint_pre.tex:390`) — equivalently, evaluating the right-hand side of Eq. (43) at $\\tilde{g}_t = \\tilde{a}$ with $2\\tilde{a}\\ln(2\\tilde{a}) - 2\\tilde{a}\\ln\\tilde{a} = 2\\tilde{a}\\ln 2$ — yields the factor $\\frac{1}{2}\\tilde{d}(t)$ matching Eq. (43): $$\\dot{\\tilde{a}}(t) = \\frac{1}{2}\\tilde{d}(t)(2 \\ln 2 - A_s)\\tilde{a}.$$",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.errata_eq_ast_counterexample",
+        "module": "Papers.arxiv_1107_1915.InterfaceExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.errata_eq_ast_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L506-L519",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/InterfaceExamples.lean"
+          },
+          "snippet": {
+            "line": 506,
+            "text": "theorem errata_eq_ast_counterexample :\n    symmetricSingleTipDrivingFieldPrinted 1 (1 / 2) ≠\n      symmetricSingleTipDrivingField 1 (1 / 2) ∧\n    symmetricSingleTipDrivingFieldPrinted 1 (1 / 2) ≠\n      interfaceDrivingField ![-(1 / 2), 0, 1 / 2] ![1 / 2, -1, 1 / 2] 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

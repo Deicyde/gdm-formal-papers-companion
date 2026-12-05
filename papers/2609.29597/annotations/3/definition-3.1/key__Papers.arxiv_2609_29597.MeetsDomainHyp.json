@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.MeetsDomainHyp",
+        "module": "Papers.arxiv_2609_29597.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.MeetsDomainHyp",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L460-L461"
+          },
+          "snippet": {
+            "line": 460,
+            "text": "def MeetsDomainHyp (f g : ℝ →. ℝ) : Prop :=\n  f.Dom.Nonempty → g.Dom.Nonempty → domLower f ≤ evalTotal g (domLower g)"
+          }
+        }
+      }
+    }
+  ]
+}

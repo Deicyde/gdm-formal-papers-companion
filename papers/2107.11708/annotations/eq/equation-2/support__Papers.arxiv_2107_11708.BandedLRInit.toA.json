@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.BandedLRInit.toA",
+        "module": "Papers.arxiv_2107_11708.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.BandedLRInit.toA",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L556-L557"
+          },
+          "snippet": {
+            "line": 556,
+            "text": "def BandedLRInit.toA {N ma : ℕ} (init : BandedLRInit N ma) : Matrix (Fin N) (Fin N) ℝ :=\n  init.dA0 + init.l10 * init.l20ᵀ"
+          }
+        }
+      }
+    }
+  ]
+}

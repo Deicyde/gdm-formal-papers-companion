@@ -1,0 +1,58 @@
+{
+  "note": "GDM's docstring says: “Example 7.1”",
+  "subject": [
+    {
+      "location": {
+        "page": 26,
+        "rect": [0.14013, 0.83756, 0.72197, 0.06339]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "example-7.1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 27,
+        "rect": [0.14013, 0.09746, 0.72197, 0.11173]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "example-7.1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.gnsStinespringEquiv",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.gnsStinespringEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L96-L113"
+          },
+          "snippet": {
+            "line": 96,
+            "text": "noncomputable def gnsStinespringEquiv {A : Type*} [CStarAlgebra A] [PartialOrder A]\n    [StarOrderedRing A] (ω : A →ₚ[ℂ] ℂ) :\n    ω.GNS ≃ₗᵢ[ℂ] (cpOfPositiveFunctional ω).StinespringSpace :=\n  PositiveLinearMap.gnsEquiv ω\n    (cpOfPositiveFunctional ω).stinespringRep.toNonUnitalStarAlgHom\n    ((cpOfPositiveFunctional ω).stinespringOp 1)\n    (denseRange_stinespring_tmul_one (cpOfPositiveFunctional ω))\n    (fun a ↦ by\n      change ⟪(cpOfPositiveFunctional ω).stinespringOp 1,\n        (cpOfPositiveFunctional ω).stinespringRep a\n          ((cpOfPositiveFunctional ω).stinespringOp 1)⟫_ℂ = ω a\n      rw [← ContinuousLinearMap.adjoint_inner_right,\n        ← ContinuousLinearMap.comp_apply (cpOfPositiveFunctional ω).stinespringOp.adjoint,\n        ← ContinuousLinearMap.comp_apply _ (cpOfPositiveFunctional ω).stinespringOp,\n        ContinuousLinearMap.comp_assoc,\n        (cpOfPositiveFunctional ω).stinespringOp_adjoint_comp_stinespringRep_comp_stinespringOp a,\n        cpOfPositiveFunctional_apply_one]\n      simp)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

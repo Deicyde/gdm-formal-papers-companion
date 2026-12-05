@@ -1,0 +1,56 @@
+{
+  "id": "lemma-5",
+  "kind": "lemma",
+  "status": "formalized",
+  "note": "GDM's module doc says: “Section 2, Lemma 5 (``, ``, ``): `exists_lemma5_one_le_counterexample`.” GDM's correspondence table lists it as: Lemma 5 (``, `(14)`–`(15)`). GDM's formalization notes: ### 1. Missing `t = 0` Base Step in Lemma 5 (``, Equations `(14)`–`(15)`, lines 554–584) ¶ **Location in `arXiv:2106.11577v1`**: Section 2, Lemma 5 (``, equations `(14)`–`(15)` ``–``, lines 554–584), reproduced from Yu, Neely, and Wei (2017, Lemma 5). ¶ **Issue**: Lemma 5 assumes `Z_0 = 0` and `ℱ_0 = {∅, Ω}`, and then requires the one-step jump bound `|Z_{t+1} - Z_t| ≤ δ_max` and `t_0`-step conditional drift bound only for `t ∈ {1, 2, …}` (`1 ≤ t`), omitting `t = 0`. Without the `t = 0` hypothesis, `Z_1 - Z_0` is unconstrained by `δ_max` (and the `t_0`-step drift from `t = 0` is unconstrained), so both conclusions `(i)` (equation `(14)`, `\\eqref{eq:aux1}`) and `(ii)` (equation `(15)`, `\\eqref{eq:aux2}`) fail already at `t = 1`. ¶ **Formal Counterexample**: Proven in `ProbabilityTheory.exists_nontrivial_one_le_piecewise_drift_counterexample` (`PaperLib/Probability/Martingale/LightTailDrift.lean`) and specialized in `Papers.arxiv_2106_11577.exists_lemma5_one_le_counterexample` (`Papers/arxiv_2106_11577/Witnesses.lean`): on a fair coin space with `t_0 = 1`, `θ = δ_max = ζ = 1`, `Z_0 = 0`, `Z_1(true) = 100`, `Z_1(false) = 101`, and `Z_{t+1} = max(Z_t - 1, 0)` for all `t ≥ 1`, every hypothesis for `t ≥ 1` holds while both the expectation bound `(14)` and high-probability bound `(15)` (`μ = 1 / 2`) are violated at `t = 1`.",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.14238, 0.21632, 0.71749, 0.06181]
+      },
+      "title": "Lemma 5",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-5@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.exists_lemma5_one_le_counterexample",
+        "module": "Papers.arxiv_2106_11577.Witnesses"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.exists_lemma5_one_le_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L652-L680",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/Witnesses.lean"
+          },
+          "snippet": {
+            "line": 652,
+            "text": "theorem exists_lemma5_one_le_counterexample :\n    ∃ (μ : Measure Bool) (ℱ : Filtration ℕ (inferInstance : MeasurableSpace Bool))\n      (Z : ℕ → Bool → ℝ),\n      IsProbabilityMeasure μ ∧ StronglyAdapted ℱ Z ∧ ℱ 0 = ⊥ ∧ Z 0 = 0 ∧\n      Z 1 true ≠ Z 1 false ∧\n      (∀ t ≥ 1, ∀ᵐ ω ∂μ, |Z (t + 1) ω - Z t ω| ≤ (1 : ℝ)) ∧\n      (∀ t ≥ 1, ∀ᵐ ω ∂μ, (1 : ℝ) ≤ Z t ω →\n        μ[fun ω' ↦ Z (t + 1) ω' - Z t ω' | ℱ t] ω ≤ -(1 : ℝ) * 1) ∧\n      (1 : ℝ) + 1 * 1 + 1 * (4 * 1 ^ 2 / 1) * Real.log (8 * 1 ^ 2 / 1 ^ 2) <\n        ∫ ω, Z 1 ω ∂μ ∧\n      (1 / 2 : ℝ) < μ.real {ω | 1 + 1 * 1 + 1 * (4 * 1 ^ 2 / 1) * Real.log (8 * 1 ^ 2 / 1 ^ 2) +\n        1 * (4 * 1 ^ 2 / 1) * Real.log (1 / (1 / 2)) ≤ Z 1 ω} := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “A semigroup $F$ (without order) is a *group* ($t$-simple semigroup, Section 3, lines 285–288) if the equations $a = x * b$ and $a = b * y$ a” GDM's correspondence table lists it as: Section 3: $t$-simple $\\implies$ regular (`L314-317`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.IsGroupSemigroup",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.IsGroupSemigroup",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L482-L483",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/Defs.lean"
+          },
+          "snippet": {
+            "line": 482,
+            "text": "def IsGroupSemigroup (F : Type*) [Semigroup F] : Prop :=\n  ∀ a b : F, (∃ x : F, a = x * b) ∧ (∃ y : F, a = b * y)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

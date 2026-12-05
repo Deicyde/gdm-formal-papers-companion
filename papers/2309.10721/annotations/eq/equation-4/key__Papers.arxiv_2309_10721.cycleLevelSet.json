@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.cycleLevelSet",
+        "module": "Papers.arxiv_2309_10721.CycleSpace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.cycleLevelSet",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L78-L81"
+          },
+          "snippet": {
+            "line": 78,
+            "text": "def cycleLevelSet (k : ℕ) : Set (EuclideanSpace ℝ (Fin k)) :=\n  if hk : 0 < k then\n    {x | (∀ j : Fin k, x j ∈ Set.Icc (0 : ℝ) 1) ∧ ∀ j : Fin k, x ⟨0, hk⟩ ≤ x j}\n  else ∅"
+          }
+        }
+      }
+    }
+  ]
+}

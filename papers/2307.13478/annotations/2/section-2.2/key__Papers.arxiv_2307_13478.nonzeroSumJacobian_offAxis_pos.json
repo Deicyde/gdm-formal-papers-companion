@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Jacobian matrix $DF\\left(\\frac{1 - 2\\gamma}{2}, \\frac{\\sqrt{3}}{2}\\right)$ at $p_3$ (Section 2.2)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_13478.nonzeroSumJacobian_offAxis_pos",
+        "module": "Papers.arxiv_2307_13478.NonzeroCirculationStability"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_13478.nonzeroSumJacobian_offAxis_pos",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L268-L291",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.13478/Papers/arxiv_2307_13478/NonzeroCirculationStability.lean"
+          },
+          "snippet": {
+            "line": 268,
+            "text": "theorem nonzeroSumJacobian_offAxis_pos (γ : ℝ) :\n    nonzeroSumJacobian γ ((1 - 2 * γ) / 2) (√3 / 2) =\n      Matrix.of fun i j : Fin 2 ↦\n        match i, j with\n        | 0, 0 => (√3 / 2) * (1 - 2 * γ)\n        | 0, 1 => 3 / 2\n        | 1, 0 => -(1 / 2)\n        | 1, 1 => -((√3 / 2) * (1 - 2 * γ)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

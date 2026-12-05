@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…ointed restriction functor $\\mathbf{rest}_{\\mathcal{A}} : \\mathbf{Rep}^{\\bullet}(\\mathcal{A}) \\to \\mathbf{States}(\\mathcal{A})$ (Remark 7.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pRest",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pRest",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L411-L424"
+          },
+          "snippet": {
+            "line": 411,
+            "text": "noncomputable def pRest (A : CAlg.{0}) : PRep A ⥤ StateCat A where\n  obj R := ⟨⟨vectorPositiveFunctional R, vectorPositiveFunctional_map_one R⟩⟩\n  map {R S} T := eqToHom <| by\n    refine StateCat.ext (StateObj.ext (DFunLike.ext _ _ fun a ↦ ?_))\n    change ⟪R.vec, R.rep a R.vec⟫_ℂ = ⟪S.vec, S.rep a S.vec⟫_ℂ\n    rw [← T.vec_eq]\n    have hinter := congrArg (fun f : R.hilbert →L[ℂ] S.hilbert ↦ f R.vec) (T.intertwine a)\n    simp only [ContinuousLinearMap.comp_apply] at hinter\n    rw [← hinter]\n    let L : R.hilbert →ₗᵢ[ℂ] S.hilbert :=\n      ⟨T.hilbertHom.toLinearMap, T.isometry.norm_map_of_map_zero (map_zero _)⟩\n    exact (L.inner_map_map R.vec (R.rep a R.vec)).symm\n  map_id _ := stateCatHom_ext _ _\n  map_comp _ _ := stateCatHom_ext _ _",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.sum_gaussianBumpCoeff_smul_gaussianTranslateLp",
+        "module": "Papers.arxiv_0805_3795.MainTheorem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.sum_gaussianBumpCoeff_smul_gaussianTranslateLp"
+          },
+          "destination": {
+            "fragment": "L289-L306"
+          },
+          "snippet": {
+            "line": 289,
+            "text": "theorem sum_gaussianBumpCoeff_smul_gaussianTranslateLp (f : ℝ → ℝ) (N : ℕ) (t : ℝ) :\n    (∑ n ∈ Finset.range (N + 1),\n        Real.gaussianBumpCoeff f N t n • gaussianTranslateLp ((n : ℝ) * t)) =\n      ∑ k ∈ Finset.range (N + 1),\n        Real.hermiteDerivCoeff f k •\n          ∑ n ∈ Finset.range (k + 1),\n            (((-1 : ℝ) ^ n * (Nat.choose k n : ℝ)) / t ^ k) •\n              gaussianTranslateLp ((n : ℝ) * t) := by"
+          }
+        }
+      }
+    }
+  ]
+}

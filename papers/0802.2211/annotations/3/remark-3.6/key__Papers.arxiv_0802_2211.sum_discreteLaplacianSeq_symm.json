@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Remark 3.6 (`\\label{C.r.1a}`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.sum_discreteLaplacianSeq_symm",
+        "module": "Papers.arxiv_0802_2211.SobolevDiscreteOperators"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.sum_discreteLaplacianSeq_symm",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L647-L651"
+          },
+          "snippet": {
+            "line": 647,
+            "text": "theorem sum_discreteLaplacianSeq_symm (N : ℕ) (s σ : ℝ) (p q : WeightedSeq N s σ) :\n    ∑ j : LatticeIdx N, toSiteSeq p j * toSiteSeq (discreteLaplacianSeq N s σ q) j =\n      ∑ j : LatticeIdx N, toSiteSeq (discreteLaplacianSeq N s σ p) j * toSiteSeq q j := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

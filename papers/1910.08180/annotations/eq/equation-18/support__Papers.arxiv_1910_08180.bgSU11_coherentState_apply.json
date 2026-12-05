@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.bgSU11_coherentState_apply",
+        "module": "Papers.arxiv_1910_08180.HypergeomSpecializations"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.bgSU11_coherentState_apply",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L287-L298"
+          },
+          "snippet": {
+            "line": 287,
+            "text": "theorem bgSU11_coherentState_apply {s : ℝ} (hs : 0 < s) (z : ℂ) (n : ℕ) :\n    hypergeomCoherentState ![] ![2 * s] z n =\n      ((Real.sqrt (genHypergeomReal ![] ![2 * s] (‖z‖ ^ 2)))⁻¹ : ℂ) *\n        (z ^ n / ((n.factorial : ℂ) * (Real.sqrt (Ring.choose (2 * s + n - 1) n) : ℂ))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

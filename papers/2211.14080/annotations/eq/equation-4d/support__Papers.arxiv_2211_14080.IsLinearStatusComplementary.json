@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Eqs. (4a)–(4d) (lines 325–348): `IsLinearStatusRelaxed`, `IsLinearStatusFull`, `IsLinearStatusComplementary`, `IsLinearStatusRelaxed.eq_zero_of_lt`, `exists_zero_isLinearStatusFull_of_le`, `IsLinearStatusFull.yHat_eq_one_and_yBar_eq_zero_of_gt`, `IsLinearStatusComplementary.yHat_eq_y`, `IsLinearStatusComplementary.isB…” GDM's correspondence table lists it as: Sec. 3 (Linearized Formulation of Energy Storage), Eqs. (1)–(4d) (lines 280–348). GDM's formalization notes: ### 2. Uncomplemented `y_n = \\bar{y}_n = 0` ambiguity when Eq. (4d) is omitted ¶ **Note**: When explaining why Eq. (4d) (`1 = y_n(t) + \\bar{y}_n(t)`) is needed, lines 345–347 refer to eliminating `y_n(t) = \\bar{y}_n(t)` \"i.e. at `E = E_n`, where both can be 1.\" Without Eq. (4d), however, `(y_n, \\hat{y}_n, \\bar{y}_n) = (0, 1, 0)` gives `y_n = \\bar{y}_n = 0` across **every** regime `E < E_n`, `E = E_n`, and `E > E_n` (for any `0 < E_n ≤ E_{\\max}` and `0 ≤ E ≤ E_{\\max}`). ¶ **Formalized statement**: Including Eq. (4d) in `IsLinearStatusComplementary` eliminates both `(0, 1, 0)` and `(1, 0, 1)` across all regimes and automatically enforces binary integrality of `\\hat{y}_n` and `\\bar{y}_n` from `IsBinary y_n` (`IsLinearStatusComplementary.yHat_eq_y`, `IsLinearStatusComplementary.isBinary_yHat`, `IsLinearStatusComplementary.isBinary_yBar` in `StorageLinearization.lean`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsLinearStatusComplementary",
+        "module": "Papers.arxiv_2211_14080.StorageLinearization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsLinearStatusComplementary",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L357-L358"
+          },
+          "snippet": {
+            "line": 357,
+            "text": "def IsLinearStatusComplementary (energy level maxEnergy y yHat yBar : ℝ) : Prop :=\n  IsLinearStatusRelaxed energy level maxEnergy y yHat yBar ∧ 1 = y + yBar"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

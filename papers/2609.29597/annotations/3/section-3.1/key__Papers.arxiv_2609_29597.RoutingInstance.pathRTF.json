@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.pathRTF",
+        "module": "Papers.arxiv_2609_29597.RoutingDefs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.pathRTF",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L248-L254"
+          },
+          "snippet": {
+            "line": 248,
+            "text": "noncomputable def pathRTF (I : RoutingInstance C) : List (Vertex C) → (ℝ →. ℝ)\n  | [] => emptyPFun\n  | v₁ :: vs =>\n    (vs.foldl\n      (fun (st : Vertex C × (ℝ →. ℝ)) v ↦\n        (v, (I.vertexRTF v).comp ((I.arcATF st.1 v).comp st.2)))\n      (v₁, idOn (I.pathBaseDom v₁))).2"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.not_summable_modifiedDirichletLSeriesC_of_isPRootOfUnity",
+        "module": "Papers.arxiv_1201_5490.ComplexLCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.not_summable_modifiedDirichletLSeriesC_of_isPRootOfUnity"
+          },
+          "destination": {
+            "fragment": "L76-L113"
+          },
+          "snippet": {
+            "line": 76,
+            "text": "theorem not_summable_modifiedDirichletLSeriesC_of_isPRootOfUnity {p : ℕ} [Fact p.Prime]\n    {d : ℕ} (hd : 0 < d) (χ : DirichletCharacter ℂ d) {w : ℂ} (hw : IsPRootOfUnity p w) (s : ℂ) :\n    ¬ Summable fun m : ℕ ↦\n      (-1 : ℂ) ^ m * w ^ m * χ m * complexQBracket (1 / 2 : ℂ) (1 + m) ^ (-s) := fun hsum ↦ by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercatMandel_eq_deriv_ratio",
+        "module": "Papers.arxiv_1910_08180.MandelParameter"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercatMandel_eq_deriv_ratio",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L214-L236"
+          },
+          "snippet": {
+            "line": 214,
+            "text": "theorem kHypercatMandel_eq_deriv_ratio {p q : ℕ} {α : Fin p → ℝ} {β : Fin q → ℝ}\n    (hα : ∀ i, 0 < α i) (hβ : ∀ l, 0 < β l) {k : ℕ} (hk : 1 ≤ k) (j : ℕ) {x : ℝ}\n    (hx : 0 < x) (hpq : p < q + 1 ∨ (p = q + 1 ∧ |x| < 1)) :\n    kHypercatMandel α β k j x =\n      x * (iteratedDeriv 2 (kHypercatNorm α β k j) x / deriv (kHypercatNorm α β k j) x -\n        deriv (kHypercatNorm α β k j) x / kHypercatNorm α β k j x) := by"
+          }
+        }
+      }
+    }
+  ]
+}

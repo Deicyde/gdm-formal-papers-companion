@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README says: “[`Papers/arxiv_1109_0217/Thresholding.lean`](Papers/arxiv_1109_0217/Thresholding.lean) — Section III (Eqs. (6)–(13)): binary and unit-dynamic-range predicates (`IsBinaryImage`, `HasUnitDynamicRange`), discrete forward gradients and initial candidate boundary sets in $d$D, 2D, and 3D (`initialBoundarySetGrid`, `initial…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.boundaryAlpha",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.boundaryAlpha",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L319-L320"
+          },
+          "snippet": {
+            "line": 319,
+            "text": "noncomputable def boundaryAlpha (Λ : Finset Ω) (f : Ω → ℝ) : ℝ :=\n  max ((boundaryMean Λ f + boundaryLowerMean Λ f) / 2) 0"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

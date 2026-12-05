@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Section 5 (Equality of numbers of conjugacy classes) (`main.tex:1964-1970, 2103-2119`)” GDM's correspondence table lists it as: § 5 (`main.tex:1475-1845`, Thms I–II, Eq. `(4.)`); § 5 (`main.tex:1854-2119`, Eq. `(7.)`, Thm III).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.natCard_normalSylowOrbits_eq_natCard_firstKindOrbits",
+        "module": "Papers.arxiv_1608_08813.SylowConjugacy"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.natCard_normalSylowOrbits_eq_natCard_firstKindOrbits",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L689-L704",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/SylowConjugacy.lean"
+          },
+          "snippet": {
+            "line": 689,
+            "text": "theorem natCard_normalSylowOrbits_eq_natCard_firstKindOrbits {H : Type*} [Group H] [Finite H]\n    {p κ : ℕ} (hp : p.Prime) (P : Sylow p H) :\n    Nat.card {ω : MulAction.orbitRel.Quotient (ConjAct (Subgroup.normalizer (P : Set H)))\n          (Subgroup (Subgroup.normalizer (P : Set H))) |\n        ∃ Q : Subgroup (Subgroup.normalizer (P : Set H)),\n          Quotient.mk (MulAction.orbitRel (ConjAct (Subgroup.normalizer (P : Set H)))\n            (Subgroup (Subgroup.normalizer (P : Set H)))) Q = ω ∧\n          Nat.card Q = p ^ κ ∧\n          Q ≤ (P : Subgroup H).subgroupOf (Subgroup.normalizer (P : Set H)) ∧\n          (Q.subgroupOf ((P : Subgroup H).subgroupOf\n            (Subgroup.normalizer (P : Set H)))).Normal} =\n      Nat.card {ω : MulAction.orbitRel.Quotient (ConjAct H) (Subgroup H) |\n        ∃ Q : Subgroup H,\n          Quotient.mk (MulAction.orbitRel (ConjAct H) (Subgroup H)) Q = ω ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

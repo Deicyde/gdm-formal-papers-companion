@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “**Example 1** & **Sections IV.1–IV.3**: Entire space $\\mathbb{F}_3^i$, ternary repetition code (`TauCeti.repetitionCode`) + Note 2, and $[4, 2]_3$ Hamming code (`Matrix.generatedBy`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.isFeasiblePair_ternaryEntireCode_three",
+        "module": "Papers.arxiv_2405_05845.TernaryRepetitionHamming"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.isFeasiblePair_ternaryEntireCode_three",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L233-L237"
+          },
+          "snippet": {
+            "line": 233,
+            "text": "theorem isFeasiblePair_ternaryEntireCode_three :\n    IsFeasiblePair ({0, 1, -1} : Set ℝ) (13 / 3) (1 / 3) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

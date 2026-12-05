@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 3 `k ≥ 3` (lines 718--786, Fig. 3.3--3.4) and Appendix B (lines 1582--1698): `deflateMapGenG`, `deflateMapGenH`, `deflateMapGenA1`, `deflateMapGenA2`, `deflateGenLG`, `deflateGenLH`, `deflateGenLA1`, `deflateGenLA2`, `deflateKernelGenG`, `deflateKernelGenH`, `deflateKernelGenA`, `mkKernelGenG`, `mkKernelGenH`,…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.deflateGenLA1",
+        "module": "Papers.arxiv_2107_11708.DeflationGen"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.deflateGenLA1",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L251-L256",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/DeflationGen.lean"
+          },
+          "snippet": {
+            "line": 251,
+            "text": "def deflateGenLA1 {N nlinG midG nlinH midH ma : ℕ} (dAGH dAGHG : Matrix (Fin N) (Fin N) ℝ)\n    (lGPrev : Matrix (Fin N) (Fin (nlinG + midG + ma)) ℝ)\n    (lA1Prev : Matrix (Fin N) (Fin (midG + ma)) ℝ)\n    (lHPrev : Matrix (Fin N) (Fin (nlinH + midH + ma)) ℝ) :\n    Matrix (Fin N) (Fin (genDefA1Dim nlinG midG nlinH midH ma)) ℝ :=\n  hcat2 (hcat2 lA1Prev (hcat2 (dAGH * lGPrev) (dAGHG * lHPrev))) (dAGH * tailA lA1Prev)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

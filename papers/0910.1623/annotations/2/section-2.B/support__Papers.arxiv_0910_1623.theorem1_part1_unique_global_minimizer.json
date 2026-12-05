@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section II-B (lines 95–128, Lemma 2, Theorem 1, and equations (7)–(10)): `lemma2_unique_global_minimizer`, `lemma2_restrictedModBpdnMin_isUniqueModBpdnGlobalMin`, `theorem1_part1_unique_global_minimizer`, `theorem1_part2_lInf_bound`, `theorem1_part2_l2_computable_bound`, `theorem1_part2_l2_rip_bound`, `theorem1_modBpd…” GDM's correspondence table lists it as: Section II-B & Appendix A: Genie-aided least squares $c$ & $\\|c - x\\|$ bounds (eq. (5)); Section II-B & Appendix A: Subgradient $\\partial(\\|b_{T^c}\\|_1)$, Lemma 1 & formalization note (eqs. (6), (14)–(16)); Section II-B & Appendix B: Lemma 2 & Theorem 1 (eqs. (7)–(10), (25)–(27)); Section II-B & Section III: Standard BPDN ($T = \\emptyset$), known support ($\\Delta = \\emptyset$), $\\gamma^*$, formalization note & real/complex witnesses (eqs. (11)–(13)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.theorem1_part1_unique_global_minimizer",
+        "module": "Papers.arxiv_0910_1623.GlobalRecovery"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.theorem1_part1_unique_global_minimizer",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L820-L829",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0910.1623/Papers/arxiv_0910_1623/GlobalRecovery.lean"
+          },
+          "snippet": {
+            "line": 820,
+            "text": "theorem theorem1_part1_unique_global_minimizer [Fintype I] [DecidableEq I]\n    [Fintype J] [DecidableEq J] {A : Matrix I J 𝕜} {T Δ : Finset J} (hdisj : Disjoint T Δ)\n    (hfull : HasFullColRank A (T ∪ Δ)) {γ : ℝ} (hγ : 0 ≤ γ) (y : I → 𝕜)\n    (hcond :\n      ‖Aᴴ *ᵥ (y - colSubmatrix A (T ∪ Δ) *ᵥ genieLSOn A (T ∪ Δ) y)‖ <\n        γ * (1 - maxOffSupportERC A T Δ)) :\n    ∃ bTilde : J → 𝕜, IsUniqueModBpdnGlobalMin A T γ y bTilde ∧ ∀ j ∉ T ∪ Δ, bTilde j = 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

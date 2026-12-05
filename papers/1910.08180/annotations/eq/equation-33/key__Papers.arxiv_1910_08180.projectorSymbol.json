@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.projectorSymbol",
+        "module": "Papers.arxiv_1910_08180.StatisticalProperties"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.projectorSymbol",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L450-L451"
+          },
+          "snippet": {
+            "line": 450,
+            "text": "def projectorSymbol {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ) (k : ℕ) (x : ℝ) : ℝ :=\n  (∑ n ∈ Finset.range k, x ^ n / hypergeomRho α β n) / genHypergeomReal α β x"
+          }
+        }
+      }
+    }
+  ]
+}

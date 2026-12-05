@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Sections 2–6 definitions (Definitions 2.1, 2.2, 3.1, 3.2, 3.4, 4.1)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.rhoWord",
+        "module": "Papers.arxiv_1603_03138.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.rhoWord",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1170-L1171",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1603.03138/Papers/arxiv_1603_03138/Defs.lean"
+          },
+          "snippet": {
+            "line": 1170,
+            "text": "@[expose] noncomputable def rhoWord {W : Type*} [Group W] (s t : W) : List W :=\n  (List.range (orderOf (s * t))).map (fun k ↦ (s * t) ^ k * s)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

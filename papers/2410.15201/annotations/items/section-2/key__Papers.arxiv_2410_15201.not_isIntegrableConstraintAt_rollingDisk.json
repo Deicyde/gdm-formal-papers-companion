@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.not_isIntegrableConstraintAt_rollingDisk",
+        "module": "Papers.arxiv_2410_15201.EhresmannAndConstraints"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.not_isIntegrableConstraintAt_rollingDisk",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L866-L870"
+          },
+          "snippet": {
+            "line": 866,
+            "text": "theorem not_isIntegrableConstraintAt_rollingDisk {R : ℝ} (hR : R ≠ 0)\n    {U : Set (Fin 4 → ℝ)} (hU : IsOpen U) :\n    IsNonholonomicConstraintOn 4 2 U (rollingDiskConstraint R) := by"
+          }
+        }
+      }
+    }
+  ]
+}

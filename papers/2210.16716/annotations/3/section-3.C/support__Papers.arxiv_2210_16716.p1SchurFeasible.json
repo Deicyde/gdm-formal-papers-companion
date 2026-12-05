@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section III-C (`\\label{R}`–`\\label{Rc}`): `p1Feasible`, `p1SchurFeasible`, `p1OptVal`, `p1_optimal_achieves_boundary`, `isParetoOptimal_creRegion_implies_p1`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.p1SchurFeasible",
+        "module": "Papers.arxiv_2210_16716.EdgesAndP1"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.p1SchurFeasible",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L703-L710",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/EdgesAndP1.lean"
+          },
+          "snippet": {
+            "line": 703,
+            "text": "def p1SchurFeasible {NEH M : ℕ} (NS : ℕ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    (theta : ℝ) (alpha : ℂ) (L : ℕ) (sigmaSSq P GammaEH GammaS : ℝ) :\n    Set (Matrix (Fin M) (Fin M) ℂ) :=\n  {S | S.PosSemidef ∧\n    GammaEH ≤ harvestedEnergy H_EH S ∧\n    (schurCrbMatrix (NS := NS) theta\n      (sigmaSSq / (2 * Complex.normSq alpha * (L : ℝ) * GammaS)) S).PosSemidef ∧\n    (S.trace).re ≤ P}",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

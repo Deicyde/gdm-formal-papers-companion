@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 4 (`4-HypothesisComputation.tex`, Eqs. (22)–(36), Remark 4)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.strict_milp_suboptimal_counterexample",
+        "module": "Papers.arxiv_2408_04406.PolytopeMILP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.strict_milp_suboptimal_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L326-L345"
+          },
+          "snippet": {
+            "line": 326,
+            "text": "theorem strict_milp_suboptimal_counterexample :\n    let C : Fin 1 → Set (EuclideanSpace ℝ (Fin 1) × ℝ) := fun _ ↦ Metric.closedBall 0 1\n    let mVec : Fin 1 → ℝ := fun _ ↦ -2\n    let MVec : Fin 1 → ℝ := fun _ ↦ 2\n    let fSeq : Fin 1 → Set (EuclideanSpace ℝ (Fin 1)) := fun _ ↦ ∅\n    let x : Fin 1 → EuclideanSpace ℝ (Fin 1) := fun _ ↦ 0\n    (∀ j, IsZeroInteriorCompact (C j)) ∧\n    (∃ A b, (∀ j, (A j, b j) ∈ C j) ∧ polytopeDisagreementCount fSeq x A b = 0) ∧\n    (∀ A b z s v, StrictMILPFeasible C mVec MVec fSeq x A b z s v → 1 ≤ ∑ i : Fin 1, v i) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

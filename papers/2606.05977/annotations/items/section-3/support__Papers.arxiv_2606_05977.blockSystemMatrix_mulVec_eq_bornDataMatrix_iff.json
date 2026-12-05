@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.blockSystemMatrix_mulVec_eq_bornDataMatrix_iff",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.blockSystemMatrix_mulVec_eq_bornDataMatrix_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L878-L884"
+          },
+          "snippet": {
+            "line": 878,
+            "text": "theorem blockSystemMatrix_mulVec_eq_bornDataMatrix_iff {κ R : ℝ} (hκ : 0 < κ) (hR : 0 < R)\n    (c : EuclideanSpace ℝ (Fin 2)) (q : Lp ℂ 2 (volume.restrict (Metric.ball c R)))\n    (N : ℕ) (v : BlockSystemIndex N → ℂ) :\n    blockSystemMatrix κ R N *ᵥ v = blockDataVec N (bornDataMatrix R c κ q) ↔\n      v = blockContrastVec R hR c κ q N := by"
+          }
+        }
+      }
+    }
+  ]
+}

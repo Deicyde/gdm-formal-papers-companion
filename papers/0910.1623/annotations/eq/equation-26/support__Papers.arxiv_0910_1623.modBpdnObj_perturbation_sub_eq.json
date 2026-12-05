@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Appendix B (lines 256–338, equations (17)–(27)): `onSupportPart`, `offSupportPart`, `vecL1NormCompl_add_of_support_split`, `norm_toLp2_residual_perturbation_split`, `modBpdnObj_perturbation_sub_eq`, `maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_linfty_opNorm`,…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.modBpdnObj_perturbation_sub_eq",
+        "module": "Papers.arxiv_0910_1623.GlobalRecovery"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.modBpdnObj_perturbation_sub_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L222-L243"
+          },
+          "snippet": {
+            "line": 222,
+            "text": "theorem modBpdnObj_perturbation_sub_eq [Fintype I] [Fintype J] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T : Finset J) {Ne : Finset J} (γ : ℝ) (y : I → 𝕜)\n    {bTilde u v : J → 𝕜} (hb : ∀ j ∉ Ne, bTilde j = 0) (hu : ∀ j ∉ Ne, u j = 0)\n    (hv : ∀ j ∈ Ne, v j = 0) :\n    modBpdnObj A T γ y (bTilde + (u + v)) - modBpdnObj A T γ y bTilde =\n      (modBpdnObj A T γ y (bTilde + u) - modBpdnObj A T γ y bTilde) +\n        (1 / 2 : ℝ) * ‖WithLp.toLp 2 (A *ᵥ v)‖ ^ 2 -\n        RCLike.re (dotProduct (star (y - A *ᵥ bTilde)) (A *ᵥ v)) +\n        RCLike.re (dotProduct (star (A *ᵥ u)) (A *ᵥ v)) +\n        γ * vecL1NormCompl T v := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

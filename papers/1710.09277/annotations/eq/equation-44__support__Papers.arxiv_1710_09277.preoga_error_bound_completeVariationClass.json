@@ -1,0 +1,55 @@
+{
+  "id": "equation-44",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…(46)) for $f \\in \\mathcal{H}(\\tilde{\\mathcal{D}}, N)$ assuming the step-wise projection dominance inequality (eq. (44)): `‖orthoRemainder ψ f n‖ ≤ N / Real.sqrt ((n : ℝ) + 1)`.” GDM's formalization note: **Compiled statement**: In Section III-B2, eq. (43) defines the completed-dictionary variation class $\\mathcal{H}(\\tilde{\\mathcal{D}}, N)$ using arbitrary directional-derivative elements $\\tilde{B}_k \\in \\bigcup_{l=0}^k \\mathcal{D}_l$ taken at arbitrary base points in the dictionary $\\mathcal{D}$. Line 851 (with $N$ written as $M$) then asserts in eq. (44) that for any $f \\in \\mathcal{H}(\\tilde{\\mathcal{D}}, N)$, $$\\max_{k \\ge 1} |\\langle f_n, \\tilde{B}_k \\rangle| \\le \\max_{\\psi \\in \\mathcal{D}} |\\langle f_n, B_n^\\psi \\rangle|,$$ and concludes $\\|f_n\\| \\le N / \\sqrt{n}$ for Pre-OGA ($t_k \\equiv 1$).",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.50654, 0.47643, 0.41721, 0.0303]
+      },
+      "title": "(44)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-44@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.preoga_error_bound_completeVariationClass",
+        "module": "Papers.arxiv_1710_09277.ErrorBounds"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.preoga_error_bound_completeVariationClass",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1088-L1123",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1710.09277/Papers/arxiv_1710_09277/ErrorBounds.lean"
+          },
+          "snippet": {
+            "line": 1088,
+            "text": "theorem preoga_error_bound_completeVariationClass {D : Set H} (hD : IsUnitDictionary D)\n    {N : ℝ} (hN : 0 < N) {f : H} (hf : f ∈ completeVariationClass D N)\n    {ψ : ℕ → H} (hwpre : IsWPreOGARealization D (fun _ ↦ 1) f ψ) (n : ℕ)\n    (hdom : ∀ k < n, ∀ B ∈ completeDictionary D,\n      ‖⟪B, orthoRemainder ψ f k⟫_ℂ‖ ≤\n        ⨆ d : D, ‖⟪preOrthogonalCandidate (prefixSpan ψ k) (d : H),\n          orthoRemainder ψ f k⟫_ℂ‖) :\n    ‖orthoRemainder ψ f n‖ ≤ N / Real.sqrt ((n : ℝ) + 1) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

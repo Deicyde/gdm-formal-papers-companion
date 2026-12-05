@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.add_floor_half_eq_sub_ceil_abs_half",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.add_floor_half_eq_sub_ceil_abs_half",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L403-L405"
+          },
+          "snippet": {
+            "line": 403,
+            "text": "theorem add_floor_half_eq_sub_ceil_abs_half {j : ℤ} (hj : j < 0) (N : ℕ) :\n    (N : ℤ) + ⌊(j : ℝ) / 2⌋ = (N : ℤ) - ⌈(|j| : ℝ) / 2⌉ := by"
+          }
+        }
+      }
+    }
+  ]
+}

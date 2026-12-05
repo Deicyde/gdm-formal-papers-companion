@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.HasLipschitzGradOn.differentiable",
+        "module": "Papers.arxiv_2507_17272.Preliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.HasLipschitzGradOn.differentiable",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L163-L165"
+          },
+          "snippet": {
+            "line": 163,
+            "text": "theorem HasLipschitzGradOn.differentiable {n : ℕ} {C : Set (EuclideanSpace ℝ (Fin n))} {L : ℝ}\n    {f : EuclideanSpace ℝ (Fin n) → ℝ} (h : HasLipschitzGradOn C L f) : Differentiable ℝ f :="
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Soft-thresholding operator, $\\ell_1$-regularized proximal optimality, and generic tight-frame iteration (Eqs. (3)–(5), lines 304–341): `vecSoftThreshold`, `softThreshold_eq_sign_mul_of_nonneg`, `vecSoftThreshold_apply_eq_sign_mul`, `weightedL1ProximalObj`, `weightedL1ProximalObj_gap`, `weightedL1ProximalObj_le_forall_…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.IsTightFrameAnalysis.frameShrinkage_zero_left",
+        "module": "Papers.arxiv_1109_0217.Shrinkage"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.IsTightFrameAnalysis.frameShrinkage_zero_left",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L784-L787"
+          },
+          "snippet": {
+            "line": 784,
+            "text": "theorem IsTightFrameAnalysis.frameShrinkage_zero_left {M Ω : Type*} [Fintype M] [Fintype Ω]\n    [DecidableEq Ω] {A : Matrix M Ω ℝ} (hA : IsTightFrameAnalysis A) (u : Ω → ℝ) :\n    frameShrinkage A 0 u = u := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

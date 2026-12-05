@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Section II.B, Eq. (19) and Proposition 1: `truncHypergeomNorm`, `truncHypergeomPolySignComp`, `truncHypergeomCoherentState`, `normSq_truncFAnnihilationOp_sub_smul_truncHypergeomCoherentState`, `normSq_truncFAnnihilationOp_sub_smul_lt`, `tendsto_normSq_truncFAnnihilationOp_sub_smul_zero`.” GDM's formalization notes: **Compiled location**: Section II.B, Eq. (19) and Proposition 1 (`GCS190910.tex:387–405`). ¶ Writes $(-|\\alpha_j|)_n = (-1)^n (|\\alpha_j|)_n$ for $n \\le |\\alpha_j|$ in the paragraph following Eq. (19).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.tendsto_normSq_truncFAnnihilationOp_sub_smul_zero",
+        "module": "Papers.arxiv_1910_08180.TruncatedCoherentStates"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.tendsto_normSq_truncFAnnihilationOp_sub_smul_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L910-L1033"
+          },
+          "snippet": {
+            "line": 910,
+            "text": "theorem tendsto_normSq_truncFAnnihilationOp_sub_smul_zero {p q : ℕ}\n    {α : ℕ → Fin p → ℝ} {β : ℕ → Fin q → ℝ} {z : ℂ}\n    (hα : ∀ i, (∃ c > 0, ∀ N, α N i = c) ∨ (∃ c ≥ 0, ∀ N, α N i = -(N : ℝ) - c))\n    (hβ : ∀ j, (∃ d > 0, ∀ N, β N j = d) ∨ (∀ N, 1 ≤ N → β N j ≤ -(N : ℝ)))\n    (hw : p < q + 1 ∨ (p = q + 1 ∧ ‖z‖ < 1)) :\n    Tendsto (fun N : ℕ ↦\n      ‖truncFAnnihilationOp (truncHypergeomDeformation (α N) (β N)) N\n          (truncHypergeomCoherentState (α N) (β N) N z) -\n        z • truncHypergeomCoherentState (α N) (β N) N z‖ ^ 2)\n      atTop (𝓝 0) := by"
+          }
+        }
+      }
+    }
+  ]
+}

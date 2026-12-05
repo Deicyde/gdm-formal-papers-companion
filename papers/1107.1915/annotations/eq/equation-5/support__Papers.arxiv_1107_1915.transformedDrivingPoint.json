@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.transformedDrivingPoint",
+        "module": "Papers.arxiv_1107_1915.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.transformedDrivingPoint"
+          },
+          "destination": {
+            "fragment": "L166-L167"
+          },
+          "snippet": {
+            "line": 166,
+            "text": "noncomputable def transformedDrivingPoint (a : ℝ) : ℝ :=\n  Real.sin (π / 2 * a)"
+          }
+        }
+      }
+    }
+  ]
+}

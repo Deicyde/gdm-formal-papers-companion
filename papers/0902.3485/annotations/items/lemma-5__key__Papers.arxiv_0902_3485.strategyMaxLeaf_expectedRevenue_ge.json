@@ -1,0 +1,56 @@
+{
+  "id": "lemma-5",
+  "kind": "lemma",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Lemma 5 (`\\label{lem:strategybound}`, `main.tex:714-749`)” GDM's correspondence table lists it as: Lemma 5 (`main.tex:714-718`): `StrategyMaxLeaf` revenue lower bound.",
+  "subject": [
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.11438, 0.50842, 0.77124, 0.0303]
+      },
+      "title": "Lemma 5",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-5@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.strategyMaxLeaf_expectedRevenue_ge",
+        "module": "Papers.arxiv_0902_3485.ApproxAlg"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.strategyMaxLeaf_expectedRevenue_ge",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L382-L560",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0902.3485/Papers/arxiv_0902_3485/ApproxAlg.lean"
+          },
+          "snippet": {
+            "line": 382,
+            "text": "theorem strategyMaxLeaf_expectedRevenue_ge {M : BuyerModel.{u}} {L f c q : ℝ}\n    (hM : HasModelComplexity M L f c q) {V : Type u} [Fintype V] [DecidableEq V]\n    (G : SimpleGraph V) [DecidableRel G.Adj] (hconn : G.Connected) (hcard : 2 ≤ Fintype.card V)\n    (T : SimpleGraph V) [DecidableRel T.Adj] (hT : IsTwoApproxMaxLeaf G T) (s : V)\n    (a : M.Action) (ha : HasPaidAction M f c q a) :\n    ((max (goodVertices G).card 1 : ℕ) : ℝ) / 300 * ((1 - f) * c * q) ≤\n      strategyMaxLeafExpectedRevenue M G T s f a := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.oracleGap_lt_zero_iff_not_isStationaryPointOn",
+        "module": "Papers.arxiv_2507_17272.ProblemAndOracle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.oracleGap_lt_zero_iff_not_isStationaryPointOn",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L648-L654"
+          },
+          "snippet": {
+            "line": 648,
+            "text": "theorem oracleGap_lt_zero_iff_not_isStationaryPointOn {n : ℕ}\n    {C : Set (EuclideanSpace ℝ (Fin n))} {f : EuclideanSpace ℝ (Fin n) → ℝ}\n    {p : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n)}\n    (hp : IsLinearOracleOn C f p) {x : EuclideanSpace ℝ (Fin n)} (hx : x ∈ C) :\n    oracleGap f p x < 0 ↔ ¬ IsStationaryPointOn C f x :="
+          }
+        }
+      }
+    }
+  ]
+}

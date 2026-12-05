@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “`phOperator` and `phPerturbedOperator` (Proposition 4.1)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2104_12364.PortHamiltonianSystem.phOperator",
+        "module": "Papers.arxiv_2104_12364.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2104_12364.PortHamiltonianSystem.phOperator",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L629-L645",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2104.12364/Papers/arxiv_2104_12364/Defs.lean"
+          },
+          "snippet": {
+            "line": 629,
+            "text": "def phOperator : EnergyVec sys →ₗ.[ℂ] EnergyVec sys where\n  domain := sys.phDomain\n  toFun := let m (z : sys.phDomain) := sys.memLp_phOperator_rhs z\n    { toFun := fun x ↦ ⟨(m x).toLp _⟩\n      map_add' := fun x y ↦ EnergyVec.ext <| Lp.ext <| by\n        filter_upwards [(m (x + y)).coeFn_toLp, Lp.coeFn_add ((m x).toLp _) ((m y).toLp _),\n          (m x).coeFn_toLp, (m y).coeFn_toLp, ae_restrict_mem measurableSet_Ioo,\n          sys.phRepDeriv_add_ae x y] with ζ hxy ha hx hy hζ hd\n        rw [hxy, EnergyVec.toLp_add, ha, Pi.add_apply, hx, hy,\n          (sys.phRep_add_eqOn x y (Ioo_subset_Icc_self hζ)).symm, ← hd]\n        simp only [Pi.add_apply, map_add]; abel\n      map_smul' := fun c x ↦ EnergyVec.ext <| Lp.ext <| by\n        filter_upwards [(m (c • x)).coeFn_toLp, Lp.coeFn_smul c ((m x).toLp _), (m x).coeFn_toLp,\n          ae_restrict_mem measurableSet_Ioo, sys.phRepDeriv_smul_ae c x] with ζ hcx hs hx hζ hd\n        rw [RingHom.id_apply, hcx, EnergyVec.toLp_smul, hs, Pi.smul_apply, hx,\n          (sys.phRep_smul_eqOn c x (Ioo_subset_Icc_self hζ)).symm, ← hd]\n        simp only [map_smul, smul_add] }"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

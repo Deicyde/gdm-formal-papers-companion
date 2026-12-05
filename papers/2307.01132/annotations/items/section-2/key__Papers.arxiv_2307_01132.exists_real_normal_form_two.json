@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 2 $\\mathbb{R}^2$ basis-free classification & witness”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.exists_real_normal_form_two",
+        "module": "Papers.arxiv_2307_01132.PlaneClassification"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.exists_real_normal_form_two",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L131-L319",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.01132/Papers/arxiv_2307_01132/PlaneClassification.lean"
+          },
+          "snippet": {
+            "line": 131,
+            "text": "theorem exists_real_normal_form_two\n    (α : EuclideanSpace ℝ (Fin 2) ≃ₗ[ℝ] EuclideanSpace ℝ (Fin 2)) :\n    ∃ P_bas : EuclideanSpace ℝ (Fin 2) ≃ₗ[ℝ] EuclideanSpace ℝ (Fin 2),\n      let α' := P_bas.trans (α.trans P_bas.symm)\n      (∃ (d₀ d₁ : ℝ) (hd₀ : d₀ ≠ 0) (hd₁ : d₁ ≠ 0), d₀ ≠ d₁ ∧ α' = diagEquiv₂ d₀ d₁ hd₀ hd₁) ∨\n      (∃ (lam₀ : ℝ) (hlam₀ : lam₀ ≠ 0), α' = jordanEquiv₂ lam₀ hlam₀) ∨\n      (∃ (lam₀ : ℝ) (hlam₀ : lam₀ ≠ 0), α' = diagEquiv₂ lam₀ lam₀ hlam₀ hlam₀) ∨\n      (∃ (x₀ y₀ : ℝ) (hy₀ : y₀ ≠ 0), α' = rotScaleEquiv₂ x₀ y₀ hy₀) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

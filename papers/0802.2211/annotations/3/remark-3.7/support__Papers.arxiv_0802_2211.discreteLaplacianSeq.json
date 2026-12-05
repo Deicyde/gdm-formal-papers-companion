@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “**Erratum 5 (Remark `3.7` `\\label{C.r.1}` and `(3.65)`)**: at the Nyquist mode `k = -(N + 1)` (here `N = 0`, `k = -1`), `discreteLaplacianSeq` acts with eigenvalue `4 * sin²((k μ) / 2) = 4 > 1`, so `‖discreteLaplacianSeq q‖ = 4 ‖q‖`, refuting the printed eigenvalue `sin²(k μ) = 0` and norm-`1` claim.” GDM's formalization note: **Discrete Laplacian eigenvalue and operator norm** (`BambusiCaratiPenati.tex:1445–1457` `Remark 3.7`, `(3.65)`, `arXiv:0802.2211v1`): Remark `3.7` and `(3.65)` state that `Δ₁` acts on mode `k` by `sin²(k μ)` with operator norm `≤ 1`. In fact `(Δ₁ q)_j = 2 q_j - q_{j+1} - q_{j-1}` has eigenvalue `4 sin²(k μ / 2)`, giving `‖Δ₁ q‖_{s - s₁, σ} ≤ 4 μ^{s₁} ‖q‖_{s, σ}` for `0 ≤ s₁ ≤ 2` (`norm_cast_discreteLaplacianSeq_le`), attaining norm `4` at the Nyquist mode `k = -(N + 1)`. Verified in `Papers.arxiv_0802_2211.erratum_05_discrete_laplacian_eigenvalue_norm`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.discreteLaplacianSeq",
+        "module": "Papers.arxiv_0802_2211.SobolevDiscreteOperators"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.discreteLaplacianSeq",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L614-L627",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/SobolevDiscreteOperators.lean"
+          },
+          "snippet": {
+            "line": 614,
+            "text": "noncomputable def discreteLaplacianSeq (N : ℕ) (s σ : ℝ) :\n    WeightedSeq N s σ →L[ℝ] WeightedSeq N s σ :=\n  LinearMap.toContinuousLinearMap\n    { toFun := fun q ↦ ofSiteSeq N s σ (discreteLaplacian N (toSiteSeq q))\n      map_add' := fun p q ↦ by\n        ext k\n        simp only [ofSiteSeq_coeff, WeightedSeq.add_coeff, ← Finset.sum_add_distrib]\n        refine Finset.sum_congr rfl fun j _ ↦ ?_\n        simp only [discreteLaplacian_def, toSiteSeq_add]; ring\n      map_smul' := fun c q ↦ by\n        ext k\n        simp only [ofSiteSeq_coeff, WeightedSeq.smul_coeff, RingHom.id_apply, Finset.mul_sum]\n        refine Finset.sum_congr rfl fun j _ ↦ ?_\n        simp only [discreteLaplacian_def, toSiteSeq_smul]; ring }"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

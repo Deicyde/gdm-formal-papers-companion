@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Section 5.1 (`5-NumericalExample.tex`, Eqs. (37)–(39), Figure 4)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.aeb_discard_redundant_samples_eq",
+        "module": "Papers.arxiv_2408_04406.AEBExample"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.aeb_discard_redundant_samples_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L289-L320"
+          },
+          "snippet": {
+            "line": 289,
+            "text": "theorem aeb_discard_redundant_samples_eq (a : EuclideanSpace ℝ (Fin n))\n    (fSeq : Fin m → Set (EuclideanSpace ℝ (Fin n))) (x : Fin m → EuclideanSpace ℝ (Fin n))\n    {tMin tMax t : ℝ}\n    (htMin : ∀ i : Fin m, x i ∉ fSeq i → tMin ≤ inner ℝ a (x i))\n    (htMax : ∀ i : Fin m, x i ∈ fSeq i → inner ℝ a (x i) ≤ tMax)\n    (ht_lo : tMin ≤ t) (ht_hi : t ≤ tMax) :\n    (m : ℝ) * sampleDisagreement fSeq (halfPlaneThreshold a t) x =\n      ∑ i ∈ Finset.univ.filter (fun i : Fin m ↦ tMin ≤ inner ℝ a (x i) ∧ inner ℝ a (x i) ≤ tMax),\n        |indicatorOfSupport (fSeq i) (x i) -\n          indicatorOfSupport (halfPlaneThreshold a t) (x i)| := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

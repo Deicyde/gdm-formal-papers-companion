@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2510_13021.planarTorque",
+        "module": "Papers.arxiv_2510_13021.PolygonalPacking"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2510_13021.planarTorque",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L762-L763"
+          },
+          "snippet": {
+            "line": 762,
+            "text": "def planarTorque (arm force : EuclideanSpace ℝ (Fin 2)) : ℝ :=\n  stdPlaneOrientation.areaForm arm force",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

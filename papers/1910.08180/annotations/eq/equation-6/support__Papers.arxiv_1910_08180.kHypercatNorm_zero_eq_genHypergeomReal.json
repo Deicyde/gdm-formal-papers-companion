@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Appendix B, Eqs. (B1)--(B6): `deltaParams`, `appendixBNumParams`, `appendixBDenParams`, `appendixBDenParamsZero`, `kHypercatNorm_eq_genHypergeomReal`, `kHypercatNorm_zero_eq_genHypergeomReal`.” GDM's formalization note: **Compiled location**: Section II.A, paragraph following Eq. (6) (`GCS190910.tex:250–251`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercatNorm_zero_eq_genHypergeomReal",
+        "module": "Papers.arxiv_1910_08180.KHypercatAppendixB"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercatNorm_zero_eq_genHypergeomReal",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L388-L503",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/KHypercatAppendixB.lean"
+          },
+          "snippet": {
+            "line": 388,
+            "text": "theorem kHypercatNorm_zero_eq_genHypergeomReal {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ)\n    {k : ℕ} (hk : 1 ≤ k) (x : ℝ) :\n    kHypercatNorm α β k 0 x =\n      genHypergeomReal\n        (fun i : Fin (p * k) ↦\n          (α ⟨i.1 / k, div_lt_of_lt_mul_right i.2⟩ + ((i.1 % k : ℕ) : ℝ)) / k)\n        (appendixBDenParamsZero β k)\n        ((x * (k : ℝ) ^ ((p : ℤ) - (q : ℤ) - 1)) ^ k) := by"
+          }
+        }
+      }
+    }
+  ]
+}

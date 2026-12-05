@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Proposition 8 on `[0, b]` via even/odd decomposition (lines 1323–1370): `Real.evenPart`, `Real.oddPart`, `Real.eq_evenPart_and_oddPart_of_add`, `MeasureTheory.memLp_evenPart_restrict_Icc`, `MeasureTheory.norm_evenPart_restrict_Icc_le`, `MeasureTheory.exists_lowFreqCos_interval_lt`.” GDM's correspondence table lists it as: §4 (Theorem 6, Corollary 7, Proposition 8). GDM's formalization note: **Section 4, proof of Proposition 8 (line 1348 of `arXiv:0805.3795v1`)**: The odd-part formula `(g(x) - g(-x)) / 2` is printed with subscript `g_e` instead of `g_o`. Formalized cleanly as `Real.evenPart` and `Real.oddPart` (`Papers/arxiv_0805_3795/LowFrequencyTrig.lean`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.memLp_evenPart_restrict_Icc",
+        "module": "Papers.arxiv_0805_3795.LowFrequencyTrig"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.memLp_evenPart_restrict_Icc",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1377-L1385"
+          },
+          "snippet": {
+            "line": 1377,
+            "text": "theorem memLp_evenPart_restrict_Icc {b : ℝ} {g : ℝ → ℝ}\n    (hg : MemLp g 2 (volume.restrict (Set.Icc (-b) b))) :\n    MemLp (Real.evenPart g) 2 (volume.restrict (Set.Icc (-b) b)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

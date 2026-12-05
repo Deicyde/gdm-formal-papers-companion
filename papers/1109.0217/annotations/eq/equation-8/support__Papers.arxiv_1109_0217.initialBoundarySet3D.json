@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README says: “[`Papers/arxiv_1109_0217/Thresholding.lean`](Papers/arxiv_1109_0217/Thresholding.lean) — Section III (Eqs. (6)–(13)): binary and unit-dynamic-range predicates (`IsBinaryImage`, `HasUnitDynamicRange`), discrete forward gradients and initial candidate boundary sets in $d$D, 2D, and 3D (`initialBoundarySetGrid`, `initial…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.initialBoundarySet3D",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.initialBoundarySet3D",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L254-L256"
+          },
+          "snippet": {
+            "line": 254,
+            "text": "noncomputable def initialBoundarySet3D {n₁ n₂ n₃ : ℕ} (ε : ℝ)\n    (f : Fin n₁ × Fin n₂ × Fin n₃ → ℝ) : Finset (Fin n₁ × Fin n₂ × Fin n₃) :=\n  Finset.univ.filter fun p ↦ ε ≤ discreteGradL1Norm3D f p"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

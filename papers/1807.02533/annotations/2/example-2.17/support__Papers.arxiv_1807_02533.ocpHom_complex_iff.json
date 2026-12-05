@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Example 2.12, Example 2.14, Example 2.17, Example 2.22: `cpOfPositiveFunctional`, `ocpHom_complex_iff`, `tracialCP`, `tracial_any_morphism`, `exImplication1_witness`, `exImplication2_witness`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.ocpHom_complex_iff",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.ocpHom_complex_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L456-L491"
+          },
+          "snippet": {
+            "line": 456,
+            "text": "theorem ocpHom_complex_iff {A : CAlg.{0}} (ω₁ ω₂ : A →ₚ[ℂ] ℂ) :\n    let X₁ : OCP.{0, 0} A := ⟨ℂ, cpOfPositiveFunctional ω₁⟩\n    let X₂ : OCP.{0, 0} A := ⟨ℂ, cpOfPositiveFunctional ω₂⟩\n    ∀ T : ℂ →L[ℂ] ℂ,\n      (∀ a : A, T.comp (X₁.map a) = (X₂.map a).comp T) ↔\n        (T 1 = 0 ∨ ω₁ = ω₂) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "note": "GDM's README table says: “Abstract / Section 1: $m_{\\mathcal S}(d), \\ell_{\\mathcal S}(d) = (1 + o(1)) \\frac{\\log d}{\\log \\log d}$”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_10968.coopListColoringNum_starForestClass_tendsto_one",
+        "module": "Papers.arxiv_2204_10968.Conclusion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_10968.coopListColoringNum_starForestClass_tendsto_one"
+          },
+          "destination": {
+            "fragment": "L90-L118",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2204.10968/Papers/arxiv_2204_10968/Conclusion.lean"
+          },
+          "snippet": {
+            "line": 90,
+            "text": "theorem coopListColoringNum_starForestClass_tendsto_one :\n    Tendsto (fun d : ℕ ↦\n      (coopListColoringNum starForestClass d : ℝ) /\n        (Real.log (d : ℝ) / Real.log (Real.log (d : ℝ))))\n      atTop (𝓝 1) := by"
+          }
+        }
+      }
+    }
+  ]
+}

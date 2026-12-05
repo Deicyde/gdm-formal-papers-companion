@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 3.3, , , , , , : `covMat`, `covSqrt`, `precondHessian`, `genEigenpair_iff_precondHessian`, `dotProduct_mulVec_covInv_eq`, `genEigenvector_orthog_of_ne`, `matrixToDualCLM`, `isGenEigenpair_matrixToDualCLM_iff`, `isCInvOrthonormal_matrixToDualCLM_iff`, `exists_genEigen_spectral_decomp`, `abs_trace_sub_sum_le`, `…” GDM's correspondence table lists it as: Section 3.3 (Alg. 1), Alg. 3.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.isGenEigenpair_matrixToDualCLM_iff",
+        "module": "Papers.arxiv_2011_09985.RandomizedEigen"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.isGenEigenpair_matrixToDualCLM_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L516-L533",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/RandomizedEigen.lean"
+          },
+          "snippet": {
+            "line": 516,
+            "text": "theorem isGenEigenpair_matrixToDualCLM_iff (H Cinv : Matrix (Fin n) (Fin n) ℝ)\n    (lam : ℝ) (ψ : Fin n → ℝ) :\n    IsGenEigenpair (matrixToDualCLM H) (matrixToDualCLM Cinv) lam (WithLp.toLp 2 ψ) ↔\n      H *ᵥ ψ = lam • (Cinv *ᵥ ψ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

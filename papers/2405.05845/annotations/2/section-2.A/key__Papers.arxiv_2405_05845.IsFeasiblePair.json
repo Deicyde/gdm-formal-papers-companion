@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.IsFeasiblePair",
+        "module": "Papers.arxiv_2405_05845.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.IsFeasiblePair",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L513-L516"
+          },
+          "snippet": {
+            "line": 513,
+            "text": "def IsFeasiblePair (A : Set ℝ) (α β : ℝ) : Prop :=\n  ∃ (k n ℓ : ℕ → ℕ), StrictMono k ∧\n    (∀ i, Nonempty (Protocol A (k i) (n i) (ℓ i))) ∧\n    Tendsto (fun i ↦ ((n i : ℝ) / (k i : ℝ), (ℓ i : ℝ) / (k i : ℝ))) atTop (nhds (α, β))"
+          }
+        }
+      }
+    }
+  ]
+}

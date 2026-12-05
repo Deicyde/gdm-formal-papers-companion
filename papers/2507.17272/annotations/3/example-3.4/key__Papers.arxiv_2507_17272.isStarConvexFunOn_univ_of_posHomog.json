@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.isStarConvexFunOn_univ_of_posHomog",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.isStarConvexFunOn_univ_of_posHomog"
+          },
+          "destination": {
+            "fragment": "L787-L798"
+          },
+          "snippet": {
+            "line": 787,
+            "text": "theorem isStarConvexFunOn_univ_of_posHomog {n : ℕ} {f : EuclideanSpace ℝ (Fin n) → ℝ} {r : ℝ}\n    (hcont : ContinuousAt f 0) (hr : 1 ≤ r)\n    (hhom : ∀ lam > 0, ∀ x, f (lam • x) = lam ^ r * f x) (hpos : ∀ x, x ≠ 0 → 0 < f x) :\n    IsStarConvexFunOn Set.univ f := by"
+          }
+        }
+      }
+    }
+  ]
+}

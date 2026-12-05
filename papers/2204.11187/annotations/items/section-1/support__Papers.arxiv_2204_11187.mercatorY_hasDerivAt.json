@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “`secant-arxiv.tex` Section 1 (lines 34–44): `mercatorY`, `mercatorY_hasDerivAt`, `mercator_conformal_ode`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_11187.mercatorY_hasDerivAt",
+        "module": "Papers.arxiv_2204_11187.SecantIntegrals"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_11187.mercatorY_hasDerivAt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L91-L97",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2204.11187/Papers/arxiv_2204_11187/SecantIntegrals.lean"
+          },
+          "snippet": {
+            "line": 91,
+            "text": "theorem mercatorY_hasDerivAt {L : ℝ} (hL : ∀ φ ∈ Set.uIcc (0 : ℝ) L, Real.cos φ ≠ 0) :\n    HasDerivAt mercatorY (sec L) L := by"
+          }
+        }
+      }
+    }
+  ]
+}

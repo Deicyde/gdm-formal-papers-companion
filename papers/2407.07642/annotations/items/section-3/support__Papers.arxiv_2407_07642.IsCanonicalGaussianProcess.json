@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “`\\label{sec:MLSetting}` (`ml_method.tex` lines 15–26): `Papers.arxiv_2407_07642.rkhsCovOp`, `Papers.arxiv_2407_07642.rkhsCovOp_apply`, `Papers.arxiv_2407_07642.dualCovKernel`, `Papers.arxiv_2407_07642.canonicalGPLaw`, `Papers.arxiv_2407_07642.IsCanonicalGaussianProcess`, `Papers.arxiv_2407_07642.isCanonicalGaussianPro…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2407_07642.IsCanonicalGaussianProcess",
+        "module": "Papers.arxiv_2407_07642.GaussianProcessRKHS"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2407_07642.IsCanonicalGaussianProcess",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L301-L304",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2407.07642/Papers/arxiv_2407_07642/GaussianProcessRKHS.lean"
+          },
+          "snippet": {
+            "line": 301,
+            "text": "def IsCanonicalGaussianProcess {Ω_prob : Type*} [MeasurableSpace Ω_prob] (P : Measure Ω_prob)\n    (ξ : StrongDual ℝ U → Ω_prob → ℝ) : Prop :=\n  ProbabilityTheory.IsGaussianProcess ξ P ∧ (∀ Φ, ∫ ω, ξ Φ ω ∂P = 0) ∧\n    (∀ Φ Ψ, cov[ξ Φ, ξ Ψ; P] = Φ (rkhsCovOp U Ψ))"
+          }
+        }
+      }
+    }
+  ]
+}

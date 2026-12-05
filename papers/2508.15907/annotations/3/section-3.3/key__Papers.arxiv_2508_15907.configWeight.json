@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.configWeight",
+        "module": "Papers.arxiv_2508_15907.ClusterExpansion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.configWeight",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L88-L91"
+          },
+          "snippet": {
+            "line": 88,
+            "text": "noncomputable def configWeight (R : ℕ) (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n    (v : (x : Lattice D) → LocalAlg (latticeBall R x) q) (β : ℝ)\n    (Λ I : Finset (Lattice D)) (hI : I ⊆ regionInterior R Λ) : ℂ :=\n  obsConfigWeight R h v β Λ I ∅ hI (1 : LocalAlg ∅ q)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Lemma 5.7 (Loewner order form)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.le_norm_smul_one_of_nonneg",
+        "module": "Papers.arxiv_1807_02533.StinespringFunctor"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.le_norm_smul_one_of_nonneg"
+          },
+          "destination": {
+            "fragment": "L137-L141"
+          },
+          "snippet": {
+            "line": 137,
+            "text": "theorem le_norm_smul_one_of_nonneg {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]\n    (M : H →L[ℂ] H) (hM : 0 ≤ M) :\n    M ≤ (‖M‖ : ℂ) • (1 : H →L[ℂ] H) :="
+          }
+        }
+      }
+    }
+  ]
+}

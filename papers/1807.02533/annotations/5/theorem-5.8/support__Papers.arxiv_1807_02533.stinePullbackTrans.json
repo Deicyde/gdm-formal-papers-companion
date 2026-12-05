@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…atural transformation `Stine_f : ocpMap f ⋙ stineFunctor A' ⟶ stineFunctor A ⋙ anRepMap f` (Theorem 5.8 step (iii)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stinePullbackTrans",
+        "module": "Papers.arxiv_1807_02533.StinespringCounit"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stinePullbackTrans",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L239-L258",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringCounit.lean"
+          },
+          "snippet": {
+            "line": 239,
+            "text": "noncomputable def stinePullbackTrans {A' A : CAlg.{u}} (f : A' ⟶ A) :\n    ocpMap.{u, v} f ⋙ stineFunctor A' ⟶ stineFunctor A ⋙ anRepMap f where\n  app X := stinePullbackComponent f X\n  naturality {X Y} T := by\n    refine AnRepHom.ext ?_ ?_\n    · refine ContinuousLinearMap.ext fun v ↦ ?_\n      change (stinePullbackComponent f Y).baseHom (((ocpMap f).map T).toCLM v) =\n        T.toCLM ((stinePullbackComponent f X).baseHom v)\n      rw [stinePullbackComponent_baseHom, stinePullbackComponent_baseHom]\n      rfl\n    · refine clm_ext_ocpMap f X _ _ fun a' v ↦ ?_\n      change stinePullbackHilbert (f : A' →⋆ₐ[ℂ] A) Y.map\n          (stineHilbertMap ((ocpMap f).map T)\n            ((compCP X.map (cpOfStarAlgHom f)).toStinespringSpace (a' ⊗ₜ[ℂ] v))) =\n        stineHilbertMap T (stinePullbackHilbert (f : A' →⋆ₐ[ℂ] A) X.map\n          ((compCP X.map (cpOfStarAlgHom f)).toStinespringSpace (a' ⊗ₜ[ℂ] v)))\n      rw [stineHilbertMap_ocpMap_apply_tmul,\n        stinePullbackHilbert_toStinespringSpace_tmul,\n        stinePullbackHilbert_toStinespringSpace_tmul,\n        stineHilbertMap_toStinespringSpace_tmul]",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

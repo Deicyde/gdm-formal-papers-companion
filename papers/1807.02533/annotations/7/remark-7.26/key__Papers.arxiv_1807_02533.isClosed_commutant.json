@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.isClosed_commutant",
+        "module": "Papers.arxiv_1807_02533.Commutants"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.isClosed_commutant",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L620-L627"
+          },
+          "snippet": {
+            "line": 620,
+            "text": "theorem isClosed_commutant {A : Type*} [CStarAlgebra A] (S : Set A) :\n    IsClosed (commutantSubalgebra A S : Set A) := by"
+          }
+        }
+      }
+    }
+  ]
+}

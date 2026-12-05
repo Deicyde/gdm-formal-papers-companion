@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Theorem 5.8 (`L1104-1140`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.thm_5_8_dual",
+        "module": "Papers.arxiv_1701_01282.LeftClifford"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.thm_5_8_dual"
+          },
+          "destination": {
+            "fragment": "L611-L655"
+          },
+          "snippet": {
+            "line": 611,
+            "text": "theorem thm_5_8_dual [IsRegularOrderedSemigroup S] :\n    [ IsRightCliffordOrderedSemigroup S,\n      ∀ e ∈ orderedIdempotents S,\n        downClosure {z : S | ∃ s : S, z = s * e} ⊆ downClosure {z : S | ∃ s : S, z = e * s},\n      ∀ a : S, ∀ e ∈ orderedIdempotents S, ∃ x : S, a * e ≤ e * x,\n      ∀ a b : S, ∃ x : S, a * b ≤ b * x,\n      ∀ a b : S, greenL a b → greenR a b ].TFAE := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

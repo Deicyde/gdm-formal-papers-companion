@@ -1,0 +1,29 @@
+{
+  "note": "GDM's module doc says: “Appendix A (Eqs. A1--A2): `CircleHilbertSpace`, `circlePhaseU`, `circleNumberOp`, `not_memℓp_circlePhaseSeries`, `peggBarnettState`, `orthonormal_peggBarnettState`, `peggBarnettState_resolution_of_identity`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.peggBarnettState_resolution_of_identity",
+        "module": "Papers.arxiv_1910_08180.HypergeomSpecializations"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.peggBarnettState_resolution_of_identity",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L957-L970",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/HypergeomSpecializations.lean"
+          },
+          "snippet": {
+            "line": 957,
+            "text": "theorem peggBarnettState_resolution_of_identity (N : ℕ) (ψ : TruncatedFockSpace N) :\n    ∑ m : Fin (N + 1), ⟪peggBarnettState N m, ψ⟫_ℂ • peggBarnettState N m = ψ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

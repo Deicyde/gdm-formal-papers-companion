@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.dom_subset_and_evalTotal_pathRTF_le",
+        "module": "Papers.arxiv_2609_29597.MasterAndDabia"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.dom_subset_and_evalTotal_pathRTF_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L839-L932"
+          },
+          "snippet": {
+            "line": 839,
+            "text": "theorem dom_subset_and_evalTotal_pathRTF_le {I₁ I₂ : RoutingInstance C}\n    (hI₁ : I₁.IsWellPosed) (hI₂ : I₂.IsWellPosed) (hle : I₁.IsTravelTimeLowerBound I₂)\n    {p : List (Vertex C)} (hp : p.IsChain (fun u v ↦ (u, v) ∈ I₁.arcs)) :\n    (I₂.pathRTF p).Dom ⊆ (I₁.pathRTF p).Dom ∧\n      ∀ t ∈ (I₂.pathRTF p).Dom, evalTotal (I₁.pathRTF p) t ≤ evalTotal (I₂.pathRTF p) t := by"
+          }
+        }
+      }
+    }
+  ]
+}

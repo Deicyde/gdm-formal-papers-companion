@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2510_13021.sum_planarTorque_normal_eq_zero",
+        "module": "Papers.arxiv_2510_13021.PolygonalPacking"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2510_13021.sum_planarTorque_normal_eq_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L784-L791"
+          },
+          "snippet": {
+            "line": 784,
+            "text": "theorem sum_planarTorque_normal_eq_zero {n : ℕ} (poly : Polygon (EuclideanSpace ℝ (Fin 2)) n)\n    (xc : EuclideanSpace ℝ (Fin 2)) (p : Fin n → EuclideanSpace ℝ (Fin 2))\n    (hp : ∀ i : Fin n, ∃ α : ℝ, p i - xc = α • polygonOutwardNormal poly i) (f_n : Fin n → ℝ) :\n    ∑ i : Fin n, planarTorque (p i - xc) (f_n i • polygonOutwardNormal poly i) = 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

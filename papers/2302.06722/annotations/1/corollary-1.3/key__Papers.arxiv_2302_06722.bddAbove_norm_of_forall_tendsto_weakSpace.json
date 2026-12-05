@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README table says: “Corollary 1.3 (, lines 109–131)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.bddAbove_norm_of_forall_tendsto_weakSpace",
+        "module": "Papers.arxiv_2302_06722.NormAndWeakBanachSteinhaus"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.bddAbove_norm_of_forall_tendsto_weakSpace"
+          },
+          "destination": {
+            "fragment": "L113-L123"
+          },
+          "snippet": {
+            "line": 113,
+            "text": "theorem bddAbove_norm_of_forall_tendsto_weakSpace [CompleteSpace X]\n    {T : ℕ → X →L[𝕜] Y} {g : X →L[𝕜] Y}\n    (h : ∀ x : X, Tendsto (fun n ↦ toWeakSpace 𝕜 Y (T n x)) atTop (𝓝 (toWeakSpace 𝕜 Y (g x)))) :\n    BddAbove (Set.range fun n ↦ ‖T n‖) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

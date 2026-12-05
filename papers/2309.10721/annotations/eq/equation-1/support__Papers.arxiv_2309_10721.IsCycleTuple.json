@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.IsCycleTuple",
+        "module": "Papers.arxiv_2309_10721.CycleWeightedPerm"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.IsCycleTuple",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L309-L310"
+          },
+          "snippet": {
+            "line": 309,
+            "text": "def IsCycleTuple (σ : Perm α) {k : ℕ} (hk : 0 < k) (tup : Fin k → α) : Prop :=\n  Function.Injective tup ∧ ∀ a : Fin k, σ (tup a) = tup (finSuccMod hk a)"
+          }
+        }
+      }
+    }
+  ]
+}

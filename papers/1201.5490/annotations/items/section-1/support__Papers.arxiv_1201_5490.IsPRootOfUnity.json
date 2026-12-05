@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 1, lines 488–495 ($T_p = \\bigcup_{n \\ge 0} C_{p^n}$): `IsPRootOfUnity`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.IsPRootOfUnity",
+        "module": "Papers.arxiv_1201_5490.ProfiniteSpace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.IsPRootOfUnity",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L80-L81",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ProfiniteSpace.lean"
+          },
+          "snippet": {
+            "line": 80,
+            "text": "def IsPRootOfUnity (p : ℕ) {M : Type*} [Monoid M] (w : M) : Prop :=\n  ∃ r : ℕ, w ^ (p ^ r) = 1"
+          }
+        }
+      }
+    }
+  ]
+}

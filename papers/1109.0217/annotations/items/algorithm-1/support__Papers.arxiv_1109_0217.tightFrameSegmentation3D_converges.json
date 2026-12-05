@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…inite-step binary convergence of Algorithm 1 on a 3D voxel grid.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.tightFrameSegmentation3D_converges",
+        "module": "Papers.arxiv_1109_0217.Segmentation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.tightFrameSegmentation3D_converges",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L383-L391"
+          },
+          "snippet": {
+            "line": 383,
+            "text": "theorem tightFrameSegmentation3D_converges {M : Type*} [Fintype M] {n₁ n₂ n₃ : ℕ}\n    (A : Matrix M (Fin n₁ × Fin n₂ × Fin n₃) ℝ) (lam : M → ℝ) (ε : ℝ)\n    (f : Fin n₁ × Fin n₂ × Fin n₃ → ℝ) :\n    ∃ k : ℕ, 2 * k ≤ n₁ * (n₂ * n₃) ∧\n      IsBinaryImage (segmentationHalfStep3D A lam ε f k) ∧\n      (segmentationIterate3D A lam ε f (k + 1)).2 = ∅ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

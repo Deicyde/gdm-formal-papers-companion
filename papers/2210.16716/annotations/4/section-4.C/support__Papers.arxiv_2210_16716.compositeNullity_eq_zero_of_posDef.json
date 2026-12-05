@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section IV-C (`\\label{prop2}`, `\\eqref{P1_opt}`): `reconstructBlockCov`, `nullspaceCompletionFeasible`, `prop2_optimal_iff_nullspaceCompletionFeasible`, `exists_prop2_optimal_of_slater`, `compositeNullity_eq_zero_of_posDef`, `unique_optimal_eq_dualOptCovZeroExt_of_posDef`, `achievableRate_reconstructBlockCov_eq_zeroEx…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.compositeNullity_eq_zero_of_posDef",
+        "module": "Papers.arxiv_2210_16716.PrimalSolution"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.compositeNullity_eq_zero_of_posDef",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1225-L1250",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/PrimalSolution.lean"
+          },
+          "snippet": {
+            "line": 1225,
+            "text": "theorem compositeNullity_eq_zero_of_posDef {M : ℕ} {D : Matrix (Fin M) (Fin M) ℂ}\n    (hD : D.PosDef) : compositeNullity hD.isHermitian = 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

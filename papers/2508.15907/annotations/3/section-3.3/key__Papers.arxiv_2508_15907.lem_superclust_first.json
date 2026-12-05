@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.lem_superclust_first",
+        "module": "Papers.arxiv_2508_15907.ClusterExpansion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.lem_superclust_first",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1049-L1071"
+          },
+          "snippet": {
+            "line": 1049,
+            "text": "theorem lem_superclust_first [NeZero q] (R : ℕ) (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n    (hh : ∀ x, (h x).IsHermitian)\n    (v : (x : Lattice D) → LocalAlg (latticeBall R x) q) (β : ℝ)\n    (Λ X Y I₀ J₀ : Finset (Lattice D))\n    (hI₀ : I₀ ⊆ regionInterior R Λ) (hJ₀ : J₀ ⊆ regionInterior R Λ)\n    (hS₀ne : (I₀ ∪ J₀ ∪ (X ∪ Y)).Nonempty) (hS₀conn : IsRConnected R (I₀ ∪ J₀ ∪ (X ∪ Y)))\n    (A : LocalAlg X q) (B : LocalAlg Y q) :\n    ∑ p ∈ (superclusterSlice R Λ (X ∪ Y) I₀ J₀).attach,\n        configWeight R h v β Λ p.1.1 (mem_superclusterSlice_fst_subset p.2) *\n          obsConfigWeight R h v β Λ p.1.2 (X ∪ Y) (mem_superclusterSlice_snd_subset p.2)\n            (TauCeti.QuantumSpin.inclusion Finset.subset_union_left A *\n              TauCeti.QuantumSpin.inclusion Finset.subset_union_right B) =\n      configWeight R h v β Λ I₀ hI₀ *\n        obsConfigWeight R h v β Λ J₀ (X ∪ Y) hJ₀\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

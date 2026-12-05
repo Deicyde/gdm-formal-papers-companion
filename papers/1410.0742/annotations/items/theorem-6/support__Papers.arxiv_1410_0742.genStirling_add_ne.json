@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…(7) (Theorem 6, `main.tex:250-253`): $S_{s,q}[n+m, k] = \\sum_{r=0}^n \\sum_{j=0}^m S_{s,q}[m, j]\\, q^{(j(1-s)+sm)(k-j)} \\binom{r}{k-j}_{q^{s-1}} S_{s,q}[n, r] \\prod_{i=0}^{r-k”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.genStirling_add_ne",
+        "module": "Papers.arxiv_1410_0742.Convolution"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.genStirling_add_ne"
+          },
+          "destination": {
+            "fragment": "L443-L486",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/Convolution.lean"
+          },
+          "snippet": {
+            "line": 443,
+            "text": "theorem genStirling_add_ne (s : ℝ) {q : ℝ} (hq : 0 < q) (n m k : ℕ) :\n    genStirling s q (n + m) k =\n      ∑ r ∈ Finset.range (n + 1), ∑ j ∈ Finset.range (m + 1),\n        if j ≤ k then\n          genStirling s q m j *\n            q ^ (((j : ℝ) * (1 - s) + s * (m : ℝ)) * ((k : ℝ) - (j : ℝ))) *\n            QAnalogue.qBinom (q ^ (s - 1)) r (k - j) * genStirling s q n r *\n            ∏ i ∈ Finset.range (r - (k - j)),\n              Real.qBracket q ((j : ℝ) * (1 - s) + s * (m : ℝ) + (i : ℝ) * (s - 1))\n        else 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

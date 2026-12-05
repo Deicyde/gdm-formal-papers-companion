@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…tep (vii) in the functor 2-category (Equation (5.53)): $\\mathbf{rest} \\circ \\mathbf{Stine} = \\mathrm{id}_{\\mathbf{OCP}}$.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stine_comp_rest_eq",
+        "module": "Papers.arxiv_1807_02533.StinespringAdjunction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stine_comp_rest_eq"
+          },
+          "destination": {
+            "fragment": "L800-L893"
+          },
+          "snippet": {
+            "line": 800,
+            "text": "theorem stine_comp_rest_eq :\n    stineOplaxTrans.{u, v} ≫ restAnRepStrongTrans.{u, v}.toOplax =\n      𝟙 OCPFunctor.{u, v}.toOplaxFunctor' := by"
+          }
+        }
+      }
+    }
+  ]
+}

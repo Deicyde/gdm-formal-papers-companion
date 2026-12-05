@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Section 5 (Cyclicity via maximal subgroups of order $p^{\\lambda-1}$) (`main.tex:1614-1621`)” GDM's correspondence table lists it as: § 5 (`main.tex:1475-1845`, Thms I–II, Eq. `(4.)`); § 5 (`main.tex:1854-2119`, Eq. `(7.)`, Thm III).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.natCard_subgroup_pow_sub_one_eq_one_iff_isCyclic",
+        "module": "Papers.arxiv_1608_08813.NormalPSubgroups"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.natCard_subgroup_pow_sub_one_eq_one_iff_isCyclic",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L515-L551",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/NormalPSubgroups.lean"
+          },
+          "snippet": {
+            "line": 515,
+            "text": "theorem natCard_subgroup_pow_sub_one_eq_one_iff_isCyclic {H : Type*} [Group H] [Finite H]\n    {p lam : ℕ} (hp : p.Prime) (hlam : 1 ≤ lam) (hH : Nat.card H = p ^ lam) :\n    Nat.card {A : Subgroup H | Nat.card A = p ^ (lam - 1)} = 1 ↔ IsCyclic H := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

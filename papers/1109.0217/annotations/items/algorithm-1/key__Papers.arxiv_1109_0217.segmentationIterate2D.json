@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Algorithm 1 state sequence on a 2D pixel grid initialized with `Λ₀ = initialBoundarySet2D ε f`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.segmentationIterate2D",
+        "module": "Papers.arxiv_1109_0217.Segmentation"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.segmentationIterate2D",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L207-L210"
+          },
+          "snippet": {
+            "line": 207,
+            "text": "noncomputable def segmentationIterate2D {M : Type*} [Fintype M] {nr nc : ℕ}\n    (A : Matrix M (Fin nr × Fin nc) ℝ) (lam : M → ℝ) (ε : ℝ) (f : Fin nr × Fin nc → ℝ) (k : ℕ) :\n    (Fin nr × Fin nc → ℝ) × Finset (Fin nr × Fin nc) :=\n  segmentationIterateFrom (initialBoundarySet2D ε f) A lam f k",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

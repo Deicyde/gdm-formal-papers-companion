@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.exists_contDiffAt_stateMap",
+        "module": "Papers.arxiv_2011_09985.AdjointDerivatives"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.exists_contDiffAt_stateMap",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L482-L515"
+          },
+          "snippet": {
+            "line": 482,
+            "text": "theorem exists_contDiffAt_stateMap {R : U × M → StrongDual ℝ V} {uBar : U} {mBar : M}\n    {n : WithTop ℕ∞} (hn : n ≠ 0)\n    (hR : ContDiffAt ℝ n R (uBar, mBar))\n    (hstate : R (uBar, mBar) = 0)\n    (hinv : (partialFDerivU R (uBar, mBar)).IsInvertible) :\n    ∃ uSol : M → U,\n      uSol mBar = uBar ∧\n      ContDiffAt ℝ n uSol mBar ∧\n      (∀ᶠ m in 𝓝 mBar, R (uSol m, m) = 0) ∧\n      (∀ᶠ p : U × M in 𝓝 (uBar, mBar), R p = 0 ↔ uSol p.2 = p.1) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

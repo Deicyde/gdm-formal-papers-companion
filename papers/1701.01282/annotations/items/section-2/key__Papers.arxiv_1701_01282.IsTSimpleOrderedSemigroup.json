@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “An ordered semigroup $S$ is *$t$-simple* if it is both left simple and right simple (Section 2, p” GDM's correspondence table lists it as: Section 2: $\\mathcal{N}$ least complete semilattice congruence (`L208-214`); Section 2: congruence vs. indexed decomposition (`L216-237`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.IsTSimpleOrderedSemigroup",
+        "module": "Papers.arxiv_1701_01282.Preliminaries"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.IsTSimpleOrderedSemigroup",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L359-L360",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/Preliminaries.lean"
+          },
+          "snippet": {
+            "line": 359,
+            "text": "def IsTSimpleOrderedSemigroup (S : Type*) [Mul S] [LE S] : Prop :=\n  IsLeftSimpleOrderedSemigroup S ∧ IsRightSimpleOrderedSemigroup S"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

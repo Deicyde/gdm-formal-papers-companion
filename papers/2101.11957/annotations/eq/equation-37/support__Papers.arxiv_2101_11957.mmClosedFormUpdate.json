@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.mmClosedFormUpdate",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.mmClosedFormUpdate",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1127-L1135"
+          },
+          "snippet": {
+            "line": 1127,
+            "text": "noncomputable def mmClosedFormUpdate (Nt K : ℕ) (Pt : ℝ)\n    (qhat : Fin (K * Nt) → ℂ) : Fin (K * Nt) → ℂ :=\n  fun idx ↦\n    let kj := finProdFinEquiv.symm idx\n    let qj := antennaSliceVec qhat kj.2\n    if qj = 0 then\n      if (kj.1 : ℕ) = 0 then ((Real.sqrt (Pt / (Nt : ℝ)) : ℝ) : ℂ) else 0\n    else\n      ((Real.sqrt (Pt / (Nt : ℝ)) / Real.sqrt (∑ k : Fin K, ‖qj k‖ ^ 2) : ℝ) : ℂ) * qj kj.1"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 3 `k = 2` (lines 576--716, Fig. 3.1--3.2) and Appendix A (lines 1451--1578): `deflateMap2G`, `deflateMap2A`, `deflateL2G`, `deflateL12A`, `deflateL2H`, `deflateL22A`, `deflateK2G`, `deflateK2H`, `deflateK2A`, `mkKernel2G`, `mkKernel2H`, `mkKernel2A`, `step2_deflation_eq_fsdaStep_and_sdaSeq`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.step2_deflation_eq_fsdaStep_and_sdaSeq",
+        "module": "Papers.arxiv_2107_11708.Deflation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.step2_deflation_eq_fsdaStep_and_sdaSeq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1187-L1258",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/Deflation.lean"
+          },
+          "snippet": {
+            "line": 1187,
+            "text": "theorem step2_deflation_eq_fsdaStep_and_sdaSeq {init : BandedLRInit N ma}\n    (hdG : init.dG0.PosSemidef) (hdH : init.dH0.PosSemidef) :\n    let s1 := fsdaStepOne init; let s2 := fsdaStep s1\n    let sda2 := sdaSeq init.toA init.toG init.toH 2\n    let d0AGH := fsdaDAGH init.dA0 init.dG0 init.dH0\n    let d0AGHG := fsdaDAGHG init.dA0 init.dG0 init.dH0\n    let d0ATHG := fsdaDAtHG init.dA0 init.dG0 init.dH0\n    let d0ATHGH := fsdaDAtHGH init.dA0 init.dG0 init.dH0\n    let d1AGH := fsdaDAGH s1.dA s1.dG s1.dH; let d1AGHG := fsdaDAGHG s1.dA s1.dG s1.dH\n    let d1ATHG := fsdaDAtHG s1.dA s1.dG s1.dH; let d1ATHGH := fsdaDAtHGH s1.dA s1.dG s1.dH\n    let lG2d := deflateL2G d0AGH d0AGHG d0ATHGH d0ATHG d1AGH d1AGHG init.l10 init.l20\n    let lH2d := deflateL2H d0AGH d0AGHG d0ATHGH d0ATHG d1ATHG d1ATHGH init.l10 init.l20\n    let lA12d := deflateL12A d0AGH d0AGHG d0ATHGH d1AGH d1AGHG init.l10 init.l20\n    let lA22d := deflateL22A d0AGHG d0ATHGH d0ATHG d1ATHG d1ATHGH init.l10 init.l20\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

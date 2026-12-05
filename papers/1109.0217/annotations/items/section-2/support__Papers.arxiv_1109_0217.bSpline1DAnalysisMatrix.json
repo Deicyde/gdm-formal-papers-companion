@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.bSpline1DAnalysisMatrix",
+        "module": "Papers.arxiv_1109_0217.Shrinkage"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.bSpline1DAnalysisMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L429-L430"
+          },
+          "snippet": {
+            "line": 429,
+            "text": "noncomputable def bSpline1DAnalysisMatrix (n : ℕ) : Matrix (Fin 3 × Fin n) (Fin n) ℝ :=\n  stackAnalysisMatrix (bSpline1DFilter n)"
+          }
+        }
+      }
+    }
+  ]
+}

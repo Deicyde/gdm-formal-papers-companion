@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Lemma 8 (`\\label{lem:v1}`, `main.tex:1108-1132`)” GDM's correspondence table lists it as: Lemma 8 (`main.tex:1108-1110`): optimal free subset of $V_1$ is a minimum vertex cover. GDM's formalization note: **Regularity hypothesis in Appendix 6.1 / Lemma 8 (`main.tex:1014, 1020-1022, 1042, 1108-1132`, `arXiv:0902.3485v1`):** The proof of Lemma 8 (`main.tex:1042, 1126-1128`) assumes every vertex $v \\in V_1$ has exact degree $d$ in $G'$, whereas the setup (`main.tex:1014, 1059`) states only bounded degree $d$. Without $d$-regularity, Lemma 8 does not hold: on an explicit 11-vertex graph of maximum degree $4$, a non-minimum vertex cover of size $4$ strictly outperforms the unique minimum vertex cover of size $3$ (witness: `Papers.arxiv_0902_3485.lemma8_fails_nonregular_bounded_degree`). We therefore prove Lemma 8 (`fourLayer_opt_isMinVertexCover` and `fourLayer_optNonAdaptiveRevenue_eq`) for $d$-regular graphs ($d \\ge 1$) and compose the NP-hardness reduction for Theorem 2 (`twoCouponOptimalStrategy_npHard`) with an explicit polynomial-time $4$-regularization (`FourRegularize.fourRegularize`, using two copies of $H$ linked by `K_{3,4} + (2,3)` gadgets) starting from `ThreeSATThree`. Two minor typographical slips in Appendix 6.1—the swapped `< p` / `≥ p` branches in `main.tex:1020-1022` (compared to the prose at `main.tex:1029-1030`) and \"minimized\" for \"maximized\" at `main.tex:1131`—are likewise aligned with the intended definitions in `twoCouponCostFn` and `fourLayer_opt_isMinVertexCover`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.fourLayer_opt_isMinVertexCover",
+        "module": "Papers.arxiv_0902_3485.FourLayerReduction"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.fourLayer_opt_isMinVertexCover",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1052-L1114"
+          },
+          "snippet": {
+            "line": 1052,
+            "text": "theorem fourLayer_opt_isMinVertexCover {d : ℕ} (hd : 1 ≤ d)\n    (hreg : ∀ v : V', G'.degree v = d)\n    (isFree : FourLayerVertex G' (20 * d) → Bool)\n    (hopt :\n      let p : ℝ := 1 / (4 * (d : ℝ))\n      have hp0 : 0 < p := by positivity\n      have hp1 : p < 1 := by\n        have hd1 : (1 : ℝ) ≤ (d : ℝ) := Nat.one_le_cast.mpr hd\n        rw [div_lt_one (by positivity)]; linarith\n      expectedRevenue (icmBuyerModel.{u} (twoCouponCostFn p hp0 hp1))\n          (fourLayerGraph G' (20 * d)) {.seed}\n          (NonAdaptiveStrategy.toAdaptive (twoCouponStrategy p hp0 hp1 isFree)) =\n        optNonAdaptiveRevenue (icmBuyerModel.{u} (twoCouponCostFn p hp0 hp1))\n          (fourLayerGraph G' (20 * d)) {.seed}) :\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

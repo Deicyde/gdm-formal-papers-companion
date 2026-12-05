@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.dabiaTruncDist",
+        "module": "Papers.arxiv_2609_29597.MasterAndDabia"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.dabiaTruncDist",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L574-L574"
+          },
+          "snippet": {
+            "line": 574,
+            "text": "noncomputable def dabiaTruncDist (p q : ℤ × ℤ) : ℝ := (⌊fullScaledDist p q⌋ : ℝ)"
+          }
+        }
+      }
+    }
+  ]
+}

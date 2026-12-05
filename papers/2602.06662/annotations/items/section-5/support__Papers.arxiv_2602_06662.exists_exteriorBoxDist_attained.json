@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.exists_exteriorBoxDist_attained",
+        "module": "Papers.arxiv_2602_06662.RotationStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.exists_exteriorBoxDist_attained",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L174-L233"
+          },
+          "snippet": {
+            "line": 174,
+            "text": "theorem exists_exteriorBoxDist_attained {d : ℕ} (hd : 0 < d) (α : Fin d → ℝ) (hα : ∀ i, 0 < α i) :\n    ∃ y ∈ stdLattice d, y ∉ boxBody α hα ∧\n      ∃ x ∈ frontier (boxBody α hα : Set (EuclideanSpace ℝ (Fin d))),\n        dist y x = exteriorBoxDist hd α := by"
+          }
+        }
+      }
+    }
+  ]
+}

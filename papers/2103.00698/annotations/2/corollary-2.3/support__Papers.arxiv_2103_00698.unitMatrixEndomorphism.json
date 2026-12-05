@@ -1,0 +1,58 @@
+{
+  "note": "GDM's docstring says: “Corollary 2.3(i) (`main.tex` `\\label{Anicktype1}`)” GDM's correspondence table lists it as: Corollary 2.3(i)–(ii) (L261–278).",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.18946, 0.77989, 0.65022, 0.06334]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-2.3@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.19507, 0.11006, 0.65135, 0.18448]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-2.3@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.unitMatrixEndomorphism",
+        "module": "Papers.arxiv_2103_00698.AnickAutomorphisms"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.unitMatrixEndomorphism",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L77-L84"
+          },
+          "snippet": {
+            "line": 77,
+            "text": "noncomputable def unitMatrixEndomorphism (e : Fin n → (v ⟶ w)) (he : Function.Injective e)\n    (P : (Matrix (Fin n) (Fin n) (RowFiniteLeavittPathAlgebra K V))ˣ)\n    (hwP : vertexDiag K n w * P.val = P.val * vertexDiag K n w) :\n    RowFiniteLeavittPathAlgebra K V →ₐ[K] RowFiniteLeavittPathAlgebra K V :=\n  upgradeToAlgHom\n    (matrixEndomorphism e he P.val (↑P⁻¹) hwP (vertexDiag_mul_inv_eq_inv_mul_vertexDiag P hwP)\n      (by rw [P.mul_inv, Matrix.mul_one]) (by rw [P.inv_mul, Matrix.mul_one]))\n    (matrixEndomorphism_unit_map_one e he P hwP)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

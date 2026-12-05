@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 5.2 & Appendix F.4”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.anytimeScore_mem_Icc_zero_one_of_postFold",
+        "module": "Papers.arxiv_2609_29597.AnytimeMetrics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.anytimeScore_mem_Icc_zero_one_of_postFold",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L771-L779"
+          },
+          "snippet": {
+            "line": 771,
+            "text": "theorem anytimeScore_mem_Icc_zero_one_of_postFold {z : ℝ → WithTop ℝ} {zRef Γ : ℝ}\n    (hΓ : 0 < Γ) (hzRef : 0 < zRef)\n    (hint : IntervalIntegrable (fun t ↦ squeezedGap (z t) zRef) MeasureTheory.volume 0 Γ)\n    (hpost : ∀ t ∈ Set.Icc 0 Γ, (zRef : WithTop ℝ) ≤ z t) :\n    anytimeScore z zRef Γ ∈ Set.Icc 0 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

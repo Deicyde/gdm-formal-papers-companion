@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “…irst 1D test factor $f_1(z) = \\frac{4 z^2 (1 + 0.02 z)}{1 + 0.7 z} e^{\\frac{z + i}{z - i}}$ incorporating a singular inner factor at $i$ (Section IV, eq. (48), line 869).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.section4Factor1",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.section4Factor1"
+          },
+          "destination": {
+            "fragment": "L1062-L1063"
+          },
+          "snippet": {
+            "line": 1062,
+            "text": "def section4Factor1 (z : ℂ) : ℂ :=\n  section4Factor2 z * Complex.exp ((z + Complex.I) / (z - Complex.I))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

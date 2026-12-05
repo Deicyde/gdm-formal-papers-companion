@@ -1,0 +1,29 @@
+{
+  "note": "GDM's README table says: “Section 3 Proposition 6 (extrema, spacings, joint convergence)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.minFixedPointStat",
+        "module": "Papers.arxiv_2309_10721.CycleFixedPointStats"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.minFixedPointStat",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L117-L118",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2309.10721/Papers/arxiv_2309_10721/CycleFixedPointStats.lean"
+          },
+          "snippet": {
+            "line": 117,
+            "text": "def minFixedPointStat (n : ℕ) (σ : Equiv.Perm (Fin n)) : ℕ :=\n  if h : σ.fixedPointFinset.Nonempty then (σ.fixedPointFinset.min' h).val + 1 else n + 1",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

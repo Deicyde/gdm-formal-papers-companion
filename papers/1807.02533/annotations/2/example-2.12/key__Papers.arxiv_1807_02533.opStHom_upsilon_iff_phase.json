@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Phase-factor characterization (Remark 7.3, Example 2.12)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.opStHom_upsilon_iff_phase",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.opStHom_upsilon_iff_phase",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L571-L579",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/GNSComparison.lean"
+          },
+          "snippet": {
+            "line": 571,
+            "text": "theorem opStHom_upsilon_iff_phase {A : CAlg.{0}} (ω₁ ω₂ : StateCat A)\n    (T : ((upsilon A).obj ω₁) ⟶ ((upsilon A).obj ω₂)) :\n    ω₁ = ω₂ ∧ ∃ θ : ℝ, T.toOCPHom.toCLM (1 : ℂ) = Complex.exp (θ * Complex.I) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

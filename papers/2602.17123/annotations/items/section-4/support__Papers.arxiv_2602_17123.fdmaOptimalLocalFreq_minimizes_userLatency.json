@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section IV, Algorithm 3 & eqs. (31)–(34)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.fdmaOptimalLocalFreq_minimizes_userLatency",
+        "module": "Papers.arxiv_2602_17123.FdmaExtension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.fdmaOptimalLocalFreq_minimizes_userLatency",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L482-L506"
+          },
+          "snippet": {
+            "line": 482,
+            "text": "theorem fdmaOptimalLocalFreq_minimizes_userLatency (b p : Fin K → ℝ) (cfg : StarRisConfig N)\n    {fL : Fin K → ℝ}\n    (hEng : ∀ k, net.switchedCap * net.workload k * fL k ^ 2 +\n      net.pixelBits * p k * net.modelSize k ^ 2 / fdmaRate net (b k) (p k) cfg k ≤\n        net.userMaxEnergy k)\n    (hBnd : ∀ k, 0 < fL k ∧ fL k ≤ net.userMaxFreq k)\n    (tC tS : Fin K → ℝ) (k : Fin K) :\n    localLatency net (fdmaOptimalLocalFreq net b p cfg) k + tC k + tS k ≤\n      localLatency net fL k + tC k + tS k := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

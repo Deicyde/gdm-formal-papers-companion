@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README says: “[`Papers/arxiv_1109_0217/Segmentation.lean`](Papers/arxiv_1109_0217/Segmentation.lean) — Section III (Eq. (14), Algorithm 1, Theorem 1): Step (iii) boundary-masked tight-frame update (`boundaryMaskMatrix`, `maskedFrameUpdate`), Algorithm 1 full iteration (`segmentationStep`, `segmentationIterateFrom`, `segmentationIte…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.segmentationHalfStepFrom_eq_of_isBinaryImage",
+        "module": "Papers.arxiv_1109_0217.Segmentation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.segmentationHalfStepFrom_eq_of_isBinaryImage",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L312-L359"
+          },
+          "snippet": {
+            "line": 312,
+            "text": "theorem segmentationHalfStepFrom_eq_of_isBinaryImage (Λ₀ : Finset Ω) (A : Matrix M Ω ℝ)\n    (lam : M → ℝ) (f : Ω → ℝ) {k : ℕ}\n    (hbin : IsBinaryImage (segmentationHalfStepFrom Λ₀ A lam f k)) :\n    ∀ m : ℕ,\n      (segmentationIterateFrom Λ₀ A lam f (k + 1 + m)).2 = ∅ ∧\n      (segmentationIterateFrom Λ₀ A lam f (k + 1 + m)).1 = segmentationHalfStepFrom Λ₀ A lam f k ∧\n      segmentationHalfStepFrom Λ₀ A lam f (k + m) = segmentationHalfStepFrom Λ₀ A lam f k ∧\n      IsBinaryImage (segmentationHalfStepFrom Λ₀ A lam f (k + m))\n  | 0 => by\n      have hempty : (segmentationIterateFrom Λ₀ A lam f (k + 1)).2 = ∅ :=\n        (isBinaryImage_segmentationHalfStepFrom_iff_succ_snd_eq_empty Λ₀ A lam f k).mp hbin\n      have himg : (segmentationIterateFrom Λ₀ A lam f (k + 1)).1 =\n          segmentationHalfStepFrom Λ₀ A lam f k := by\n        simp only [segmentationIterateFrom, segmentationStep_def, segmentationHalfStepFrom]\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Generic two-tag Lemma 1 (`main.tex:364-369`): for any channel `C`, the document distribution of `twoTagEmbedOneBitPMF` equals `C h`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1506_04502.twoTagEmbedOneBitPMF",
+        "module": "Papers.arxiv_1506_04502.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1506_04502.twoTagEmbedOneBitPMF",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L287-L290",
+            "href": "https://github.com/google-deepmind/formal-papers-2015/blob/d1a09f942eaaff36124e16b989eb6fd3aa29d7e9/arxiv/1506.04502/Papers/arxiv_1506_04502/Defs.lean"
+          },
+          "snippet": {
+            "line": 287,
+            "text": "noncomputable def twoTagEmbedOneBitPMF {d : ℕ} {Doc Addr : Type*} (C : Channel Doc)\n    (f : BitVec d × Doc → Bool) (tag0 tag1 : List Addr) (m : Bool) (N : BitVec d)\n    (h : List Doc) (t : ℕ) : PMF (Email Doc Addr) :=\n  (C h).map (twoTagEmbedOneBitWith f tag0 tag1 m N t)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

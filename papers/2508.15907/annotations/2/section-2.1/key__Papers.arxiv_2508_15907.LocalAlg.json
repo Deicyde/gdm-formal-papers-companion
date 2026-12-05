@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “§2.1 `sec:setup`, `eq:relative-boundedness-assumption`, `eq:partition-function`, `eq:Gibbs-state`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.LocalAlg",
+        "module": "Papers.arxiv_2508_15907.Defs"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.LocalAlg",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L60-L61",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/Defs.lean"
+          },
+          "snippet": {
+            "line": 60,
+            "text": "abbrev LocalAlg {D : ℕ} (Λ : Finset (Lattice D)) (q : ℕ) : Type :=\n  Matrix (Λ → Fin q) (Λ → Fin q) ℂ"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 2, Definition 1 / Eqs. (2.1)–(2.2) (lines 617–643), Theorem 1 / Eq. (2.3) (lines 655–674), Corollary 1 (lines 700–722), Eq. (2.6) (lines 676–696, 770): `modifiedDirichletGenFunC`, `hasSum_modifiedDirichletGenFunC`, `modifiedDirichletEulerSeriesC`, `modifiedDirichletEulerPolyC`, `modifiedDirichletEulerSeriesC_e…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedDirichletEulerPolyC_eq_qBracket_alpha",
+        "module": "Papers.arxiv_1201_5490.ComplexGeneratingFunctions"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedDirichletEulerPolyC_eq_qBracket_alpha",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L604-L612",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ComplexGeneratingFunctions.lean"
+          },
+          "snippet": {
+            "line": 604,
+            "text": "theorem modifiedDirichletEulerPolyC_eq_qBracket_alpha {d : ℕ} (χ : DirichletCharacter ℂ d)\n    (q α w : ℂ) (n : ℕ) (x : ℂ) : modifiedDirichletEulerPolyC χ q (q ^ α) w n x =\n      ((1 + q) / (complexQBracket q α ^ n * (1 - q) ^ n)) *\n        ∑ l ∈ Finset.range d, (-1 : ℂ) ^ l * w ^ l * χ l * ∑ k ∈ Finset.range (n + 1),\n          ((n.choose k : ℂ) * (-1 : ℂ) ^ k * ((q ^ α) ^ x) ^ k * (q ^ α) ^ (k * l)) /\n            ((q ^ α) ^ (k * d) * w ^ d + 1) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

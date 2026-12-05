@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.opt_x_step_self_le",
+        "module": "Papers.arxiv_2106_11577.BasicProperties"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.opt_x_step_self_le"
+          },
+          "destination": {
+            "fragment": "L227-L243"
+          },
+          "snippet": {
+            "line": 227,
+            "text": "theorem opt_x_step_self_le {C : Set (EuclideanSpace ℝ (Fin n))}\n    (hC_ne : C.Nonempty) (hC_comp : IsCompact C) (hC_conv : Convex ℝ C)\n    {σ α : ℝ} (hσ : 0 < σ) (hα : 0 < α)\n    {xk : EuclideanSpace ℝ (Fin n)} (hxk : xk ∈ C)\n    (lamk : EuclideanSpace ℝ (Fin p)) (v0k : EuclideanSpace ℝ (Fin n))\n    (gk : EuclideanSpace ℝ (Fin p)) (vk : Fin p → EuclideanSpace ℝ (Fin n)) :\n    let xk1 := slpmmStep C σ α xk lamk v0k gk vk\n    let lamk1 := slpmmDualStep σ lamk gk vk xk xk1\n    ⟪v0k, xk1 - xk⟫_ℝ + (1 / (2 * σ)) * ‖lamk1‖ ^ 2 + α * ‖xk1 - xk‖ ^ 2 ≤\n      (1 / (2 * σ)) * ∑ i : Fin p, (max (lamk.ofLp i + σ * gk.ofLp i) 0) ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

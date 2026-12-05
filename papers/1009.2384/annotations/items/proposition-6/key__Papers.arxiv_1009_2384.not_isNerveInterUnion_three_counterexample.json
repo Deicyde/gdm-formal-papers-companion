@@ -1,0 +1,56 @@
+{
+  "note": "GDM's module doc says: “**Proposition 6, property `(N5)` for `t ≥ 3`**: `not_isNerveInterUnion_three_counterexample` constructs a closure space `C` on `Fin 6` with `C.radonNumber 2 = 5`, `C.radonNumber 3 = 6`, and six distinct families in `nerve C Set.univ` violating `IsNerveInterUnion (nerve C Set.univ) 3 6`. Sharp repairs hold unconditiona…” GDM's formalization note: **Proposition 6, property `(N5)` (`eckhoff.tex:245-248, 255-264`)**:",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.14815, 0.79966, 0.70261, 0.12458]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-6@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.14815, 0.11785, 0.70261, 0.13805]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-6@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.not_isNerveInterUnion_three_counterexample",
+        "module": "Papers.arxiv_1009_2384.Nerves"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.not_isNerveInterUnion_three_counterexample"
+          },
+          "destination": {
+            "fragment": "L381-L581"
+          },
+          "snippet": {
+            "line": 381,
+            "text": "theorem not_isNerveInterUnion_three_counterexample :\n    ∃ (C : Convex.ClosureSpace (Fin 6)),\n      C.radonNumber 2 = 5 ∧ C.radonNumber 3 = 6 ∧\n        ¬ IsNerveInterUnion (nerve C Set.univ) 3 6 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

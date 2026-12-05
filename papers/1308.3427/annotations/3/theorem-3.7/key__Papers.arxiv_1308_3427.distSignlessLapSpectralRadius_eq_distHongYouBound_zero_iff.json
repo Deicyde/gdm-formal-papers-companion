@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.distSignlessLapSpectralRadius_eq_distHongYouBound_zero_iff",
+        "module": "Papers.arxiv_1308_3427.DistanceSignlessBounds"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.distSignlessLapSpectralRadius_eq_distHongYouBound_zero_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L496-L514"
+          },
+          "snippet": {
+            "line": 496,
+            "text": "theorem distSignlessLapSpectralRadius_eq_distHongYouBound_zero_iff {n : ℕ} (hn : 0 < n)\n    {G : SimpleGraph (Fin n)} (hG : G.Connected) (hord : Antitone G.transmission) :\n    G.distSignlessLapSpectralRadius = distHongYouBound G ⟨0, hn⟩ ↔ IsTransmissionRegular G := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 18,
+        "rect": [0.14238, 0.76783, 0.71749, 0.15135]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-9@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 19,
+        "rect": [0.14013, 0.08796, 0.71973, 0.01347]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-9@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.dualInnerProcess",
+        "module": "Papers.arxiv_2106_11577.HighProbObjective"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.dualInnerProcess",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L313-L319"
+          },
+          "snippet": {
+            "line": 313,
+            "text": "noncomputable def dualInnerProcess (C : Set (EuclideanSpace ℝ (Fin n)))\n    (G : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin p))\n    (v0 : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin n))\n    (v : EuclideanSpace ℝ (Fin n) → Ξ → Fin p → EuclideanSpace ℝ (Fin n))\n    (σ α : ℝ) (x0 : EuclideanSpace ℝ (Fin n)) (ξ : ℕ → Ω → Ξ)\n    (z : EuclideanSpace ℝ (Fin n)) (t : ℕ) (ω : Ω) : ℝ :=\n  ∑ k ∈ Finset.range t, ⟪slpmmDual C G v0 v σ α x0 ξ k ω, G z (ξ k ω)⟫_ℝ",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

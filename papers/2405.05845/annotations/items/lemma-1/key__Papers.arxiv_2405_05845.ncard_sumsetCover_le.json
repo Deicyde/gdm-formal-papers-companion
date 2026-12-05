@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Lemma 1 (`\\label{lem:bound}`, lines 624–644): `ncard_sumsetCover_le`, `ncard_le_pow_pComplexity`, `ceil_logb_le_pComplexity`, `pComplexity_le_ncard_sub_one`, `ceil_logb_le_pComplexity_and_le_ncard_sub_one`.” GDM's correspondence table lists it as: **Section III-B, Def. 2**, **Example 2**, **Lemma 1**, **Theorem 3**, **Section IV** complexity evaluations.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.ncard_sumsetCover_le",
+        "module": "Papers.arxiv_2405_05845.CoefficientComplexity"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.ncard_sumsetCover_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L267-L280"
+          },
+          "snippet": {
+            "line": 267,
+            "text": "theorem ncard_sumsetCover_le {θ p : ℕ} {S : Fin θ → Set ℝ}\n    (hS_fin : ∀ i, (S i).Finite) (hS_card : ∀ i, (S i).ncard ≤ p) :\n    (sumsetCover S).ncard ≤ p ^ θ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

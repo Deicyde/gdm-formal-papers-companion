@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.empDisagreement",
+        "module": "Papers.arxiv_2408_04406.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.empDisagreement",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L210-L211"
+          },
+          "snippet": {
+            "line": 210,
+            "text": "def empDisagreement (f h : Set X) (x : Fin m → X) : ℝ :=\n  ((m : ℝ)⁻¹) * ∑ i : Fin m, |indicatorOfSupport f (x i) - indicatorOfSupport h (x i)|"
+          }
+        }
+      }
+    }
+  ]
+}

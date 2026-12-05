@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.exists_milpFeasible_eq_disagreementCount",
+        "module": "Papers.arxiv_2408_04406.PolytopeMILP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.exists_milpFeasible_eq_disagreementCount",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L421-L510"
+          },
+          "snippet": {
+            "line": 421,
+            "text": "theorem exists_milpFeasible_eq_disagreementCount (hnf : 1 ≤ nf)\n    {C : Fin nf → Set (EuclideanSpace ℝ (Fin n) × ℝ)}\n    {mVec MVec : Fin nf → ℝ} (hm_neg : ∀ j, mVec j < 0) (hM_pos : ∀ j, 0 < MVec j)\n    {fSeq : Fin m → Set (EuclideanSpace ℝ (Fin n))}\n    {x : Fin m → EuclideanSpace ℝ (Fin n)}\n    {A : Fin nf → EuclideanSpace ℝ (Fin n)} {b : Fin nf → ℝ}\n    (hAB : ∀ j, (A j, b j) ∈ C j)\n    (hbdd : ∀ i j, mVec j < inner ℝ (A j) (x i) + b j ∧ inner ℝ (A j) (x i) + b j ≤ MVec j) :\n    ∃ z s v, MILPFeasible C mVec MVec fSeq x A b z s v ∧\n      ∑ i : Fin m, v i = polytopeDisagreementCount fSeq x A b := by"
+          }
+        }
+      }
+    }
+  ]
+}

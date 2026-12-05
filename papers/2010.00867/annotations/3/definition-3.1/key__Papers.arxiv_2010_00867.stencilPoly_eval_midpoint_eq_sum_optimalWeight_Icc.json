@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.stencilPoly_eval_midpoint_eq_sum_optimalWeight_Icc",
+        "module": "Papers.arxiv_2010_00867.OptimalWeights"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.stencilPoly_eval_midpoint_eq_sum_optimalWeight_Icc",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L365-L410"
+          },
+          "snippet": {
+            "line": 365,
+            "text": "theorem stencilPoly_eval_midpoint_eq_sum_optimalWeight_Icc (f : ℝ → ℝ) (x₀ h : ℝ) (j : ℤ)\n    {r a b : ℕ} (hr : 1 ≤ r) (hra : r ≤ a) (harb : a - r ≤ b) (hbr : b ≤ r - 1)\n    (hh : h ≠ 0) :\n    (stencilPoly f x₀ h j a b).eval (gridMidpoint x₀ h j) =\n      ∑ k ∈ Finset.Icc (b - (a - r)) b,\n        optimalWeight r a b k * (stencilPoly f x₀ h j r k).eval (gridMidpoint x₀ h j) := by"
+          }
+        }
+      }
+    }
+  ]
+}

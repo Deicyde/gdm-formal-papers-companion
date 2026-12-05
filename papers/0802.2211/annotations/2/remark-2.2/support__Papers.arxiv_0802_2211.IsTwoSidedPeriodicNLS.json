@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Periodic cubic NLS & `Remark 2.2`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.IsTwoSidedPeriodicNLS",
+        "module": "Papers.arxiv_0802_2211.AnalyticNLSCore"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.IsTwoSidedPeriodicNLS",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L236-L239",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/AnalyticNLSCore.lean"
+          },
+          "snippet": {
+            "line": 236,
+            "text": "def IsTwoSidedPeriodicNLS (γ T₀ : ℝ) (φ : ℝ → ℝ → ℂ) : Prop :=\n  0 ≤ T₀ ∧\n    TauCeti.PDE.IsPeriodicSemiclassicalNLS1D (-1) (-γ) T₀ φ ∧\n    TauCeti.PDE.IsPeriodicSemiclassicalNLS1D 1 γ T₀ (fun τ x ↦ φ (-τ) x)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

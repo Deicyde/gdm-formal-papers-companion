@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.inner_truncHypergeomKHypercat_self_or_orthog",
+        "module": "Papers.arxiv_1910_08180.TruncatedHypercats"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.inner_truncHypergeomKHypercat_self_or_orthog",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L247-L289"
+          },
+          "snippet": {
+            "line": 247,
+            "text": "theorem inner_truncHypergeomKHypercat_self_or_orthog {p q : ℕ}\n    {α : Fin p → ℝ} {β : Fin q → ℝ} {N k j l : ℕ} (hk : k ∣ N + 1) (hj : j < k) (hl : l < k)\n    {z : ℂ} (hz : z ≠ 0)\n    (hα : ∀ i, ∀ m ∈ Finset.Icc 1 N, α i + (m : ℝ) - 1 ≠ 0)\n    (hβ : ∀ r, ∀ m ∈ Finset.Icc 1 N, β r + (m : ℝ) - 1 ≠ 0) :\n    ⟪truncHypergeomKHypercat α β N k j z, truncHypergeomKHypercat α β N k l z⟫_ℂ =\n      if j = l then 1 else 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

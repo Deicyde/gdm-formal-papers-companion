@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…onditional parity implication (Section 6): if Conjecture 6.2 (`SpinExtensionExactConjecture`) holds for `cs`, then Conjecture 6.1(b) (`ExpressionColorParity`) holds for `cs`.” GDM's correspondence table lists it as: Section 6 (Conjectures 6.1, 6.2; Equation (20)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.expressionColorParity_of_spinExtensionExactConjecture",
+        "module": "Papers.arxiv_1603_03138.SpinExtension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.expressionColorParity_of_spinExtensionExactConjecture",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L774-L831"
+          },
+          "snippet": {
+            "line": 774,
+            "text": "theorem expressionColorParity_of_spinExtensionExactConjecture (cs : CoxeterSystem M W)\n    (hconj : SpinExtensionExactConjecture cs) : ExpressionColorParity cs := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

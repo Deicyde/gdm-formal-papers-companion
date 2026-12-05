@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedEulerPoly_add_natCast",
+        "module": "Papers.arxiv_1201_5490.Combinatorial"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedEulerPoly_add_natCast"
+          },
+          "destination": {
+            "fragment": "L385-L397"
+          },
+          "snippet": {
+            "line": 385,
+            "text": "theorem modifiedEulerPoly_add_natCast (hp2 : p ≠ 2) (q q_α w : K) (hq : ‖q - 1‖ < 1)\n    (hq_α : ‖q_α - 1‖ < 1) (hw : ‖w - 1‖ < 1) (m : ℕ) {n : ℕ} (hn : 1 ≤ n) :\n    w ^ n * modifiedEulerPoly p hp2 q q_α w hq hq_α hw m (n : ℤ_[p]) +\n      (-1 : K) ^ (n - 1) * modifiedEulerNumber p hp2 q q_α w hq hq_α hw m =\n      (-1 : K) ^ (n - 1) * (1 + q) * ∑ l ∈ Finset.range n,\n        (-1 : K) ^ l * w ^ l * PadicInt.padicQBracket p q_α hq_α l ^ m := by"
+          }
+        }
+      }
+    }
+  ]
+}

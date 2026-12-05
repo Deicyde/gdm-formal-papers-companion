@@ -1,0 +1,56 @@
+{
+  "id": "lemma-6.34",
+  "kind": "lemma",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Lemma 6.34”",
+  "subject": [
+    {
+      "location": {
+        "page": 26,
+        "rect": [0.14013, 0.31379, 0.72197, 0.10935]
+      },
+      "title": "Lemma 6.34",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-6.34@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.intertwiningOrders_iff",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.intertwiningOrders_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1161-L1242",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/PartialIsometries.lean"
+          },
+          "snippet": {
+            "line": 1161,
+            "text": "theorem intertwiningOrders_iff {A : CAlg.{u}} {X : OCP.{u, v} A}\n    (S₁ S₂ : StinespringRep X) (M : PartialIsometry S₁.hilbert S₂.hilbert) :\n    let L := connectingPartialIsometry S₁ S₂\n    (L ≤ M ∧ IsConnectingAnRepHom S₁ S₂ M.toCLM) ↔\n      IntertwiningExtends S₁.rep S₂.rep L M := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [26]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

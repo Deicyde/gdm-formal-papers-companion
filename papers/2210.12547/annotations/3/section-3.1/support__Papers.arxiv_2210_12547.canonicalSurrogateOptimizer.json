@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 3.1 (`03_methodology.tex:23-44`, `SurCo-zero` and Vertex Limitation): `milpFeasibleSet`, `IsLinearSurrogateMinimizer`, `IsSurrogateOptimizer`, `canonicalSurrogateOptimizer`, `exists_extremePoint_linearSurrogateMinimizer_of_isCompact`, `extremeSurrogateOptimizer`, `surrogateOptimizer_mem`, `not_unique_linearSur…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.canonicalSurrogateOptimizer",
+        "module": "Papers.arxiv_2210_12547.Formulation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.canonicalSurrogateOptimizer",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L191-L193",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.12547/Papers/arxiv_2210_12547/Formulation.lean"
+          },
+          "snippet": {
+            "line": 191,
+            "text": "noncomputable def canonicalSurrogateOptimizer {E : Type*} [NormedAddCommGroup E]\n    [InnerProductSpace ℝ E] (Ω : Set E) (hΩ : IsCompact Ω) (hne : Ω.Nonempty) (c : E) : E :=\n  Classical.choose (exists_linearSurrogateMinimizer_of_isCompact hΩ hne c)"
+          }
+        }
+      }
+    }
+  ]
+}

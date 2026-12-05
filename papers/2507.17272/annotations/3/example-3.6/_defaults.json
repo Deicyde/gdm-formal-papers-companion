@@ -1,0 +1,38 @@
+{
+  "id": "example-3.6",
+  "kind": "example",
+  "status": "formalized",
+  "note": "GDM's module doc says: “Example 3.6 (lines 220–230): `Papers.arxiv_2507_17272.normRpow`, `Papers.arxiv_2507_17272.not_isStarConvexFunOn_univ_normRpow_of_lt_one`, `Papers.arxiv_2507_17272.not_concaveOn_univ_normRpow_of_pos`, `Papers.arxiv_2507_17272.isStarConvexFunOn_univ_normRpow_of_one_le`.” GDM's correspondence table lists it as: Section 3 (Star-Convex Functions, Examples 3.2–3.7). GDM's formalization notes: ### 6. Exponent range `0 < r < 1` and concavity in Example 3.6 (lines 220–230) ¶ **Source statement**: For `0 < r < 1`, Example 3.6 applies Example 3.4 to `f_r(x) := \\|x\\|^r` to conclude star-convexity and also states that `f_r` is concave on `\\mathbb{R}^n`.",
+  "subject": {
+    "location": {
+      "page": 4,
+      "rect": [0.122, 0.21044, 0.75708, 0.0202]
+    },
+    "title": "Example 3.6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "example-3.6@0"
+      }
+    }
+  },
+  "object": {
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2507.17272/Papers/arxiv_2507_17272/StarConvexExamples.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

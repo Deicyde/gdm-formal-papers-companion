@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.distSpectralRadius_bounds",
+        "module": "Papers.arxiv_1308_3427.DistancePreliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.distSpectralRadius_bounds"
+          },
+          "destination": {
+            "fragment": "L656-L659"
+          },
+          "snippet": {
+            "line": 656,
+            "text": "theorem distSpectralRadius_bounds (G : SimpleGraph V) :\n    (minTransmission G : ℝ) ≤ distSpectralRadius G ∧\n      distSpectralRadius G ≤ (G.maxTransmission : ℝ) :="
+          }
+        }
+      }
+    }
+  ]
+}

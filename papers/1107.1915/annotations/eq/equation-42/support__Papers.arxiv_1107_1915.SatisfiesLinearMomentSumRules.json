@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Eqs. (26)–(42) (`preprint_pre.tex:311-425`): `SatisfiesLinearMomentSumRules`, `transformedVertexHeight`, `tripolarNormalizedMap`, `firstOrderSCPrimitive`, `interfaceCoeffA`, `interfaceCoeffB`, `interfaceLoewnerField`, `interfaceDrivingField`, `channelVertexHeightCoeff`, `transformedInteriorGrowthFactor`, `transformedG…” GDM's correspondence table lists it as: Section III.A (`preprint_pre.tex:286–427`, Eqs. (26)–(42), Figs. 3–4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.SatisfiesLinearMomentSumRules",
+        "module": "Papers.arxiv_1107_1915.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.SatisfiesLinearMomentSumRules",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L479-L480",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/Defs.lean"
+          },
+          "snippet": {
+            "line": 479,
+            "text": "def SatisfiesLinearMomentSumRules {N : ℕ} (a w : Fin N → ℝ) : Prop :=\n  (∑ i : Fin N, w i = 0) ∧ (∑ i : Fin N, a i * w i = 0)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

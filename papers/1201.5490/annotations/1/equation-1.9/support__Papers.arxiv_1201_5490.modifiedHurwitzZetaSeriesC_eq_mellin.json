@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedHurwitzZetaSeriesC_eq_mellin",
+        "module": "Papers.arxiv_1201_5490.ComplexLSeries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedHurwitzZetaSeriesC_eq_mellin"
+          },
+          "destination": {
+            "fragment": "L310-L319"
+          },
+          "snippet": {
+            "line": 310,
+            "text": "theorem modifiedHurwitzZetaSeriesC_eq_mellin (q : ℂ) {q_α x : ℝ} (hq_pos : 0 < q_α)\n    (hq_lt : q_α < 1) (hx : 0 < x) {w : ℂ} (hw : ‖w‖ < 1) {s : ℂ} (hs : 0 < s.re) :\n    modifiedHurwitzZetaSeriesC q (q_α : ℂ) w s (x : ℂ) = (Complex.Gamma s)⁻¹ *\n      ∫ t : ℝ in Ioi 0, modifiedEulerGenFunC (-t) x q (q_α : ℂ) w * (t : ℂ) ^ (s - 1) := by"
+          }
+        }
+      }
+    }
+  ]
+}

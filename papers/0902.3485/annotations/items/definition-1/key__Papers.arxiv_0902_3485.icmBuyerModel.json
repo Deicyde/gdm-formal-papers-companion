@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.icmBuyerModel",
+        "module": "Papers.arxiv_0902_3485.ICM"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.icmBuyerModel",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L113-L138"
+          },
+          "snippet": {
+            "line": 113,
+            "text": "noncomputable abbrev icmBuyerModel (C : ICMCostFn) : BuyerModel.{u} where\n  Action := Set.Icc (0 : ℝ) 1\n  price a := C.C a.1\n  price_nonneg a := C.C_nonneg a.1 a.2\n  price_le_one a := C.C_le_one a.1 a.2\n  freeAction := ⟨1, zero_le_one, le_rfl⟩\n  price_freeAction := C.C_one\n  Sample V _ := V × V → ℝ\n  instMeasurableSpace V _ := MeasurableSpace.pi\n  sampleMeasure V _ := thresholdMeasure (V × V)\n  instIsProbabilityMeasure V _ := inferInstance\n  accepts {V} _ _ G _ v ω _ frontier a :=\n    (a.1 = 1 ∧ ∃ u ∈ frontier, G.Adj u v) ∨ ∃ u ∈ frontier, G.Adj u v ∧ ω (u, v) ≤ a.1\n  measurableSet_accepts {V} _ _ G _ v _ frontier a := by\n    rw [Set.ofPred_or]\n    refine MeasurableSet.union (MeasurableSet.const _) ?_\n    have heq : {ω : V × V → ℝ | ∃ u ∈ frontier, G.Adj u v ∧ ω (u, v) ≤ a.1} =\n        ⋃ u ∈ frontier.filter (fun u ↦ G.Adj u v), {ω : V × V → ℝ | ω (u, v) ≤ a.1} := by\n      ext ω\n      simp only [Set.mem_ofPred_eq, Set.mem_iUnion, Finset.mem_filter]\n      exact ⟨fun ⟨u, hu, hadj, hle⟩ ↦ ⟨u, ⟨hu, hadj⟩, hle⟩,\n        fun ⟨u, ⟨hu, hadj⟩, hle⟩ ↦ ⟨u, hu, hadj, hle⟩⟩\n    rw [heq]\n    exact Finset.measurableSet_biUnion _ fun u _ ↦\n      (measurableSet_Iic (a := a.1)).preimage (measurable_pi_apply (u, v))\n  accepts_free {V} _ _ _ _ _ _ _ _ hrec := Or.inl ⟨rfl, hrec⟩"
+          }
+        }
+      }
+    }
+  ]
+}

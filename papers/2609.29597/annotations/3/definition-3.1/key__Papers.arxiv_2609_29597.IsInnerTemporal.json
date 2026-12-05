@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.IsInnerTemporal",
+        "module": "Papers.arxiv_2609_29597.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.IsInnerTemporal",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L486-L487"
+          },
+          "snippet": {
+            "line": 486,
+            "text": "def IsInnerTemporal (a : ℝ) (g : ℝ →. ℝ) : Prop :=\n  IsNDLCF g ∧ (g.Dom.Nonempty → a ≤ domLower g) ∧ ∀ t ∈ g.Dom, t ≤ evalTotal g t"
+          }
+        }
+      }
+    }
+  ]
+}

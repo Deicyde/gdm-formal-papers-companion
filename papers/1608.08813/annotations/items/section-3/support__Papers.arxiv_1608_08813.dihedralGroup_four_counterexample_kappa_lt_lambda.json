@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Intro, § 3 & § 4 (`main.tex:132-174, 1156-1470`, Thms I–II)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.dihedralGroup_four_counterexample_kappa_lt_lambda",
+        "module": "Papers.arxiv_1608_08813.SylowCounting"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.dihedralGroup_four_counterexample_kappa_lt_lambda"
+          },
+          "destination": {
+            "fragment": "L992-L1102"
+          },
+          "snippet": {
+            "line": 992,
+            "text": "theorem dihedralGroup_four_counterexample_kappa_lt_lambda :\n    Nat.card (DihedralGroup 4) = 2 ^ 3 ∧\n    Nat.card {P : Subgroup (DihedralGroup 4) | Nat.card P = 2 ^ 2} = 3 ∧\n    ¬ (Nat.card {P : Subgroup (DihedralGroup 4) | Nat.card P = 2 ^ 2} ∣\n      Nat.card (DihedralGroup 4)) ∧\n    ∃ P Q : Subgroup (DihedralGroup 4),\n      Nat.card P = 2 ^ 2 ∧ Nat.card Q = 2 ^ 2 ∧\n      ¬ ∃ g : DihedralGroup 4, MulAut.conj g • P = Q := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

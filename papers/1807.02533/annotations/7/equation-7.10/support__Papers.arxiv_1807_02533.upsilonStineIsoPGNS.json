@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…everse direction of the invertible modification (Equations (7.9)–(7.12)): $\\mathbf{Stine} \\circ \\Upsilon \\cong \\Sigma \\circ \\mathbf{GNS}^{\\bullet}$.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.upsilonStineIsoPGNS",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.upsilonStineIsoPGNS"
+          },
+          "destination": {
+            "fragment": "L1470-L1473"
+          },
+          "snippet": {
+            "line": 1470,
+            "text": "noncomputable def upsilonStineIsoPGNS :\n    upsilonOplaxTrans ≫ pStineOplaxTrans.{0, 0} ≅\n      pGNSOplaxTrans ≫ sigmaOplaxTrans :=\n  pGNSUpsilonIso.symm"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

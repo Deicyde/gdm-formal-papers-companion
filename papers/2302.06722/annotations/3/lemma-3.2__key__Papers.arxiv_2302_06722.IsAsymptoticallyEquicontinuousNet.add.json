@@ -1,0 +1,53 @@
+{
+  "id": "lemma-3.2",
+  "kind": "lemma",
+  "note": "GDM's module doc says: “Lemma 3.2 (lines 319–322): `IsAsymptoticallyEquicontinuousNet.add`.” GDM's correspondence table lists it as: Lemma 3.2 (lines 319–322).",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.2037, 0.14731, 0.59259, 0.04966]
+      },
+      "title": "Lemma 3.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-3.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.IsAsymptoticallyEquicontinuousNet.add",
+        "module": "Papers.arxiv_2302_06722.AsymptoticEquicontinuity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.IsAsymptoticallyEquicontinuousNet.add",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L324-L328",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2302.06722/Papers/arxiv_2302_06722/AsymptoticEquicontinuity.lean"
+          },
+          "snippet": {
+            "line": 324,
+            "text": "theorem IsAsymptoticallyEquicontinuousNet.add {S T : ι → X →L[𝕜] Y}\n    (hS : IsAsymptoticallyEquicontinuousNet S) (hT : IsAsymptoticallyEquicontinuousNet T) :\n    IsAsymptoticallyEquicontinuousNet (fun α ↦ S α + T α) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

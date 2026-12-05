@@ -1,0 +1,56 @@
+{
+  "id": "equation-3",
+  "kind": "equation",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Base-$b$ log-likelihood (Equation (3))”",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.10269, 0.35314, 0.79966, 0.02578]
+      },
+      "title": "(3)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.logLikelihood",
+        "module": "Papers.arxiv_1908_08741.LogScores"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.logLikelihood",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L167-L168",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1908.08741/Papers/arxiv_1908_08741/LogScores.lean"
+          },
+          "snippet": {
+            "line": 167,
+            "text": "noncomputable def logLikelihood (b : ℝ) (μ : Measure Ω) (D H I : Set Ω) : ℝ :=\n  Real.logb b (condProb μ D (H ∩ I))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

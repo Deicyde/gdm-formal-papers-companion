@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.successiveMin_stdLattice_boxBody",
+        "module": "Papers.arxiv_2602_06662.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.successiveMin_stdLattice_boxBody",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L431-L507"
+          },
+          "snippet": {
+            "line": 431,
+            "text": "theorem successiveMin_stdLattice_boxBody {d : ℕ} (α : Fin d → ℝ) (hα : ∀ i, 0 < α i)\n    (hanti : Antitone α) (i : Fin d) :\n    ZLattice.successiveMin (stdLattice d) (boxBody α hα)\n        (i.cast (finrank_euclideanSpace_fin (𝕜 := ℝ) (n := d)).symm) =\n      1 / α i := by"
+          }
+        }
+      }
+    }
+  ]
+}

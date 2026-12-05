@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section IV (`\\eqref{dualfunc_p}`, `(D1)`): `compositeMatrix`, `p1Lagrangian`, `p1DualFunc`, `p1DualDomain`, `p1DualOptVal`, `weak_duality_p1`.” GDM's correspondence table lists it as: Sections IV & IV-A (Eqs. (11)–(16)); Sections IV & IV-A (Lemma 1, Eq. (13); Eqs. (18)–(21)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.weak_duality_p1",
+        "module": "Papers.arxiv_2210_16716.DualSubspace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.weak_duality_p1",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L316-L332",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/DualSubspace.lean"
+          },
+          "snippet": {
+            "line": 316,
+            "text": "theorem weak_duality_p1 {NID NEH M L : ℕ} (NS : ℕ) (hNS : 1 < NS) (hL : 0 < L)\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    {theta : ℝ} (hcos : Real.cos theta ≠ 0) {alpha : ℂ} (halpha : alpha ≠ 0)\n    {sigmaSSq sigmaIDSq P GammaEH GammaS : ℝ} (hsigmaS : 0 < sigmaSSq) (hGammaS : 0 < GammaS)\n    {S : Matrix (Fin M) (Fin M) ℂ}\n    (hS : S ∈ p1Feasible NS H_EH theta alpha L sigmaSSq P GammaEH GammaS)\n    {lam nu : ℝ} (hlam : 0 ≤ lam) (hnu : 0 ≤ nu)\n    {Z : Matrix (Fin 2) (Fin 2) ℂ} (hZ : Z.PosSemidef)\n    (hbdd : BddAbove ((fun S' ↦ p1Lagrangian NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P\n      GammaEH GammaS S' lam nu Z) '' {S' | S'.PosSemidef})) :\n    achievableRate H_ID sigmaIDSq S ≤\n      p1DualFunc NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P GammaEH GammaS lam nu Z := by"
+          }
+        }
+      }
+    }
+  ]
+}

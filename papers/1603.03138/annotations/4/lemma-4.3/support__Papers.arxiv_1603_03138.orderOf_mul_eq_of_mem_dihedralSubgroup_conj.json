@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 4 lemmas (Lemmas 4.3, 4.4)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.orderOf_mul_eq_of_mem_dihedralSubgroup_conj",
+        "module": "Papers.arxiv_1603_03138.DihedralLemmas"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.orderOf_mul_eq_of_mem_dihedralSubgroup_conj"
+          },
+          "destination": {
+            "fragment": "L215-L220"
+          },
+          "snippet": {
+            "line": 215,
+            "text": "theorem orderOf_mul_eq_of_mem_dihedralSubgroup_conj (cs : CoxeterSystem M W)\n    {p : braidPairs cs} {r : conjBraidPairs cs} {q : W}\n    (hu : r.1.1 ∈ dihedralSubgroup (q * p.1.1 * q⁻¹) (q * p.1.2 * q⁻¹))\n    (hv : r.1.2 ∈ dihedralSubgroup (q * p.1.1 * q⁻¹) (q * p.1.2 * q⁻¹)) :\n    orderOf (p.1.1 * p.1.2) = orderOf (r.1.1 * r.1.2) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

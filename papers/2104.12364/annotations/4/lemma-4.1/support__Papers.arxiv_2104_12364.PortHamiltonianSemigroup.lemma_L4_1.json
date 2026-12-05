@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…nergy identity along classical orbits `S(t) x₀` for `x₀ ∈ D(A)` (Lemma 4.1, `JaZw20.tex:420-428`).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2104_12364.PortHamiltonianSemigroup.lemma_L4_1",
+        "module": "Papers.arxiv_2104_12364.Section4"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2104_12364.PortHamiltonianSemigroup.lemma_L4_1"
+          },
+          "destination": {
+            "fragment": "L581-L599"
+          },
+          "snippet": {
+            "line": 581,
+            "text": "theorem lemma_L4_1 (sem : PortHamiltonianSemigroup sys) (hWBC : IsUnit sys.W_BC)\n    (x₀ : (sem.S.complexGenerator sem.hS_lin).domain) (t : ℝ) :\n    let xt := orbitInDomain sem.S sem.hS_lin x₀ t\n    ⟪sem.S.complexGenerator sem.hS_lin xt, (xt : EnergyVec sys)⟫_ℂ +\n        ⟪(xt : EnergyVec sys), sem.S.complexGenerator sem.hS_lin xt⟫_ℂ =\n      (1 / 2 : ℂ) *\n        (star (Sum.elim (0 : Fin n → ℂ) (sem.output xt).ofLp) ⬝ᵥ\n          (sys.P_mat *ᵥ Sum.elim (0 : Fin n → ℂ) (sem.output xt).ofLp)) +\n      (((∫ ζ in Ioo (0 : ℝ) 1,\n        ⟪sys.phRep ⟨(xt : EnergyVec sys), sys.phOperator_domain ▸\n            ((congrArg LinearPMap.domain sem.hgen) ▸ xt.2)⟩ ζ,\n          Matrix.toEuclideanCLM (𝕜 := ℂ) sys.G₀\n            (sys.phRep ⟨(xt : EnergyVec sys), sys.phOperator_domain ▸\n              ((congrArg LinearPMap.domain sem.hgen) ▸ xt.2)⟩ ζ)⟫_ℂ).re : ℝ) : ℂ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

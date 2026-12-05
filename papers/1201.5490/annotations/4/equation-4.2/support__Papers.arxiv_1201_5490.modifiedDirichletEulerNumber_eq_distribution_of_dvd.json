@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…epaired Eq. (4.2): for odd `F` with `f ∣ F` and `p ∣ F`, `[F]_{-q} * E~_{n,q}^{(α,w)}(χ_n) =` `[F]_{q_α}^n ∑_{a < F} (-1)^a w^a χ_n(a) E_{n,q^F}^{(α,w^F)}(a/F)`.” GDM's formalization note: Literal Eq. (4.2): [`exists_counterexample_eq25_literal`](Papers/arxiv_1201_5490/PadicLCounterexamples.lean).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedDirichletEulerNumber_eq_distribution_of_dvd",
+        "module": "Papers.arxiv_1201_5490.PadicLInterpolation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedDirichletEulerNumber_eq_distribution_of_dvd",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L385-L404",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/PadicLInterpolation.lean"
+          },
+          "snippet": {
+            "line": 385,
+            "text": "theorem modifiedDirichletEulerNumber_eq_distribution_of_dvd {p : ℕ} [Fact p.Prime] (hp2 : p ≠ 2)\n    {K : Type*} [NormedField K] [IsUltrametricDist K] [NormedAlgebra ℚ_[p] K] [CompleteSpace K]\n    {f : ℕ} (hf : Odd f) (χ : DirichletCharacter K f) (q q_α w : K) (hq : ‖q - 1‖ < 1)\n    (hq_α : ‖1 - q_α‖ < Padic.expRadius p) (hw : ‖w - 1‖ < 1) {F : ℕ} (hF_odd : Odd F)\n    (hfF : f ∣ F) (hpF : p ∣ F) (n : ℕ) :\n    QAnalogue.qInt (-q) F *\n        modifiedDirichletEulerNumber p hp2 (odd_twistedConductor hp2 hf χ n)\n          (twistedPrimitiveChar p χ n) q q_α w hq\n          (norm_sub_one_lt_one_of_expRadius hq_α) hw n =\n      QAnalogue.qInt q_α F ^ n * ∑ a ∈ (Finset.range F).attach,\n        (-1 : K) ^ a.1 * w ^ a.1 * twistedPrimitiveChar p χ n a.1 *\n          modifiedEulerPolyRat p hp2 (q ^ F) (q_α ^ F) (w ^ F)\n            (by simpa only [zpow_natCast] using PadicInt.norm_zpow_sub_one_lt_one hq F)\n            (Padic.norm_one_sub_pow_lt_expRadius hq_α F)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

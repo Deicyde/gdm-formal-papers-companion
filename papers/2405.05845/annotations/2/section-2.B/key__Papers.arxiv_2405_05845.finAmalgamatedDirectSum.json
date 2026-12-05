@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.finAmalgamatedDirectSum",
+        "module": "Papers.arxiv_2405_05845.AmalgamatedBridge"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.finAmalgamatedDirectSum",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L146-L150"
+          },
+          "snippet": {
+            "line": 146,
+            "text": "def finAmalgamatedDirectSum {m₁ m₂ : ℕ} {α : Type*}\n    (U : Set (Fin (m₁ + 1) → α)) (V : Set (Fin (m₂ + 1) → α)) :\n    Set (Fin (m₁ + m₂ + 1) → α) :=\n  Equiv.piCongrLeft' (fun _ ↦ α) (amalgamatedFinEquiv m₁ m₂) ''\n    InformationTheory.amalgamatedDirectSum U V (Fin.last m₁) 0"
+          }
+        }
+      }
+    }
+  ]
+}

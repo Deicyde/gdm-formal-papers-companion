@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.dense_span_radialInitSeq",
+        "module": "Papers.arxiv_2606_05977.Reconstruction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.dense_span_radialInitSeq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L311-L323"
+          },
+          "snippet": {
+            "line": 311,
+            "text": "theorem dense_span_radialInitSeq {κ R : ℝ} (hκ : 0 < κ) (hR : 0 < R) (j : ℤ) :\n    Dense (Submodule.span ℂ (Set.range (radialInitSeq κ R j)) :\n      Set (Lp ℂ 2 MeasureTheory.radialDiskMeasure)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

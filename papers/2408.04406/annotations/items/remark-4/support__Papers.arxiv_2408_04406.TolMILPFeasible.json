@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…easibility predicate for the tolerance-parameterized MILP (`arXiv:2408.04406`, Remark 4) with solver tolerance $\\varrho > 0$ replacing strict inequalities in $I_0$ by non-strict ones.” GDM's correspondence table lists it as: Section 4 (`4-HypothesisComputation.tex`, Eqs. (22)–(36), Remark 4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.TolMILPFeasible",
+        "module": "Papers.arxiv_2408_04406.PolytopeMILP"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.TolMILPFeasible",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L545-L561"
+          },
+          "snippet": {
+            "line": 545,
+            "text": "def TolMILPFeasible (ϱ : ℝ) (C : Fin nf → Set (EuclideanSpace ℝ (Fin n) × ℝ))\n    (mVec MVec : Fin nf → ℝ) (fSeq : Fin m → Set (EuclideanSpace ℝ (Fin n)))\n    (x : Fin m → EuclideanSpace ℝ (Fin n))\n    (A : Fin nf → EuclideanSpace ℝ (Fin n)) (b : Fin nf → ℝ)\n    (z : Fin m → Fin nf → ℝ) (s : Fin m → Fin nf → ℝ) (v : Fin m → ℝ) : Prop :=\n  (∀ j, (A j, b j) ∈ C j) ∧\n  (∀ i j, 0 ≤ s i j) ∧\n  (∀ i j, Optimization.IsBinary (z i j)) ∧\n  (∀ i, Optimization.IsBinary (v i)) ∧\n  (∀ i, x i ∈ fSeq i →\n    (∀ j, inner ℝ (A j) (x i) + b j ≤ s i j) ∧\n    ∑ j : Fin nf, s i j - v i * ∑ j : Fin nf, MVec j ≤ 0) ∧\n  (∀ i, x i ∉ fSeq i →\n    (∀ j, inner ℝ (A j) (x i) + b j ≤ MVec j * (1 - z i j)) ∧\n    (∀ j, ϱ + (mVec j - ϱ) * z i j - s i j ≤ inner ℝ (A j) (x i) + b j) ∧\n    (∑ j : Fin nf, z i j ≤ (nf : ℝ) - 1) ∧\n    (∑ j : Fin nf, s i j + v i * ∑ j : Fin nf, (mVec j - ϱ) ≤ 0))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

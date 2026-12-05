@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Algorithm 1 `(3)`–`(6)` (``, ``, ``, ``)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.existsUnique_isMinOn_slpmmSubObj",
+        "module": "Papers.arxiv_2106_11577.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.existsUnique_isMinOn_slpmmSubObj",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L659-L673"
+          },
+          "snippet": {
+            "line": 659,
+            "text": "theorem existsUnique_isMinOn_slpmmSubObj {C : Set (EuclideanSpace ℝ (Fin n))}\n    (hC_ne : C.Nonempty) (hC_comp : IsCompact C) (hC_conv : Convex ℝ C)\n    {σ α : ℝ} (hσ : 0 < σ) (hα : 0 < α) (y : EuclideanSpace ℝ (Fin n))\n    (lam : EuclideanSpace ℝ (Fin p)) (v0val : EuclideanSpace ℝ (Fin n))\n    (gval : EuclideanSpace ℝ (Fin p)) (vval : Fin p → EuclideanSpace ℝ (Fin n)) :\n    ∃! xStar, xStar ∈ C ∧ IsMinOn (slpmmSubObj σ α y lam v0val gval vval) C xStar := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

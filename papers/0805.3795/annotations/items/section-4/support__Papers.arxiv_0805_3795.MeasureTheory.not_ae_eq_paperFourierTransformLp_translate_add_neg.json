@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 4, proof of Theorem 6 (line 1190 of `arXiv:0805.3795v1`): the displayed shift rule writes `𝓕[f(x + r)] = e^{-irs} 𝓕[f(x)]`, whereas under `𝓕[f](s) = (2π)⁻¹/² ∫ f(x) e^{-isx} dx` one has `𝓕[f(x + r)](s) = e^{+irs} 𝓕[f](s)` and `𝓕[f(x - r)](s) = e^{-irs} 𝓕[f](s)`. The subsequent application at lines 1238–1253 to…” GDM's correspondence table lists it as: §2 (Remark 4, Remark 5), §4 (4D non-density), §5 (flows & Corollary 9); §4 (Gaussian-weighted Fourier & convolution bounds); §4 (Theorem 6, Corollary 7, Proposition 8).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.not_ae_eq_paperFourierTransformLp_translate_add_neg",
+        "module": "Papers.arxiv_0805_3795.GaussianWeightedFourier"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.not_ae_eq_paperFourierTransformLp_translate_add_neg",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L775-L812",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0805.3795/Papers/arxiv_0805_3795/GaussianWeightedFourier.lean"
+          },
+          "snippet": {
+            "line": 775,
+            "text": "theorem not_ae_eq_paperFourierTransformLp_translate_add_neg :\n    ¬ ((⇑(paperFourierTransformLp\n          (translateSubLp (-1) (complexGaussianTranslateLp 0)))) =ᵐ[volume]\n        fun s : ℝ ↦ cexp (-I * ((1 : ℝ) : ℂ) * (s : ℂ)) *\n          paperFourierTransformLp (complexGaussianTranslateLp 0) s) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

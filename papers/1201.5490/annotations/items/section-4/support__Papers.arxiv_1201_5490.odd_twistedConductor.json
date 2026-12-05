@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 4, lines 1203–1209 and lines 1320–1321 ($\\chi_n = \\chi \\omega^{-n}$, $(p, f_{\\chi_n}) = 1$, $f_{\\chi_n} \\mid F / p$): `twistedCharLevel`, `twistedConductor`, `twistedPrimitiveChar`, `isPrimitive_twistedPrimitiveChar`, `odd_twistedConductor`, `twistedConductor_dvd`, `twistedPrimitiveChar_apply_of_not_dvd`, `cop…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.odd_twistedConductor",
+        "module": "Papers.arxiv_1201_5490.TeichmullerTwist"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.odd_twistedConductor",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L367-L379",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/TeichmullerTwist.lean"
+          },
+          "snippet": {
+            "line": 367,
+            "text": "theorem odd_twistedConductor {p : ℕ} [hp : Fact p.Prime] (hp2 : p ≠ 2) {K : Type*} [NormedField K]\n    [NormedAlgebra ℚ_[p] K] {f : ℕ} (hf : Odd f) (χ : DirichletCharacter K f) (n : ℕ) :\n    Odd (twistedConductor p χ n) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

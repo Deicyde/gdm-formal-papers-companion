@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.cycleCount",
+        "module": "Papers.arxiv_2309_10721.CycleWeightedPerm"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.cycleCount",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L92-L93"
+          },
+          "snippet": {
+            "line": 92,
+            "text": "def cycleCount (σ : Perm α) (k : ℕ) : ℕ :=\n  if k = 1 then σ.fixedPointCount else σ.cycleType.count k"
+          }
+        }
+      }
+    }
+  ]
+}

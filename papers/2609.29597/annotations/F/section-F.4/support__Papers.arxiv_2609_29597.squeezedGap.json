@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.squeezedGap",
+        "module": "Papers.arxiv_2609_29597.AnytimeMetrics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.squeezedGap",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L183-L186"
+          },
+          "snippet": {
+            "line": 183,
+            "text": "noncomputable def squeezedGap (z : WithTop ℝ) (zRef : ℝ) : ℝ :=\n  match z with\n  | ⊤ => 1\n  | (x : ℝ) => squeezedGapReal x zRef"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.hamH1Skew",
+        "module": "Papers.arxiv_0802_2211.LatticeNonlinearitySmoothness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.hamH1Skew"
+          },
+          "destination": {
+            "fragment": "L209-L210"
+          },
+          "snippet": {
+            "line": 209,
+            "text": "def hamH1Skew {N : ℕ} {s σ : ℝ} (α : ℝ) (z : PhaseSpace N s σ) : ℝ :=\n  hamH1 α (skewProj N s σ z)"
+          }
+        }
+      }
+    }
+  ]
+}

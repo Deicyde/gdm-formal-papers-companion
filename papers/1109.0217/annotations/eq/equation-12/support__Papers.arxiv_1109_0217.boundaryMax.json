@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Step (ii), stopping criterion, and cardinality decrease (Eqs. (11)–(13) and Theorem 1, lines 428–475, 517–560): `activeRangeSet`, `boundaryMin`, `boundaryMax`, `contrastThresholdStep`, `nextBoundarySet`, `isBinaryImage_contrastThresholdStep_iff_nextBoundarySet_eq_empty`, `nextBoundarySet_subset_of_outside_extreme`, `c…” GDM's formalization note: ### 1. Step (ii) Contrast-Stretch Degeneracy and Exterior Pixels (Eqs. (11)–(13), lines 439–473)",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.boundaryMax",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.boundaryMax",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L417-L418"
+          },
+          "snippet": {
+            "line": 417,
+            "text": "noncomputable def boundaryMax (Λ : Finset Ω) (f : Ω → ℝ) : ℝ :=\n  if h : (activeRangeSet Λ f).Nonempty then (activeRangeSet Λ f).sup' h f else boundaryBeta Λ f"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

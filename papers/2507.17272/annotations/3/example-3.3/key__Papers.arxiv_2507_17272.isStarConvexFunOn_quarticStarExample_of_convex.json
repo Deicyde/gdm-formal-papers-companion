@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.isStarConvexFunOn_quarticStarExample_of_convex",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.isStarConvexFunOn_quarticStarExample_of_convex",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L571-L608"
+          },
+          "snippet": {
+            "line": 571,
+            "text": "theorem isStarConvexFunOn_quarticStarExample_of_convex {C : Set (EuclideanSpace ℝ (Fin 2))}\n    (hC : Convex ℝ C) (h0 : (0 : EuclideanSpace ℝ (Fin 2)) ∈ C) :\n    IsStarConvexFunOn C quarticStarExample := by"
+          }
+        }
+      }
+    }
+  ]
+}

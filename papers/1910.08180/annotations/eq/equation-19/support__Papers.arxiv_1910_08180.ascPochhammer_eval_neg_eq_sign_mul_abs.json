@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Section II.B (after Eq. 19, `arXiv:1910.08180v1`): the inline display writes $(-|\\alpha_j|)_n = (-1)^n (|\\alpha_j|)_n$, conflating falling and rising Pochhammer symbols; correctly $(-M)_n = (-1)^n |(-M)_n|$ for $n \\le M$ (`ascPochhammer_eval_neg_eq_sign_mul_abs`, counterexample `ascPochhammer_two_eval_neg_two_ne_sign_…” GDM's formalization notes: **Compiled location**: Section II.B, Eq. (19) and Proposition 1 (`GCS190910.tex:387–405`). ¶ Writes $(-|\\alpha_j|)_n = (-1)^n (|\\alpha_j|)_n$ for $n \\le |\\alpha_j|$ in the paragraph following Eq. (19).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.ascPochhammer_eval_neg_eq_sign_mul_abs",
+        "module": "Papers.arxiv_1910_08180.TruncatedCoherentStates"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.ascPochhammer_eval_neg_eq_sign_mul_abs",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L489-L500"
+          },
+          "snippet": {
+            "line": 489,
+            "text": "theorem ascPochhammer_eval_neg_eq_sign_mul_abs {M : ℝ} {n : ℕ} (hn : (n : ℝ) ≤ M) :\n    (ascPochhammer ℝ n).eval (-M) = (-1 : ℝ) ^ n * |(ascPochhammer ℝ n).eval (-M)| := by"
+          }
+        }
+      }
+    }
+  ]
+}

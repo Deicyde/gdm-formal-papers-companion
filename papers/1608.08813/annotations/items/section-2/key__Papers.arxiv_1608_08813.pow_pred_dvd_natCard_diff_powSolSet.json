@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Section 2, Theorem II (first partition divisibility) (`main.tex:652-716`)” GDM's correspondence table lists it as: Intro & § 2 (`main.tex:117-190, 540-956`, Thms I–II); § 2 (`main.tex:959-1153`, Thms III–IV).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.pow_pred_dvd_natCard_diff_powSolSet",
+        "module": "Papers.arxiv_1608_08813.PowerSolutions"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.pow_pred_dvd_natCard_diff_powSolSet"
+          },
+          "destination": {
+            "fragment": "L399-L447",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/PowerSolutions.lean"
+          },
+          "snippet": {
+            "line": 399,
+            "text": "theorem pow_pred_dvd_natCard_diff_powSolSet {H : Type*} [Group H] [Finite H]\n    {p n lam r : ℕ} (hp : p.Prime) (hlam : 1 ≤ lam) (hnp : p * n = p ^ lam * r) (hpr : ¬ p ∣ r) :\n    p ^ (lam - 1) ∣\n      Nat.card ↥(({x : H | x ^ (p * n) = 1} : Set H) \\ {x : H | x ^ n = 1}) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

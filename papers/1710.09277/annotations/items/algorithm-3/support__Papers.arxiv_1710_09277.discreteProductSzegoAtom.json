@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…iscrete 2D product-Szegő atom $\\psi_{(a, b)} = \\mathbf{e}_a \\otimes \\mathbf{e}_b$ sampled on the uniform $m \\times n$ torus grid (Section II-C, Algorithm 3 `\\label{poga}`, line 734).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.discreteProductSzegoAtom",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.discreteProductSzegoAtom",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L805-L807"
+          },
+          "snippet": {
+            "line": 805,
+            "text": "def discreteProductSzegoAtom (m n : ℕ) (a b : Metric.ball (0 : ℂ) 1) :\n    Matrix (Fin m) (Fin n) ℂ :=\n  discreteRankOne 1 (discreteTMVector m [a] 0) (discreteTMVector n [b] 0)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

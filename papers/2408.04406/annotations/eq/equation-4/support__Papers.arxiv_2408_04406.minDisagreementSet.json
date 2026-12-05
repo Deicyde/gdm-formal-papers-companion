@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.minDisagreementSet",
+        "module": "Papers.arxiv_2408_04406.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.minDisagreementSet",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L352-L354"
+          },
+          "snippet": {
+            "line": 352,
+            "text": "def minDisagreementSet {m : ℕ} (ℋ : Set (Set X)) (fSeq : Fin m → Set X) (x : Fin m → X) :\n    Set (Set X) :=\n  {h ∈ ℋ | ∀ h' ∈ ℋ, sampleDisagreement fSeq h x ≤ sampleDisagreement fSeq h' x}"
+          }
+        }
+      }
+    }
+  ]
+}

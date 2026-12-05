@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Subsection 2.1, Lemma 4 (lines 165–169): `Papers.arxiv_1808_03157.abs_card_partiteCliques_sub_le_of_isUniform`, `Papers.arxiv_1808_03157.abs_card_partiteCliques_sub_le_of_isEpsRegular`, and `Papers.arxiv_1808_03157.exists_eta_abs_card_partiteCliques_sub_le`.” GDM's correspondence table lists it as: Section 2.1 Lemmas 4–5.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.abs_card_partiteCliques_sub_le_of_isUniform",
+        "module": "Papers.arxiv_1808_03157.CountingLemmas"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.abs_card_partiteCliques_sub_le_of_isUniform"
+          },
+          "destination": {
+            "fragment": "L509-L611"
+          },
+          "snippet": {
+            "line": 509,
+            "text": "theorem abs_card_partiteCliques_sub_le_of_isUniform {V : Type*} (G : SimpleGraph V)\n    [DecidableRel G.Adj] {k : ℕ} {ε : ℝ} (U : Fin k → Finset V)\n    (hreg : ∀ i i' : Fin k, i < i' → G.IsUniform ε (U i) (U i')) :\n    |((partiteCliques G U).card : ℝ) -\n      (∏ p ∈ Finset.univ.filter (fun p : Fin k × Fin k ↦ p.1 < p.2),\n        (G.edgeDensity (U p.1) (U p.2) : ℝ)) * ∏ i : Fin k, (#(U i) : ℝ)| ≤\n      (k.choose 2 : ℝ) * ε * ∏ i : Fin k, (#(U i) : ℝ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

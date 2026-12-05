@@ -1,0 +1,56 @@
+{
+  "id": "proposition-1",
+  "kind": "proposition",
+  "status": "formalized",
+  "note": "GDM's README says: “`genStirling_rec` (Proposition 1)” GDM's formalization note: *Discrepancy*: By the triangular recurrence `genStirling_rec` (Proposition 1) at $s = 1$, $S_{1,q}[n,k] = c_q[n,k]$ (unsigned $q$-Stirling numbers of the first kind), whose sum over $k = 0, \\dots, n$ is identically $[n]_q!$ for every $q > 0$ and $n \\in \\mathbb{N}$ (e.g., $21 = [3]_2! = \\sum_{k=0}^3 S_{1,2}[3,k]$).",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.07516, 0.4798, 0.84967, 0.10017]
+      },
+      "title": "Proposition 1 (printed Remark 1)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.genStirling_rec",
+        "module": "Papers.arxiv_1410_0742.StirlingSpecialization"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.genStirling_rec",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L332-L340",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/StirlingSpecialization.lean"
+          },
+          "snippet": {
+            "line": 332,
+            "text": "theorem genStirling_rec (s : ℝ) {q : ℝ} (hq : 0 < q) {n k : ℕ} (hn : 1 ≤ n) (hk : 1 ≤ k) :\n    genStirling s q n k =\n      q ^ (s * ((n : ℝ) - 1) - (s - 1) * ((k : ℝ) - 1)) * genStirling s q (n - 1) (k - 1) +\n        Real.qBracket q (s * ((n : ℝ) - 1) - (s - 1) * (k : ℝ)) * genStirling s q (n - 1) k := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "method": "GDM README listing; box by printed label (number)"
+      }
+    }
+  }
+}

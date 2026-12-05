@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “`\\label{ls:armijo}` and `\\eqref{eq:Adapt}` (Section 5, lines 371–381 & 426): `Papers.arxiv_2507_17272.armijoStepPred`, `Papers.arxiv_2507_17272.exists_armijoStepPred`, `Papers.arxiv_2507_17272.armijoStepIndex`, `Papers.arxiv_2507_17272.armijoStepsize`, `Papers.arxiv_2507_17272.IsArmijoFWTrajectoryOn`, `Papers.arxiv_25…” GDM's correspondence table lists it as: Section 4 (The optimization problem) & Section 5 (Algorithm 1); Section 5 (Armijo backtracking) & Subsection 5.1; Section 5 (Adaptive stepsize, Remark 1, Diminishing stepsize) & Subsection 5.2.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.exists_counterexample_warmArmijo_infeasible",
+        "module": "Papers.arxiv_2507_17272.ArmijoConvergence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.exists_counterexample_warmArmijo_infeasible",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L582-L762",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2507.17272/Papers/arxiv_2507_17272/ArmijoConvergence.lean"
+          },
+          "snippet": {
+            "line": 582,
+            "text": "theorem exists_counterexample_warmArmijo_infeasible :\n    ∃ (C : Set (EuclideanSpace ℝ (Fin 2))) (f : EuclideanSpace ℝ (Fin 2) → ℝ)\n      (p : EuclideanSpace ℝ (Fin 2) → EuclideanSpace ℝ (Fin 2))\n      (x₀ : EuclideanSpace ℝ (Fin 2)),\n      IsCompact C ∧ Convex ℝ C ∧ Differentiable ℝ f ∧ IsLinearOracleOn C f p ∧\n        x₀ ∈ C ∧ oracleGap f p x₀ < 0 ∧\n        armijoStepPred f p (1 / 10) (1 / 2) x₀ 0 ∧\n        let x₁ := fwStep p x₀ (1 / 2 ^ (0 : ℕ))\n        let lamBar₁ := warmArmijoUnclampedTrial (1 / 2) 1 0\n        x₁ ∈ C ∧ oracleGap f p x₁ < 0 ∧ 1 < lamBar₁ ∧\n          f (fwStep p x₁ lamBar₁) ≤ f x₁ - (1 / 10) * lamBar₁ * |oracleGap f p x₁| ∧\n          fwStep p x₁ lamBar₁ ∉ C := by"
+          }
+        }
+      }
+    }
+  ]
+}

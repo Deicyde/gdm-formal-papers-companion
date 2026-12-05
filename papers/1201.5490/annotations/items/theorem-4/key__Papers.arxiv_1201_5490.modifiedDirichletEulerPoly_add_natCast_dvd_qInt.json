@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedDirichletEulerPoly_add_natCast_dvd_qInt",
+        "module": "Papers.arxiv_1201_5490.Combinatorial"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedDirichletEulerPoly_add_natCast_dvd_qInt"
+          },
+          "destination": {
+            "fragment": "L359-L380"
+          },
+          "snippet": {
+            "line": 359,
+            "text": "theorem modifiedDirichletEulerPoly_add_natCast_dvd_qInt (hp2 : p ≠ 2) {d : ℕ} (hd : Odd d)\n    (χ : DirichletCharacter K d) (q q_α w : K) (hq : ‖q - 1‖ < 1) (hq_α : ‖q_α - 1‖ < 1)\n    (hw : ‖w - 1‖ < 1) (m : ℕ) {n : ℕ} (hn : 1 ≤ n) (hdvd : d ∣ n) :\n    w ^ n * modifiedDirichletEulerPoly p hp2 hd χ q q_α w hq hq_α hw m (n : ℤ_[p]) +\n      (-1 : K) ^ (n - 1) * modifiedDirichletEulerNumber p hp2 hd χ q q_α w hq hq_α hw m =\n      QAnalogue.qInt q 2 * ∑ l ∈ Finset.range n,\n        (-1 : K) ^ (n - 1 - l) * χ l * w ^ l * PadicInt.padicQBracket p q_α hq_α l ^ m := by"
+          }
+        }
+      }
+    }
+  ]
+}

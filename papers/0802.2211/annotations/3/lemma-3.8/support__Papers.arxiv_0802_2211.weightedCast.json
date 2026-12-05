@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Discrete splitting & smoothing (`Remarks 3.5`–`3.7`, `Lemma 3.8`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.weightedCast",
+        "module": "Papers.arxiv_0802_2211.SobolevDiscreteOperators"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.weightedCast",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L67-L74"
+          },
+          "snippet": {
+            "line": 67,
+            "text": "@[expose] def weightedCast (N : ℕ) (s₁ σ₁ s₂ σ₂ : ℝ) :\n    WeightedSeq N s₁ σ₁ ≃ₗ[ℝ] WeightedSeq N s₂ σ₂ where\n  toFun p := ⟨p.coeff⟩\n  invFun p := ⟨p.coeff⟩\n  left_inv _ := rfl\n  right_inv _ := rfl\n  map_add' _ _ := rfl\n  map_smul' _ _ := rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

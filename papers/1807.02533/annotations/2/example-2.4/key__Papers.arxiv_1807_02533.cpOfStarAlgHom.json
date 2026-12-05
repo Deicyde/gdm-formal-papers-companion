@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Every unital $\\star$-homomorphism between unital $C^*$-algebras is completely positive and unital (Example 2.4 (a))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.cpOfStarAlgHom",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.cpOfStarAlgHom",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L121-L124"
+          },
+          "snippet": {
+            "line": 121,
+            "text": "noncomputable def cpOfStarAlgHom {A B : Type*} [CStarAlgebra A] [PartialOrder A]\n    [StarOrderedRing A] [CStarAlgebra B] [PartialOrder B] [StarOrderedRing B]\n    (f : A →⋆ₐ[ℂ] B) : A →CP B :=\n  CompletelyPositiveMapClass.toCompletelyPositiveLinearMap f"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

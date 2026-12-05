@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Section II-B & Appendix B: Lemma 2 & Theorem 1 (eqs. (7)–(10), (25)–(27))” GDM's formalization note: In the Modified-BPDN signal-penalty term, equation (10) has $\\sqrt{|\\Delta|}$ rather than $|\\Delta|$ (so the factor is $\\approx 1.31 \\gamma_{\\mathrm{modBPDN}} \\sqrt{|\\Delta|}$ rather than $1.3 \\gamma_{\\mathrm{modBPDN}} |\\Delta|$).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.offSupportERCVec",
+        "module": "Papers.arxiv_0910_1623.GlobalRecovery"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.offSupportERCVec",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L592-L594",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0910.1623/Papers/arxiv_0910_1623/GlobalRecovery.lean"
+          },
+          "snippet": {
+            "line": 592,
+            "text": "noncomputable def offSupportERCVec [Fintype I] [DecidableEq I] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T Δ : Finset J) (ω : J) : Δ → 𝕜 :=\n  ((schurComplMatrix A T Δ)⁻¹ * ((colSubmatrix A Δ)ᴴ * projComplMatrix A T)) *ᵥ colVec A ω",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

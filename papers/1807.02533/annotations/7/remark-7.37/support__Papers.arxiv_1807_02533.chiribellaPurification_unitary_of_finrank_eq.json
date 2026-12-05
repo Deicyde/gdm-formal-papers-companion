@@ -1,0 +1,57 @@
+{
+  "note": "GDM's docstring says: “…ite-dimensional dilation spaces over `M_n(ℂ)` automatically have unitarily equivalent representations and admit a unitary connecting isomorphism (Theorem 7.30, Remark 7.37).”",
+  "subject": [
+    {
+      "location": {
+        "page": 32,
+        "rect": [0.14013, 0.83201, 0.72197, 0.07132]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "remark-7.37@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 33,
+        "rect": [0.14013, 0.10222, 0.72197, 0.15214]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "remark-7.37@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.chiribellaPurification_unitary_of_finrank_eq",
+        "module": "Papers.arxiv_1807_02533.Purification"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.chiribellaPurification_unitary_of_finrank_eq"
+          },
+          "destination": {
+            "fragment": "L956-L998"
+          },
+          "snippet": {
+            "line": 956,
+            "text": "theorem chiribellaPurification_unitary_of_finrank_eq (k n : ℕ)\n    (φ : CStarMatrix (Fin n) (Fin n) ℂ →CP\n      (EuclideanSpace ℂ (Fin k) →L[ℂ] EuclideanSpace ℂ (Fin k)))\n    (S₁ S₂ : StinespringRep.{0, 0} (A := CAlg.of (CStarMatrix (Fin n) (Fin n) ℂ))\n      ⟨EuclideanSpace ℂ (Fin k), φ⟩)\n    [FiniteDimensional ℂ S₁.hilbert] [FiniteDimensional ℂ S₂.hilbert]\n    (hdim : Module.finrank ℂ S₁.hilbert = Module.finrank ℂ S₂.hilbert) :\n    UnitaryEquivReps S₁.rep S₂.rep ∧\n    ∃ U : S₁.hilbert ≃ₗᵢ[ℂ] S₂.hilbert,\n      connectingPartialIsometry S₁ S₂ ≤\n        ⟨U.toLinearIsometry.toContinuousLinearMap, linearIsometryEquiv_isPartialIsometry U⟩ ∧\n      IsConnectingAnRepHom S₁ S₂ U.toLinearIsometry.toContinuousLinearMap := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

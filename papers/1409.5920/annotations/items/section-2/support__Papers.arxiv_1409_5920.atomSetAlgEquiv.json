@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 2 (`arXiv:1409.5920v1`, lines 76–108, 121): `TernaryBinFunc`, `ternaryBinLanguage`, `powersetSharp`, `powersetDollar`, `lowerSetSharp`, `lowerSetDollar`, `lowerClosure_union_eq`, `lowerClosure_sup_eq_lowerClosure_maxSet_union`, `PowersetAlg`, `LowerSetAlg`, `lowerClosureHom`, `sharpOp`, `dollarOp`, `DistribAlg…” GDM's correspondence table lists it as: Section 1 (*Introduction*, lines 32–73) & Section 2 setup (lines 74–108); Section 2 (*The Finite Algebras*, Theorem 1, lines 82–123); Section 2 (*The Finite Algebras*, Theorem 2, lines 124–172).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.atomSetAlgEquiv",
+        "module": "Papers.arxiv_1409_5920.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.atomSetAlgEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1444-L1451",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1409.5920/Papers/arxiv_1409_5920/Defs.lean"
+          },
+          "snippet": {
+            "line": 1444,
+            "text": "noncomputable def atomSetAlgEquiv :\n    BoolAtomAlg m ≃[ternaryBinLanguage] PowersetAlg (JoinIrred D) :=\n  mkTernaryEquiv\n    ((BoolAtomAlg.orderIso m).toEquiv.trans\n      ((atomSetOrderIso m).toEquiv.trans (PowersetAlg.orderIso (JoinIrred D)).symm.toEquiv))\n    (fun x y ↦ PowersetAlg.ext (atomSetOrderIso_boolSharpOp m x.val y.val))\n    (fun x y ↦ PowersetAlg.ext (atomSetOrderIso_boolDollarOp m x.val y.val))\n    (fun x y ↦ PowersetAlg.ext ((atomSetOrderIso m).map_sup x.val y.val))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 9(2) (`thm:maxgr2p`, `main.tex:730`, sharp Karp form)” GDM's correspondence table lists it as: Theorem 9(1) (`main.tex:729`); Theorem 9(2) (`main.tex:730`, `742–752`). GDM's formalization note: **Theorem 9(2) (`main.tex:747`, `arXiv:2509.14091v1`)**: In the proof of Theorem 9(2), the game `vcGame G` built from an undirected graph `G` has exact optimal value equal to the minimum vertex cover size of `G`, as established in `main.tex:749–750` and formalized in `Papers.arxiv_2509_14091.evWinsMaxGenReach_vcGame_iff`: > Eve can reach at least `k` singleton targets in `vcGame G` if and only if every vertex cover of `G` has size at least `k` (equivalently, `G` has no vertex cover of size `≤ k - 1`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.maxGenReachSingleton_coNPHard",
+        "module": "Papers.arxiv_2509_14091.MaxGenReachTwoPlayer"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.maxGenReachSingleton_coNPHard",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L646-L663",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/MaxGenReachTwoPlayer.lean"
+          },
+          "snippet": {
+            "line": 646,
+            "text": "theorem maxGenReachSingleton_coNPHard : coNPHard encMaxGenReach MaxGenReachSingleton := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

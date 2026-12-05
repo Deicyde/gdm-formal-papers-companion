@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…omposition of positive linear maps (Lemma 2.6).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.compPositive",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.compPositive",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L217-L221"
+          },
+          "snippet": {
+            "line": 217,
+            "text": "def compPositive {A B C : Type*} [AddCommMonoid A] [PartialOrder A]\n    [AddCommMonoid B] [PartialOrder B] [AddCommMonoid C] [PartialOrder C]\n    [Module ℂ A] [Module ℂ B] [Module ℂ C]\n    (ψ : B →ₚ[ℂ] C) (φ : A →ₚ[ℂ] B) : A →ₚ[ℂ] C :=\n  ψ.comp φ"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

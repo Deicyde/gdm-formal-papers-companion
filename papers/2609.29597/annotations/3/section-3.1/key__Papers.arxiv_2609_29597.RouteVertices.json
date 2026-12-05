@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RouteVertices",
+        "module": "Papers.arxiv_2609_29597.RoutingDefs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RouteVertices",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L136-L137"
+          },
+          "snippet": {
+            "line": 136,
+            "text": "def RouteVertices {C : Type*} (rC : List C) : List (Vertex C) :=\n  .orig :: rC.map .cust ++ [.dest]"
+          }
+        }
+      }
+    }
+  ]
+}

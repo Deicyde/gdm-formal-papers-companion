@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…niform `N`-independent bound on `X_{H₁^{DBC}}` on `DBCPhaseSpace N s 0` for `1 / 2 < s < 5 / 2` (Lemma 3.4 `(3.50)` `\\label{p.f.1}`, intrinsic DBC space).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.norm_hamiltonianVectorField_dbcHamH1_le",
+        "module": "Papers.arxiv_0802_2211.LatticeNonlinearitySmoothness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.norm_hamiltonianVectorField_dbcHamH1_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L658-L666"
+          },
+          "snippet": {
+            "line": 658,
+            "text": "theorem norm_hamiltonianVectorField_dbcHamH1_le (N : ℕ) {s : ℝ} (hs1 : 1 / 2 < s)\n    (hs2 : s < 5 / 2) (α : ℝ) (w : DBCPhaseSpace N s 0) :\n    ‖(dbcSymplecticForm N s 0).hamiltonianVectorField (dbcHamH1 α) w‖ ≤\n      Real.sqrt 2 * cubicDBCHamConst s * |α| * ‖w‖ ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

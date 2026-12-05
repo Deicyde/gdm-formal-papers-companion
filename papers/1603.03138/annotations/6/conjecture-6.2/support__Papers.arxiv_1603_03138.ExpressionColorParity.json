@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 6 (Conjectures 6.1, 6.2; Equation (20))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.ExpressionColorParity",
+        "module": "Papers.arxiv_1603_03138.SpinExtension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.ExpressionColorParity",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L72-L74"
+          },
+          "snippet": {
+            "line": 72,
+            "text": "def ExpressionColorParity (cs : CoxeterSystem M W) : Prop :=\n  ∀ (w : W) (C : ExpressionCycle cs w) (c : BraidColor cs),\n    Even (C.countColorPair c)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

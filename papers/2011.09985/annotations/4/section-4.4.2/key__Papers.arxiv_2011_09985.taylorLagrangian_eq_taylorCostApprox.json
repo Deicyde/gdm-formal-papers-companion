@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Section 4.4.2 (`L_2`, `q`-block)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.taylorLagrangian_eq_taylorCostApprox",
+        "module": "Papers.arxiv_2011_09985.TaylorLagrangian"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.taylorLagrangian_eq_taylorCostApprox",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L467-L507",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/TaylorLagrangian.lean"
+          },
+          "snippet": {
+            "line": 467,
+            "text": "theorem taylorLagrangian_eq_taylorCostApprox {Mf Nq Nf : ℕ} (q f : U × M × Z → ℝ) (P : Z → ℝ)\n    (R : U × M × Z → StrongDual ℝ V) (Cinv : M →L[ℝ] StrongDual ℝ M)\n    (mBar : M) (mSamples : Fin Mf → M) (β γ α : ℝ)\n    {z : Z} {u : U} (vStar : V)\n    {vQ : V} (uQStar : U)\n    {eigQ : EigenBlockPrimal U V M Nq} (eigQStar : EigenBlockDual U V M Nq)\n    {vF : V} (uFStar : U)\n    {eigF : EigenBlockPrimal U V M Nf} (eigFStar : EigenBlockDual U V M Nf)\n    (hstate : R (u, mBar, z) = 0)\n    (hadjQ : ∀ uTilde : U, partial3U R u mBar z uTilde vQ = -partial3U q u mBar z uTilde)\n    (heigQ : ∀ (n : Fin Nq) (mTilde : M),\n      hessianAction3 q R u vQ mBar z (eigQ.uHat n) (eigQ.vHat n) (eigQ.psi n) mTilde =\n        eigQ.lam n * Cinv (eigQ.psi n) mTilde)\n    (horthQ : IsCInvOrthonormal Cinv eigQ.psi)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

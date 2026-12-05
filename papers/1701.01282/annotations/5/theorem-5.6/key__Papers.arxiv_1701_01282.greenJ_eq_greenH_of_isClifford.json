@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README table says: “Theorem 5.6 (`L1067-1087`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.greenJ_eq_greenH_of_isClifford",
+        "module": "Papers.arxiv_1701_01282.Clifford"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.greenJ_eq_greenH_of_isClifford"
+          },
+          "destination": {
+            "fragment": "L547-L550"
+          },
+          "snippet": {
+            "line": 547,
+            "text": "theorem greenJ_eq_greenH_of_isClifford [IsCliffordOrderedSemigroup S] :\n    greenJ (S := S) = greenH (S := S) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

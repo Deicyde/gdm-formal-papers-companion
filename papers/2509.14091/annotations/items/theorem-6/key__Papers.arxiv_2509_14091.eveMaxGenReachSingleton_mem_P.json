@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 6(1) (`thm:maxgrev`, `main.tex:662`)” GDM's correspondence table lists it as: Theorem 6 (`thm:maxgrev`, `main.tex:658–665`, `811`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.eveMaxGenReachSingleton_mem_P",
+        "module": "Papers.arxiv_2509_14091.MaxGenReachEve"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.eveMaxGenReachSingleton_mem_P",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L62-L76",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/MaxGenReachEve.lean"
+          },
+          "snippet": {
+            "line": 62,
+            "text": "theorem eveMaxGenReachSingleton_mem_P : EveMaxGenReachSingleton ∈ P encMaxGenReach := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

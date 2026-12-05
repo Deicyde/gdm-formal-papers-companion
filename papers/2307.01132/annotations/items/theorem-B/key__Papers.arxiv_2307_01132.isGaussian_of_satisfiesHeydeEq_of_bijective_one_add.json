@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README table says: “Theorem B ($-1 \\notin \\operatorname{Spec}(\\alpha)$ in $\\mathbb{R}^n$)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.isGaussian_of_satisfiesHeydeEq_of_bijective_one_add",
+        "module": "Papers.arxiv_2307_01132.InvertibleCase"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.isGaussian_of_satisfiesHeydeEq_of_bijective_one_add"
+          },
+          "destination": {
+            "fragment": "L327-L510"
+          },
+          "snippet": {
+            "line": 327,
+            "text": "theorem isGaussian_of_satisfiesHeydeEq_of_bijective_one_add {E : Type*}\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]\n    [MeasurableSpace E] [BorelSpace E]\n    (α : E ≃ₗ[ℝ] E)\n    (hinv : Function.Bijective ((LinearMap.id : E →ₗ[ℝ] E) + α.toLinearMap))\n    {μ₁ μ₂ : Measure E} [IsProbabilityMeasure μ₁] [IsProbabilityMeasure μ₂]\n    (hheyde : SatisfiesHeydeEq α.toLinearMap μ₁ μ₂) : IsGaussian μ₁ ∧ IsGaussian μ₂ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

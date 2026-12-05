@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section III.B, Eqs. (38)--(39) and lines 636--688 (`arXiv:1910.08180v1`): `kHypercatFanoFactor`, `kHypercatMandel`, `kHypercatMandel_eq_fanoFactor_sub_one`, `kHypercatMandel_eq_deriv_ratio`, `canonical_kHypercatMandel`, `tendsto_kHypercatMandel_zero_nhdsGT_zero`, `kHypercatMandel_at_zero_of_pos`, `tendsto_kHypercatMan…” GDM's formalization note: **Compiled location**: Section III.B, items (1)–(2) following Eq. (39) (`GCS190910.tex:666–671`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercatMandel",
+        "module": "Papers.arxiv_1910_08180.MandelParameter"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercatMandel",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L102-L104",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/MandelParameter.lean"
+          },
+          "snippet": {
+            "line": 102,
+            "text": "def kHypercatMandel {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ) (k j : ℕ) (x : ℝ) : ℝ :=\n  (kHypercatPhotonVar α β k j x - kHypercatMeanPhoton α β k j x) /\n    kHypercatMeanPhoton α β k j x"
+          }
+        }
+      }
+    }
+  ]
+}

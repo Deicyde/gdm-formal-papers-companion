@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Theorem 5.2” GDM's correspondence table lists it as: Theorem 5.2 (`L929-986`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.thm_5_2",
+        "module": "Papers.arxiv_1701_01282.Clifford"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.thm_5_2"
+          },
+          "destination": {
+            "fragment": "L108-L262"
+          },
+          "snippet": {
+            "line": 108,
+            "text": "theorem thm_5_2 [IsRegularOrderedSemigroup S] :\n    List.TFAE\n      [ IsCliffordOrderedSemigroup S,\n        greenL (S := S) = greenR (S := S),\n        ∀ a : S,\n          downClosure {z : S | ∃ s : S, z = a * s} =\n            downClosure {z : S | ∃ s : S, z = s * a},\n        ∀ e ∈ orderedIdempotents S,\n          downClosure {z : S | ∃ s : S, z = e * s} =\n            downClosure {z : S | ∃ s : S, z = s * e} ] := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

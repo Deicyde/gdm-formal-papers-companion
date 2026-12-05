@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Theorem 5.10 (`L1176-1236`)” GDM's formalization notes: ### Theorem 5.10 (`main.tex:1176-1180`): missing regularity hypothesis in the converse ¶ **Clarified hypothesis**: Assuming that $S$ is a regular ordered semigroup (`[IsRegularOrderedSemigroup S]`) restores the exact equivalence, formalized as `Papers.arxiv_1701_01282.thm_5_10` (with its right-sided dual `Papers.arxiv_1701_01282.thm_5_10_dual`). Downstream Theorem 5.11 (`main.tex:1237-1241`) already explicitly assumes that $S$ is a regular ordered semigroup and relies only on the forward implication of Theorem 5.10.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.thm_5_10_dual",
+        "module": "Papers.arxiv_1701_01282.LeftClifford"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.thm_5_10_dual"
+          },
+          "destination": {
+            "fragment": "L817-L826"
+          },
+          "snippet": {
+            "line": 817,
+            "text": "theorem thm_5_10_dual [IsRegularOrderedSemigroup S] :\n    IsRightCliffordOrderedSemigroup S ↔ IsLeastCompleteSemilatticeCongruence (greenR (S := S)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

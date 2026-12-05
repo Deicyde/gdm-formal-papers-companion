@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section V preamble & V.A (Fig. 2): `sep_tradeoff_monotone`, `shared_tradeoff_monotone`, `sectionV_benchmark_nonvacuity`, `sectionV_optimization_nonvacuity`.” GDM's correspondence table lists it as: Section V (Figs. 2–4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sep_tradeoff_monotone",
+        "module": "Papers.arxiv_2101_11957.TradeoffComparison"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sep_tradeoff_monotone",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L105-L132",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/TradeoffComparison.lean"
+          },
+          "snippet": {
+            "line": 105,
+            "text": "theorem sep_tradeoff_monotone {Ntr Ntc K : ℕ} {Pr Pc ρ₁ ρ₂ : ℝ} {μ : Fin K → ℝ}\n    {h : Fin K → Fin Ntc → ℂ} {f : Fin K → Fin Ntr → ℂ}\n    {a₁ : Fin Ntr → ℂ} {a₂ : Fin Ntc → ℂ}\n    {P₁ P₂ : Matrix (Fin Ntc) (Fin K) ℂ} {Rx₁ Rx₂ : Matrix (Fin Ntr) (Fin Ntr) ℂ}\n    (hρ₁ : 0 ≤ ρ₁) (hρ₁₂ : ρ₁ < ρ₂)\n    (hfeas₁ : IsSepFeasible Ntr Ntc K Pr Pc P₁ Rx₁)\n    (hfeas₂ : IsSepFeasible Ntr Ntc K Pr Pc P₂ Rx₂)\n    (hmax₁ : IsMaxOn (fun x ↦ sepObjective ρ₁ μ h f a₁ a₂ x.1 x.2)\n      {x | IsSepFeasible Ntr Ntc K Pr Pc x.1 x.2} (P₁, Rx₁))\n    (hmax₂ : IsMaxOn (fun x ↦ sepObjective ρ₂ μ h f a₁ a₂ x.1 x.2)\n      {x | IsSepFeasible Ntr Ntc K Pr Pc x.1 x.2} (P₂, Rx₂)) :\n    sepWSR μ h f P₁ Rx₁ ≤ sepWSR μ h f P₂ Rx₂ ∧\n      sepProbingPower a₁ a₂ Rx₂ P₂ ≤ sepProbingPower a₁ a₂ Rx₁ P₁ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

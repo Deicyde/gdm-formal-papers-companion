@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.probDisagreement",
+        "module": "Papers.arxiv_2408_04406.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.probDisagreement",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L149-L150"
+          },
+          "snippet": {
+            "line": 149,
+            "text": "def probDisagreement (P : Measure X) (f h : Set X) : ℝ :=\n  P.real (f ∆ h)"
+          }
+        }
+      }
+    }
+  ]
+}

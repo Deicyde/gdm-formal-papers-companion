@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Section 4.4.1”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.partial3M",
+        "module": "Papers.arxiv_2011_09985.CostGradient"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.partial3M",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L123-L124"
+          },
+          "snippet": {
+            "line": 123,
+            "text": "def partial3M (g : U × M × Z → F) (u : U) (m : M) (z : Z) : M →L[ℝ] F :=\n  (fderiv ℝ g (u, m, z)).comp (inj3M U M Z)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

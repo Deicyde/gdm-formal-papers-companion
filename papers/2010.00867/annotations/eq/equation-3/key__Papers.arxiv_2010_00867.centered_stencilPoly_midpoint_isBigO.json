@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.centered_stencilPoly_midpoint_isBigO",
+        "module": "Papers.arxiv_2010_00867.StencilInterpolation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.centered_stencilPoly_midpoint_isBigO"
+          },
+          "destination": {
+            "fragment": "L901-L915"
+          },
+          "snippet": {
+            "line": 901,
+            "text": "theorem centered_stencilPoly_midpoint_isBigO {f : ℝ → ℝ} {A B : ℝ} {r : ℕ}\n    {x₀ : ℝ → ℝ} {j : ℝ → ℤ} (hAB : A < B) (hr : 1 ≤ r)\n    (hf : ContDiffOn ℝ (2 * r) f (Set.Icc A B))\n    (hsub : ∀ᶠ h in 𝓝[>] (0 : ℝ),\n      Set.Icc (gridNode (x₀ h) h (j h - (r : ℤ))) (gridNode (x₀ h) h (j h + (r : ℤ) - 1)) ⊆\n        Set.Icc A B) :\n    (fun h ↦ f (gridMidpoint (x₀ h) h (j h)) -\n        (stencilPoly f (x₀ h) h (j h) (2 * r - 1) (r - 1)).eval\n          (gridMidpoint (x₀ h) h (j h))) =O[𝓝[>] (0 : ℝ)]\n      fun h ↦ h ^ (2 * r) := by"
+          }
+        }
+      }
+    }
+  ]
+}

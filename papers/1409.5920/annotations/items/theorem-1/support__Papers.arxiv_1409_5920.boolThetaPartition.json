@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.boolThetaPartition",
+        "module": "Papers.arxiv_1409_5920.CongruenceRepresentation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.boolThetaPartition",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L815-L820"
+          },
+          "snippet": {
+            "line": 815,
+            "text": "noncomputable def boolThetaPartition (m : {b : B // IsAtom b} ≃ JoinIrred D)\n    (A : Set {b : B // IsAtom b}) : Set (Set (BoolAtomAlg m)) :=\n  {BoolAtomAlg.mk '' Set.Iic (A.toFinite.toFinset.sup Subtype.val)} ∪\n    {C | ∃ S : Set {b : B // IsAtom b}, S ⊆ Aᶜ ∧\n      C = (fun y ↦ (⟨S.toFinite.toFinset.sup Subtype.val ⊔ y⟩ : BoolAtomAlg m)) ''\n        Set.Iic (A.toFinite.toFinset.sup Subtype.val)}",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

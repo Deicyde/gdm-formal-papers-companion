@@ -1,0 +1,55 @@
+{
+  "id": "equation-3",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…our-quadrant inclusion–exclusion identity on $L^2(\\mathbb{T}^2)$ (eq. (3)): $f = f^{+,+} + f^{+,-} + f^{-,+} + f^{-,-} - F - G - c_{0,0}$.”",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.07625, 0.45875, 0.42266, 0.03704]
+      },
+      "title": "(3)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.quadrant_inclusion_exclusion",
+        "module": "Papers.arxiv_1710_09277.TorusHardy"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.quadrant_inclusion_exclusion",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L488-L522",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1710.09277/Papers/arxiv_1710_09277/TorusHardy.lean"
+          },
+          "snippet": {
+            "line": 488,
+            "text": "theorem quadrant_inclusion_exclusion (f : L2Torus2) :\n    f = quadrantPP f + quadrantPM f + quadrantMP f + quadrantMM f -\n      marginalF f - marginalG f - constMode00 f := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

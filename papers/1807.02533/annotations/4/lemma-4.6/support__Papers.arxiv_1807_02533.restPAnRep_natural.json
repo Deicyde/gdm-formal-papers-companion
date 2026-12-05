@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…trict naturality on the nose for preserving anchored representations and operator states (Lemma 4.6).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.restPAnRep_natural",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.restPAnRep_natural",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L590-L596"
+          },
+          "snippet": {
+            "line": 590,
+            "text": "theorem restPAnRep_natural {A' A : CAlg.{u}} (f : A' ⟶ A) :\n    pAnRepMap.{u, v} f ⋙ restPAnRep A' = restPAnRep A ⋙ opStMap f := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

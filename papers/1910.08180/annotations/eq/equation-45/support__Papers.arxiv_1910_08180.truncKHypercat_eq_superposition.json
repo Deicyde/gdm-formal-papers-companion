@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.truncKHypercat_eq_superposition",
+        "module": "Papers.arxiv_1910_08180.TruncatedHypercats"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.truncKHypercat_eq_superposition"
+          },
+          "destination": {
+            "fragment": "L374-L411"
+          },
+          "snippet": {
+            "line": 374,
+            "text": "theorem truncKHypercat_eq_superposition (f : ℕ → ℂ) {N k j : ℕ} (hk : k ∣ N + 1) (hj : j < k)\n    (z : ℂ) :\n    truncKHypercat f N k j z =\n      ((1 / (k : ℂ)) *\n          (Real.sqrt (truncNonlinearNorm f N ‖z‖ / truncKHypercatNorm f N k j ‖z‖) : ℂ)) •\n        ∑ l ∈ Finset.range k,\n          Complex.exp (-2 * Real.pi * Complex.I * (j : ℂ) * (l : ℂ) / (k : ℂ)) •\n            truncNonlinearCoherentState f N\n              (z * Complex.exp (2 * Real.pi * Complex.I * (l : ℂ) / (k : ℂ))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

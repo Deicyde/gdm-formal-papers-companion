@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…he matrix $K$-algebra endomorphism $\\phi_{P, Q} : L_K(V) \\to L_K(V)$ of Theorem 2.2(i) (`main.tex` `\\label{Anicktype}`), covering both $n > 0$ and the degenerate $n = 0$ case.” GDM's correspondence table lists it as: Theorem 2.2(i)–(ii) (L137–257).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.matrixEndomorphism",
+        "module": "Papers.arxiv_2103_00698.MatrixEndomorphisms"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.matrixEndomorphism",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L243-L256"
+          },
+          "snippet": {
+            "line": 243,
+            "text": "noncomputable def matrixEndomorphism :\n    RowFiniteLeavittPathAlgebra K V →ₙₐ[K] RowFiniteLeavittPathAlgebra K V :=\n  RowFiniteLeavittPathAlgebra.lift (fun u ↦ vertex (k := K) u)\n    (fun {_ _} f ↦ matrixEndoArrow e P f) (fun {_ _} f ↦ matrixEndoGhost e Q f)\n    vertex_mul_self (fun {_ _} h ↦ vertex_mul_vertex_of_ne h)\n    (fun {_ _} f ↦ matrixEndo_ve he P f) (fun {_ _} f ↦ matrixEndo_ev he hwP f)\n    (fun {_ _} f ↦ matrixEndo_vg he hwQ f) (fun {_ _} f ↦ matrixEndo_gv he Q f)\n    (fun {a b} f ↦ by\n      let _ : DecidableEq (Star a) := Classical.decEq _\n      simpa using matrixEndo_ck1 he hwQ hwQP (⟨b, f⟩ : Star a) ⟨b, f⟩)\n    (fun {u} x y hxy ↦ by\n      let _ : DecidableEq (Star u) := Classical.decEq _\n      simpa [ite_eq_right hxy] using matrixEndo_ck1 he hwQ hwQP x y)\n    (fun {_} hu ↦ matrixEndo_ck2 he hwPQ hu)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

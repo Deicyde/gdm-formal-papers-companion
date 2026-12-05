@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 3.3, Figure 1 & Appendix D.1”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.exists_wellPosed_nonTriangle_and_stepwise_arcATF",
+        "module": "Papers.arxiv_2609_29597.ContinuousAndTaxonomy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.exists_wellPosed_nonTriangle_and_stepwise_arcATF",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L866-L957",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/ContinuousAndTaxonomy.lean"
+          },
+          "snippet": {
+            "line": 866,
+            "text": "theorem exists_wellPosed_nonTriangle_and_stepwise_arcATF :\n    ∃ I : RoutingInstance (Fin 2), I.IsWellPosed ∧\n      (∃ (u v w : Vertex (Fin 2)) (t : ℝ),\n        (u, v) ∈ I.arcs ∧ (v, w) ∈ I.arcs ∧ (u, w) ∈ I.arcs ∧\n        t ∈ I.arcDomain ∧ t ∈ ((I.arcATF v w).comp (I.arcATF u v)).Dom ∧\n        evalTotal ((I.arcATF v w).comp (I.arcATF u v)) t < evalTotal (I.arcATF u w) t) ∧\n      ∃ u v : Vertex (Fin 2), (u, v) ∈ I.arcs ∧ ¬ IsNDCPWLF (I.arcATF u v) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

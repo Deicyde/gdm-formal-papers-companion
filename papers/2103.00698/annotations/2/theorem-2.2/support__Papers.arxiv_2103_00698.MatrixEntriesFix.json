@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…ntrywise vertex-stabilized invariance disjunction of Theorem 2.2(ii) (`main.tex` line 148).” GDM's correspondence table lists it as: Theorem 2.2(i)–(ii) (L137–257).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.MatrixEntriesFix",
+        "module": "Papers.arxiv_2103_00698.MatrixEndomorphisms"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.MatrixEntriesFix",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L318-L328"
+          },
+          "snippet": {
+            "line": 318,
+            "text": "abbrev MatrixEntriesFix {K : Type w} [CommRing K] {V : Type u} [Quiver.{v} V] {n : ℕ}\n    {v w : V} (e : Fin n → (v ⟶ w)) (he : Function.Injective e)\n    (P Q : Matrix (Fin n) (Fin n) (RowFiniteLeavittPathAlgebra K V))\n    (hwP : vertexDiag K n w * P = P * vertexDiag K n w)\n    (hwQ : vertexDiag K n w * Q = Q * vertexDiag K n w)\n    (hwPQ : vertexDiag K n w * (P * Q) = vertexDiag K n w)\n    (hwQP : vertexDiag K n w * (Q * P) = vertexDiag K n w) : Prop :=\n  (∀ i j : Fin n,\n    vertex (k := K) w * matrixEndomorphism e he P Q hwP hwQ hwPQ hwQP (P i j) = vertex w * P i j) ∨\n  (∀ i j : Fin n,\n    vertex (k := K) w * matrixEndomorphism e he P Q hwP hwQ hwPQ hwQP (Q i j) = vertex w * Q i j)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

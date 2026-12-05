@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.isMinOn_sharedMajorant_mmClosedFormUpdate",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.isMinOn_sharedMajorant_mmClosedFormUpdate",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1242-L1258"
+          },
+          "snippet": {
+            "line": 1242,
+            "text": "theorem isMinOn_sharedMajorant_mmClosedFormUpdate {Nt K : ℕ} (hNt : 0 < Nt) (hK : 0 < K)\n    (Pt : ℝ) (ρ : ℝ) (μ w : Fin K → ℝ) (g : Fin K → ℂ)\n    (hcheck : Fin K → Fin Nt → ℂ) (a : Fin Nt → ℂ) (pv₀ : Fin (K * Nt) → ℂ) :\n    IsMinOn (fun pv ↦ sharedMajorant hNt hK ρ μ w g hcheck a Pt pv pv₀)\n      (sharedVecFeasibleSet Nt K Pt)\n      (mmClosedFormUpdate Nt K Pt (mmLinearVec hNt hK ρ μ w g hcheck a Pt pv₀)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

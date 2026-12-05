@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 3.3, Figure 1 & Appendix D.1”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.isLCPWL_and_nonneg_routeRDF",
+        "module": "Papers.arxiv_2609_29597.ContinuousAndTaxonomy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.isLCPWL_and_nonneg_routeRDF",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L738-L744",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/ContinuousAndTaxonomy.lean"
+          },
+          "snippet": {
+            "line": 738,
+            "text": "theorem isLCPWL_and_nonneg_routeRDF (I : RoutingInstance C) (hI : I.IsWellPosed) {rC : List C}\n    (hchain : (RouteVertices rC).IsChain (fun u v ↦ (u, v) ∈ I.arcs)) :\n    IsLCPWL (I.routeRDF rC) ∧ ∀ t ∈ (I.routeRDF rC).Dom, 0 ≤ evalTotal (I.routeRDF rC) t := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

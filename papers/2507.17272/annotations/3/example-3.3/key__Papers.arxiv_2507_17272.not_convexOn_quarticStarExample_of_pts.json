@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.not_convexOn_quarticStarExample_of_pts",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.not_convexOn_quarticStarExample_of_pts",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L618-L627"
+          },
+          "snippet": {
+            "line": 618,
+            "text": "theorem not_convexOn_quarticStarExample_of_pts {C : Set (EuclideanSpace ℝ (Fin 2))}\n    (hp : EuclideanSpace.single 0 (1 : ℝ) + EuclideanSpace.single 1 (3 : ℝ) ∈ C)\n    (hq : EuclideanSpace.single 0 (3 : ℝ) + EuclideanSpace.single 1 (1 : ℝ) ∈ C) :\n    ¬ ConvexOn ℝ C quarticStarExample := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Section 2, Theorem II (`\\label{t:2-2}`)” GDM's correspondence table lists it as: Intro & § 2 (`main.tex:117-190, 540-956`, Thms I–II); § 2 (`main.tex:959-1153`, Thms III–IV).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.dvd_natCard_powSolSet",
+        "module": "Papers.arxiv_1608_08813.PowerSolutions"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.dvd_natCard_powSolSet"
+          },
+          "destination": {
+            "fragment": "L784-L786",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/PowerSolutions.lean"
+          },
+          "snippet": {
+            "line": 784,
+            "text": "theorem dvd_natCard_powSolSet {H : Type u} [Group H] [Finite H] {n : ℕ} (hn : n ∣ Nat.card H) :\n    n ∣ Nat.card {x : H | x ^ n = 1} :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

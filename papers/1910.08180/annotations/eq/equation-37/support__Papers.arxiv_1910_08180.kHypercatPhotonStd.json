@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercatPhotonStd",
+        "module": "Papers.arxiv_1910_08180.PhotonMomentsMandel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercatPhotonStd",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L146-L147"
+          },
+          "snippet": {
+            "line": 146,
+            "text": "def kHypercatPhotonStd {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ) (k j : ℕ) (x : ℝ) : ℝ :=\n  Real.sqrt (kHypercatPhotonVar α β k j x)"
+          }
+        }
+      }
+    }
+  ]
+}

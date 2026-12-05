@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Section 3 (Cauchy's theorem) (`main.tex:1159-1165`)” GDM's correspondence table lists it as: Intro, § 3 & § 4 (`main.tex:132-174, 1156-1470`, Thms I–II).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.exists_orderOf_eq_prime",
+        "module": "Papers.arxiv_1608_08813.SylowCounting"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.exists_orderOf_eq_prime"
+          },
+          "destination": {
+            "fragment": "L115-L123"
+          },
+          "snippet": {
+            "line": 115,
+            "text": "theorem exists_orderOf_eq_prime {H : Type*} [Group H] [Finite H]\n    {p : ℕ} (hp : p.Prime) (hdvd : p ∣ Nat.card H) :\n    ∃ x : H, orderOf x = p := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

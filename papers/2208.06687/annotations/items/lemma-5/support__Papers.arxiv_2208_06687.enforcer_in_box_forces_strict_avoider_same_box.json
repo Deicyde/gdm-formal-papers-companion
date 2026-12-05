@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2208_06687.enforcer_in_box_forces_strict_avoider_same_box",
+        "module": "Papers.arxiv_2208_06687.BoxLemma"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2208_06687.enforcer_in_box_forces_strict_avoider_same_box",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1049-L1058",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2208.06687/Papers/arxiv_2208_06687/BoxLemma.lean"
+          },
+          "snippet": {
+            "line": 1049,
+            "text": "theorem enforcer_in_box_forces_strict_avoider_same_box (Φ : Computability.ThreeSATInstance)\n    {A E : Finset (Fin (4 * Φ.numVars))} (hDisj : Disjoint A E) (hBal : BalancedBoxes A E)\n    {e : Fin (4 * Φ.numVars)} (he : e ∈ Finset.univ \\ (A ∪ E))\n    {m : Fin (4 * Φ.numVars)} (hm : m ∈ Finset.univ \\ (A ∪ insert e E))\n    (hWin : Combinatorics.AvoiderWinsFrom Finset.univ\n      (Combinatorics.StrictAvoiderLoses (Set.range (threeSATToAvoiderEnforcer Φ).sets))\n      false (insert m A) (insert e E)) :\n    boxOf m = boxOf e :="
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.taylorPoly_three",
+        "module": "Papers.arxiv_2011_09985.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.taylorPoly_three",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L642-L647"
+          },
+          "snippet": {
+            "line": 642,
+            "text": "theorem taylorPoly_three (φ : M → ℝ) (mBar m : M) :\n    taylorPoly φ mBar 3 m =\n      taylorPoly φ mBar 2 m +\n        (1 / 6 : ℝ) * iteratedFDeriv ℝ 3 φ mBar (fun _ : Fin 3 ↦ m - mBar) := by"
+          }
+        }
+      }
+    }
+  ]
+}

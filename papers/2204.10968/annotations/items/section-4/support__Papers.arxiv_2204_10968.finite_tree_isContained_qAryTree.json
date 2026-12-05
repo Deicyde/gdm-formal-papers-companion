@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “**Finite tree embedding & Section 4 necessary condition**: `finite_tree_isContained_qAryTree`, `conclusion_tree_subgraph_frequently`, `conclusion_tree_subgraph_infinite`.” GDM's correspondence table lists it as: Section 4: Forest chain & necessary condition.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_10968.finite_tree_isContained_qAryTree",
+        "module": "Papers.arxiv_2204_10968.Conclusion"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_10968.finite_tree_isContained_qAryTree"
+          },
+          "destination": {
+            "fragment": "L149-L274"
+          },
+          "snippet": {
+            "line": 149,
+            "text": "theorem finite_tree_isContained_qAryTree {W : Type*} [Finite W] {T : SimpleGraph W}\n    (hT : T.IsTree) : ∃ q h : ℕ, 2 ≤ q ∧ 2 ≤ h ∧ T ⊑ qAryTree q h := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

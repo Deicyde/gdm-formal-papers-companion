@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.matPrecoder",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.matPrecoder",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L483-L484"
+          },
+          "snippet": {
+            "line": 483,
+            "text": "def matPrecoder {Nt K : ℕ} : (Fin (K * Nt) → ℂ) ≃ₗ[ℂ] Matrix (Fin Nt) (Fin K) ℂ :=\n  vecPrecoder.symm"
+          }
+        }
+      }
+    }
+  ]
+}

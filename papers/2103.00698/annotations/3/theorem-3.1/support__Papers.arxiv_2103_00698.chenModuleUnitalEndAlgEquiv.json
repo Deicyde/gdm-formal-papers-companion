@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README says: “**Source discrepancy (Theorem 3.1(2))**: In Theorem 3.1(2) (`main.tex:377`), the printed statement reads `$\\mathrm{End}_K(V_{[p]}) \\cong K$`, omitting the subscript $L_K(E)$. On $R_2$, this literal printed statement is refuted in `Papers.arxiv_2103_00698.isEmpty_chenModule_linearEnd_ringEquiv_weightedRoseTwo` ([`ChenM…” GDM's correspondence table lists it as: Theorem 3.1(1)–(3) (L364–389, incl. L377 repair) & non-FP. GDM's formalization notes: ### 1. Theorem 3.1(2) (`main.tex:377`) — Missing Subscript in Endomorphism Algebra ¶ **Location**: Theorem 3.1(2), `main.tex:377`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.chenModuleUnitalEndAlgEquiv",
+        "module": "Papers.arxiv_2103_00698.ChenModules"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.chenModuleUnitalEndAlgEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L599-L602"
+          },
+          "snippet": {
+            "line": 599,
+            "text": "noncomputable def chenModuleUnitalEndAlgEquiv [Finite V] (p : InfinitePath V) :\n    Module.End (RowFiniteLeavittPathAlgebra K V) (ChenModule K p) ≃ₐ[K] K :=\n  (AlgEquiv.ofLinearEquiv (chenLinearMapUnitalEquiv K p p) rfl (fun _ _ ↦ rfl)).trans\n    (chenModuleEndAlgEquiv K p)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.no_feasible_route_of_granular_screen",
+        "module": "Papers.arxiv_2609_29597.SearchAndSqueeze"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.no_feasible_route_of_granular_screen",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L278-L383"
+          },
+          "snippet": {
+            "line": 278,
+            "text": "theorem no_feasible_route_of_granular_screen {C : Type*} (I : RoutingInstance C)\n    (hI : I.IsWellPosed) {i j : C}\n    (hscreen : proxHi I i j < proxLo I i j ∨\n      I.latest (.cust j) < evalTotal (I.arcATF (.cust i) (.cust j)) (proxLo I i j))\n    {rC : List C} (hfeas : I.IsFeasibleRoute rC) (r₁ r₂ : List C) :\n    rC ≠ r₁ ++ i :: j :: r₂ := by"
+          }
+        }
+      }
+    }
+  ]
+}

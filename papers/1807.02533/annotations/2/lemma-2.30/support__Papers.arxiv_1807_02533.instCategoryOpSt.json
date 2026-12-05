@@ -1,0 +1,57 @@
+{
+  "note": "GDM's docstring says: “Category $\\mathbf{OpSt}(\\mathcal{A})$ (Lemma 2.30)”",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.14013, 0.85737, 0.72197, 0.04596]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.30@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.14013, 0.10063, 0.72197, 0.04834]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.30@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.instCategoryOpSt",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.instCategoryOpSt",
+            "kind": "instance"
+          },
+          "destination": {
+            "fragment": "L334-L340"
+          },
+          "snippet": {
+            "line": 334,
+            "text": "instance instCategoryOpSt (A : CAlg.{u}) : Category (OpSt.{u, v} A) where\n  Hom X Y := OpStHom X Y\n  id X := ⟨𝟙 X.1, isometry_id⟩\n  comp T S := ⟨T.toOCPHom ≫ S.toOCPHom, S.isometry.comp T.isometry⟩\n  id_comp T := by apply OpStHom.ext; exact Category.id_comp T.toOCPHom\n  comp_id T := by apply OpStHom.ext; exact Category.comp_id T.toOCPHom\n  assoc T S U := by apply OpStHom.ext; exact Category.assoc T.toOCPHom S.toOCPHom U.toOCPHom"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

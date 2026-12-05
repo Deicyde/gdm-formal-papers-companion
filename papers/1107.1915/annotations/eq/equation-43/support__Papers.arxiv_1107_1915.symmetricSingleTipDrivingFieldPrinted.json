@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Eqs. (43)–(46) (`preprint_pre.tex:436-454`): `symmetricInterfaceCoeffA`, `symmetricSingleTipLoewnerField`, `symmetricSingleTipDrivingField`, `symmetricSingleTipDrivingFieldPrinted`, `symmetricSingleTipGrowthFactorActual`, `symmetricSingleTipGrowthFactorPrinted`.” GDM's correspondence table lists it as: Section III.B (`preprint_pre.tex:428–543`, Eqs. (43)–(46)). GDM's formalization notes: **Compiled source statement**: In Section III.B.1 (`preprint_pre.tex:434-450`), with symmetric single-tip parameters $(a_1, a_2, a_3) = (-a, 0, a)$, $\\tilde{a}_1 = -\\tilde{a}$, $\\tilde{a}_2 = 0$, $\\tilde{a}_3 = \\tilde{a}$, $(\\tilde{d}_1, \\tilde{d}_2, \\tilde{d}_3) = (\\tilde{d}/2, -\\tilde{d}, \\tilde{d}/2)$, and $\\tilde{d} = |\\tilde{d}_2|$, Eq. (43) (`preprint_pre.tex:437`) carries an overall factor of $\\frac{1}{2}\\tilde{d}(t)$, whereas Eq. (45) (`preprint_pre.tex:448`) writes $$\\dot{\\tilde{a}}(t) = \\tilde{d}(t)(2 \\ln 2 - A_s)\\tilde{a}.$$ ¶ **Discrepancy**: Substituting $(-\\tilde{a}, 0, \\tilde{a})$ and $(\\tilde{d}/2, -\\tilde{d}, \\tilde{d}/2)$ directly into the general driving ODE Eq. (38) (`preprint_pre.tex:390`) — equivalently, evaluating the right-hand side of Eq. (43) at $\\tilde{g}_t = \\tilde{a}$ with $2\\tilde{a}\\ln(2\\tilde{a}) - 2\\tilde{a}\\ln\\tilde{a} = 2\\tilde{a}\\ln 2$ — yields the factor $\\frac{1}{2}\\tilde{d}(t)$ matching Eq. (43): $$\\dot{\\tilde{a}}(t) = \\frac{1}{2}\\tilde{d}(t)(2 \\ln 2 - A_s)\\tilde{a}.$$",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.symmetricSingleTipDrivingFieldPrinted",
+        "module": "Papers.arxiv_1107_1915.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.symmetricSingleTipDrivingFieldPrinted",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L697-L698",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/Defs.lean"
+          },
+          "snippet": {
+            "line": 697,
+            "text": "noncomputable def symmetricSingleTipDrivingFieldPrinted (dTilde aTilde : ℝ) : ℝ :=\n  dTilde * (2 * Real.log 2 - symmetricInterfaceCoeffA aTilde) * aTilde"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

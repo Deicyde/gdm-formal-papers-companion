@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 1, Eq. (1.8) (lines 552–560): `modifiedEulerGenFunPadic`, `hasSum_modifiedEulerGenFunPadic`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.hasSum_modifiedEulerGenFunPadic",
+        "module": "Papers.arxiv_1201_5490.PadicGeneratingFunctions"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.hasSum_modifiedEulerGenFunPadic",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L537-L545",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/PadicGeneratingFunctions.lean"
+          },
+          "snippet": {
+            "line": 537,
+            "text": "theorem hasSum_modifiedEulerGenFunPadic (hp2 : p ≠ 2) (q q_α w : K) (hq : ‖q - 1‖ < 1)\n    (hq_α : ‖q_α - 1‖ < 1) (hw : ‖w - 1‖ < 1) {t : K} (ht : ‖t‖ < Padic.expRadius p)\n    (x : ℤ_[p]) :\n    HasSum (fun n : ℕ ↦\n        modifiedEulerPoly p hp2 q q_α w hq hq_α hw n x * (t ^ n / (n.factorial : K)))\n      (modifiedEulerGenFunPadic p hp2 q q_α w hq hq_α hw ht x) := by"
+          }
+        }
+      }
+    }
+  ]
+}

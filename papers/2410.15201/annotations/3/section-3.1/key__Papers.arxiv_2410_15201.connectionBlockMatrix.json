@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.connectionBlockMatrix",
+        "module": "Papers.arxiv_2410_15201.EhresmannAndConstraints"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.connectionBlockMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L324-L325"
+          },
+          "snippet": {
+            "line": 324,
+            "text": "def connectionBlockMatrix (𝒜 : Matrix ιs ιr R) : Matrix (ιs ⊕ ιr) (ιs ⊕ ιr) R :=\n  Matrix.fromBlocks 1 𝒜 0 0"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Fractional step multiplier `sgn(x)` & `s_j φ²` (`Lemma 3.6`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.circleSign",
+        "module": "Papers.arxiv_0802_2211.FractionalStepMultiplier"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.circleSign",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L72-L73",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/FractionalStepMultiplier.lean"
+          },
+          "snippet": {
+            "line": 72,
+            "text": "def circleSign (x : ℝ) : ℝ :=\n  if 0 < Real.sin x then 1 else if Real.sin x < 0 then -1 else 0"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

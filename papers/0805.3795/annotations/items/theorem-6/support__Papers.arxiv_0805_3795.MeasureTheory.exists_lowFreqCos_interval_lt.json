@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “§4 (Theorem 6, Corollary 7, Proposition 8)” GDM's formalization notes: #### 2. Fourier shift sign in Section 4 (proof of Theorem 6) ¶ **Source location**: Section 4, proof of Theorem 6 (line 1190 of `arXiv:0805.3795v1`). ¶ #### 3. Missing normalization factor in the Section 4 convolution bound (proof of Theorem 6) ¶ **Source location**: Section 4, proof of Theorem 6 (lines 1212–1222 of `arXiv:0805.3795v1`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.exists_lowFreqCos_interval_lt",
+        "module": "Papers.arxiv_0805_3795.LowFrequencyTrig"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.exists_lowFreqCos_interval_lt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1425-L1494",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0805.3795/Papers/arxiv_0805_3795/LowFrequencyTrig.lean"
+          },
+          "snippet": {
+            "line": 1425,
+            "text": "theorem exists_lowFreqCos_interval_lt\n    (b : ℝ) {ω : ℝ} (hω : 0 < ω)\n    (f : Lp ℝ 2 (volume.restrict (Set.Icc 0 b))) {ε : ℝ} (hε : 0 < ε) :\n    ∃ N : ℕ, ∃ t > 0, (N : ℝ) * t < ω ∧\n      ∃ c : Fin (N + 1) → ℝ,\n        ‖f - (memLp_cosPoly_restrict_Icc b c t).toLp\n          (fun x : ℝ ↦ ∑ n : Fin (N + 1), c n * Real.cos ((n : ℝ) * t * x))‖ < ε := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

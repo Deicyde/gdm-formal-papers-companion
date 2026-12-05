@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.apply_fwStep_le_of_convex",
+        "module": "Papers.arxiv_2507_17272.ProblemAndOracle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.apply_fwStep_le_of_convex",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L728-L740"
+          },
+          "snippet": {
+            "line": 728,
+            "text": "theorem apply_fwStep_le_of_convex {n : ℕ} {C : Set (EuclideanSpace ℝ (Fin n))} {L : ℝ}\n    {f : EuclideanSpace ℝ (Fin n) → ℝ}\n    {p : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n)}\n    {x : EuclideanSpace ℝ (Fin n)} {lam : ℝ}\n    (hC : Convex ℝ C) (hL : HasLipschitzGradOn C L f) (hp : IsLinearOracleOn C f p)\n    (hx : x ∈ C) (hlam : lam ∈ Set.Icc (0 : ℝ) 1) :\n    f (fwStep p x lam) ≤\n      f x - |oracleGap f p x| * lam + L / 2 * ‖fwDirection p x‖ ^ 2 * lam ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

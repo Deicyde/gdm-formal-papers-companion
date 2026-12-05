@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.restrictCycleLevel",
+        "module": "Papers.arxiv_2309_10721.CycleRestrict"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.restrictCycleLevel",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L164-L167"
+          },
+          "snippet": {
+            "line": 164,
+            "text": "def restrictCycleLevel (k : ℕ) (hk : 0 < k) (μ : LocallyFiniteMeasure CycleSpace) :\n    LocallyFiniteMeasure (CycleLevel k) :=\n  ⟨(μ : Measure CycleSpace).comap (CycleSpace.levelEmbed k hk),\n    (isFiniteMeasure_comap_levelEmbed k hk μ).toIsLocallyFiniteMeasure⟩"
+          }
+        }
+      }
+    }
+  ]
+}

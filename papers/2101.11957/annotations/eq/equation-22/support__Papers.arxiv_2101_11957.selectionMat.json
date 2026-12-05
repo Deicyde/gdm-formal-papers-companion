@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.selectionMat",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.selectionMat",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L517-L518"
+          },
+          "snippet": {
+            "line": 517,
+            "text": "def selectionMat {Nt K : ℕ} (k : Fin K) : Matrix (Fin Nt) (Fin (K * Nt)) ℂ :=\n  Matrix.of fun i idx ↦ if idx = finProdFinEquiv (k, i) then 1 else 0"
+          }
+        }
+      }
+    }
+  ]
+}

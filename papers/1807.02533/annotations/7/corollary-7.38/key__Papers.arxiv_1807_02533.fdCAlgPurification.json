@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Corollary 7.38”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.fdCAlgPurification",
+        "module": "Papers.arxiv_1807_02533.FiniteDimPurification"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.fdCAlgPurification",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L523-L530",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/FiniteDimPurification.lean"
+          },
+          "snippet": {
+            "line": 523,
+            "text": "theorem fdCAlgPurification (A : CAlg.{u}) [FiniteDimensional ℂ A]\n    (K : Type (max u v)) [NormedAddCommGroup K] [InnerProductSpace ℂ K] [CompleteSpace K]\n    [FiniteDimensional ℂ K] :\n    PurificationPostulateFinDimFor A K := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

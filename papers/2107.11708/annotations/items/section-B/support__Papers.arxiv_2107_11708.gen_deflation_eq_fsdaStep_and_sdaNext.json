@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 3 `k ≥ 3` (lines 718--786, Fig. 3.3--3.4) and Appendix B (lines 1582--1698): `deflateMapGenG`, `deflateMapGenH`, `deflateMapGenA1`, `deflateMapGenA2`, `deflateGenLG`, `deflateGenLH`, `deflateGenLA1`, `deflateGenLA2`, `deflateKernelGenG`, `deflateKernelGenH`, `deflateKernelGenA`, `mkKernelGenG`, `mkKernelGenH`,…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.gen_deflation_eq_fsdaStep_and_sdaNext",
+        "module": "Papers.arxiv_2107_11708.DeflationGen"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.gen_deflation_eq_fsdaStep_and_sdaNext",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1109-L1144",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/DeflationGen.lean"
+          },
+          "snippet": {
+            "line": 1109,
+            "text": "theorem gen_deflation_eq_fsdaStep_and_sdaNext {N nlinG midG nlinH midH ma : ℕ}\n    {s : BandedLRState N (midG + ma) (midH + ma) (nlinG + midG + ma) (nlinH + midH + ma)}\n    (hGA : headA s.l1A = slice2 s.lG) (hHA : headA s.l2A = slice2 s.lH)\n    (hs : s.IsSymmFactors) (hdG : s.dG.PosSemidef) (hdH : s.dH.PosSemidef)\n    (hG : s.toG.PosSemidef) (hH : s.toH.PosSemidef) :\n    let s' := fsdaStep s\n    let dAGH := fsdaDAGH s.dA s.dG s.dH; let dAGHG := fsdaDAGHG s.dA s.dG s.dH\n    let dATHG := fsdaDAtHG s.dA s.dG s.dH; let dATHGH := fsdaDAtHGH s.dA s.dG s.dH\n    let defLG := deflateGenLG dAGH dAGHG s.lG s.l1A s.lH s.l2A\n    let defLH := deflateGenLH dATHG dATHGH s.lG s.l1A s.lH s.l2A\n    let defLA1 := deflateGenLA1 dAGH dAGHG s.lG s.l1A s.lH\n    let defLA2 := deflateGenLA2 dATHG dATHGH s.lG s.lH s.l2A\n    let kGenG := mkKernelGenG s.kG (fsdaKAGHGAT s) (fsdaKAGHG s) s.kA (fsdaKGHG s)\n    let kGenH := mkKernelGenH s.kH (fsdaKATHGHA s) (fsdaKATHGH s) s.kA (fsdaKHGH s)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

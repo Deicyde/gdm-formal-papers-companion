@@ -1,0 +1,28 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.piecewise_drift_bound_eq_psi",
+        "module": "Papers.arxiv_2106_11577.BasicProperties"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.piecewise_drift_bound_eq_psi",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1024-L1045",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/BasicProperties.lean"
+          },
+          "snippet": {
+            "line": 1024,
+            "text": "theorem piecewise_drift_bound_eq_psi {νg κf κg ε0 R σ α : ℝ} {s : ℕ}\n    (hσ : 0 < σ) (hε0 : 0 < ε0) (hs : 1 ≤ s) :\n    let θ := vartheta p νg κf κg ε0 R σ α s\n    let δmax := σ * beta0 p νg κg R\n    let ζ := σ * ε0 / 2\n    θ + (s : ℝ) * δmax + (s : ℝ) * (4 * δmax ^ 2 / ζ) * Real.log (8 * δmax ^ 2 / ζ ^ 2) =\n      psi p νg κf κg ε0 R σ α s := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

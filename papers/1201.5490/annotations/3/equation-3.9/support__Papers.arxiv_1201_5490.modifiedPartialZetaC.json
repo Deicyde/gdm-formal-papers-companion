@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Section 3, Eqs. (3.9)–(3.10) (lines 1138–1165): `modifiedPartialZetaC`, `modifiedDirichletLFunctionC`, entire differentiability on $w \\in T_p$, and series agreement on $\\lVert w \\rVert < 1$.” GDM's formalization notes: In Eq. (3.9) (lines 1137–1144), the binomial Euler-polynomial series for $\\widetilde{\\boldsymbol{H}}_q^{(\\alpha)}(s, a, w \\mid F)$ diverges for certain $q_\\alpha$ with $1/2 \\le \\lVert q_\\alpha \\rVert < 1$ (specifically $q_\\alpha = 2/3$ has a pole at $z = 27/19$ inside $|z| < 2$). ¶ Divergence of the Eq. (3.9) binomial series at $q_\\alpha = 2/3$: [`not_summable_modifiedPartialZetaC_qAlpha_two_thirds`](Papers/arxiv_1201_5490/ComplexLCounterexamples.lean).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedPartialZetaC",
+        "module": "Papers.arxiv_1201_5490.ComplexLFunction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedPartialZetaC",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L69-L73",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ComplexLFunction.lean"
+          },
+          "snippet": {
+            "line": 69,
+            "text": "noncomputable def modifiedPartialZetaC (F : ℕ) (q q_α w s : ℂ) (a : ℕ) : ℂ :=\n  ((1 + q) / (1 + q ^ F)) * (-1 : ℂ) ^ a * w ^ a * complexQBracket q_α (a : ℂ) ^ (-s) *\n    ∑' l : ℕ, Ring.choose (-s) l * q_α ^ (a * l) *\n      (QAnalogue.qInt q_α F / complexQBracket q_α (a : ℂ)) ^ l *\n      modifiedEulerPolyC (q ^ F) (q_α ^ F) (w ^ F) l 0"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

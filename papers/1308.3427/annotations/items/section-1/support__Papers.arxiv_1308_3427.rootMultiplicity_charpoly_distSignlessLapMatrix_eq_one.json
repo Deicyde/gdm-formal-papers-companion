@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.rootMultiplicity_charpoly_distSignlessLapMatrix_eq_one",
+        "module": "Papers.arxiv_1308_3427.DistancePreliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.rootMultiplicity_charpoly_distSignlessLapMatrix_eq_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L301-L305"
+          },
+          "snippet": {
+            "line": 301,
+            "text": "theorem rootMultiplicity_charpoly_distSignlessLapMatrix_eq_one {V : Type*} [Fintype V]\n    [DecidableEq V] [Nontrivial V] {G : SimpleGraph V} (hG : G.Connected) :\n    (G.distSignlessLapMatrix ℝ).charpoly.rootMultiplicity G.distSignlessLapSpectralRadius = 1 :="
+          }
+        }
+      }
+    }
+  ]
+}

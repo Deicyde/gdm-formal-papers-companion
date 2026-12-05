@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.minTransmissionRatioBound",
+        "module": "Papers.arxiv_1308_3427.DistanceSignlessBounds"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.minTransmissionRatioBound",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L640-L641"
+          },
+          "snippet": {
+            "line": 640,
+            "text": "noncomputable def minTransmissionRatioBound [Nonempty V] (G : SimpleGraph V) : ℝ :=\n  Finset.univ.inf' Finset.univ_nonempty (transmissionRatioTerm G)"
+          }
+        }
+      }
+    }
+  ]
+}

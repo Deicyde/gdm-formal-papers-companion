@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.re_trace_eq_of_isSharedFeasible",
+        "module": "Papers.arxiv_2101_11957.SystemModel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.re_trace_eq_of_isSharedFeasible",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1066-L1075"
+          },
+          "snippet": {
+            "line": 1066,
+            "text": "theorem re_trace_eq_of_isSharedFeasible {Nt K : ℕ} {Pt : ℝ} {Pcheck : Matrix (Fin Nt) (Fin K) ℂ}\n    (hNt : 0 < Nt) (hfeas : IsSharedFeasible Nt K Pt Pcheck) :\n    ((Pcheck * Pcheckᴴ).trace).re = Pt := by"
+          }
+        }
+      }
+    }
+  ]
+}

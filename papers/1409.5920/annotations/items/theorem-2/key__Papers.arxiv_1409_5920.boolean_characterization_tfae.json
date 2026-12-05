@@ -1,0 +1,50 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.17756, 0.58502, 0.64161, 0.30724]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.17756, 0.16077, 0.64161, 0.22306]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.boolean_characterization_tfae",
+        "module": "Papers.arxiv_1409_5920.OrderCharacterizations"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.boolean_characterization_tfae",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L720-L731"
+          },
+          "snippet": {
+            "line": 720,
+            "text": "theorem boolean_characterization_tfae :\n    [∀ a b : B, boolDollarOp m a b ≤ a ⊓ b,\n     (∀ a : B, boolSharpOp m a a = a) ∧ (∀ a : B, boolDollarOp m a a = a),\n     (dollarOp : D → D → D) = sharpOp,\n     ComplementedLattice D].TFAE := by"
+          }
+        }
+      }
+    }
+  ]
+}

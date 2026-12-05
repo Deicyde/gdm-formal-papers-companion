@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “`StrategyMaxLeaf` (`main.tex:548-565`) and Definition 3 (`main.tex:569-572`): good vertices”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.strategyMaxLeafExpectedRevenue",
+        "module": "Papers.arxiv_0902_3485.ApproxAlg"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.strategyMaxLeafExpectedRevenue"
+          },
+          "destination": {
+            "fragment": "L100-L106",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0902.3485/Papers/arxiv_0902_3485/ApproxAlg.lean"
+          },
+          "snippet": {
+            "line": 100,
+            "text": "@[expose] noncomputable def strategyMaxLeafExpectedRevenue (M : BuyerModel.{u}) {V : Type u}\n    [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]\n    (T : SimpleGraph V) [DecidableRel T.Adj] (s : V) (f : ℝ) (a : M.Action) : ℝ :=\n  ∑ S ∈ ((leaves T).erase s).powerset,\n    strategyMaxLeafWeight f ((leaves T).erase s) S *\n      expectedRevenue M G {s}\n        (NonAdaptiveStrategy.toAdaptive (strategyMaxLeafRealization M T s a S))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

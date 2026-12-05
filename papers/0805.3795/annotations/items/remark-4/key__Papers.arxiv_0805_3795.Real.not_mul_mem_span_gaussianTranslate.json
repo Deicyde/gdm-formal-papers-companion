@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Section 2, Remark 4: `ContinuousMap.exists_norm_sub_sum_gaussianTranslate_lt`, `Real.exists_uniform_sub_sum_gaussianTranslate_lt_of_continuousOn`, `Real.not_mul_mem_span_gaussianTranslate`, `ContinuousMap.not_mul_mem_span_gaussianTranslate_Icc`.” GDM's correspondence table lists it as: §2 (Remark 4, Remark 5), §4 (4D non-density), §5 (flows & Corollary 9).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.Real.not_mul_mem_span_gaussianTranslate",
+        "module": "Papers.arxiv_0805_3795.SignalApplications"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.Real.not_mul_mem_span_gaussianTranslate",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L994-L1076"
+          },
+          "snippet": {
+            "line": 994,
+            "text": "theorem not_mul_mem_span_gaussianTranslate :\n    (fun x : ℝ ↦ gaussianFun x * gaussianFun x) ∉\n      Submodule.span ℝ (Set.range fun s : ℝ ↦ fun x : ℝ ↦ Real.exp (-(x - s) ^ 2)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

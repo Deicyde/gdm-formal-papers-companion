@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Lemma 2 (lines 123–126)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1503_04209.two_le_jordanBlocks_matrixMap_upperJordanBlock_iff",
+        "module": "Papers.arxiv_1503_04209.Polynomial"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1503_04209.two_le_jordanBlocks_matrixMap_upperJordanBlock_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L347-L380",
+            "href": "https://github.com/google-deepmind/formal-papers-2015/blob/d1a09f942eaaff36124e16b989eb6fd3aa29d7e9/arxiv/1503.04209/Papers/arxiv_1503_04209/Polynomial.lean"
+          },
+          "snippet": {
+            "line": 347,
+            "text": "theorem two_le_jordanBlocks_matrixMap_upperJordanBlock_iff {n q : ℕ} (hn : 2 ≤ n) (lam : k)\n    (p : k[X]) {r : Fin q → ℕ} {μ : Fin q → k} (hsum : ∑ i, r i = n) (hr : ∀ i, 0 < r i)\n    (hsim : Matrix.IsSimilar (matrixMap n p (Matrix.upperJordanBlock n lam))\n      (Matrix.jordanNormalMatrix r μ hsum)) :\n    2 ≤ q ↔ (Polynomial.derivative p).eval lam = 0 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

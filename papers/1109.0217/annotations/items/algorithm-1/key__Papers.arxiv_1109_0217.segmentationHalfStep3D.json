@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Algorithm 1 (lines 528–543): `segmentationStep`, `segmentationIterateFrom`, `segmentationHalfStepFrom`, `segmentationIterateGrid`, `segmentationHalfStepGrid`, `segmentationIterate2D`, `segmentationHalfStep2D`, `segmentationIterate3D`, `segmentationHalfStep3D`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.segmentationHalfStep3D",
+        "module": "Papers.arxiv_1109_0217.Segmentation"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.segmentationHalfStep3D",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L227-L230"
+          },
+          "snippet": {
+            "line": 227,
+            "text": "noncomputable def segmentationHalfStep3D {M : Type*} [Fintype M] {n₁ n₂ n₃ : ℕ}\n    (A : Matrix M (Fin n₁ × Fin n₂ × Fin n₃) ℝ) (lam : M → ℝ) (ε : ℝ)\n    (f : Fin n₁ × Fin n₂ × Fin n₃ → ℝ) (k : ℕ) : Fin n₁ × Fin n₂ × Fin n₃ → ℝ :=\n  segmentationHalfStepFrom (initialBoundarySet3D ε f) A lam f k",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

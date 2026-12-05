@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “`Lemma 4.2` & `Theorem 2.2` (`(2.21)`–`(2.22)`)” GDM's formalization note: **Short-time asymptotic exponent `μ^{1 - b}` in `Theorem 2.2`** (`BambusiCaratiPenati.tex:533–542` `Theorem 2.2`, `(2.22)`, `arXiv:0802.2211v1`): Theorem `2.2` (`(2.22)`) claims `‖z₁(t) - z₁₀(t)‖_{s,0} ≤ C μ^{1 - b}` on `|t| ≤ T / μ^b` for all `0 < b < 1` and `1 / 2 < s < 5 / 2`, whereas for `3 / 2 < s < 5 / 2` the spatial `H^{r,0}` approximation error contributes `μ^{r - s}` with `r < 5 / 2`, exceeding `μ^{1 - b}` whenever `b ≤ s - 3 / 2`. We prove the full bound `O(μ^{1 - b} + μ^{r - s})` (`theorem_2_2_dbc_general`) and the pure `O(μ^{1 - b})` form for all `0 < b < 1` when `1 / 2 < s ≤ 3 / 2` and for `s - 3 / 2 < b < 1` when `3 / 2 < s < 5 / 2` (`theorem_2_2_dbc_analytic`, `theorem_2_2_dbc_sobolev`). Verified both structurally in `Papers.arxiv_0802_2211.erratum_11_theorem_2_2_short_time_exponent` and on the exact `hamTotal` trajectory at `s = 2, b = 1 / 4` in `Papers.arxiv_0802_2211.erratum_theorem_2_2_s2_b14_trajectory_counterexample`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.lemma_4_2_dbc_sobolev",
+        "module": "Papers.arxiv_0802_2211.ShortTimeTheorems"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.lemma_4_2_dbc_sobolev",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L233-L289",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/ShortTimeTheorems.lean"
+          },
+          "snippet": {
+            "line": 233,
+            "text": "theorem lemma_4_2_dbc_sobolev {s s₁ σ a α β T B₀ : ℝ} (hs1 : 1 / 2 < s) (hs2 : s < 5 / 2)\n    (hs0 : 0 ≤ s₁) (hs1_le : s₁ ≤ 1) (hsr : 1 / 2 < s - s₁) (hσ : 0 < σ) (ha0 : 0 < a)\n    (ha1 : a < 1 / 3) (hT : 0 ≤ T) (_hB₀ : 0 ≤ B₀) {φ₀ : AnalyticCircleSobolev s σ}\n    (hφ₀ : ‖φ₀‖ ≤ B₀) (hodd : IsOddAnalytic φ₀) :\n    ∃ (φ : ℝ → ℝ → ℂ) (φ_sob : ℝ → AnalyticCircleSobolev (s + 4) 0) (μ_star C_1 C_2 : ℝ),\n      0 < μ_star ∧ 0 ≤ C_1 ∧ 0 ≤ C_2 ∧\n      IsTwoSidedPeriodicNLS (nlsGamma a α β) (a * T) φ ∧\n      (∀ x : ℝ, φ 0 x = evalPaper hs1 hσ.le φ₀ x) ∧\n      (∀ ψ : ℝ → ℝ → ℂ, IsTwoSidedPeriodicNLS (nlsGamma a α β) (a * T) ψ →\n        (∀ x : ℝ, ψ 0 x = evalPaper hs1 hσ.le φ₀ x) →\n        ∀ τ ∈ Set.Icc (-(a * T)) (a * T), ∀ x : ℝ, ψ τ x = φ τ x) ∧\n      (∀ τ ∈ Set.Icc (-(a * T)) (a * T), ∀ x : ℝ,\n        evalPaper (by linarith : 1 / 2 < s + 4) le_rfl (φ_sob τ) x = φ τ x) ∧\n      (∀ τ ∈ Set.Icc (-(a * T)) (a * T), IsOddAnalytic (φ_sob τ) ∧ ∀ x : ℝ, φ τ (-x) = -φ τ x) ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

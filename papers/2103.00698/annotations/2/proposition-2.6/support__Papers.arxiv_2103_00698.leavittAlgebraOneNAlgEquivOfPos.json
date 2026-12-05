@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Proposition 2.6 (`\\label{LA}`, `main.tex` lines 319–324)” GDM's correspondence table lists it as: Proposition 2.6 (L309–327).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.leavittAlgebraOneNAlgEquivOfPos",
+        "module": "Papers.arxiv_2103_00698.AnickAutomorphisms"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.leavittAlgebraOneNAlgEquivOfPos",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L618-L641",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2103.00698/Papers/arxiv_2103_00698/AnickAutomorphisms.lean"
+          },
+          "snippet": {
+            "line": 618,
+            "text": "noncomputable def leavittAlgebraOneNAlgEquivOfPos (K : Type w) [CommRing K] {n : ℕ} (hn : 0 < n) :\n    LeavittAlgebraOneN K n ≃ₐ[K] RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver n) :=\n  AlgEquiv.ofAlgHom (leavittOneNToRose K hn) (roseToLeavittOneN K)\n    (RowFiniteLeavittPathAlgebra.algHom_ext\n      (fun u ↦ by cases u; change leavittOneNToRose K hn (roseToLeavittOneN K (vertex .base)) = _\n                  rw [roseToLeavittOneN, upgradeToAlgHom_apply, lift_vertex, map_one,\n                    vertex_weightedRose_base_eq_one]; rfl)\n      (fun a b f ↦ by cases a; cases b\n                      change leavittOneNToRose K hn (roseToLeavittOneN K (arrow f)) = _\n                      rw [roseToLeavittOneN, upgradeToAlgHom_apply, lift_arrow, leavittOneNToRose,\n                        LeavittAlgebraOneN.liftAlgHom_xGen, rosePetal_roseArrowToFin]; rfl)\n      (fun a b f ↦ by cases a; cases b\n                      change leavittOneNToRose K hn (roseToLeavittOneN K (ghost f)) = _\n                      rw [roseToLeavittOneN, upgradeToAlgHom_apply, lift_ghost, leavittOneNToRose,\n                        LeavittAlgebraOneN.liftAlgHom_yGen, rosePetal_roseArrowToFin]; rfl))\n    (LeavittAlgebraOneN.algHom_ext\n      (fun i ↦ by\n        change roseToLeavittOneN K (leavittOneNToRose K hn (LeavittAlgebraOneN.xGen K i)) = _\n        rw [leavittOneNToRose, LeavittAlgebraOneN.liftAlgHom_xGen, roseToLeavittOneN,\n          upgradeToAlgHom_apply, lift_arrow, roseArrowToFin_rosePetal]; rfl)\n      (fun i ↦ by\n        change roseToLeavittOneN K (leavittOneNToRose K hn (LeavittAlgebraOneN.yGen K i)) = _\n        rw [leavittOneNToRose, LeavittAlgebraOneN.liftAlgHom_yGen, roseToLeavittOneN,\n          upgradeToAlgHom_apply, lift_ghost, roseArrowToFin_rosePetal]; rfl))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 3 Proposition 3 (Eqs. (11), (12)), Proposition 4 (Eqs. (13), (14))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.cycleAdditiveStat",
+        "module": "Papers.arxiv_2309_10721.CycleAdditiveStats"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.cycleAdditiveStat",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L140-L147",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2309.10721/Papers/arxiv_2309_10721/CycleAdditiveStats.lean"
+          },
+          "snippet": {
+            "line": 140,
+            "text": "def cycleAdditiveStat (n k : ℕ) (f : (m : ℕ) → CycleLevel m → ℝ)\n    (σ : Equiv.Perm (Fin n)) : ℝ :=\n  if hn : 0 < n then\n    ∑ m ∈ (Finset.Icc 1 k).attach,\n      ∑ c ∈ (canonCycleTuples σ (Finset.mem_Icc.mp m.2).1).attach,\n        f m.1 (normCyclePoint n hn (Finset.mem_Icc.mp m.2).1 c.1\n          ((mem_canonCycleTuples_iff σ (Finset.mem_Icc.mp m.2).1 c.1).mp c.2).2)\n  else 0",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

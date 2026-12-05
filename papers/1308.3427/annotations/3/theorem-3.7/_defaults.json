@@ -1,0 +1,37 @@
+{
+  "id": "theorem-3.7",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's module doc says: “`\\label{thm 3.8}` (Theorem 3.7, lines 420–432): `distHongYouBound`, `distSignlessLapSpectralRadius_le_distHongYouBound`, `distSignlessLapSpectralRadius_eq_distHongYouBound_zero_iff`, `distSignlessLapSpectralRadius_eq_distHongYouBound_of_eq_top`, `distSignlessLapSpectralRadius_eq_distHongYouBound_of_iso_completeGraph`,…” GDM's formalization notes: ### 5. Section 3, Theorem 3.7 (`\\label{thm 3.8}`, lines 420–432): Equality Condition for $2 \\le i \\le n$ on Transmission-Regular Graphs ¶ Theorem 3.7 states that for a connected graph $G$ on $n$ vertices with transmission sequence $\\mathcal{D}_1 \\ge \\mathcal{D}_2 \\ge \\dots \\ge \\mathcal{D}_n$ and diameter $d$, for each $1 \\le i \\le n$,",
+  "subject": {
+    "location": {
+      "page": 7,
+      "rect": [0.1122, 0.55976, 0.7756, 0.133]
+    },
+    "title": "Theorem 3.7",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "theorem-3.7@0"
+      }
+    }
+  },
+  "object": {
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1308.3427/Papers/arxiv_1308_3427/DistanceSignlessBounds.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

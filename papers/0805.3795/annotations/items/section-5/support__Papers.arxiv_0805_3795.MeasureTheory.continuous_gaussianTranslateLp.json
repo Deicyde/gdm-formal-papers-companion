@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “§5 (Equation (7), bang-bang PDE control)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.continuous_gaussianTranslateLp",
+        "module": "Papers.arxiv_0805_3795.BangBangControl"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.continuous_gaussianTranslateLp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L82-L107",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0805.3795/Papers/arxiv_0805_3795/BangBangControl.lean"
+          },
+          "snippet": {
+            "line": 82,
+            "text": "theorem continuous_gaussianTranslateLp :\n    Continuous (gaussianTranslateLp : ℝ → Lp ℝ 2 (volume : Measure ℝ)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

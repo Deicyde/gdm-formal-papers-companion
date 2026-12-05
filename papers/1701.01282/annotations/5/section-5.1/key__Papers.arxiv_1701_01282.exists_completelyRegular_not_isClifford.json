@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.exists_completelyRegular_not_isClifford",
+        "module": "Papers.arxiv_1701_01282.Clifford"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.exists_completelyRegular_not_isClifford"
+          },
+          "destination": {
+            "fragment": "L323-L343"
+          },
+          "snippet": {
+            "line": 323,
+            "text": "theorem exists_completelyRegular_not_isClifford :\n    ∃ (T : Type) (_ : Semigroup T) (_ : PartialOrder T)\n      (_ : MulLeftMono T) (_ : MulRightMono T),\n      IsCompletelyRegularOrderedSemigroup T ∧ ¬ IsCliffordOrderedSemigroup T := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Theorem 3.5(1)” GDM's correspondence table lists it as: Theorem 3.5 (`L348-366`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.thm_3_5_part1",
+        "module": "Papers.arxiv_1701_01282.GroupLike"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.thm_3_5_part1"
+          },
+          "destination": {
+            "fragment": "L319-L333"
+          },
+          "snippet": {
+            "line": 319,
+            "text": "theorem thm_3_5_part1 :\n    IsGroupLikeOrderedSemigroup S ↔\n      ∀ a b : S, a ∈ downClosure {z : S | ∃ s : S, z = b * s * b} := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “**Section IV Test Signal (eqs. (47)–(48)) & Section V Quality Assessment (MSSIM)**: unit-circle boundedness and $L^2(\\mathbb{T}^2)$ construction of the Section IV test signal, and patch/mean structural similarity (`ssimPatch`, `imageMSSIM`) with circular-symmetric $11 \\times 11$ Gaussian weights.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.imageMSSIM",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.imageMSSIM"
+          },
+          "destination": {
+            "fragment": "L1266-L1277"
+          },
+          "snippet": {
+            "line": 1266,
+            "text": "def imageMSSIM {M N : ℕ} (w : Fin 11 × Fin 11 → ℝ) (C₁ C₂ : ℝ)\n    (F F_approx : Matrix (Fin M) (Fin N) ℝ) : ℝ :=\n  if h : 11 ≤ M ∧ 11 ≤ N then\n    let M' := M - 10\n    let N' := N - 10\n    ((M' * N' : ℝ))⁻¹ * ∑ p : Fin M', ∑ q : Fin N',\n      ssimPatch w C₁ C₂\n        (fun u : Fin 11 × Fin 11 ↦\n          F ⟨p.1 + u.1.1, by omega⟩ ⟨q.1 + u.2.1, by omega⟩)\n        (fun u : Fin 11 × Fin 11 ↦\n          F_approx ⟨p.1 + u.1.1, by omega⟩ ⟨q.1 + u.2.1, by omega⟩)\n  else 0"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

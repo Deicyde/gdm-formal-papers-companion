@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.distribAlgCongrOrderIso",
+        "module": "Papers.arxiv_1409_5920.CongruenceRepresentation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.distribAlgCongrOrderIso",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L533-L536"
+          },
+          "snippet": {
+            "line": 533,
+            "text": "noncomputable def distribAlgCongrOrderIso :\n    D ≃o ternaryBinLanguage.Congruence (DistribAlg D) :=\n  (birkhoffOrderIso D).trans\n    ((lowerSetAlgCongrOrderIso (JoinIrred D)).trans (congrOrderIso (birkhoffAlgEquiv D)).symm)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

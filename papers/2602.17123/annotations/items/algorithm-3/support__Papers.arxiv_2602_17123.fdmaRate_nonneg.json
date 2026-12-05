@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Section IV, Algorithm 3 & eqs. (31)–(34)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.fdmaRate_nonneg",
+        "module": "Papers.arxiv_2602_17123.FdmaExtension"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.fdmaRate_nonneg",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L69-L81",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2602.17123/Papers/arxiv_2602_17123/FdmaExtension.lean"
+          },
+          "snippet": {
+            "line": 69,
+            "text": "theorem fdmaRate_nonneg (bk : ℝ) {pk : ℝ} (hpk : 0 ≤ pk) (cfg : StarRisConfig N) (k : Fin K) :\n    0 ≤ fdmaRate net bk pk cfg k := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

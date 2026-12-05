@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section III.C, Proposition 3 (Eq. 40) and Section I (Eq. 3): `fockKet_eq_circle_integral_hypergeom`, `fockKet_eq_circle_integral_canonical`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.fockKet_eq_circle_integral_hypergeom",
+        "module": "Papers.arxiv_1910_08180.KHypercatCircle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.fockKet_eq_circle_integral_hypergeom",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L476-L693",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/KHypercatCircle.lean"
+          },
+          "snippet": {
+            "line": 476,
+            "text": "theorem fockKet_eq_circle_integral_hypergeom {p q : ℕ} {α : Fin p → ℝ} {β : Fin q → ℝ}\n    (hα : ∀ i, 0 < α i) (hβ : ∀ j, 0 < β j) {r : ℝ} (hr_pos : 0 < r)\n    (hr_conv : p < q + 1 ∨ (p = q + 1 ∧ r < 1)) (n : ℕ) :\n    fockKet n =\n      ((Real.sqrt (genHypergeomReal α β (r ^ 2) * hypergeomRho α β n) : ℂ) *\n          ((r : ℂ) ^ n)⁻¹ / (2 * Real.pi : ℂ)) •\n        ∫ θ in (0 : ℝ)..(2 * Real.pi),\n          Complex.exp (-Complex.I * n * θ) •\n            hypergeomCoherentState α β ((r : ℂ) * Complex.exp (Complex.I * θ)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

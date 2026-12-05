@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 5, Theorem I (`\\label{t:5-1}`, `main.tex:1625-1688`): `IsFirstKind`, `IsSecondKind`, `isFirstKind_iff_pow_dvd_natCard_normalizer`, `isSecondKind_iff_not_pow_dvd_natCard_normalizer`, `dvd_natCard_secondKind`, `natCard_firstKind_modEq_one`, `natCard_normal_subgroup_card_eq_prime_pow_modEq_one`, `exists_mul_add_o…” GDM's correspondence table lists it as: § 5 (`main.tex:1475-1845`, Thms I–II, Eq. `(4.)`); § 5 (`main.tex:1854-2119`, Eq. `(7.)`, Thm III).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.IsFirstKind",
+        "module": "Papers.arxiv_1608_08813.NormalPSubgroups"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.IsFirstKind",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L557-L558",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/NormalPSubgroups.lean"
+          },
+          "snippet": {
+            "line": 557,
+            "text": "def IsFirstKind {H : Type*} [Group H] (p : ℕ) (Q : Subgroup H) : Prop :=\n  ∃ P : Sylow p H, Q ≤ (P : Subgroup H) ∧ (Q.subgroupOf (P : Subgroup H)).Normal",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

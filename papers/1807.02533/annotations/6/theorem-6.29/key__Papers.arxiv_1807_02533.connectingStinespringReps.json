@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 6.29”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.connectingStinespringReps",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.connectingStinespringReps",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L999-L1155",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/PartialIsometries.lean"
+          },
+          "snippet": {
+            "line": 999,
+            "text": "theorem connectingStinespringReps {A : CAlg.{u}} {X : OCP.{u, v} A}\n    (S₁ S₂ : StinespringRep X) :\n    let C₁ := S₁.cyclicClosure\n    let C₂ := S₂.cyclicClosure\n    ∃! L : PartialIsometry S₁.hilbert S₂.hilbert,\n      IsConnectingAnRepHom S₁ S₂ L.toCLM ∧\n      (∀ x ∈ C₁, L.toCLM x ∈ C₂) ∧\n      (∃ U : C₁ ≃ₗᵢ[ℂ] C₂, (∀ x : C₁, (U x : S₂.hilbert) = L.toCLM x.1) ∧\n        (∀ (a : A) (x : C₁), L.toCLM (S₁.rep a x.1) = S₂.rep a (L.toCLM x.1))) ∧\n      (∀ M : S₁.hilbert →L[ℂ] S₂.hilbert, IsConnectingAnRepHom S₁ S₂ M →\n        ∀ x ∈ initialSpace L.toCLM ⊓ initialSpace M, M x = L.toCLM x) ∧\n      (∀ M : S₁.hilbert →L[ℂ] S₂.hilbert, IsConnectingAnRepHom S₁ S₂ M →\n        ∀ x ∈ C₁, M x = L.toCLM x) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

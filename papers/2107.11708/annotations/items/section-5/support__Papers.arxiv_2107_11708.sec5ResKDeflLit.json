@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.sec5ResKDeflLit",
+        "module": "Papers.arxiv_2107_11708.Errata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.sec5ResKDeflLit",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L670-L679"
+          },
+          "snippet": {
+            "line": 670,
+            "text": "noncomputable def sec5ResKDeflLit {N ma tail : ℕ} (init : BandedLRInit N ma)\n    (dH : Matrix (Fin N) (Fin N) ℝ) (lH : Matrix (Fin N) (Fin (ma + tail)) ℝ)\n    (kH : Matrix (Fin (ma + tail)) (Fin (ma + tail)) ℝ) :\n    Matrix (Fin (ma + ((ma + tail) + (ma + tail))))\n      (Fin (ma + ((ma + tail) + (ma + tail)))) ℝ :=\n  finFromBlocks (0 : Matrix (Fin ma) (Fin ma) ℝ)\n    (finFromCols (0 : Matrix (Fin ma) (Fin (ma + tail)) ℝ) (resHatI ma tail))\n    (finFromRows (0 : Matrix (Fin (ma + tail)) (Fin ma) ℝ) (resHatI ma tail)ᵀ)\n    (finFromBlocks (resKHtilde dH init.dG0 lH kH) (resHatKAtHG init dH lH kH)\n      (resHatKAtHG init dH lH kH)ᵀ (sec5ResHatKAtHGHALit init dH lH kH))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

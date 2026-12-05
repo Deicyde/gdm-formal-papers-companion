@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Every Anick-twisted simple module $S^{f, p}_c$ is finitely presented over $L_K(R_n)$ (`main.tex` line 578, citing Theorem 3.6)” GDM's correspondence table lists it as: Theorem 3.6(1)–(5) (L487–553) & FP (L578).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.finitePresentation_twistedSimpleClosedModule",
+        "module": "Papers.arxiv_2103_00698.TwistedSimpleModules"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.finitePresentation_twistedSimpleClosedModule",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L498-L512"
+          },
+          "snippet": {
+            "line": 498,
+            "text": "theorem finitePresentation_twistedSimpleClosedModule\n    (c : Path (@WeightedRoseQuiver.base n) WeightedRoseQuiver.base)\n    {f : Polynomial K} (hf : IsConstOneIrreducible f)\n    (p : anickRoseSubalgebra K hn) :\n    Module.FinitePresentation (RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver n))\n      (TwistedSimpleClosedModule K hn c f p) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

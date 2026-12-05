@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “**Known support ($\\Delta = \\emptyset$), critical $\\gamma^*$, and Section II-B comparison**: `modBpdnLInfFactor_empty_unknown`, `modBpdnL2MatrixFactor_empty_unknown`, `maxOffSupportERC_empty_unknown`, `eq_genieLS_of_isModBpdnSupportMin_empty_unknown`, `restrictedModBpdnMin_empty_unknown_eq_genieLS`, `criticalGamma`, `e…” GDM's correspondence table lists it as: Section II-B & Appendix A: Genie-aided least squares $c$ & $\\|c - x\\|$ bounds (eq. (5)); Section II-B & Appendix A: Subgradient $\\partial(\\|b_{T^c}\\|_1)$, Lemma 1 & formalization note (eqs. (6), (14)–(16)); Section II-B & Appendix B: Lemma 2 & Theorem 1 (eqs. (7)–(10), (25)–(27)); Section II-B & Section III: Standard BPDN ($T = \\emptyset$), known support ($\\Delta = \\emptyset$), $\\gamma^*$, formalization note & real/complex witnesses (eqs. (11)–(13)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.restrictedModBpdnMin_empty_unknown_eq_genieLS",
+        "module": "Papers.arxiv_0910_1623.BpdnComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.restrictedModBpdnMin_empty_unknown_eq_genieLS",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L326-L331",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0910.1623/Papers/arxiv_0910_1623/BpdnComparison.lean"
+          },
+          "snippet": {
+            "line": 326,
+            "text": "theorem restrictedModBpdnMin_empty_unknown_eq_genieLS [Fintype I]\n    [Fintype J] [DecidableEq J] {A : Matrix I J 𝕜} {T : Finset J} (hfull : HasFullColRank A T)\n    {γ : ℝ} (hγ : 0 ≤ γ) (y : I → 𝕜) :\n    restrictedModBpdnMin A T T γ y = genieLS A T y :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

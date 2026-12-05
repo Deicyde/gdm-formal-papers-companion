@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.TargetDriftBounds",
+        "module": "Papers.arxiv_2408_04406.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.TargetDriftBounds",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L337-L346"
+          },
+          "snippet": {
+            "line": 337,
+            "text": "structure TargetDriftBounds [MeasurableSpace X] (P : Measure X) {m : ℕ}\n    (fSeq : Fin m → Set X) (fNext : Set X) (μUnder μBar : ℝ) : Prop where\n  /-- Positivity of the lower target-drift bound $\\underline{\\mu} > 0$. -/\n  μUnder_pos : 0 < μUnder\n  /-- Lower bound $\\underline{\\mu} \\le \\mu$ on the average target drift. -/\n  μUnder_le : μUnder ≤ avgTargetDrift P fSeq fNext\n  /-- Upper bound $\\mu \\le \\overline{\\mu}$ on the average target drift. -/\n  le_μBar : avgTargetDrift P fSeq fNext ≤ μBar\n  /-- Sub-unit upper bound $\\overline{\\mu} < 1$. -/\n  μBar_lt_one : μBar < 1"
+          }
+        }
+      }
+    }
+  ]
+}

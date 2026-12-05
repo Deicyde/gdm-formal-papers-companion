@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.isModBpdnSupportMin_iff_exists_subgrad_gram_eq",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.isModBpdnSupportMin_iff_exists_subgrad_gram_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L876-L1020"
+          },
+          "snippet": {
+            "line": 876,
+            "text": "theorem isModBpdnSupportMin_iff_exists_subgrad_gram_eq [Fintype I] [Fintype J] [DecidableEq J]\n    {A : Matrix I J 𝕜} {T Δ : Finset J}\n    (hfull : HasFullColRank A (T ∪ Δ)) {γ : ℝ} (hγ : 0 ≤ γ) (y : I → 𝕜)\n    {bTilde : J → 𝕜} (hbTilde : ∀ j ∉ T ∪ Δ, bTilde j = 0) :\n    IsModBpdnSupportMin A T (T ∪ Δ) γ y bTilde ↔\n      ∃ g ∈ subgradL1Compl T bTilde,\n        genieLSOn A (T ∪ Δ) y - vecSub (T ∪ Δ) bTilde =\n          (γ : 𝕜) • ((gramSubmatrix A (T ∪ Δ))⁻¹ *ᵥ vecSub (T ∪ Δ) g) := by"
+          }
+        }
+      }
+    }
+  ]
+}

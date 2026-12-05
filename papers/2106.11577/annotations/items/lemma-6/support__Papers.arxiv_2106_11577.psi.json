@@ -1,0 +1,28 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.psi",
+        "module": "Papers.arxiv_2106_11577.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.psi",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1149-L1151",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/Defs.lean"
+          },
+          "snippet": {
+            "line": 1149,
+            "text": "noncomputable def psi (p : ℕ) (νg κf κg ε0 R σ α : ℝ) (s : ℕ) : ℝ :=\n  kappa0 κf ε0 R + kappa1 ε0 R * (α / (s : ℝ)) +\n    kappa2 p νg κg ε0 R * σ + kappa3 p νg κg ε0 R * σ * (s : ℝ)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

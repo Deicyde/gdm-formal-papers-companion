@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…omplex coordinate discrepancy identities for **Lemma 3.8 (`\\label{3.l.1}`)**: `(ξ_j - ψ_j) = toXiSite (fromRescaledFourier z - z) j` and `(i η_j - ψ̄_j) = star (toXiSite (fromRescaledFourier z - z) j)`.” GDM's correspondence table lists it as: Discrete splitting & smoothing (`Remarks 3.5`–`3.7`, `Lemma 3.8`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.toXiSite_fromRescaledFourier_sub",
+        "module": "Papers.arxiv_0802_2211.SobolevDiscreteOperators"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.toXiSite_fromRescaledFourier_sub",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L762-L780"
+          },
+          "snippet": {
+            "line": 762,
+            "text": "theorem toXiSite_fromRescaledFourier_sub (N : ℕ) {s σ a : ℝ} (ha : 0 ≤ a)\n    (z : PhaseSpace N s σ) (j : LatticeIdx N) :\n    toXiSite (fromRescaledFourier N s σ a ha z) j - toPsiSite z j =\n      toXiSite (fromRescaledFourier N s σ a ha z - z) j ∧\n    Complex.I * toEtaSite (fromRescaledFourier N s σ a ha z) j - star (toPsiSite z j) =\n      star (toXiSite (fromRescaledFourier N s σ a ha z - z) j) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

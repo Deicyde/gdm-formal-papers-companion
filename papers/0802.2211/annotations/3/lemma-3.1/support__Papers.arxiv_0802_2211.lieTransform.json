@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.lieTransform",
+        "module": "Papers.arxiv_0802_2211.LieFlow"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.lieTransform"
+          },
+          "destination": {
+            "fragment": "L164-L166",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/LieFlow.lean"
+          },
+          "snippet": {
+            "line": 164,
+            "text": "noncomputable def lieTransform {N : ℕ} {s σ : ℝ} {r : ℕ} {χ : PhaseSpace N s σ → ℝ}\n    (hχ : IsHomogHamClass N s σ r χ) (z : PhaseSpace N s σ) : PhaseSpace N s σ :=\n  lieFlow hχ 1 z"
+          }
+        }
+      }
+    }
+  ]
+}

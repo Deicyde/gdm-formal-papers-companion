@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 4.2 (`04_theoretical_understandings.tex:106` vs. `02_problem.tex:22-23`): `twoDimLiteralMinObj`, `xStarMin`, `twoDimExample_origin_isCombinatorialOptSolution`, `twoDimExample_min_zero_lipschitz`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.twoDimExample_origin_isCombinatorialOptSolution",
+        "module": "Papers.arxiv_2210_12547.Counterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.twoDimExample_origin_isCombinatorialOptSolution",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L121-L167",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.12547/Papers/arxiv_2210_12547/Counterexamples.lean"
+          },
+          "snippet": {
+            "line": 121,
+            "text": "theorem twoDimExample_origin_isCombinatorialOptSolution :\n    (∀ y ∈ twoDimExampleDomain,\n      IsCombinatorialOptSolution (fun _ ↦ twoDimExampleFeasible) twoDimLiteralMinObj y 0) ∧\n    (∀ y ∈ Set.Icc 0 (Real.pi / 2),\n      IsLinearSurrogateMinimizer twoDimExampleFeasible (twoDimExampleSurrogate y) 0) ∧\n    (∀ y ∈ Set.Ioo 0 (Real.pi / 2),\n      (∀ x ∈ twoDimExampleFeasible, twoDimLiteralMinObj x y = 0 → x = 0) ∧\n      (∀ x ∈ twoDimExampleFeasible,\n        IsLinearSurrogateMinimizer twoDimExampleFeasible\n          (twoDimExampleSurrogate y) x → x = 0)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

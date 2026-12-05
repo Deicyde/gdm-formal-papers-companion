@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.IsDareSolution",
+        "module": "Papers.arxiv_2107_11708.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.IsDareSolution"
+          },
+          "destination": {
+            "fragment": "L102-L103"
+          },
+          "snippet": {
+            "line": 102,
+            "text": "def IsDareSolution (A G H X : Matrix (Fin N) (Fin N) ℝ) : Prop :=\n  IsUnit (1 + G * X) ∧ dareResidual A G H X = 0"
+          }
+        }
+      }
+    }
+  ]
+}

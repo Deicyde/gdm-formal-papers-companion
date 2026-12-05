@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…inimality of Stinespring's construction implies finite dimensionality of `φ.StinespringSpace` whenever `A` and `K` are finite dimensional (Theorem 7.30, Corollary 7.38).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.finiteDimensional_stinespringSpace",
+        "module": "Papers.arxiv_1807_02533.Purification"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.finiteDimensional_stinespringSpace",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L324-L342",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/Purification.lean"
+          },
+          "snippet": {
+            "line": 324,
+            "text": "theorem finiteDimensional_stinespringSpace {A K : Type*} [CStarAlgebra A] [PartialOrder A]\n    [StarOrderedRing A] [NormedAddCommGroup K] [InnerProductSpace ℂ K] [CompleteSpace K]\n    [FiniteDimensional ℂ A] [FiniteDimensional ℂ K] (φ : A →CP (K →L[ℂ] K)) :\n    FiniteDimensional ℂ φ.StinespringSpace := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

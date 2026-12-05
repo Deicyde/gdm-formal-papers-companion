@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Appendix B (lines 256–338, equations (17)–(27)): `onSupportPart`, `offSupportPart`, `vecL1NormCompl_add_of_support_split`, `norm_toLp2_residual_perturbation_split`, `modBpdnObj_perturbation_sub_eq`, `maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_linfty_opNorm`,…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.isUniqueModBpdnGlobalMin_of_local_strict_min",
+        "module": "Papers.arxiv_0910_1623.GlobalRecovery"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.isUniqueModBpdnGlobalMin_of_local_strict_min",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L527-L565"
+          },
+          "snippet": {
+            "line": 527,
+            "text": "theorem isUniqueModBpdnGlobalMin_of_local_strict_min [Fintype I] [Fintype J] [DecidableEq J]\n    {A : Matrix I J 𝕜} {T : Finset J} {γ δ : ℝ} (hγ : 0 ≤ γ) (hδ : 0 < δ)\n    {y : I → 𝕜} {bTilde : J → 𝕜}\n    (hlocal : ∀ h : J → 𝕜, h ≠ 0 → ‖h‖ ≤ δ →\n      0 < modBpdnObj A T γ y (bTilde + h) - modBpdnObj A T γ y bTilde) :\n    IsUniqueModBpdnGlobalMin A T γ y bTilde := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

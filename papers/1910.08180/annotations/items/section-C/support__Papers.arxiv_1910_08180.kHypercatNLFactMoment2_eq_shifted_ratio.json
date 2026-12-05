@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercatNLFactMoment2_eq_shifted_ratio",
+        "module": "Papers.arxiv_1910_08180.NonlinearNumberStatistics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercatNLFactMoment2_eq_shifted_ratio",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L800-L906"
+          },
+          "snippet": {
+            "line": 800,
+            "text": "theorem kHypercatNLFactMoment2_eq_shifted_ratio {p q : ℕ} {α : Fin p → ℝ} {β : Fin q → ℝ}\n    (hα : ∀ i, 0 < α i) (hβ : ∀ l, 0 < β l) {k j : ℕ} (hk : 1 ≤ k) (hjk : j < k) {x : ℝ}\n    (hx : x ≠ 0 ∨ j = 0) (hpq : p < q + 1 ∨ (p = q + 1 ∧ |x| < 1)) :\n    kHypercatNLFactMoment2 α β k j x =\n      x ^ 2 * kHypercatNorm α β k ((j + 2 * k - 2) % k) x / kHypercatNorm α β k j x := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "formal-companion/overlay-config",
+  "schema_version": 1,
+  "source_id": "arxiv-2510.13021v2",
+  "title": "Computation of stresses in jammed packings modeled with Tresca friction (arXiv:2510.13021v2), linked to google-deepmind/formal-papers-2025",
+  "lede": "Each numbered statement that Google DeepMind's Lean formalization names, boxed where the page prints its label and linked to the declarations GDM's docstrings, module docs and README give for it. A key declaration is one GDM says states the item; a box with no key declaration has only declarations GDM lists with it. The links are GDM's own claims, unreviewed; the boxes are placed automatically.",
+  "back_link": {
+    "href": "../../index.html",
+    "text": "Back to the library"
+  },
+  "display": {
+    "minimal": true,
+    "strip_prefix": "Papers.arxiv_2510_13021."
+  },
+  "storage_key": "gdm-arxiv-2510.13021v2",
+  "pdf": {
+    "file_name": "arxiv-2510.13021v2.pdf",
+    "cache_dir": ".lake/overlay-pdf",
+    "route": "/__overlay_pdf__/arxiv-2510.13021v2.pdf",
+    "remote": true
+  },
+  "site": {
+    "output_root": "site",
+    "index": "index.html",
+    "mount": "pdf-overlay",
+    "link_text": "Source overlay"
+  },
+  "build": {
+    "commands": []
+  },
+  "serve": {
+    "host": "127.0.0.1",
+    "port": 8000
+  }
+}

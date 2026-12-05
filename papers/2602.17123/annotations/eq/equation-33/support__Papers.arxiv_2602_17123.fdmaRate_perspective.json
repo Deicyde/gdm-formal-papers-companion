@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.fdmaRate_perspective",
+        "module": "Papers.arxiv_2602_17123.FdmaExtension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.fdmaRate_perspective"
+          },
+          "destination": {
+            "fragment": "L85-L99"
+          },
+          "snippet": {
+            "line": 85,
+            "text": "theorem fdmaRate_perspective {bk : ℝ} (hbk : 0 < bk) (pk : ℝ) (cfg : StarRisConfig N)\n    (k : Fin K) :\n    fdmaRate net bk pk cfg k = bk * fdmaRate net 1 (pk / bk) cfg k := by"
+          }
+        }
+      }
+    }
+  ]
+}

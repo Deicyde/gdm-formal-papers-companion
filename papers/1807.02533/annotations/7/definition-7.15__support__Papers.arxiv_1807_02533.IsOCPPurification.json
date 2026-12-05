@@ -1,0 +1,55 @@
+{
+  "id": "definition-7.15",
+  "kind": "definition",
+  "note": "GDM's docstring says: “…tion of an OCP map `φ : A →CP B(K)` is a Hilbert space `H`, a unital $^*$-homomorphism `π : A →⋆ₐ[ℂ] B(H)`, and `V : K →L[ℂ] H` satisfying `V^* π(a) V = φ(a)` (Definition 7.15).”",
+  "subject": [
+    {
+      "location": {
+        "page": 29,
+        "rect": [0.14013, 0.10063, 0.72197, 0.04437]
+      },
+      "title": "Definition 7.15",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "definition-7.15@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.IsOCPPurification",
+        "module": "Papers.arxiv_1807_02533.Purification"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.IsOCPPurification",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L196-L200",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/Purification.lean"
+          },
+          "snippet": {
+            "line": 196,
+            "text": "def IsOCPPurification {A : Type u} [CStarAlgebra A] [PartialOrder A] [StarOrderedRing A]\n    {K H : Type*} [NormedAddCommGroup K] [InnerProductSpace ℂ K] [CompleteSpace K]\n    [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]\n    (φ : A →CP (K →L[ℂ] K)) (π : A →⋆ₐ[ℂ] (H →L[ℂ] H)) (V : K →L[ℂ] H) : Prop :=\n  ∀ a : A, V.adjoint.comp ((π a).comp V) = φ a",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [29]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

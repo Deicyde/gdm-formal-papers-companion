@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…ontravariant functor $\\mathbf{Rep}^{\\bullet} : \\mathbf{C^*\\text{-}Alg}^{\\mathrm{op}} \\to \\mathcal{CAT}$ (Remark 7.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.PRepFunctor",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.PRepFunctor",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L353-L365"
+          },
+          "snippet": {
+            "line": 353,
+            "text": "noncomputable def PRepFunctor : CAlg.{0}ᵒᵖ ⥤ Cat.{0, 1} where\n  obj A := Cat.of (PRep A.unop)\n  map f := (pRepMap f.unop).toCatHom\n  map_id _ := by\n    apply Cat.ext\n    refine Functor.hext (fun R ↦ ?_) (fun {R S} T ↦ ?_)\n    · cases R; congr 1\n    · refine heq_pRepHom ?_ ?_ _ _ HEq.rfl <;> (cases ‹_›; congr 1)\n  map_comp _ _ := by\n    apply Cat.ext\n    refine Functor.hext (fun R ↦ ?_) (fun {R S} T ↦ ?_)\n    · cases R; congr 1\n    · refine heq_pRepHom ?_ ?_ _ _ HEq.rfl <;> (cases ‹_›; congr 1)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

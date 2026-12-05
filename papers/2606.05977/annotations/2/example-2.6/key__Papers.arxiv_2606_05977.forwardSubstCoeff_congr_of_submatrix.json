@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.forwardSubstCoeff_congr_of_submatrix",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.forwardSubstCoeff_congr_of_submatrix",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L380-L390"
+          },
+          "snippet": {
+            "line": 380,
+            "text": "theorem forwardSubstCoeff_congr_of_submatrix (κ R : ℝ) {N : ℕ} {a₁ a₂ : ℤ → ℤ → ℂ}\n    (ha : ∀ m n : ℤ, |m| ≤ (N : ℤ) → |n| ≤ (N : ℤ) → a₁ m n = a₂ m n) {j : ℤ}\n    (hj : |j| ≤ 2 * (N : ℤ)) {k : ℕ} (hk : (k : ℤ) ≤ (N : ℤ) - ⌈(|j| : ℝ) / 2⌉) :\n    forwardSubstCoeff κ R a₁ j k = forwardSubstCoeff κ R a₂ j k := by"
+          }
+        }
+      }
+    }
+  ]
+}

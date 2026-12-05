@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.hasLipschitzGradOn_quarticStarExample_of_norm_le",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.hasLipschitzGradOn_quarticStarExample_of_norm_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L682-L731"
+          },
+          "snippet": {
+            "line": 682,
+            "text": "theorem hasLipschitzGradOn_quarticStarExample_of_norm_le {C : Set (EuclideanSpace ℝ (Fin 2))}\n    {R : ℝ} (hR : 0 ≤ R) (hC : ∀ x ∈ C, ‖x‖ ≤ R) :\n    HasLipschitzGradOn C (12 * R ^ 2 + 4) quarticStarExample := by"
+          }
+        }
+      }
+    }
+  ]
+}

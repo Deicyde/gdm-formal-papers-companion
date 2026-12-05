@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.cycleWeightedMeasure",
+        "module": "Papers.arxiv_2309_10721.CycleWeightedPerm"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.cycleWeightedMeasure",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L782-L786"
+          },
+          "snippet": {
+            "line": 782,
+            "text": "def cycleWeightedMeasure (θ : ℕ → ℝ≥0) (n : ℕ) [MeasurableSpace (Perm (Fin n))] :\n    Measure (Perm (Fin n)) :=\n  ∑ σ : Perm (Fin n),\n    ((cycleWeight θ σ : ℝ≥0∞) / ((cycleWeightNorm θ n : ℝ≥0∞) * (n.factorial : ℝ≥0∞))) •\n      Measure.dirac σ"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 4.1 Definition (`04_theoretical_understandings.tex:30-32`, `δ`-cover): `IsDeltaCover`, `isDeltaCover_def`, `isDeltaCover_iff_metricIsCover`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.isDeltaCover_iff_metricIsCover",
+        "module": "Papers.arxiv_2210_12547.CoveringComplexity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.isDeltaCover_iff_metricIsCover",
+            "kind": "lemma"
+          },
+          "destination": {
+            "fragment": "L85-L97",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.12547/Papers/arxiv_2210_12547/CoveringComplexity.lean"
+          },
+          "snippet": {
+            "line": 85,
+            "text": "lemma isDeltaCover_iff_metricIsCover {d N : ℕ} (Y : Set (EuclideanSpace ℝ (Fin d)))\n    (yData : Fin N → EuclideanSpace ℝ (Fin d)) {δ : ℝ} (hδ : 0 ≤ δ) :\n    IsDeltaCover Y yData δ ↔ Metric.IsCover (Real.toNNReal δ) Y (Set.range yData) := by"
+          }
+        }
+      }
+    }
+  ]
+}

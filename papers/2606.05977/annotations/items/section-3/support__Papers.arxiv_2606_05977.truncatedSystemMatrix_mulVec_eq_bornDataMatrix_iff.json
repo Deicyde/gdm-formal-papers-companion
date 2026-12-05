@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.truncatedSystemMatrix_mulVec_eq_bornDataMatrix_iff",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.truncatedSystemMatrix_mulVec_eq_bornDataMatrix_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L841-L848"
+          },
+          "snippet": {
+            "line": 841,
+            "text": "theorem truncatedSystemMatrix_mulVec_eq_bornDataMatrix_iff {κ R : ℝ} (hκ : 0 < κ) (hR : 0 < R)\n    (c : EuclideanSpace ℝ (Fin 2)) (q : Lp ℂ 2 (volume.restrict (Metric.ball c R)))\n    (N : ℕ) (j : ℤ) (v : Fin (radialTruncDim N j) → ℂ) :\n    truncatedSystemMatrix κ R N j *ᵥ v =\n        truncatedDataVec N (bornDataMatrix R c κ q) j ↔\n      v = truncatedContrastVec R hR c κ q N j := by"
+          }
+        }
+      }
+    }
+  ]
+}

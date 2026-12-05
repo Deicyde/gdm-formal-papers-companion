@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.tripolarUHPDrivingField",
+        "module": "Papers.arxiv_1107_1915.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.tripolarUHPDrivingField"
+          },
+          "destination": {
+            "fragment": "L207-L208"
+          },
+          "snippet": {
+            "line": 207,
+            "text": "noncomputable def tripolarUHPDrivingField (d aTilde : ℝ) : ℝ :=\n  -(π ^ 2 / 8) * d * aTilde"
+          }
+        }
+      }
+    }
+  ]
+}

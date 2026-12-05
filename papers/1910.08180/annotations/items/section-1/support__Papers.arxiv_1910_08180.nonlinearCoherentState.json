@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section I, Eq. (2): `nonlinearCoherentNorm`, `nonlinearCoherentState`, `fAnnihilationOp_nonlinearCoherentState`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.nonlinearCoherentState",
+        "module": "Papers.arxiv_1910_08180.NonlinearOscillator"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.nonlinearCoherentState",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L139-L146",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/NonlinearOscillator.lean"
+          },
+          "snippet": {
+            "line": 139,
+            "text": "def nonlinearCoherentState (f : ℕ → ℂ) (z : ℂ) : BosonicFockSpace := by\n  classical\n  exact if hsum : Summable (fun n : ℕ ↦\n      ‖z‖ ^ (2 * n) / ((n.factorial : ℝ) * ‖deformedFactorial f n‖ ^ 2)) then\n    ⟨fun n ↦ ((Real.sqrt (nonlinearCoherentNorm f ‖z‖))⁻¹ : ℂ) *\n      (z ^ n / ((Real.sqrt n.factorial : ℂ) * deformedFactorial f n)),\n      memℓp_nonlinearCoherentState hsum⟩\n  else 0",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

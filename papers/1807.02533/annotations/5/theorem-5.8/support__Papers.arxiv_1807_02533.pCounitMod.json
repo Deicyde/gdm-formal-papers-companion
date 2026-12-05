@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…estricted counit modification $m : \\mathbf{Stine} \\circ \\mathbf{rest} \\Rrightarrow \\mathrm{id}_{\\mathbf{PAnRep}}$ (Theorem 5.8 step (vi)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pCounitMod",
+        "module": "Papers.arxiv_1807_02533.StinespringAdjunction"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pCounitMod",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L716-L796",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringAdjunction.lean"
+          },
+          "snippet": {
+            "line": 716,
+            "text": "noncomputable def pCounitMod :\n    restPAnRepStrongTrans.{u, v}.toOplax ≫ pStineOplaxTrans.{u, v} ⟶\n      𝟙 PAnRepFunctor.{u, v}.toOplaxFunctor' where\n  as := {\n    app A := (counitPAnRep.{u, v} A.as.unop).toCatHom₂\n    naturality {A B} f := by\n      rcases A with ⟨A₀⟩; rcases B with ⟨B₀⟩; rcases f with ⟨f₀⟩\n      have hnat : (pAnRepMap f₀.unop).toCatHom ≫ (restPAnRep B₀.unop).toCatHom =\n          (restPAnRep A₀.unop).toCatHom ≫ (opStMap f₀.unop).toCatHom := by\n        apply Cat.ext\n        rw [Cat.Hom.comp_toFunctor, Cat.Hom.comp_toFunctor]\n        exact (restPAnRep_natural.{u, v} f₀.unop).symm\n      change (pAnRepMap f₀.unop).toCatHom ◁ (counitPAnRep.{u, v} B₀.unop).toCatHom₂ ≫\n          ((ρ_ (pAnRepMap f₀.unop).toCatHom).hom ≫ (λ_ (pAnRepMap f₀.unop).toCatHom).inv) =\n        ((α_ (pAnRepMap f₀.unop).toCatHom (restPAnRep B₀.unop).toCatHom\n            (pStineFunctor.{u, v} B₀.unop).toCatHom).inv ≫\n          eqToHom hnat ▷ (pStineFunctor.{u, v} B₀.unop).toCatHom ≫\n          (α_ (restPAnRep A₀.unop).toCatHom (opStMap f₀.unop).toCatHom\n            (pStineFunctor.{u, v} B₀.unop).toCatHom).hom ≫\n          (restPAnRep A₀.unop).toCatHom ◁\n            NatTrans.toCatHom₂ (pStinePullbackTrans.{u, v} f₀.unop) ≫\n          (α_ (restPAnRep A₀.unop).toCatHom (pStineFunctor.{u, v} A₀.unop).toCatHom\n            (pAnRepMap f₀.unop).toCatHom).inv) ≫\n          (counitPAnRep.{u, v} A₀.unop).toCatHom₂ ▷ (pAnRepMap f₀.unop).toCatHom\n      apply Cat.Hom₂.ext\n      ext R\n      let R₀ : PAnRep.{u, v} A₀.unop := R\n      let hnatObj : (restPAnRep B₀.unop).obj ((pAnRepMap f₀.unop).obj R₀) =\n          (opStMap f₀.unop).obj ((restPAnRep A₀.unop).obj R₀) :=\n        Functor.congr_obj (congrArg Cat.Hom.toFunctor hnat) R₀\n      let M₁ : (pStineFunctor B₀.unop).obj\n            ((restPAnRep B₀.unop).obj ((pAnRepMap f₀.unop).obj R₀)) ⟶\n          (pAnRepMap f₀.unop).obj R₀ :=\n        (counitPAnRep B₀.unop).app ((pAnRepMap f₀.unop).obj R₀)\n      let M₂ : (pStineFunctor B₀.unop).obj\n            ((restPAnRep B₀.unop).obj ((pAnRepMap f₀.unop).obj R₀)) ⟶\n          (pAnRepMap f₀.unop).obj R₀ :=\n        eqToHom (congrArg (pStineFunctor B₀.unop).obj hnatObj) ≫\n          (pStinePullbackTrans f₀.unop).app ((restPAnRep A₀.unop).obj R₀) ≫\n          (pAnRepMap f₀.unop).map ((counitPAnRep A₀.unop).app R₀)\n      have hL : ((pAnRepMap f₀.unop).toCatHom ◁ (counitPAnRep.{u, v} B₀.unop).toCatHom₂ ≫\n          ((ρ_ (pAnRepMap f₀.unop).toCatHom).hom ≫\n            (λ_ (pAnRepMap f₀.unop).toCatHom).inv)).toNatTrans.app R = M₁ := by\n        simp only [Cat.Hom₂.comp_app, Cat.whiskerLeft_app, Cat.rightUnitor_hom_app,\n          Cat.leftUnitor_inv_app, Functor.toCatHom_toFunctor, NatTrans.toCatHom₂_toNatTrans]\n        simp only [eqToHom_refl, Category.comp_id]\n        rfl\n      have hR : (((α_ (pAnRepMap f₀.unop).toCatHom (restPAnRep B₀.unop).toCatHom\n            (pStineFunctor.{u, v} B₀.unop).toCatHom).inv ≫\n          eqToHom hnat ▷ (pStineFunctor.{u, v} B₀.unop).toCatHom ≫\n          (α_ (restPAnRep A₀.unop).toCatHom (opStMap f₀.unop).toCatHom\n            (pStineFunctor.{u, v} B₀.unop).toCatHom).hom ≫\n          (restPAnRep A₀.unop).toCatHom ◁\n            NatTrans.toCatHom₂ (pStinePullbackTrans.{u, v} f₀.unop) ≫\n          (α_ (restPAnRep A₀.unop).toCatHom (pStineFunctor.{u, v} A₀.unop).toCatHom\n            (pAnRepMap f₀.unop).toCatHom).inv) ≫\n          (counitPAnRep.{u, v} A₀.unop).toCatHom₂ ▷ (pAnRepMap f₀.unop).toCatHom).toNatTrans.app\n          R = M₂ := by\n        simp only [Cat.Hom₂.comp_app, Cat.whiskerLeft_app, Cat.whiskerRight_app,\n          Cat.associator_hom_app, Cat.associator_inv_app,\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

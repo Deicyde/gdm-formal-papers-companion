@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.diag_outside_truncation_iff",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.diag_outside_truncation_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L412-L415"
+          },
+          "snippet": {
+            "line": 412,
+            "text": "theorem diag_outside_truncation_iff (N m : ℕ) (j : ℤ) :\n    ((N : ℤ) < |(m : ℤ) + ⌈(j : ℝ) / 2⌉| ∨ (N : ℤ) < |(m : ℤ) - ⌊(j : ℝ) / 2⌋|) ↔\n      2 * (N : ℤ) < |j| ∨ (|j| ≤ 2 * (N : ℤ) ∧ (N : ℤ) - ⌈(|j| : ℝ) / 2⌉ < (m : ℤ)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

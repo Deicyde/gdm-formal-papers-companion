@@ -1,0 +1,56 @@
+{
+  "id": "equation-5.44",
+  "kind": "equation",
+  "status": "formalized",
+  "note": "GDM's docstring says: “`m_{π,V}` is an isometry even when `(K, H, π, V)` is not preserving (Equation (5.44))”",
+  "subject": [
+    {
+      "location": {
+        "page": 18,
+        "rect": [0.1704, 0.52694, 0.69058, 0.02139]
+      },
+      "title": "(5.44)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-5.44@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.counitAnchorMap_isometry",
+        "module": "Papers.arxiv_1807_02533.StinespringCounit"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.counitAnchorMap_isometry",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L301-L303",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringCounit.lean"
+          },
+          "snippet": {
+            "line": 301,
+            "text": "theorem counitAnchorMap_isometry {A : CAlg.{u}} (R : AnRep.{u, v} A) :\n    Isometry (counitAnchorMap R) :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [18]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

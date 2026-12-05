@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedQuadMat",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedQuadMat",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L609-L621"
+          },
+          "snippet": {
+            "line": 609,
+            "text": "noncomputable def sharedQuadMat {Nt K : ℕ} (ρ : ℝ) (μ w : Fin K → ℝ) (g : Fin K → ℂ)\n    (hcheck : Fin K → Fin Nt → ℂ) (a : Fin Nt → ℂ) (Pt : ℝ) :\n    Matrix (Fin (K * Nt)) (Fin (K * Nt)) ℂ :=\n  (∑ j : Fin K,\n    (selectionMat j)ᴴ *\n      (∑ k : Fin K,\n        ((ρ * μ k * w k * ‖g k‖ ^ 2 : ℝ) : ℂ) •\n          Matrix.vecMulVec (hcheck k) (star (hcheck k))) *\n      selectionMat j) +\n    ∑ k' : Fin K,\n      (((ρ * μ k' * w k' / Pt * (‖g k'‖ ^ 2 + 1) : ℝ) : ℂ) •\n          (1 : Matrix (Fin (K * Nt)) (Fin (K * Nt)) ℂ) -\n        (selectionMat k')ᴴ * Matrix.vecMulVec a (star a) * selectionMat k')"
+          }
+        }
+      }
+    }
+  ]
+}

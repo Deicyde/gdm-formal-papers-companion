@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.surcoPriorLoss_le_surcoPriorRegLoss_of_lipschitz",
+        "module": "Papers.arxiv_2210_12547.Formulation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.surcoPriorLoss_le_surcoPriorRegLoss_of_lipschitz",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L722-L737"
+          },
+          "snippet": {
+            "line": 722,
+            "text": "theorem surcoPriorLoss_le_surcoPriorRegLoss_of_lipschitz {Y Θ : Type*} {n N : ℕ}\n    {f : EuclideanSpace ℝ (Fin n) → Y → ℝ}\n    {g : Set (EuclideanSpace ℝ (Fin n)) → EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n)}\n    {Ω : Y → Set (EuclideanSpace ℝ (Fin n))} {y : Fin N → Y}\n    {cHat : Y → Θ → EuclideanSpace ℝ (Fin n)} {θ : Θ}\n    {L : ℝ} (hLip : ∀ i : Fin N, ∀ u v : EuclideanSpace ℝ (Fin n),\n      |f (g (Ω (y i)) u) (y i) - f (g (Ω (y i)) v) (y i)| ≤ L * ‖u - v‖)\n    {lam : ℝ} (hlam : L ≤ lam) (cVec : Fin N → EuclideanSpace ℝ (Fin n)) :\n    surcoPriorLoss f g Ω y cHat θ ≤ surcoPriorRegLoss f g Ω y cHat θ cVec lam := by"
+          }
+        }
+      }
+    }
+  ]
+}

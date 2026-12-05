@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.exists_nonconvex_knownLipschitz_fw_rate",
+        "module": "Papers.arxiv_2507_17272.AdaptiveConvergence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.exists_nonconvex_knownLipschitz_fw_rate"
+          },
+          "destination": {
+            "fragment": "L1421-L1469"
+          },
+          "snippet": {
+            "line": 1421,
+            "text": "theorem exists_nonconvex_knownLipschitz_fw_rate :\n    ∃ (C : Set (EuclideanSpace ℝ (Fin 2))) (f : EuclideanSpace ℝ (Fin 2) → ℝ)\n      (p : EuclideanSpace ℝ (Fin 2) → EuclideanSpace ℝ (Fin 2))\n      (x : ℕ → EuclideanSpace ℝ (Fin 2)),\n      IsCompact C ∧ Convex ℝ C ∧ HasLipschitzGradOn C 196 f ∧\n        IsStarConvexFunOn C f ∧ ¬ ConvexOn ℝ C f ∧\n        IsFWTrajectoryOn C f p x (fun k ↦ knownLipschitzStepsize f p 196 (x k)) ∧\n        (∀ k, oracleGap f p (x k) < 0) ∧\n        0 < 2 * 196 * Metric.diam C ^ 2 ∧\n        (∀ k, 1 ≤ k → f (x k) - optimalValue C f ≤ 2 * 196 * Metric.diam C ^ 2 / (k : ℝ)) ∧\n        ∀ k (hk : 3 ≤ k),\n          (Finset.Icc (k / 2 + 2) k).inf' (Finset.nonempty_Icc.2 (by omega))\n              (fun ℓ ↦ |oracleGap f p (x ℓ)|) ≤\n            8 * 196 * Metric.diam C ^ 2 / ((k : ℝ) - 2) := by"
+          }
+        }
+      }
+    }
+  ]
+}

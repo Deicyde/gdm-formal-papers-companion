@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.StarRisNetwork",
+        "module": "Papers.arxiv_2602_17123.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.StarRisNetwork",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L338-L390"
+          },
+          "snippet": {
+            "line": 338,
+            "text": "structure StarRisNetwork (K N : ℕ) where\n  /-- Total system bandwidth `B` (Hz). -/\n  bandwidth : ℝ\n  /-- Gaussian noise power spectral density `δ²` (W/Hz). -/\n  noisePsd : ℝ\n  /-- Switched capacitance coefficient `κ` of AR user CPU architecture. -/\n  switchedCap : ℝ\n  /-- Information bits per pixel `β`. -/\n  pixelBits : ℝ\n  /-- Maximum CPU-cycle frequency `F` of the BS edge Metaverse server. -/\n  bsMaxFreq : ℝ\n  /-- Half-space assignment `i(k) ∈ {r, t}` of the `k`-th AR user. -/\n  space : Fin K → StarRisMode\n  /-- Direct link channel coefficient `h_{d,k}` between BS and `k`-th AR user. -/\n  directChannel : Fin K → ℂ\n  /-- Channel vector `h_r ∈ ℂ^N` between BS and STAR-RIS. -/\n  bsRisChannel : Fin N → ℂ\n  /-- Channel vector `h_{I,k} ∈ ℂ^N` between STAR-RIS and `k`-th AR user. -/\n  risUserChannel : Fin K → Fin N → ℂ\n  /-- Local pre-processing computation workload `w_k` (CPU cycles) of `k`-th AR user. -/\n  workload : Fin K → ℝ\n  /-- Computation image frame side length `d_k` (pixels) of `k`-th AR user. -/\n  modelSize : Fin K → ℝ\n  /-- Edge CPU cycles required to process 1 bit of data `c_k` for `k`-th AR user. -/\n  cyclesPerBit : Fin K → ℝ\n  /-- Maximum local CPU-cycle frequency `f_{k,max}` of `k`-th AR user. -/\n  userMaxFreq : Fin K → ℝ\n  /-- Maximum uplink transmit power `p_{k,max}` of `k`-th AR user. -/\n  userMaxPower : Fin K → ℝ\n  /-- Maximum total energy budget `E_{k,max}` of `k`-th AR user. -/\n  userMaxEnergy : Fin K → ℝ\n  /-- Strict positivity of system bandwidth `B > 0`. -/\n  bandwidth_pos : 0 < bandwidth\n  /-- Strict positivity of noise power spectral density `δ² > 0`. -/\n  noisePsd_pos : 0 < noisePsd\n  /-- Strict positivity of switched capacitance `κ > 0`. -/\n  switchedCap_pos : 0 < switchedCap\n  /-- Strict positivity of pixel bit density `β > 0`. -/\n  pixelBits_pos : 0 < pixelBits\n  /-- Strict positivity of BS computing frequency `F > 0`. -/\n  bsMaxFreq_pos : 0 < bsMaxFreq\n  /-- Strict positivity of local computation workloads `w_k > 0`. -/\n  workload_pos : ∀ k, 0 < workload k\n  /-- Strict positivity of image resolutions `d_k > 0`. -/\n  modelSize_pos : ∀ k, 0 < modelSize k\n  /-- Strict positivity of edge CPU cycles per bit `c_k > 0`. -/\n  cyclesPerBit_pos : ∀ k, 0 < cyclesPerBit k\n  /-- Strict positivity of local CPU frequency bounds `f_{k,max} > 0`. -/\n  userMaxFreq_pos : ∀ k, 0 < userMaxFreq k\n  /-- Strict positivity of user transmit power bounds `p_{k,max} > 0`. -/\n  userMaxPower_pos : ∀ k, 0 < userMaxPower k\n  /-- Strict positivity of user energy budgets `E_{k,max} > 0`. -/\n  userMaxEnergy_pos : ∀ k, 0 < userMaxEnergy k"
+          }
+        }
+      }
+    }
+  ]
+}

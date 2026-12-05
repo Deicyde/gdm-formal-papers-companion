@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.IsUniqueModBpdnGlobalMin",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.IsUniqueModBpdnGlobalMin",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L158-L160"
+          },
+          "snippet": {
+            "line": 158,
+            "text": "def IsUniqueModBpdnGlobalMin [Fintype I] [Fintype J] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T : Finset J) (γ : ℝ) (y : I → 𝕜) (bHat : J → 𝕜) : Prop :=\n  IsModBpdnGlobalMin A T γ y bHat ∧ ∀ b : J → 𝕜, IsModBpdnGlobalMin A T γ y b → b = bHat"
+          }
+        }
+      }
+    }
+  ]
+}

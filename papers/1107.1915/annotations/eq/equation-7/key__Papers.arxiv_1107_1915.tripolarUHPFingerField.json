@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.tripolarUHPFingerField",
+        "module": "Papers.arxiv_1107_1915.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.tripolarUHPFingerField"
+          },
+          "destination": {
+            "fragment": "L192-L193"
+          },
+          "snippet": {
+            "line": 192,
+            "text": "noncomputable def tripolarUHPFingerField (d aTilde : ℝ) (w : ℂ) : ℂ :=\n  ((π ^ 2 / 4 * d : ℝ) : ℂ) * ((1 - w ^ 2) / (w - (aTilde : ℂ)))"
+          }
+        }
+      }
+    }
+  ]
+}

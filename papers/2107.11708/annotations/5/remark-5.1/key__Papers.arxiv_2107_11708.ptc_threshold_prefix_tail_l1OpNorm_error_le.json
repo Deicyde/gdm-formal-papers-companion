@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Remark 5.1 (1), (3) (lines 1289, 1293): `entryThreshold`, `entryThreshold_isBanded`, `entryThreshold_isSymm`, `ptc_threshold_prefix_tail_l1OpNorm_error_le`.” GDM's formalization note: Minor misprints appear in Eq. (30) (line 1177: `\\|I + D_0^H D_k^H\\|` instead of `\\|I + D_0^G D_k^H\\|`), Algorithm FSDA Step 4 (line 1264: `K_k^G, K_k^G, K_k^G` instead of `K_k^G, K_k^H, K_k^A`), Steps 11–12 (lines 1274–1275: `B_RRes < tol`, `LR_RRes < tol` instead of `\\epsilon_b`, `\\epsilon_l`), and Remark 5.1 (1) (line 1289: `D_k^G, D_k^G, D_k^G` instead of `D_k^G, D_k^H, D_k^A`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.ptc_threshold_prefix_tail_l1OpNorm_error_le",
+        "module": "Papers.arxiv_2107_11708.PTCNext"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.ptc_threshold_prefix_tail_l1OpNorm_error_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L920-L961",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/PTCNext.lean"
+          },
+          "snippet": {
+            "line": 920,
+            "text": "theorem ptc_threshold_prefix_tail_l1OpNorm_error_le {N nlin m2G m2H ma : ℕ}\n    (df : AsymDeflatedFactors N nlin m2G m2H ma) {tol : ℝ} (htol : 0 ≤ tol) :\n    let df' : AsymDeflatedFactors N nlin m2G m2H ma :=\n      { df with lG1 := entryThreshold tol df.lG1, lG3 := entryThreshold tol df.lG3 }\n    (df.toLGd - df'.toLGd).l1OpNorm ≤ (N : ℝ) * tol ∧\n      (df.toLGd - df'.toLGd).linftyOpNorm ≤ ((nlin + ma : ℕ) : ℝ) * tol ∧\n      (df.reconstructG - df'.reconstructG).l1OpNorm ≤\n        ((N : ℝ) * tol) * df.kGd.l1OpNorm * df.toLGd.linftyOpNorm +\n          tol * ((nlin + ma : ℕ) : ℝ) * df'.toLGd.l1OpNorm * df.kGd.l1OpNorm := by"
+          }
+        }
+      }
+    }
+  ]
+}

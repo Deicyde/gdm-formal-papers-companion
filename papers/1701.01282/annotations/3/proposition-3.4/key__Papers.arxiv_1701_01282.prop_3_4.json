@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Proposition 3.4” GDM's correspondence table lists it as: Proposition 3.4 (`L342-347`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.prop_3_4",
+        "module": "Papers.arxiv_1701_01282.GroupLike"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.prop_3_4"
+          },
+          "destination": {
+            "fragment": "L307-L315"
+          },
+          "snippet": {
+            "line": 307,
+            "text": "theorem prop_3_4 (F : Type*) [Semigroup F] :\n    Semigroup.IsLeftGroup F ↔ IsLeftGroupLikeOrderedSemigroup (FiniteSubsets F) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

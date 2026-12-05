@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “**Section III-A, Theorem 1**, **Eq. (1)**, **Def. 1**, **Theorem 2**, **Corollary 1**: General and reduced $\\mathbb{F}_p$/$\\mathbb{F}_3$ covering-code schemes + Note 1”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.coeffSetFp",
+        "module": "Papers.arxiv_2405_05845.CoveringSchemes"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.coeffSetFp",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L253-L254",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2405.05845/Papers/arxiv_2405_05845/CoveringSchemes.lean"
+          },
+          "snippet": {
+            "line": 253,
+            "text": "def coeffSetFp (p : ℕ) : Set ℝ :=\n  {x : ℝ | ∃ k : ℤ, |k| ≤ ((p - 1 : ℕ) : ℤ) / 2 ∧ x = (k : ℝ)}"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

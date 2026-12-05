@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Algorithm 1 state sequence on a `d`-dimensional grid initialized with `Λ₀ = initialBoundarySetGrid ε f`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.segmentationIterateGrid",
+        "module": "Papers.arxiv_1109_0217.Segmentation"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.segmentationIterateGrid",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L193-L197"
+          },
+          "snippet": {
+            "line": 193,
+            "text": "noncomputable def segmentationIterateGrid {M : Type*} [Fintype M] {d : ℕ} {N : Fin d → ℕ}\n    (A : Matrix M (∀ a : Fin d, Fin (N a)) ℝ) (lam : M → ℝ) (ε : ℝ)\n    (f : (∀ a : Fin d, Fin (N a)) → ℝ) (k : ℕ) :\n    ((∀ a : Fin d, Fin (N a)) → ℝ) × Finset (∀ a : Fin d, Fin (N a)) :=\n  segmentationIterateFrom (initialBoundarySetGrid ε f) A lam f k",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

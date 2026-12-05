@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…unctoriality in Corollary 6.11 (Equation (6.13)): $\\mathbf{Stine}_{f \\circ f'}(\\mathcal{K}, \\varphi) = \\mathbf{Stine}_f(\\mathcal{K}, \\varphi) \\circ \\mathbf{Stine}_{f'}(\\mathcal{K}, \\varphi \\”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stinePullbackComponent_comp",
+        "module": "Papers.arxiv_1807_02533.UniversalProperties"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stinePullbackComponent_comp"
+          },
+          "destination": {
+            "fragment": "L659-L732"
+          },
+          "snippet": {
+            "line": 659,
+            "text": "theorem stinePullbackComponent_comp {A'' A' A : CAlg.{u}}\n    (f' : A'' ⟶ A') (f : A' ⟶ A) (X : OCP.{u, v} A)\n    (hAobj : (anRepMap (f' ≫ f)).obj (stineObj A X) =\n      (anRepMap f').obj ((anRepMap f).obj (stineObj A X)))\n    (hOobj : (ocpMap (f' ≫ f)).obj X = (ocpMap f').obj ((ocpMap f).obj X)) :\n    stinePullbackComponent (f' ≫ f) X ≫ eqToHom hAobj =\n      eqToHom (congrArg (stineFunctor.{u, v} A'').obj hOobj) ≫\n        stinePullbackComponent f' ((ocpMap f).obj X) ≫\n        (anRepMap f').map (stinePullbackComponent f X) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

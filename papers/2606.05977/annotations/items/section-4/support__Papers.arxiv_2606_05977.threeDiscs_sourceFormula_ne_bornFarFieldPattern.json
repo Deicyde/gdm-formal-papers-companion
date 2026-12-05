@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Section 2, Example 2.5 (`\\label{exa:analytic_example}`) and Section 4, Example 4.1 (`\\label{exa:three_discs}`): `discContrastLp`, `bornFarFieldPattern_discContrastLp_eq`, `hasSum_bornFarFieldPattern_discContrastLp`, `threeDiscsCenter`, `threeDiscsRadius`, `threeDiscsWeight`, `threeDiscsContrast`, `threeDiscs_subset_un…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.threeDiscs_sourceFormula_ne_bornFarFieldPattern",
+        "module": "Papers.arxiv_2606_05977.SamplingExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.threeDiscs_sourceFormula_ne_bornFarFieldPattern",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L899-L1075"
+          },
+          "snippet": {
+            "line": 899,
+            "text": "theorem threeDiscs_sourceFormula_ne_bornFarFieldPattern :\n    threeDiscsSourceFormula 30 (equiangularDir 125 ⟨62, by decide⟩)\n        (equiangularDir 125 ⟨63, by decide⟩) ≠\n      bornFarFieldPattern (Metric.ball (0 : EuclideanSpace ℝ (Fin 2)) 1) 30\n        threeDiscsContrast (equiangularDir 125 ⟨62, by decide⟩)\n        (equiangularDir 125 ⟨63, by decide⟩) := by"
+          }
+        }
+      }
+    }
+  ]
+}

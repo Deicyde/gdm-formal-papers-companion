@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.sampleDisagreement",
+        "module": "Papers.arxiv_2408_04406.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.sampleDisagreement",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L282-L283"
+          },
+          "snippet": {
+            "line": 282,
+            "text": "def sampleDisagreement (fSeq : Fin m → Set X) (h : Set X) (x : Fin m → X) : ℝ :=\n  ((m : ℝ)⁻¹) * ∑ i : Fin m, |indicatorOfSupport (fSeq i) (x i) - indicatorOfSupport h (x i)|"
+          }
+        }
+      }
+    }
+  ]
+}

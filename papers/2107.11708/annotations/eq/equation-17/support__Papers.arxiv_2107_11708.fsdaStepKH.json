@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.fsdaStepKH",
+        "module": "Papers.arxiv_2107_11708.FSDA"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.fsdaStepKH"
+          },
+          "destination": {
+            "fragment": "L1113-L1117"
+          },
+          "snippet": {
+            "line": 1113,
+            "text": "noncomputable def fsdaStepKH (s : BandedLRState N ma₁ ma₂ mg mh) :\n    Matrix (Fin (mh + ma₂ + (mh + mg) + ma₁)) (Fin (mh + ma₂ + (mh + mg) + ma₁)) ℝ :=\n  finFromBlocks (finFromBlocks (finFromBlocks s.kH 0 0 (fsdaKATHGHA s))\n    (finFromRows 0 (fsdaKATHGH s)) (finFromCols 0 (fsdaKATHGH s)ᵀ) (-fsdaKHGH s))\n    (finFromRows (finFromRows 0 s.kAᵀ) 0) (finFromCols (finFromCols 0 s.kA) 0) 0"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “§4 (Gaussian-weighted Fourier & convolution bounds)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.gaussianWeightMeasure",
+        "module": "Papers.arxiv_0805_3795.GaussianWeightedFourier"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.gaussianWeightMeasure",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L110-L111",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0805.3795/Papers/arxiv_0805_3795/GaussianWeightedFourier.lean"
+          },
+          "snippet": {
+            "line": 110,
+            "text": "noncomputable def gaussianWeightMeasure : Measure ℝ :=\n  volume.withDensity fun x : ℝ ↦ ENNReal.ofReal (Real.exp (-x ^ 2))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 2.1 Lemmas 4–5”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.exists_eta_exists_partiteClique_sum_extensions_ge",
+        "module": "Papers.arxiv_1808_03157.CountingLemmas"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.exists_eta_exists_partiteClique_sum_extensions_ge"
+          },
+          "destination": {
+            "fragment": "L770-L891"
+          },
+          "snippet": {
+            "line": 770,
+            "text": "theorem exists_eta_exists_partiteClique_sum_extensions_ge {δ : ℝ} (hδ : 0 < δ) (k : ℕ) :\n    ∃ η > 0, ∀ {V : Type*} (G : SimpleGraph V) [DecidableRel G.Adj]\n      {ℓ : ℕ} (U : Fin k → Finset V) (W : Fin ℓ → Finset V),\n      (∀ i : Fin k, (U i).Nonempty) →\n      (∀ i i' : Fin k, i < i' → IsEpsRegular G η (U i) (U i')) →\n      (∀ (i : Fin k) (j : Fin ℓ), IsEpsRegular G η (U i) (W j)) →\n      (∀ i i' : Fin k, i < i' → δ ≤ (G.edgeDensity (U i) (U i') : ℝ)) →\n      ∃ x ∈ partiteCliques G U,\n        (∑ j : Fin ℓ,\n          ((∏ i : Fin k, (G.edgeDensity (U i) (W j) : ℝ)) - δ) * (#(W j) : ℝ)) ≤\n          ∑ j : Fin ℓ, (#(cliqueExtensionsIn G x (W j)) : ℝ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

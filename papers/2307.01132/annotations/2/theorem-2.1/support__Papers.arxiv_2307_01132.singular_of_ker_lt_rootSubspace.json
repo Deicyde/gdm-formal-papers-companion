@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…*Remark 2.7 (`re1`, `main.tex:366-369`).** Under the assumptions of Theorem 2.1, if `K = ker(I + α) ≠ ⊥` and `K` is strictly smaller than the generalized `(-1)`-eigenspace `ker((I + α) ^ dim E)`, then suitable shifts of `P.map ξ₁` and `P.m” GDM's correspondence table lists it as: Theorem 2.1 (main characterization & converse). GDM's formalization note: **Shift normalization in Theorem 2.1**: In Theorem 2.1, Feldman states $\\mu_j = (\\gamma_j * \\omega) * \\delta_{x_j}$ with $x_1, x_2 \\in \\mathbb{R}^n$ arbitrary (and notes in the sharpness converse that if $x_1 + \\alpha x_2 = 0$, the convolution belongs to the solution class). Both the necessity direction (`heyde_characterization_rn`, producing unconstrained shifts $x_1, x_2 \\in E$) and the sufficiency converse (`heyde_characterization_rn_converse`, assuming $x_1 + \\alpha x_2 = 0$) are formalized explicitly.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.singular_of_ker_lt_rootSubspace",
+        "module": "Papers.arxiv_2307_01132.MainTheorem"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.singular_of_ker_lt_rootSubspace"
+          },
+          "destination": {
+            "fragment": "L452-L487"
+          },
+          "snippet": {
+            "line": 452,
+            "text": "theorem singular_of_ker_lt_rootSubspace\n    {Ω E : Type*} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]\n    [MeasurableSpace E] [BorelSpace E]\n    (α : E ≃ₗ[ℝ] E)\n    (hK : LinearMap.ker ((LinearMap.id : E →ₗ[ℝ] E) + α.toLinearMap) ≠ ⊥)\n    (hlt : LinearMap.ker ((LinearMap.id : E →ₗ[ℝ] E) + α.toLinearMap) <\n      LinearMap.ker (((LinearMap.id : E →ₗ[ℝ] E) + α.toLinearMap) ^ Module.finrank ℝ E))\n    {ξ₁ ξ₂ : Ω → E} (hξ₁ : Measurable ξ₁) (hξ₂ : Measurable ξ₂)\n    (hind : IndepFun ξ₁ ξ₂ P)\n    (hsymm : IsCondDistribSymmetric (fun ω ↦ ξ₁ ω + α (ξ₂ ω)) (fun ω ↦ ξ₁ ω + ξ₂ ω) P) :\n    ∃ (W : Submodule ℝ E) (t₁ t₂ : E),\n      W < ⊤ ∧\n      ((P.map ξ₁) ∗ Measure.dirac t₁) (W : Set E)ᶜ = 0 ∧\n  …"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

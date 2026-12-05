@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Theorem 5.9” GDM's correspondence table lists it as: Theorem 5.9 (`L1142-1173`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.thm_5_9",
+        "module": "Papers.arxiv_1701_01282.LeftClifford"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.thm_5_9"
+          },
+          "destination": {
+            "fragment": "L217-L286"
+          },
+          "snippet": {
+            "line": 217,
+            "text": "theorem thm_5_9 :\n    IsLeftCliffordOrderedSemigroup S ↔\n      (∀ a : S, a ∈ downClosure {z : S | ∃ s : S, z = a * s * (a * a)}) ∧\n      (∀ e ∈ orderedIdempotents S, ∀ f ∈ orderedIdempotents S,\n        e * f ∈ downClosure {z : S | ∃ s : S, z = (e * f) * s * (f * e)}) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.wenoApprox_smooth_maxOrder_isBigO",
+        "module": "Papers.arxiv_2010_00867.OptimalWeights"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.wenoApprox_smooth_maxOrder_isBigO"
+          },
+          "destination": {
+            "fragment": "L730-L743"
+          },
+          "snippet": {
+            "line": 730,
+            "text": "theorem wenoApprox_smooth_maxOrder_isBigO {f : ℝ → ℝ} {A B : ℝ} {r : ℕ}\n    {x₀ : ℝ → ℝ} {j : ℝ → ℤ} {ω : ℝ → ℕ → ℝ}\n    (hr : 1 ≤ r) (hAB : A < B) (hf : ContDiffOn ℝ (2 * r) f (Set.Icc A B))\n    (hsub : ∀ᶠ h in 𝓝[>] (0 : ℝ),\n      Set.Icc (gridNode (x₀ h) h (j h - (r : ℤ))) (gridNode (x₀ h) h (j h + (r : ℤ) - 1)) ⊆\n        Set.Icc A B)\n    (hsum : ∀ᶠ h in 𝓝[>] (0 : ℝ), ∑ k ∈ Finset.range r, ω h k = 1)\n    (hω : ∀ k < r,\n      (fun h ↦ ω h k - optimalWeight r (2 * r - 1) (r - 1) k) =O[𝓝[>] (0 : ℝ)]\n        fun h ↦ h ^ (r - 1)) :\n    (fun h ↦ f (gridMidpoint (x₀ h) h (j h)) - wenoApprox f (x₀ h) h (j h) r (ω h))\n      =O[𝓝[>] (0 : ℝ)] fun h ↦ h ^ (2 * r) :="
+          }
+        }
+      }
+    }
+  ]
+}

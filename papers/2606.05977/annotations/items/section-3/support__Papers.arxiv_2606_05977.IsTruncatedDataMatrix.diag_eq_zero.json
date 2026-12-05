@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.IsTruncatedDataMatrix.diag_eq_zero",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.IsTruncatedDataMatrix.diag_eq_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L419-L426"
+          },
+          "snippet": {
+            "line": 419,
+            "text": "theorem IsTruncatedDataMatrix.diag_eq_zero {N : ℕ} {a : ℤ → ℤ → ℂ}\n    (ha : IsTruncatedDataMatrix N a) (m : ℕ) (j : ℤ)\n    (h : 2 * (N : ℤ) < |j| ∨ (N : ℤ) - ⌈(|j| : ℝ) / 2⌉ < (m : ℤ)) :\n    a ((m : ℤ) + ⌈(j : ℝ) / 2⌉) ((m : ℤ) - ⌊(j : ℝ) / 2⌋) = 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

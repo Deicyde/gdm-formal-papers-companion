@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “`\\label{sec:MLSetting}` (`ml_method.tex` lines 3–27): `apply_rkhsCovOp_eq_scalarKer_action`, `c1Del3PtCLM`, `c1Del4PtCLM`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2407_07642.c1Del3PtCLM",
+        "module": "Papers.arxiv_2407_07642.DataDrivenFramework"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2407_07642.c1Del3PtCLM",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L276-L281",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2407.07642/Papers/arxiv_2407_07642/DataDrivenFramework.lean"
+          },
+          "snippet": {
+            "line": 276,
+            "text": "def c1Del3PtCLM (s : SevenPtStencil d) (hs1 : pr7Pt1 s ∈ closure Ω)\n    (hs2 : pr7Pt2 s ∈ closure Ω) (hs3 : pr7Pt3 s ∈ closure Ω) :\n    C1ClosureSpace Ω →L[ℝ] FieldVec d :=\n  (dualToGrad3Pt1 d).comp (C1ClosureSpace.evalDerivCLM ⟨pr7Pt1 s, hs1⟩) +\n    (dualToGrad3Pt2 d).comp (C1ClosureSpace.evalDerivCLM ⟨pr7Pt2 s, hs2⟩) +\n    (dualToGrad3Pt3 d).comp (C1ClosureSpace.evalDerivCLM ⟨pr7Pt3 s, hs3⟩)"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…irection $(3) \\Rightarrow (1)$ of **Theorem 4.8**: An ordered semigroup that is a union of group-like ordered subsemigroups is completely regular.” GDM's correspondence table lists it as: Theorem 4.8 (`L666-711`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.isCompletelyRegular_of_union_groupLike",
+        "module": "Papers.arxiv_1701_01282.CompletelyRegular"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.isCompletelyRegular_of_union_groupLike",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L471-L483",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/CompletelyRegular.lean"
+          },
+          "snippet": {
+            "line": 471,
+            "text": "theorem isCompletelyRegular_of_union_groupLike (ℱ : Set (Set S))\n    (hℱ : ∀ G ∈ ℱ, IsGroupLikeSubsemigroup G) (huniv : ⋃₀ ℱ = Set.univ) :\n    IsCompletelyRegularOrderedSemigroup S := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

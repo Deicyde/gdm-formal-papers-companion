@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section III-A (E-max vertex): `dominantRightSingularVec`, `emaxCov`, `isMaxOn_harvestedEnergy_emaxCov`, `emaxVertex`.” GDM's correspondence table lists it as: Section III intro & Section III-A.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.dominantRightSingularVec",
+        "module": "Papers.arxiv_2210_16716.Vertices"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.dominantRightSingularVec",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L818-L823",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/Vertices.lean"
+          },
+          "snippet": {
+            "line": 818,
+            "text": "noncomputable def dominantRightSingularVec {NEH M : ℕ}\n    (H_EH : Matrix (Fin NEH) (Fin M) ℂ) : Fin M → ℂ :=\n  if hM : 0 < M then\n    ((Matrix.toEuclideanLin H_EH).rightSingularBasis\n      ⟨0, by simpa [finrank_euclideanSpace_fin] using hM⟩).ofLp\n  else 0"
+          }
+        }
+      }
+    }
+  ]
+}

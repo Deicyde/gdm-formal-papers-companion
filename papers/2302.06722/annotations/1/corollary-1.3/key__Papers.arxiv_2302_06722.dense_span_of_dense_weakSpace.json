@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README table says: “Corollary 1.3 (, lines 109–131)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.dense_span_of_dense_weakSpace",
+        "module": "Papers.arxiv_2302_06722.NormAndWeakBanachSteinhaus"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.dense_span_of_dense_weakSpace"
+          },
+          "destination": {
+            "fragment": "L91-L107"
+          },
+          "snippet": {
+            "line": 91,
+            "text": "theorem dense_span_of_dense_weakSpace {D : Set X} (hD : Dense (toWeakSpace 𝕜 X '' D)) :\n    Dense (Submodule.span 𝕜 D : Set X) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "note": "GDM's module doc says: “Theorem 2.1 (lines 525–538): `linXu_theorem21`, `linXu_item1`, `linXu_item2`, `linXu_item3`.” GDM's formalization note: #### Literal statement Under Theorem 2.1 (`X, Y > 0` solving DARE and dual DARE, `ρ(S) < 1`, `ρ(T) < 1`) with splittings `X = D^X + L^X K^X (L^X)ᵀ` and `Y = D^Y + L^Y K^Y (L^Y)ᵀ`, Corollary 2.2 states:",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.linXu_item1",
+        "module": "Papers.arxiv_2107_11708.Convergence"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.linXu_item1",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L471-L475",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/Convergence.lean"
+          },
+          "snippet": {
+            "line": 471,
+            "text": "theorem linXu_item1 {A G H X : Matrix (Fin N) (Fin N) ℝ}\n    (hG : G.PosSemidef) (hH : H.PosSemidef) (hX : X.PosDef)\n    (hdare : IsDareSolution A G H X) (k : ℕ) :\n    (sdaSeq A G H k).1 = (1 + (sdaSeq A G H k).2.1 * X) * (sdaClosedLoopS A G X) ^ (2 ^ k) :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

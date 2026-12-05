@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.initialBoundarySet2D",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.initialBoundarySet2D"
+          },
+          "destination": {
+            "fragment": "L239-L240"
+          },
+          "snippet": {
+            "line": 239,
+            "text": "noncomputable def initialBoundarySet2D {nr nc : ℕ} (ε : ℝ) (f : Fin nr × Fin nc → ℝ) :\n    Finset (Fin nr × Fin nc) := Finset.univ.filter fun p ↦ ε ≤ discreteGradL1Norm2D f p"
+          }
+        }
+      }
+    }
+  ]
+}

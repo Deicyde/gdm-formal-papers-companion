@@ -1,0 +1,40 @@
+{
+  "id": "theorem-5.2",
+  "kind": "theorem",
+  "note": "GDM's module doc says: “`\\label{thm:armijo_rate}` and `\\eqref{eq:rate_armijo}`–`\\eqref{eq:descent_scalar}` (Theorem 5.2, lines 467–497): `Papers.arxiv_2507_17272.armijo_one_step_descent`, `Papers.arxiv_2507_17272.armijo_suboptimality_rate_lt`, `Papers.arxiv_2507_17272.armijo_suboptimality_rate`, `Papers.arxiv_2507_17272.exists_nonconvex_armi…” GDM's formalization note: **Counterexample & repair**: `Papers.arxiv_2507_17272.exists_counterexample_warmArmijo_infeasible` exhibits a quadratic polynomial on `[0, 1]^2` (`\\beta = 1/2`, `\\zeta = 1/10`, `x^0 = (0, 0)`) where `\\ell_0 = 0`, `\\bar\\lambda_1 = 2`, `\\lambda_1 = 2`, and `x^2 = (1, -1) \\notin [0, 1]^2`. For classic Armijo (`\\bar\\lambda_k = 1`), `Papers.arxiv_2507_17272.exists_counterexample_printed_armijo_gamma` exhibits `f(x) = 2 x_0^2` on `[0, 1]` (`L = 4`, `\\zeta = 4/5`, `\\beta = 1/2`, `x = 1`) where the accepted stepsize is `\\lambda = 1/4 < 4/5 = \\gamma_{\\mathrm{printed}} |\\omega(1)|` under the printed formula `\\gamma_{\\mathrm{printed}} = \\min\\{1/(\\rho\\,\\mathrm{diam}(\\mathcal{C})), 2(1-\\zeta)/(\\beta L\\,\\mathrm{diam}(\\mathcal{C})^2)\\}`. Replacing `\\gamma_{\\mathrm{printed}}` by `Papers.arxiv_2507_17272.armijoRateConst` (`\\gamma = \\min\\{1 / (\\rho \\mathrm{diam}(\\mathcal{C})), 2\\beta(1 - \\zeta) / (L \\mathrm{diam}(\\mathcal{C})^2)\\}`), `Papers.arxiv_2507_17272.armijoStepsize_ge_mul_abs_oracleGap` establishes `\\lambda_k \\ge \\gamma |\\omega(x^k)|` and preserves Theorem 5.2 (`Papers.arxiv_2507_17272.armijo_suboptimality_rate`).",
+  "subject": {
+    "location": {
+      "page": 8,
+      "rect": [0.122, 0.47811, 0.75708, 0.0766]
+    },
+    "title": "Theorem 5.2",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "theorem-5.2@0"
+      }
+    }
+  },
+  "object": {
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2507.17272/Papers/arxiv_2507_17272/ArmijoConvergence.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 2, upper-interval and Boolean-case analysis on $E'$ and $F'$ (`arXiv:1409.5920v1`, lines 85, 89–90, 115–121): `powersetCongruence`, `powersetCongruence_bot`, `powersetAlgUpperCongrOrderIso`, `boolAtomAlgUpperCongrOrderIso`, `boolThetaPartition`, `boolAtomAlgEquivDistribAlgOfComplemented`, `boolAtomAlgCongrOrde…” GDM's correspondence table lists it as: Section 1 (*Introduction*, lines 32–73) & Section 2 setup (lines 74–108); Section 2 (*The Finite Algebras*, Theorem 1, lines 82–123); Section 2 (*The Finite Algebras*, Theorem 2, lines 124–172).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.fin3AtomEquiv",
+        "module": "Papers.arxiv_1409_5920.CongruenceRepresentation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.fin3AtomEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1098-L1116",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1409.5920/Papers/arxiv_1409_5920/CongruenceRepresentation.lean"
+          },
+          "snippet": {
+            "line": 1098,
+            "text": "def fin3AtomEquiv : {b : Bool × Bool // IsAtom b} ≃ JoinIrred (Fin 3) where\n  toFun a := if a.1.1 then ⟨1, supIrred_one_fin3⟩ else ⟨2, supIrred_two_fin3⟩\n  invFun u := if u.1 = 1 then fin3AtomOne else fin3AtomTwo\n  left_inv := by\n    rintro ⟨⟨_ | _, _ | _⟩, ha⟩\n    · exact False.elim (ha.1 rfl)\n    · rfl\n    · rfl\n    · have hlt : ((true, false) : Bool × Bool) < (true, true) :=\n        lt_of_le_of_ne ⟨le_rfl, Bool.false_le true⟩\n          fun h ↦ by cases congrArg Prod.snd h\n      cases congrArg Prod.fst (ha.2 (true, false) hlt)\n  right_inv := by\n    rintro ⟨⟨i, hi⟩, hu⟩\n    rcases i with _ | _ | _ | i\n    · exact False.elim (not_supIrred_zero_fin3 hu)\n    · rfl\n    · rfl\n    · omega",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

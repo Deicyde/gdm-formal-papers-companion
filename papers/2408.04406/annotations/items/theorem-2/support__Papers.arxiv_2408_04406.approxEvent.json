@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…arget-drift approximation event $A = \\{x \\in X^m : \\frac{1}{m}\\sum_{i=1}^m |\\mathbf{1}_{f_i}(x_i) - \\mathbf{1}_{f_{m+1}}(x_i)| > 2\\mu\\}$ in the proof of Theorem 2 (`arXiv:2408.04406`).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.approxEvent",
+        "module": "Papers.arxiv_2408_04406.MovingTargetCertificate"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.approxEvent",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L121-L123"
+          },
+          "snippet": {
+            "line": 121,
+            "text": "def approxEvent {X : Type*} {m : ℕ} (fSeq : Fin m → Set X) (fNext : Set X) (μ : ℝ) :\n    Set (Fin m → X) :=\n  {x : Fin m → X | 2 * μ < sampleDisagreement fSeq fNext x}"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

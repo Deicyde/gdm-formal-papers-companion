@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Appendix A (`Lemmas A.1`–`A.3`) & lattice rescaling (`(2.17)`, `(4.1)`–`(4.7)`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.nlsZApprox",
+        "module": "Papers.arxiv_0802_2211.NLSLatticeRescaling"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.nlsZApprox",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1003-L1005",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/NLSLatticeRescaling.lean"
+          },
+          "snippet": {
+            "line": 1003,
+            "text": "def nlsZApprox (N : ℕ) {r σ : ℝ} (hr : 1 / 2 < r) (hσ : 0 ≤ σ)\n    (a : ℝ) (φ_sob : ℝ → AnalyticCircleSobolev r σ) (t : ℝ) : PhaseSpace N r σ :=\n  gridEmbed N hr hσ (Complex.exp (Complex.I * t) • φ_sob (a * latticeSpacing N ^ 2 * t))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

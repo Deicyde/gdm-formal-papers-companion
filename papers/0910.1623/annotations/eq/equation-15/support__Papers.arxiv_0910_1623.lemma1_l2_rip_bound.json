@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.lemma1_l2_rip_bound",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.lemma1_l2_rip_bound",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1322-L1342"
+          },
+          "snippet": {
+            "line": 1322,
+            "text": "theorem lemma1_l2_rip_bound [Fintype I] [Fintype J] [DecidableEq J]\n    {A : Matrix I J 𝕜} {T Δ : Finset J} {δT δΔ θ γ : ℝ} {y : I → 𝕜} {bTilde : J → 𝕜}\n    (hdisj : Disjoint T Δ) (hAT : Matrix.IsRCLikeRestrictedIsometry A T.card δT)\n    (hAΔ : Matrix.IsRCLikeRestrictedIsometry A Δ.card δΔ)\n    (hθ : Matrix.IsRCLikeRestrictedOrthogonal A T.card Δ.card θ) (hδT : δT < 1)\n    (hdenom : 0 < 1 - δΔ - θ ^ 2 / (1 - δT)) (hγ : 0 ≤ γ)\n    (hmin : IsModBpdnSupportMin A T (T ∪ Δ) γ y bTilde) :\n    ‖WithLp.toLp 2 (bTilde - genieLS A (T ∪ Δ) y)‖ ≤\n      γ * Real.sqrt Δ.card *\n        Real.sqrt (θ ^ 2 / (1 - δT) ^ 2 + 1) * (1 / (1 - δΔ - θ ^ 2 / (1 - δT))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

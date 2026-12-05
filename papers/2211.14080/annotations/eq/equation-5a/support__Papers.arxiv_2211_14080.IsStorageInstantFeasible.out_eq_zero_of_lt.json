@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Eqs. (5a)–(5b) (lines 351–367): `IsPowerFlowBounded`, `IsPowerFlowBounded.out_eq_zero_of_y_eq_zero`, `IsPowerFlowBounded.in_eq_zero_of_yBar_eq_zero`, `IsPowerFlowBounded.y_eq_one_of_out_pos`, `IsPowerFlowBounded.yBar_eq_one_of_in_pos`, `IsPowerFlowBounded.not_both_pos_of_sum_eq_one`, `IsStorageInstantFeasible`, `IsSto…” GDM's correspondence table lists it as: Sec. 3, Eqs. (5a)–(8) & 5-level grid (lines 349–433).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsStorageInstantFeasible.out_eq_zero_of_lt",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsStorageInstantFeasible.out_eq_zero_of_lt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L336-L344"
+          },
+          "snippet": {
+            "line": 336,
+            "text": "theorem IsStorageInstantFeasible.out_eq_zero_of_lt {N : ℕ} {g : StorageGrid N} {energy : ℝ}\n    {y yHat yBar pOut pIn : Fin N → ℝ}\n    (h : IsStorageInstantFeasible g energy y yHat yBar pOut pIn)\n    {n : Fin N} (hn : 0 < g.levelEnergy n) (hlt : energy < g.levelEnergy n) :\n    pOut n = 0 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

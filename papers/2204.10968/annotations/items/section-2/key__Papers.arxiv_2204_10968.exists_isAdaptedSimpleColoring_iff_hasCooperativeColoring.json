@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_10968.exists_isAdaptedSimpleColoring_iff_hasCooperativeColoring",
+        "module": "Papers.arxiv_2204_10968.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_10968.exists_isAdaptedSimpleColoring_iff_hasCooperativeColoring"
+          },
+          "destination": {
+            "fragment": "L913-L919"
+          },
+          "snippet": {
+            "line": 913,
+            "text": "theorem exists_isAdaptedSimpleColoring_iff_hasCooperativeColoring (G : SimpleGraph V)\n    (φ : G.edgeSet → ι) :\n    (∃ σ : V → ι, IsAdaptedSimpleColoring G φ σ) ↔ HasCooperativeColoring (monoSubgraph G φ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

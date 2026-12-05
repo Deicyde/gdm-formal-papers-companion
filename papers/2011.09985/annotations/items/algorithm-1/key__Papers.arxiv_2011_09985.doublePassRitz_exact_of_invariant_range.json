@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.doublePassRitz_exact_of_invariant_range",
+        "module": "Papers.arxiv_2011_09985.RandomizedEigen"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.doublePassRitz_exact_of_invariant_range",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L783-L859"
+          },
+          "snippet": {
+            "line": 783,
+            "text": "theorem doublePassRitz_exact_of_invariant_range {H Cinv : Matrix (Fin n) (Fin n) ℝ}\n    (hH : H.IsSymm) (hCinv : Cinv.PosDef) {Q : Matrix (Fin n) (Fin r) ℝ}\n    {S : Matrix (Fin r) (Fin r) ℝ} {Λ : Fin r → ℝ}\n    (hQ : Qᵀ * Cinv * Q = 1) (hS₁ : Sᵀ * S = 1)\n    (hT : projectedHessian H Q = S * Matrix.diagonal Λ * Sᵀ)\n    (hinv : (((covSqrt Cinv)⁻¹ * Q) * ((covSqrt Cinv)⁻¹ * Q)ᵀ) * precondHessian H Cinv =\n      precondHessian H Cinv) :\n    let Ψ : Matrix (Fin n) (Fin r) ℝ := Q * S\n    (∀ i : Fin r, H *ᵥ Ψ.col i = Λ i • (Cinv *ᵥ Ψ.col i)) ∧\n      H = (Cinv * Ψ) * Matrix.diagonal Λ * (Cinv * Ψ)ᵀ ∧\n      (covMat Cinv * H).trace = ∑ i : Fin r, Λ i := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…$\\mathbf{rest}_{\\mathcal{A}}(R) = X$ (Remark 6.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.AnRep.IsStinespringOf",
+        "module": "Papers.arxiv_1807_02533.UniversalProperties"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.AnRep.IsStinespringOf",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L56-L57"
+          },
+          "snippet": {
+            "line": 56,
+            "text": "def AnRep.IsStinespringOf {A : CAlg.{u}} (R : AnRep.{u, v} A) (X : OCP.{u, v} A) : Prop :=\n  (restAnRep A).obj R = X"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

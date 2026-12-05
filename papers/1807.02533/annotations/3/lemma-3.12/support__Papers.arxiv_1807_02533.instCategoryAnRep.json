@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…ategory $\\mathbf{AnRep}(\\mathcal{A})$ of anchored representations (Lemma 3.12).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.instCategoryAnRep",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.instCategoryAnRep",
+            "kind": "instance"
+          },
+          "destination": {
+            "fragment": "L132-L155"
+          },
+          "snippet": {
+            "line": 132,
+            "text": "instance instCategoryAnRep (A : CAlg.{u}) : Category (AnRep.{u, v} A) where\n  Hom R S := AnRepHom R S\n  id R :=\n    { baseHom := ContinuousLinearMap.id ℂ R.base\n      hilbertHom := ContinuousLinearMap.id ℂ R.hilbert\n      intertwine _ := rfl\n      anchor_comm := rfl\n      anchor_adjoint_comm := rfl }\n  comp f g :=\n    { baseHom := g.baseHom.comp f.baseHom\n      hilbertHom := g.hilbertHom.comp f.hilbertHom\n      intertwine a := by\n        rw [ContinuousLinearMap.comp_assoc, f.intertwine a, ← ContinuousLinearMap.comp_assoc,\n          g.intertwine a, ContinuousLinearMap.comp_assoc]\n      anchor_comm := by\n        rw [ContinuousLinearMap.comp_assoc, f.anchor_comm, ← ContinuousLinearMap.comp_assoc,\n          g.anchor_comm, ContinuousLinearMap.comp_assoc]\n      anchor_adjoint_comm := by\n        rw [ContinuousLinearMap.comp_assoc, f.anchor_adjoint_comm,\n          ← ContinuousLinearMap.comp_assoc, g.anchor_adjoint_comm,\n          ContinuousLinearMap.comp_assoc] }\n  id_comp _ := by ext <;> rfl\n  comp_id _ := by ext <;> rfl\n  assoc _ _ _ := by ext <;> rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

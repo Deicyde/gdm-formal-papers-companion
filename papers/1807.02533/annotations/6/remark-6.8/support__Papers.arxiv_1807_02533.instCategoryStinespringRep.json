@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…ategory of Stinespring representations of a fixed OCP map `X` (Remark 6.8).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.instCategoryStinespringRep",
+        "module": "Papers.arxiv_1807_02533.UniversalProperties"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.instCategoryStinespringRep",
+            "kind": "instance"
+          },
+          "destination": {
+            "fragment": "L213-L233"
+          },
+          "snippet": {
+            "line": 213,
+            "text": "instance instCategoryStinespringRep {A : CAlg.{u}} (X : OCP.{u, v} A) :\n    Category (StinespringRep X) where\n  Hom R S := StinespringRepHom R S\n  id R :=\n    { hilbertHom := ContinuousLinearMap.id ℂ R.hilbert\n      intertwine _ := rfl\n      anchor_comm := rfl\n      anchor_adjoint_comm := rfl }\n  comp f g :=\n    { hilbertHom := g.hilbertHom.comp f.hilbertHom\n      intertwine a := by\n        rw [ContinuousLinearMap.comp_assoc, f.intertwine a, ← ContinuousLinearMap.comp_assoc,\n          g.intertwine a, ContinuousLinearMap.comp_assoc]\n      anchor_comm := by\n        rw [ContinuousLinearMap.comp_assoc, f.anchor_comm, g.anchor_comm]\n      anchor_adjoint_comm := by\n        rw [f.anchor_adjoint_comm, ← ContinuousLinearMap.comp_assoc, g.anchor_adjoint_comm,\n          ContinuousLinearMap.comp_assoc] }\n  id_comp _ := by ext; rfl\n  comp_id _ := by ext; rfl\n  assoc _ _ _ := by ext; rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

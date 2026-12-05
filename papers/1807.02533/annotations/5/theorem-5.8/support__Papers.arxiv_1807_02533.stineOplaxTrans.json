@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…xplicit oplax-natural transformation $\\mathbf{Stine} : \\mathbf{OCP} \\Rightarrow \\mathbf{AnRep}$ constructed directly from `stinePullbackTrans` (Theorem 5.8 steps (iii)–(iv)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stineOplaxTrans",
+        "module": "Papers.arxiv_1807_02533.StinespringAdjunction"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stineOplaxTrans",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L409-L419",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringAdjunction.lean"
+          },
+          "snippet": {
+            "line": 409,
+            "text": "noncomputable def stineOplaxTrans :\n    OCPFunctor.{u, v}.toOplaxFunctor' ⟶ AnRepFunctor.{u, v}.toOplaxFunctor' where\n  app A := (stineFunctor.{u, v} A.as.unop).toCatHom\n  naturality f := NatTrans.toCatHom₂ (stinePullbackTrans.{u, v} f.as.unop)\n  naturality_naturality {A B} {f g} η := by\n    obtain rfl := obj_ext_of_isDiscrete η\n    obtain rfl : η = 𝟙 f := Subsingleton.elim _ _\n    simp only [PrelaxFunctor.map₂_id]\n    bicategory\n  naturality_id := stine_naturality_id\n  naturality_comp := stine_naturality_comp",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

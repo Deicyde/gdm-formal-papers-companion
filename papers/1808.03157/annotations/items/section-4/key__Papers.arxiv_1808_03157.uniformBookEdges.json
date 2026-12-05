@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Section 4 multicolour & hypergraph books and disproofs”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.uniformBookEdges",
+        "module": "Papers.arxiv_1808_03157.BoundsAndRemarks"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.uniformBookEdges",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L820-L821",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/BoundsAndRemarks.lean"
+          },
+          "snippet": {
+            "line": 820,
+            "text": "def uniformBookEdges (s k n : ℕ) : Finset {e : Finset (Fin k ⊕ Fin n) // e.card = s} :=\n  univ.filter fun e ↦ (e.1.filter fun v ↦ v.isRight = true).card ≤ 1"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

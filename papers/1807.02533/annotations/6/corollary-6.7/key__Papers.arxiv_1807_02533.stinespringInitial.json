@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Corollary 6.7”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stinespringInitial",
+        "module": "Papers.arxiv_1807_02533.UniversalProperties"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stinespringInitial",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L475-L481"
+          },
+          "snippet": {
+            "line": 475,
+            "text": "theorem stinespringInitial {A : CAlg.{u}} {X : OCP.{u, v} A} (S : StinespringRep X) :\n    ∃! 𝒯 : stineObj A X ⟶ S.toAnRep, 𝒯.baseHom = ContinuousLinearMap.id ℂ X.space ∧\n      𝒯.hilbertHom = S.counitMap ∧ Isometry 𝒯.baseHom ∧ Isometry 𝒯.hilbertHom := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

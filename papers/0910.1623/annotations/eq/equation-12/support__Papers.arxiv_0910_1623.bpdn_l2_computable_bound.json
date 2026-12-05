@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Section II-B & Section III: Standard BPDN ($T = \\emptyset$), known support ($\\Delta = \\emptyset$), $\\gamma^*$, formalization note & real/complex witnesses (eqs. (11)–(13))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.bpdn_l2_computable_bound",
+        "module": "Papers.arxiv_0910_1623.BpdnComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.bpdn_l2_computable_bound",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L206-L227"
+          },
+          "snippet": {
+            "line": 206,
+            "text": "theorem bpdn_l2_computable_bound [Fintype I] [DecidableEq I] [Fintype J] [DecidableEq J]\n    {A : Matrix I J 𝕜} {N : Finset J} (hfull : HasFullColRank A N) {γ : ℝ} (hγ : 0 ≤ γ)\n    {x : J → 𝕜} (hx : ∀ j ∉ N, x j = 0) (w : I → 𝕜)\n    (herc :\n      ‖Aᴴ *ᵥ (noisyMeasurement A x w -\n        colSubmatrix A N *ᵥ genieLSOn A N (noisyMeasurement A x w))‖ <\n        γ * (1 - bpdnMaxOffSupportERC A N))\n    {bBpdn : J → 𝕜} (hmin : IsModBpdnGlobalMin A ∅ γ (noisyMeasurement A x w) bBpdn) :\n    ‖WithLp.toLp 2 (bBpdn - x)‖ ≤\n      Matrix.l2OpNorm ((gramSubmatrix A N)⁻¹ * (colSubmatrix A N)ᴴ) * ‖WithLp.toLp 2 w‖ +\n        γ * Real.sqrt N.card * Matrix.l2OpNorm (gramSubmatrix A N)⁻¹ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

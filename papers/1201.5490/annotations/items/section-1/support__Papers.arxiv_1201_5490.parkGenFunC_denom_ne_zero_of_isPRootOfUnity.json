@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 1, Eqs. (1.4)–(1.5) (lines 506–519): `parkGenFunC`, `tsum_parkSeriesC_eq_parkGenFunC`, `parkGenFunC_denom_ne_zero_of_isPRootOfUnity`, `parkGenFunC_denom_ne_zero_of_norm_add_log_lt`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.parkGenFunC_denom_ne_zero_of_isPRootOfUnity",
+        "module": "Papers.arxiv_1201_5490.ComplexGeneratingFunctions"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.parkGenFunC_denom_ne_zero_of_isPRootOfUnity",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L298-L315",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ComplexGeneratingFunctions.lean"
+          },
+          "snippet": {
+            "line": 298,
+            "text": "theorem parkGenFunC_denom_ne_zero_of_isPRootOfUnity {p : ℕ} [Fact p.Prime] (hp2 : p ≠ 2)\n    {d : ℕ} (hd : 0 < d) (χ : DirichletCharacter ℂ d) {q w : ℂ}\n    (hq : ‖q‖ < 1 ∨ q = 1) (hw : IsPRootOfUnity p w) :\n    q ^ d * w ^ d ≠ -1 ∧ (∀ᶠ t : ℂ in 𝓝 0, q ^ d * w ^ d * Complex.exp (t * d) + 1 ≠ 0) ∧\n      ContinuousAt (parkGenFunC χ q w) 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

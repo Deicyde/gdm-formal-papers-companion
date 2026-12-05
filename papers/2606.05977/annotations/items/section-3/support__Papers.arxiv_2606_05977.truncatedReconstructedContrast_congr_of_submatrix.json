@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.truncatedReconstructedContrast_congr_of_submatrix",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.truncatedReconstructedContrast_congr_of_submatrix",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L904-L918"
+          },
+          "snippet": {
+            "line": 904,
+            "text": "theorem truncatedReconstructedContrast_congr_of_submatrix (R : ℝ) (hR : 0 < R)\n    (c : EuclideanSpace ℝ (Fin 2)) (κ : ℝ) (N : ℕ) {a₁ a₂ : ℤ → ℤ → ℂ}\n    (ha : ∀ m n : ℤ, |m| ≤ (N : ℤ) → |n| ≤ (N : ℤ) → a₁ m n = a₂ m n) :\n    truncatedReconstructedContrast R hR c κ N a₁ =\n      truncatedReconstructedContrast R hR c κ N a₂ := by"
+          }
+        }
+      }
+    }
+  ]
+}

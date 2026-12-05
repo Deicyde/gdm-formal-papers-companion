@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Eqs. (43)–(46) (`preprint_pre.tex:436-454`): `symmetricInterfaceCoeffA`, `symmetricSingleTipLoewnerField`, `symmetricSingleTipDrivingField`, `symmetricSingleTipDrivingFieldPrinted`, `symmetricSingleTipGrowthFactorActual`, `symmetricSingleTipGrowthFactorPrinted`.” GDM's correspondence table lists it as: Section III.B (`preprint_pre.tex:428–543`, Eqs. (43)–(46)). GDM's formalization notes: ### 3. Symmetric Single-Tip Transformed Growth Factor (Eq. (46), `preprint_pre.tex:452-454`) ¶ **Compiled source statement**: In Eq. (46) (`preprint_pre.tex:452-454`), substituting the symmetric single-tip data ($N = 3$, $a_1 = -a$, $a_2 = 0$, $a_3 = a$, $d_2 = -1$, $d_1 = d_3 = 1/2$) into Eq. (39) (`preprint_pre.tex:409`) and Eq. (40) (`preprint_pre.tex:414`), the text writes $$\\tilde{d}(t) = \\frac{\\pi}{2} \\tan\\!\\left[\\frac{\\pi}{2} a(t)\\right] = \\frac{\\pi}{2}\\frac{\\tilde{a}(t)}{\\sqrt{1 - \\tilde{a}^2(t)}}.$$",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.symmetricInterfaceCoeffA",
+        "module": "Papers.arxiv_1107_1915.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.symmetricInterfaceCoeffA",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L668-L669",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/Defs.lean"
+          },
+          "snippet": {
+            "line": 668,
+            "text": "noncomputable def symmetricInterfaceCoeffA (aTilde : ℝ) : ℝ :=\n  (1 + aTilde) * Real.log (1 + aTilde) + (1 - aTilde) * Real.log (1 - aTilde)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

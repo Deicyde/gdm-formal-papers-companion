@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Lemma 5.13 (`main.tex:612–662`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph.magRatio_top_prod",
+        "module": "Papers.arxiv_1309_2191.TopLevelMag"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph.magRatio_top_prod",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L206-L500",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1309.2191/Papers/arxiv_1309_2191/TopLevelMag.lean"
+          },
+          "snippet": {
+            "line": 206,
+            "text": "theorem magRatio_top_prod {h : ℕ} (G₁ G₂ : HypercubeGraph h)\n    (h1 : G₁.IsSquareCommutative) (h2 : G₂.IsSquareCommutative) :\n    (G₁.prod G₂).toLayeredGraph.magRatio ⟨h, Nat.lt_succ_self h⟩ =\n      G₁.toLayeredGraph.magRatio ⟨h, Nat.lt_succ_self h⟩ *\n        G₂.toLayeredGraph.magRatio ⟨h, Nat.lt_succ_self h⟩ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

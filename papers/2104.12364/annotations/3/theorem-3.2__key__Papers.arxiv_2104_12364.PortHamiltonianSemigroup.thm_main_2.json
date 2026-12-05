@@ -1,0 +1,56 @@
+{
+  "id": "theorem-3.2",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's README says: “`PortHamiltonianSemigroup.thm_main_2` (Theorem 3.2)” GDM's formalization note: *(Note: Theorem 3.1 at `JaZw20.tex:345-357` and Theorem 3.2 at `JaZw20.tex:384-393` also list strong stability of `A` and of `A - (Re G₀) H` among their hypotheses; those extra assumptions are benign and unused in the proofs, so `PortHamiltonianSemigroup.thm_main` and `PortHamiltonianSemigroup.thm_main_2` prove the strictly stronger statements omitting them.)*",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.50871, 0.49747, 0.40632, 0.09091]
+      },
+      "title": "Theorem 3.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2104_12364.PortHamiltonianSemigroup.thm_main_2",
+        "module": "Papers.arxiv_2104_12364.Section5Main"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2104_12364.PortHamiltonianSemigroup.thm_main_2",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L542-L733",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2104.12364/Papers/arxiv_2104_12364/Section5Main.lean"
+          },
+          "snippet": {
+            "line": 542,
+            "text": "theorem thm_main_2 (sem : PortHamiltonianSemigroup sys)\n    (hWBC : IsUnit sys.W_BC) (hstab : sem.S.IsUniformlyExponentiallyStable) :\n    SatisfiesHautusTest sem.S sem.hS_lin sem.output ∧\n      IsApproxObservableInfiniteTime sem.S sem.hS_lin sem.output := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

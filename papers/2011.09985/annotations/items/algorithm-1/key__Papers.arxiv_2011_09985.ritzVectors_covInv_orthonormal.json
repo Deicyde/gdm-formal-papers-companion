@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.ritzVectors_covInv_orthonormal",
+        "module": "Papers.arxiv_2011_09985.RandomizedEigen"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.ritzVectors_covInv_orthonormal",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L663-L670"
+          },
+          "snippet": {
+            "line": 663,
+            "text": "theorem ritzVectors_covInv_orthonormal {Cinv : Matrix (Fin n) (Fin n) ℝ}\n    {Q : Matrix (Fin n) (Fin r) ℝ} {S : Matrix (Fin r) (Fin r) ℝ}\n    (hQ : Qᵀ * Cinv * Q = 1) (hS : Sᵀ * S = 1) :\n    (Q * S)ᵀ * Cinv * (Q * S) = 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

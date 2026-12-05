@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “§3 (Least-squares normal equations)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.leastSquaresCoeffs",
+        "module": "Papers.arxiv_0805_3795.LeastSquares"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.leastSquaresCoeffs",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L440-L442"
+          },
+          "snippet": {
+            "line": 440,
+            "text": "noncomputable def leastSquaresCoeffs (f : Lp ℝ 2 (volume : Measure ℝ)) (N : ℕ) (t : ℝ) :\n    Fin (N + 1) → ℝ :=\n  (Real.gaussianGramMatrix N t)⁻¹ *ᵥ gaussianInnerVec f N t"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

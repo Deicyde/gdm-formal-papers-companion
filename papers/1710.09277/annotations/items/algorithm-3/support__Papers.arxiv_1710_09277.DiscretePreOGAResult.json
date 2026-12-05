@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…utput bundle of Algorithm 3 (`\\label{poga}`, lines 729–753).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.DiscretePreOGAResult",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.DiscretePreOGAResult",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L862-L874"
+          },
+          "snippet": {
+            "line": 862,
+            "text": "structure DiscretePreOGAResult (m n : ℕ) where\n  /-- Selected first-coordinate poles $\\mathbf{a}$. -/\n  polesA : List (Metric.ball (0 : ℂ) 1)\n  /-- Selected second-coordinate poles $\\mathbf{b}$. -/\n  polesB : List (Metric.ball (0 : ℂ) 1)\n  /-- Set of distinct selected parameter pairs $\\mathbf{P}$. -/\n  selectedSet : Finset (Metric.ball (0 : ℂ) 1 × Metric.ball (0 : ℂ) 1)\n  /-- Orthonormalized Gram–Schmidt sequence $\\{\\xi_1, \\dots, \\xi_N\\}$. -/\n  orthonormalAtoms : List (Matrix (Fin m) (Fin n) ℂ)\n  /-- $N$-term Pre-OGA approximation $\\mathbf{F}_N$. -/\n  approx : Matrix (Fin m) (Fin n) ℂ\n  /-- Residual matrix $r_N = \\mathbf{F} - \\mathbf{F}_N$. -/\n  residual : Matrix (Fin m) (Fin n) ℂ"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

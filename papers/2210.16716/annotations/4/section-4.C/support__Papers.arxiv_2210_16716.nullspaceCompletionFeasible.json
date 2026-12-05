@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section IV-C (`\\label{prop2}`, `\\eqref{P1_opt}`): `reconstructBlockCov`, `nullspaceCompletionFeasible`, `prop2_optimal_iff_nullspaceCompletionFeasible`, `exists_prop2_optimal_of_slater`, `compositeNullity_eq_zero_of_posDef`, `unique_optimal_eq_dualOptCovZeroExt_of_posDef`, `achievableRate_reconstructBlockCov_eq_zeroEx…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.nullspaceCompletionFeasible",
+        "module": "Papers.arxiv_2210_16716.PrimalSolution"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.nullspaceCompletionFeasible",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1006-L1013",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/PrimalSolution.lean"
+          },
+          "snippet": {
+            "line": 1006,
+            "text": "def nullspaceCompletionFeasible {NID NEH M : ℕ} (NS : ℕ)\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    (theta : ℝ) (alpha : ℂ) (L : ℕ) (sigmaSSq sigmaIDSq P GammaEH GammaS : ℝ)\n    {D : Matrix (Fin M) (Fin M) ℂ} (hDh : D.IsHermitian) :\n    Set (Matrix (Fin (compositeRank hDh)) (Fin (compositeNullity hDh)) ℂ ×\n      Matrix (Fin (compositeNullity hDh)) (Fin (compositeNullity hDh)) ℂ) :=\n  {p | reconstructBlockCov hDh (dualSubspaceOptCov H_ID sigmaIDSq hDh) p.1 p.2 ∈\n    p1SchurFeasible NS H_EH theta alpha L sigmaSSq P GammaEH GammaS}",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

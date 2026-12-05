@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.IsPathSegment",
+        "module": "Papers.arxiv_0902_3485.Model"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.IsPathSegment",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L832-L840"
+          },
+          "snippet": {
+            "line": 832,
+            "text": "structure IsPathSegment (S₀ : Finset V) (ps : List V) : Prop where\n  /-- Vertices along the path segment are pairwise distinct. -/\n  nodup : ps.Nodup\n  /-- No vertex on the path segment is an initial seed. -/\n  disjoint_seed : ∀ v ∈ ps, v ∉ S₀\n  /-- Consecutive vertices along `ps` are adjacent in `G`. -/\n  chain : ps.IsChain G.Adj\n  /-- Every vertex on the path segment has degree at most `2` in `G`. -/\n  deg_le_two : ∀ v ∈ ps, G.degree v ≤ 2"
+          }
+        }
+      }
+    }
+  ]
+}

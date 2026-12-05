@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…he element $\\mathrm{Has}\\,\\overrightarrow{a} \\in \\mathbb{Z}[\\mathfrak{N}]$ whose `p`-coordinate is `hasSubword cs p a` (Definition 4.1(b)).” GDM's correspondence table lists it as: Sections 2–6 definitions (Definitions 2.1, 2.2, 3.1, 3.2, 3.4, 4.1).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.hasVec",
+        "module": "Papers.arxiv_1603_03138.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.hasVec",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1322-L1323"
+          },
+          "snippet": {
+            "line": 1322,
+            "text": "noncomputable def hasVec (a : List B) : conjBraidPairs cs →₀ ℤ :=\n  Finsupp.ofSupportFinite (fun p ↦ hasSubword cs p a) (finite_support_hasSubword cs a)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

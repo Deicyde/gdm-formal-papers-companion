@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README says: “`turan_bound_counterexample` and `turan_bound` (Lemma 9)” GDM's formalization note: **Lemma 9 (`eckhoff.tex:420-424`)**:",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.turan_bound_counterexample",
+        "module": "Papers.arxiv_1009_2384.UpperBoundLemmas"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.turan_bound_counterexample"
+          },
+          "destination": {
+            "fragment": "L65-L107"
+          },
+          "snippet": {
+            "line": 65,
+            "text": "theorem turan_bound_counterexample :\n    ∃ (V : Type) (_ : Fintype V) (_ : DecidableEq V) (s l : ℕ)\n      (H : TauCeti.UniformHypergraph s V),\n      2 ≤ s ∧ s < l ∧ l ≤ Fintype.card V ∧\n      (#H.edges : ℝ) <\n        (((l - 1).choose (s - 1) : ℝ))⁻¹ *\n          ((Fintype.card V - l + 1 : ℝ) / (Fintype.card V - s + 1 : ℝ)) *\n          ((#H.edges).choose s : ℝ) ∧\n      H.indepNum < l ∧ ¬ ∃ I : Finset V, #I = l ∧ H.IsStrongIndep I := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

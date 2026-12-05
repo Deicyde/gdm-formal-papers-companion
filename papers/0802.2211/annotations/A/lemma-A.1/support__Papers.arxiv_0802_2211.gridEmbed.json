@@ -1,0 +1,28 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.gridEmbed",
+        "module": "Papers.arxiv_0802_2211.NLSLatticeRescaling"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.gridEmbed",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L363-L392",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/NLSLatticeRescaling.lean"
+          },
+          "snippet": {
+            "line": 363,
+            "text": "def gridEmbed (N : ℕ) {r σ : ℝ} (hr : 1 / 2 < r) (hσ : 0 ≤ σ) :\n    AnalyticCircleSobolev r σ →L[ℝ] PhaseSpace N r σ :=\n  LinearMap.mkContinuous\n    { toFun := fun u ↦ ⟨restrictFn N r σ hr hσ u, restrictFn N r σ hr hσ ((-Complex.I) • u)⟩\n      map_add' := fun u v ↦ by\n        ext k <;> simp only [PhaseSpace.add_fst, PhaseSpace.add_snd, smul_add, restrictFn_add,\n          WeightedSeq.add_coeff]\n      map_smul' := fun c u ↦ by\n        ext k\n        · simp only [PhaseSpace.smul_fst, RingHom.id_apply, restrictFn_smul,\n            WeightedSeq.smul_coeff]\n        · have hsm : (-Complex.I) • ((c : ℂ) • u) = c • ((-Complex.I) • u) := by\n            rw [← Complex.coe_smul c, smul_comm]\n          rw [← Complex.coe_smul c u]\n          simp only [PhaseSpace.smul_snd, RingHom.id_apply, hsm, restrictFn_smul,\n            WeightedSeq.smul_coeff] }\n    (Real.sqrt 2 * restrictConst r) fun u ↦ by\n      have h1 : ‖restrictFn N r σ hr hσ u‖ ≤ restrictConst r * ‖u‖ := norm_restrictFn_le N hr hσ u\n      have h2 : ‖restrictFn N r σ hr hσ ((-Complex.I) • u)‖ ≤ restrictConst r * ‖u‖ := by\n        refine (norm_restrictFn_le N hr hσ _).trans_eq ?_\n        rw [norm_smul, norm_neg, Complex.norm_I, one_mul]\n      have hsq : ‖(⟨restrictFn N r σ hr hσ u, restrictFn N r σ hr hσ ((-Complex.I) • u)⟩ :\n            PhaseSpace N r σ)‖ ^ 2 ≤ (Real.sqrt 2 * restrictConst r * ‖u‖) ^ 2 := by\n        rw [PhaseSpace.norm_sq_eq, mul_pow, mul_pow, Real.sq_sqrt zero_le_two]\n        have := pow_le_pow_left₀ (norm_nonneg _) h1 2\n        have := pow_le_pow_left₀ (norm_nonneg _) h2 2\n        linarith\n      exact (pow_le_pow_iff_left₀ (norm_nonneg _)\n        (mul_nonneg (mul_nonneg (Real.sqrt_nonneg _) (restrictConst_pos hr).le) (norm_nonneg _))\n        two_ne_zero).1 hsq",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

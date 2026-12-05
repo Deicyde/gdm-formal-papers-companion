@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…oss of observability under symmetric perturbation `G₀_ex` (Example 3.1, `JaZw20.tex:365-379`).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2104_12364.example_loss_of_observability",
+        "module": "Papers.arxiv_2104_12364.Section5Main"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2104_12364.example_loss_of_observability",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L262-L531"
+          },
+          "snippet": {
+            "line": 262,
+            "text": "theorem example_loss_of_observability :\n    A_ex + A_exᴴ = -(C_exᴴ * C_ex) ∧\n      S_ex.IsUniformlyExponentiallyStable ∧\n      IsExactObservableFiniteTime S_ex hS_ex_lin C_obs_ex ∧\n      IsExactObservableInfiniteTime S_ex hS_ex_lin C_obs_ex ∧\n      S_ex_pert.IsUniformlyExponentiallyStable ∧\n      ¬ IsApproxObservableInfiniteTime S_ex_pert hS_ex_pert_lin C_obs_ex_pert := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

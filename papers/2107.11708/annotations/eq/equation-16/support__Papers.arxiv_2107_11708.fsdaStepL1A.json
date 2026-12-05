@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.fsdaStepL1A",
+        "module": "Papers.arxiv_2107_11708.FSDA"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.fsdaStepL1A"
+          },
+          "destination": {
+            "fragment": "L1076-L1079"
+          },
+          "snippet": {
+            "line": 1076,
+            "text": "noncomputable def fsdaStepL1A (s : BandedLRState N ma₁ ma₂ mg mh) :\n    Matrix (Fin N) (Fin (ma₁ + (mg + mh) + ma₁)) ℝ :=\n  finFromCols (finFromCols s.l1A (finFromCols (fsdaDAGH s.dA s.dG s.dH * s.lG)\n    (fsdaDAGHG s.dA s.dG s.dH * s.lH))) (fsdaDAGH s.dA s.dG s.dH * s.l1A)"
+          }
+        }
+      }
+    }
+  ]
+}

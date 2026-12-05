@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Example 7.27 (part 1)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.commutant_top_eq_scalars",
+        "module": "Papers.arxiv_1807_02533.Commutants"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.commutant_top_eq_scalars",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L631-L660"
+          },
+          "snippet": {
+            "line": 631,
+            "text": "theorem commutant_top_eq_scalars {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]\n    [CompleteSpace H] (T : H →L[ℂ] H) :\n    T ∈ commutantSubalgebra (H →L[ℂ] H) Set.univ ↔\n      ∃ c : ℂ, T = c • ContinuousLinearMap.id ℂ H := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

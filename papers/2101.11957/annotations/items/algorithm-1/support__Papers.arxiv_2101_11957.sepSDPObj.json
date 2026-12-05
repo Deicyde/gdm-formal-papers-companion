@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “**Probing-power complement matrix, SDP convexity, and Algorithm 1**: `Papers.arxiv_2101_11957.steeringComplementMat`, `Papers.arxiv_2101_11957.isHermitian_steeringComplementMat`, `Papers.arxiv_2101_11957.posSemidef_steeringComplementMat`, `Papers.arxiv_2101_11957.steeringComplementMat_mulVec_self`, `Papers.arxiv_2101_…” GDM's correspondence table lists it as: Section IV.A (Eqs. (11)–(18), Algorithm 1). GDM's formalization notes: All entries below apply strictly to the compiled LaTeX source `access.tex` of `arXiv:2101.11957v1` prior to `\\end{document}` and excluding commented-out material. Entries 1, 2, 4, and 5 document repairable algebraic/typographical discrepancies or implicit convention clarifications accompanied by compiling Lean 4 counterexamples and proved repaired statements. Entry 3 documents a refutation of the claimed equivalence between Eq. (16) and the convex SDP Eq. (18) under the inequality constraint $\\mathrm{tr}(\\mathbf{P}\\mathbf{P}^H) \\le P_{\\mathrm{c}}$: enforcing trace equality $\\mathrm{tr}(\\mathbf{P}\\mathbf{P}^H) = P_{\\mathrm{c}}$ restores equivalence only on the non-convex boundary sphere, so under the SDP inequality constraint Algorithm 1 is monotone for the penalized objective `sepPenalizedObjective` rather than for `sepObjective` in general. ¶ **Verified boundary equivalence and Algorithm 1 guarantees**: `sepSDPObj_eq_sepWMMSEObj_add` and `sepSDPObj_eq_on_trace_eq` (exact equivalence on the non-convex boundary $\\mathrm{tr}(\\mathbf{P}\\mathbf{P}^H) = P_{\\mathrm{c}}$), `monotone_sepPenalizedObjective_wmmseSdpIter` (unconditional monotonicity of `sepPenalizedObjective` along Algorithm 1), and `sepObjective_wmmseSdpStep_le_of_trace_le` (conditional improvement of `sepObjective` whenever communication trace does not decrease) ([`SeparatedWMMSE.lean`](Papers/arxiv_2101_11957/SeparatedWMMSE.lean)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sepSDPObj",
+        "module": "Papers.arxiv_2101_11957.SeparatedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sepSDPObj",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L723-L728",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/SeparatedWMMSE.lean"
+          },
+          "snippet": {
+            "line": 723,
+            "text": "noncomputable def sepSDPObj {Ntr Ntc K : ℕ} (ρ : ℝ) (μ : Fin K → ℝ)\n    (h : Fin K → Fin Ntc → ℂ) (f : Fin K → Fin Ntr → ℂ)\n    (a₁ : Fin Ntr → ℂ) (a₂ : Fin Ntc → ℂ) (P : Matrix (Fin Ntc) (Fin K) ℂ)\n    (Rx : Matrix (Fin Ntr) (Fin Ntr) ℂ) (w : Fin K → ℝ) (g : Fin K → ℂ) : ℝ :=\n  ρ * (∑ k : Fin K, μ k * sepAugWMSE h f P Rx k (w k) (g k)) +\n    ((steeringComplementMat a₂ * (P * Pᴴ)).trace).re - sepRadarProbingPower a₁ Rx",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

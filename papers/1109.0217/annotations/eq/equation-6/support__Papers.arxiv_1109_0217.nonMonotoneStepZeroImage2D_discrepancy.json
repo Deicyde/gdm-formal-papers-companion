@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “**Initial-step ($i = 0$) cardinality non-monotonicity (Eq. (6), Eq. (13), Theorem 1)**: At $i = 0$, plateau pixels $j \\notin \\Lambda^{(0)}$ with $m_0 < f^{(0)}_j < M_0$ enter $\\Lambda^{(1)}$, so $|\\Lambda^{(0)}| < |\\Lambda^{(1)}|$ can occur even when `literalPaperThresholdStep` and `contrastThresholdStep` coincide eve…” GDM's formalization note: ### 2. Initial-Step ($i = 0$) Candidate-Boundary Cardinality Non-Monotonicity (Eq. (6), Eq. (13), and Theorem 1, lines 391, 468, 546–559)",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.nonMonotoneStepZeroImage2D_discrepancy",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.nonMonotoneStepZeroImage2D_discrepancy",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L896-L945"
+          },
+          "snippet": {
+            "line": 896,
+            "text": "theorem nonMonotoneStepZeroImage2D_discrepancy :\n    let Λ₀ := initialBoundarySet2D (3 / 1000) nonMonotoneStepZeroImage2D\n    HasUnitDynamicRange nonMonotoneStepZeroImage2D ∧\n      (∃ p, nonMonotoneStepZeroImage2D p = 0) ∧ (∃ p, nonMonotoneStepZeroImage2D p = 1) ∧\n      Λ₀.Nonempty ∧\n      boundaryAlpha Λ₀ nonMonotoneStepZeroImage2D = 2 / 5 ∧\n      boundaryMin Λ₀ nonMonotoneStepZeroImage2D = 2 / 5 ∧\n      boundaryMax Λ₀ nonMonotoneStepZeroImage2D = 3 / 5 ∧\n      boundaryBeta Λ₀ nonMonotoneStepZeroImage2D = 3 / 5 ∧\n      literalPaperThresholdStep Λ₀ nonMonotoneStepZeroImage2D =\n        contrastThresholdStep Λ₀ nonMonotoneStepZeroImage2D ∧\n      Λ₀.card = 15 ∧ (nextBoundarySet Λ₀ nonMonotoneStepZeroImage2D).card = 24 ∧\n      Λ₀.card < (nextBoundarySet Λ₀ nonMonotoneStepZeroImage2D).card := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

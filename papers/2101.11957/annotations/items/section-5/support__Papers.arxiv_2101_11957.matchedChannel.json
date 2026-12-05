@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section V preamble: `matchedChannel`, `matchedChannel_finSumFinEquiv`, `embedCommPrecoder`.” GDM's correspondence table lists it as: Section V (Figs. 2–4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.matchedChannel",
+        "module": "Papers.arxiv_2101_11957.Baselines"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.matchedChannel",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L95-L97",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/Baselines.lean"
+          },
+          "snippet": {
+            "line": 95,
+            "text": "def matchedChannel {Ntr Ntc K : ℕ} (f : Fin K → Fin Ntr → ℂ) (h : Fin K → Fin Ntc → ℂ) :\n    Fin K → Fin (Ntr + Ntc) → ℂ :=\n  fun k i ↦ Sum.elim (f k) (h k) (finSumFinEquiv.symm i)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

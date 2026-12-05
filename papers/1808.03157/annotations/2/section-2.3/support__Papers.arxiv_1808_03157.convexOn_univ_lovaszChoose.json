@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 2.3 Lemmas 8–9”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.convexOn_univ_lovaszChoose",
+        "module": "Papers.arxiv_1808_03157.TechnicalLemmas"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.convexOn_univ_lovaszChoose",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L247-L270"
+          },
+          "snippet": {
+            "line": 247,
+            "text": "theorem convexOn_univ_lovaszChoose (k : ℕ) :\n    ConvexOn ℝ Set.univ (fun x ↦ lovaszChoose x k) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

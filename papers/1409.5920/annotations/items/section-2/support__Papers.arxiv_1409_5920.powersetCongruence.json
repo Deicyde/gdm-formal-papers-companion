@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 2, upper-interval and Boolean-case analysis on $E'$ and $F'$ (`arXiv:1409.5920v1`, lines 85, 89–90, 115–121): `powersetCongruence`, `powersetCongruence_bot`, `powersetAlgUpperCongrOrderIso`, `boolAtomAlgUpperCongrOrderIso`, `boolThetaPartition`, `boolAtomAlgEquivDistribAlgOfComplemented`, `boolAtomAlgCongrOrde…” GDM's correspondence table lists it as: Section 1 (*Introduction*, lines 32–73) & Section 2 setup (lines 74–108); Section 2 (*The Finite Algebras*, Theorem 1, lines 82–123); Section 2 (*The Finite Algebras*, Theorem 2, lines 124–172).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.powersetCongruence",
+        "module": "Papers.arxiv_1409_5920.CongruenceRepresentation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.powersetCongruence",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L739-L757",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1409.5920/Papers/arxiv_1409_5920/CongruenceRepresentation.lean"
+          },
+          "snippet": {
+            "line": 739,
+            "text": "def powersetCongruence (I : LowerSet P) : ternaryBinLanguage.Congruence (PowersetAlg P) :=\n  mkTernaryCongruenceOfComm\n    (fun X Y ↦ PowersetAlg.ext (powersetSharp_comm X.toSet Y.toSet))\n    (fun X Y ↦ PowersetAlg.ext (powersetDollar_comm X.toSet Y.toSet))\n    (fun X Y ↦ PowersetAlg.ext (Set.union_comm X.toSet Y.toSet))\n    (fun X Y ↦ symmDiff (maxSet X.toSet) (maxSet Y.toSet) ⊆ (I : Set P))\n    (by\n      exact ⟨fun _ ↦ by simp, fun h ↦ by rwa [symmDiff_comm],\n        fun h₁ h₂ ↦ (symmDiff_triangle _ _ _).trans (Set.union_subset h₁ h₂)⟩)\n    (fun Z {_ _} hXY ↦ by\n      rw [PowersetAlg.toSet_algSharp, PowersetAlg.toSet_algSharp,\n        maxSet_powersetSharp, maxSet_powersetSharp, powersetSharp_def, powersetSharp_def]\n      exact (symmDiff_inter_left_subset _ _ _).trans hXY)\n    (fun Z {_ _} hXY ↦ by\n      rw [PowersetAlg.toSet_algDollar, PowersetAlg.toSet_algDollar]\n      exact symmDiff_maxSet_powersetDollar_subset hXY)\n    (fun Z {_ _} hXY ↦ by\n      rw [PowersetAlg.toSet_algJoin, PowersetAlg.toSet_algJoin]\n      exact symmDiff_maxSet_union_subset hXY)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

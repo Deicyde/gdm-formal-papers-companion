@@ -1,0 +1,48 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 16,
+        "rect": [0.2037, 0.78199, 0.59259, 0.10269]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "remark-5.2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 17,
+        "rect": [0.2037, 0.12121, 0.59259, 0.01094]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "remark-5.2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.rem_no_uniform_converse_Icc",
+        "module": "Papers.arxiv_2610_27795.Concentration"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.rem_no_uniform_converse_Icc"
+          },
+          "destination": {
+            "fragment": "L480-L490"
+          },
+          "snippet": {
+            "line": 480,
+            "text": "theorem rem_no_uniform_converse_Icc :\n    ¬ ∃ ω : Set.Icc (0 : ℝ) 1 → ℝ,\n      (∀ t, 0 ≤ ω t) ∧\n      Tendsto (fun t : ℝ ↦ if h : t ∈ Set.Icc (0 : ℝ) 1 then ω ⟨t, h⟩ else 0) (𝓝[>] 0) (𝓝 0) ∧\n      ∀ X Y : MMClass, X.obsDist Y ≤ ω ⟨mmDFin X Y, mmDFin_nonneg X Y, mmDFin_le_one X Y⟩ := by"
+          }
+        }
+      }
+    }
+  ]
+}

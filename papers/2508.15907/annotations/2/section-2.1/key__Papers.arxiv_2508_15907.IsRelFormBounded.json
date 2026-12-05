@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “§2.1 `sec:setup`, `eq:relative-boundedness-assumption`, `eq:partition-function`, `eq:Gibbs-state`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.IsRelFormBounded",
+        "module": "Papers.arxiv_2508_15907.Defs"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.IsRelFormBounded",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L586-L592",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/Defs.lean"
+          },
+          "snippet": {
+            "line": 586,
+            "text": "def IsRelFormBounded (R : ℕ) (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n    (v : (x : Lattice D) → LocalAlg (latticeBall R x) q) (a : ℝ) : Prop :=\n  (∀ x, (v x).IsHermitian) ∧\n    ∀ (x : Lattice D) (ψ : EuclideanSpace ℂ (latticeBall R x → Fin q)),\n      ‖⟪ψ, (v x).toEuclideanLin ψ⟫_ℂ‖ ≤\n        (a / (#(latticeBall R (0 : Lattice D)) : ℝ)) *\n          (⟪ψ, (H0 h (latticeBall R x)).toEuclideanLin ψ⟫_ℂ).re"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.globalMinSet_absMulOneSubExpNeg",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.globalMinSet_absMulOneSubExpNeg",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L352-L364"
+          },
+          "snippet": {
+            "line": 352,
+            "text": "theorem globalMinSet_absMulOneSubExpNeg :\n    globalMinSet Set.univ absMulOneSubExpNeg = {0} := by"
+          }
+        }
+      }
+    }
+  ]
+}

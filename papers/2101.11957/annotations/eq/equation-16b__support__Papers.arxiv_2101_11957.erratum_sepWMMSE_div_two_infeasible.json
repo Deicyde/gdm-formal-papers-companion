@@ -1,0 +1,55 @@
+{
+  "id": "equation-16b",
+  "kind": "equation",
+  "note": "GDM's module doc says: “**Factor `Ntr / 2` in constraint (Eq. (16b))**: The intermediate WMMSE problem Eq. (16b) in Section IV.A writes $\\mathrm{diag}(\\mathbf{R}_{\\mathrm{x}}) = P_{\\mathrm{r}} \\mathbf{1} / (N_{\\mathrm{tr}} / 2)$ in place of the radar per-antenna power constraint $\\mathrm{diag}(\\mathbf{R}_{\\mathrm{x}}) = P_{\\mathrm{r}} \\mathb…” GDM's formalization notes: **Factor $N_{\\mathrm{tr}}/2$ in the intermediate separated radar power constraint** (Section IV.A, Eq. (16b), `arXiv:2101.11957v1`): ¶ **Discrepancy**: Eq. (16b) prints $\\mathrm{diag}(\\mathbf{R}_{\\mathrm{x}}) = \\frac{P_{\\mathrm{r}} \\mathbf{1}^{N_{\\mathrm{tr}} \\times 1}}{N_{\\mathrm{tr}}/2}$, whereas Problem (9b) (Section III, Eq. (9b)) and the SDP subproblem (Section IV.A, Eq. (18)) both enforce uniform per-antenna radar power $\\mathrm{diag}(\\mathbf{R}_{\\mathrm{x}}) = \\frac{P_{\\mathrm{r}} \\mathbf{1}^{N_{\\mathrm{tr}} \\times 1}}{N_{\\mathrm{tr}}}$.",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.51273, 0.82198, 0.42708, 0.02641]
+      },
+      "title": "(16b)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-16b@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.erratum_sepWMMSE_div_two_infeasible",
+        "module": "Papers.arxiv_2101_11957.SeparatedWMMSE"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.erratum_sepWMMSE_div_two_infeasible",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1165-L1171",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/SeparatedWMMSE.lean"
+          },
+          "snippet": {
+            "line": 1165,
+            "text": "theorem erratum_sepWMMSE_div_two_infeasible :\n    ¬ ∃ Rx : Matrix (Fin 2) (Fin 2) ℂ,\n      (∀ i : Fin 2, Rx i i = ((1 / (2 : ℝ) : ℝ) : ℂ)) ∧\n        (∀ i : Fin 2, Rx i i = ((1 / ((2 : ℝ) / 2) : ℝ) : ℂ)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

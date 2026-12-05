@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “**Section IV.4, Proposition 2**, amalgamated codes $\\mathcal{C}_i$ + Note 3, and **Section IV / Figure 1** comparisons”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.isFeasiblePair_three_ap_of_ternary",
+        "module": "Papers.arxiv_2405_05845.AmalgamatedHamming"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.isFeasiblePair_three_ap_of_ternary",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L754-L757"
+          },
+          "snippet": {
+            "line": 754,
+            "text": "theorem isFeasiblePair_three_ap_of_ternary {a b c α β : ℝ} (hab : a ≠ b) (hbc : b - a = c - b)\n    (hfeas : IsFeasiblePair ({0, 1, -1} : Set ℝ) α β) :\n    IsFeasiblePair ({a, b, c} : Set ℝ) α β :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

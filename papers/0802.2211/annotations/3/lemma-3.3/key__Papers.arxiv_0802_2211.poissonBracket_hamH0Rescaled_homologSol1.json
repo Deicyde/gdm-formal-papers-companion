@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Lemma 3.3 (`j = 1`)” GDM's formalization note: **Homological inverse norm bounds (`L₀⁻¹` and `(L₀ + L₁)⁻¹`) and harmonic flow period** (`BambusiCaratiPenati.tex:947–1012` `Lemma 3.3`, `(3.32)`, `(3.34)`–`(3.40)`; `BambusiCaratiPenati.tex:1508` unnumbered display in the proof of `Lemma 3.7`, `arXiv:0802.2211v1`): Lemma `3.3` uses period `T = 1` instead of the true `2π`-period of `harmonicFlow` in `(3.34)`–`(3.40)`, concluding `‖L₀⁻¹‖ ≤ 1/2` (`(3.40)` and the unnumbered `‖X_{χ₁₀}‖ ≤ (1/2) ‖X_{H₁}‖` display in the proof of Lemma `3.7`) and `‖X_{(L₀ + L₁)⁻¹ f}‖ ≤ (1 / (2 (1 - 3 a))) ‖X_f‖` (`(3.32)`). Integrating over `[0, π]` via the half-period symmetry `Ψ^π(z) = -z` yields the unperturbed bounds `‖X_{L₀⁻¹ f}‖ ≤ (π / 2) ‖X_f‖` for degree `3` (`hamVecNorm_homologL0Inv1_le`) and `‖X_{L₀⁻¹ f}‖ ≤ (π / 4) ‖X_f‖` for degree `4` (`hamVecNorm_homologL0Inv2_le`). For the full perturbed inverse `(L₀ + L₁)⁻¹` across `0 ≤ a < 1 / 3`, centering the frequency split around the midpoint `(1 + √(1 + 4 a)) / 2` gives a convergent Neumann series with contraction ratio `q(a) = (3 π / 2) (√(1 + 4 a) - 1) / (√(1 + 4 a) + 1) < 1` (`homologicalRatio`) and `‖X_{(L₀ + L₁)⁻¹ f}‖ ≤ homologicalConst a * ‖X_f‖` (`hamVecNorm_homologSol1_le`, `hamVecNorm_homologSol2_le`), where `homologicalConst a = (π / (1 + √(1 + 4 a))) / (1 - (3 π / 2) (√(1 + 4 a) - 1) / (√(1 + 4 a) + 1))`. Moreover, at `a = 0, α = 1`, both `hamVecNorm (chi10PBC 1)` and `hamVecNorm (chi10Skew 1)` are at least `(2/3) ‖X_{H₁}‖` (`> (1/2) ‖X_{H₁}‖`). Verified in `Papers.arxiv_0802_2211.erratum_06_homological_inverse_norm_bound`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.poissonBracket_hamH0Rescaled_homologSol1",
+        "module": "Papers.arxiv_0802_2211.HomologicalEquation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.poissonBracket_hamH0Rescaled_homologSol1"
+          },
+          "destination": {
+            "fragment": "L1049-L1081"
+          },
+          "snippet": {
+            "line": 1049,
+            "text": "theorem poissonBracket_hamH0Rescaled_homologSol1 {N : ℕ} {s σ a : ℝ} (ha0 : 0 ≤ a)\n    (ha1 : a < 1 / 3) {f : PhaseSpace N s σ → ℝ} (hf : IsHomogHamClass N s σ 1 f)\n    (z : PhaseSpace N s σ) :\n    (phaseSymplecticForm N s σ).poissonBracket (hamH0Rescaled N s σ a ha0)\n      (homologSol1 ha0 ha1 hf) z = f z := by"
+          }
+        }
+      }
+    }
+  ]
+}

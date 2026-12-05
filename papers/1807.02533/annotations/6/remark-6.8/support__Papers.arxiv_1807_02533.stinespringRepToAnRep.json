@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…aithful forgetful functor from `StinespringRep X` to `AnRep A` (Remark 6.8).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stinespringRepToAnRep",
+        "module": "Papers.arxiv_1807_02533.UniversalProperties"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stinespringRepToAnRep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L244-L249"
+          },
+          "snippet": {
+            "line": 244,
+            "text": "def stinespringRepToAnRep {A : CAlg.{u}} (X : OCP.{u, v} A) :\n    StinespringRep X ⥤ AnRep.{u, v} A where\n  obj R := R.toAnRep\n  map f := f.toAnRepHom\n  map_id _ := AnRepHom.ext rfl rfl\n  map_comp _ _ := AnRepHom.ext rfl rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

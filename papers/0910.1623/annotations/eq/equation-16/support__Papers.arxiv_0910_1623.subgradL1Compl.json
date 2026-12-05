@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.subgradL1Compl",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.subgradL1Compl",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L698-L699"
+          },
+          "snippet": {
+            "line": 698,
+            "text": "def subgradL1Compl (T : Finset J) (b : J → 𝕜) : Set (J → 𝕜) :=\n  {g : J → 𝕜 | (∀ j ∈ T, g j = 0) ∧ ∀ j ∉ T, ‖g j‖ ≤ 1 ∧ RCLike.re (star (g j) * b j) = ‖b j‖}"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Section 1 classical bounds (`2^k n + o_k(n) ≤ r(B_n^{(k)}) ≤ 4^k n`) & clique reduction”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.offDiag_genBookGraph_ramsey_le_choose_mul",
+        "module": "Papers.arxiv_1808_03157.BoundsAndRemarks"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.offDiag_genBookGraph_ramsey_le_choose_mul",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L317-L321",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/BoundsAndRemarks.lean"
+          },
+          "snippet": {
+            "line": 317,
+            "text": "theorem offDiag_genBookGraph_ramsey_le_choose_mul (a b : ℕ) {n : ℕ} (hn : 1 ≤ n) :\n    edgeRamseyNumber₂ (genBookGraph a n) (genBookGraph b n) ≤ (a + b).choose a * n := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

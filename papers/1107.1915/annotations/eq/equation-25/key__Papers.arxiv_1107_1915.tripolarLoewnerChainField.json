@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Eq. (25) (`preprint_pre.tex:266-269`): `tripolarLoewnerChainField`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.tripolarLoewnerChainField",
+        "module": "Papers.arxiv_1107_1915.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.tripolarLoewnerChainField",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L315-L316",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/Defs.lean"
+          },
+          "snippet": {
+            "line": 315,
+            "text": "noncomputable def tripolarLoewnerChainField (ρ : ℝ → ℝ) (w : ℂ) : ℂ :=\n  (1 - w ^ 2) * ∫ x in (-1 : ℝ)..1, (ρ x : ℂ) / (w - (x : ℂ))"
+          }
+        }
+      }
+    }
+  ]
+}

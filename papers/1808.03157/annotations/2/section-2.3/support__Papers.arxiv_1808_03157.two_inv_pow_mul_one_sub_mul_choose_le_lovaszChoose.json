@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 2.3 Lemmas 8–9”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.two_inv_pow_mul_one_sub_mul_choose_le_lovaszChoose",
+        "module": "Papers.arxiv_1808_03157.TechnicalLemmas"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.two_inv_pow_mul_one_sub_mul_choose_le_lovaszChoose",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L957-L1006"
+          },
+          "snippet": {
+            "line": 957,
+            "text": "theorem two_inv_pow_mul_one_sub_mul_choose_le_lovaszChoose {k : ℕ} (hk : 1 ≤ k)\n    {ξ : ℝ} (hξ0 : 0 < ξ) (hξ1 : ξ < 1) {α : ℝ} (hα0 : 0 ≤ α) (hαξ : 4 * α < ξ)\n    {t : ℕ} (ht : ((1 + ξ) * (k : ℝ)) / (ξ - 4 * α) ≤ (t : ℝ)) :\n    (2 : ℝ)⁻¹ ^ k * (1 - (k : ℝ) * ξ) * (t.choose k : ℝ) ≤\n      lovaszChoose ((1 / 2) * (1 - 4 * α) * (t : ℝ)) k := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

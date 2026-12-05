@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.rankSplice",
+        "module": "Papers.arxiv_2609_29597.RouteTreesAndSplice"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.rankSplice",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1138-L1145"
+          },
+          "snippet": {
+            "line": 1138,
+            "text": "noncomputable def rankSplice {C : Type*} (I : RoutingInstance C) (t₁ t₂ : LCABST)\n    (r₁ r₂ : List C) (i₁ j₁ i₂ j₂ : ℕ) : WithTop ℝ :=\n  let pfx := .orig :: (r₁.take i₁).map Vertex.cust\n  let wnd := ((r₂.drop i₂).take (j₂ - i₂)).map Vertex.cust\n  let sfx := (r₁.drop j₁).map Vertex.cust ++ [Vertex.dest]\n  Papers.arxiv_2609_29597.rankSplice I.canonOriginChain t₁ t₂ r₁.length i₁ j₁ i₂ j₂\n    (I.canonBridge (pfx.getLast (List.cons_ne_nil _ _)) (wnd.head?.getD Vertex.dest))\n    (I.canonBridge ((pfx ++ wnd).getLast (by simp [pfx])) (sfx.head (by simp [sfx])))"
+          }
+        }
+      }
+    }
+  ]
+}

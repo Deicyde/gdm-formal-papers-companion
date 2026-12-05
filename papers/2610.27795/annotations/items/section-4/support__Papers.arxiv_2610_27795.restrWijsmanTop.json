@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.restrWijsmanTop",
+        "module": "Papers.arxiv_2610_27795.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.restrWijsmanTop",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L330-L331"
+          },
+          "snippet": {
+            "line": 330,
+            "text": "def restrWijsmanTop : TopologicalSpace DownwardFamily :=\n  (TopologicalSpace.NonemptyCloseds.wijsman MMClass).induced DownwardFamily.toCloseds"
+          }
+        }
+      }
+    }
+  ]
+}

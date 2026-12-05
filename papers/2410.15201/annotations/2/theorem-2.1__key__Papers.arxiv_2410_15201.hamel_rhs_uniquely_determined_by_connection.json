@@ -1,0 +1,56 @@
+{
+  "id": "theorem-2.1",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Sharp Theorem 2.1 (Forward Determinacy, `thm:uniqueA`, `main.tex:262-265`)”",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.11329, 0.09343, 0.7756, 0.07239]
+      },
+      "title": "Theorem 2.1 (printed Definition 2.1)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.hamel_rhs_uniquely_determined_by_connection",
+        "module": "Papers.arxiv_2410_15201.LieReductionAndIdentifiability"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.hamel_rhs_uniquely_determined_by_connection",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L595-L647",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2410.15201/Papers/arxiv_2410_15201/LieReductionAndIdentifiability.lean"
+          },
+          "snippet": {
+            "line": 595,
+            "text": "theorem hamel_rhs_uniquely_determined_by_connection {ιr ιg : Type*}\n    [Fintype ιr] [Fintype ιg] [DecidableEq ιr] [DecidableEq ιg]\n    (L : ((ιr ⊕ ιg → ℝ) × (ιr ⊕ ιg → ℝ)) → ℝ)\n    (ψ_G : (ιg → ℝ) → Matrix ιg ιg ℝ)\n    {𝒜₁ 𝒜₂ : ((ιr ⊕ ιg) → ℝ) → Matrix ιg ιr ℝ}\n    {q : (ιr ⊕ ιg) → ℝ} (hgerm : 𝒜₁ =ᶠ[𝓝 q] 𝒜₂) :\n    adaptedFrameMatrix ψ_G 𝒜₁ q = adaptedFrameMatrix ψ_G 𝒜₂ q ∧\n      (∀ (j i m : ιr ⊕ ιg),\n        structureCoeff (adaptedFrameMatrix ψ_G 𝒜₁) j i m q =\n          structureCoeff (adaptedFrameMatrix ψ_G 𝒜₂) j i m q) ∧\n      (∀ (dr : ιr → ℝ) (Ω : ιg → ℝ) (m : ιr ⊕ ιg),\n        velPartial (reducedLagrangian L (adaptedFrameMatrix ψ_G 𝒜₁)) m q (Sum.elim dr Ω) =\n          velPartial (reducedLagrangian L (adaptedFrameMatrix ψ_G 𝒜₂)) m q (Sum.elim dr Ω)) ∧\n      (∀ (dr : ιr → ℝ) (Ω : ιg → ℝ) (i : ιr ⊕ ιg),\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.isLeast_range_sharedMSE",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.isLeast_range_sharedMSE",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L234-L237"
+          },
+          "snippet": {
+            "line": 234,
+            "text": "theorem isLeast_range_sharedMSE {Nt K : ℕ} (hcheck : Fin K → Fin Nt → ℂ)\n    (Pcheck : Matrix (Fin Nt) (Fin K) ℂ) (k : Fin K) :\n    IsLeast (Set.range (sharedMSE hcheck Pcheck k)) (sharedMinMSE hcheck Pcheck k) :="
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 2, Theorem 4 (lines 866–885): `modifiedDirichletEulerPoly_add_natCast_shifted`, `modifiedDirichletEulerPoly_add_natCast_dvd`, `modifiedDirichletEulerPoly_add_natCast_dvd_qInt`, `modifiedEulerPoly_add_natCast`, `exists_counterexample_difference_theorem_not_dvd`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.exists_counterexample_difference_theorem_not_dvd",
+        "module": "Papers.arxiv_1201_5490.Combinatorial"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.exists_counterexample_difference_theorem_not_dvd",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L409-L459",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/Combinatorial.lean"
+          },
+          "snippet": {
+            "line": 409,
+            "text": "theorem exists_counterexample_difference_theorem_not_dvd :\n    ∃ (hp2 : (5 : ℕ) ≠ 2) (d : ℕ) (hd : Odd d) (χ : DirichletCharacter ℂ_[5] d)\n      (q q_α w : ℂ_[5]) (hq : ‖q - 1‖ < 1) (hq_α : ‖q_α - 1‖ < 1) (hw : ‖w - 1‖ < 1)\n      (m n : ℕ),\n      χ.IsPrimitive ∧ χ.conductor = d ∧ ‖1 - q‖ < Padic.expRadius 5 ∧ q_α = q ∧ q_α ≠ 1 ∧\n        IsPRootOfUnity 5 w ∧ 1 ≤ n ∧ ¬ d ∣ n ∧\n        w ^ n * modifiedDirichletEulerPoly 5 hp2 hd χ q q_α w hq hq_α hw m (n : ℤ_[5]) +\n            (-1 : ℂ_[5]) ^ (n - 1) *\n              modifiedDirichletEulerNumber 5 hp2 hd χ q q_α w hq hq_α hw m ≠\n          QAnalogue.qInt q 2 * ∑ l ∈ Finset.range n,\n            (-1 : ℂ_[5]) ^ (n - 1 - l) * χ l * w ^ l *\n              PadicInt.padicQBracket 5 q_α hq_α l ^ m := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

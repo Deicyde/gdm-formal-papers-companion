@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section IV (`\\eqref{dualfunc_p}`, `(D1)`): `compositeMatrix`, `p1Lagrangian`, `p1DualFunc`, `p1DualDomain`, `p1DualOptVal`, `weak_duality_p1`.” GDM's correspondence table lists it as: Sections IV & IV-A (Eqs. (11)–(16)); Sections IV & IV-A (Lemma 1, Eq. (13); Eqs. (18)–(21)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.p1DualFunc",
+        "module": "Papers.arxiv_2210_16716.DualSubspace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.p1DualFunc",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L266-L271",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/DualSubspace.lean"
+          },
+          "snippet": {
+            "line": 266,
+            "text": "noncomputable def p1DualFunc {NID NEH M : ℕ} (NS : ℕ)\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    (theta : ℝ) (alpha : ℂ) (L : ℕ) (sigmaSSq sigmaIDSq P GammaEH GammaS : ℝ)\n    (lam nu : ℝ) (Z : Matrix (Fin 2) (Fin 2) ℂ) : ℝ :=\n  sSup ((fun S ↦ p1Lagrangian NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P\n    GammaEH GammaS S lam nu Z) '' {S | S.PosSemidef})"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.totalLatency",
+        "module": "Papers.arxiv_2602_17123.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.totalLatency",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L579-L581"
+          },
+          "snippet": {
+            "line": 579,
+            "text": "noncomputable def totalLatency (fL p : Fin K → ℝ) (cfg : StarRisConfig N) (fS : Fin K → ℝ)\n    (k : Fin K) : ℝ :=\n  localLatency net fL k + commLatency net p cfg k + edgeLatency net fS k"
+          }
+        }
+      }
+    }
+  ]
+}

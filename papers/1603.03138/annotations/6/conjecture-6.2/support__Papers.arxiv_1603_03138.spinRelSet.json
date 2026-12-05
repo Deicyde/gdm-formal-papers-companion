@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…extension group $W'$ on generators `Option B`, where `some i` represents the simple reflection `cs.simple i` and `none` represents the central involution `q` (Conjecture 6.2).” GDM's correspondence table lists it as: Section 6 (Conjectures 6.1, 6.2; Equation (20)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.spinRelSet",
+        "module": "Papers.arxiv_1603_03138.SpinExtension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.spinRelSet",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L112-L123"
+          },
+          "snippet": {
+            "line": 112,
+            "text": "def spinRelSet (cs : CoxeterSystem M W) (cSign : braidPairs cs → ℤˣ) :\n    Set (FreeGroup (Option B)) :=\n  {r | (∃ i : B, r = (FreeGroup.of (some i)) ^ 2) ∨\n       r = (FreeGroup.of (none : Option B)) ^ 2 ∨\n       (∃ i : B, r = FreeGroup.of none * FreeGroup.of (some i) *\n         (FreeGroup.of (some i) * FreeGroup.of none)⁻¹) ∨\n       (∃ (i j : B) (hij : i ≠ j) (hM : M i j ≠ 0),\n         r = (FreeGroup.of (some i) * FreeGroup.of (some j)) ^ (M i j) *\n           (if cSign ⟨(cs.simple i, cs.simple j),\n             (simple_mem_braidPairs_iff cs).mpr ⟨hij, hM⟩⟩ = 1\n           then (1 : FreeGroup (Option B))\n           else FreeGroup.of none)⁻¹)}"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

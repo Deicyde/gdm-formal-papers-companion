@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Equation (5) and Gaussian-derivative series (lines 255--263, 319--375): `Real.hermiteDerivCoeff`, `Real.hermiteDerivCoeff_eq_paperHermiteCoeff`, `Real.hermiteDerivCoeff_mul_iteratedDeriv_exp_neg_sq`, `MeasureTheory.tendsto_hermiteDerivCoeff_sum_of_memLp`, `MeasureTheory.tendsto_indicator_Icc_lp`, `MeasureTheory.tendst…” GDM's correspondence table lists it as: §2 (Hermite orthogonality and expansion, Equations (3)–(5)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.tendsto_indicator_Icc_lp",
+        "module": "Papers.arxiv_0805_3795.HermiteExpansion"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.tendsto_indicator_Icc_lp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L993-L1042"
+          },
+          "snippet": {
+            "line": 993,
+            "text": "theorem tendsto_indicator_Icc_lp (f : Lp ℝ 2 (volume : Measure ℝ)) :\n    Tendsto\n      (fun M : ℝ ↦\n        ((Lp.memLp f).indicator\n          (measurableSet_Icc (a := -M) (b := M)).nullMeasurableSet).toLp\n          (Set.indicator (Icc (-M) M) (f : ℝ → ℝ)))\n      atTop (𝓝 f) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

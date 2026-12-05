@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 4 (``, ``, ``): `theta1`, `theta2`, `theta3`, `theta4`, `theta5`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.theta4",
+        "module": "Papers.arxiv_2106_11577.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.theta4",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1200-L1202",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/Defs.lean"
+          },
+          "snippet": {
+            "line": 1200,
+            "text": "noncomputable def theta4 (p : ℕ) (νg κg ε0 R : ℝ) : ℝ :=\n  Real.sqrt (p : ℝ) * νg * κg ^ 2 +\n    (1 + Real.sqrt (p : ℝ) * κg ^ 2) * kappa2 p νg κg ε0 R",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 1 (Equation (2)): divided backward-difference expansion of Gaussian derivatives via `MeasureTheory.gaussianTranslateLp`, `MeasureTheory.gaussianDerivLp`, and `MeasureTheory.exists_norm_gaussianDerivLp_sub_backward_diff_lt`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.gaussianTranslateLp",
+        "module": "Papers.arxiv_0805_3795.FiniteDifference"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.gaussianTranslateLp",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L283-L284",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0805.3795/Papers/arxiv_0805_3795/FiniteDifference.lean"
+          },
+          "snippet": {
+            "line": 283,
+            "text": "noncomputable def gaussianTranslateLp (s : ℝ) : Lp ℝ 2 (volume : Measure ℝ) :=\n  (Real.memLp_gaussianTranslate s 2).toLp (fun x : ℝ ↦ Real.exp (-(x - s) ^ 2))"
+          }
+        }
+      }
+    }
+  ]
+}

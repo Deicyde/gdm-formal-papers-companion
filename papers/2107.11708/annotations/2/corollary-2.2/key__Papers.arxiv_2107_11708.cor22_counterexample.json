@@ -1,0 +1,29 @@
+{
+  "note": "GDM's module doc says: “Corollary 2.2 counterexample and repaired theorem (`HrGH.tex` lines 545--564): `cor22DA0`, `cor22L10`, `cor22L20`, `cor22DG0`, `cor22DH0`, `cor22WitnessInit`, `cor22Witness_hypotheses`, `cor22XDVal`, `cor22SDVal`, `cor22XD`, `cor22_counterexample`, `cor22_repaired`.” GDM's formalization notes: ### 1. Corollary 2.2 (`HrGH.tex` lines 545–564): Banded/Low-Rank Rates and Growing Factor Dimensions ¶ #### Literal statement Under Theorem 2.1 (`X, Y > 0` solving DARE and dual DARE, `ρ(S) < 1`, `ρ(T) < 1`) with splittings `X = D^X + L^X K^X (L^X)ᵀ` and `Y = D^Y + L^Y K^Y (L^Y)ᵀ`, Corollary 2.2 states:",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.cor22_counterexample",
+        "module": "Papers.arxiv_2107_11708.ErrataConvergence"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.cor22_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L523-L672",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/ErrataConvergence.lean"
+          },
+          "snippet": {
+            "line": 523,
+            "text": "theorem cor22_counterexample :\n    let s := fsdaStateSeq cor22WitnessInit\n    let S := sdaClosedLoopS cor22WitnessInit.toA cor22WitnessInit.toG 1\n    let T := sdaClosedLoopT cor22WitnessInit.toA cor22WitnessInit.toH 1\n    S.realSpectralRadius <\n      Filter.limsup (fun k : ℕ ↦ ((s k).dA.l1OpNorm) ^ ((1 : ℝ) / (2 ^ k : ℝ))) atTop ∧\n    T.realSpectralRadius <\n      Filter.limsup (fun k : ℕ ↦\n        (((s k).l1A * (s k).kA * (s k).l2Aᵀ).l1OpNorm) ^ ((1 : ℝ) / (2 ^ k : ℝ))) atTop ∧\n    (Tendsto (fun k ↦ (s k).dH) atTop (𝓝 cor22XD) ∧\n      cor22XD ≠ (1 : Matrix (Fin 2) (Fin 2) ℝ)) ∧\n    (Tendsto (fun k ↦ (s k).dG) atTop (𝓝 cor22XD) ∧\n      cor22XD ≠ (1 : Matrix (Fin 2) (Fin 2) ℝ)) ∧\n    (∀ D_X : Matrix (Fin 2) (Fin 2) ℝ, S.realSpectralRadius ^ 2 <\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

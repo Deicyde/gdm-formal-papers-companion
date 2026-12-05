@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 4, Eq. (4.1) (lines 1296–1305) and Theorem 10 first equality (lines 1390–1395): `padicEulerLFunction`, `padicEulerLFunction_eq_sum_Icc`, `padicEulerLFunctionNormalized`, `summable_padicEulerLFunction_term`, `exists_powerSeries_padicEulerLFunction`, `continuousOn_padicEulerLFunction`.” GDM's formalization notes: Eq. (4.1) (lines 1295–1302) sums over $0 \\le a < F$ and Theorem 10 (lines 1382–1396) sums over $1 \\le a \\le F$, omitting the $p \\nmid a$ restriction required for $\\langle a \\rangle_{q^\\alpha}$ to lie in $1 + p\\mathbb{Z}_p$ and for the Euler factor at $p$ to be removed. ¶ Omitted $p \\nmid a$ filter in Eq. (4.1) and Theorem 10: [`exists_counterexample_eq24_unfiltered`](Papers/arxiv_1201_5490/PadicLCounterexamples.lean).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.exists_powerSeries_padicEulerLFunction",
+        "module": "Papers.arxiv_1201_5490.PadicLFunction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.exists_powerSeries_padicEulerLFunction",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L505-L544",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/PadicLFunction.lean"
+          },
+          "snippet": {
+            "line": 505,
+            "text": "theorem exists_powerSeries_padicEulerLFunction {p : ℕ} [Fact p.Prime] (hp2 : p ≠ 2)\n    {K : Type*} [NormedField K] [IsUltrametricDist K] [NormedAlgebra ℚ_[p] K] [CompleteSpace K]\n    {f : ℕ} (χ : DirichletCharacter K f) (q q_α w : K) (hq : ‖q - 1‖ < 1)\n    (hq_α : ‖1 - q_α‖ ≤ (p : ℝ)⁻¹) (hw : ‖w - 1‖ < 1) {F : ℕ} (hpF : p ∣ F) :\n    ∃ G : PowerSeries K,\n      (∀ r : ℝ, 0 ≤ r → r < washingtonRadius p → PowerSeries.IsBoundedPadic r G) ∧\n        ∀ s ∈ washingtonDisc p K,\n          HasSum (fun k : ℕ ↦ PowerSeries.coeff k G * s ^ k)\n            (padicEulerLFunction p hp2 χ q q_α w hq hq_α hw F s) ∧\n          PowerSeries.ultrametricEval G s =\n            padicEulerLFunction p hp2 χ q q_α w hq hq_α hw F s := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

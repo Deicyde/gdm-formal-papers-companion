@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Intro, § 3 & § 4 (`main.tex:132-174, 1156-1470`, Thms I–II)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.sylow_conj_and_card_dvd_of_highest_prime_pow",
+        "module": "Papers.arxiv_1608_08813.SylowCounting"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.sylow_conj_and_card_dvd_of_highest_prime_pow"
+          },
+          "destination": {
+            "fragment": "L904-L936",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/SylowCounting.lean"
+          },
+          "snippet": {
+            "line": 904,
+            "text": "theorem sylow_conj_and_card_dvd_of_highest_prime_pow {H : Type*} [Group H] [Finite H]\n    {p lam : ℕ} (hp : p.Prime) (hlam : p ^ lam ∣ Nat.card H)\n    (hmax : ¬ p ^ (lam + 1) ∣ Nat.card H) :\n    (∀ P Q : Subgroup H, Nat.card P = p ^ lam → Nat.card Q = p ^ lam →\n      ∃ g : H, MulAut.conj g • P = Q) ∧\n    Nat.card {P : Subgroup H | Nat.card P = p ^ lam} ≡ 1 [MOD p] ∧\n    Nat.card {P : Subgroup H | Nat.card P = p ^ lam} ∣ Nat.card H := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

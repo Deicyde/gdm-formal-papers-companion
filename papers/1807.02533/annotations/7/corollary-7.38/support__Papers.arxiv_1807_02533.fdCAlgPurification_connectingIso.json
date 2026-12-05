@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…xplicit unitary-extension form of Corollary 7.38: for every finite-dimensional $C^*$-algebra `A` and finite-dimensional Hilbert spaces `K`, `S₁.hilbert`, `S₂.hilbert`, any two Stinespring representations `S₁,”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.fdCAlgPurification_connectingIso",
+        "module": "Papers.arxiv_1807_02533.FiniteDimPurification"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.fdCAlgPurification_connectingIso",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L447-L519",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/FiniteDimPurification.lean"
+          },
+          "snippet": {
+            "line": 447,
+            "text": "theorem fdCAlgPurification_connectingIso (A : CAlg.{u}) [FiniteDimensional ℂ A]\n    (K : Type (max u v)) [NormedAddCommGroup K] [InnerProductSpace ℂ K] [CompleteSpace K]\n    (φ : A →CP (K →L[ℂ] K))\n    (S₁ S₂ : StinespringRep.{u, v} (A := A) ⟨K, φ⟩)\n    [FiniteDimensional ℂ S₁.hilbert]\n    (hrep : UnitaryEquivReps S₁.rep S₂.rep) :\n    ∃ U : S₁.hilbert ≃ₗᵢ[ℂ] S₂.hilbert,\n      connectingPartialIsometry S₁ S₂ ≤\n        ⟨U.toLinearIsometry.toContinuousLinearMap, linearIsometryEquiv_isPartialIsometry U⟩ ∧\n      IsConnectingAnRepHom S₁ S₂ U.toLinearIsometry.toContinuousLinearMap := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

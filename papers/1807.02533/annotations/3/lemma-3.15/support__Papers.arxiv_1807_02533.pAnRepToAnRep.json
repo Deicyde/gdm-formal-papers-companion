@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Lemma 3.12, Lemma 3.13, Lemma 3.15: `instCategoryAnRep`, `instCategoryPAnRep`, `pAnRepToAnRep`, `anRepMap`, `pAnRepMap`, `AnRepFunctor`, `PAnRepFunctor`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pAnRepToAnRep",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pAnRepToAnRep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L205-L209"
+          },
+          "snippet": {
+            "line": 205,
+            "text": "noncomputable def pAnRepToAnRep (A : CAlg.{u}) : PAnRep.{u, v} A ⥤ AnRep.{u, v} A where\n  obj R := R.1\n  map f := f.toAnRepHom\n  map_id _ := rfl\n  map_comp _ _ := rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.maxCycleRangeLimit",
+        "module": "Papers.arxiv_2309_10721.CycleRangeStats"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.maxCycleRangeLimit",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L429-L430"
+          },
+          "snippet": {
+            "line": 429,
+            "text": "def maxCycleRangeLimit (k : ℕ) (hk : 0 < k) (μ : LocallyFiniteMeasure CycleSpace) : ℝ :=\n  (toIntegerPointMeasure (restrictCycleLevel k hk μ)).supAtom (cycleCoordRange k) 0"
+          }
+        }
+      }
+    }
+  ]
+}

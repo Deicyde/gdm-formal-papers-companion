@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedMMSEEqualizer",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedMMSEEqualizer",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L181-L184"
+          },
+          "snippet": {
+            "line": 181,
+            "text": "noncomputable def sharedMMSEEqualizer {Nt K : ℕ} (hcheck : Fin K → Fin Nt → ℂ)\n    (Pcheck : Matrix (Fin Nt) (Fin K) ℂ) (k : Fin K) : ℂ :=\n  Optimization.mmseOptEqualizer (sharedTotalRxPower hcheck Pcheck k)\n    (star (hcheck k) ⬝ᵥ (fun i ↦ Pcheck i k))"
+          }
+        }
+      }
+    }
+  ]
+}

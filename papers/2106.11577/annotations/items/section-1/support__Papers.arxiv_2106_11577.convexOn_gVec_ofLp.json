@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.convexOn_gVec_ofLp",
+        "module": "Papers.arxiv_2106_11577.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.convexOn_gVec_ofLp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L192-L215"
+          },
+          "snippet": {
+            "line": 192,
+            "text": "theorem convexOn_gVec_ofLp {C : Set (EuclideanSpace ℝ (Fin n))} {Pξ : Measure Ξ}\n    {G : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin p)} (hC : Convex ℝ C)\n    (hG_conv : ∀ i z, ConvexOn ℝ C fun x ↦ (G x z).ofLp i)\n    (hG_int : ∀ x ∈ C, Integrable (G x) Pξ) (i : Fin p) :\n    ConvexOn ℝ C fun x ↦ (gVec Pξ G x).ofLp i := by"
+          }
+        }
+      }
+    }
+  ]
+}

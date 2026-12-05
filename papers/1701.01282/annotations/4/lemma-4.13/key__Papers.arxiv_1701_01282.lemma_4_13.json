@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Lemma 4.13” GDM's correspondence table lists it as: Lemma 4.13 (`L813-857`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.lemma_4_13",
+        "module": "Papers.arxiv_1701_01282.CompletelyRegularStructure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.lemma_4_13"
+          },
+          "destination": {
+            "fragment": "L312-L353"
+          },
+          "snippet": {
+            "line": 312,
+            "text": "theorem lemma_4_13 [IsCompletelyRegularOrderedSemigroup S] :\n    IsLeastCompleteSemilatticeCongruence (greenJ (S := S)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.realFormVec",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.realFormVec",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1048-L1051"
+          },
+          "snippet": {
+            "line": 1048,
+            "text": "def realFormVec {K : ℕ} (v : Fin K → ℂ) : Fin (2 * K) → ℝ :=\n  fun idx ↦\n    Sum.elim (fun k ↦ (v k).re) (fun k ↦ (v k).im)\n      ((finSumFinEquiv.trans (finCongr (two_mul K).symm)).symm idx)"
+          }
+        }
+      }
+    }
+  ]
+}

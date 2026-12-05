@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sepSINR_eq_inv_sepMinMSE_sub_one",
+        "module": "Papers.arxiv_2101_11957.SeparatedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sepSINR_eq_inv_sepMinMSE_sub_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L363-L370"
+          },
+          "snippet": {
+            "line": 363,
+            "text": "theorem sepSINR_eq_inv_sepMinMSE_sub_one {Ntr Ntc K : ℕ} (h : Fin K → Fin Ntc → ℂ)\n    (f : Fin K → Fin Ntr → ℂ) (P : Matrix (Fin Ntc) (Fin K) ℂ)\n    {Rx : Matrix (Fin Ntr) (Fin Ntr) ℂ} (hRx : Rx.PosSemidef) (k : Fin K) :\n    sepSINR h f P Rx k = (sepMinMSE h f P Rx k)⁻¹ - 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

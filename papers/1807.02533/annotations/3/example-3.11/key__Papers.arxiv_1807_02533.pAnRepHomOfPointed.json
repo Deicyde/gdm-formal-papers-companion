@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Example 3.11: `pointedRepAnchor`, `isometry_pointedRepAnchor_iff`, `pointedRepAnchor_adjoint_apply`, `isometry_complex_clm_iff`, `pAnRepHomOfPointed`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pAnRepHomOfPointed",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pAnRepHomOfPointed",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L388-L422",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/AnchoredRep.lean"
+          },
+          "snippet": {
+            "line": 388,
+            "text": "noncomputable def pAnRepHomOfPointed {A : CAlg.{0}}\n    (H I : Type)\n    [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]\n    [NormedAddCommGroup I] [InnerProductSpace ℂ I] [CompleteSpace I]\n    (π : A →⋆ₐ[ℂ] (H →L[ℂ] H)) (ρ : A →⋆ₐ[ℂ] (I →L[ℂ] I))\n    (Ω : H) (hΩ : ‖Ω‖ = 1) (Ξ : I) (hΞ : ‖Ξ‖ = 1)\n    (T : ℂ →L[ℂ] ℂ) (hT : Isometry T)\n    (L : H →L[ℂ] I) (hL : Isometry L)\n    (hinter : ∀ a : A, L.comp (π a) = (ρ a).comp L)\n    (hvec : L Ω = (T 1) • Ξ) :\n    PAnRepHom.{0, 0}\n      ⟨⟨ℂ, H, π, pointedRepAnchor Ω⟩, (isometry_pointedRepAnchor_iff Ω).mpr hΩ⟩\n      ⟨⟨ℂ, I, ρ, pointedRepAnchor Ξ⟩, (isometry_pointedRepAnchor_iff Ξ).mpr hΞ⟩ :=\n  have hleft : L.comp (pointedRepAnchor Ω) = (pointedRepAnchor Ξ).comp T := by\n    refine ContinuousLinearMap.ext fun z ↦ ?_\n    change L (z • Ω) = T z • Ξ\n    rw [map_smul, hvec, smul_smul, show T z = z * T 1 by simpa [smul_eq_mul] using T.map_smul z 1]\n  have hT_coiso : T.comp T.adjoint = ContinuousLinearMap.id ℂ ℂ := by\n    obtain ⟨θ, hθ⟩ := (isometry_complex_clm_iff T).mp hT\n    have hT_norm : ‖T 1‖ = 1 := by rw [hθ, Complex.norm_exp_ofReal_mul_I]\n    have hT_adj : T.adjoint 1 = star (T 1) := by\n      have h1 : ⟪(1 : ℂ), T.adjoint 1⟫_ℂ = ⟪T 1, (1 : ℂ)⟫_ℂ :=\n        ContinuousLinearMap.adjoint_inner_right T 1 1\n      simpa [RCLike.inner_apply, Complex.star_def] using h1\n    refine ContinuousLinearMap.ext fun z ↦ ?_\n    have hTz : ∀ w : ℂ, T w = w * T 1 := fun w ↦ by\n      simpa [smul_eq_mul] using T.map_smul w (1 : ℂ)\n    have hTadjz : ∀ w : ℂ, T.adjoint w = w * T.adjoint 1 := fun w ↦ by\n      simpa [smul_eq_mul] using T.adjoint.map_smul w (1 : ℂ)\n    rw [ContinuousLinearMap.comp_apply, ContinuousLinearMap.id_apply, hTz, hTadjz, hT_adj]\n    have hmul : T 1 * star (T 1) = 1 := by\n      rw [Complex.star_def, Complex.mul_conj, Complex.normSq_eq_norm_sq, hT_norm,\n        one_pow, Complex.ofReal_one]\n    rw [mul_assoc, mul_comm (star (T 1)) (T 1), hmul, mul_one]\n  ⟨⟨T, L, hinter, hleft, anchor_adjoint_comm_of_unitary_of_isometry hT_coiso hL hleft⟩, hT, hL⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

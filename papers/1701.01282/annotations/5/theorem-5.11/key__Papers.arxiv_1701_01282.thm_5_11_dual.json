@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Theorem 5.11 (`L1237-1262`)” GDM's formalization note: **Clarified hypothesis**: Assuming that $S$ is a regular ordered semigroup (`[IsRegularOrderedSemigroup S]`) restores the exact equivalence, formalized as `Papers.arxiv_1701_01282.thm_5_10` (with its right-sided dual `Papers.arxiv_1701_01282.thm_5_10_dual`). Downstream Theorem 5.11 (`main.tex:1237-1241`) already explicitly assumes that $S$ is a regular ordered semigroup and relies only on the forward implication of Theorem 5.10.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.thm_5_11_dual",
+        "module": "Papers.arxiv_1701_01282.LeftClifford"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.thm_5_11_dual",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L830-L884",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/LeftClifford.lean"
+          },
+          "snippet": {
+            "line": 830,
+            "text": "theorem thm_5_11_dual [IsRegularOrderedSemigroup S] :\n    IsRightCliffordOrderedSemigroup S ↔\n      IsCompleteSemilatticeOf (IsRightGroupLikeSubsemigroup (S := S)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

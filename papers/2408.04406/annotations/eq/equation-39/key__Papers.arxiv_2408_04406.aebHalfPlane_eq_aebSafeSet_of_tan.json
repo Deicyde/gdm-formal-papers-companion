@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Eq. (39) (matrix $A$ and facet $a_3$): `aebRotationMatrix`, `aebHalfPlane_eq_aebSafeSet_of_tan`, `hasVCDimLe_parallelHalfPlanes_one`.” GDM's correspondence table lists it as: Section 5.1 (`5-NumericalExample.tex`, Eqs. (37)–(39), Figure 4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.aebHalfPlane_eq_aebSafeSet_of_tan",
+        "module": "Papers.arxiv_2408_04406.AEBExample"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.aebHalfPlane_eq_aebSafeSet_of_tan",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L128-L149"
+          },
+          "snippet": {
+            "line": 128,
+            "text": "theorem aebHalfPlane_eq_aebSafeSet_of_tan {mass force θ : ℝ}\n    (hcos : 0 < Real.cos θ) (htan : Real.tan θ = -(mass / (2 * force))) :\n    {x : EuclideanSpace ℝ (Fin 2) | inner ℝ (aebRotationMatrix θ 2) x ≤ 0} =\n      aebSafeSet mass force := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

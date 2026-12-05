@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.canonical_k2_j0_kHypercatNorm",
+        "module": "Papers.arxiv_1910_08180.KHypercatAppendixB"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.canonical_k2_j0_kHypercatNorm"
+          },
+          "destination": {
+            "fragment": "L644-L662"
+          },
+          "snippet": {
+            "line": 644,
+            "text": "theorem canonical_k2_j0_kHypercatNorm (x : ℝ) :\n    kHypercatNorm (p := 0) (q := 0) ![] ![] 2 0 x = Real.cosh x := by"
+          }
+        }
+      }
+    }
+  ]
+}

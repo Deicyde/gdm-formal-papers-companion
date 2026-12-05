@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Lemma 2.5 ($n \\times n$ Jordan block & sharpness)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.jordanNegOneOp_sharpness",
+        "module": "Papers.arxiv_2307_01132.JordanInduction"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.jordanNegOneOp_sharpness",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L585-L608",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.01132/Papers/arxiv_2307_01132/JordanInduction.lean"
+          },
+          "snippet": {
+            "line": 585,
+            "text": "theorem jordanNegOneOp_sharpness {n : ℕ} (hn : 2 ≤ n)\n    (ω : Measure (EuclideanSpace ℝ (Fin n))) [IsProbabilityMeasure ω]\n    (hω : ω ((LinearMap.ker\n      ((LinearMap.id : EuclideanSpace ℝ (Fin n) →ₗ[ℝ] EuclideanSpace ℝ (Fin n)) +\n        jordanNegOneOp n) : Set (EuclideanSpace ℝ (Fin n)))ᶜ) = 0)\n    {t₁ t₂ : EuclideanSpace ℝ (Fin n)} (ht : t₁ + jordanNegOneOp n t₂ = 0) :\n    SatisfiesHeydeEq (jordanNegOneOp n) (ω ∗ Measure.dirac t₁) (ω ∗ Measure.dirac t₂) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

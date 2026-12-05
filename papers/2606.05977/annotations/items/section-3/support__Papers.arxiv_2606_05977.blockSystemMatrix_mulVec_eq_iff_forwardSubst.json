@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.blockSystemMatrix_mulVec_eq_iff_forwardSubst",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.blockSystemMatrix_mulVec_eq_iff_forwardSubst",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L768-L774"
+          },
+          "snippet": {
+            "line": 768,
+            "text": "theorem blockSystemMatrix_mulVec_eq_iff_forwardSubst {κ R : ℝ} (hκ : 0 < κ) (hR : 0 < R)\n    (N : ℕ) (a : ℤ → ℤ → ℂ) (c : BlockSystemIndex N → ℂ) :\n    blockSystemMatrix κ R N *ᵥ c = blockDataVec N a ↔\n      c = blockForwardSubstVec κ R N a := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "note": "GDM's module doc says: “**Proposition 6 (`(N1)`–`(N4)`)**: `nerve_isNerveDownset`, `nerve_isNerveUpwardClosedOn`, `nerve_isNervePointOn`, `nerve_hasRadonPartition_iff`, `nerve_isNerveDisjoint_iff`, and `nerve_hasRadonPartition_iff_exists_disjoint`.” GDM's formalization note: **Proposition 6, property `(N5)` (`eckhoff.tex:245-248, 255-264`)**:",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.14815, 0.79966, 0.70261, 0.12458]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-6@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.14815, 0.11785, 0.70261, 0.13805]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-6@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.nerve_isNerveDisjoint_iff",
+        "module": "Papers.arxiv_1009_2384.Nerves"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.nerve_isNerveDisjoint_iff"
+          },
+          "destination": {
+            "fragment": "L83-L85"
+          },
+          "snippet": {
+            "line": 83,
+            "text": "theorem nerve_isNerveDisjoint_iff (C : Convex.ClosureSpace X) {k : ℕ} (hk : 1 ≤ k) (P : Set X) :\n    C.HasRadonPartition k P ↔ IsNerveDisjoint (nerve C P) k :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

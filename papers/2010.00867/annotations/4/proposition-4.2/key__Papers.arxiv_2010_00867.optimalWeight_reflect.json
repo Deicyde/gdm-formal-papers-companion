@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.optimalWeight_reflect",
+        "module": "Papers.arxiv_2010_00867.OptimalWeights"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.optimalWeight_reflect"
+          },
+          "destination": {
+            "fragment": "L1002-L1015"
+          },
+          "snippet": {
+            "line": 1002,
+            "text": "theorem optimalWeight_reflect {r a b k : ℕ} (hra : r ≤ a) (harb : a - r ≤ b)\n    (hbr : b ≤ r - 1) (hk : k < r) :\n    optimalWeight r a b k = optimalWeight r a (a - 1 - b) (r - 1 - k) := by"
+          }
+        }
+      }
+    }
+  ]
+}

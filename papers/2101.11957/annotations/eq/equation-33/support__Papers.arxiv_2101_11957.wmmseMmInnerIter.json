@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.wmmseMmInnerIter",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.wmmseMmInnerIter",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1308-L1314"
+          },
+          "snippet": {
+            "line": 1308,
+            "text": "noncomputable def wmmseMmInnerIter {Nt K : ℕ} (hNt : 0 < Nt) (hK : 0 < K) (ρ : ℝ)\n    (μ w : Fin K → ℝ) (g : Fin K → ℂ) (hcheck : Fin K → Fin Nt → ℂ) (a : Fin Nt → ℂ)\n    (Pt : ℝ) (pv₀ : Fin (K * Nt) → ℂ) : ℕ → Fin (K * Nt) → ℂ\n  | 0 => pv₀\n  | m + 1 =>\n      wmmseMmInnerStep hNt hK ρ μ w g hcheck a Pt\n        (wmmseMmInnerIter hNt hK ρ μ w g hcheck a Pt pv₀ m)"
+          }
+        }
+      }
+    }
+  ]
+}

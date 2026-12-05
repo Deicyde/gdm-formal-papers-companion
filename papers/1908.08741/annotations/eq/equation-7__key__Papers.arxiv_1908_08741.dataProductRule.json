@@ -1,0 +1,56 @@
+{
+  "id": "equation-7",
+  "kind": "equation",
+  "status": "formalized",
+  "note": "GDM's module doc says: “`Papers.arxiv_1908_08741.dataProductRule` (Equation (7))”",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.10438, 0.13677, 0.79461, 0.02354]
+      },
+      "title": "(7)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-7@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.dataProductRule",
+        "module": "Papers.arxiv_1908_08741.LogScores"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.dataProductRule",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L266-L305",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1908.08741/Papers/arxiv_1908_08741/LogScores.lean"
+          },
+          "snippet": {
+            "line": 266,
+            "text": "theorem dataProductRule {α : Type*} [DecidableEq α]\n    (μ : Measure Ω) [IsFiniteMeasure μ]\n    {D : α → Set Ω} {H I : Set Ω} {S : Finset α} {i : α} (hi : i ∈ S)\n    (hD : ∀ j ∈ S, MeasurableSet (D j)) (hH : MeasurableSet H) (hI : MeasurableSet I)\n    (hS : μ (dataEvent D S ∩ H ∩ I) ≠ 0) :\n    condProb μ (dataEvent D S) (H ∩ I) =\n      condProb μ (D i) (dataEvent D (S.erase i) ∩ H ∩ I) *\n        condProb μ (dataEvent D (S.erase i)) (H ∩ I) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

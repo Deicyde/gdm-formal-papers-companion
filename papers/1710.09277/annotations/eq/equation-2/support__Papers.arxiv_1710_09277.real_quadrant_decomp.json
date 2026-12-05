@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…ontinuous quadrant decomposition for real-valued signals (`\\label{fc0}`, eq. (2)): $f = (f^{+,+} + \\overline{f^{+,+}}) + (f^{+,-} + \\overline{f^{+,-}}) - F - G - c_{0,0}$.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.real_quadrant_decomp",
+        "module": "Papers.arxiv_1710_09277.TorusHardy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.real_quadrant_decomp"
+          },
+          "destination": {
+            "fragment": "L669-L684"
+          },
+          "snippet": {
+            "line": 669,
+            "text": "theorem real_quadrant_decomp {f : L2Torus2} (hf : IsRealValued2D f) :\n    f = (quadrantPP f + conjReflect2D (quadrantPP f)) +\n      (quadrantPM f + conjReflect2D (quadrantPM f)) -\n      marginalF f - marginalG f - constMode00 f := by"
+          }
+        }
+      }
+    }
+  ]
+}

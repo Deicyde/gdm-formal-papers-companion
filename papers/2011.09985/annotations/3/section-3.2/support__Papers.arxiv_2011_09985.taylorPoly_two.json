@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.taylorPoly_two",
+        "module": "Papers.arxiv_2011_09985.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.taylorPoly_two",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L633-L638"
+          },
+          "snippet": {
+            "line": 633,
+            "text": "theorem taylorPoly_two (φ : M → ℝ) (mBar m : M) :\n    taylorPoly φ mBar 2 m =\n      φ mBar + fderiv ℝ φ mBar (m - mBar) +\n        (1 / 2 : ℝ) * iteratedFDeriv ℝ 2 φ mBar (fun _ : Fin 2 ↦ m - mBar) := by"
+          }
+        }
+      }
+    }
+  ]
+}

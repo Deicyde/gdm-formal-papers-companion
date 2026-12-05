@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…ackward direction of Proposition B.31: given a strong transformation `ρ : G ⟶ F` and pointwise adjunctions `σ₀ x ⊣ ρ.app x`, the extension `oplaxTransOfPointwiseAdjunction ρ σ₀ adj₀` is left adjoin”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.adjunctionOfPointwise",
+        "module": "Papers.arxiv_1807_02533.TwoCategory"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.adjunctionOfPointwise"
+          },
+          "destination": {
+            "fragment": "L536-L550",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/TwoCategory.lean"
+          },
+          "snippet": {
+            "line": 536,
+            "text": "noncomputable def adjunctionOfPointwise :\n    Bicategory.Adjunction (B := B ⥤ᵒᵖᴸ C)\n      (oplaxTransOfPointwiseAdjunction ρ σ₀ adj₀) ρ.toOplax where\n  unit := unitModificationOfPointwiseAdjunction ρ σ₀ adj₀\n  counit := counitModificationOfPointwiseAdjunction ρ σ₀ adj₀\n  left_triangle := by\n    ext x\n    have h := (adj₀ x).left_triangle\n    dsimp [Bicategory.leftZigzag, bicategoricalComp] at h ⊢\n    exact h\n  right_triangle := by\n    ext x\n    have h := (adj₀ x).right_triangle\n    dsimp [Bicategory.rightZigzag, bicategoricalComp] at h ⊢\n    exact h",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

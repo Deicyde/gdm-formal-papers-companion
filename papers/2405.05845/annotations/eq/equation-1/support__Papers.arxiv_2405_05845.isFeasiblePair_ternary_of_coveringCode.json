@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “**Section III-A, Theorem 1**, **Eq. (1)**, **Def. 1**, **Theorem 2**, **Corollary 1**: General and reduced $\\mathbb{F}_p$/$\\mathbb{F}_3$ covering-code schemes + Note 1”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.isFeasiblePair_ternary_of_coveringCode",
+        "module": "Papers.arxiv_2405_05845.CoveringSchemes"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.isFeasiblePair_ternary_of_coveringCode",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L695-L700"
+          },
+          "snippet": {
+            "line": 695,
+            "text": "theorem isFeasiblePair_ternary_of_coveringCode {m : ℕ} (hm : 0 < m)\n    {C : Set (Fin m → ZMod 3)} (hC : C.Nonempty) :\n    IsFeasiblePair ({0, 1, -1} : Set ℝ)\n      (((m : ℝ) + (Nat.card (reducedCode C) : ℝ)) / (m : ℝ))\n      (((TauCeti.coveringRadius C : ℝ) + 1) / (m : ℝ)) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

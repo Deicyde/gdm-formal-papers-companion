@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 3.3: `operatorTrace_eq_tsum_eigenvalues_of_hilbertBasis`, `IsGenEigenpair`, `IsCInvOrthonormal`, `taylorLowRankQuad`, `isGenEigenpair_iff_preconditioned`, `isCInvOrthonormal_iff_preconditioned_orthonormal`, `cInv_ortho_of_isGenEigenpair_ne`.” GDM's correspondence table lists it as: Section 3.3 (Alg. 1), Alg. 3.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.isCInvOrthonormal_iff_preconditioned_orthonormal",
+        "module": "Papers.arxiv_2011_09985.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.isCInvOrthonormal_iff_preconditioned_orthonormal",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1143-L1160",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/Defs.lean"
+          },
+          "snippet": {
+            "line": 1143,
+            "text": "theorem isCInvOrthonormal_iff_preconditioned_orthonormal {N : ℕ} (C_half : H ≃L[ℝ] H)\n    (hC_sa : IsSelfAdjoint (C_half : H →L[ℝ] H)) (ψ : Fin N → H) :\n    IsCInvOrthonormal\n        ((InnerProductSpace.toDual ℝ H).toContinuousLinearEquiv.toContinuousLinearMap.comp\n          ((C_half.symm : H →L[ℝ] H).comp (C_half.symm : H →L[ℝ] H))) ψ ↔\n      Orthonormal ℝ (fun i : Fin N ↦ C_half.symm (ψ i)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

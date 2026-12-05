@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Section 4, Eqs. `(4.1)`–`(4.2)` (`\\label{sec:NumericalExamples}`, `\\label{eq:observation}`, `\\label{eq:meas_a}`): `equiangularAngle`, `equiangularDir`, `bornObservationMatrix`, `modulatedObservationMatrix`, `modulatedObservationMatrix_zero_center`, `sampledBornDataCoeff`, `sampledBornDataCoeff_eq_sum_modulatedFourier`…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.tendsto_sampledBornDataCoeff",
+        "module": "Papers.arxiv_2606_05977.SamplingExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.tendsto_sampledBornDataCoeff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L305-L454"
+          },
+          "snippet": {
+            "line": 305,
+            "text": "theorem tendsto_sampledBornDataCoeff (R : ℝ) (c : EuclideanSpace ℝ (Fin 2))\n    (κ : ℝ) (q : Lp ℂ 2 (volume.restrict (Metric.ball c R))) (m n : ℤ) :\n    Filter.Tendsto (fun L : ℕ ↦ sampledBornDataCoeff (Metric.ball c R) c κ q L m n)\n      Filter.atTop (nhds (bornDataMatrix R c κ q m n)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

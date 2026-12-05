@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 1, Eq. (1.1) (lines 423–434): `tendsto_fermionicQSumXd`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.tendsto_fermionicQSumXd",
+        "module": "Papers.arxiv_1201_5490.ProfiniteSpace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.tendsto_fermionicQSumXd",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L404-L418",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ProfiniteSpace.lean"
+          },
+          "snippet": {
+            "line": 404,
+            "text": "theorem tendsto_fermionicQSumXd (hp2 : p ≠ 2) (hd : Odd d) {q : K} (hq : ‖q - 1‖ < 1)\n    (f : C(Xd p d, E)) :\n    Tendsto (fun N ↦ fermionicQSumXd p d hd.pos.ne' q f N) atTop\n      (𝓝 (fermionicQIntegralXd p d hp2 hd q hq f)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

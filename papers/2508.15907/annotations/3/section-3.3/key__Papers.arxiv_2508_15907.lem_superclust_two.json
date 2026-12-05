@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.lem_superclust_two",
+        "module": "Papers.arxiv_2508_15907.ClusterExpansion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.lem_superclust_two",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L974-L1046"
+          },
+          "snippet": {
+            "line": 974,
+            "text": "theorem lem_superclust_two [NeZero q] (R : ℕ) (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n    (hh : ∀ x, (h x).IsHermitian)\n    (v₁ v₂ : (x : Lattice D) → LocalAlg (latticeBall R x) q) (β : ℝ)\n    (Λ U Ω₁ Ω₂ I₀ J₀ : Finset (Lattice D))\n    (hΩ₁ : Ω₁ ⊆ U) (hΩ₂ : Ω₂ ⊆ U)\n    (hI₀ : I₀ ⊆ regionInterior R Λ) (hJ₀ : J₀ ⊆ regionInterior R Λ)\n    (hS₀ne : (I₀ ∪ J₀ ∪ U).Nonempty) (hS₀conn : IsRConnected R (I₀ ∪ J₀ ∪ U))\n    (O₁ : LocalAlg Ω₁ q) (O₂ : LocalAlg Ω₂ q) :\n    ∑ p ∈ (superclusterSlice R Λ U I₀ J₀).attach,\n        obsConfigWeight R h v₁ β Λ p.1.1 Ω₁ (mem_superclusterSlice_fst_subset p.2) O₁ *\n          obsConfigWeight R h v₂ β Λ p.1.2 Ω₂ (mem_superclusterSlice_snd_subset p.2) O₂ =\n      obsConfigWeight R h v₁ β Λ I₀ Ω₁ hI₀ O₁ * obsConfigWeight R h v₂ β Λ J₀ Ω₂ hJ₀ O₂ *\n        (Z R h v₁ (Λ \\ regionClosure R Λ (I₀ ∪ J₀ ∪ U)) β /\n          Z0 h (Λ \\ regionClosure R Λ (I₀ ∪ J₀ ∪ U)) β) *\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

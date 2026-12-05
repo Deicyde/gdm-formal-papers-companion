@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.dense_span_gaussianTranslateLp_Ici",
+        "module": "Papers.arxiv_0805_3795.MainTheorem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.dense_span_gaussianTranslateLp_Ici"
+          },
+          "destination": {
+            "fragment": "L658-L667"
+          },
+          "snippet": {
+            "line": 658,
+            "text": "theorem dense_span_gaussianTranslateLp_Ici :\n    Dense ((Submodule.span ℝ (gaussianTranslateLp '' Set.Ici (0 : ℝ))) :\n      Set (Lp ℝ 2 (volume : Measure ℝ))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

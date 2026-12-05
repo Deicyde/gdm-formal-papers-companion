@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…ive (`m < n`) of the Szegő kernel at $a \\in \\mathbb{D}$ lies in the linear span of $(1 - \\overline{a} z)^{-1}, \\dots, (1 - \\overline{a} z)^{-n}$ (Section II-C, eq. (25), line 723).” GDM's formalization notes: ### 3. WGA Remainder Recurrence Typo & Indexing Notes (Section II-B, eqs. (15) & (19), and Section II-C, eq. (25)) ¶ **Completed Szegő basis subscript (eq. (25), line 723)**: The final term is printed as $(1 - \\overline{a_1} z)^{-m_n}$ instead of $(1 - \\overline{a_n} z)^{-m_n}$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.szegoDerivAtom1D_mem_span_power",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.szegoDerivAtom1D_mem_span_power",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L757-L761"
+          },
+          "snippet": {
+            "line": 757,
+            "text": "theorem szegoDerivAtom1D_mem_span_power (a : Metric.ball (0 : ℂ) 1) {m n : ℕ} (hmn : m < n) :\n    szegoDerivAtom1D a m ∈\n      Submodule.span ℂ (Set.range fun j : Fin n ↦ szegoPowerAtom1D a j.1) := by"
+          }
+        }
+      }
+    }
+  ]
+}

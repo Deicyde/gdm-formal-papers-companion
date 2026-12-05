@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.igpTravelTime",
+        "module": "Papers.arxiv_2609_29597.MasterAndDabia"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.igpTravelTime",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L676-L677"
+          },
+          "snippet": {
+            "line": 676,
+            "text": "noncomputable def igpTravelTime (zones : List (ℝ × ℝ)) (vFinal d t : ℝ) : ℝ :=\n  igpArrival zones vFinal d t - t"
+          }
+        }
+      }
+    }
+  ]
+}

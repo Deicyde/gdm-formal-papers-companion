@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…(8) (Theorem 6, `main.tex:256`).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.genBellPoly_add_ne",
+        "module": "Papers.arxiv_1410_0742.BellIdentities"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.genBellPoly_add_ne"
+          },
+          "destination": {
+            "fragment": "L190-L206",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/BellIdentities.lean"
+          },
+          "snippet": {
+            "line": 190,
+            "text": "theorem genBellPoly_add_ne (s : ℝ) {q : ℝ} (hq : 0 < q) (n m : ℕ) (x : ℝ) :\n    genBellPoly s q (n + m) x =\n      ∑ r ∈ Finset.range (n + 1), ∑ j ∈ Finset.range (m + 1), ∑ k ∈ Finset.range (n + m + 1),\n        if j ≤ k then\n          genStirling s q m j *\n            q ^ (((j : ℝ) * (1 - s) + s * (m : ℝ)) * ((k : ℝ) - (j : ℝ))) *\n            QAnalogue.qBinom (q ^ (s - 1)) r (k - j) * genStirling s q n r * x ^ k *\n            ∏ i ∈ Finset.range (r - (k - j)),\n              Real.qBracket q ((j : ℝ) * (1 - s) + s * (m : ℝ) + (i : ℝ) * (s - 1))\n        else 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

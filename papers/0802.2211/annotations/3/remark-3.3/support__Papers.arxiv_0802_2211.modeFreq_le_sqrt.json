@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…pper normal-mode frequency bound `ω_k ≤ √(1 + 4 a)` for all `a ≥ 0` and `k : ℤ` (Remark 3.3 `\\label{re.non}`).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.modeFreq_le_sqrt",
+        "module": "Papers.arxiv_0802_2211.LatticeNonlinearitySmoothness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.modeFreq_le_sqrt"
+          },
+          "destination": {
+            "fragment": "L280-L283"
+          },
+          "snippet": {
+            "line": 280,
+            "text": "theorem modeFreq_le_sqrt (N : ℕ) {a : ℝ} (ha : 0 ≤ a) (k : ℤ) :\n    modeFreq N a k ≤ Real.sqrt (1 + 4 * a) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “The cyclic left $L_K(E)$-module $S^f_c$ (`main.tex` Theorem 3.2(1)), realized as the quotient of `LPAUnitization K V` by `SimpleClosedRelIde” GDM's correspondence table lists it as: Theorem 3.2 (L398–441) & Remark 3.3(1)–(3) (L445–459).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.SimpleClosedModule",
+        "module": "Papers.arxiv_2103_00698.SimpleClosedBasis"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.SimpleClosedModule",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L62-L64",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2103.00698/Papers/arxiv_2103_00698/SimpleClosedBasis.lean"
+          },
+          "snippet": {
+            "line": 62,
+            "text": "abbrev SimpleClosedModule (K : Type w) [CommRing K] {V : Type u} [Quiver.{v} V]\n    {v : V} (c : Path v v) (f : Polynomial K) : Type (max u v w) :=\n  LPAUnitization K V ⧸ SimpleClosedRelIdeal K c f"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

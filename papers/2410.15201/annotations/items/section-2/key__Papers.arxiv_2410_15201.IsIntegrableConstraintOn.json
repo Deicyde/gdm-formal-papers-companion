@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.IsIntegrableConstraintOn",
+        "module": "Papers.arxiv_2410_15201.EhresmannAndConstraints"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.IsIntegrableConstraintOn",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L558-L563"
+          },
+          "snippet": {
+            "line": 558,
+            "text": "def IsIntegrableConstraintOn (n m : ℕ) (U : Set (Fin n → ℝ))\n    (a : (Fin n → ℝ) → Matrix (Fin m) (Fin n) ℝ) : Prop :=\n  ∃ h : (Fin n → ℝ) → ℝ,\n    ContDiffOn ℝ 1 h U ∧\n    (∃ q ∈ U, fderiv ℝ h q ≠ 0) ∧\n    ∀ q ∈ U, ∀ v : Fin n → ℝ, a q *ᵥ v = 0 → fderiv ℝ h q v = 0"
+          }
+        }
+      }
+    }
+  ]
+}

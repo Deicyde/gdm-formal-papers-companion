@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Proofs of Lemma D.2 (`lemma:minimum`): for every non-empty `IsNDLCF` function `h` and any breakpoint chain `β` representing `h`, the duration function `Δ_h(t) = h(t) - t` attains its minimum on `h.Dom`, that minimum equals the minimum of `y_k - x_k` across the breakpoints of `β`, and the earliest minimizer in `h.Dom`…” GDM's correspondence table lists it as: Appendix D.2–D.3 (Lemmas D.1–D.2, Proposition D.3).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.IsNDLCF",
+        "module": "Papers.arxiv_2609_29597.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.IsNDLCF",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L320-L320",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/Defs.lean"
+          },
+          "snippet": {
+            "line": 320,
+            "text": "def IsNDLCF (h : ℝ →. ℝ) : Prop := IsLCPWL h ∧ MonotoneOn (evalTotal h) h.Dom"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

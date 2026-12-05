@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…*$n p + 1$ form of Section 5, Theorem II** (`\\label{t:5-2}`, `main.tex:1695-1704`): Under the hypotheses of Theorem II, the number of subgroups of $G$ of order $p^\\kappa$ that are normal i” GDM's correspondence table lists it as: § 5 (`main.tex:1475-1845`, Thms I–II, Eq. `(4.)`); § 5 (`main.tex:1854-2119`, Eq. `(7.)`, Thm III).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.exists_mul_add_one_eq_natCard_normal_subgroup_le_card_eq_prime_pow",
+        "module": "Papers.arxiv_1608_08813.NormalPSubgroups"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.exists_mul_add_one_eq_natCard_normal_subgroup_le_card_eq_prime_pow",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L902-L913",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/NormalPSubgroups.lean"
+          },
+          "snippet": {
+            "line": 902,
+            "text": "theorem exists_mul_add_one_eq_natCard_normal_subgroup_le_card_eq_prime_pow {H : Type*} [Group H]\n    [Finite H] {p lam κ : ℕ} (hp : p.Prime) (hH : Nat.card H = p ^ lam)\n    (G : Subgroup H) [G.Normal] (hdvd : p ^ κ ∣ Nat.card G) :\n    ∃ n : ℕ, Nat.card {Q : Subgroup H | Nat.card Q = p ^ κ ∧ Q ≤ G ∧ Q.Normal} = n * p + 1 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (section heading)"
+      }
+    }
+  }
+}

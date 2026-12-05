@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 3 `k ≥ 3` (lines 718--786, Fig. 3.3--3.4) and Appendix B (lines 1582--1698): `deflateMapGenG`, `deflateMapGenH`, `deflateMapGenA1`, `deflateMapGenA2`, `deflateGenLG`, `deflateGenLH`, `deflateGenLA1`, `deflateGenLA2`, `deflateKernelGenG`, `deflateKernelGenH`, `deflateKernelGenA`, `mkKernelGenG`, `mkKernelGenH`,…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.mkKernelGenA",
+        "module": "Papers.arxiv_2107_11708.DeflationGen"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.mkKernelGenA",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L647-L652",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/DeflationGen.lean"
+          },
+          "snippet": {
+            "line": 647,
+            "text": "def mkKernelGenA {mg mh ma1 ma2 : ℕ}\n    (kAGHA : Matrix (Fin ma1) (Fin ma2) ℝ) (kAGH : Matrix (Fin ma1) (Fin (mh + mg)) ℝ)\n    (kA : Matrix (Fin ma1) (Fin ma2) ℝ) (kAT_GH : Matrix (Fin ma2) (Fin (mg + mh)) ℝ)\n    (kGH : Matrix (Fin (mg + mh)) (Fin (mh + mg)) ℝ) :\n    Matrix (Fin ((ma1 + (mg + mh)) + ma1)) (Fin ((ma2 + (mh + mg)) + ma2)) ℝ :=\n  matrixFromBlocks (matrixFromBlocks kAGHA kAGH kAT_GHᵀ (-kGH)) (vcat2 kA 0) (hcat2 kA 0) 0",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

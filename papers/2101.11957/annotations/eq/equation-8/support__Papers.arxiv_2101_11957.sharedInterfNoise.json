@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedInterfNoise",
+        "module": "Papers.arxiv_2101_11957.SystemModel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedInterfNoise"
+          },
+          "destination": {
+            "fragment": "L918-L920"
+          },
+          "snippet": {
+            "line": 918,
+            "text": "noncomputable def sharedInterfNoise {Nt K : ℕ} (hcheck : Fin K → Fin Nt → ℂ)\n    (Pcheck : Matrix (Fin Nt) (Fin K) ℂ) (k : Fin K) : ℝ :=\n  (∑ j ∈ Finset.univ.erase k, ‖star (hcheck k) ⬝ᵥ (fun i ↦ Pcheck i j)‖ ^ 2) + 1"
+          }
+        }
+      }
+    }
+  ]
+}

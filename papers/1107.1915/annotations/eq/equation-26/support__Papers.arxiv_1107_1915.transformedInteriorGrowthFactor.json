@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Eqs. (26)–(42) (`preprint_pre.tex:311-425`): `SatisfiesLinearMomentSumRules`, `transformedVertexHeight`, `tripolarNormalizedMap`, `firstOrderSCPrimitive`, `interfaceCoeffA`, `interfaceCoeffB`, `interfaceLoewnerField`, `interfaceDrivingField`, `channelVertexHeightCoeff`, `transformedInteriorGrowthFactor`, `transformedG…” GDM's correspondence table lists it as: Section III.A (`preprint_pre.tex:286–427`, Eqs. (26)–(42), Figs. 3–4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.transformedInteriorGrowthFactor",
+        "module": "Papers.arxiv_1107_1915.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.transformedInteriorGrowthFactor",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L612-L620",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/Defs.lean"
+          },
+          "snippet": {
+            "line": 612,
+            "text": "noncomputable def transformedInteriorGrowthFactor {M : ℕ} (a d : Fin (M + 2) → ℝ)\n    (k : Fin M) : ℝ :=\n  let C := channelVertexHeightCoeff a d\n  let aT := fun j : Fin (M + 2) ↦ transformedDrivingPoint (a j)\n  let iPrev : Fin (M + 2) := k.castSucc.castSucc\n  let iCur : Fin (M + 2) := k.castSucc.succ\n  let iNext : Fin (M + 2) := k.succ.succ\n  (C iNext - C iCur) / (aT iNext - aT iCur) +\n    (C iPrev - C iCur) / (aT iCur - aT iPrev)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.not_equicontinuous_weakStarLp2Coord_weakDual",
+        "module": "Papers.arxiv_2302_06722.WeakStarCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.not_equicontinuous_weakStarLp2Coord_weakDual",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L575-L618"
+          },
+          "snippet": {
+            "line": 575,
+            "text": "theorem not_equicontinuous_weakStarLp2Coord_weakDual :\n    ¬ LocallyConvex.IsEquicontinuousAtZero\n        (fun n (φ : WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 2)) ↦\n          (weakDualRealEquiv.symm.toContinuousLinearMap.comp (weakStarLp2Coord n)) φ) ∧\n      ¬ @Equicontinuous _ _ _ _ (IsTopologicalAddGroup.rightUniformSpace (WeakDual ℝ ℝ))\n        (fun n (φ : WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 2)) ↦\n          (weakDualRealEquiv.symm.toContinuousLinearMap.comp (weakStarLp2Coord n)) φ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

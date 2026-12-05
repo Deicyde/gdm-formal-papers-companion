@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Section 2: congruence vs. indexed decomposition (`L216-237`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.isCompleteSemilatticeOf_iff_hasIndexedCompleteSemilatticeDecomposition",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.isCompleteSemilatticeOf_iff_hasIndexedCompleteSemilatticeDecomposition",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L134-L242",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/Defs.lean"
+          },
+          "snippet": {
+            "line": 134,
+            "text": "theorem isCompleteSemilatticeOf_iff_hasIndexedCompleteSemilatticeDecomposition\n    {S : Type u} [Semigroup S] [LE S] (P : Set S → Prop) :\n    IsCompleteSemilatticeOf P ↔ HasIndexedCompleteSemilatticeDecomposition P := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

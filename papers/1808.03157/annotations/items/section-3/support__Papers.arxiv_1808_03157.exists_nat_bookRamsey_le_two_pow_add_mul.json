@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 1, Theorem 1 (lines 120–123) and Section 3 (lines 251–295): $r(B_n^{(k)}) = 2^k n + o_k(n)$ for every natural number $k$ (`Papers.arxiv_1808_03157.exists_nat_bookRamsey_le_two_pow_add_mul`, `Papers.arxiv_1808_03157.exists_nat_abs_bookRamsey_sub_two_pow_mul_le`, `Papers.arxiv_1808_03157.bookRamsey_sub_two_pow_m…” GDM's correspondence table lists it as: Section 3 regularity proof for $k \\ge 2$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.exists_nat_bookRamsey_le_two_pow_add_mul",
+        "module": "Papers.arxiv_1808_03157.MainTheorem"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.exists_nat_bookRamsey_le_two_pow_add_mul",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L158-L169",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/MainTheorem.lean"
+          },
+          "snippet": {
+            "line": 158,
+            "text": "theorem exists_nat_bookRamsey_le_two_pow_add_mul (k : ℕ) {ε : ℝ} (hε : 0 < ε) :\n    ∃ n₀ : ℕ, ∀ n ≥ n₀, (bookRamsey k n : ℝ) ≤ ((2 : ℝ) ^ k + ε) * (n : ℝ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

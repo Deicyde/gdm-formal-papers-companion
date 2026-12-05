@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.IsStarConvexFunOn",
+        "module": "Papers.arxiv_2507_17272.StarConvex"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.IsStarConvexFunOn",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L225-L229"
+          },
+          "snippet": {
+            "line": 225,
+            "text": "def IsStarConvexFunOn {n : ℕ} (C : Set (EuclideanSpace ℝ (Fin n)))\n    (f : EuclideanSpace ℝ (Fin n) → ℝ) : Prop :=\n  Convex ℝ C ∧ (globalMinSet C f).Nonempty ∧\n    ∀ xStar ∈ globalMinSet C f, ∀ x ∈ C, ∀ lam ∈ Set.Icc (0 : ℝ) 1,\n      f (lam • xStar + (1 - lam) • x) ≤ lam * f xStar + (1 - lam) * f x"
+          }
+        }
+      }
+    }
+  ]
+}

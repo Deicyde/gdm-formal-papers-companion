@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…unctor $\\Upsilon_{\\mathcal{A}} : \\mathbf{States}(\\mathcal{A}) \\to \\mathbf{OpSt}(\\mathcal{A})$ sending $\\omega \\mapsto (\\mathbb{C}, \\tilde{\\omega})$ (Remark 7.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.upsilon",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.upsilon",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L546-L553"
+          },
+          "snippet": {
+            "line": 546,
+            "text": "noncomputable def upsilon (A : CAlg.{0}) : StateCat A ⥤ OpSt.{0, 0} A where\n  obj := upsilonObj A\n  map {ω₁ _} h := match h with | ⟨rfl⟩ => 𝟙 (upsilonObj A ω₁)\n  map_id _ := rfl\n  map_comp {ω₁ _ _} f g := by\n    rcases f with ⟨rfl⟩\n    rcases g with ⟨rfl⟩\n    exact (Category.id_comp _).symm",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

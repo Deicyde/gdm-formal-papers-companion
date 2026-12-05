@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 2 $\\mathbb{R}^2$ Case 1B (Jordan cell & $-I$)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.plane_case1B_scalar",
+        "module": "Papers.arxiv_2307_01132.PlaneCases"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.plane_case1B_scalar",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L479-L499",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.01132/Papers/arxiv_2307_01132/PlaneCases.lean"
+          },
+          "snippet": {
+            "line": 479,
+            "text": "theorem plane_case1B_scalar\n    {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]\n    {ξ₁ ξ₂ : Ω → EuclideanSpace ℝ (Fin 2)} (hξ₁ : Measurable ξ₁) (hξ₂ : Measurable ξ₂)\n    (hind : IndepFun ξ₁ ξ₂ P)\n    (hsymm : IsCondDistribSymmetric\n      (fun ω ↦ ξ₁ ω + diagEquiv₂ (-1) (-1) (by norm_num) (by norm_num) (ξ₂ ω))\n      (fun ω ↦ ξ₁ ω + ξ₂ ω) P) :\n    P.map ξ₁ = P.map ξ₂ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

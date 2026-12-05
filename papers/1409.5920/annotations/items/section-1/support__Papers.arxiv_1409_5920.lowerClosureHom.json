@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 1 (*Introduction*, lines 32–73) & Section 2 setup (lines 74–108)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.lowerClosureHom",
+        "module": "Papers.arxiv_1409_5920.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.lowerClosureHom",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1075-L1080",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1409.5920/Papers/arxiv_1409_5920/Defs.lean"
+          },
+          "snippet": {
+            "line": 1075,
+            "text": "def lowerClosureHom (P : Type*) [PartialOrder P] :\n    PowersetAlg P →[ternaryBinLanguage] LowerSetAlg P :=\n  mkTernaryHom (fun X ↦ ⟨lowerClosure X.toSet⟩)\n    (fun X Y ↦ LowerSetAlg.ext (lowerClosure_powersetSharp X.toSet Y.toSet))\n    (fun X Y ↦ LowerSetAlg.ext (lowerClosure_powersetDollar X.toSet Y.toSet))\n    (fun X Y ↦ LowerSetAlg.ext (lowerClosure_union X.toSet Y.toSet))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

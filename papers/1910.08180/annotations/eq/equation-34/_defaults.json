@@ -1,0 +1,40 @@
+{
+  "id": "equation-34",
+  "kind": "equation",
+  "note": "GDM's module doc says: “Section III.B (Eqs. 34--37, Figures 2--3, lines 584--635, `arXiv:1910.08180v1`): `kHypercatMeanPhoton`, `kHypercatSecondMoment`, `kHypercatFactMoment2`, `kHypercatPhotonVar`, `kHypercatPhotonStd`, `canonical_kHypercatMeanPhoton`, `perelomov_k1_meanPhoton`, `perelomov_k1_photonStd`.” GDM's formalization notes: ### 10. Photon-moment formulas (Eqs. 34, 36–37, 39) and swapped captions in Figures 2–3 ¶ **Compiled location**: Section III.B, Eqs. (34), (36)–(37), and (39) (`GCS190910.tex:586–589, 595–602, 662–665`), Figure 2 caption (`GCS190910.tex:610–611`), and Figure 3 caption (`GCS190910.tex:630–631`). ¶ **Unreduced index shift**: Eqs. (34), (36)–(37), and (39) write ${}_p^k F_q^{j+k-1}$ and ${}_p^k F_q^{j+2k-2}$ without modulo-$k$ reduction on $j$; omitting modulo-$k$ drops the leading $n = 0$ terms whenever $j \\ge 1$ (counterexample at $k = 2, j = 1, x = 1$: `canonical_meanPhoton_ne_unreduced_shift`).",
+  "subject": {
+    "location": {
+      "page": 9,
+      "rect": [0.08497, 0.87626, 0.83769, 0.04209]
+    },
+    "title": "(34)",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "equation-34@0"
+      }
+    }
+  },
+  "object": {
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/PhotonMomentsMandel.lean"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

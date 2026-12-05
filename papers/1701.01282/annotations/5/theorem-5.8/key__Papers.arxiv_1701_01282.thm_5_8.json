@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Theorem 5.8” GDM's correspondence table lists it as: Theorem 5.8 (`L1104-1140`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.thm_5_8",
+        "module": "Papers.arxiv_1701_01282.LeftClifford"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.thm_5_8"
+          },
+          "destination": {
+            "fragment": "L144-L188"
+          },
+          "snippet": {
+            "line": 144,
+            "text": "theorem thm_5_8 [IsRegularOrderedSemigroup S] :\n    [ IsLeftCliffordOrderedSemigroup S,\n      ∀ e ∈ orderedIdempotents S,\n        downClosure {z : S | ∃ s : S, z = e * s} ⊆ downClosure {z : S | ∃ s : S, z = s * e},\n      ∀ a : S, ∀ e ∈ orderedIdempotents S, ∃ x : S, e * a ≤ x * e,\n      ∀ a b : S, ∃ x : S, a * b ≤ x * a,\n      ∀ a b : S, greenR a b → greenL a b ].TFAE := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “**Section III-A, Theorem 1**, **Eq. (1)**, **Def. 1**, **Theorem 2**, **Corollary 1**: General and reduced $\\mathbb{F}_p$/$\\mathbb{F}_3$ covering-code schemes + Note 1”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.protocolOfCoveringCode",
+        "module": "Papers.arxiv_2405_05845.CoveringSchemes"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.protocolOfCoveringCode",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L183-L221"
+          },
+          "snippet": {
+            "line": 183,
+            "text": "noncomputable def protocolOfCoveringCode {α : Type*} [Fintype α] [DecidableEq α]\n    {m r : ℕ} {C : Set (Fin m → α)} (hC : C.Nonempty) (hr : TauCeti.coveringRadius C ≤ r)\n    {A : Set ℝ} (hA_fin : A.Finite) (hA_card : A.ncard = Fintype.card α) :\n    Protocol A m (m + Nat.card C) (r + 1) := by\n  classical\n  have : Finite A := hA_fin\n  have hcard_eq : Nat.card α = Nat.card A := by\n    rw [Nat.card_eq_fintype_card, Nat.card_coe_set_eq, hA_card]\n  let eA : α ≃ A := (Finite.equivFinOfCardEq hcard_eq).trans (Finite.equivFin A).symm\n  let eC : Fin (Nat.card C) ≃ C := (Finite.equivFin C).symm\n  let B : Fin (Nat.card C) → Fin m → ℝ := fun idx i ↦ (eA ((eC idx).1 i)).1\n  refine\n    { encodingMatrix := systematicAugmentedMatrix B\n      isSystematic := isSystematicMatrix_systematicAugmentedMatrix B\n      recover := fun w hw ↦ ?_ }\n  let w_sigma : Fin m → α := fun i ↦ eA.symm ⟨w i, hw i⟩\n  obtain ⟨c, hcC, hball⟩ := (TauCeti.coveringRadius_le_iff hC).mp hr w_sigma\n  rw [TauCeti.mem_hammingBall, hammingDist_comm] at hball\n  let idx : Fin (Nat.card C) := eC.symm ⟨c, hcC⟩\n  refine canRecoverWithinAccess_systematicAugmentedMatrix_of_signed_col B w idx 1 ?_\n  have hfilter : (Finset.univ.filter fun i : Fin m ↦ w i ≠ 1 * B idx i) =\n      Finset.univ.filter fun i : Fin m ↦ w_sigma i ≠ c i := by\n    ext i\n    simp only [Finset.mem_filter, Finset.mem_univ, true_and, one_mul, B, idx,\n      Equiv.apply_symm_apply, ne_eq]\n    constructor\n    · intro hne heq\n      apply hne\n      have h1 : eA (w_sigma i) = ⟨w i, hw i⟩ := eA.apply_symm_apply ⟨w i, hw i⟩\n      rw [← heq, h1]\n    · intro hne heq\n      apply hne\n      apply eA.injective\n      ext\n      have h1 : (eA (w_sigma i)).1 = w i :=\n        congrArg Subtype.val (eA.apply_symm_apply ⟨w i, hw i⟩)\n      exact h1.trans heq\n  rw [hfilter]\n  exact hball"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

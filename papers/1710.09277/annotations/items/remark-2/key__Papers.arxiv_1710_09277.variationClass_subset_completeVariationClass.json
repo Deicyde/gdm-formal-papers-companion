@@ -1,0 +1,49 @@
+{
+  "note": "GDM's docstring says: “Remark 2 (inclusion)”",
+  "subject": [
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.07625, 0.84007, 0.41721, 0.10606]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "remark-2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.4902, 0.06566, 0.43355, 0.01347]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "remark-2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.variationClass_subset_completeVariationClass",
+        "module": "Papers.arxiv_1710_09277.ErrorBounds"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.variationClass_subset_completeVariationClass"
+          },
+          "destination": {
+            "fragment": "L1127-L1131"
+          },
+          "snippet": {
+            "line": 1127,
+            "text": "theorem variationClass_subset_completeVariationClass (D : Set H) (M : ℝ) :\n    variationClass D M ⊆ completeVariationClass D M := by"
+          }
+        }
+      }
+    }
+  ]
+}

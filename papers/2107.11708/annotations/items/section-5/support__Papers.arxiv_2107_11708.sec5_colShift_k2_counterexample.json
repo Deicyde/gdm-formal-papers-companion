@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.sec5_colShift_k2_counterexample",
+        "module": "Papers.arxiv_2107_11708.Errata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.sec5_colShift_k2_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L786-L812"
+          },
+          "snippet": {
+            "line": 786,
+            "text": "theorem sec5_colShift_k2_counterexample :\n    let s1 := fsdaBandedStep errataFinFourInit.dA0 errataFinFourInit.dG0 errataFinFourInit.dH0\n    let lH2d := deflateL2H\n      (fsdaDAGH errataFinFourInit.dA0 errataFinFourInit.dG0 errataFinFourInit.dH0)\n      (fsdaDAGHG errataFinFourInit.dA0 errataFinFourInit.dG0 errataFinFourInit.dH0)\n      (fsdaDAtHGH errataFinFourInit.dA0 errataFinFourInit.dG0 errataFinFourInit.dH0)\n      (fsdaDAtHG errataFinFourInit.dA0 errataFinFourInit.dG0 errataFinFourInit.dH0)\n      (fsdaDAtHG s1.1 s1.2.1 s1.2.2) (fsdaDAtHGH s1.1 s1.2.1 s1.2.2)\n      errataFinFourInit.l10 errataFinFourInit.l20\n    colBlock lH2d 0 =\n        fsdaDAtHGH errataFinFourInit.dA0 errataFinFourInit.dG0 errataFinFourInit.dH0 *\n          errataFinFourInit.l10 ∧\n      colBlock lH2d 0 ≠ errataFinFourInit.l20 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 4 (lines 298–299): $r(B_n^{(k)}; q + 1) \\ge (r(k; q) - 1) n$ (`Papers.arxiv_1808_03157.add_le_multicolorBookRamsey`, `Papers.arxiv_1808_03157.mul_pred_multicolorCliqueRamsey_le_multicolorBookRamsey`).” GDM's correspondence table lists it as: Section 4 multicolour & hypergraph books and disproofs.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.add_le_multicolorBookRamsey",
+        "module": "Papers.arxiv_1808_03157.BoundsAndRemarks"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.add_le_multicolorBookRamsey",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L723-L727",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/BoundsAndRemarks.lean"
+          },
+          "snippet": {
+            "line": 723,
+            "text": "theorem add_le_multicolorBookRamsey {q : ℕ} (hq : 1 ≤ q) (k n : ℕ) :\n    k + n ≤ multicolorBookRamsey q k n := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

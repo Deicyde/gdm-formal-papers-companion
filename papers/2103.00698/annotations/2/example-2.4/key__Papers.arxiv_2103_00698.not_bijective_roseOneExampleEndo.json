@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Examples 2.4 (`main.tex` lines 280–283)” GDM's correspondence table lists it as: Examples 2.4 (L279–283).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.not_bijective_roseOneExampleEndo",
+        "module": "Papers.arxiv_2103_00698.AnickAutomorphisms"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.not_bijective_roseOneExampleEndo",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L300-L306"
+          },
+          "snippet": {
+            "line": 300,
+            "text": "theorem not_bijective_roseOneExampleEndo [Nontrivial K] :\n    ¬ Function.Bijective (roseOneExampleEndo K) := fun hbij ↦ by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

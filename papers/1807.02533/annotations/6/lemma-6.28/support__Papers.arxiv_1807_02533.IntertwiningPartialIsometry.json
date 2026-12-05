@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Bundled intertwining partial isometry between representations `(H, π)` and `(I, ρ)` (Definition 6.27, Lemma 6.28)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.IntertwiningPartialIsometry",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.IntertwiningPartialIsometry",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L750-L756"
+          },
+          "snippet": {
+            "line": 750,
+            "text": "structure IntertwiningPartialIsometry {A : CAlg.{u}} {H I : Type*}\n    [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]\n    [NormedAddCommGroup I] [InnerProductSpace ℂ I] [CompleteSpace I]\n    (π : A →⋆ₐ[ℂ] (H →L[ℂ] H)) (ρ : A →⋆ₐ[ℂ] (I →L[ℂ] I)) where\n  /-- The underlying partial isometry `H →L[ℂ] I`. -/\n  toPI : PartialIsometry H I\n  intertwine : ∀ a : A, toPI.toCLM.comp (π a) = (ρ a).comp toPI.toCLM"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

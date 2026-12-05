@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.not_equicontinuous_weakStarLp2Coord",
+        "module": "Papers.arxiv_2302_06722.WeakStarCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.not_equicontinuous_weakStarLp2Coord",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L550-L570"
+          },
+          "snippet": {
+            "line": 550,
+            "text": "theorem not_equicontinuous_weakStarLp2Coord :\n    ¬ LocallyConvex.IsEquicontinuousAtZero (fun n φ ↦ weakStarLp2Coord n φ) ∧\n      ¬ Equicontinuous (fun n (φ : WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 2)) ↦ weakStarLp2Coord n φ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

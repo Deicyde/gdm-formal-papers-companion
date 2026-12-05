@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Subsection 2.1, Eqs. `(2.1)`–`(2.2)` (`\\label{eq:exp_coeff_FF}`, `\\label{eq:forward}`): `shiftScaleContrast`, `unshiftScaleContrast`, `shiftScaleContrastEquiv`, `bornDataMatrix`, `bornDataMatrixCLM`, `bornDataMatrix_eq_hilbertSchmidtRepr`, `bornDataMatrix_eq_integral_ball_arg`, `bornDataMatrix_eq_integral_ball`, `born…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.bornDataMatrix_eq_integral_ball",
+        "module": "Papers.arxiv_2606_05977.BornDataMatrix"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.bornDataMatrix_eq_integral_ball",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L536-L564"
+          },
+          "snippet": {
+            "line": 536,
+            "text": "theorem bornDataMatrix_eq_integral_ball (R : ℝ) (c : EuclideanSpace ℝ (Fin 2))\n    (κ : ℝ) (q : Lp ℂ 2 (volume.restrict (Metric.ball c R))) (m n : ℤ) :\n    bornDataMatrix R c κ q m n =\n      (((2 * Real.pi) ^ ((3 : ℝ) / 2) : ℝ) : ℂ) * (κ : ℂ) ^ 2 * Complex.I ^ (n - m) *\n        ∫ y in Metric.ball (0 : EuclideanSpace ℝ (Fin 2)) R,\n          q (y + c) * star (MeasureTheory.planarAngularMode (m - n) y) *\n            (Real.besselJ (m : ℝ) (κ * ‖y‖) : ℂ) * (Real.besselJ (n : ℝ) (κ * ‖y‖) : ℂ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

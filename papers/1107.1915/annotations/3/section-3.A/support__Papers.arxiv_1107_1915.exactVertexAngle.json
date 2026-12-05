@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “`\\label{eq:suma}` (`preprint_pre.tex:311-314`): `exactVertexAngle`, `sum_exactVertexAngle_eq_zero`, `sum_linearizedVertexAngle_eq_zero`.” GDM's correspondence table lists it as: Section III.A (`preprint_pre.tex:286–427`, Eqs. (26)–(42), Figs. 3–4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.exactVertexAngle",
+        "module": "Papers.arxiv_1107_1915.InterfaceEvolution"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.exactVertexAngle",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L137-L140"
+          },
+          "snippet": {
+            "line": 137,
+            "text": "noncomputable def exactVertexAngle {M : ℕ} (θ : Fin (M + 1) → ℝ) (i : Fin (M + 2)) : ℝ :=\n  (1 / π) *\n    ((if hR : i.val + 1 < M + 2 then θ ⟨i.val, by omega⟩ else 0) -\n      (if hL : 0 < i.val then θ ⟨i.val - 1, by omega⟩ else 0))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

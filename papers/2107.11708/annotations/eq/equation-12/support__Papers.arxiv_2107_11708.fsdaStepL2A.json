@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Eq. (12)–(16) (lines 256–345): `fsdaStepLG`, `fsdaStepL1A`, `fsdaStepLH`, `fsdaStepL2A`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.fsdaStepL2A",
+        "module": "Papers.arxiv_2107_11708.FSDA"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.fsdaStepL2A",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1082-L1085",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/FSDA.lean"
+          },
+          "snippet": {
+            "line": 1082,
+            "text": "noncomputable def fsdaStepL2A (s : BandedLRState N ma₁ ma₂ mg mh) :\n    Matrix (Fin N) (Fin (ma₂ + (mh + mg) + ma₂)) ℝ :=\n  finFromCols (finFromCols s.l2A (finFromCols (fsdaDAtHG s.dA s.dG s.dH * s.lH)\n    (fsdaDAtHGH s.dA s.dG s.dH * s.lG))) (fsdaDAtHG s.dA s.dG s.dH * s.l2A)"
+          }
+        }
+      }
+    }
+  ]
+}

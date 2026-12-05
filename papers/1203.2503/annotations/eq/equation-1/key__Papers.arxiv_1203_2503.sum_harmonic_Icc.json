@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Identity (1) of Lemma `lem:sumharm`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1203_2503.sum_harmonic_Icc",
+        "module": "Papers.arxiv_1203_2503.HarmonicIdentities"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1203_2503.sum_harmonic_Icc"
+          },
+          "destination": {
+            "fragment": "L153-L165"
+          },
+          "snippet": {
+            "line": 153,
+            "text": "theorem sum_harmonic_Icc {n : ℕ} (hn : 2 ≤ n) :\n    ∑ k ∈ Finset.Icc 1 (n - 1), harmonic k = (n : ℚ) * (harmonic n - 1) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

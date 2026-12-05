@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…eft multiplication action of `q : W` on a word `l : List W` (Definition 3.1).” GDM's correspondence table lists it as: Sections 2–6 definitions (Definitions 2.1, 2.2, 3.1, 3.2, 3.4, 4.1).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.leftMulWord",
+        "module": "Papers.arxiv_1603_03138.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.leftMulWord",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L937-L938"
+          },
+          "snippet": {
+            "line": 937,
+            "text": "@[expose] def leftMulWord {W : Type*} [Mul W] (q : W) (l : List W) : List W :=\n  l.map (q * ·)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Lemma 6.24 (b1)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.isometry_isPartialIsometry",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.isometry_isPartialIsometry"
+          },
+          "destination": {
+            "fragment": "L263-L267"
+          },
+          "snippet": {
+            "line": 263,
+            "text": "theorem isometry_isPartialIsometry {I J : Type*} [NormedAddCommGroup I] [InnerProductSpace ℂ I]\n    [CompleteSpace I] [NormedAddCommGroup J] [InnerProductSpace ℂ J] [CompleteSpace J]\n    {L : I →L[ℂ] J} (hL : Isometry L) : L.IsPartialIsometry :="
+          }
+        }
+      }
+    }
+  ]
+}

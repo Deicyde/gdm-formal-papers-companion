@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Lemma 3 (`\\label{lemma:maxleaf}`, `main.tex:594-598`)” GDM's correspondence table lists it as: Lemma 3 (`main.tex:594-598`): spanning tree with $\\ge n_3 / 8 + 1$ leaves.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.maxLeafNum_ge_deg3_div_eight_add_one",
+        "module": "Papers.arxiv_0902_3485.MaxLeaf"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.maxLeafNum_ge_deg3_div_eight_add_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1481-L1486",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0902.3485/Papers/arxiv_0902_3485/MaxLeaf.lean"
+          },
+          "snippet": {
+            "line": 1481,
+            "text": "theorem maxLeafNum_ge_deg3_div_eight_add_one {V : Type u} [Fintype V]\n    (G : SimpleGraph V) [DecidableRel G.Adj] (hconn : G.Connected) (hcard : 2 ≤ Fintype.card V) :\n    (deg3Vertices G).card + 8 ≤ 8 * maxLeafNum G := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

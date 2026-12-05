@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 2, Algorithm 1 (``, ``, ``, ``, ``, ``, ``): `augLagrangian`, `slpmmSubObj`, `slpmmStep`, `slpmmDualStep`, `slpmmState`, `slpmmPrimal`, `slpmmDual`, `measurable_slpmmState`, `beta0`, `vartheta`, `kappa0`, `kappa1`, `kappa2`, `kappa3`, `psi`, `phi`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.measurable_slpmmState",
+        "module": "Papers.arxiv_2106_11577.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.measurable_slpmmState",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1042-L1078",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/Defs.lean"
+          },
+          "snippet": {
+            "line": 1042,
+            "text": "theorem measurable_slpmmState [MeasurableSpace Ξ] [MeasurableSpace Ω]\n    {C : Set (EuclideanSpace ℝ (Fin n))}\n    (hC_ne : C.Nonempty) (hC_comp : IsCompact C) (hC_conv : Convex ℝ C)\n    {G : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin p)}\n    {v0 : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin n)}\n    {v : EuclideanSpace ℝ (Fin n) → Ξ → Fin p → EuclideanSpace ℝ (Fin n)}\n    (hG_meas : Measurable (Function.uncurry G))\n    (hv0_meas : Measurable (Function.uncurry v0))\n    (hv_meas : ∀ i : Fin p, Measurable (Function.uncurry fun x z ↦ v x z i))\n    {σ α : ℝ} (hσ : 0 < σ) (hα : 0 < α) (x0 : EuclideanSpace ℝ (Fin n))\n    {ξ : ℕ → Ω → Ξ} (hξ : ∀ k, Measurable (ξ k)) (k : ℕ) :\n    Measurable[prefixFiltration ξ hξ k] (slpmmState C G v0 v σ α x0 ξ k) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

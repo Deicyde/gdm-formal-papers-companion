@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Counterexample to the printed tilde slip `\\tilde{a}_{1,2}^0 = ∓ 1/2` at `preprint_pre.tex:200` for `d₁ = d₂ = 1 / 2`” GDM's correspondence table lists it as: Section II.B (`preprint_pre.tex:186–222`, Eqs. (15)–(20)); Section II.B (`preprint_pre.tex:225–261`, Eqs. (21)–(24)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.errata_twoFinger_tilde_half_counterexample",
+        "module": "Papers.arxiv_1107_1915.TwoFingerStationary"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.errata_twoFinger_tilde_half_counterexample"
+          },
+          "destination": {
+            "fragment": "L331-L351",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/TwoFingerStationary.lean"
+          },
+          "snippet": {
+            "line": 331,
+            "text": "theorem errata_twoFinger_tilde_half_counterexample :\n    twoFingerStationaryLeft (1 / 2) (1 / 2) ≠ -(1 / 2) ∧\n      twoFingerStationaryRight (1 / 2) (1 / 2) ≠ 1 / 2 ∧\n      twoFingerDrivingField1 (1 / 2) (1 / 2) (-(1 / 2)) (1 / 2) ≠ 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

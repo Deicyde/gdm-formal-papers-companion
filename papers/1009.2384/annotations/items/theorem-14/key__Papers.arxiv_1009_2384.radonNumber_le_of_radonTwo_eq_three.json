@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README says: “`radonNumber_le_of_radonTwo_le_three` / `radonNumber_le_of_radonTwo_eq_three` (Theorem 14)” GDM's formalization notes: *Discrepancy*: The lemma is stated for an arbitrary set $P$ in a convexity space with $r_2 = 3$, which is false when $P$ is infinite. Furthermore, the proof (\"Let $\\mathcal{F}_p$ be a maximal family containing $\\{p\\}$\") fails `(J3)` even on finite $P$ (for $P = \\{0, 1, 2, 3\\}$ with specific closure relations, maximal nerve families violate transitivity `(J3)`), and may leave superfluous sets requiring trimming before restricting in the proof of Theorem 14 (`eckhoff.tex:625`). ¶ **Theorem 14 proof (`eckhoff.tex:606-629`)**: - *Discrepancy*: The proof writes $\\lvert P \\rvert \\le 3$ instead of $2 \\le \\lvert P \\rvert \\le 3$ at `eckhoff.tex:614`, $s \\in \\mathcal{F}_p$ instead of $s \\in P$ at `eckhoff.tex:615`, and applies the induction hypothesis to $P \\setminus \\{p, q\\}$ with $r \\in \\{p, q\\}$ at `eckhoff.tex:625` whereas `(J3)` actually produces $\\{p, q\\} \\in \\mathcal{F}_r$ for $r \\in P \\setminus \\{p, q\\}$ and relies on restricting $\\mathcal{F}_r$ to $P \\setminus \\{p, q\\}$. - *Repair*: `Papers.arxiv_1009_2384.radonNumber_le_of_radonTwo_le_three` and `radonNumber_le_of_radonTwo_eq_three` (`RadonThree.lean`) formalize the full proof via restricted families (`isRadonThreeOn_restrict`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.radonNumber_le_of_radonTwo_eq_three",
+        "module": "Papers.arxiv_1009_2384.RadonThree"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.radonNumber_le_of_radonTwo_eq_three",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L946-L949"
+          },
+          "snippet": {
+            "line": 946,
+            "text": "theorem radonNumber_le_of_radonTwo_eq_three {X : Type*} (C : Convex.ClosureSpace X)\n    (hC : C.radonNumber 2 = 3) {k : ℕ} (hk : 1 ≤ k) :\n    C.radonNumber k ≤ ((2 * (k - 1) + 1 : ℕ) : ℕ∞) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…on-vacuity witness for the irrational branch of Theorem 3.8 on $R_n$ (`n ≥ 2`).” GDM's correspondence table lists it as: Relation $\\equiv_{f,c}$ (L564–565) & Theorem 3.8 (L569–582).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.roseSampleIrrationalIndex",
+        "module": "Papers.arxiv_2103_00698.ClassificationAndExamples"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.roseSampleIrrationalIndex",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L749-L752"
+          },
+          "snippet": {
+            "line": 749,
+            "text": "noncomputable def roseSampleIrrationalIndex (K : Type w) [CommRing K] {n : ℕ} (hn : 2 ≤ n) :\n    RoseSimpleFamilyIndex K hn :=\n  .irrational (Quotient.mk (irrationalTailSetoid (WeightedRoseQuiver n))\n    ⟨roseIrrationalRay hn, isIrrational_roseIrrationalRay hn⟩)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

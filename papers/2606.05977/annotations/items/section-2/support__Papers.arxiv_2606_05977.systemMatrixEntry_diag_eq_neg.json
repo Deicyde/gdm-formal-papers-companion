@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 2, Angularly decoupled triangular systems (`\\eqref{eq:reduced_b}`–`\\eqref{eq:F_comp}`, `\\label{Theorem:main}`, `\\eqref{eq:forward_substitution}`): `systemMatrixEntry_diag_of_nonneg`, `systemMatrixEntry_diag_eq_neg`, `systemMatrixEntry_diag_eq_zero_of_gt`, `triangularSystemEntry`, `forwardSubstCoeff`, `forall_s…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.systemMatrixEntry_diag_eq_neg",
+        "module": "Papers.arxiv_2606_05977.RadialGramSchmidt"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.systemMatrixEntry_diag_eq_neg",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L547-L557",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2606.05977/Papers/arxiv_2606_05977/RadialGramSchmidt.lean"
+          },
+          "snippet": {
+            "line": 547,
+            "text": "theorem systemMatrixEntry_diag_eq_neg (κ R : ℝ) (j : ℤ) (k : ℕ) (m : ℤ) :\n    systemMatrixEntry κ R j k m (m - j) =\n      (-1 : ℂ) ^ j * systemMatrixEntry κ R (-j) k (m - j) m := by"
+          }
+        }
+      }
+    }
+  ]
+}

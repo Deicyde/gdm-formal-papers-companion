@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2510_13021.PolygonalPackingMesh",
+        "module": "Papers.arxiv_2510_13021.PolygonalPacking"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2510_13021.PolygonalPackingMesh",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L497-L569"
+          },
+          "snippet": {
+            "line": 497,
+            "text": "structure PolygonalPackingMesh (Cell Edge : Type*) [Fintype Cell] [Fintype Edge] where\n  /-- Underlying open planar domain $\\Omega \\subset \\mathbb{R}^2$. -/\n  domain : Opens (EuclideanSpace ℝ (Fin 2))\n  /-- Boundedness of the domain $\\Omega$. -/\n  domain_bounded : Bornology.IsBounded (domain : Set (EuclideanSpace ℝ (Fin 2)))\n  /-- Number of vertices (and sides) of each polygonal cell. -/\n  numVertices : Cell → ℕ\n  /-- Positively oriented vertex polygon representing each cell $c \\in \\mathcal{M}$. -/\n  cellPolygon : ∀ c : Cell, Polygon (EuclideanSpace ℝ (Fin 2)) (numVertices c)\n  /-- Strict positive convexity of every cell polygon. -/\n  cell_strictlyPosConvex : ∀ c : Cell, (cellPolygon c).IsStrictlyPosConvex stdPlaneOrientation\n  /-- Distinguished reference center $\\mathbf{x}_c$ inside each cell $c$. -/\n  cellCenter : Cell → EuclideanSpace ℝ (Fin 2)\n  /-- Every cell center lies strictly in the interior of its cell hull. -/\n  cellCenter_mem_interior : ∀ c : Cell, cellCenter c ∈ interior ((cellPolygon c).hull ℝ)\n  /-- The closure $\\overline{\\Omega}$ is covered by the union of the closed cell hulls. -/\n  closure_domain_eq_iUnion :\n    closure (domain : Set (EuclideanSpace ℝ (Fin 2))) = ⋃ c : Cell, (cellPolygon c).hull ℝ\n  /-- Distinct cells have pairwise disjoint open interiors. -/\n  disjoint_interior_cells : Pairwise fun c₁ c₂ ↦\n    Disjoint (interior ((cellPolygon c₁).hull ℝ)) (interior ((cellPolygon c₂).hull ℝ))\n  /-- First endpoint of each mesh edge $e \\in \\mathcal{E}$. -/\n  edgeStart : Edge → EuclideanSpace ℝ (Fin 2)\n  /-- Second endpoint of each mesh edge $e \\in \\mathcal{E}$. -/\n  edgeEnd : Edge → EuclideanSpace ℝ (Fin 2)\n  /-- Every mesh edge is nondegenerate. -/\n  edge_ne : ∀ e : Edge, edgeStart e ≠ edgeEnd e\n  /-- Subset $\\mathcal{E}^i \\subset \\mathcal{E}$ of internal cell-interface edges. -/\n  interiorEdges : Finset Edge\n  /-- Injection assigning each side of cell `c` to its global mesh edge in $\\mathcal{E}$. -/\n  cellEdge : ∀ c : Cell, Fin (numVertices c) → Edge\n  /-- Distinct sides of a single cell map to distinct mesh edges. -/\n  cellEdge_injective : ∀ c : Cell, Function.Injective (cellEdge c)\n  /-- Geometric conformity between local polygon sides and global mesh edge segments. -/\n  edgeSegment_cellEdge : ∀ (c : Cell) (i : Fin (numVertices c)),\n    segment ℝ (edgeStart (cellEdge c i)) (edgeEnd (cellEdge c i)) = (cellPolygon c).edgeSet ℝ i\n  /-- Reference unit normal vector $\\mathbf{n}_e$ attached to each mesh edge $e \\in \\mathcal{E}$. -/\n  edgeNormal : Edge → EuclideanSpace ℝ (Fin 2)\n  /-- Every reference edge normal has unit Euclidean norm. -/\n  norm_edgeNormal : ∀ e : Edge, ‖edgeNormal e‖ = 1\n  /-- Cell $c_-$ on the negative side of an internal edge ($\\mathbf{n}_{c_-} = \\mathbf{n}_e$). -/\n  minusCell : Edge → Cell\n  /-- Cell $c_+$ on the positive side of an internal edge ($\\mathbf{n}_{c_+} = -\\mathbf{n}_e$). -/\n  plusCell : Edge → Cell\n  /-- Unique cell adjacent to an external boundary edge $e \\in \\mathcal{E}^\\partial$. -/\n  bdryCell : Edge → Cell\n  /-- Every internal edge separates two distinct cells $c_- \\neq c_+$. -/\n  minusCell_ne_plusCell : ∀ e ∈ interiorEdges, minusCell e ≠ plusCell e\n  /-- An internal edge $e \\in \\mathcal{E}^i$ belongs exclusively to `minusCell e` and `plusCell e`.\n  -/\n  mem_cellEdge_interior_iff : ∀ {e : Edge}, e ∈ interiorEdges → ∀ c : Cell,\n    (∃ i, cellEdge c i = e) ↔ (c = minusCell e ∨ c = plusCell e)\n  /-- A boundary edge $e \\notin \\mathcal{E}^i$ belongs exclusively to `bdryCell e`. -/\n  mem_cellEdge_bdry_iff : ∀ {e : Edge}, e ∉ interiorEdges → ∀ c : Cell,\n    (∃ i, cellEdge c i = e) ↔ c = bdryCell e\n  /-- On `minusCell e`, the outward cell normal along $e \\in \\mathcal{E}^i$ agrees with\n  `edgeNormal e`. -/\n  outwardNormal_minusCell : ∀ {e : Edge}, e ∈ interiorEdges →\n    ∀ i : Fin (numVertices (minusCell e)), cellEdge (minusCell e) i = e →\n      polygonOutwardNormal (cellPolygon (minusCell e)) i = edgeNormal e\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

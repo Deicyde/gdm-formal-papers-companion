@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.centeredLinearWeight",
+        "module": "Papers.arxiv_2010_00867.StencilInterpolation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.centeredLinearWeight",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L556-L559"
+          },
+          "snippet": {
+            "line": 556,
+            "text": "noncomputable def centeredLinearWeight (r : ℕ) (ξ : ℤ) : ℝ :=\n  ((-1 : ℝ) ^ (2 * r - 1) / (2 : ℝ) ^ (2 * r - 1)) *\n    ∏ m ∈ (Finset.Icc (-(r : ℤ)) ((r : ℤ) - 1)).erase ξ,\n      (2 * (m : ℝ) + 1) / ((ξ : ℝ) - (m : ℝ))"
+          }
+        }
+      }
+    }
+  ]
+}

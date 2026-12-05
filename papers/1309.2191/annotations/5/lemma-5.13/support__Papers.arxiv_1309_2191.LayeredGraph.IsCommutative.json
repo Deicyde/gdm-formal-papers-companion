@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “**Sharpness remark for Lemma 5.13** (`main.tex:624`): There exist finite `Q_2`-hypercube graphs `G₁` and `G₂` whose induced layered graphs are both Plünnecke-commutative (`LayeredGraph.IsCommutative`), yet `μ_2(G₁ ⊗ G₂) ≠ μ_2(G₁) * μ_2(G₂)`: `G₁` has single-edge chain `∅ → {0} → {0, 1}`, `G₂` has single-edge chain `∅…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.LayeredGraph.IsCommutative",
+        "module": "Papers.arxiv_1309_2191.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.LayeredGraph.IsCommutative",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L405-L409",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1309.2191/Papers/arxiv_1309_2191/Defs.lean"
+          },
+          "snippet": {
+            "line": 405,
+            "text": "def IsCommutative {h : ℕ} (G : LayeredGraph h) : Prop :=\n  ∀ (i : ℕ) (hi : i + 1 < h),\n    IsPlunneckeCommutative\n      (G.layerRel ⟨i, Nat.lt_of_succ_lt hi⟩)\n      (G.layerRel ⟨i + 1, hi⟩)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…tates on a unital $C^*$-algebra `A`: positive unital linear functionals (Remark 7.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.StateObj",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.StateObj",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L279-L282"
+          },
+          "snippet": {
+            "line": 279,
+            "text": "structure StateObj (A : CAlg.{0}) : Type where\n  /-- The underlying positive linear functional `ω : A →ₚ[ℂ] ℂ`. -/\n  toPositiveLinearMap : A →ₚ[ℂ] ℂ\n  map_one : toPositiveLinearMap 1 = 1",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

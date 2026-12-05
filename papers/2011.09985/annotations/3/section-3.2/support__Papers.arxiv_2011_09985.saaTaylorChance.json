@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.saaTaylorChance",
+        "module": "Papers.arxiv_2011_09985.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.saaTaylorChance",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L651-L653"
+          },
+          "snippet": {
+            "line": 651,
+            "text": "noncomputable def saaTaylorChance {n : ℕ} (samples : Fin n → M) (φ : M → ℝ) (mBar : M)\n    (K : ℕ) : ℝ :=\n  saaChance samples (taylorPoly φ mBar K)"
+          }
+        }
+      }
+    }
+  ]
+}

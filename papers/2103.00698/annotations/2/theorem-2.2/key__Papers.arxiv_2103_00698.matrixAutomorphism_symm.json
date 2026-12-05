@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Theorem 2.2(ii) inverse formula (`main.tex` line 148)” GDM's correspondence table lists it as: Theorem 2.2(i)–(ii) (L137–257).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.matrixAutomorphism_symm",
+        "module": "Papers.arxiv_2103_00698.MatrixEndomorphisms"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.matrixAutomorphism_symm",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L771-L775"
+          },
+          "snippet": {
+            "line": 771,
+            "text": "theorem matrixAutomorphism_symm (hfix : MatrixEntriesFix e he P Q hwP hwQ hwPQ hwQP) :\n    (matrixAutomorphism e he P Q hwP hwQ hwPQ hwQP hfix).symm =\n      matrixAutomorphism e he Q P hwQ hwP hwQP hwPQ\n        (vertex_mul_matrixEndomorphism_swap_entries_eq e he P Q hwP hwQ hwPQ hwQP hfix) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

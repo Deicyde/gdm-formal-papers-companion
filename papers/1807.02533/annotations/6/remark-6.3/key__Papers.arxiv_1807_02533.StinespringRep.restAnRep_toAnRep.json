@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Remark 6.3”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.StinespringRep.restAnRep_toAnRep",
+        "module": "Papers.arxiv_1807_02533.UniversalProperties"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.StinespringRep.restAnRep_toAnRep",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L132-L136"
+          },
+          "snippet": {
+            "line": 132,
+            "text": "theorem StinespringRep.restAnRep_toAnRep {A : CAlg.{u}} {X : OCP.{u, v} A}\n    (R : StinespringRep X) :\n    (restAnRep A).obj R.toAnRep = X := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

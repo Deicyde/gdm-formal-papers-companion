@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README table says: “Theorem 1.1 (, lines 75–83) & lines 91–92”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.tendsto_iff_tendsto_dense_and_bddAbove_norm",
+        "module": "Papers.arxiv_2302_06722.NormAndWeakBanachSteinhaus"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.tendsto_iff_tendsto_dense_and_bddAbove_norm"
+          },
+          "destination": {
+            "fragment": "L62-L68"
+          },
+          "snippet": {
+            "line": 62,
+            "text": "theorem tendsto_iff_tendsto_dense_and_bddAbove_norm\n    {D : Set X} (hD : Dense D) (T : ℕ → X →L[𝕜] Y) (g : X →L[𝕜] Y) :\n    (∀ x : X, Tendsto (fun n ↦ T n x) atTop (𝓝 (g x))) ↔\n      (∀ x ∈ D, Tendsto (fun n ↦ T n x) atTop (𝓝 (g x))) ∧\n        BddAbove (Set.range fun n ↦ ‖T n‖) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

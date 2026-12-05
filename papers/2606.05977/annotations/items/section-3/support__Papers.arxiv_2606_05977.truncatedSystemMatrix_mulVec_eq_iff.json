@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.truncatedSystemMatrix_mulVec_eq_iff",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.truncatedSystemMatrix_mulVec_eq_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L514-L541"
+          },
+          "snippet": {
+            "line": 514,
+            "text": "theorem truncatedSystemMatrix_mulVec_eq_iff {κ R : ℝ} (hκ : 0 < κ) (hR : 0 < R) (N : ℕ)\n    (a : ℤ → ℤ → ℂ) (j : ℤ) (c : Fin (radialTruncDim N j) → ℂ) :\n    truncatedSystemMatrix κ R N j *ᵥ c = truncatedDataVec N a j ↔\n      c = truncatedForwardSubstVec κ R N a j := by"
+          }
+        }
+      }
+    }
+  ]
+}

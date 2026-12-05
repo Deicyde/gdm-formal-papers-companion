@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Proposition 2.27”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.exists_opStHom_iff_directSum",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.exists_opStHom_iff_directSum"
+          },
+          "destination": {
+            "fragment": "L828-L1006"
+          },
+          "snippet": {
+            "line": 828,
+            "text": "theorem exists_opStHom_iff_directSum {A : CAlg.{u}} (X Y : OpSt.{u, v} A) :\n    Nonempty (X ⟶ Y) ↔\n      ∃ (L₁ L₂ : Submodule ℂ Y.1.space) (hL₁ : IsClosed (L₁ : Set Y.1.space))\n        (hL₂ : IsClosed (L₂ : Set Y.1.space)),\n        L₁ ⊓ L₂ = ⊥ ∧ L₁ ⊔ L₂ = ⊤ ∧ (∀ x ∈ L₁, ∀ y ∈ L₂, ⟪x, y⟫_ℂ = 0) ∧\n        let _ : CompleteSpace L₁ := hL₁.completeSpace_coe\n        let _ : CompleteSpace L₂ := hL₂.completeSpace_coe\n        ∃ (ψ₁ : A →CP (L₁ →L[ℂ] L₁)) (ψ₂ : A →CP (L₂ →L[ℂ] L₂))\n          (U : X.1.space ≃ₗᵢ[ℂ] L₁),\n          ψ₁ 1 = 1 ∧ ψ₂ 1 = 1 ∧\n            (∀ a : A, U.toLinearIsometry.toContinuousLinearMap ∘L X.1.map a ∘L\n                U.toLinearIsometry.toContinuousLinearMap.adjoint = ψ₁ a) ∧\n            (∀ a : A, Y.1.map a =\n              L₁.subtypeL ∘L ψ₁ a ∘L L₁.orthogonalProjectionOnto +\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “**Section IV.4, Proposition 2**, amalgamated codes $\\mathcal{C}_i$ + Note 3, and **Section IV / Figure 1** comparisons”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.amalgamatedHammingGenerator",
+        "module": "Papers.arxiv_2405_05845.AmalgamatedHamming"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.amalgamatedHammingGenerator",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L366-L371",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2405.05845/Papers/arxiv_2405_05845/AmalgamatedHamming.lean"
+          },
+          "snippet": {
+            "line": 366,
+            "text": "def amalgamatedHammingGenerator (i : ℕ) : Matrix (Fin 3) (Fin (4 + i)) (ZMod 3) :=\n  Matrix.of fun r j ↦\n    if h : j.val < 4 then\n      if hr : r.val < 2 then hamming42Generator ⟨r.val, hr⟩ ⟨j.val, h⟩ else 0\n    else\n      if r = 2 then 1 else 0"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

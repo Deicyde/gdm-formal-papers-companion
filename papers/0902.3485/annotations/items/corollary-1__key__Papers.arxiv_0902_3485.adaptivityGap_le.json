@@ -1,0 +1,56 @@
+{
+  "id": "corollary-1",
+  "kind": "corollary",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Corollary 1 (`\\label{adaptGap}`, `main.tex:790-793`)” GDM's correspondence table lists it as: Corollary 1 (`main.tex:790-793`): adaptivity gap is $O(K)$ ($\\le 600 K$).",
+  "subject": [
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.11438, 0.35185, 0.77124, 0.01852]
+      },
+      "title": "Corollary 1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.adaptivityGap_le",
+        "module": "Papers.arxiv_0902_3485.ApproxAlg"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.adaptivityGap_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L733-L745",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0902.3485/Papers/arxiv_0902_3485/ApproxAlg.lean"
+          },
+          "snippet": {
+            "line": 733,
+            "text": "theorem adaptivityGap_le {M : BuyerModel.{u}} {L f c q : ℝ}\n    (hM : HasModelComplexity M L f c q) {V : Type u} [Fintype V] [DecidableEq V]\n    (G : SimpleGraph V) [DecidableRel G.Adj] (hconn : G.Connected) (hcard : 2 ≤ Fintype.card V)\n    (s : V) :\n    optAdaptiveRevenue M G {s} ≤\n      600 * modelComplexity L f c q * optNonAdaptiveRevenue M G {s} := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

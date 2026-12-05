@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…omponent morphism `Stine_f(X) = (id, L_f)` in `AnRep A'` (Theorem 5.8 step (iii)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stinePullbackComponent",
+        "module": "Papers.arxiv_1807_02533.StinespringCounit"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stinePullbackComponent",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L203-L210",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringCounit.lean"
+          },
+          "snippet": {
+            "line": 203,
+            "text": "noncomputable def stinePullbackComponent {A' A : CAlg.{u}} (f : A' ⟶ A) (X : OCP.{u, v} A) :\n    (stineFunctor.{u, v} A').obj ((ocpMap f).obj X) ⟶\n      (anRepMap f).obj ((stineFunctor.{u, v} A).obj X) where\n  baseHom := ContinuousLinearMap.id ℂ X.space\n  hilbertHom := stinePullbackHilbert (f : A' →⋆ₐ[ℂ] A) X.map\n  intertwine := stinePullbackHilbert_intertwine (f : A' →⋆ₐ[ℂ] A) X.map\n  anchor_comm := stinePullbackHilbert_anchor_comm (f : A' →⋆ₐ[ℂ] A) X.map\n  anchor_adjoint_comm := stinePullbackHilbert_anchor_adjoint_comm (f : A' →⋆ₐ[ℂ] A) X.map",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

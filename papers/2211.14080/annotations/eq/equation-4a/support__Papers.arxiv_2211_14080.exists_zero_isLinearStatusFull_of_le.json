@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.exists_zero_isLinearStatusFull_of_le",
+        "module": "Papers.arxiv_2211_14080.StorageLinearization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.exists_zero_isLinearStatusFull_of_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L391-L397"
+          },
+          "snippet": {
+            "line": 391,
+            "text": "theorem exists_zero_isLinearStatusFull_of_le {energy level maxEnergy : ℝ}\n    (hlevel : 0 < level) (hmax : 0 < maxEnergy)\n    (hEmax : energy ≤ maxEnergy) (hle : level ≤ energy) :\n    ∃ yHat yBar, IsLinearStatusFull energy level maxEnergy 0 yHat yBar := by"
+          }
+        }
+      }
+    }
+  ]
+}

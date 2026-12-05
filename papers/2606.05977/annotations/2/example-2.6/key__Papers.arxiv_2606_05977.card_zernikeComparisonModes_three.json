@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.card_zernikeComparisonModes_three",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.card_zernikeComparisonModes_three",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L343-L345"
+          },
+          "snippet": {
+            "line": 343,
+            "text": "@[simp, grind =] theorem card_zernikeComparisonModes_three :\n    (zernikeComparisonModes 3).card = 16 := by"
+          }
+        }
+      }
+    }
+  ]
+}

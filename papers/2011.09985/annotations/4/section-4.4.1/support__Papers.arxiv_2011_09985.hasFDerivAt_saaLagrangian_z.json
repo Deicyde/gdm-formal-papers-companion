@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 4.4.1 (, , lines 655–697): `saaSmoothChanceGap`, `saaCostApprox`, `saaLagrangian`, `saaLagrangian_eq_saaCostApprox`, `fderiv_saaLagrangian_uq_eq_zero_iff`, `fderiv_saaLagrangian_uf_eq_zero_iff`, `hasFDerivAt_saaLagrangian_z`, `saaCostApprox_gradient_eq`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.hasFDerivAt_saaLagrangian_z",
+        "module": "Papers.arxiv_2011_09985.CostGradient"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.hasFDerivAt_saaLagrangian_z",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L729-L781"
+          },
+          "snippet": {
+            "line": 729,
+            "text": "theorem hasFDerivAt_saaLagrangian_z {Mq Mf : ℕ} {q f : U × M × Z → ℝ} {P : Z → ℝ}\n    {R : U × M × Z → StrongDual ℝ V} (mQ : Fin Mq → M) (mF : Fin Mf → M)\n    (β γ α : ℝ) (z : Z) (uQ : Fin Mq → U) (uF : Fin Mf → U) (vQ : Fin Mq → V) (vF : Fin Mf → V)\n    (hq : ∀ i : Fin Mq, DifferentiableAt ℝ q (uQ i, mQ i, z))\n    (hf : ∀ i : Fin Mf, DifferentiableAt ℝ f (uF i, mF i, z))\n    (hP : DifferentiableAt ℝ P z)\n    (hRQ : ∀ i : Fin Mq, DifferentiableAt ℝ R (uQ i, mQ i, z))\n    (hRF : ∀ i : Fin Mf, DifferentiableAt ℝ R (uF i, mF i, z)) :\n    HasFDerivAt (fun z' ↦ saaLagrangian q f P R mQ mF β γ α z' uQ uF vQ vF)\n      (saaLagrangianGradZ q f P R mQ mF β γ α z uQ uF vQ vF) z := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Lemma 7 sharp repair” GDM's formalization note: **Lemma 7 (`eckhoff.tex:270-302`)**:",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.nerveToSpace",
+        "module": "Papers.arxiv_1009_2384.Nerves"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.nerveToSpace",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L739-L750"
+          },
+          "snippet": {
+            "line": 739,
+            "text": "def nerveToSpace {P : Type*} {𝒩 : Set (Set (Set P))} (hProp : IsNerveProper 𝒩) :\n    Convex.ClosureSpace (nerveSpaceType 𝒩) where\n  sets := Set.range (fun F : Set (Set P) ↦ {F' : nerveSpaceType 𝒩 | F ⊆ F'.1})\n  empty_mem := ⟨Set.univ, Set.eq_empty_iff_forall_notMem.mpr fun F' hsub ↦\n    isNerveProper_iff.mp hProp F'.1 F'.2 (hsub (Set.mem_univ ∅))⟩\n  univ_mem := ⟨∅, Set.eq_univ_iff_forall.mpr fun _ ↦ Set.empty_subset _⟩\n  sInter_mem := fun D hD ↦ by\n    refine ⟨⋃₀ {F : Set (Set P) | {F' : nerveSpaceType 𝒩 | F ⊆ F'.1} ∈ D}, ?_⟩\n    ext F'\n    refine ⟨fun hsub A hA ↦ ?_, fun hF' S ⟨F, hFD, hSF⟩ ↦ hF' _ hFD hSF⟩\n    obtain ⟨F, rfl⟩ := hD hA\n    exact fun S hS ↦ hsub (Set.mem_sUnion.mpr ⟨F, hA, hS⟩)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

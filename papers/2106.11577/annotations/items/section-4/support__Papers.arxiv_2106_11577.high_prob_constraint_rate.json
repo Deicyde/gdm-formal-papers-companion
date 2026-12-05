@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 4, Theorem 2 (``, ``, ``): `measureReal_exists_le_norm_slpmmDual_ge_le`, `high_prob_constraint_rate` (proving the exact printed statement of Theorem 2 with linear `β₀` in `θ₁` and `θ₃`, generalized from `K > max(1, p κ_g^2 / 2)` to `1 ≤ K`).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.high_prob_constraint_rate",
+        "module": "Papers.arxiv_2106_11577.HighProbConstraints"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.high_prob_constraint_rate",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1305-L1487",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/HighProbConstraints.lean"
+          },
+          "snippet": {
+            "line": 1305,
+            "text": "theorem high_prob_constraint_rate [MeasurableSpace Ξ] [mΩ : MeasurableSpace Ω]\n    {P : Measure Ω} [IsProbabilityMeasure P] {Pξ : Measure Ξ}\n    {C : Set (EuclideanSpace ℝ (Fin n))}\n    (hC_ne : C.Nonempty) (hC_comp : IsCompact C) (hC_conv : Convex ℝ C)\n    {R : ℝ} (hC_diam : ∀ x' ∈ C, ∀ x'' ∈ C, ‖x' - x''‖ ≤ R)\n    {G : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin p)}\n    {v0 : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin n)}\n    {v : EuclideanSpace ℝ (Fin n) → Ξ → Fin p → EuclideanSpace ℝ (Fin n)}\n    (hG_meas : Measurable (Function.uncurry G))\n    (hv0_meas : Measurable (Function.uncurry v0))\n    (hv_meas : ∀ j : Fin p, Measurable (Function.uncurry fun x z ↦ v x z j))\n    {νg κf κg : ℝ} (hG_bdd : ∀ x ∈ C, ∀ z, ‖G x z‖ ≤ νg)\n    (hv0_bdd : ∀ x ∈ C, ∀ z, ‖v0 x z‖ ≤ κf)\n    (hv_bdd : ∀ x ∈ C, ∀ z (j : Fin p), ‖v x z j‖ ≤ κg) (hκg : 0 ≤ κg)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

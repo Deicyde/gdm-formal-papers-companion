@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.not_concaveOn_univ_normRpow_of_pos",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.not_concaveOn_univ_normRpow_of_pos",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1069-L1080"
+          },
+          "snippet": {
+            "line": 1069,
+            "text": "theorem not_concaveOn_univ_normRpow_of_pos {n : ℕ} {r : ℝ} (hn : 1 ≤ n) (hr₀ : 0 < r) :\n    ¬ ConcaveOn ℝ Set.univ (normRpow r : EuclideanSpace ℝ (Fin n) → ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

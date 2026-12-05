@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.dualSG_genHypergeomReal_eq_besselI_zero",
+        "module": "Papers.arxiv_1910_08180.HypergeomSpecializations"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.dualSG_genHypergeomReal_eq_besselI_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L541-L548"
+          },
+          "snippet": {
+            "line": 541,
+            "text": "theorem dualSG_genHypergeomReal_eq_besselI_zero (z : ℂ) :\n    genHypergeomReal ![] ![(1 : ℝ)] (‖z‖ ^ 2) = Real.besselI 0 (2 * ‖z‖) := by"
+          }
+        }
+      }
+    }
+  ]
+}

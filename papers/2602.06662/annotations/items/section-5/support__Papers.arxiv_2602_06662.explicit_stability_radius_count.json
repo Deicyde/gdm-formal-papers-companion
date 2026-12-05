@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.explicit_stability_radius_count",
+        "module": "Papers.arxiv_2602_06662.RotationStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.explicit_stability_radius_count",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L643-L663"
+          },
+          "snippet": {
+            "line": 643,
+            "text": "theorem explicit_stability_radius_count {d : ℕ} (hd : 0 < d)\n    (R : EuclideanSpace ℝ (Fin d) ≃ₗᵢ[ℝ] EuclideanSpace ℝ (Fin d))\n    (α : Fin d → ℝ) (hα : ∀ i, 0 < α i) (hanti : Antitone α)\n    (hR : ‖(R : EuclideanSpace ℝ (Fin d) →L[ℝ] EuclideanSpace ℝ (Fin d)) -\n        ContinuousLinearMap.id ℝ (EuclideanSpace ℝ (Fin d))‖ <\n      exteriorBoxDist hd α / (Real.sqrt d * (α ⟨0, hd⟩ + exteriorBoxDist hd α))) :\n    latticePointCount (stdLattice d) (rotatedBoxBody R α hα) ≤\n        latticePointCount (stdLattice d) (boxBody α hα) ∧\n      latticePointCount (stdLattice d) (rotatedBoxBody R α hα) ≤\n        bhwBound (stdLattice d) (boxBody α hα) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “**Proposition 3.7**: `Papers.arxiv_1603_03138.subword_rhoWord_unique_indices`, `Papers.arxiv_1603_03138.subword_rhoWord_unique_embedding`, `Papers.arxiv_1603_03138.prop_has_a`, `Papers.arxiv_1603_03138.not_both_sublist_rhoWord_of_isReduced`, `Papers.arxiv_1603_03138.prop_has_b`.” GDM's correspondence table lists it as: Section 3 (Propositions 3.3, 3.6, 3.7; Definition 3.4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.subword_rhoWord_unique_embedding",
+        "module": "Papers.arxiv_1603_03138.Inversions"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.subword_rhoWord_unique_embedding"
+          },
+          "destination": {
+            "fragment": "L465-L475"
+          },
+          "snippet": {
+            "line": 465,
+            "text": "theorem subword_rhoWord_unique_embedding {a : List B} (ha : cs.IsReduced a) (s t : W)\n    {f₁ f₂ : Fin (rhoWord s t).length ↪o Fin (cs.leftInvSeq a).length}\n    (hf₁ : ∀ r : Fin (rhoWord s t).length,\n      (rhoWord s t).get r = (cs.leftInvSeq a).get (f₁ r))\n    (hf₂ : ∀ r : Fin (rhoWord s t).length,\n      (rhoWord s t).get r = (cs.leftInvSeq a).get (f₂ r)) :\n    f₁ = f₂ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.genHypergeomSeries_eq_prod_gamma_mul_regularizedHGFun",
+        "module": "Papers.arxiv_1910_08180.NonlinearOscillator"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.genHypergeomSeries_eq_prod_gamma_mul_regularizedHGFun",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L645-L656"
+          },
+          "snippet": {
+            "line": 645,
+            "text": "theorem genHypergeomSeries_eq_prod_gamma_mul_regularizedHGFun {p q : ℕ}\n    {α : Fin p → ℝ} {β : Fin q → ℝ} (hβ : ∀ j, 0 < β j) (w : ℂ) :\n    genHypergeomSeries α β w =\n      (∏ j : Fin q, Complex.Gamma (β j)) *\n        Complex.regularizedHGFun\n          (Finset.univ.val.map fun i ↦ (α i : ℂ))\n          (Finset.univ.val.map fun j ↦ (β j : ℂ)) w := by"
+          }
+        }
+      }
+    }
+  ]
+}

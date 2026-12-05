@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README says: “[`Papers/arxiv_1109_0217/Thresholding.lean`](Papers/arxiv_1109_0217/Thresholding.lean) — Section III (Eqs. (6)–(13)): binary and unit-dynamic-range predicates (`IsBinaryImage`, `HasUnitDynamicRange`), discrete forward gradients and initial candidate boundary sets in $d$D, 2D, and 3D (`initialBoundarySetGrid`, `initial…” GDM's formalization note: ### 2. Initial-Step ($i = 0$) Candidate-Boundary Cardinality Non-Monotonicity (Eq. (6), Eq. (13), and Theorem 1, lines 391, 468, 546–559)",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.boundaryMean",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.boundaryMean",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L274-L274"
+          },
+          "snippet": {
+            "line": 274,
+            "text": "noncomputable def boundaryMean (Λ : Finset Ω) (f : Ω → ℝ) : ℝ := (∑ j ∈ Λ, f j) / (Λ.card : ℝ)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

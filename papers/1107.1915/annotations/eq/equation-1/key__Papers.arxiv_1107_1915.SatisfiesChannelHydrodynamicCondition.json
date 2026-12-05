@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “`SatisfiesChannelHydrodynamicCondition` (Eq. (1))” GDM's correspondence table lists it as: Section II.A (`preprint_pre.tex:63–108`, Eqs. (1)–(4), Fig. 1); Section II.A (`preprint_pre.tex:76–155`, Eqs. (1), (5)–(12)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.SatisfiesChannelHydrodynamicCondition",
+        "module": "Papers.arxiv_1107_1915.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.SatisfiesChannelHydrodynamicCondition",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L125-L129",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/Defs.lean"
+          },
+          "snippet": {
+            "line": 125,
+            "text": "def SatisfiesChannelHydrodynamicCondition (g : ℂ → ℂ) (C : ℝ) : Prop :=\n  Asymptotics.IsBigO\n    (comap Complex.im atTop ⊓ 𝓟 Complex.halfChannel)\n    (fun z : ℂ ↦ g z - (z - I * (C : ℂ)))\n    (fun z : ℂ ↦ 1 / ‖z‖)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

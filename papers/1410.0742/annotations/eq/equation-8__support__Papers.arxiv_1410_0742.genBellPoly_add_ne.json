@@ -1,0 +1,55 @@
+{
+  "id": "equation-8",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…econd generalized Bell polynomial convolution Eq. (8) (Theorem 6, `main.tex:256`).”",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.07516, 0.81818, 0.84967, 0.07155]
+      },
+      "title": "(8)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-8@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.genBellPoly_add_ne",
+        "module": "Papers.arxiv_1410_0742.BellIdentities"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.genBellPoly_add_ne",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L190-L206",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/BellIdentities.lean"
+          },
+          "snippet": {
+            "line": 190,
+            "text": "theorem genBellPoly_add_ne (s : ℝ) {q : ℝ} (hq : 0 < q) (n m : ℕ) (x : ℝ) :\n    genBellPoly s q (n + m) x =\n      ∑ r ∈ Finset.range (n + 1), ∑ j ∈ Finset.range (m + 1), ∑ k ∈ Finset.range (n + m + 1),\n        if j ≤ k then\n          genStirling s q m j *\n            q ^ (((j : ℝ) * (1 - s) + s * (m : ℝ)) * ((k : ℝ) - (j : ℝ))) *\n            QAnalogue.qBinom (q ^ (s - 1)) r (k - j) * genStirling s q n r * x ^ k *\n            ∏ i ∈ Finset.range (r - (k - j)),\n              Real.qBracket q ((j : ℝ) * (1 - s) + s * (m : ℝ) + (i : ℝ) * (s - 1))\n        else 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

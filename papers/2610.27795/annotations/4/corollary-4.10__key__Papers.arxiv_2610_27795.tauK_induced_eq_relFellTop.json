@@ -1,0 +1,55 @@
+{
+  "id": "corollary-4.10",
+  "kind": "corollary",
+  "status": "formalized",
+  "note": "GDM's README table says: “Corollary 4.10”",
+  "subject": [
+    {
+      "location": {
+        "page": 12,
+        "rect": [0.2037, 0.8165, 0.59259, 0.0303]
+      },
+      "title": "Corollary 4.10",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-4.10@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.tauK_induced_eq_relFellTop",
+        "module": "Papers.arxiv_2610_27795.Hyperspace"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.tauK_induced_eq_relFellTop",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L589-L615",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2610.27795/Papers/arxiv_2610_27795/Hyperspace.lean"
+          },
+          "snippet": {
+            "line": 589,
+            "text": "theorem tauK_induced_eq_relFellTop :\n    (TopologicalSpace.Closeds.painleveKuratowskiTopology MMClass).induced\n      (fun A : DownwardFamily ↦ A.toCloseds.toCloseds) = relFellTop := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [12]
+      },
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

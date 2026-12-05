@@ -1,0 +1,28 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.integral_norm_slpmmDual_le_psi",
+        "module": "Papers.arxiv_2106_11577.BasicProperties"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.integral_norm_slpmmDual_le_psi",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1218-L1260",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/BasicProperties.lean"
+          },
+          "snippet": {
+            "line": 1218,
+            "text": "theorem integral_norm_slpmmDual_le_psi [MeasurableSpace Ξ] [mΩ : MeasurableSpace Ω]\n    {P : Measure Ω} [IsProbabilityMeasure P] {Pξ : Measure Ξ}\n    {C : Set (EuclideanSpace ℝ (Fin n))}\n    (hC_ne : C.Nonempty) (hC_comp : IsCompact C) (hC_conv : Convex ℝ C)\n    {R : ℝ} (hC_diam : ∀ x' ∈ C, ∀ x'' ∈ C, ‖x' - x''‖ ≤ R)\n    {G : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin p)}\n    {v0 : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin n)}\n    {v : EuclideanSpace ℝ (Fin n) → Ξ → Fin p → EuclideanSpace ℝ (Fin n)}\n    (hG_meas : Measurable (Function.uncurry G))\n    (hv0_meas : Measurable (Function.uncurry v0))\n    (hv_meas : ∀ i : Fin p, Measurable (Function.uncurry fun x z ↦ v x z i))\n    {νg κf κg : ℝ} (hG_bdd : ∀ x ∈ C, ∀ z, ‖G x z‖ ≤ νg)\n    (hv0_bdd : ∀ x ∈ C, ∀ z, ‖v0 x z‖ ≤ κf)\n    (hv_bdd : ∀ x ∈ C, ∀ z (i : Fin p), ‖v x z i‖ ≤ κg) (hκg : 0 ≤ κg)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

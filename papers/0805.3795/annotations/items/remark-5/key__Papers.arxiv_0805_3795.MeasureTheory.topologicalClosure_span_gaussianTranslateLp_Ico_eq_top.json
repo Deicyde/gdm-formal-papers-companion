@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 2, Remark 5: `Real.exists_dyadic_mem_Ico`, `MeasureTheory.topologicalClosure_span_gaussianTranslateLp_Ico_eq_top`, `MeasureTheory.topologicalClosure_span_gaussianTranslateLp_dyadic_eq_top`.” GDM's correspondence table lists it as: §2 (Remark 4, Remark 5), §4 (4D non-density), §5 (flows & Corollary 9).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.topologicalClosure_span_gaussianTranslateLp_Ico_eq_top",
+        "module": "Papers.arxiv_0805_3795.SignalApplications"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.topologicalClosure_span_gaussianTranslateLp_Ico_eq_top",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1147-L1168",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0805.3795/Papers/arxiv_0805_3795/SignalApplications.lean"
+          },
+          "snippet": {
+            "line": 1147,
+            "text": "theorem topologicalClosure_span_gaussianTranslateLp_Ico_eq_top {ε : ℝ} (hε : 0 < ε) :\n    (Submodule.span ℝ (gaussianTranslateLp '' Set.Ico (0 : ℝ) ε)).topologicalClosure = ⊤ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

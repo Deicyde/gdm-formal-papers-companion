@@ -1,0 +1,56 @@
+{
+  "id": "equation-8",
+  "kind": "equation",
+  "status": "formalized",
+  "note": "GDM's module doc says: “Section II.A, Eq. (8): `inner_hypergeomCoherentState`.”",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.08497, 0.22222, 0.83769, 0.02694]
+      },
+      "title": "(8)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-8@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.inner_hypergeomCoherentState",
+        "module": "Papers.arxiv_1910_08180.NonlinearOscillator"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.inner_hypergeomCoherentState",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1014-L1051",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/NonlinearOscillator.lean"
+          },
+          "snippet": {
+            "line": 1014,
+            "text": "theorem inner_hypergeomCoherentState {p q : ℕ} {α : Fin p → ℝ} {β : Fin q → ℝ} {z z' : ℂ}\n    (hα : ∀ i, 0 < α i) (hβ : ∀ j, 0 < β j)\n    (hz : Summable (fun n : ℕ ↦ (‖z‖ ^ 2) ^ n / hypergeomRho α β n))\n    (hz' : Summable (fun n : ℕ ↦ (‖z'‖ ^ 2) ^ n / hypergeomRho α β n)) :\n    ⟪hypergeomCoherentState α β z, hypergeomCoherentState α β z'⟫_ℂ =\n      genHypergeomSeries α β (starRingEnd ℂ z * z') /\n        (Real.sqrt (genHypergeomReal α β (‖z‖ ^ 2) * genHypergeomReal α β (‖z'‖ ^ 2)) : ℂ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

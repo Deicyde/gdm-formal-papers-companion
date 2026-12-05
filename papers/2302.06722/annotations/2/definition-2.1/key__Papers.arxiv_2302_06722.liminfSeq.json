@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Definition 2.1 (lines 189–203)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.liminfSeq",
+        "module": "Papers.arxiv_2302_06722.AsymptoticEquicontinuity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.liminfSeq",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L76-L77"
+          },
+          "snippet": {
+            "line": 76,
+            "text": "def liminfSeq (F : ℕ → Set X) : Set X :=\n  Filter.liminf F atTop"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

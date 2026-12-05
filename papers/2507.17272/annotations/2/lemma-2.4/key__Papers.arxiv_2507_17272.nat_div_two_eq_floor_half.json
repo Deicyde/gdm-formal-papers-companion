@@ -1,0 +1,48 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.122, 0.84091, 0.75708, 0.07407]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.4@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.11329, 0.09848, 0.76471, 0.11448]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.4@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.nat_div_two_eq_floor_half",
+        "module": "Papers.arxiv_2507_17272.Preliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.nat_div_two_eq_floor_half"
+          },
+          "destination": {
+            "fragment": "L514-L525"
+          },
+          "snippet": {
+            "line": 514,
+            "text": "theorem nat_div_two_eq_floor_half (k : ℕ) : (k / 2 : ℕ) = Nat.floor ((k : ℝ) / 2) := by"
+          }
+        }
+      }
+    }
+  ]
+}

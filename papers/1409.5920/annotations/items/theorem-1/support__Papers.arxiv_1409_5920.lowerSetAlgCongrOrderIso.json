@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.lowerSetAlgCongrOrderIso",
+        "module": "Papers.arxiv_1409_5920.CongruenceRepresentation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.lowerSetAlgCongrOrderIso",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L482-L488"
+          },
+          "snippet": {
+            "line": 482,
+            "text": "def lowerSetAlgCongrOrderIso :\n    LowerSet P ≃o ternaryBinLanguage.Congruence (LowerSetAlg P) where\n  toFun := lowerSetCongruence\n  invFun := zeroIdeal\n  left_inv := zeroIdeal_lowerSetCongruence\n  right_inv := lowerSetCongruence_zeroIdeal\n  map_rel_iff' := lowerSetCongruence_le_iff",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

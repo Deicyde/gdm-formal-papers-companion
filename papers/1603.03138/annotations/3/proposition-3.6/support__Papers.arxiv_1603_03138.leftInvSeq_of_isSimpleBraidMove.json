@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “**Definition 3.4 & Proposition 3.6**: `Papers.arxiv_1603_03138.leftInvSeq_eq_paper_formula`, `Papers.arxiv_1603_03138.prop_Invsles_a`, `Papers.arxiv_1603_03138.leftInvSeq_append`, `Papers.arxiv_1603_03138.leftInvSeq_leftAlternatingWord`, `Papers.arxiv_1603_03138.leftInvSeq_leftBraidWord`, `Papers.arxiv_1603_03138.left…” GDM's correspondence table lists it as: Section 3 (Propositions 3.3, 3.6, 3.7; Definition 3.4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.leftInvSeq_of_isSimpleBraidMove",
+        "module": "Papers.arxiv_1603_03138.Inversions"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.leftInvSeq_of_isSimpleBraidMove"
+          },
+          "destination": {
+            "fragment": "L419-L427"
+          },
+          "snippet": {
+            "line": 419,
+            "text": "theorem leftInvSeq_of_isSimpleBraidMove {s t : W} {a b : List B}\n    (h : IsSimpleBraidMove cs s t a b) :\n    ∃ q : W, ∃ pre₁ suf₁ : List W,\n      cs.leftInvSeq a = pre₁ ++ conjWord q (rhoWord s t) ++ suf₁ ∧\n      cs.leftInvSeq b = pre₁ ++ (conjWord q (rhoWord s t)).reverse ++ suf₁ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section IV-B, lines 294, 299, 304 (Fourth subgradient coordinate): `sourcePaperSubgradFourthEntry`, `erratum_subgradient_fourth_coord_counterexample`.” GDM's correspondence table lists it as: Section IV-B (subgradients).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.erratum_subgradient_fourth_coord_counterexample",
+        "module": "Papers.arxiv_2210_16716.WitnessesAndErrata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.erratum_subgradient_fourth_coord_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1096-L1359",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/WitnessesAndErrata.lean"
+          },
+          "snippet": {
+            "line": 1096,
+            "text": "theorem erratum_subgradient_fourth_coord_counterexample :\n    ∃ (H_ID : Matrix (Fin 2) (Fin 2) ℂ) (H_EH : Matrix (Fin 1) (Fin 2) ℂ)\n      (theta : ℝ) (alpha : ℂ) (L : ℕ)\n      (sigmaSSq sigmaIDSq P GammaEH GammaS lam₀ nu₀ : ℝ)\n      (Z₀ Z : Matrix (Fin 2) (Fin 2) ℂ) (hZ₀ : Z₀.IsHermitian) (hZ : Z.IsHermitian)\n      (S_star : Matrix (Fin 2) (Fin 2) ℂ) (q₁ : Fin 2 → ℂ)\n      (Z₀' Z' : Matrix (Fin 2) (Fin 2) ℂ) (hZ₀' : Z₀'.IsHermitian) (hZ' : Z'.IsHermitian)\n      (q₂ : Fin 2 → ℂ),\n      0 < L ∧ Real.cos theta ≠ 0 ∧ alpha ≠ 0 ∧ 0 < sigmaSSq ∧ 0 < sigmaIDSq ∧ 0 < GammaS ∧\n      (lam₀, nu₀, Z₀) ∈ p1DualDomain 3 H_ID H_EH theta ∧\n      (lam₀, nu₀, Z) ∈ p1DualDomain 3 H_ID H_EH theta ∧\n      S_star.PosSemidef ∧\n      IsMaxOn (fun S ↦ p1Lagrangian 3 H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P\n        GammaEH GammaS S lam₀ nu₀ Z₀) {S | S.PosSemidef} S_star ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

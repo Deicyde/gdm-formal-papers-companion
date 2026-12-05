@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Lemma 4.11” GDM's correspondence table lists it as: Lemma 4.11 (`L745-766`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.lemma_4_11",
+        "module": "Papers.arxiv_1701_01282.CompletelyRegularStructure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.lemma_4_11"
+          },
+          "destination": {
+            "fragment": "L117-L147"
+          },
+          "snippet": {
+            "line": 117,
+            "text": "theorem lemma_4_11 [IsCompletelyRegularOrderedSemigroup S] (a : S) :\n    ∃ e ∈ orderedIdempotents S, ∃ z ∈ idempotentGroupComponent e,\n      a ≤ e * a ∧ a ≤ a * e ∧ e ≤ z * a ∧ e ≤ a * z := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

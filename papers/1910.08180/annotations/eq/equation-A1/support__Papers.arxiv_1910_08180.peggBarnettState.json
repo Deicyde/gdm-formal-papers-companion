@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.peggBarnettState",
+        "module": "Papers.arxiv_1910_08180.HypergeomSpecializations"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.peggBarnettState",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L902-L904"
+          },
+          "snippet": {
+            "line": 902,
+            "text": "def peggBarnettState (N : ℕ) (m : Fin (N + 1)) : TruncatedFockSpace N :=\n  WithLp.toLp 2 fun n : Fin (N + 1) ↦ ((Real.sqrt (N + 1))⁻¹ : ℂ) *\n    Complex.exp (-2 * Real.pi * Complex.I * (m : ℕ) * (n : ℕ) / (N + 1))"
+          }
+        }
+      }
+    }
+  ]
+}

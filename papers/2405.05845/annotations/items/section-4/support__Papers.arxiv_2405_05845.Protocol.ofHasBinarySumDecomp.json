@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “**Section III-B, Def. 2**, **Example 2**, **Lemma 1**, **Theorem 3**, **Section IV** complexity evaluations”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.Protocol.ofHasBinarySumDecomp",
+        "module": "Papers.arxiv_2405_05845.CoefficientComplexity"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.Protocol.ofHasBinarySumDecomp",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L660-L680",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2405.05845/Papers/arxiv_2405_05845/CoefficientComplexity.lean"
+          },
+          "snippet": {
+            "line": 660,
+            "text": "noncomputable def Protocol.ofHasBinarySumDecomp {k n ℓ θ : ℕ} {A : Finset ℝ}\n    (hcov : A.HasBinarySumDecomp θ) (P : Protocol ({-1, 1} : Set ℝ) k n ℓ) :\n    Protocol (A : Set ℝ) k (n + 1) (θ * ℓ + 1) where\n  encodingMatrix := adjoinOnesMatrix P.encodingMatrix\n  isSystematic := P.isSystematic.adjoinOnes\n  recover := by\n    classical\n    intro w hw\n    obtain ⟨x, y, hsub⟩ := hcov\n    have hmem : ∀ j : Fin k, w j ∈ sumsetCover (fun i ↦ ({x i, y i} : Set ℝ)) := fun j ↦ by\n      rw [sumsetCover_pair_eq_binaryPairSumset]; exact hsub (hw j)\n    choose f hf_mem hf_sum using hmem\n    let w_comp : Fin θ → Fin k → ℝ := fun t j ↦ if f j t = x t then 1 else -1\n    refine canRecoverWithinAccess_adjoinOnes_of_affine_sum P w w_comp\n      (fun t j ↦ by dsimp [w_comp]; split_ifs <;> simp)\n      (fun t ↦ (x t - y t) / 2) (∑ t : Fin θ, (x t + y t) / 2) fun j ↦ ?_\n    rw [hf_sum j, ← Finset.sum_add_distrib]\n    refine Finset.sum_congr rfl fun t _ ↦ ?_\n    have hcases : f j t = x t ∨ f j t = y t := by simpa using hf_mem j t\n    rcases hcases with hfx | hfy <;> by_cases hxy : f j t = x t <;>\n      simp only [w_comp, hxy, ↓reduceIte] <;> [linarith; contradiction; linarith; linarith]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

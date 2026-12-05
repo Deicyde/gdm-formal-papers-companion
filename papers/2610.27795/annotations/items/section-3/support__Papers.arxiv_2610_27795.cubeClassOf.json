@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.cubeClassOf",
+        "module": "Papers.arxiv_2610_27795.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.cubeClassOf",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L63-L64"
+          },
+          "snippet": {
+            "line": 63,
+            "text": "def cubeClassOf (T : MMClass) : Set MMClass :=\n  MMClass.cubeClass T.supportCard T.diam"
+          }
+        }
+      }
+    }
+  ]
+}

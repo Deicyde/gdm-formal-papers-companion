@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 2, line 211 (characterization of sub-stencils containing `x_{j-1}` and `x_j`): `Papers.arxiv_2010_00867.mem_stencilIndex_sub_one_and_self_iff`.” GDM's correspondence table lists it as: Sections 2 & 4 (grid & polynomial foundations); Sections 2, 3.1 & 4 (optimal weights); Sections 2 & 3 (smoothness indicators & low-order schemes).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.mem_stencilIndex_sub_one_and_self_iff",
+        "module": "Papers.arxiv_2010_00867.OptimalWeights"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.mem_stencilIndex_sub_one_and_self_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L124-L127",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2010.00867/Papers/arxiv_2010_00867/OptimalWeights.lean"
+          },
+          "snippet": {
+            "line": 124,
+            "text": "theorem mem_stencilIndex_sub_one_and_self_iff {j : ℤ} {r k : ℕ} :\n    j - 1 ∈ stencilIndex j r k ∧ j ∈ stencilIndex j r k ↔ k < r := by"
+          }
+        }
+      }
+    }
+  ]
+}

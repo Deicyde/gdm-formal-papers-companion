@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.isLeast_range_sepMSE",
+        "module": "Papers.arxiv_2101_11957.SeparatedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.isLeast_range_sepMSE",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L333-L337"
+          },
+          "snippet": {
+            "line": 333,
+            "text": "theorem isLeast_range_sepMSE {Ntr Ntc K : ℕ} (h : Fin K → Fin Ntc → ℂ)\n    (f : Fin K → Fin Ntr → ℂ) (P : Matrix (Fin Ntc) (Fin K) ℂ)\n    {Rx : Matrix (Fin Ntr) (Fin Ntr) ℂ} (hRx : Rx.PosSemidef) (k : Fin K) :\n    IsLeast (Set.range (sepMSE h f P Rx k)) (sepMinMSE h f P Rx k) :="
+          }
+        }
+      }
+    }
+  ]
+}

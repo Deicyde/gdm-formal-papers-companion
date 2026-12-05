@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section III.A (`preprint_pre.tex:286–427`, Eqs. (26)–(42), Figs. 3–4)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.satisfiesLinearMomentSumRules_transformedGrowthFactorVec",
+        "module": "Papers.arxiv_1107_1915.InterfaceEvolution"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.satisfiesLinearMomentSumRules_transformedGrowthFactorVec",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1331-L1361"
+          },
+          "snippet": {
+            "line": 1331,
+            "text": "theorem satisfiesLinearMomentSumRules_transformedGrowthFactorVec {M : ℕ} {a d : Fin (M + 2) → ℝ}\n    (ha_mono : StrictMono a) (ha_mem : ∀ i : Fin (M + 2), a i ∈ Ioo (-1 : ℝ) 1)\n    (hsum : SatisfiesLinearMomentSumRules a d) :\n    SatisfiesLinearMomentSumRules (transformedDrivingPoint ∘ a)\n      (transformedGrowthFactorVec a d) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

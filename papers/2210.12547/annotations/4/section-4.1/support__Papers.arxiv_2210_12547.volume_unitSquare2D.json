@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 4.1 (`04_theoretical_understandings.tex:30-43`, Covering Sample Complexity): `unitSquare2D`, `volume_unitSquare2D`, `unitSquareGrid4`, `unitSquare2D_joint_covering_nonvacuity`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.volume_unitSquare2D",
+        "module": "Papers.arxiv_2210_12547.Counterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.volume_unitSquare2D",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L814-L830",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.12547/Papers/arxiv_2210_12547/Counterexamples.lean"
+          },
+          "snippet": {
+            "line": 814,
+            "text": "theorem volume_unitSquare2D :\n    IsCompact unitSquare2D ∧ MeasureTheory.volume unitSquare2D = 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

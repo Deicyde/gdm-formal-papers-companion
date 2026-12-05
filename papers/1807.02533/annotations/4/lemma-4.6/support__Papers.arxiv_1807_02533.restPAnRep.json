@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Proposition 4.1, Lemma 4.6: `restAnRep`, `restPAnRep`, `restAnRep_natural`, `restPAnRep_natural`, `restAnRepNatTrans`, `restPAnRepNatTrans`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.restPAnRep",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.restPAnRep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L564-L573"
+          },
+          "snippet": {
+            "line": 564,
+            "text": "noncomputable def restPAnRep (A : CAlg.{u}) : PAnRep.{u, v} A ⥤ OpSt.{u, v} A where\n  obj R := ⟨(restAnRep A).obj R.1, by\n    change ((restAnRep A).obj R.1).map 1 = 1\n    rw [restAnRep_obj_map_apply, map_one, ContinuousLinearMap.one_def,\n      ContinuousLinearMap.id_comp,\n      (ContinuousLinearMap.isometry_iff_adjoint_comp_self R.1.anchor).mp R.2]\n    rfl⟩\n  map T := ⟨(restAnRep A).map T.toAnRepHom, T.base_isometry⟩\n  map_id _ := rfl\n  map_comp _ _ := rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Step (i) (Eqs. (7)–(10), lines 398–425): `boundaryMean`, `lowerMeanSublevel`, `upperMeanSuperlevel`, `boundaryLowerMean`, `boundaryUpperMean`, `boundaryAlpha`, `boundaryBeta`, `boundaryAlpha_le_boundaryBeta_of_mem_Icc`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.boundaryAlpha_le_boundaryBeta_of_mem_Icc",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.boundaryAlpha_le_boundaryBeta_of_mem_Icc",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L372-L379"
+          },
+          "snippet": {
+            "line": 372,
+            "text": "theorem boundaryAlpha_le_boundaryBeta_of_mem_Icc {Λ : Finset Ω} (hΛ : Λ.Nonempty) {f : Ω → ℝ}\n    (hf : ∀ j ∈ Λ, f j ∈ Set.Icc 0 1) : boundaryAlpha Λ f ≤ boundaryBeta Λ f := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Pointwise GNS adjunction $\\mathbf{GNS}^{\\bullet}_{\\mathcal{A}} \\dashv \\mathbf{rest}_{\\mathcal{A}}$ (Equation (1.1), Remark 7.3)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pGNSAdjunction",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pGNSAdjunction",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L482-L508"
+          },
+          "snippet": {
+            "line": 482,
+            "text": "noncomputable def pGNSAdjunction (A : CAlg.{0}) : pGNS A ⊣ pRest A :=\n  Adjunction.mkOfHomEquiv\n    { homEquiv := fun ω R ↦\n        { toFun := fun L ↦ eqToHom (pGNS_homEquiv_eq L)\n          invFun := fun h ↦\n            { hilbertHom := gnsUniversalMap (pGNSAdjStinespringRep h)\n              isometry := gnsUniversalMap_isometry (pGNSAdjStinespringRep h)\n              intertwine := gnsUniversalMap_intertwine (pGNSAdjStinespringRep h)\n              vec_eq := by\n                change gnsUniversalMap (pGNSAdjStinespringRep h) ω.down.1.gnsVector = R.vec\n                rw [gnsUniversalMap_gnsVector]\n                change pointedRepAnchor R.vec 1 = R.vec\n                simp }\n          left_inv := fun L ↦ by\n            refine PRepHom.ext ?_\n            let S := pGNSAdjStinespringRep (eqToHom (pGNS_homEquiv_eq L))\n            exact (gnsUniversalMap_existsUnique S).unique\n              (y₁ := gnsUniversalMap S)\n              (y₂ := (L.hilbertHom : ω.down.1.GNS →L[ℂ] S.hilbert))\n              ⟨gnsUniversalMap_intertwine S, gnsUniversalMap_gnsVector S⟩\n              ⟨L.intertwine, L.vec_eq.trans (one_smul ℂ R.vec).symm⟩\n          right_inv := fun _ ↦ stateCatHom_ext _ _ }\n      homEquiv_naturality_left_symm := fun h f ↦ by\n        rcases h with ⟨rfl⟩\n        rcases f with ⟨hf⟩\n        exact (Category.id_comp _).symm\n      homEquiv_naturality_right := fun _ _ ↦ stateCatHom_ext _ _ }",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

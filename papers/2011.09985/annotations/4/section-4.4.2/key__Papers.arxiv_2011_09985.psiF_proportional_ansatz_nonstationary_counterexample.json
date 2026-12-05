@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Section 4.4.2 (`f`-block)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.psiF_proportional_ansatz_nonstationary_counterexample",
+        "module": "Papers.arxiv_2011_09985.TaylorFBlock"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.psiF_proportional_ansatz_nonstationary_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L883-L994",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/TaylorFBlock.lean"
+          },
+          "snippet": {
+            "line": 883,
+            "text": "theorem psiF_proportional_ansatz_nonstationary_counterexample :\n    ∃ (q f : ℝ × EuclideanSpace ℝ (Fin 2) × ℝ → ℝ) (P : ℝ → ℝ)\n      (R : ℝ × EuclideanSpace ℝ (Fin 2) × ℝ → StrongDual ℝ ℝ)\n      (Cinv : EuclideanSpace ℝ (Fin 2) →L[ℝ] StrongDual ℝ (EuclideanSpace ℝ (Fin 2)))\n      (mBar : EuclideanSpace ℝ (Fin 2)) (mSamples : Fin 1 → EuclideanSpace ℝ (Fin 2))\n      (β γ α : ℝ) (z u vStar vQ uQStar vF uFStar : ℝ)\n      (eigQ : EigenBlockPrimal ℝ ℝ (EuclideanSpace ℝ (Fin 2)) 1)\n      (eigQStar : EigenBlockDual ℝ ℝ (EuclideanSpace ℝ (Fin 2)) 1)\n      (eigF : EigenBlockPrimal ℝ ℝ (EuclideanSpace ℝ (Fin 2)) 1)\n      (psiPerp : EuclideanSpace ℝ (Fin 2)),\n      0 < α ∧ α < 1 ∧ 0 < β ∧ 0 < γ ∧ ContDiffAt ℝ 2 q (u, mBar, z) ∧\n      ContDiffAt ℝ 2 f (u, mBar, z) ∧ ContDiffAt ℝ 2 R (u, mBar, z) ∧\n      (∀ m₁ m₂, Cinv m₁ m₂ = Cinv m₂ m₁) ∧ (∀ m, m ≠ 0 → 0 < Cinv m m) ∧\n      R (u, mBar, z) = 0 ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

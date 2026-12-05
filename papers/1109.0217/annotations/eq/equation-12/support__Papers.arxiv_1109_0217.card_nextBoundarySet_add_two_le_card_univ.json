@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README says: “[`Papers/arxiv_1109_0217/Thresholding.lean`](Papers/arxiv_1109_0217/Thresholding.lean) — Section III (Eqs. (6)–(13)): binary and unit-dynamic-range predicates (`IsBinaryImage`, `HasUnitDynamicRange`), discrete forward gradients and initial candidate boundary sets in $d$D, 2D, and 3D (`initialBoundarySetGrid`, `initial…” GDM's formalization note: ### 1. Step (ii) Contrast-Stretch Degeneracy and Exterior Pixels (Eqs. (11)–(13), lines 439–473)",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.card_nextBoundarySet_add_two_le_card_univ",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.card_nextBoundarySet_add_two_le_card_univ",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L677-L681"
+          },
+          "snippet": {
+            "line": 677,
+            "text": "theorem card_nextBoundarySet_add_two_le_card_univ {Λ : Finset Ω} {f : Ω → ℝ}\n    (hnb : ¬ IsBinaryImage (contrastThresholdStep Λ f)) :\n    (nextBoundarySet Λ f).card + 2 ≤ Fintype.card Ω := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

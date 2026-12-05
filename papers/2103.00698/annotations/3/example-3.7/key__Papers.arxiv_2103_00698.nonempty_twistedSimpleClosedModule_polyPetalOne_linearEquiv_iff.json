@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Examples 3.7(4) (`main.tex` lines 559–560)” GDM's correspondence table lists it as: Examples 3.7(1)–(5) (L557–562).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.nonempty_twistedSimpleClosedModule_polyPetalOne_linearEquiv_iff",
+        "module": "Papers.arxiv_2103_00698.ClassificationAndExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.nonempty_twistedSimpleClosedModule_polyPetalOne_linearEquiv_iff"
+          },
+          "destination": {
+            "fragment": "L428-L446"
+          },
+          "snippet": {
+            "line": 428,
+            "text": "theorem nonempty_twistedSimpleClosedModule_polyPetalOne_linearEquiv_iff\n    {K : Type w} [Field K] {n : ℕ} (hn : 2 ≤ n)\n    {c d : Path (@WeightedRoseQuiver.base n) WeightedRoseQuiver.base}\n    (hc : IsSpecialClosedPath hn c) (hd : IsSpecialClosedPath hn d)\n    (P Q : Polynomial K) :\n    Nonempty (TwistedSimpleClosedModule K hn c (1 - Polynomial.X) (polyPetalOneElement K hn P)\n      ≃ₗ[RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver n)]\n        TwistedSimpleClosedModule K hn d (1 - Polynomial.X) (polyPetalOneElement K hn Q)) ↔\n      c = d ∧ P = Q := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

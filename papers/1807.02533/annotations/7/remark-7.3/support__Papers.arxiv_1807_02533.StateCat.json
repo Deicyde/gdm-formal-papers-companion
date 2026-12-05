@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…niverse-lifted state object for the `Cat.{0, 1}` functor bicategory (Remark 7.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.StateCat",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.StateCat",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L285-L285"
+          },
+          "snippet": {
+            "line": 285,
+            "text": "abbrev StateCat (A : CAlg.{0}) : Type 1 := ULift.{1} (StateObj A)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

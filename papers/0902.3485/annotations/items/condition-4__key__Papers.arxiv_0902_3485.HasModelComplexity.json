@@ -1,0 +1,56 @@
+{
+  "id": "condition-4",
+  "kind": "condition",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Conditions 4 and 5 on a buyer decision model `M` (`main.tex:365-379`)”",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.11438, 0.77357, 0.77124, 0.03367]
+      },
+      "title": "Condition 4 (printed Lemma 4)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "condition-4@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.HasModelComplexity",
+        "module": "Papers.arxiv_0902_3485.Model"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.HasModelComplexity",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L905-L935",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0902.3485/Papers/arxiv_0902_3485/Model.lean"
+          },
+          "snippet": {
+            "line": 905,
+            "text": "structure HasModelComplexity (M : BuyerModel.{u}) (L f c q : ℝ) : Prop where\n  /-- Line-graph upper bound `L ≥ 1` (needed for `n₃ + (g - n₃) L ≤ g L`). -/\n  one_le_L : 1 ≤ L\n  /-- Fraction threshold `f ≥ 0`. -/\n  f_nonneg : 0 ≤ f\n  /-- Fraction threshold `f < 1`. -/\n  f_lt_one : f < 1\n  /-- Paid price `c > 0`. -/\n  c_pos : 0 < c\n  /-- Purchase probability lower bound `q > 0`. -/\n  q_pos : 0 < q\n  /-- Purchase probability upper bound `q ≤ 1`. -/\n  q_le_one : q ≤ 1\n  /-- Condition 4: expected revenue collected from any induced path segment is at most `L`. -/\n  path_revenue_le : ∀ {V : Type u} [Fintype V] [DecidableEq V]\n    (G : SimpleGraph V) [DecidableRel G.Adj] (S₀ : Finset V) (ps : List V),\n    IsPathSegment G S₀ ps →\n    ∀ π : AdaptiveStrategy V M.Action,\n      ∑ v ∈ ps.toFinset, expectedVertexRevenue M G S₀ π v ≤ L\n  /-- Condition 5: a paid action at cost `c` yields adoption probability `≥ q` whenever strictly\n  more than fraction `f` of a vertex's neighbors are free-reachable from `S₀`. -/\n  exists_paidAction : ∃ a : M.Action, M.price a = c ∧\n    ∀ {V : Type u} [Fintype V] [DecidableEq V]\n      (G : SimpleGraph V) [DecidableRel G.Adj] (S₀ : Finset V)\n      (σ : NonAdaptiveStrategy V M.Action) (v : V),\n      v ∉ S₀ → σ v = a →\n      ∀ S : Finset V, S ⊆ G.neighborFinset v →\n        (∀ u ∈ S, FreeReachable G S₀ (fun w ↦ σ w = M.freeAction) u) →\n        f * (G.degree v : ℝ) < (S.card : ℝ) →\n        q ≤ (M.sampleMeasure V).real\n          {ω | v ∈ finalActive M G S₀ (NonAdaptiveStrategy.toAdaptive σ) ω}",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (number)"
+      }
+    }
+  }
+}

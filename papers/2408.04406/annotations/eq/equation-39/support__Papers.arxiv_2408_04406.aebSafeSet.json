@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Section 5.1 (`5-NumericalExample.tex`, Eqs. (37)–(39), Figure 4)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.aebSafeSet",
+        "module": "Papers.arxiv_2408_04406.AEBExample"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.aebSafeSet",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L81-L82"
+          },
+          "snippet": {
+            "line": 81,
+            "text": "def aebSafeSet (mass force : ℝ) : Set (EuclideanSpace ℝ (Fin 2)) :=\n  {x : EuclideanSpace ℝ (Fin 2) | (1 / 2 : ℝ) * x 1 * (mass / force) ≤ x 0}",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

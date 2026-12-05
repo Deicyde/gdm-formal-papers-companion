@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…ounit natural transformation `m_A : restAnRep A ⋙ stineFunctor A ⟶ 𝟭 (AnRep A)` (Theorem 5.8 step (v)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.counitAnRep",
+        "module": "Papers.arxiv_1807_02533.StinespringCounit"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.counitAnRep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L377-L402",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringCounit.lean"
+          },
+          "snippet": {
+            "line": 377,
+            "text": "noncomputable def counitAnRep (A : CAlg.{u}) :\n    restAnRep.{u, v} A ⋙ stineFunctor A ⟶ 𝟭 (AnRep A) where\n  app := counitAnRepComponent\n  naturality {R S} T := by\n    refine AnRepHom.ext ?_ ?_\n    · refine ContinuousLinearMap.ext fun v ↦ ?_\n      change (counitAnRepComponent S).baseHom (((restAnRep A).map T).toCLM v) =\n        T.baseHom ((counitAnRepComponent R).baseHom v)\n      rw [counitAnRepComponent_baseHom, counitAnRepComponent_baseHom]\n      rfl\n    · refine clm_ext_restAnRep R _ _ fun a v ↦ ?_\n      change counitAnchorMap S (stineHilbertMap ((restAnRep A).map T)\n          ((compCP (adjointActionCP R.anchor.adjoint)\n            (cpOfStarAlgHom R.rep)).toStinespringSpace (a ⊗ₜ[ℂ] v))) =\n        T.hilbertHom (counitAnchorMap R\n          ((compCP (adjointActionCP R.anchor.adjoint)\n            (cpOfStarAlgHom R.rep)).toStinespringSpace (a ⊗ₜ[ℂ] v)))\n      rw [stineHilbertMap_restAnRep_apply_tmul,\n        counitAnchorMap_toStinespringSpace_tmul, counitAnchorMap_toStinespringSpace_tmul]\n      calc S.rep a (S.anchor (T.baseHom v))\n          = S.rep a (T.hilbertHom (R.anchor v)) :=\n              congrArg (S.rep a) (congrArg (fun f : R.base →L[ℂ] S.hilbert ↦ f v)\n                T.anchor_comm.symm)\n        _ = T.hilbertHom (R.rep a (R.anchor v)) :=\n              congrArg (fun f : R.hilbert →L[ℂ] S.hilbert ↦ f (R.anchor v))\n                (T.intertwine a).symm",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 1 (lines 111–115): zero-page boundary $B_0^{(k)} \\cong K_k$ and necessity of $n \\ge 1$ in $r(B_n^{(k)}) \\le 4^k n$ (`Papers.arxiv_1808_03157.genBookGraphZeroRightIsoTop`, `Papers.arxiv_1808_03157.bookRamsey_zero_right`, `Papers.arxiv_1808_03157.not_bookRamsey_le_four_pow_mul_zero`).” GDM's correspondence table lists it as: Section 1, 2 & 4 core definitions; Section 1 classical bounds (`2^k n + o_k(n) ≤ r(B_n^{(k)}) ≤ 4^k n`) & clique reduction; Abstract & Section 1 Theorem 1.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.not_bookRamsey_le_four_pow_mul_zero",
+        "module": "Papers.arxiv_1808_03157.MainTheorem"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.not_bookRamsey_le_four_pow_mul_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L144-L147",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/MainTheorem.lean"
+          },
+          "snippet": {
+            "line": 144,
+            "text": "theorem not_bookRamsey_le_four_pow_mul_zero {k : ℕ} (hk : 1 ≤ k) :\n    ¬ bookRamsey k 0 ≤ 4 ^ k * 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

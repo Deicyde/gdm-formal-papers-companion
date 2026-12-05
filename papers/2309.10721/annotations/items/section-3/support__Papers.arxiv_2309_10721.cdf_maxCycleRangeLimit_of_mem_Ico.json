@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 3 Proposition 5 (Eqs. (17), (18))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.cdf_maxCycleRangeLimit_of_mem_Ico",
+        "module": "Papers.arxiv_2309_10721.CycleRangeStats"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.cdf_maxCycleRangeLimit_of_mem_Ico",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1138-L1198",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2309.10721/Papers/arxiv_2309_10721/CycleRangeStats.lean"
+          },
+          "snippet": {
+            "line": 1138,
+            "text": "theorem cdf_maxCycleRangeLimit_of_mem_Ico (θ : ℕ → ℝ≥0) {k : ℕ} (hk : 2 ≤ k)\n    {x : ℝ} (hx0 : 0 ≤ x) (hx1 : x < 1) :\n    cdf ((cyclePoissonLaw θ : Measure (LocallyFiniteMeasure CycleSpace)).map\n        (maxCycleRangeLimit k (by omega))) x =\n      Real.exp (((θ k : ℝ) / (k : ℝ)) *\n        ((k : ℝ) * x ^ (k - 1) - ((k : ℝ) - 1) * x ^ k - 1)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.isIrreducible_distSignlessLapMatrix",
+        "module": "Papers.arxiv_1308_3427.DistancePreliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.isIrreducible_distSignlessLapMatrix",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L245-L251"
+          },
+          "snippet": {
+            "line": 245,
+            "text": "theorem isIrreducible_distSignlessLapMatrix {V : Type*} [Fintype V] [DecidableEq V]\n    [Nontrivial V] {G : SimpleGraph V} (hG : G.Connected) :\n    (G.distSignlessLapMatrix ℝ).IsIrreducible := by"
+          }
+        }
+      }
+    }
+  ]
+}

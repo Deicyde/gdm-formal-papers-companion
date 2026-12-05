@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section IV (Slater strong duality): `IsP1SlaterPoint`, `strong_duality_p1_of_slater`, `p1OptVal_eq_p1DualOptVal_of_slater`.” GDM's correspondence table lists it as: Sections IV & IV-A (Eqs. (11)–(16)); Sections IV & IV-A (Lemma 1, Eq. (13); Eqs. (18)–(21)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.IsP1SlaterPoint",
+        "module": "Papers.arxiv_2210_16716.PrimalSolution"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.IsP1SlaterPoint",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L471-L476",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/PrimalSolution.lean"
+          },
+          "snippet": {
+            "line": 471,
+            "text": "def IsP1SlaterPoint {NEH M : ℕ} (NS : ℕ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    (theta : ℝ) (alpha : ℂ) (L : ℕ) (sigmaSSq P GammaEH GammaS : ℝ)\n    (S₀ : Matrix (Fin M) (Fin M) ℂ) : Prop :=\n  S₀.PosDef ∧ GammaEH < harvestedEnergy H_EH S₀ ∧ (S₀.trace).re < P ∧\n    (schurCrbMatrix (NS := NS) theta\n      (sigmaSSq / (2 * Complex.normSq alpha * (L : ℝ) * GammaS)) S₀).PosDef"
+          }
+        }
+      }
+    }
+  ]
+}

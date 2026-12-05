@@ -1,0 +1,60 @@
+{
+  "note": "GDM's docstring says: “…harpness of the Sobolev threshold `s < 5 / 2` in Lemma 3.6 and Theorem 2.1: for every `s ≥ 5 / 2`, the weighted `H^{s,0}` series of `oddSinSqTrigCoeff` diverges.” GDM's correspondence table lists it as: `Theorem 2.1` & `Remark 2.1`.",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.21569, 0.3569, 0.56863, 0.53535]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.21569, 0.15909, 0.56863, 0.10522]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.not_summable_oddSinSqTrigCoeff_of_five_halves_le",
+        "module": "Papers.arxiv_0802_2211.OddStepSmoothness"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.not_summable_oddSinSqTrigCoeff_of_five_halves_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1071-L1127",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/OddStepSmoothness.lean"
+          },
+          "snippet": {
+            "line": 1071,
+            "text": "theorem not_summable_oddSinSqTrigCoeff_of_five_halves_le {s : ℝ} (hs : 5 / 2 ≤ s) :\n    ¬ Summable (fun k : ℕ ↦\n        ((2 * k + 3 : ℕ) : ℝ) ^ (2 * s) * |oddSinSqTrigCoeff (2 * (k : ℤ) + 3)| ^ 2) ∧\n      ¬ Memℓp (fun k : ℤ ↦ analyticWeight s 0 k • (oddSinSqTrigCoeff k : ℂ)) 2 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

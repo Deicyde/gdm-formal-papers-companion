@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…bject action of `upsilon A` (Remark 7.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.upsilonObj",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.upsilonObj",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L540-L542"
+          },
+          "snippet": {
+            "line": 540,
+            "text": "noncomputable def upsilonObj (A : CAlg.{0}) (ω : StateCat A) : OpSt.{0, 0} A :=\n  ⟨⟨ℂ, cpOfPositiveFunctional ω.down.1⟩,\n    (cpOfPositiveFunctional_map_one_iff ω.down.1).mpr ω.down.2⟩",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README says: “**Section 2 (Energy Carrier)**: discrete heat-carrier temperature levels and reference-temperature sensible enthalpy accounting, compatible fixed-temperature heat demands (including `effectiveLevels` incorporating `refTemp`), instantaneous and cumulative anergy-source extraction constraints, linear heat-pump COP conve…” GDM's correspondence table lists it as: Sec. 2 (Energy Carrier, lines 128–244) & Sec. 4 `Example` (lines 434–642).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.HeatCarrier.effectiveLevels",
+        "module": "Papers.arxiv_2211_14080.CarrierDispatch"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.HeatCarrier.effectiveLevels",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L130-L131"
+          },
+          "snippet": {
+            "line": 130,
+            "text": "def HeatCarrier.effectiveLevels {K : ℕ} (hc : HeatCarrier K) : Set ℝ :=\n  insert hc.refTemp (Set.range hc.tempLevels)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

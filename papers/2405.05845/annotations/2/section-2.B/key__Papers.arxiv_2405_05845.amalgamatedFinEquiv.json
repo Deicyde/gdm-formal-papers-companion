@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.amalgamatedFinEquiv",
+        "module": "Papers.arxiv_2405_05845.AmalgamatedBridge"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.amalgamatedFinEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L64-L101"
+          },
+          "snippet": {
+            "line": 64,
+            "text": "def amalgamatedFinEquiv (m₁ m₂ : ℕ) :\n    InformationTheory.AmalgamatedCoord (Fin (m₁ + 1)) (Fin (m₂ + 1)) (Fin.last m₁) 0 ≃\n      Fin (m₁ + m₂ + 1) where\n  toFun\n    | .inl x => ⟨x.1.1, by\n        have hxlt := x.1.isLt\n        have hxne : x.1.1 ≠ m₁ := fun h ↦ x.2 (Fin.ext h)\n        omega⟩\n    | .inr (.inl ()) => ⟨m₁, by omega⟩\n    | .inr (.inr y) => ⟨m₁ + y.1.1, by\n        have hylt := y.1.isLt\n        omega⟩\n  invFun i :=\n    if h₁ : i.1 < m₁ then\n      .inl ⟨⟨i.1, by omega⟩, fun h ↦ by\n        have := congrArg Fin.val h; dsimp at this; omega⟩\n    else if h₂ : i.1 = m₁ then\n      .inr (.inl ())\n    else\n      .inr (.inr ⟨⟨i.1 - m₁, by have := i.isLt; omega⟩, fun h ↦ by\n        have := congrArg Fin.val h; dsimp at this; omega⟩)\n  left_inv c := by\n    rcases c with ⟨⟨x, hxlt⟩, hxne⟩ | ⟨⟨⟩ | ⟨⟨y, hylt⟩, hyne⟩⟩\n    · have hne : x ≠ m₁ := fun h ↦ hxne (Fin.ext h)\n      have hx_lt : x < m₁ := by omega\n      simp [hx_lt]\n    · simp\n    · have hne : y ≠ 0 := fun h ↦ hyne (Fin.ext h)\n      have hnot1 : ¬ m₁ + y < m₁ := by omega\n      have hnot2 : m₁ + y ≠ m₁ := by omega\n      simp only [hnot1, ↓reduceDIte, hnot2]\n      congr 2; ext; dsimp; omega\n  right_inv i := by\n    dsimp only\n    split_ifs with h₁ h₂\n    · rfl\n    · exact Fin.ext h₂.symm\n    · exact Fin.ext (by dsimp; omega)"
+          }
+        }
+      }
+    }
+  ]
+}

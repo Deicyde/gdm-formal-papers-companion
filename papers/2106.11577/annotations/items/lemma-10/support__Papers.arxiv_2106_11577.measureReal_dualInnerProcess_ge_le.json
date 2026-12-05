@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.measureReal_dualInnerProcess_ge_le",
+        "module": "Papers.arxiv_2106_11577.HighProbObjective"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.measureReal_dualInnerProcess_ge_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L446-L492"
+          },
+          "snippet": {
+            "line": 446,
+            "text": "theorem measureReal_dualInnerProcess_ge_le [MeasurableSpace Ξ] [mΩ : MeasurableSpace Ω]\n    {P : Measure Ω} [IsProbabilityMeasure P] {Pξ : Measure Ξ}\n    {C : Set (EuclideanSpace ℝ (Fin n))}\n    (hC_ne : C.Nonempty) (hC_comp : IsCompact C) (hC_conv : Convex ℝ C)\n    {G : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin p)}\n    {v0 : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin n)}\n    {v : EuclideanSpace ℝ (Fin n) → Ξ → Fin p → EuclideanSpace ℝ (Fin n)}\n    (hG_meas : Measurable (Function.uncurry G))\n    (hv0_meas : Measurable (Function.uncurry v0))\n    (hv_meas : ∀ i : Fin p, Measurable (Function.uncurry fun x z' ↦ v x z' i))\n    {νg κg : ℝ} (hνg : 0 < νg) (hG_bdd : ∀ x ∈ C, ∀ z', ‖G x z'‖ ≤ νg)\n    (hv_bdd : ∀ x ∈ C, ∀ z' (i : Fin p), ‖v x z' i‖ ≤ κg) (hκg : 0 ≤ κg)\n    {σ α : ℝ} (hσ : 0 < σ) (hα : 0 < α)\n    {x0 : EuclideanSpace ℝ (Fin n)} (hx0 : x0 ∈ C)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

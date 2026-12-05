@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 3 Sukhatme–Rényi decomposition & Eq. (20)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.expOrderSpacings",
+        "module": "Papers.arxiv_2309_10721.SukhatmeRenyi"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.expOrderSpacings",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L192-L195",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2309.10721/Papers/arxiv_2309_10721/SukhatmeRenyi.lean"
+          },
+          "snippet": {
+            "line": 192,
+            "text": "def expOrderSpacings (n : ℕ) (y : Fin n → ℝ) (i : Fin n) : ℝ :=\n  ((n - i.1 : ℕ) : ℝ) * (TauCeti.orderStatistic i y -\n    if 0 < i.1 then TauCeti.orderStatistic ⟨i.1 - 1, Nat.lt_of_le_of_lt (Nat.sub_le _ _) i.isLt⟩ y\n    else 0)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

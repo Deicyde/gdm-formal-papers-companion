@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.IsCanonCycleTuple",
+        "module": "Papers.arxiv_2309_10721.CycleWeightedPerm"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.IsCanonCycleTuple",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L364-L366"
+          },
+          "snippet": {
+            "line": 364,
+            "text": "def IsCanonCycleTuple [LinearOrder α] (σ : Perm α) {k : ℕ} (hk : 0 < k) (tup : Fin k → α) :\n    Prop :=\n  IsCycleTuple σ hk tup ∧ ∀ a : Fin k, tup ⟨0, hk⟩ ≤ tup a"
+          }
+        }
+      }
+    }
+  ]
+}

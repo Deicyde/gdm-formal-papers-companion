@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.tendstoInDistribution_cyclePointMeasure",
+        "module": "Papers.arxiv_2309_10721.CyclePointProcess"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.tendstoInDistribution_cyclePointMeasure"
+          },
+          "destination": {
+            "fragment": "L686-L704"
+          },
+          "snippet": {
+            "line": 686,
+            "text": "theorem tendstoInDistribution_cyclePointMeasure {θ : ℕ → ℝ≥0}\n    (hθ : CycleWeightStable θ) :\n    TendstoInDistribution\n      (fun (n : {k : ℕ // 0 < cycleWeightNorm θ k}) (σ : Equiv.Perm (Fin n.1)) ↦\n        cyclePointMeasure n.1 σ)\n      (Filter.comap Subtype.val atTop)\n      (id : LocallyFiniteMeasure CycleSpace → LocallyFiniteMeasure CycleSpace)\n      (fun n ↦ (cycleWeightedProbMeasure θ n.1 n.2 : Measure (Equiv.Perm (Fin n.1))))\n      (cyclePoissonLaw θ : Measure (LocallyFiniteMeasure CycleSpace)) where"
+          }
+        }
+      }
+    }
+  ]
+}

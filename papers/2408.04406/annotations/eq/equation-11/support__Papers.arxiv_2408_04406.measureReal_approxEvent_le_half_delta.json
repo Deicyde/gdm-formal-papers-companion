@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 3 (`3-FiniteSampleProbabilisticCertificates.tex`, Theorem 3.1, Eqs. (10)–(21))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.measureReal_approxEvent_le_half_delta",
+        "module": "Papers.arxiv_2408_04406.MovingTargetCertificate"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.measureReal_approxEvent_le_half_delta",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L218-L250"
+          },
+          "snippet": {
+            "line": 218,
+            "text": "theorem measureReal_approxEvent_le_half_delta (P : Measure X) [IsProbabilityMeasure P]\n    {m : ℕ} {fSeq : Fin m → Set X} (hfSeq : ∀ i, MeasurableSet (fSeq i))\n    {fNext : Set X} (hfNext : MeasurableSet fNext) {μUnder μBar δ : ℝ}\n    (hdrift : TargetDriftBounds P fSeq fNext μUnder μBar)\n    (hδ0 : 0 < δ) (hδ1 : δ < 1)\n    (hm : (1 / (2 * μUnder ^ 2)) * Real.log (2 / δ) ≤ (m : ℝ)) :\n    (Measure.pi fun _ : Fin m ↦ P).real\n        (approxEvent fSeq fNext (avgTargetDrift P fSeq fNext)) ≤\n      δ / 2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

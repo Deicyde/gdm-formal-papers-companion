@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…omposition coherence for oplax naturality of `pStineOplaxTrans` (Theorem 5.8 step (iv)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pStine_naturality_comp",
+        "module": "Papers.arxiv_1807_02533.StinespringAdjunction"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pStine_naturality_comp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L520-L620",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringAdjunction.lean"
+          },
+          "snippet": {
+            "line": 520,
+            "text": "theorem pStine_naturality_comp {A B C : LocallyDiscrete CAlg.{u}ᵒᵖ}\n    (f : A ⟶ B) (g : B ⟶ C) :\n    NatTrans.toCatHom₂ (pStinePullbackTrans.{u, v} (f ≫ g).as.unop) ≫\n        (pStineFunctor.{u, v} A.as.unop).toCatHom ◁\n          PAnRepFunctor.{u, v}.toOplaxFunctor'.mapComp f g =\n      OpStFunctor.{u, v}.toOplaxFunctor'.mapComp f g ▷\n          (pStineFunctor.{u, v} C.as.unop).toCatHom ≫\n        (α_ (OpStFunctor.{u, v}.toOplaxFunctor'.map f)\n          (OpStFunctor.{u, v}.toOplaxFunctor'.map g)\n          (pStineFunctor.{u, v} C.as.unop).toCatHom).hom ≫\n        OpStFunctor.{u, v}.toOplaxFunctor'.map f ◁\n          NatTrans.toCatHom₂ (pStinePullbackTrans.{u, v} g.as.unop) ≫\n        (α_ (OpStFunctor.{u, v}.toOplaxFunctor'.map f)\n          (pStineFunctor.{u, v} B.as.unop).toCatHom\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

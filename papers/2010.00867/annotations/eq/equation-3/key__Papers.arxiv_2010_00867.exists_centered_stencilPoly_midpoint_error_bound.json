@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.exists_centered_stencilPoly_midpoint_error_bound",
+        "module": "Papers.arxiv_2010_00867.StencilInterpolation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.exists_centered_stencilPoly_midpoint_error_bound"
+          },
+          "destination": {
+            "fragment": "L876-L897"
+          },
+          "snippet": {
+            "line": 876,
+            "text": "theorem exists_centered_stencilPoly_midpoint_error_bound {f : ℝ → ℝ} {A B : ℝ} {r : ℕ}\n    (hAB : A < B) (hr : 1 ≤ r) (hf : ContDiffOn ℝ (2 * r) f (Set.Icc A B)) :\n    ∃ K ≥ 0, ∀ (x₀ h : ℝ) (j : ℤ), 0 < h →\n      Set.Icc (gridNode x₀ h (j - (r : ℤ))) (gridNode x₀ h (j + (r : ℤ) - 1)) ⊆\n        Set.Icc A B →\n      |f (gridMidpoint x₀ h j) -\n          (stencilPoly f x₀ h j (2 * r - 1) (r - 1)).eval (gridMidpoint x₀ h j)| ≤\n        K * h ^ (2 * r) := by"
+          }
+        }
+      }
+    }
+  ]
+}

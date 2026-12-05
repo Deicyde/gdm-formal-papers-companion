@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section II.A, Eqs. (9)--(10) (`arXiv:1910.08180v1`): `planarMomentDomain`, `integrableOn_planar_angular_moment`, `integral_planar_angular_moment`, `inner_resolutionOfIdentity_of_moment_eq`, `moment_eq_of_inner_resolutionOfIdentity`.” GDM's formalization notes: **Compiled location**: Section II.A, Eqs. (9)–(10) (`GCS190910.tex:264–282`). ¶ **Printed statement**: Gives the planar resolution of the identity Eq. (9) via an integral weight ${}_p\\omega_q(x)$ solving the Stieltjes/Hausdorff moment problem Eq. (10), $\\int_0^R {}_p\\omega_q(x) x^n\\,dx = {}_p\\rho_q(n)$, for positive parameters $\\alpha_i, \\beta_j > 0$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.inner_resolutionOfIdentity_of_moment_eq",
+        "module": "Papers.arxiv_1910_08180.MomentProblemExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.inner_resolutionOfIdentity_of_moment_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1009-L1121",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/MomentProblemExamples.lean"
+          },
+          "snippet": {
+            "line": 1009,
+            "text": "theorem inner_resolutionOfIdentity_of_moment_eq {p q : ℕ}\n    {α : Fin p → ℝ} {β : Fin q → ℝ} (hα : ∀ i, 0 < α i) (hβ : ∀ j, 0 < β j)\n    {I : Set ℝ} (hI_meas : MeasurableSet I) (hI_pos : I ⊆ Ioi 0)\n    (hconv : ∀ x ∈ I, p < q + 1 ∨ (p = q + 1 ∧ x < 1))\n    {w : ℝ → ℝ} (hw_nonneg : ∀ x ∈ I, 0 ≤ w x)\n    (hw_int : ∀ n : ℕ, IntegrableOn (fun x : ℝ ↦ w x * x ^ n) I)\n    (hw_mom : ∀ n : ℕ, ∫ x in I, w x * x ^ n = hypergeomRho α β n)\n    (ψ φ : BosonicFockSpace) :\n    IntegrableOn (fun z : ℂ ↦\n        (w (‖z‖ ^ 2) * genHypergeomReal α β (‖z‖ ^ 2) : ℂ) *\n          ⟪ψ, hypergeomCoherentState α β z⟫_ℂ * ⟪hypergeomCoherentState α β z, φ⟫_ℂ)\n      (planarMomentDomain I) ∧\n    (1 / Real.pi : ℂ) * ∫ z in planarMomentDomain I,\n        (w (‖z‖ ^ 2) * genHypergeomReal α β (‖z‖ ^ 2) : ℂ) *\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

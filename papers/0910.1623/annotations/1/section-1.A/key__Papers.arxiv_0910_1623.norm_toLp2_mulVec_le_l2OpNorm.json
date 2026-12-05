@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section I-A: Subvectors, submatrices & canonical norm helpers”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.norm_toLp2_mulVec_le_l2OpNorm",
+        "module": "Papers.arxiv_0910_1623.Setup"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.norm_toLp2_mulVec_le_l2OpNorm",
+            "kind": "lemma"
+          },
+          "destination": {
+            "fragment": "L445-L453"
+          },
+          "snippet": {
+            "line": 445,
+            "text": "lemma norm_toLp2_mulVec_le_l2OpNorm [Fintype I] [Fintype J] [DecidableEq J]\n    (A : Matrix I J 𝕜) (v : J → 𝕜) :\n    ‖WithLp.toLp 2 (A *ᵥ v)‖ ≤ Matrix.l2OpNorm A * ‖WithLp.toLp 2 v‖ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

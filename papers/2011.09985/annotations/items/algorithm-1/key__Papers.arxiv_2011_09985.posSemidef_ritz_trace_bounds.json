@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.posSemidef_ritz_trace_bounds",
+        "module": "Papers.arxiv_2011_09985.RandomizedEigen"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.posSemidef_ritz_trace_bounds",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L974-L1037"
+          },
+          "snippet": {
+            "line": 974,
+            "text": "theorem posSemidef_ritz_trace_bounds {H Cinv : Matrix (Fin n) (Fin n) ℝ}\n    (hH : H.PosSemidef) (hCinv : Cinv.PosDef) {Q : Matrix (Fin n) (Fin r) ℝ}\n    {S : Matrix (Fin r) (Fin r) ℝ} {Λ : Fin r → ℝ}\n    (hQ : Qᵀ * Cinv * Q = 1) (hS₁ : Sᵀ * S = 1)\n    (hT : projectedHessian H Q = S * Matrix.diagonal Λ * Sᵀ) :\n    let Qtilde : Matrix (Fin n) (Fin r) ℝ := (covSqrt Cinv)⁻¹ * Q\n    let P_perp : Matrix (Fin n) (Fin n) ℝ := 1 - Qtilde * Qtildeᵀ\n    0 ≤ ∑ i : Fin r, Λ i ∧\n      ∑ i : Fin r, Λ i ≤ (covMat Cinv * H).trace ∧\n      (covMat Cinv * H).trace - ∑ i : Fin r, Λ i =\n        (P_perp * precondHessian H Cinv * P_perp).trace := by"
+          }
+        }
+      }
+    }
+  ]
+}

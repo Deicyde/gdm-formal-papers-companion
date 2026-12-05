@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Sec. 3 (Linearized Formulation of Energy Storage), Eqs. (1)–(4d) (lines 280–348)” GDM's formalization notes: ### 2. Uncomplemented `y_n = \\bar{y}_n = 0` ambiguity when Eq. (4d) is omitted ¶ **Note**: When explaining why Eq. (4d) (`1 = y_n(t) + \\bar{y}_n(t)`) is needed, lines 345–347 refer to eliminating `y_n(t) = \\bar{y}_n(t)` \"i.e. at `E = E_n`, where both can be 1.\" Without Eq. (4d), however, `(y_n, \\hat{y}_n, \\bar{y}_n) = (0, 1, 0)` gives `y_n = \\bar{y}_n = 0` across **every** regime `E < E_n`, `E = E_n`, and `E > E_n` (for any `0 < E_n ≤ E_{\\max}` and `0 ≤ E ≤ E_{\\max}`). ¶ **Formalized statement**: Including Eq. (4d) in `IsLinearStatusComplementary` eliminates both `(0, 1, 0)` and `(1, 0, 1)` across all regimes and automatically enforces binary integrality of `\\hat{y}_n` and `\\bar{y}_n` from `IsBinary y_n` (`IsLinearStatusComplementary.yHat_eq_y`, `IsLinearStatusComplementary.isBinary_yHat`, `IsLinearStatusComplementary.isBinary_yBar` in `StorageLinearization.lean`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.existsUnique_isLinearStatusComplementary_storageEnergy_of_ne",
+        "module": "Papers.arxiv_2211_14080.StorageLinearization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.existsUnique_isLinearStatusComplementary_storageEnergy_of_ne",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L591-L603"
+          },
+          "snippet": {
+            "line": 591,
+            "text": "theorem existsUnique_isLinearStatusComplementary_storageEnergy_of_ne {N : ℕ}\n    {cE pressure maxPressure : ℝ} {pressures : Fin N → ℝ} {n : Fin N}\n    (hcE : 0 < cE) (hp0 : 0 ≤ pressure) (hpMax : pressure ≤ maxPressure)\n    (hpn : 0 < pressures n) (hmaxP : 0 < maxPressure) (hne : pressure ≠ pressures n) :\n    ∃! p : ℝ × ℝ × ℝ,\n      IsLinearStatusComplementary (storageEnergy cE pressure) (levelEnergy cE pressures n)\n        (storageEnergy cE maxPressure) p.1 p.2.1 p.2.2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

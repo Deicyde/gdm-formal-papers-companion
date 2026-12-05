@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.cor_downward_kp",
+        "module": "Papers.arxiv_2610_27795.Hyperspace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.cor_downward_kp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L497-L529"
+          },
+          "snippet": {
+            "line": 497,
+            "text": "theorem cor_downward_kp {Λ : Type*} [Preorder Λ] [IsDirected Λ (· ≤ ·)] [Nonempty Λ]\n    (A_net : Λ → DownwardFamily) (A : DownwardFamily) :\n    List.TFAE [\n      IsPKNetLimit (fun i ↦ (A_net i).toCloseds.toCloseds) A.toCloseds.toCloseds,\n      @Tendsto Λ (TopologicalSpace.NonemptyCloseds MMClass) (fun i ↦ (A_net i).toCloseds)\n        atTop (@nhds _ (TopologicalSpace.NonemptyCloseds.fell MMClass) A.toCloseds),\n      @Tendsto Λ (TopologicalSpace.NonemptyCloseds MMClass) (fun i ↦ (A_net i).toCloseds)\n        atTop (@nhds _ (TopologicalSpace.NonemptyCloseds.wijsman MMClass) A.toCloseds),\n      Tendsto (fun i ↦ dFin (A_net i) A) atTop (𝓝 0)\n    ] := by"
+          }
+        }
+      }
+    }
+  ]
+}

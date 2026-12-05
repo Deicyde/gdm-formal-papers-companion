@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.exists_counterexample_descentLemma_disconnected",
+        "module": "Papers.arxiv_2507_17272.Preliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.exists_counterexample_descentLemma_disconnected"
+          },
+          "destination": {
+            "fragment": "L305-L352"
+          },
+          "snippet": {
+            "line": 305,
+            "text": "theorem exists_counterexample_descentLemma_disconnected :\n    ∃ (C : Set (EuclideanSpace ℝ (Fin 1))) (f : EuclideanSpace ℝ (Fin 1) → ℝ)\n      (x v : EuclideanSpace ℝ (Fin 1)) (lam : ℝ),\n      HasLipschitzGradOn C 1 f ∧ x ∈ C ∧ lam ∈ Set.Icc (0 : ℝ) 1 ∧ x + lam • v ∈ C ∧\n        ¬ (f (x + lam • v) ≤ f x + ⟪gradient f x, v⟫_ℝ * lam + 1 / 2 * ‖v‖ ^ 2 * lam ^ 2) := by"
+          }
+        }
+      }
+    }
+  ]
+}

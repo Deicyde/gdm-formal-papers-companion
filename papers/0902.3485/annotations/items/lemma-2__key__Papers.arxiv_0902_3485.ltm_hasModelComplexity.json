@@ -1,0 +1,56 @@
+{
+  "id": "lemma-2",
+  "kind": "lemma",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Lemma 2 (`main.tex:506-509`)” GDM's correspondence table lists it as: Lemma 2 (`main.tex:506-509`): complexity $O(1 / K)$ of `LTM(B)`. GDM's formalization note: **Acceptance inequality in the Linear Threshold Model (`main.tex:499-503`, `arXiv:0902.3485v1`):** Definition 2 handles free offers ($x = 0$) separately—a node always accepts when offered the product for free—and writes the purchase condition at positive price $x > 0$ as $B(x) \\ge \\alpha / \\theta$, where $\\alpha \\in [0, 1]$ is the fraction of active neighbors and $\\theta \\sim U[0, 1]$ is the buyer threshold. With this inverted ratio, higher active-neighbor fraction $\\alpha$ makes purchase *harder* rather than easier; in particular, for the valid influence function $B \\equiv 1/2$ and full neighborhood adoption $\\alpha = 1$, we have $1 / \\theta \\ge 1 > 1/2 = B(x)$ for all $\\theta \\in (0, 1]$, so the purchase probability at every positive price $x > 0$ is $0$ (witness: `Papers.arxiv_0902_3485.ltm_literal_inverted_ratio_counterexample`, showing `unitMeasure.real {θ | 0 < θ ∧ 1 / θ ≤ 1 / 2} = 0`), violating Condition 5 and Lemma 2. Formalizing the intended monotonicity condition $\\theta \\le \\alpha B(x)$ for $x > 0$ (while retaining automatic acceptance at $x = 0$, matching the discussion at `main.tex:478-485`) restores Condition 5 and yields the explicit complexity bound `Papers.arxiv_0902_3485.ltm_hasModelComplexity` (using `sSup` over $x \\in (0, 1]$ for $K = \\sup_{x \\in (0, 1]} x \\cdot B(x)$ so continuity of $B$ is not needed).",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.11438, 0.14226, 0.77124, 0.02189]
+      },
+      "title": "Lemma 2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.ltm_hasModelComplexity",
+        "module": "Papers.arxiv_0902_3485.LTM"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.ltm_hasModelComplexity",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L797-L931",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0902.3485/Papers/arxiv_0902_3485/LTM.lean"
+          },
+          "snippet": {
+            "line": 797,
+            "text": "theorem ltm_hasModelComplexity (B : LTMInfluenceFn) :\n    let K := sSup {y : ℝ | ∃ x ∈ Set.Ioc (0 : ℝ) 1, y = x * B.B x}\n    0 < K ∧ ∃ L f c q : ℝ, HasModelComplexity (ltmBuyerModel.{u} B) L f c q ∧\n      modelComplexity L f c q ≤ 24 / K := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

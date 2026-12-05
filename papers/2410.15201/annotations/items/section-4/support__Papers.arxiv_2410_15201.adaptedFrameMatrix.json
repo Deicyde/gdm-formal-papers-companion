@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.adaptedFrameMatrix",
+        "module": "Papers.arxiv_2410_15201.LieReductionAndIdentifiability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.adaptedFrameMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L211-L215"
+          },
+          "snippet": {
+            "line": 211,
+            "text": "def adaptedFrameMatrix [DecidableEq ιr] [Fintype ιg]\n    (ψ_G : (ιg → ℝ) → Matrix ιg ιg ℝ)\n    (𝒜 : ((ιr ⊕ ιg) → ℝ) → Matrix ιg ιr ℝ)\n    (q : (ιr ⊕ ιg) → ℝ) : Matrix (ιr ⊕ ιg) (ιr ⊕ ιg) ℝ :=\n  Matrix.fromBlocks 1 0 (-ψ_G (q ∘ Sum.inr) * 𝒜 q) (ψ_G (q ∘ Sum.inr))"
+          }
+        }
+      }
+    }
+  ]
+}

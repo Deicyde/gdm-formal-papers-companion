@@ -1,0 +1,60 @@
+{
+  "note": "GDM's module doc says: “Theorem 3 (lines 467--502): `Real.gaussianBumpCoeff`, `MeasureTheory.exists_punctured_gaussianTranslateLp_sum_lt`, `MeasureTheory.exists_punctured_l2_integral_sub_gaussian_sum_lt`, `MeasureTheory.exists_gaussianBumpCoeff_sum_lt_of_integrable`, `MeasureTheory.exists_l2_integral_gaussianBumpCoeff_lt_of_integrable`, `Mea…” GDM's correspondence table lists it as: §1 (Theorem 1), §2 (Theorem 3); §2 (Theorem 3, `L¹(e^{x²/2})` regime). GDM's formalization note: As in Theorem 3, the untruncated integral coefficient formula requires `f₂(x) e^{x^2 / 2}` to be integrable / square-integrable (on a general bounded-interval target `f ∈ L²([a, b], ℝ)`, the cutoff `f₂ · χ_{[-M, M]}` is used instead).",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.21569, 0.73822, 0.56863, 0.1532]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.21569, 0.15572, 0.56863, 0.10859]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.Real.gaussianBumpCoeff",
+        "module": "Papers.arxiv_0805_3795.MainTheorem"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.Real.gaussianBumpCoeff",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L158-L162",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0805.3795/Papers/arxiv_0805_3795/MainTheorem.lean"
+          },
+          "snippet": {
+            "line": 158,
+            "text": "noncomputable def gaussianBumpCoeff (f : ℝ → ℝ) (N : ℕ) (t : ℝ) (n : ℕ) : ℝ :=\n  ((-1 : ℝ) ^ n / ((n.factorial : ℝ) * Real.sqrt Real.pi)) *\n    ∑ k ∈ Finset.Icc n N,\n      (1 / (((k - n).factorial : ℝ) * (2 * t) ^ k)) *\n        ∫ x : ℝ, f x * Real.exp (x ^ 2) * iteratedDeriv k (fun y : ℝ ↦ Real.exp (-y ^ 2)) x",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

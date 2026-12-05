@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Lines 98–120 (Lemma 1 and Note on superdiagonal and characteristic-zero entries): `Papers.arxiv_1503_04209.matrixMap_upperJordanBlock_apply_of_gt`, `Papers.arxiv_1503_04209.matrixMap_upperJordanBlock_apply_of_le`, `Papers.arxiv_1503_04209.matrixMap_upperJordanBlock_diag`, `Papers.arxiv_1503_04209.matrixMap_upperJordan…” GDM's correspondence table lists it as: Lemma 1 & Note on superdiagonal / $\\mathrm{char}\\,k = 0$ (lines 98–120); Entire matrix evaluation $M_n(f)$, $D_n(f)$, and Lemmas 1–5 extensions (lines 185–190).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1503_04209.matrixMap_upperJordanBlock_diag",
+        "module": "Papers.arxiv_1503_04209.Polynomial"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1503_04209.matrixMap_upperJordanBlock_diag",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L297-L299",
+            "href": "https://github.com/google-deepmind/formal-papers-2015/blob/d1a09f942eaaff36124e16b989eb6fd3aa29d7e9/arxiv/1503.04209/Papers/arxiv_1503_04209/Polynomial.lean"
+          },
+          "snippet": {
+            "line": 297,
+            "text": "theorem matrixMap_upperJordanBlock_diag (r : ℕ) (lam : k) (p : k[X]) (i : Fin r) :\n    matrixMap r p (Matrix.upperJordanBlock r lam) i i = p.eval lam := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

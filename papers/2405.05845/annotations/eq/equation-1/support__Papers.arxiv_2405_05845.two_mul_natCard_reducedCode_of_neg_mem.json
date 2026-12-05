@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “**Section III-A, Theorem 1**, **Eq. (1)**, **Def. 1**, **Theorem 2**, **Corollary 1**: General and reduced $\\mathbb{F}_p$/$\\mathbb{F}_3$ covering-code schemes + Note 1”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.two_mul_natCard_reducedCode_of_neg_mem",
+        "module": "Papers.arxiv_2405_05845.CoveringSchemes"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.two_mul_natCard_reducedCode_of_neg_mem",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L578-L583"
+          },
+          "snippet": {
+            "line": 578,
+            "text": "theorem two_mul_natCard_reducedCode_of_neg_mem {p m : ℕ} (hp : Odd p)\n    {C : Set (Fin m → ZMod p)} (hneg : ∀ c ∈ C, -c ∈ C) :\n    2 * Nat.card (reducedCode C) = Nat.card C - Nat.card (lowWeightSubcode C) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

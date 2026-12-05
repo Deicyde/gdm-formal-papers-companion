@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Lemma 3 (lines 155–161) and complementary-color transfer in Section 3 (line 253): `Papers.arxiv_1808_03157.IsGoodRegSubpair`, `Papers.arxiv_1808_03157.IsGoodRegSubpair.compl`, `Papers.arxiv_1808_03157.isGoodRegSubpair_compl_iff`, `Papers.arxiv_1808_03157.exists_equipartition_regular_subsets_card_ge`, `Papers.arxiv_180…” GDM's correspondence table lists it as: Section 2.1 Lemmas 1–3.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.isGoodRegSubpair_compl_iff",
+        "module": "Papers.arxiv_1808_03157.Regularity"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.isGoodRegSubpair_compl_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L921-L928"
+          },
+          "snippet": {
+            "line": 921,
+            "text": "theorem isGoodRegSubpair_compl_iff {V : Type*} [DecidableEq V] {G : SimpleGraph V}\n    [DecidableRel G.Adj] {η : ℝ} {m : ℕ} {P W : Fin m → Finset V} {i j : Fin m}\n    (hη : 0 < η) (hWi : W i ⊆ P i) (hWj : W j ⊆ P j)\n    (hWi_ne : (W i).Nonempty) (hWj_ne : (W j).Nonempty) (hdisj : Disjoint (P i) (P j)) :\n    IsGoodRegSubpair Gᶜ η P W i j ↔ IsGoodRegSubpair G η P W i j :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

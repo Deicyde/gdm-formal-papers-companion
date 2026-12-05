@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…StrongTrans` promotion of `Sigma : PRepFunctor ⟶ PAnRepFunctor` (Remark 7.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.sigmaStrongTrans",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.sigmaStrongTrans",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L762-L769"
+          },
+          "snippet": {
+            "line": 762,
+            "text": "noncomputable def sigmaStrongTrans :\n    Oplax.StrongTrans PRepFunctor.toOplaxFunctor' PAnRepFunctor.{0, 0}.toOplaxFunctor' :=\n  strongTransOfStrictNatTrans (F := PAnRepFunctor.{0, 0}) (G := PRepFunctor)\n    (fun A ↦ (sigma A.unop).toCatHom)\n    (fun {A B} f ↦ by\n      apply Cat.ext\n      rw [Cat.Hom.comp_toFunctor, Cat.Hom.comp_toFunctor]\n      exact sigma_natural f.unop)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

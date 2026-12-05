@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.thm34_equality_counterexample",
+        "module": "Papers.arxiv_1308_3427.NonnegMatrixBounds"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.thm34_equality_counterexample"
+          },
+          "destination": {
+            "fragment": "L936-L974"
+          },
+          "snippet": {
+            "line": 936,
+            "text": "theorem thm34_equality_counterexample :\n    ∃ A : Matrix (Fin 3) (Fin 3) ℝ,\n      A.IsIrreducible ∧ (∀ i, A i i = 0) ∧ Antitone (matrixRowSum A) ∧\n      (A + Matrix.diagonal (matrixRowSum A)).PosSemidef ∧\n      (A + Matrix.diagonal (matrixRowSum A)).realSpectralRadius = madenBound A ∧\n      ¬ ∀ i j : Fin 3, matrixRowSum A i = matrixRowSum A j := by"
+          }
+        }
+      }
+    }
+  ]
+}

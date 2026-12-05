@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.gsoMeanError_eq_zero_of_exact_quadrature",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.gsoMeanError_eq_zero_of_exact_quadrature",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L633-L648"
+          },
+          "snippet": {
+            "line": 633,
+            "text": "theorem gsoMeanError_eq_zero_of_exact_quadrature {κ R : ℝ} (hκ : 0 < κ) (hR : 0 < R)\n    {N Nr : ℕ} {r ω : Fin Nr → ℝ}\n    (hquad : ∀ j ≤ 2 * N, ∀ k l : Fin (radialTruncDim N (j : ℤ)),\n      (∑ p : Fin Nr,\n          ω p * r p * radialBasisNormedFun κ R (j : ℤ) k.1 (r p) *\n            radialBasisNormedFun κ R (j : ℤ) l.1 (r p)) =\n        ∫ x in Ioo (0 : ℝ) 1,\n          x * (radialBasisNormedFun κ R (j : ℤ) k.1 x *\n            radialBasisNormedFun κ R (j : ℤ) l.1 x)) :\n    gsoMeanError κ R N Nr r ω = 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

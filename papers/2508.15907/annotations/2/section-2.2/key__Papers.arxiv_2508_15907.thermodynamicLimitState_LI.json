@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “§2.2 Corollary (i)–(iv) thermodynamic limit & KMS”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.thermodynamicLimitState_LI",
+        "module": "Papers.arxiv_2508_15907.ThermodynamicLimit"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.thermodynamicLimitState_LI",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L550-L599",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/ThermodynamicLimit.lean"
+          },
+          "snippet": {
+            "line": 550,
+            "text": "theorem thermodynamicLimitState_LI (Λ' Y : Finset (Lattice D)) (hY : Y ⊆ Λ')\n    (hYconn : IsRConnected R Y) (B : LocalAlg Y q) :\n    ‖thermodynamicLimitState R h v hh hfb β hβ (embedLocalSpin Y B) -\n      gibbsExp R h v Λ' (isHermitian_H (fun x ↦ (hh x).isHermitian) hfb.isHermitian Λ') β\n        (inclusion hY B)‖ ≤\n      liC1 D q R * ‖B‖ * Real.exp (liC2 D q R * (#Y : ℝ)) *\n        Real.exp (-(setDist (Y : Set (Lattice D))\n          (Set.univ \\ (Λ' : Set (Lattice D))) : ℝ) / liXi D q R) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

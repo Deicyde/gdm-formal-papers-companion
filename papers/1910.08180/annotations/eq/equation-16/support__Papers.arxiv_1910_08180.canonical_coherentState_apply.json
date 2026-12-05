@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.canonical_coherentState_apply",
+        "module": "Papers.arxiv_1910_08180.HypergeomSpecializations"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.canonical_coherentState_apply",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L641-L651"
+          },
+          "snippet": {
+            "line": 641,
+            "text": "theorem canonical_coherentState_apply (z : ℂ) (n : ℕ) :\n    hypergeomCoherentState (![] : Fin 0 → ℝ) (![] : Fin 0 → ℝ) z n =\n      (Real.exp (-(‖z‖ ^ 2) / 2) : ℂ) * (z ^ n / (Real.sqrt n.factorial : ℂ)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

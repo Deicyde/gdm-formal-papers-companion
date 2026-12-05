@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.distSpectralRadius_eq_min_or_max_iff",
+        "module": "Papers.arxiv_1308_3427.DistancePreliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.distSpectralRadius_eq_min_or_max_iff"
+          },
+          "destination": {
+            "fragment": "L707-L711"
+          },
+          "snippet": {
+            "line": 707,
+            "text": "theorem distSpectralRadius_eq_min_or_max_iff {G : SimpleGraph V} (hG : G.Connected) :\n    (distSpectralRadius G = (minTransmission G : ℝ) ∨\n      distSpectralRadius G = (G.maxTransmission : ℝ)) ↔ IsTransmissionRegular G := by"
+          }
+        }
+      }
+    }
+  ]
+}

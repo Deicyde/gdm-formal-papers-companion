@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Four-layer reduction graph (`main.tex:1035-1065`) and Lemma 7 (`main.tex:1076-1079`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.fourLayerGraph",
+        "module": "Papers.arxiv_0902_3485.FourLayerReduction"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.fourLayerGraph",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L113-L126"
+          },
+          "snippet": {
+            "line": 113,
+            "text": "@[expose] def fourLayerGraph {V' : Type u} [Fintype V'] [DecidableEq V']\n    (G' : SimpleGraph V') [DecidableRel G'.Adj] (k : ℕ) :\n    SimpleGraph (FourLayerVertex G' k) where\n  Adj x y :=\n    match x, y with\n    | .seed, .layer1 _ => True\n    | .layer1 _, .seed => True\n    | .layer1 v, .layer2 e => v ∈ e.1\n    | .layer2 e, .layer1 v => v ∈ e.1\n    | .layer2 e, .layer3 e' _ => e = e'\n    | .layer3 e' _, .layer2 e => e = e'\n    | _, _ => False\n  symm := ⟨fun x y h ↦ by cases x <;> cases y <;> exact h⟩\n  loopless := ⟨fun x h ↦ by cases x <;> exact h⟩",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

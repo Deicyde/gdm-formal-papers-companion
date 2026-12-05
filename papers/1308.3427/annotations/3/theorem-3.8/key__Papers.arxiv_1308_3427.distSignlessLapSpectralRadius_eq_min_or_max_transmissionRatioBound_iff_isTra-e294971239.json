@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.distSignlessLapSpectralRadius_eq_min_or_max_transmissionRatioBound_iff_isTransmissionRegular",
+        "module": "Papers.arxiv_1308_3427.DistanceSignlessBounds"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.distSignlessLapSpectralRadius_eq_min_or_max_transmissionRatioBound_iff_isTransmissionRegular",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L798-L803"
+          },
+          "snippet": {
+            "line": 798,
+            "text": "theorem distSignlessLapSpectralRadius_eq_min_or_max_transmissionRatioBound_iff_isTransmissionRegular\n    [Nontrivial V] {G : SimpleGraph V} (hG : G.Connected) :\n    (G.distSignlessLapSpectralRadius = minTransmissionRatioBound G ∨\n      G.distSignlessLapSpectralRadius = maxTransmissionRatioBound G) ↔ IsTransmissionRegular G :="
+          }
+        }
+      }
+    }
+  ]
+}

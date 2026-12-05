@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Section 5, Gaussian filter and Corollary 9 (lines 1453–1478): `Real.gaussianFilterKernel`, `Real.integral_gaussianFilterKernel`, `MeasureTheory.gaussianFilter`, `SchwartzMap.gaussianFilterTestFun`, `TemperedDistribution.gaussianFilterDist`, `TemperedDistribution.gaussianFilterDist_delta`, `TemperedDistribution.gaussia…” GDM's correspondence table lists it as: §2 (Remark 4, Remark 5), §4 (4D non-density), §5 (flows & Corollary 9).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.gaussianFilter",
+        "module": "Papers.arxiv_0805_3795.SignalApplications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.gaussianFilter",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L352-L353"
+          },
+          "snippet": {
+            "line": 352,
+            "text": "noncomputable def gaussianFilter (f : ℝ → ℝ) (x : ℝ) : ℝ :=\n  (1 / Real.sqrt Real.pi) * ∫ y : ℝ, f y * Real.exp (-(y - x) ^ 2)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Soft-thresholding operator, $\\ell_1$-regularized proximal optimality, and generic tight-frame iteration (Eqs. (3)–(5), lines 304–341): `vecSoftThreshold`, `softThreshold_eq_sign_mul_of_nonneg`, `vecSoftThreshold_apply_eq_sign_mul`, `weightedL1ProximalObj`, `weightedL1ProximalObj_gap`, `weightedL1ProximalObj_le_forall_…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.softThreshold_eq_sign_mul_of_nonneg",
+        "module": "Papers.arxiv_1109_0217.Shrinkage"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.softThreshold_eq_sign_mul_of_nonneg",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L695-L704"
+          },
+          "snippet": {
+            "line": 695,
+            "text": "theorem softThreshold_eq_sign_mul_of_nonneg {lam x : ℝ} (hlam : 0 ≤ lam) :\n    Real.softThreshold lam x = if lam < |x| then Real.sign x * (|x| - lam) else 0 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

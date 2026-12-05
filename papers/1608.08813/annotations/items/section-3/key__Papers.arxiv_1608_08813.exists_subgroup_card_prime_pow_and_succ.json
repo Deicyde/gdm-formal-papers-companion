@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Section 3 (Sylow existence and one-step extension via conjugacy classes) (`main.tex:1190-1255`)” GDM's correspondence table lists it as: Intro, § 3 & § 4 (`main.tex:132-174, 1156-1470`, Thms I–II).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.exists_subgroup_card_prime_pow_and_succ",
+        "module": "Papers.arxiv_1608_08813.SylowCounting"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.exists_subgroup_card_prime_pow_and_succ"
+          },
+          "destination": {
+            "fragment": "L300-L305"
+          },
+          "snippet": {
+            "line": 300,
+            "text": "theorem exists_subgroup_card_prime_pow_and_succ {H : Type u} [Group H] [Finite H]\n    {p lam κ : ℕ} (hp : p.Prime) (hlam : p ^ lam ∣ Nat.card H)\n    (hmax : ¬ p ^ (lam + 1) ∣ Nat.card H) (hκ : κ ≤ lam) :\n    ∃ P : Subgroup H, Nat.card P = p ^ κ ∧\n      (κ < lam → ∃ Q : Subgroup H, Nat.card Q = p ^ (κ + 1) ∧ P ≤ Q) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

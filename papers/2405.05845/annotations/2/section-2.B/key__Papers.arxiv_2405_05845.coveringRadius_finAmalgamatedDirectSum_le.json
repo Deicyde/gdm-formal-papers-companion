@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.coveringRadius_finAmalgamatedDirectSum_le",
+        "module": "Papers.arxiv_2405_05845.AmalgamatedBridge"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.coveringRadius_finAmalgamatedDirectSum_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L223-L230"
+          },
+          "snippet": {
+            "line": 223,
+            "text": "theorem coveringRadius_finAmalgamatedDirectSum_le {m₁ m₂ : ℕ} {α : Type*}\n    [Fintype α] [DecidableEq α] {U : Set (Fin (m₁ + 1) → α)} {V : Set (Fin (m₂ + 1) → α)}\n    (hU : InformationTheory.IsAcceptableCoord U (Fin.last m₁))\n    (hV : InformationTheory.IsAcceptableCoord V 0) :\n    TauCeti.coveringRadius (finAmalgamatedDirectSum U V) ≤\n      TauCeti.coveringRadius U + TauCeti.coveringRadius V := by"
+          }
+        }
+      }
+    }
+  ]
+}

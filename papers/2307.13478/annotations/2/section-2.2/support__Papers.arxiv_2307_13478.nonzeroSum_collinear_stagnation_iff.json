@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…long the real axis ($y = 0$), the stagnation condition is equivalent to `nonzeroSumCubic γ x = 0` (`\\label{eq:cubic}`, Section 2.2).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_13478.nonzeroSum_collinear_stagnation_iff",
+        "module": "Papers.arxiv_2307_13478.NonzeroCirculation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_13478.nonzeroSum_collinear_stagnation_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L749-L759",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.13478/Papers/arxiv_2307_13478/NonzeroCirculation.lean"
+          },
+          "snippet": {
+            "line": 749,
+            "text": "theorem nonzeroSum_collinear_stagnation_iff (γ x : ℝ) :\n    ((1 - (x ^ 2 + 0 ^ 2)) * x + γ * (1 - γ) * x = (1 - 2 * γ) * (1 - (x ^ 2 + 0 ^ 2)) ∧\n     (1 - (x ^ 2 + 0 ^ 2)) * 0 - γ * (1 - γ) * 0 = 0) ↔\n      nonzeroSumCubic γ x = 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (section heading)"
+      }
+    }
+  }
+}

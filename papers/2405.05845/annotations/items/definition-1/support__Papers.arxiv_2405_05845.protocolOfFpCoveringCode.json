@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “**Section III-A, Theorem 1**, **Eq. (1)**, **Def. 1**, **Theorem 2**, **Corollary 1**: General and reduced $\\mathbb{F}_p$/$\\mathbb{F}_3$ covering-code schemes + Note 1” GDM's formalization notes: By Definition 1 (`\\label{def:hatC}`, `arXiv.tex` lines 503–507), $\\mathcal{S} = \\{\\bar{\\mathbf{c}} \\in \\mathcal{C} \\mid w_{\\mathrm{H}}(\\bar{\\mathbf{c}}) \\le 1\\}$ removes all codewords of Hamming weight at most $1$ before pairing $\\pm \\bar{\\mathbf{c}}$ into $\\tilde{\\mathcal{C}}$: ¶ By Definition 1 (`\\label{def:hatC}`, `arXiv.tex` lines 503–507; see also line 672), $\\mathcal{S} = \\{\\bar{\\mathbf{c}} \\in \\mathcal{C}_i \\mid w_{\\mathrm{H}}(\\bar{\\mathbf{c}}) \\le 1\\}$ consists of the codewords of Hamming weight at most $1$, and $\\tilde{c} = |\\tilde{\\mathcal{C}}_i| = |\\mathcal{C}_i \\setminus \\mathcal{S}| / 2$. ¶ When $i \\ge 2$, however, the two codewords $(\\bar{0}, \\bar{0}, \\bar{0}, \\bar{0}, \\bar{1}^i)$ and $(\\bar{0}, \\bar{0}, \\bar{0}, \\bar{0}, \\bar{2}^i)$ have Hamming weight $i \\ge 2 > 1$, so they do not belong to $\\mathcal{S}$. Consequently $\\mathcal{S} = \\{\\bar{0}\\}$ has cardinality $1$, $|\\mathcal{C}_i \\setminus \\mathcal{S}| = 26$, and Definition 1 yields $\\tilde{c} = |\\tilde{\\mathcal{C}}_i| = 26 / 2 = 13 \\ne 12$, so Theorem 2 / Corollary 1 gives the redundancy ratio $\\frac{(i+4) + 13}{i+4} = \\frac{i+17}{i+4}$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.protocolOfFpCoveringCode",
+        "module": "Papers.arxiv_2405_05845.CoveringSchemes"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.protocolOfFpCoveringCode",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L590-L638"
+          },
+          "snippet": {
+            "line": 590,
+            "text": "noncomputable def protocolOfFpCoveringCode {p m r : ℕ} [NeZero p] (hp : Odd p)\n    {C C_tilde : Set (Fin m → ZMod p)} (hC : C.Nonempty) (hr : TauCeti.coveringRadius C ≤ r)\n    (hred : IsReducedCode C C_tilde) :\n    Protocol (coeffSetFp p) m (m + Nat.card C_tilde) (r + 1) := by\n  classical\n  let eC : Fin (Nat.card C_tilde) ≃ C_tilde := (Finite.equivFin C_tilde).symm\n  let B : Fin (Nat.card C_tilde) → Fin m → ℝ := fun idx i ↦ fpToReal ((eC idx).1 i)\n  refine\n    { encodingMatrix := systematicAugmentedMatrix B\n      isSystematic := isSystematicMatrix_systematicAugmentedMatrix B\n      recover := fun w hw ↦ ?_ }\n  have hsurj : ∀ i : Fin m, ∃ z : ZMod p, fpToReal z = w i := fun i ↦ by\n    have hmem : w i ∈ Set.range (fpToReal (p := p)) := by rw [surjOn_fpToReal hp]; exact hw i\n    exact hmem\n  choose w_bar hw_bar using hsurj\n  obtain ⟨c, hcC, hball⟩ := (TauCeti.coveringRadius_le_iff hC).mp hr w_bar\n  rw [TauCeti.mem_hammingBall, hammingDist_comm] at hball\n  by_cases hlow : c ∈ lowWeightSubcode C\n  · refine canRecoverWithinAccess_systematicAugmentedMatrix_of_card_support_le B w ?_\n    have hsupp : (Finset.univ.filter fun i : Fin m ↦ w i ≠ 0) =\n        Finset.univ.filter fun i : Fin m ↦ w_bar i ≠ 0 := by\n      ext i; simp [← hw_bar i, fpToReal_eq_zero_iff]\n    rw [hsupp]\n    change hammingNorm w_bar ≤ r + 1\n    calc\n      hammingNorm w_bar = hammingDist w_bar 0 := (hammingDist_zero_right w_bar).symm\n      _ ≤ hammingDist w_bar c + hammingDist c 0 := hammingDist_triangle w_bar c 0\n      _ = hammingDist w_bar c + hammingNorm c := by rw [hammingDist_zero_right]\n      _ ≤ r + 1 := Nat.add_le_add hball hlow.2\n  · have hc_diff : c ∈ C \\ lowWeightSubcode C := ⟨hcC, hlow⟩\n    rcases hred.2.1 c hc_diff with hc_tilde | hneg_tilde\n    · let idx : Fin (Nat.card C_tilde) := eC.symm ⟨c, hc_tilde⟩\n      have hB : ∀ i : Fin m, B idx i = fpToReal (c i) := fun i ↦\n        congrArg (fun u : C_tilde ↦ fpToReal (u.1 i)) (eC.apply_symm_apply ⟨c, hc_tilde⟩)\n      refine canRecoverWithinAccess_systematicAugmentedMatrix_of_signed_col B w idx 1 ?_\n      have hfilter : (Finset.univ.filter fun i : Fin m ↦ w i ≠ 1 * B idx i) =\n          Finset.univ.filter fun i : Fin m ↦ w_bar i ≠ c i := by\n        ext i; simp [hB i, ← hw_bar i, fpToReal_injective.ne_iff]\n      rw [hfilter]; exact hball\n    · let idx : Fin (Nat.card C_tilde) := eC.symm ⟨-c, hneg_tilde⟩\n      have hB : ∀ i : Fin m, B idx i = -fpToReal (c i) := fun i ↦ by\n        have h1 : B idx i = fpToReal ((-c) i) :=\n          congrArg (fun u : C_tilde ↦ fpToReal (u.1 i)) (eC.apply_symm_apply ⟨-c, hneg_tilde⟩)\n        rw [h1, Pi.neg_apply, fpToReal_neg hp]\n      refine canRecoverWithinAccess_systematicAugmentedMatrix_of_signed_col B w idx (-1) ?_\n      have hfilter : (Finset.univ.filter fun i : Fin m ↦ w i ≠ (-1) * B idx i) =\n          Finset.univ.filter fun i : Fin m ↦ w_bar i ≠ c i := by\n        ext i; simp [hB i, ← hw_bar i, fpToReal_injective.ne_iff]\n      rw [hfilter]; exact hball"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

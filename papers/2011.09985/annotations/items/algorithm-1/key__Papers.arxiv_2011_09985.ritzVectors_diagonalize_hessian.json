@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.ritzVectors_diagonalize_hessian",
+        "module": "Papers.arxiv_2011_09985.RandomizedEigen"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.ritzVectors_diagonalize_hessian",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L691-L700"
+          },
+          "snippet": {
+            "line": 691,
+            "text": "theorem ritzVectors_diagonalize_hessian {H : Matrix (Fin n) (Fin n) ℝ}\n    {Q : Matrix (Fin n) (Fin r) ℝ} {S : Matrix (Fin r) (Fin r) ℝ} {Λ : Fin r → ℝ}\n    (hS : Sᵀ * S = 1) (hT : projectedHessian H Q = S * Matrix.diagonal Λ * Sᵀ) :\n    (Q * S)ᵀ * H * (Q * S) = Matrix.diagonal Λ := by"
+          }
+        }
+      }
+    }
+  ]
+}

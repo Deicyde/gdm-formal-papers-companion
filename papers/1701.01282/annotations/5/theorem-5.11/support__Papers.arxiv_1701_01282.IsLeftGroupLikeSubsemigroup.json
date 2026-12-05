@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…teq S$ is a *left group-like ordered subsemigroup* of $S$ if $L$ is a nonempty subsemigroup that is internally regular and internally left simple (Section 5.2, Theorem 5.11, lines 1237–1262).” GDM's correspondence table lists it as: Theorem 5.11 (`L1237-1262`). GDM's formalization note: **Clarified hypothesis**: Assuming that $S$ is a regular ordered semigroup (`[IsRegularOrderedSemigroup S]`) restores the exact equivalence, formalized as `Papers.arxiv_1701_01282.thm_5_10` (with its right-sided dual `Papers.arxiv_1701_01282.thm_5_10_dual`). Downstream Theorem 5.11 (`main.tex:1237-1241`) already explicitly assumes that $S$ is a regular ordered semigroup and relies only on the forward implication of Theorem 5.10.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.IsLeftGroupLikeSubsemigroup",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.IsLeftGroupLikeSubsemigroup",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L704-L708",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/Defs.lean"
+          },
+          "snippet": {
+            "line": 704,
+            "text": "def IsLeftGroupLikeSubsemigroup {S : Type*} [Mul S] [LE S] (L : Set S) : Prop :=\n  L.Nonempty ∧\n    (∀ ⦃a b : S⦄, a ∈ L → b ∈ L → a * b ∈ L) ∧\n    (∀ ⦃a : S⦄, a ∈ L → ∃ z ∈ L, a ≤ a * z * a) ∧\n    (∀ ⦃a b : S⦄, a ∈ L → b ∈ L → ∃ x ∈ L, a ≤ x * b)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

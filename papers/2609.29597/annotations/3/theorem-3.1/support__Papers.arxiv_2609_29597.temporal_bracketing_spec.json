@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 3.3 & Appendix D.2 (Theorem 3.1, Propositions 3.3–3.4)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.temporal_bracketing_spec",
+        "module": "Papers.arxiv_2609_29597.BracketingAndSharpness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.temporal_bracketing_spec"
+          },
+          "destination": {
+            "fragment": "L224-L240",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/BracketingAndSharpness.lean"
+          },
+          "snippet": {
+            "line": 224,
+            "text": "theorem temporal_bracketing_spec {a : ℝ} {f₁ : ℝ →. ℝ} {fs : List (ℝ →. ℝ)}\n    {T : Bracketing (List (ℝ × ℝ))} (hf₁ : IsInnerTemporal a f₁)\n    (hfs : ∀ f ∈ fs, IsAnchoredTemporal a f)\n    (hrep : List.Forall₂ RepresentsChain T.leaves (f₁ :: fs)) :\n    (T.map selectedFun).AllInternalMeetDomainHyp ∧\n      IsInnerTemporal a (T.map selectedFun).evalPFun ∧\n      (T.map selectedFun).evalPFun = (f₁ :: fs).foldl (fun acc f ↦ f.comp acc) (PFun.id ℝ) ∧\n      RepresentsChain T.evalChain (T.map selectedFun).evalPFun ∧\n      normalizeChain T.evalChain = canonicalChain (T.map selectedFun).evalPFun := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

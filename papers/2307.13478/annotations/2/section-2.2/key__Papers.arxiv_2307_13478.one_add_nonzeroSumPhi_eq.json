@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Algebraic identity `\\label{eq:plus_varphi}` for $1 + \\varphi$ (Section 2.2)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_13478.one_add_nonzeroSumPhi_eq",
+        "module": "Papers.arxiv_2307_13478.NonzeroCirculationStability"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_13478.one_add_nonzeroSumPhi_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L390-L396",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.13478/Papers/arxiv_2307_13478/NonzeroCirculationStability.lean"
+          },
+          "snippet": {
+            "line": 390,
+            "text": "theorem one_add_nonzeroSumPhi_eq {γ x : ℝ} (hp : x + γ ≠ 0) (hm : x - (1 - γ) ≠ 0) :\n    1 + nonzeroSumPhi γ x =\n      1 + 1 / (x + γ) ^ 2 +\n        ((2 * (x + γ) - 1) * γ) / ((x - (1 - γ)) ^ 2 * (x + γ) ^ 2) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

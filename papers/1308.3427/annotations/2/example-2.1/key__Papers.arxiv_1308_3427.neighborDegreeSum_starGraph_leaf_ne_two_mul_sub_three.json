@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.neighborDegreeSum_starGraph_leaf_ne_two_mul_sub_three",
+        "module": "Papers.arxiv_1308_3427.SignlessLaplacianBounds"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.neighborDegreeSum_starGraph_leaf_ne_two_mul_sub_three"
+          },
+          "destination": {
+            "fragment": "L614-L618"
+          },
+          "snippet": {
+            "line": 614,
+            "text": "theorem neighborDegreeSum_starGraph_leaf_ne_two_mul_sub_three {n : ℕ} [NeZero n] (hn : 3 ≤ n)\n    {v : Fin n} (hv : v ≠ 0) :\n    neighborDegreeSum (SimpleGraph.starGraph (0 : Fin n)) v ≠ 2 * n - 3 := by"
+          }
+        }
+      }
+    }
+  ]
+}

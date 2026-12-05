@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.lieFlow",
+        "module": "Papers.arxiv_0802_2211.LieFlow"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.lieFlow"
+          },
+          "destination": {
+            "fragment": "L158-L161",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/LieFlow.lean"
+          },
+          "snippet": {
+            "line": 158,
+            "text": "noncomputable def lieFlow {N : ℕ} {s σ : ℝ} {r : ℕ} {χ : PhaseSpace N s σ → ℝ}\n    (hχ : IsHomogHamClass N s σ r χ) : Flow ℝ (PhaseSpace N s σ) :=\n  (phaseSymplecticForm N s σ).hamiltonianFlow (lieTruncHam r χ)\n    (Classical.choose_spec (lieTruncHam_lipschitz hχ))"
+          }
+        }
+      }
+    }
+  ]
+}

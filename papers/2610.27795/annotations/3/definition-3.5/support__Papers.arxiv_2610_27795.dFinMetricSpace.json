@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.dFinMetricSpace",
+        "module": "Papers.arxiv_2610_27795.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.dFinMetricSpace",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L226-L231"
+          },
+          "snippet": {
+            "line": 226,
+            "text": "def dFinMetricSpace : MetricSpace DownwardFamily where\n  dist := dFin\n  dist_self := dFin_self\n  dist_comm := dFin_comm\n  dist_triangle := dFin_triangle\n  eq_of_dist_eq_zero h := dFin_eq_zero_iff.mp h"
+          }
+        }
+      }
+    }
+  ]
+}

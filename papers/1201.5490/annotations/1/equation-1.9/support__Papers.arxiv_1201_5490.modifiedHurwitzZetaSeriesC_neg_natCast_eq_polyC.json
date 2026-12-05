@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedHurwitzZetaSeriesC_neg_natCast_eq_polyC",
+        "module": "Papers.arxiv_1201_5490.ComplexLSeries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedHurwitzZetaSeriesC_neg_natCast_eq_polyC"
+          },
+          "destination": {
+            "fragment": "L322-L327"
+          },
+          "snippet": {
+            "line": 322,
+            "text": "theorem modifiedHurwitzZetaSeriesC_neg_natCast_eq_polyC (q : ℂ) {q_α w : ℂ} (hw : ‖w‖ < 1)\n    (hq1 : q_α ≠ 1) (hq0 : q_α ≠ 0) (hq_le : ‖q_α‖ ≤ 1) (n : ℕ) (x : ℂ) :\n    modifiedHurwitzZetaSeriesC q q_α w (-(n : ℂ)) x = modifiedEulerPolyC q q_α w n x := by"
+          }
+        }
+      }
+    }
+  ]
+}

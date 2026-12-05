@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.appendixBDenParams",
+        "module": "Papers.arxiv_1910_08180.KHypercatAppendixB"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.appendixBDenParams",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L195-L200"
+          },
+          "snippet": {
+            "line": 195,
+            "text": "def appendixBDenParams {q : ℕ} (β : Fin q → ℝ) (k j : ℕ) : Fin ((q + 1) * k) → ℝ :=\n  fun i ↦\n    Fin.append (fun i : Fin (q * k) ↦\n      (β ⟨i.1 / k, div_lt_of_lt_mul_right i.2⟩ + j + ((i.1 % k : ℕ) : ℝ)) / k)\n      (deltaParams (j + 1) k k)\n      (Fin.cast (by ring : (q + 1) * k = q * k + k) i)"
+          }
+        }
+      }
+    }
+  ]
+}

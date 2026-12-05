@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 4, lines 1202–1224 ($\\omega$, $\\langle a \\rangle$, $\\langle a \\rangle_q$, congruence $\\langle a \\rangle \\equiv 1 \\pmod{p\\mathbb{Z}_p}$): `teichmullerChar`, `teichmullerCharZPow`, `padicDiamond`, `padicQDiamond`, `norm_div_teichmullerChar_sub_one_le`, `norm_padicQDiamond_sub_one_le`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.padicQDiamond",
+        "module": "Papers.arxiv_1201_5490.TeichmullerTwist"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.padicQDiamond",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L258-L260",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/TeichmullerTwist.lean"
+          },
+          "snippet": {
+            "line": 258,
+            "text": "noncomputable def padicQDiamond (p : ℕ) [Fact p.Prime] {K : Type*} [NormedField K]\n    [NormedAlgebra ℚ_[p] K] (q_α : K) (a : ℕ) : K :=\n  Padic.qBracket q_α (a : K) / teichmullerChar p K a",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

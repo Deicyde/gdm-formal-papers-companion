@@ -1,0 +1,32 @@
+{
+  "note": "GDM's module doc says: “`Papers.arxiv_1908_08741.threeDataRecursiveExpansion` and `Papers.arxiv_1908_08741.threeDataLogExpansion` (Equation (9))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.threeDataLogExpansion",
+        "module": "Papers.arxiv_1908_08741.LogScores"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.threeDataLogExpansion"
+          },
+          "destination": {
+            "fragment": "L496-L601"
+          },
+          "snippet": {
+            "line": 496,
+            "text": "theorem threeDataLogExpansion\n    (b : ℝ) (μ : Measure Ω) [IsFiniteMeasure μ] {D₁ D₂ D₃ H I : Set Ω}\n    (hD₁ : MeasurableSet D₁) (hD₂ : MeasurableSet D₂) (hD₃ : MeasurableSet D₃)\n    (hH : MeasurableSet H) (hI : MeasurableSet I)\n    (hD : μ (D₁ ∩ D₂ ∩ D₃ ∩ H ∩ I) ≠ 0) :\n    logLikelihood b μ (D₁ ∩ D₂ ∩ D₃) H I =\n      (1 / 3 : ℝ) *\n        (Real.logb b (condProb μ D₁ (D₂ ∩ D₃ ∩ H ∩ I)) +\n          Real.logb b (condProb μ D₂ (D₁ ∩ D₃ ∩ H ∩ I)) +\n          Real.logb b (condProb μ D₃ (D₁ ∩ D₂ ∩ H ∩ I))) +\n      (1 / 3 : ℝ) *\n        ((1 / 2 : ℝ) *\n            (Real.logb b (condProb μ D₁ (D₂ ∩ H ∩ I)) +\n              Real.logb b (condProb μ D₂ (D₁ ∩ H ∩ I))) +\n  …"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

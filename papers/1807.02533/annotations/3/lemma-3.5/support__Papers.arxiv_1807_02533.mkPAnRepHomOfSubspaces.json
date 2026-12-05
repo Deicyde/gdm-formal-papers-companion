@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…onstruct a morphism of preserving anchored representations from an isometric intertwiner `M` preserving `range V` and `(range V)ᗮ` (Lemma 3.5).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.mkPAnRepHomOfSubspaces",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.mkPAnRepHomOfSubspaces",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L322-L332"
+          },
+          "snippet": {
+            "line": 322,
+            "text": "noncomputable def mkPAnRepHomOfSubspaces {A : CAlg.{u}} (R S : PAnRep.{u, v} A)\n    (M : R.1.hilbert →L[ℂ] S.1.hilbert) (hM : Isometry M)\n    (hinter : ∀ a : A, M.comp (R.1.rep a) = (S.1.rep a).comp M)\n    (hrange : ∀ k : R.1.base, M (R.1.anchor k) ∈ Set.range S.1.anchor)\n    (horth : ∀ x : R.1.hilbert, (∀ k : R.1.base, ⟪R.1.anchor k, x⟫_ℂ = 0) →\n      ∀ l : S.1.base, ⟪S.1.anchor l, M x⟫_ℂ = 0) :\n    R ⟶ S :=\n  let h := (alternate_morphism_panrep_iff R.1.anchor S.1.anchor M R.2 S.2 hM).mp ⟨hrange, horth⟩\n  let T := Classical.choose h\n  let hT := (Classical.choose_spec h).1\n  ⟨⟨T, M, hinter, hT.2.1, hT.2.2⟩, hT.1, hM⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

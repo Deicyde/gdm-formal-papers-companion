@@ -1,0 +1,41 @@
+{
+  "id": "theorem-2.9",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's module doc says: “**`\\label{thm 3.5}` (Theorem 2.9)**: Condition (ii) in `arXiv:1308.3427v1` requires $a_{lk} = N$ for all $l \\ne k$, which fails on $A(C_4)$ when $r_1 = r_2$ (`thm35_regular_counterexample`) and on $Q(S_4)$ when $r_1 > r_2$ (`thm35_bidegreed_counterexample`). The sharp condition is proved in `realSpectralRadius_eq_hong…” GDM's formalization notes: ### 3. Section 2, Theorem 2.9 (`\\label{thm 3.5}`, lines 240–257): Off-Diagonal Condition in the Parameterized Matrix Bound ¶ Theorem 2.9 states that for an $n \\times n$ nonnegative matrix $A = (a_{ij})$ with row sums $r_1 \\ge r_2 \\ge \\dots \\ge r_n$, maximum diagonal entry $M$, and maximum off-diagonal entry $N$, for each $1 \\le i \\le n$, ¶ for every $1 \\le i \\le n$, whether or not $G \\cong K_n$. In particular, the $4$-cycle $C_4$ (`SimpleGraph.cycleGraph 4`) is connected and $4$-transmission-regular of diameter $d = 2$, so at $i = 2$ (`Fin 4` index `1`) both $\\delta_1^Q(C_4)$ and the upper bound equal $8$, while $C_4 \\not\\cong K_4$. Conversely, if $\\mathcal{D}_1 > \\mathcal{D}_i$, the extremal two-block condition from Theorem 2.9 requires $d_G(v_l, v_j) = d$ for all $l \\ge i$ and $j < i$, while connectivity across the partition $\\{v_1, \\dots, v_{i-1}\\} \\sqcup \\{v_i, \\dots, v_n\\}$ yields an edge of distance $1 = d$, which would force $G \\cong K_n$ and contradict $\\mathcal{D}_1 > \\mathcal{D}_i$. Hence equality holds for $2 \\le i \\le n$ (just as for $i = 1$) if and only if $G$ is transmission-regular.",
+  "subject": {
+    "location": {
+      "page": 5,
+      "rect": [0.1122, 0.05556, 0.77887, 0.21801]
+    },
+    "title": "Theorem 2.9",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "theorem-2.9@0"
+      }
+    }
+  },
+  "object": {
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1308.3427/Papers/arxiv_1308_3427/NonnegMatrixBounds.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

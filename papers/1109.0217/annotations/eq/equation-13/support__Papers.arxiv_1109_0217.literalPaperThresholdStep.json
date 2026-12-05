@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “**Step (ii) contrast-stretch degeneracy and exterior pixels (Eqs. (11)–(13))**: $M_i$ and $m_i$ in Eq. (11) are taken over $j \\in \\Lambda^{(i)}$ in $[\\alpha_i, \\beta_i]$, whereas Eq. (12) applies $(f^{(i)}_j - m_i) / (M_i - m_i)$ to all $j \\in \\Omega$ in $[\\alpha_i, \\beta_i]$. A nonempty active slice in $\\Lambda^{(i)}…” GDM's formalization notes: ### 1. Step (ii) Contrast-Stretch Degeneracy and Exterior Pixels (Eqs. (11)–(13), lines 439–473) ¶ ### 2. Initial-Step ($i = 0$) Candidate-Boundary Cardinality Non-Monotonicity (Eq. (6), Eq. (13), and Theorem 1, lines 391, 468, 546–559)",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.literalPaperThresholdStep",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.literalPaperThresholdStep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L702-L705"
+          },
+          "snippet": {
+            "line": 702,
+            "text": "noncomputable def literalPaperThresholdStep {Ω : Type*} (Λ : Finset Ω) (f : Ω → ℝ) (j : Ω) : ℝ :=\n  if f j ≤ boundaryAlpha Λ f then 0\n  else if boundaryBeta Λ f ≤ f j then 1\n  else (f j - boundaryMin Λ f) / (boundaryMax Λ f - boundaryMin Λ f)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

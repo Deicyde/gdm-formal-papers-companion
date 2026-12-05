@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.genieLS",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.genieLS",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L503-L505"
+          },
+          "snippet": {
+            "line": 503,
+            "text": "noncomputable def genieLS [Fintype I] [DecidableEq J]\n    (A : Matrix I J 𝕜) (Ne : Finset J) (y : I → 𝕜) : J → 𝕜 :=\n  vecExtend Ne (genieLSOn A Ne y)"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercatMeanPhoton",
+        "module": "Papers.arxiv_1910_08180.PhotonMomentsMandel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercatMeanPhoton",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L81-L83"
+          },
+          "snippet": {
+            "line": 81,
+            "text": "def kHypercatMeanPhoton {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ) (k j : ℕ) (x : ℝ) : ℝ :=\n  (∑' n : ℕ, ((n * k + j : ℕ) : ℝ) * x ^ (n * k) / hypergeomRho α β (n * k + j)) /\n    (∑' n : ℕ, x ^ (n * k) / hypergeomRho α β (n * k + j))"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…ℝ`-cast version of Identity (5) of Lemma `lem:sumharm`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1203_2503.sum_harmonicReal_sq_sub_harmonicSqReal",
+        "module": "Papers.arxiv_1203_2503.HarmonicIdentities"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1203_2503.sum_harmonicReal_sq_sub_harmonicSqReal"
+          },
+          "destination": {
+            "fragment": "L493-L498"
+          },
+          "snippet": {
+            "line": 493,
+            "text": "theorem sum_harmonicReal_sq_sub_harmonicSqReal {n : ℕ} (hn : 2 ≤ n) :\n    ∑ k ∈ Finset.Icc 1 (n - 1), (harmonicReal k ^ 2 - harmonicSqReal k) =\n      (n : ℝ) * (harmonicReal n ^ 2 - harmonicSqReal n) - 2 * (n : ℝ) * (harmonicReal n - 1) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

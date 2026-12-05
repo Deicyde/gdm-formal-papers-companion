@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.vecSoftThreshold",
+        "module": "Papers.arxiv_1109_0217.Shrinkage"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.vecSoftThreshold",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L657-L658"
+          },
+          "snippet": {
+            "line": 657,
+            "text": "def vecSoftThreshold {M : Type*} (lam v : M → ℝ) : M → ℝ :=\n  fun k ↦ Real.softThreshold (lam k) (v k)"
+          }
+        }
+      }
+    }
+  ]
+}

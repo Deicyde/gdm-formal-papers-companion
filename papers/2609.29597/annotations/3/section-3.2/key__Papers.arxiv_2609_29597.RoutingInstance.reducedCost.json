@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.reducedCost",
+        "module": "Papers.arxiv_2609_29597.MasterAndDabia"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.reducedCost",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L256-L258"
+          },
+          "snippet": {
+            "line": 256,
+            "text": "noncomputable def reducedCost [Fintype C] [DecidableEq C] (I : RoutingInstance C) (cFleet : ℝ)\n    (π : C → ℝ) (μ : ℝ) (rC : List C) : ℝ :=\n  I.routeMasterCost cFleet rC - (∑ v : C, routeServes rC v * π v) - μ"
+          }
+        }
+      }
+    }
+  ]
+}

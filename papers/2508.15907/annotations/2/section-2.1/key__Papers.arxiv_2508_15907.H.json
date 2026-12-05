@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “§2.1 `sec:setup`, `eq:relative-boundedness-assumption`, `eq:partition-function`, `eq:Gibbs-state`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.H",
+        "module": "Papers.arxiv_2508_15907.Defs"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.H",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L305-L308",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/Defs.lean"
+          },
+          "snippet": {
+            "line": 305,
+            "text": "def H (R : ℕ) (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n    (v : (x : Lattice D) → LocalAlg (latticeBall R x) q)\n    (Λ : Finset (Lattice D)) : LocalAlg Λ q :=\n  H0 h Λ + V R v Λ"
+          }
+        }
+      }
+    }
+  ]
+}

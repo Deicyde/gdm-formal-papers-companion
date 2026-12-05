@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…ual of Theorem 3.5(2): an ordered semigroup $S$ is right group-like if and only if $a \\in (b S a]$ for all $a, b \\in S$.” GDM's correspondence table lists it as: Theorem 3.5 (`L348-366`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.isRightGroupLikeOrderedSemigroup_iff_mem_downClosure",
+        "module": "Papers.arxiv_1701_01282.GroupLike"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.isRightGroupLikeOrderedSemigroup_iff_mem_downClosure"
+          },
+          "destination": {
+            "fragment": "L369-L388"
+          },
+          "snippet": {
+            "line": 369,
+            "text": "theorem isRightGroupLikeOrderedSemigroup_iff_mem_downClosure :\n    IsRightGroupLikeOrderedSemigroup S ↔\n      ∀ a b : S, a ∈ downClosure {z : S | ∃ s : S, z = b * s * a} := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

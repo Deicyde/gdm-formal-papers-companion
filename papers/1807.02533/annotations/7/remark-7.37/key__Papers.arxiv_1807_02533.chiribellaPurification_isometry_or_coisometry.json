@@ -1,0 +1,57 @@
+{
+  "note": "GDM's docstring says: “Remark 7.37 (following Theorem 7.30)”",
+  "subject": [
+    {
+      "location": {
+        "page": 32,
+        "rect": [0.14013, 0.83201, 0.72197, 0.07132]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "remark-7.37@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 33,
+        "rect": [0.14013, 0.10222, 0.72197, 0.15214]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "remark-7.37@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.chiribellaPurification_isometry_or_coisometry",
+        "module": "Papers.arxiv_1807_02533.Purification"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.chiribellaPurification_isometry_or_coisometry"
+          },
+          "destination": {
+            "fragment": "L872-L951"
+          },
+          "snippet": {
+            "line": 872,
+            "text": "theorem chiribellaPurification_isometry_or_coisometry (k n : ℕ)\n    (φ : CStarMatrix (Fin n) (Fin n) ℂ →CP\n      (EuclideanSpace ℂ (Fin k) →L[ℂ] EuclideanSpace ℂ (Fin k)))\n    (S₁ S₂ : StinespringRep.{0, 0} (A := CAlg.of (CStarMatrix (Fin n) (Fin n) ℂ))\n      ⟨EuclideanSpace ℂ (Fin k), φ⟩)\n    [FiniteDimensional ℂ S₁.hilbert] [FiniteDimensional ℂ S₂.hilbert] :\n    ∃ U : PartialIsometry S₁.hilbert S₂.hilbert,\n      (Isometry U.toCLM ∨ IsCoisometry U.toCLM) ∧\n      connectingPartialIsometry S₁ S₂ ≤ U ∧\n      IsConnectingAnRepHom S₁ S₂ U.toCLM := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

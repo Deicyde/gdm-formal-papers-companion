@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.HasIsolatedStencilJump.continuousWithinAt_of_mem_Ioo",
+        "module": "Papers.arxiv_2010_00867.StencilInterpolation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.HasIsolatedStencilJump.continuousWithinAt_of_mem_Ioo",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1044-L1071"
+          },
+          "snippet": {
+            "line": 1044,
+            "text": "theorem HasIsolatedStencilJump.continuousWithinAt_of_mem_Ioo\n    {f : ℝ → ℝ} {A B x_d a b : ℝ} {n : ℕ}\n    (hf : HasIsolatedStencilJump f A B x_d n)\n    (hAa : A < a) (hbB : b < B) (hxd : x_d ∈ Set.Ioo a b) :\n    x_d ∈ Set.Icc a b ∧\n      ContinuousWithinAt f (Set.Iic a) a ∧ ContinuousWithinAt f (Set.Ici b) b := by"
+          }
+        }
+      }
+    }
+  ]
+}

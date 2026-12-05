@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.conjTranspose_mul_blockSystemMatrix",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.conjTranspose_mul_blockSystemMatrix",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L791-L795"
+          },
+          "snippet": {
+            "line": 791,
+            "text": "theorem conjTranspose_mul_blockSystemMatrix (κ R : ℝ) (N : ℕ) :\n    (blockSystemMatrix κ R N).conjTranspose * blockSystemMatrix κ R N =\n      Matrix.blockDiagonal' fun j : TruncatedAngularIndex N ↦\n        (truncatedSystemMatrix κ R N j.1).conjTranspose * truncatedSystemMatrix κ R N j.1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

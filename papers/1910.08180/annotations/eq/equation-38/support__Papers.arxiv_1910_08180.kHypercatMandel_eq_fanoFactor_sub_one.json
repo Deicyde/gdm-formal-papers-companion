@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercatMandel_eq_fanoFactor_sub_one",
+        "module": "Papers.arxiv_1910_08180.MandelParameter"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercatMandel_eq_fanoFactor_sub_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L118-L121"
+          },
+          "snippet": {
+            "line": 118,
+            "text": "theorem kHypercatMandel_eq_fanoFactor_sub_one {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ)\n    (k j : ℕ) {x : ℝ} (hmean : kHypercatMeanPhoton α β k j x ≠ 0) :\n    kHypercatMandel α β k j x = kHypercatFanoFactor α β k j x - 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

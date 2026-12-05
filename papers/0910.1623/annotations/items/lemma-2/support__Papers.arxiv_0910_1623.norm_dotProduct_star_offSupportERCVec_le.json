@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “**Off-support ERC quantity, Lemma 2, and Theorem 1**: `Papers.arxiv_0910_1623.offSupportERCVec`, `Papers.arxiv_0910_1623.maxOffSupportERC`, `Papers.arxiv_0910_1623.norm_toLp1_offSupportERCVec_le_maxOffSupportERC`, `Papers.arxiv_0910_1623.dotProduct_star_sub_mulVec_colVec_eq`, `Papers.arxiv_0910_1623.norm_dotProduct_st…” GDM's correspondence table lists it as: Section II-B & Appendix B: Lemma 2 & Theorem 1 (eqs. (7)–(10), (25)–(27)). GDM's formalization notes: Two minor repairable mathematical discrepancies and one set of implicit domain-positivity / convexity parameter guards were recorded while formalizing `ModifiedBPDN.tex` (`arXiv:0910.1623v1`). All three are strictly local or reflect standard sparse-regime conventions and do not affect the validity of Lemma 1 (parts 1–3 bounds), Lemma 2, Theorem 1, or the BPDN specializations. ¶ **Formalization**: Unconditionally, every $g \\in \\partial(\\|\\tilde{b}_{T^c}\\|_1)$ satisfies $\\|g_\\Delta\\|_\\infty \\le 1$ (`Papers.arxiv_0910_1623.norm_vecSub_le_one_of_mem_subgradL1Compl`), and equality $\\|g_\\Delta\\|_\\infty = 1$ holds under the additional condition $\\tilde{b}_\\Delta \\ne 0$ (`Papers.arxiv_0910_1623.norm_vecSub_eq_one_of_mem_subgradL1Compl`). The inequality $\\|g_\\Delta\\|_\\infty \\le 1$ suffices for all downstream bounds in Lemma 1 (parts 2 and 3), Lemma 2, and Theorem 1.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.norm_dotProduct_star_offSupportERCVec_le",
+        "module": "Papers.arxiv_0910_1623.GlobalRecovery"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.norm_dotProduct_star_offSupportERCVec_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L752-L764",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0910.1623/Papers/arxiv_0910_1623/GlobalRecovery.lean"
+          },
+          "snippet": {
+            "line": 752,
+            "text": "theorem norm_dotProduct_star_offSupportERCVec_le [Fintype I] [DecidableEq I]\n    [DecidableEq J] {A : Matrix I J 𝕜} {T Δ : Finset J} (hdisj : Disjoint T Δ)\n    {bTilde g : J → 𝕜} (hg : g ∈ subgradL1Compl T bTilde) (ω : J) :\n    ‖dotProduct (star (offSupportERCVec A T Δ ω)) (vecSub Δ g)‖ ≤\n      ‖WithLp.toLp 1 (offSupportERCVec A T Δ ω)‖ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

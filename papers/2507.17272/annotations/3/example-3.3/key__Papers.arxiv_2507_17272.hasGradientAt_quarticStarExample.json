@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.hasGradientAt_quarticStarExample",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.hasGradientAt_quarticStarExample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L477-L532"
+          },
+          "snippet": {
+            "line": 477,
+            "text": "theorem hasGradientAt_quarticStarExample (x : EuclideanSpace ℝ (Fin 2)) :\n    HasGradientAt quarticStarExample\n      ((2 * x.ofLp 0 * ((x.ofLp 1) ^ 2 + 1)) • EuclideanSpace.single 0 1 +\n        (2 * x.ofLp 1 * ((x.ofLp 0) ^ 2 + 1)) • EuclideanSpace.single 1 1) x := by"
+          }
+        }
+      }
+    }
+  ]
+}

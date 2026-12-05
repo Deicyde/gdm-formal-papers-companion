@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.iIndepFun_restrictCycleLevel_cyclePoissonLaw",
+        "module": "Papers.arxiv_2309_10721.CycleRestrict"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.iIndepFun_restrictCycleLevel_cyclePoissonLaw",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L344-L348"
+          },
+          "snippet": {
+            "line": 344,
+            "text": "theorem iIndepFun_restrictCycleLevel_cyclePoissonLaw (θ : ℕ → ℝ≥0) :\n    iIndepFun (fun (k : ℕ) (μ : LocallyFiniteMeasure CycleSpace) ↦\n        restrictCycleLevel (k + 1) (Nat.succ_pos k) μ)\n      (cyclePoissonLaw θ : Measure (LocallyFiniteMeasure CycleSpace)) :="
+          }
+        }
+      }
+    }
+  ]
+}

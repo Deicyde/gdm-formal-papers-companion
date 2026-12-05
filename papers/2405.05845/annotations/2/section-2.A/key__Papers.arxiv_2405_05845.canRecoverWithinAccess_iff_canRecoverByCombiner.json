@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.canRecoverWithinAccess_iff_canRecoverByCombiner",
+        "module": "Papers.arxiv_2405_05845.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.canRecoverWithinAccess_iff_canRecoverByCombiner",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L206-L264"
+          },
+          "snippet": {
+            "line": 206,
+            "text": "theorem canRecoverWithinAccess_iff_canRecoverByCombiner {k n ℓ : ℕ}\n    (M : Matrix (Fin k) (Fin n) ℝ) (w : Fin k → ℝ) :\n    CanRecoverWithinAccess M ℓ w ↔ CanRecoverByCombiner M ℓ w := by"
+          }
+        }
+      }
+    }
+  ]
+}

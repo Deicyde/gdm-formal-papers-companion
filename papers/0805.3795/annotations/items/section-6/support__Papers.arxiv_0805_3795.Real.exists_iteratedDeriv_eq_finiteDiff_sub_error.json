@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “**General `(n + 1)`-point Vandermonde finite differences (Appendix, Section 6)**: The factorial-scaled Vandermonde matrix `Real.scaledVandermondeMatrix`, its exact Vandermonde determinant formula `Real.det_scaledVandermondeMatrix`, invertibility for distinct stencil nodes `Real.isUnit_det_scaledVandermondeMatrix`, the…” GDM's correspondence table lists it as: §2 (Proposition 2), §6 (Appendix, Equations (8)–(9)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.Real.exists_iteratedDeriv_eq_finiteDiff_sub_error",
+        "module": "Papers.arxiv_0805_3795.FiniteDifference"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.Real.exists_iteratedDeriv_eq_finiteDiff_sub_error",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L465-L532"
+          },
+          "snippet": {
+            "line": 465,
+            "text": "theorem exists_iteratedDeriv_eq_finiteDiff_sub_error {n : ℕ} {f : ℝ → ℝ}\n    (hf : ContDiff ℝ (n + 1) f) {nodes : Fin (n + 1) → ℝ}\n    (hnodes : Function.Injective nodes) (k : Fin (n + 1)) {t : ℝ} (ht : t ≠ 0) (x : ℝ) :\n    ∃ ξ : Fin (n + 1) → ℝ,\n      (∀ i, ξ i ∈ Set.uIcc x (x + nodes i * t)) ∧\n      iteratedDeriv k f x =\n        (1 / t ^ (k : ℕ)) *\n          (∑ i : Fin (n + 1), finiteDiffCoeffs nodes k i * f (x + nodes i * t)) -\n        (t ^ (n + 1 - (k : ℕ)) / ((n + 1).factorial : ℝ)) *\n          ∑ i : Fin (n + 1),\n            finiteDiffCoeffs nodes k i * (nodes i) ^ (n + 1) * iteratedDeriv (n + 1) f (ξ i) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

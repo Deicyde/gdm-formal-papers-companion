@@ -1,0 +1,57 @@
+{
+  "note": "GDM's docstring says: “Canonical subcategory inclusion $\\mathbf{OpSt}(\\mathcal{A}) \\hookrightarrow \\mathbf{OCP}(\\mathcal{A})$ (Lemma 2.30)”",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.14013, 0.85737, 0.72197, 0.04596]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.30@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.14013, 0.10063, 0.72197, 0.04834]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.30@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.opStToOCP",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.opStToOCP",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L351-L355"
+          },
+          "snippet": {
+            "line": 351,
+            "text": "noncomputable def opStToOCP (A : CAlg.{u}) : OpSt.{u, v} A ⥤ OCP.{u, v} A where\n  obj X := X.1\n  map T := T.toOCPHom\n  map_id _ := rfl\n  map_comp _ _ := rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

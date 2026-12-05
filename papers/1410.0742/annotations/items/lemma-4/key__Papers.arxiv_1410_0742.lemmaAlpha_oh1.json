@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Lemma 4, Eq”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.lemmaAlpha_oh1",
+        "module": "Papers.arxiv_1410_0742.LemmaAlpha"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.lemmaAlpha_oh1"
+          },
+          "destination": {
+            "fragment": "L741-L748",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/LemmaAlpha.lean"
+          },
+          "snippet": {
+            "line": 741,
+            "text": "theorem lemmaAlpha_oh1 (n k : ℕ) (hkn : k ≤ n) (α : ℝ)\n    (R : RookRule (jPrimeBoard n α).height) (s : ℝ) {q : ℝ} (hq : 0 < q) :\n    rookWeightSum (jPrimeBoard n α) R s q (n - k) =\n      ∑ r ∈ Finset.range (n + 1),\n        q ^ (α * (k : ℝ)) * genStirling s q n r * QAnalogue.qBinom (q ^ (s - 1)) r k *\n          ∏ i ∈ Finset.range (r - k), Real.qBracket q (α + (i : ℝ) * (s - 1)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

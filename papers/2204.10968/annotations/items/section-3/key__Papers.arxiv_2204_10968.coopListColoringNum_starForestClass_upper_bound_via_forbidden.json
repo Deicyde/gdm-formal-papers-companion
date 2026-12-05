@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 3: Star-forest corollary ($q = h = 2$)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_10968.coopListColoringNum_starForestClass_upper_bound_via_forbidden",
+        "module": "Papers.arxiv_2204_10968.ForbiddenTree"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_10968.coopListColoringNum_starForestClass_upper_bound_via_forbidden"
+          },
+          "destination": {
+            "fragment": "L1163-L1173",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2204.10968/Papers/arxiv_2204_10968/ForbiddenTree.lean"
+          },
+          "snippet": {
+            "line": 1163,
+            "text": "theorem coopListColoringNum_starForestClass_upper_bound_via_forbidden :\n    ∀ γ : ℝ, 0 < γ → ∀ᶠ d : ℕ in atTop,\n      (coopListColoringNum starForestClass d : ℝ) ≤\n        (1 + γ) * (Real.log (d : ℝ) / Real.log (Real.log (d : ℝ))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

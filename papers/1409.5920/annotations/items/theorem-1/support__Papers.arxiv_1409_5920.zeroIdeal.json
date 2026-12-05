@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.zeroIdeal",
+        "module": "Papers.arxiv_1409_5920.CongruenceRepresentation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.zeroIdeal",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L218-L220"
+          },
+          "snippet": {
+            "line": 218,
+            "text": "def zeroIdeal (θ : ternaryBinLanguage.Congruence (LowerSetAlg P)) : LowerSet P where\n  carrier := {a : P | θ ⟨LowerSet.Iic a⟩ ⊥}\n  lower' _ _ hba ha := congr_Iic_bot_of_congr_bot θ ha (LowerSet.mem_Iic_iff.mpr hba)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

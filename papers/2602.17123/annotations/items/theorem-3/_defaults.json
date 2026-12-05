@@ -1,0 +1,43 @@
+{
+  "id": "theorem-3",
+  "kind": "theorem",
+  "note": "GDM's module doc says: “**Local CPU frequency optimization (Theorem 3)**: `optimalLocalFreq_pos`, `optimalLocalFreq_le_userMaxFreq`, `localFreq_energy_le_iff`, `optimalLocalFreq_feasible`, `le_optimalLocalFreq_of_feasible`, `optimalLocalFreq_minimizes_userLatency`, `optimalLocalFreq_minimizes_maxLatency`, `optimalLocalFreq_unique_of_bottlene…” GDM's correspondence table lists it as: Section III-C, Theorem 3 & eqs. (20)–(23).",
+  "subject": {
+    "location": {
+      "page": 8,
+      "rect": [0.50871, 0.07155, 0.41503, 0.10522]
+    },
+    "title": "Theorem 3",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "theorem-3@0"
+      }
+    }
+  },
+  "object": {
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2602.17123/Papers/arxiv_2602_17123/ResourceAllocation.lean"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.radialBasisNormedFun",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.radialBasisNormedFun",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L99-L100"
+          },
+          "snippet": {
+            "line": 99,
+            "text": "def radialBasisNormedFun (κ R : ℝ) (j : ℤ) (k : ℕ) (r : ℝ) : ℝ :=\n  ‖radialBasisUnnormed κ R j k‖⁻¹ * radialBasisUnnormedFun κ R j k r"
+          }
+        }
+      }
+    }
+  ]
+}

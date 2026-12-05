@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.mmClosedFormUpdate_mem_sharedVecFeasibleSet",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.mmClosedFormUpdate_mem_sharedVecFeasibleSet",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1176-L1193"
+          },
+          "snippet": {
+            "line": 1176,
+            "text": "theorem mmClosedFormUpdate_mem_sharedVecFeasibleSet {Nt K : ℕ} (hK : 0 < K) {Pt : ℝ}\n    (hPt : 0 ≤ Pt) (qhat : Fin (K * Nt) → ℂ) :\n    mmClosedFormUpdate Nt K Pt qhat ∈ sharedVecFeasibleSet Nt K Pt := by"
+          }
+        }
+      }
+    }
+  ]
+}

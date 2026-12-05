@@ -1,0 +1,48 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 16,
+        "rect": [0.2037, 0.78199, 0.59259, 0.10269]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "remark-5.2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 17,
+        "rect": [0.2037, 0.12121, 0.59259, 0.01094]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "remark-5.2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.rem_no_uniform_converse",
+        "module": "Papers.arxiv_2610_27795.Concentration"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.rem_no_uniform_converse"
+          },
+          "destination": {
+            "fragment": "L400-L477"
+          },
+          "snippet": {
+            "line": 400,
+            "text": "theorem rem_no_uniform_converse :\n    ∀ ω : ℝ → ℝ, Tendsto ω (𝓝[>] 0) (𝓝 0) →\n      ¬ ∀ X Y : MMClass, X.obsDist Y ≤ ω (mmDFin X Y) := by"
+          }
+        }
+      }
+    }
+  ]
+}

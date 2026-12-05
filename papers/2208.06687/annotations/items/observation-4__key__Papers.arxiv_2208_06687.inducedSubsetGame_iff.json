@@ -1,0 +1,55 @@
+{
+  "id": "observation-4",
+  "kind": "observation",
+  "status": "formalized",
+  "note": "GDM's module doc says: “`inducedSubsetGame_iff` (Observation 4)”",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.11771, 0.71157, 0.7657, 0.042]
+      },
+      "title": "Observation 4",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "observation-4@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2208_06687.inducedSubsetGame_iff",
+        "module": "Papers.arxiv_2208_06687.BoxLemma"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2208_06687.inducedSubsetGame_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L101-L106",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2208.06687/Papers/arxiv_2208_06687/BoxLemma.lean"
+          },
+          "snippet": {
+            "line": 101,
+            "text": "theorem inducedSubsetGame_iff {X : Type*} [DecidableEq X] (B A E : Finset X)\n    (ℱ : Finset (Finset X × ℕ)) (turn : Bool) :\n    Combinatorics.AvoiderWinsFrom B (Combinatorics.SubsetAvoiderLoses ℱ) turn A E ↔\n      Combinatorics.AvoiderWins (B \\ (A ∪ E))\n        (Combinatorics.SubsetAvoiderLoses (Combinatorics.inducedSubsetFamily B A E ℱ)) turn :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

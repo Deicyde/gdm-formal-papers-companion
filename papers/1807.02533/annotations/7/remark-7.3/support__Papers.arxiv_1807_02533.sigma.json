@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…\\mathcal{A}) \\to \\mathbf{PAnRep}(\\mathcal{A})$ sending $(H, \\pi, \\Omega) \\mapsto (\\mathbb{C}, H, \\pi, V_\\Omega)$ and $L \\mapsto (\\mathrm{id}_{\\mathbb{C}}, L)$ (Remark 7.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.sigma",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.sigma",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L517-L525"
+          },
+          "snippet": {
+            "line": 517,
+            "text": "noncomputable def sigma (A : CAlg.{0}) : PRep A ⥤ PAnRep.{0, 0} A where\n  obj R := ⟨⟨ℂ, R.hilbert, R.rep, pointedRepAnchor R.vec⟩,\n    (isometry_pointedRepAnchor_iff R.vec).mpr R.norm_vec⟩\n  map {R S} T :=\n    pAnRepHomOfPointed R.hilbert S.hilbert R.rep S.rep R.vec R.norm_vec S.vec S.norm_vec\n      (ContinuousLinearMap.id ℂ ℂ) isometry_id T.hilbertHom T.isometry T.intertwine\n      (by simpa using T.vec_eq)\n  map_id R := PAnRepHom.ext (AnRepHom.ext rfl rfl)\n  map_comp f g := PAnRepHom.ext (AnRepHom.ext rfl rfl)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.isFeasibleRoute_and_routeMinDuration_le",
+        "module": "Papers.arxiv_2609_29597.MasterAndDabia"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.isFeasibleRoute_and_routeMinDuration_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L936-L962"
+          },
+          "snippet": {
+            "line": 936,
+            "text": "theorem isFeasibleRoute_and_routeMinDuration_le {I₁ I₂ : RoutingInstance C}\n    (hI₁ : I₁.IsWellPosed) (hI₂ : I₂.IsWellPosed) (hle : I₁.IsTravelTimeLowerBound I₂)\n    {rC : List C} (hfeas₂ : I₂.IsFeasibleRoute rC) :\n    I₁.IsFeasibleRoute rC ∧ I₁.routeMinDuration rC ≤ I₂.routeMinDuration rC := by"
+          }
+        }
+      }
+    }
+  ]
+}

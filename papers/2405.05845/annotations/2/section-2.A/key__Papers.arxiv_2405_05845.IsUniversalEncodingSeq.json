@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.IsUniversalEncodingSeq",
+        "module": "Papers.arxiv_2405_05845.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.IsUniversalEncodingSeq",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L723-L729"
+          },
+          "snippet": {
+            "line": 723,
+            "text": "def IsUniversalEncodingSeq (α : ℝ) (βfn : Set ℝ → ℝ) (k n : ℕ → ℕ)\n    (M : ∀ i, Matrix (Fin (k i)) (Fin (n i)) ℝ) : Prop :=\n  StrictMono k ∧ (∀ i, IsSystematicMatrix (M i)) ∧\n    Tendsto (fun i ↦ (n i : ℝ) / (k i : ℝ)) atTop (nhds α) ∧\n    ∀ A : Set ℝ, A.Finite → ∃ ℓ : ℕ → ℕ,\n      (∀ i, ∀ w : Fin (k i) → ℝ, (∀ j, w j ∈ A) → CanRecoverWithinAccess (M i) (ℓ i) w) ∧\n      Tendsto (fun i ↦ (ℓ i : ℝ) / (k i : ℝ)) atTop (nhds (βfn A))"
+          }
+        }
+      }
+    }
+  ]
+}

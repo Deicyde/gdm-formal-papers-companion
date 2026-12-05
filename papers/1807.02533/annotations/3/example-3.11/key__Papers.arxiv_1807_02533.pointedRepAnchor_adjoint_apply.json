@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Adjoint formula `(pointedRepAnchor Ω)^* y = ⟪Ω, y⟫_ℂ` (Example 3.11)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pointedRepAnchor_adjoint_apply",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pointedRepAnchor_adjoint_apply",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L361-L366",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/AnchoredRep.lean"
+          },
+          "snippet": {
+            "line": 361,
+            "text": "@[simp] theorem pointedRepAnchor_adjoint_apply {H : Type*} [NormedAddCommGroup H]\n    [InnerProductSpace ℂ H] [CompleteSpace H] (Ω y : H) :\n    (pointedRepAnchor Ω).adjoint y = ⟪Ω, y⟫_ℂ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

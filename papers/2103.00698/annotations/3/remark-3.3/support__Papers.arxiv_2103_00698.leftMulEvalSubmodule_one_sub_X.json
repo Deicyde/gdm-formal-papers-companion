@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…eft submodules $L_K(E)(1 - c)$ and $L_K(E)(c - v)$ inside $L_K(E)v$ coincide (Remark 3.3(2)).” GDM's correspondence table lists it as: Theorem 3.2 (L398–441) & Remark 3.3(1)–(3) (L445–459).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.leftMulEvalSubmodule_one_sub_X",
+        "module": "Papers.arxiv_2103_00698.SimpleClosedModules"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.leftMulEvalSubmodule_one_sub_X",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L762-L770",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2103.00698/Papers/arxiv_2103_00698/SimpleClosedModules.lean"
+          },
+          "snippet": {
+            "line": 762,
+            "text": "theorem leftMulEvalSubmodule_one_sub_X {v : V} (c : Path v v) :\n    leftMulEvalSubmodule K c (1 - Polynomial.X) = leftMulEvalSubmodule K c (Polynomial.X - 1) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

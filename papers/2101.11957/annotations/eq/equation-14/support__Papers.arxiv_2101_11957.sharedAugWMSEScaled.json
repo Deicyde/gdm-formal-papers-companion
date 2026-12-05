@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “**Base-2 augmented WMSE weight (eq. (21), referencing eqs. (14)–(15))**: When the augmented WMSE is defined with a base-2 logarithm as $\\zeta_k = \\check{w}_k \\varepsilon_k - \\log_2(\\check{w}_k)$ (`sharedAugWMSE`), the first-order optimality condition gives $\\check{w}_k^* = (\\varepsilon_k^{\\mathrm{MMSE}} \\ln 2)^{-1}$ (…” GDM's correspondence table lists it as: Section IV.A (Eqs. (11)–(18), Algorithm 1).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedAugWMSEScaled",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedAugWMSEScaled",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L324-L326",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/SharedWMMSE.lean"
+          },
+          "snippet": {
+            "line": 324,
+            "text": "noncomputable def sharedAugWMSEScaled {Nt K : ℕ} (hcheck : Fin K → Fin Nt → ℂ)\n    (Pcheck : Matrix (Fin Nt) (Fin K) ℂ) (k : Fin K) (w : ℝ) (g : ℂ) : ℝ :=\n  (Real.log 2)⁻¹ * Optimization.wmseNat w (sharedMSE hcheck Pcheck k g)"
+          }
+        }
+      }
+    }
+  ]
+}

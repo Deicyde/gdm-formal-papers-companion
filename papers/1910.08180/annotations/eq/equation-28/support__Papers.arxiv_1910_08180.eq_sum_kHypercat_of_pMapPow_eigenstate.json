@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.eq_sum_kHypercat_of_pMapPow_eigenstate",
+        "module": "Papers.arxiv_1910_08180.KHypercatStates"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.eq_sum_kHypercat_of_pMapPow_eigenstate",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1362-L1451"
+          },
+          "snippet": {
+            "line": 1362,
+            "text": "theorem eq_sum_kHypercat_of_pMapPow_eigenstate {p q : ℕ} {α : Fin p → ℝ} {β : Fin q → ℝ}\n    (hα : ∀ i, 0 < α i) (hβ : ∀ l, 0 < β l) {k : ℕ} (hk : 1 ≤ k) {z : ℂ} (hz : z ≠ 0)\n    (hsum : Summable (fun n : ℕ ↦ (‖z‖ ^ 2) ^ n / hypergeomRho α β n))\n    {ψ : BosonicFockSpace}\n    (hψ : ψ ∈\n      (pMapPow (fAnnihilationOp (fun n ↦ (hypergeomDeformation α β n : ℂ))) k).domain)\n    (heig :\n      pMapPow (fAnnihilationOp (fun n ↦ (hypergeomDeformation α β n : ℂ))) k ⟨ψ, hψ⟩ =\n        (z ^ k) • ψ) :\n    ψ = ∑ j : Fin k, ⟪kHypercat α β k j.1 z, ψ⟫_ℂ • kHypercat α β k j.1 z := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsPowerFlowBounded",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsPowerFlowBounded",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L203-L204"
+          },
+          "snippet": {
+            "line": 203,
+            "text": "def IsPowerFlowBounded (y yBar pOut pIn pOutMax pInMax : ℝ) : Prop :=\n  0 ≤ pOut ∧ pOut ≤ y * pOutMax ∧ 0 ≤ pIn ∧ pIn ≤ yBar * pInMax"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Eqs. (43)–(46) (`preprint_pre.tex:436-454`): `symmetricInterfaceCoeffA`, `symmetricSingleTipLoewnerField`, `symmetricSingleTipDrivingField`, `symmetricSingleTipDrivingFieldPrinted`, `symmetricSingleTipGrowthFactorActual`, `symmetricSingleTipGrowthFactorPrinted`.” GDM's correspondence table lists it as: Section III.B (`preprint_pre.tex:428–543`, Eqs. (43)–(46)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.symmetricSingleTipDrivingFieldPrinted",
+        "module": "Papers.arxiv_1107_1915.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.symmetricSingleTipDrivingFieldPrinted",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L697-L698",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/Defs.lean"
+          },
+          "snippet": {
+            "line": 697,
+            "text": "noncomputable def symmetricSingleTipDrivingFieldPrinted (dTilde aTilde : ℝ) : ℝ :=\n  dTilde * (2 * Real.log 2 - symmetricInterfaceCoeffA aTilde) * aTilde"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

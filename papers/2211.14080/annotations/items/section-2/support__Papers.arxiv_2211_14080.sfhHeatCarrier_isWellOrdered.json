@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Sec. 2 (Energy Carrier, lines 128–244) & Sec. 4 `Example` (lines 434–642)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.sfhHeatCarrier_isWellOrdered",
+        "module": "Papers.arxiv_2211_14080.CarrierDispatch"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.sfhHeatCarrier_isWellOrdered",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L454-L460"
+          },
+          "snippet": {
+            "line": 454,
+            "text": "theorem sfhHeatCarrier_isWellOrdered : sfhHeatCarrier.IsWellOrdered := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

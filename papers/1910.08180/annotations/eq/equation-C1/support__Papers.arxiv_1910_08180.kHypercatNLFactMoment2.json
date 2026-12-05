@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercatNLFactMoment2",
+        "module": "Papers.arxiv_1910_08180.NonlinearNumberStatistics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercatNLFactMoment2",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L226-L230"
+          },
+          "snippet": {
+            "line": 226,
+            "text": "def kHypercatNLFactMoment2 {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ) (k j : ℕ) (x : ℝ) : ℝ :=\n  (∑' n : ℕ, (if 2 ≤ n * k + j then\n        deformedNumberWeight α β (n * k + j) * deformedNumberWeight α β (n * k + j - 1) else 0) *\n      x ^ (n * k) / hypergeomRho α β (n * k + j)) /\n    (∑' n : ℕ, x ^ (n * k) / hypergeomRho α β (n * k + j))"
+          }
+        }
+      }
+    }
+  ]
+}

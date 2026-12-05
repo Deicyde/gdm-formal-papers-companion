@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Lemma 2.5 Step 2 ($2 \\times 2$ Jordan block)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.jordanNegOneOp",
+        "module": "Papers.arxiv_2307_01132.JordanBlock"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.jordanNegOneOp",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L71-L76",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.01132/Papers/arxiv_2307_01132/JordanBlock.lean"
+          },
+          "snippet": {
+            "line": 71,
+            "text": "def jordanNegOneOp (n : ℕ) : EuclideanSpace ℝ (Fin n) →ₗ[ℝ] EuclideanSpace ℝ (Fin n) where\n  toFun x := WithLp.toLp 2 fun i : Fin n ↦\n    if h : (i : ℕ) + 1 < n then -x i + x ⟨(i : ℕ) + 1, h⟩ else -x i\n  map_add' x y := by ext i; dsimp only [PiLp.add_apply]; split_ifs <;> ring\n  map_smul' r x := by\n    ext i; dsimp only [PiLp.smul_apply, smul_eq_mul, RingHom.id_apply]; split_ifs <;> ring",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.not_exists_algebras_congrIso_fin3_boolProd",
+        "module": "Papers.arxiv_1409_5920.CongruenceRepresentation"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.not_exists_algebras_congrIso_fin3_boolProd",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1144-L1162"
+          },
+          "snippet": {
+            "line": 1144,
+            "text": "theorem not_exists_algebras_congrIso_fin3_boolProd :\n    ¬ ∃ (_ : ternaryBinLanguage.Structure (Fin 3))\n        (_ : ternaryBinLanguage.Structure (Bool × Bool))\n        (f : (Bool × Bool) →[ternaryBinLanguage] Fin 3),\n        Function.Surjective f ∧\n          Nonempty (Fin 3 ≃o ternaryBinLanguage.Congruence (Fin 3)) ∧\n          Nonempty (Fin 3 ≃o ternaryBinLanguage.Congruence (Bool × Bool)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

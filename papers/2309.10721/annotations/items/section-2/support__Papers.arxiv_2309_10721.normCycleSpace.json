@@ -1,0 +1,27 @@
+{
+  "note": "GDM's README table says: “Section 2 (Eq. (6), box partitions, grid-count limits)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.normCycleSpace",
+        "module": "Papers.arxiv_2309_10721.CyclePointMeasure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.normCycleSpace",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L128-L130",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2309.10721/Papers/arxiv_2309_10721/CyclePointMeasure.lean"
+          },
+          "snippet": {
+            "line": 128,
+            "text": "def normCycleSpace (n : ℕ) (hn : 0 < n) {k : ℕ} (hk : 0 < k) (tup : Fin k → Fin n)\n    (hmin : ∀ a : Fin k, tup ⟨0, hk⟩ ≤ tup a) : CycleSpace :=\n  CycleSpace.levelEmbed k hk (normCyclePoint n hn hk tup hmin)"
+          }
+        }
+      }
+    }
+  ]
+}

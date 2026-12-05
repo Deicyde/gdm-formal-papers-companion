@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.ptcLHdt",
+        "module": "Papers.arxiv_2107_11708.PTC"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.ptcLHdt",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L461-L463"
+          },
+          "snippet": {
+            "line": 461,
+            "text": "def ptcLHdt (df : AsymDeflatedFactors N nlin m2G m2H ma) (QH : Matrix (Fin N) (Fin rh) ℝ) :\n    Matrix (Fin N) (Fin (nlin + rh + ma)) ℝ :=\n  finFromCols (finFromCols df.lH1 QH) df.lH3"
+          }
+        }
+      }
+    }
+  ]
+}

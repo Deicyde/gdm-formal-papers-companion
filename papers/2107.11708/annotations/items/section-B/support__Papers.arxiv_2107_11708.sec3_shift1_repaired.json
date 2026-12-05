@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “**Section 3 / Appendix B `k ≥ 3` Shift 1 (`HrGH.tex` lines 719--724, 742, 1596, 1653)**: `sec3_shift1_counterexample_underflow`, `sec3LitMapGenG`, `sec3LitMergeMatrix`, `sec3LitKernelGenG`, `sec3_shift1_counterexample_nonempty`, `sec3_shift1_repaired`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.sec3_shift1_repaired",
+        "module": "Papers.arxiv_2107_11708.Errata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.sec3_shift1_repaired",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L510-L526",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/Errata.lean"
+          },
+          "snippet": {
+            "line": 510,
+            "text": "theorem sec3_shift1_repaired {N nlinG midG nlinH midH ma : ℕ}\n    (dAGH dAGHG : Matrix (Fin N) (Fin N) ℝ)\n    {lGPrev : Matrix (Fin N) (Fin (nlinG + midG + ma)) ℝ}\n    {lA1Prev : Matrix (Fin N) (Fin (midG + ma)) ℝ}\n    {lHPrev : Matrix (Fin N) (Fin (nlinH + midH + ma)) ℝ}\n    {lA2Prev : Matrix (Fin N) (Fin (midH + ma)) ℝ}\n    (hGA : headA lA1Prev = slice2 lGPrev) (hHA : headA lA2Prev = slice2 lHPrev)\n    (kGenG : Matrix (Fin (genRawGDim nlinG midG nlinH midH ma))\n      (Fin (genRawGDim nlinG midG nlinH midH ma)) ℝ) (hkSymm : kGenG.IsSymm) :\n    rawGenLG dAGH dAGHG lGPrev lA1Prev lHPrev lA2Prev * kGenG *\n        (rawGenLG dAGH dAGHG lGPrev lA1Prev lHPrev lA2Prev)ᵀ =\n      deflateGenLG dAGH dAGHG lGPrev lA1Prev lHPrev lA2Prev *\n        deflateKernelGenG nlinG midG nlinH midH ma kGenG *\n        (deflateGenLG dAGH dAGHG lGPrev lA1Prev lHPrev lA2Prev)ᵀ ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

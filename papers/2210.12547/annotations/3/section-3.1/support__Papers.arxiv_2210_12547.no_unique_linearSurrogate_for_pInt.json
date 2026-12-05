@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 3.1 (`03_methodology.tex:44`, Vertex Limitation of Linear Surrogates): `pInt`, `interiorQuadCost`, `pInt_unique_minimizer_interiorQuadCost`, `pInt_notMem_extremePoints_twoDimExampleFeasible`, `no_unique_linearSurrogate_for_pInt`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.no_unique_linearSurrogate_for_pInt",
+        "module": "Papers.arxiv_2210_12547.Counterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.no_unique_linearSurrogate_for_pInt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L790-L802",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.12547/Papers/arxiv_2210_12547/Counterexamples.lean"
+          },
+          "snippet": {
+            "line": 790,
+            "text": "theorem no_unique_linearSurrogate_for_pInt :\n    (∀ c : EuclideanSpace ℝ (Fin 2),\n      ¬ (IsLinearSurrogateMinimizer twoDimExampleFeasible c pInt ∧\n        ∀ x₁ ∈ twoDimExampleFeasible,\n          IsLinearSurrogateMinimizer twoDimExampleFeasible c x₁ → x₁ = pInt)) ∧\n    (∀ c : EuclideanSpace ℝ (Fin 2),\n      extremeSurrogateOptimizer twoDimExampleFeasible isCompact_twoDimExampleFeasible\n        nonempty_twoDimExampleFeasible c ≠ pInt) := by"
+          }
+        }
+      }
+    }
+  ]
+}

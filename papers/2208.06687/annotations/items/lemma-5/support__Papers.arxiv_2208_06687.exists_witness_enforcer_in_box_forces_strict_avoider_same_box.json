@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2208_06687.exists_witness_enforcer_in_box_forces_strict_avoider_same_box",
+        "module": "Papers.arxiv_2208_06687.BoxLemma"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2208_06687.exists_witness_enforcer_in_box_forces_strict_avoider_same_box",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1064-L1105",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2208.06687/Papers/arxiv_2208_06687/BoxLemma.lean"
+          },
+          "snippet": {
+            "line": 1064,
+            "text": "theorem exists_witness_enforcer_in_box_forces_strict_avoider_same_box :\n    ∃ (Φ : Computability.ThreeSATInstance) (A E : Finset (Fin (4 * Φ.numVars)))\n      (e m : Fin (4 * Φ.numVars)),\n      1 ≤ Φ.numVars ∧ 1 ≤ Φ.clauses.length ∧\n      Disjoint A E ∧ BalancedBoxes A E ∧\n      e ∈ Finset.univ \\ (A ∪ E) ∧ m ∈ Finset.univ \\ (A ∪ insert e E) ∧\n      Combinatorics.AvoiderWinsFrom Finset.univ\n        (Combinatorics.StrictAvoiderLoses (Set.range (threeSATToAvoiderEnforcer Φ).sets))\n        false (insert m A) (insert e E) := by"
+          }
+        }
+      }
+    }
+  ]
+}

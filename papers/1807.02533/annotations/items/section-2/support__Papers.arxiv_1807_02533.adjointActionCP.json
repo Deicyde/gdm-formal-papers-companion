@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.adjointActionCP",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.adjointActionCP",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L139-L142"
+          },
+          "snippet": {
+            "line": 139,
+            "text": "noncomputable def adjointActionCP {K L : Type*} [NormedAddCommGroup K] [InnerProductSpace ℂ K]\n    [CompleteSpace K] [NormedAddCommGroup L] [InnerProductSpace ℂ L] [CompleteSpace L]\n    (T : K →L[ℂ] L) : (K →L[ℂ] K) →CP (L →L[ℂ] L) :=\n  CStarAlgebra.compressionCP (NonUnitalStarAlgHom.id ℂ (K →L[ℂ] K)) T.adjoint"
+          }
+        }
+      }
+    }
+  ]
+}

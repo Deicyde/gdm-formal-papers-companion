@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Invertible modification (Equations (7.9)–(7.12)) in `LocallyDiscrete CAlg.{0}ᵒᵖ ⥤ᵒᵖᴸ Cat.{0, 1}`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pGNSUpsilonIso",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pGNSUpsilonIso"
+          },
+          "destination": {
+            "fragment": "L1463-L1466"
+          },
+          "snippet": {
+            "line": 1463,
+            "text": "noncomputable def pGNSUpsilonIso :\n    pGNSOplaxTrans ≫ sigmaOplaxTrans ≅\n      upsilonOplaxTrans ≫ pStineOplaxTrans.{0, 0} :=\n  OplaxTrans.isoMk pGNSUpsilonAppIso fun f ↦ pGNSUpsilonIso_naturality f"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

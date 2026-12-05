@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Lemma 1 (lines 142–144): `Papers.arxiv_1808_03157.exists_equipartition_nonEpsRegular_le`, `Papers.arxiv_1808_03157.exists_equipartition_offDiag_isEpsRegular`.” GDM's correspondence table lists it as: Section 2.1 Lemmas 1–3.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.exists_equipartition_offDiag_isEpsRegular",
+        "module": "Papers.arxiv_1808_03157.Regularity"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.exists_equipartition_offDiag_isEpsRegular",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L158-L184"
+          },
+          "snippet": {
+            "line": 158,
+            "text": "theorem exists_equipartition_offDiag_isEpsRegular {ε : ℝ} (hε0 : 0 < ε) (hε1 : ε < 1)\n    (m₀ : ℕ) :\n    ∃ M : ℕ, ∀ {V : Type*} [Fintype V] [DecidableEq V] (G : SimpleGraph V)\n      [DecidableRel G.Adj], m₀ ≤ Fintype.card V →\n      ∃ (m : ℕ) (P : Fin m → Finset V),\n        m₀ ≤ m ∧ m ≤ M ∧ IsIndexedEquipartition P ∧\n        ((Finset.univ.offDiag.filter fun ij : Fin m × Fin m ↦\n          ¬ IsEpsRegular G ε (P ij.1) (P ij.2)).card : ℝ) ≤ ε * (m : ℝ) ^ 2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

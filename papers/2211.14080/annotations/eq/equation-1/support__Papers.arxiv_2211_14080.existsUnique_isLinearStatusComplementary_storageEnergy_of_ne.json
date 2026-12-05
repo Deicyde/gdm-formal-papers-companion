@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Sec. 3 (Linearized Formulation of Energy Storage), Eqs. (1)–(4d) (lines 280–348)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.existsUnique_isLinearStatusComplementary_storageEnergy_of_ne",
+        "module": "Papers.arxiv_2211_14080.StorageLinearization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.existsUnique_isLinearStatusComplementary_storageEnergy_of_ne",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L591-L603"
+          },
+          "snippet": {
+            "line": 591,
+            "text": "theorem existsUnique_isLinearStatusComplementary_storageEnergy_of_ne {N : ℕ}\n    {cE pressure maxPressure : ℝ} {pressures : Fin N → ℝ} {n : Fin N}\n    (hcE : 0 < cE) (hp0 : 0 ≤ pressure) (hpMax : pressure ≤ maxPressure)\n    (hpn : 0 < pressures n) (hmaxP : 0 < maxPressure) (hne : pressure ≠ pressures n) :\n    ∃! p : ℝ × ℝ × ℝ,\n      IsLinearStatusComplementary (storageEnergy cE pressure) (levelEnergy cE pressures n)\n        (storageEnergy cE maxPressure) p.1 p.2.1 p.2.2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

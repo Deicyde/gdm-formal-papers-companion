@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.IsFeasibleSolution",
+        "module": "Papers.arxiv_2609_29597.RoutingDefs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.IsFeasibleSolution",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L580-L581"
+          },
+          "snippet": {
+            "line": 580,
+            "text": "def IsFeasibleSolution (I : RoutingInstance C) (S : Finset (List C)) : Prop :=\n  S.card ≤ I.fleetBound ∧ (∀ rC ∈ S, I.IsFeasibleRoute rC) ∧ ∀ c : C, ∃! rC ∈ S, c ∈ rC"
+          }
+        }
+      }
+    }
+  ]
+}

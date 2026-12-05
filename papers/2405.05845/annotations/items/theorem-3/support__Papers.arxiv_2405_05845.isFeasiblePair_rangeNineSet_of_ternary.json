@@ -1,0 +1,59 @@
+{
+  "note": "GDM's README table says: “**Section III-B, Def. 2**, **Example 2**, **Lemma 1**, **Theorem 3**, **Section IV** complexity evaluations”",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.07625, 0.91162, 0.41721, 0.0303]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.50654, 0.09512, 0.41721, 0.03283]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.isFeasiblePair_rangeNineSet_of_ternary",
+        "module": "Papers.arxiv_2405_05845.CoefficientComplexity"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.isFeasiblePair_rangeNineSet_of_ternary",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L916-L921",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2405.05845/Papers/arxiv_2405_05845/CoefficientComplexity.lean"
+          },
+          "snippet": {
+            "line": 916,
+            "text": "theorem isFeasiblePair_rangeNineSet_of_ternary {α β : ℝ}\n    (hfeas : IsFeasiblePair ({0, 1, -1} : Set ℝ) α β) :\n    IsFeasiblePair rangeNineSet α (2 * β) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

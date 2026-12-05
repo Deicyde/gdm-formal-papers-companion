@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.lpBoxBody_inter_stdLattice_eq_general",
+        "module": "Papers.arxiv_2602_06662.LpStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.lpBoxBody_inter_stdLattice_eq_general",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L474-L526"
+          },
+          "snippet": {
+            "line": 474,
+            "text": "theorem lpBoxBody_inter_stdLattice_eq_general {d : ℕ} {α : Fin d → ℝ} (hα : ∀ i, 0 < α i)\n    (hα_split : ∀ i, α i < 1 ∨ (1 < α i ∧ ¬∃ n : ℕ, α i = n))\n    (hI : (Finset.univ.filter fun i : Fin d ↦ 1 < α i).Nonempty)\n    {p : ℝ} (hp : 1 ≤ p)\n    (hp_ge : Real.log ((Finset.univ.filter fun i : Fin d ↦ 1 < α i).card : ℝ) /\n      (Finset.univ.filter fun i : Fin d ↦ 1 < α i).inf' hI\n        (fun i ↦ Real.log (α i / (⌊α i⌋₊ : ℝ))) ≤ p) :\n    ((lpBoxBody p hp α hα : Set (EuclideanSpace ℝ (Fin d))) ∩\n        (stdLattice d : Set (EuclideanSpace ℝ (Fin d)))) =\n      (boxBody α hα : Set (EuclideanSpace ℝ (Fin d))) ∩\n        (stdLattice d : Set (EuclideanSpace ℝ (Fin d))) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

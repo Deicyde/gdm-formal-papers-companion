@@ -1,0 +1,49 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.122, 0.82492, 0.75599, 0.07492]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "example-3.5@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.122, 0.09596, 0.75708, 0.10522]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "example-3.5@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.convexOn_univ_lpQuasiNorm_of_one_le",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.convexOn_univ_lpQuasiNorm_of_one_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L914-L930"
+          },
+          "snippet": {
+            "line": 914,
+            "text": "theorem convexOn_univ_lpQuasiNorm_of_one_le {n : ℕ} {p : ℝ} (hp : 1 ≤ p) :\n    ConvexOn ℝ Set.univ (lpQuasiNorm p : EuclideanSpace ℝ (Fin n) → ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

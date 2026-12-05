@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.perelomov_projectorSymbol_secondDeriv_eq_zero_iff",
+        "module": "Papers.arxiv_1910_08180.StatisticalProperties"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.perelomov_projectorSymbol_secondDeriv_eq_zero_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L730-L741"
+          },
+          "snippet": {
+            "line": 730,
+            "text": "theorem perelomov_projectorSymbol_secondDeriv_eq_zero_iff {k : ℕ} (hk : 2 ≤ k) {s : ℝ}\n    (hs : 0 < s) {x : ℝ} (hx0 : 0 < x) (hx1 : x < 1) :\n    iteratedDeriv 2 (projectorSymbol ![2 * s] (![] : Fin 0 → ℝ) k) x = 0 ↔\n      x = ((k : ℝ) - 1) / ((k : ℝ) + 2 * s - 2) := by"
+          }
+        }
+      }
+    }
+  ]
+}

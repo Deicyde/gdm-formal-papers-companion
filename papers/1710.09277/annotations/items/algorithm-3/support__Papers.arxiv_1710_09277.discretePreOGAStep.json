@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…ne iteration of Algorithm 3 (`\\label{poga}`, lines 739–747): selects $(a_k, b_k)$, updates $\\mathbf{F}_N \\gets \\mathbf{F}_N + \\langle \\mathbf{F}, \\xi_k \\rangle \\xi_k$, inserts $(a_k, b_k)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.discretePreOGAStep",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.discretePreOGAStep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L893-L913"
+          },
+          "snippet": {
+            "line": 893,
+            "text": "def discretePreOGAStep {m n : ℕ} (Nt Ns : ℕ)\n    (dir : Metric.ball (0 : ℂ) 1 × Metric.ball (0 : ℂ) 1 → ℂ × ℂ)\n    (F : Matrix (Fin m) (Fin n) ℂ) (st : DiscretePreOGAState m n) :\n    DiscretePreOGAState m n := by\n  classical\n  let sel := discretePreOGASelect Nt Ns F st\n  let ξk := discreteGramSchmidtCandidate st.orthonormalAtoms (st.dict sel)\n  let approx' := st.approx + discreteMatrixInner F ξk • ξk\n  let selectedSet' := if sel ∈ st.selectedSet then st.selectedSet else insert sel st.selectedSet\n  let dict' := fun p ↦\n    if p = sel ∧ sel ∈ st.selectedSet then\n      discreteProductSzegoDirDeriv m n (dir sel) sel.1 sel.2\n    else\n      st.dict p\n  exact\n    { selectedSet := selectedSet'\n      polesA := st.polesA ++ [sel.1]\n      polesB := st.polesB ++ [sel.2]\n      orthonormalAtoms := st.orthonormalAtoms ++ [ξk]\n      dict := dict'\n      approx := approx' }"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

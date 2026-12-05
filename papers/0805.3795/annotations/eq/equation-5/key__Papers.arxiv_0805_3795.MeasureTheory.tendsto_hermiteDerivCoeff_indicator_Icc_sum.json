@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Equation (5) and Gaussian-derivative series (lines 255--263, 319--375): `Real.hermiteDerivCoeff`, `Real.hermiteDerivCoeff_eq_paperHermiteCoeff`, `Real.hermiteDerivCoeff_mul_iteratedDeriv_exp_neg_sq`, `MeasureTheory.tendsto_hermiteDerivCoeff_sum_of_memLp`, `MeasureTheory.tendsto_indicator_Icc_lp`, `MeasureTheory.tendst…” GDM's correspondence table lists it as: §2 (Hermite orthogonality and expansion, Equations (3)–(5)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.tendsto_hermiteDerivCoeff_indicator_Icc_sum",
+        "module": "Papers.arxiv_0805_3795.HermiteExpansion"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.tendsto_hermiteDerivCoeff_indicator_Icc_sum",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1066-L1091"
+          },
+          "snippet": {
+            "line": 1066,
+            "text": "theorem tendsto_hermiteDerivCoeff_indicator_Icc_sum (f : Lp ℝ 2 (volume : Measure ℝ)) (M : ℝ)\n    {d : ℕ → Lp ℝ 2 (volume : Measure ℝ)}\n    (hd : ∀ k : ℕ, (d k : ℝ → ℝ) =ᵐ[volume] iteratedDeriv k (fun y : ℝ ↦ Real.exp (-y ^ 2))) :\n    Tendsto\n      (fun N : ℕ ↦ ∑ k ∈ Finset.range (N + 1),\n        Real.hermiteDerivCoeff (Set.indicator (Icc (-M) M) (f : ℝ → ℝ)) k • d k)\n      atTop\n      (𝓝 (((Lp.memLp f).indicator\n        (measurableSet_Icc (a := -M) (b := M)).nullMeasurableSet).toLp\n        (Set.indicator (Icc (-M) M) (f : ℝ → ℝ)))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sepMSE",
+        "module": "Papers.arxiv_2101_11957.SeparatedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sepMSE",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L276-L279"
+          },
+          "snippet": {
+            "line": 276,
+            "text": "noncomputable def sepMSE {Ntr Ntc K : ℕ} (h : Fin K → Fin Ntc → ℂ)\n    (f : Fin K → Fin Ntr → ℂ) (P : Matrix (Fin Ntc) (Fin K) ℂ)\n    (Rx : Matrix (Fin Ntr) (Fin Ntr) ℂ) (k : Fin K) (g : ℂ) : ℝ :=\n  Optimization.mmseAffine (sepTotalRxPower h f P Rx k) (star (h k) ⬝ᵥ fun i ↦ P i k) g"
+          }
+        }
+      }
+    }
+  ]
+}

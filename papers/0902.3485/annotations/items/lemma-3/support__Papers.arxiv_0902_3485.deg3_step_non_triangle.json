@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…ase 1 of Lemma 3 (`main.tex:633-639`): degree-`2` vertex `v` whose neighbors `u, w` are non-adjacent (`¬G.Adj u w`).” GDM's correspondence table lists it as: Lemma 3 (`main.tex:594-598`): spanning tree with $\\ge n_3 / 8 + 1$ leaves.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.deg3_step_non_triangle",
+        "module": "Papers.arxiv_0902_3485.MaxLeaf"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.deg3_step_non_triangle",
+            "kind": "lemma"
+          },
+          "destination": {
+            "fragment": "L974-L1446",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0902.3485/Papers/arxiv_0902_3485/MaxLeaf.lean"
+          },
+          "snippet": {
+            "line": 974,
+            "text": "private lemma deg3_step_non_triangle {n k : ℕ} (G : SimpleGraph (Fin n)) [DecidableRel G.Adj]\n    (hconn : G.Connected)\n    (hn₂ : (Finset.univ.filter fun x : Fin n ↦ G.degree x = 2).card = k + 1)\n    {v u w : Fin n} (hv2 : v ∈ Finset.univ.filter fun x : Fin n ↦ G.degree x = 2)\n    (hdv : G.degree v = 2) (huw_ne : u ≠ w) (hNv : G.neighborFinset v = {u, w})\n    (hvu : G.Adj v u) (hvw : G.Adj v w) (huv_ne : u ≠ v) (hwv_ne : w ≠ v)\n    (hadj_uw : ¬G.Adj u w)\n    (ih : ∀ {m : ℕ} (H : SimpleGraph (Fin m)) [DecidableRel H.Adj],\n      H.Connected → 2 ≤ m → (Finset.univ.filter fun x : Fin m ↦ H.degree x = 2).card = k →\n      (deg3Vertices H).card + 8 ≤ 8 * maxLeafNum H) :\n    (deg3Vertices G).card + 8 ≤ 8 * maxLeafNum G := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

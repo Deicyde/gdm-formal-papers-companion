@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.tendstoInDistribution_cycleLevelPointMeasure",
+        "module": "Papers.arxiv_2309_10721.CycleRestrict"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.tendstoInDistribution_cycleLevelPointMeasure",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L461-L471"
+          },
+          "snippet": {
+            "line": 461,
+            "text": "theorem tendstoInDistribution_cycleLevelPointMeasure {θ : ℕ → ℝ≥0}\n    (hθ : CycleWeightStable θ) {k : ℕ} (hk : 0 < k) :\n    TendstoInDistribution (fun (n : {m : ℕ // 0 < cycleWeightNorm θ m})\n        (σ : Equiv.Perm (Fin n.1)) ↦ cycleLevelPointMeasure n.1 k hk σ)\n      (Filter.comap Subtype.val atTop) (restrictCycleLevel k hk)\n      (fun n ↦ (cycleWeightedProbMeasure θ n.1 n.2 : Measure (Equiv.Perm (Fin n.1))))\n      (cyclePoissonLaw θ : Measure (LocallyFiniteMeasure CycleSpace)) where"
+          }
+        }
+      }
+    }
+  ]
+}

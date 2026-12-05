@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Sec. 3 (Linearized Formulation of Energy Storage), Eqs. (1)–(4d) (lines 280–348)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsLinearStatusComplementary",
+        "module": "Papers.arxiv_2211_14080.StorageLinearization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsLinearStatusComplementary",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L357-L358"
+          },
+          "snippet": {
+            "line": 357,
+            "text": "def IsLinearStatusComplementary (energy level maxEnergy y yHat yBar : ℝ) : Prop :=\n  IsLinearStatusRelaxed energy level maxEnergy y yHat yBar ∧ 1 = y + yBar"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

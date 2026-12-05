@@ -1,0 +1,56 @@
+{
+  "id": "equation-1a",
+  "kind": "equation",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Universal Bayes' Theorem (Equation (1a))”",
+  "subject": [
+    {
+      "location": {
+        "page": 1,
+        "rect": [0.10438, 0.5157, 0.84848, 0.04484]
+      },
+      "title": "(1a)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-1a@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.bayesTheoremUniversal",
+        "module": "Papers.arxiv_1908_08741.ProbabilityRules"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.bayesTheoremUniversal",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L170-L185",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1908.08741/Papers/arxiv_1908_08741/ProbabilityRules.lean"
+          },
+          "snippet": {
+            "line": 170,
+            "text": "theorem bayesTheoremUniversal (μ : Measure Ω) [IsFiniteMeasure μ] {D H I : Set Ω}\n    (hD : MeasurableSet D) (hH : MeasurableSet H) (hI : MeasurableSet I)\n    (hDI : μ (D ∩ I) ≠ 0) (hHI : μ (H ∩ I) ≠ 0) :\n    condProb μ H (D ∩ I) =\n      condProb μ D (H ∩ I) * condProb μ H I / condProb μ D I := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

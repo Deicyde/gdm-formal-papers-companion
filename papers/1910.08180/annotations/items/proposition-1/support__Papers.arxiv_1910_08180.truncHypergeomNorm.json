@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section II.B, Eq. (19) and Proposition 1: `truncHypergeomNorm`, `truncHypergeomPolySignComp`, `truncHypergeomCoherentState`, `normSq_truncFAnnihilationOp_sub_smul_truncHypergeomCoherentState`, `normSq_truncFAnnihilationOp_sub_smul_lt`, `tendsto_normSq_truncFAnnihilationOp_sub_smul_zero`.” GDM's formalization notes: ### 5. Negative-argument Pochhammer identity and Proposition 1 ¶ **Compiled location**: Section II.B, Eq. (19) and Proposition 1 (`GCS190910.tex:387–405`). ¶ Proposition 1 bounds the quasi-eigenstate defect generally by $\\|\\hat{a}_f |z; f\\rangle - z|z; f\\rangle\\|^2 < \\frac{|z|^{2(N+1)}}{(N!)^{q - p + 1}}$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.truncHypergeomNorm",
+        "module": "Papers.arxiv_1910_08180.TruncatedCoherentStates"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.truncHypergeomNorm",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L392-L393"
+          },
+          "snippet": {
+            "line": 392,
+            "text": "def truncHypergeomNorm {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ) (N : ℕ) (x : ℝ) : ℝ :=\n  ∑ n ∈ Finset.range (N + 1), x ^ n / |truncHypergeomRho α β n|"
+          }
+        }
+      }
+    }
+  ]
+}

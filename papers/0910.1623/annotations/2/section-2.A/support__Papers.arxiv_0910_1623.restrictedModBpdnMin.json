@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README says: “**Section II-A & II-B (Modified-BPDN, Lemma 1, Lemma 2, Theorem 1, and BPDN comparison)**: Modified-BPDN convex objective $L(b) = \\frac{1}{2}\\|y - A b\\|_2^2 + \\gamma \\|b_{T^c}\\|_1$ (`modBpdnObj`), existence and uniqueness of the support-restricted minimizer $\\tilde{b}$ on $N_e = T \\cup \\Delta$ when $A_{N_e}$ has full…” GDM's correspondence table lists it as: Section II-A & II-B: Modified-BPDN objective & support-restricted minimizer $\\tilde{b}$ (eqs. (2)–(4)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.restrictedModBpdnMin",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.restrictedModBpdnMin",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L425-L430",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0910.1623/Papers/arxiv_0910_1623/RestrictedMinimizer.lean"
+          },
+          "snippet": {
+            "line": 425,
+            "text": "noncomputable def restrictedModBpdnMin [Fintype I] [Fintype J] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T Ne : Finset J) (γ : ℝ) (y : I → 𝕜) : J → 𝕜 := by\n  classical\n  exact if h : ∃ bTilde : J → 𝕜, IsModBpdnSupportMin A T Ne γ y bTilde then\n    Classical.choose h\n  else 0"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

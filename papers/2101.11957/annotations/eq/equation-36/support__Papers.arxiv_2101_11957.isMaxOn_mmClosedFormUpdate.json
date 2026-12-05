@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.isMaxOn_mmClosedFormUpdate",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.isMaxOn_mmClosedFormUpdate",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1231-L1238"
+          },
+          "snippet": {
+            "line": 1231,
+            "text": "theorem isMaxOn_mmClosedFormUpdate {Nt K : ℕ} (Pt : ℝ) (qhat : Fin (K * Nt) → ℂ) :\n    IsMaxOn (fun pv ↦ 2 * RCLike.re (star pv ⬝ᵥ qhat)) (sharedVecFeasibleSet Nt K Pt)\n      (mmClosedFormUpdate Nt K Pt qhat) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Eq. (39) (matrix $A$ and facet $a_3$): `aebRotationMatrix`, `aebHalfPlane_eq_aebSafeSet_of_tan`, `hasVCDimLe_parallelHalfPlanes_one`.” GDM's correspondence table lists it as: Section 5.1 (`5-NumericalExample.tex`, Eqs. (37)–(39), Figure 4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.aebRotationMatrix",
+        "module": "Papers.arxiv_2408_04406.AEBExample"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.aebRotationMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L112-L116"
+          },
+          "snippet": {
+            "line": 112,
+            "text": "def aebRotationMatrix (θ : ℝ) : Fin 4 → EuclideanSpace ℝ (Fin 2)\n  | ⟨0, _⟩ => !₂[Real.cos θ, Real.sin θ]\n  | ⟨1, _⟩ => !₂[-Real.sin θ, Real.cos θ]\n  | ⟨2, _⟩ => !₂[-Real.cos θ, -Real.sin θ]\n  | ⟨3, _⟩ => !₂[Real.sin θ, -Real.cos θ]",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

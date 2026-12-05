@@ -1,0 +1,50 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 27,
+        "rect": [0.09081, 0.91838, 0.81839, 0.02139]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3.5@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 28,
+        "rect": [0.09081, 0.06656, 0.82063, 0.06418]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3.5@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.bbtTotalWork",
+        "module": "Papers.arxiv_2609_29597.RouteTreesAndSplice"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.bbtTotalWork",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L86-L87"
+          },
+          "snippet": {
+            "line": 86,
+            "text": "noncomputable def bbtTotalWork (leaves : List (List (ℝ × ℝ))) : ℕ :=\n  ((bbtLevels leaves).dropLast.map bbtLevelWork).sum"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “**Section 4 Eq. (27) (`HrGH.tex` line 961)**: `sec4_kdtgha_dim_mismatch`, `sec4WitnessDf`, `sec4_kdtgha_lit_counterexample`, `sec4_kdtgha_repaired`.” GDM's formalization notes: ### 4. Section 4 (`HrGH.tex` line 961 Eq. (27), plus lines 815, 823, 831, 915, 941, 967): PTC Kernel and Notation ¶ #### Literal statement Eq. (27) (`HrGH.tex` line 961) defines the compressed kernel for `A_k` as $$K_k^{Adt} := \\widehat{U}_{1,k}^A K_k^{Hd} (\\widehat{U}_{2,k}^A)^\\top \\in \\mathbb{R}^{m_k^g \\times m_k^h}$$ with `\\widehat{U}_{1,k}^A = U_k^G \\oplus I_{m^a}` and `\\widehat{U}_{2,k}^A = U_k^H \\oplus I_{m^a}`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.sec4_kdtgha_lit_counterexample",
+        "module": "Papers.arxiv_2107_11708.Errata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.sec4_kdtgha_lit_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L557-L637",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/Errata.lean"
+          },
+          "snippet": {
+            "line": 557,
+            "text": "theorem sec4_kdtgha_lit_counterexample :\n    let QG : Matrix (Fin 4) (Fin 1) ℝ := Matrix.of ![![1], ![2], ![0], ![1]]\n    let UG : Matrix (Fin 1) (Fin 2) ℝ := Matrix.of ![![1, 2]]\n    let QH : Matrix (Fin 4) (Fin 1) ℝ := Matrix.of ![![1], ![-1], ![2], ![0]]\n    let UH : Matrix (Fin 1) (Fin 2) ℝ := Matrix.of ![![1, 3]]\n    sec4WitnessDf.lG2 = QG * UG ∧ sec4WitnessDf.lH2 = QH * UH ∧\n      sec4WitnessDf.reconstructA ≠ 0 ∧\n      ptcUA1Hat 1 UG * sec4WitnessDf.kHd * (ptcUA2Hat 1 UH)ᵀ ≠ ptcKAdt sec4WitnessDf UG UH ∧\n      ptcL1Adt sec4WitnessDf QG * (ptcUA1Hat 1 UG * sec4WitnessDf.kHd * (ptcUA2Hat 1 UH)ᵀ) *\n        (ptcL2Adt sec4WitnessDf QH)ᵀ ≠ sec4WitnessDf.reconstructA := by"
+          }
+        }
+      }
+    }
+  ]
+}

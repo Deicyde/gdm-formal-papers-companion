@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Category $\\mathbf{PAnRep}(\\mathcal{A})$ (Lemma 3.12)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.instCategoryPAnRep",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.instCategoryPAnRep",
+            "kind": "instance"
+          },
+          "destination": {
+            "fragment": "L186-L194"
+          },
+          "snippet": {
+            "line": 186,
+            "text": "instance instCategoryPAnRep (A : CAlg.{u}) : Category (PAnRep.{u, v} A) where\n  Hom R S := PAnRepHom R S\n  id R := ⟨𝟙 R.1, isometry_id, isometry_id⟩\n  comp f g :=\n    ⟨f.toAnRepHom ≫ g.toAnRepHom, g.base_isometry.comp f.base_isometry,\n      g.hilbert_isometry.comp f.hilbert_isometry⟩\n  id_comp f := by apply PAnRepHom.ext; exact Category.id_comp f.toAnRepHom\n  comp_id f := by apply PAnRepHom.ext; exact Category.comp_id f.toAnRepHom\n  assoc f g h := by apply PAnRepHom.ext; exact Category.assoc f.toAnRepHom g.toAnRepHom h.toAnRepHom"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

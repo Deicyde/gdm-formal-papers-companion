@@ -1,0 +1,27 @@
+{
+  "note": "GDM's README table says: “Sections 2 & 5 (Theorem 2.3) and non-vacuity”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.ReducedWordCycle.thm_BCL",
+        "module": "Papers.arxiv_1603_03138.MainTheorem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.ReducedWordCycle.thm_BCL",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L235-L238",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1603.03138/Papers/arxiv_1603_03138/MainTheorem.lean"
+          },
+          "snippet": {
+            "line": 235,
+            "text": "theorem ReducedWordCycle.thm_BCL {cs : CoxeterSystem M W} {w : W}\n    (C : ReducedWordCycle cs w) (c : BraidColor cs) :\n    C.countColor c = C.countColor (braidColorOp cs c) ∧ Even (C.countColorPair c) :="
+          }
+        }
+      }
+    }
+  ]
+}

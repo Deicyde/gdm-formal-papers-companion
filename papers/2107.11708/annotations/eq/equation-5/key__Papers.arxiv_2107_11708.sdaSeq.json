@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.sdaSeq",
+        "module": "Papers.arxiv_2107_11708.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.sdaSeq"
+          },
+          "destination": {
+            "fragment": "L365-L370"
+          },
+          "snippet": {
+            "line": 365,
+            "text": "noncomputable def sdaSeq (A₀ G₀ H₀ : Matrix (Fin N) (Fin N) ℝ) :\n    ℕ → Matrix (Fin N) (Fin N) ℝ × Matrix (Fin N) (Fin N) ℝ × Matrix (Fin N) (Fin N) ℝ\n  | 0 => (A₀, G₀, H₀)\n  | k + 1 =>\n    let s := sdaSeq A₀ G₀ H₀ k\n    (sdaNextA s.1 s.2.1 s.2.2, sdaNextG s.1 s.2.1 s.2.2, sdaNextH s.1 s.2.1 s.2.2)"
+          }
+        }
+      }
+    }
+  ]
+}

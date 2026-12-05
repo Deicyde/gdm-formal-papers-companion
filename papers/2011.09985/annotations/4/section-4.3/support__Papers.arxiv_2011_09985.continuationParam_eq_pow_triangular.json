@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.continuationParam_eq_pow_triangular",
+        "module": "Papers.arxiv_2011_09985.SmoothingPenalty"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.continuationParam_eq_pow_triangular",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L789-L801"
+          },
+          "snippet": {
+            "line": 789,
+            "text": "theorem continuationParam_eq_pow_triangular (p0 σ : ℝ) (l : ℕ) :\n    continuationParam p0 σ l = σ ^ (l * (l + 1) / 2) * p0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

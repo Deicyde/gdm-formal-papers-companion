@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Lemma 10 (repaired Alon–Sudakov bound, `eckhoff.tex:425-429`)” GDM's formalization note: **Lemma 10 (`eckhoff.tex:425-429`)**:",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.lemma_alon_sudakov",
+        "module": "Papers.arxiv_1009_2384.UpperBoundLemmas"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.lemma_alon_sudakov"
+          },
+          "destination": {
+            "fragment": "L152-L156"
+          },
+          "snippet": {
+            "line": 152,
+            "text": "theorem lemma_alon_sudakov {V : Type*} [Fintype V] (G : SimpleGraph V) {t s : ℕ}\n    (hts : t < s) (hs : s ≤ 2 * t - 2) (hsn : s ≤ Fintype.card V)\n    (hsub : ∀ S : Finset V, #S = s → ∃ I ⊆ S, #I = t ∧ G.IsIndepSet (I : Set V)) :\n    Fintype.card V - s + 1 ≤ G.indepNum :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

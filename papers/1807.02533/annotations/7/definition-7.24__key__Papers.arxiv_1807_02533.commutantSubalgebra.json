@@ -1,0 +1,56 @@
+{
+  "id": "definition-7.24",
+  "kind": "definition",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Commutant $S' \\subseteq A$ as a unital subalgebra (Definition 7.24)”",
+  "subject": [
+    {
+      "location": {
+        "page": 30,
+        "rect": [0.14013, 0.70761, 0.72197, 0.06498]
+      },
+      "title": "Definition 7.24",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "definition-7.24@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.commutantSubalgebra",
+        "module": "Papers.arxiv_1807_02533.Commutants"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.commutantSubalgebra",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L599-L600",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/Commutants.lean"
+          },
+          "snippet": {
+            "line": 599,
+            "text": "def commutantSubalgebra (A : Type*) [CStarAlgebra A] (S : Set A) : Subalgebra ℂ A :=\n  Subalgebra.centralizer ℂ S",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [30]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

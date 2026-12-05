@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…(1) hydrodynamic condition `SatisfiesChannelHydrodynamicCondition (g s) (C s)`, the channel tripolar Loewner ODE Eq. (11), and vanishing time-derivative of the `O(1 / ‖z‖)` hydrodynamic remainder as `Im z → +∞` in `Complex.halfChannel`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.hasDerivAt_channelCapacity_of_loewner",
+        "module": "Papers.arxiv_1107_1915.ChannelFingers"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.hasDerivAt_channelCapacity_of_loewner"
+          },
+          "destination": {
+            "fragment": "L922-L958"
+          },
+          "snippet": {
+            "line": 922,
+            "text": "theorem hasDerivAt_channelCapacity_of_loewner {g : ℝ → ℂ → ℂ} {C d a : ℝ → ℝ} {s : ℝ}\n    (hHydro : SatisfiesChannelHydrodynamicCondition (g s) (C s))\n    (hCdiff : DifferentiableAt ℝ C s)\n    (hOde : ∀ᶠ z in comap Complex.im atTop ⊓ 𝓟 Complex.halfChannel,\n      HasDerivAt (fun r : ℝ ↦ g r z) (tripolarChannelFingerField (d s) (a s) (g s z)) s)\n    (hRem : Tendsto (fun z : ℂ ↦ deriv (fun r : ℝ ↦ g r z - (z - I * (C r : ℂ))) s)\n      (comap Complex.im atTop ⊓ 𝓟 Complex.halfChannel) (𝓝 0)) :\n    HasDerivAt C (π / 2 * d s) s := by"
+          }
+        }
+      }
+    }
+  ]
+}

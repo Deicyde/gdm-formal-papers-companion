@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “§3 (Least-squares normal equations)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.Real.posDef_gaussianGramMatrix",
+        "module": "Papers.arxiv_0805_3795.LeastSquares"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.Real.posDef_gaussianGramMatrix",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L307-L313"
+          },
+          "snippet": {
+            "line": 307,
+            "text": "theorem posDef_gaussianGramMatrix (N : ℕ) {t : ℝ} (ht : t ≠ 0) :\n    (gaussianGramMatrix N t).PosDef := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

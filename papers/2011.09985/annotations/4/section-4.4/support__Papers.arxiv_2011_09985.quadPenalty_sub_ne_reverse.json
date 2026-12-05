@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.quadPenalty_sub_ne_reverse",
+        "module": "Papers.arxiv_2011_09985.SmoothingPenalty"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.quadPenalty_sub_ne_reverse"
+          },
+          "destination": {
+            "fragment": "L599-L615"
+          },
+          "snippet": {
+            "line": 599,
+            "text": "theorem quadPenalty_sub_ne_reverse {γ α p : ℝ} (hγ : 0 < γ) (hne : p ≠ α) :\n    quadPenalty γ (α - p) ≠ quadPenalty γ (p - α) := by"
+          }
+        }
+      }
+    }
+  ]
+}

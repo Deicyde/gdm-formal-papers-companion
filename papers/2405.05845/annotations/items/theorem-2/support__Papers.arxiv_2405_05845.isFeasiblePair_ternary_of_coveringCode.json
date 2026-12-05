@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “**Reduced $\\mathbb{F}_p$ and $\\mathbb{F}_3$ schemes (Theorem 2 & Corollary 1)**: `protocolOfFpCoveringCode`, `isFeasiblePair_coeffSetFp_of_isReducedCode`, `isFeasiblePair_coeffSetFp_of_coveringCode`, `isFeasiblePair_ternary_of_coveringCode`, and the Corollary 1 denominator counterexample `not_isFeasiblePair_ternary_un…” GDM's correspondence table lists it as: **Section III-A, Theorem 1**, **Eq. (1)**, **Def. 1**, **Theorem 2**, **Corollary 1**: General and reduced $\\mathbb{F}_p$/$\\mathbb{F}_3$ covering-code schemes + Note 1. GDM's formalization notes: In Section III (`arXiv.tex`, lines 562–565), Corollary 1 specializes Theorem 2 to $p = 3$ and $\\mathcal{A}_3 = \\{0, \\pm 1\\}$ and is printed as: ¶ In Theorem 2 (`\\label{theorem:Fp}`, `arXiv.tex` lines 527–531), the feasible pair for a code $\\mathcal{C} \\subseteq \\mathbb{F}_p^m$ of length $m$ and covering radius $r$ is $\\left(\\frac{m+|\\tilde{\\mathcal{C}}|}{m}, \\frac{r+1}{m}\\right)$. When specializing Theorem 2 to $p = 3$ in Corollary 1, the denominator of the redundancy ratio was inadvertently written as $p$ rather than the block length $m$ (whereas all applications of Corollary 1 in Section IV, lines 674–738, divide by the block length $m$). ¶ **Amended statement (`Papers.arxiv_2405_05845.isFeasiblePair_ternary_of_coveringCode`)**: In `Papers/arxiv_2405_05845/CoveringSchemes.lean`, we prove the intended specialization of Theorem 2 with denominator $m$: `IsFeasiblePair ({0, 1, -1} : Set ℝ) (((m : ℝ) + (Nat.card (reducedCode C) : ℝ)) / (m : ℝ)) (((TauCeti.coveringRadius C : ℝ) + 1) / (m : ℝ))`. ¶ When $i \\ge 2$, however, the two codewords $(\\bar{0}, \\bar{0}, \\bar{0}, \\bar{0}, \\bar{1}^i)$ and $(\\bar{0}, \\bar{0}, \\bar{0}, \\bar{0}, \\bar{2}^i)$ have Hamming weight $i \\ge 2 > 1$, so they do not belong to $\\mathcal{S}$. Consequently $\\mathcal{S} = \\{\\bar{0}\\}$ has cardinality $1$, $|\\mathcal{C}_i \\setminus \\mathcal{S}| = 26$, and Definition 1 yields $\\tilde{c} = |\\tilde{\\mathcal{C}}_i| = 26 / 2 = 13 \\ne 12$, so Theorem 2 / Corollary 1 gives the redundancy ratio $\\frac{(i+4) + 13}{i+4} = \\frac{i+17}{i+4}$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.isFeasiblePair_ternary_of_coveringCode",
+        "module": "Papers.arxiv_2405_05845.CoveringSchemes"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.isFeasiblePair_ternary_of_coveringCode",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L695-L700",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2405.05845/Papers/arxiv_2405_05845/CoveringSchemes.lean"
+          },
+          "snippet": {
+            "line": 695,
+            "text": "theorem isFeasiblePair_ternary_of_coveringCode {m : ℕ} (hm : 0 < m)\n    {C : Set (Fin m → ZMod 3)} (hC : C.Nonempty) :\n    IsFeasiblePair ({0, 1, -1} : Set ℝ)\n      (((m : ℝ) + (Nat.card (reducedCode C) : ℝ)) / (m : ℝ))\n      (((TauCeti.coveringRadius C : ℝ) + 1) / (m : ℝ)) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

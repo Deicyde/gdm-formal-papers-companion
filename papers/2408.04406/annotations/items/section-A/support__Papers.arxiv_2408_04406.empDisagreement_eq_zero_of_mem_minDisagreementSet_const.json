@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.empDisagreement_eq_zero_of_mem_minDisagreementSet_const",
+        "module": "Papers.arxiv_2408_04406.MovingTargetCertificate"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.empDisagreement_eq_zero_of_mem_minDisagreementSet_const",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L414-L421"
+          },
+          "snippet": {
+            "line": 414,
+            "text": "theorem empDisagreement_eq_zero_of_mem_minDisagreementSet_const {m : ℕ}\n    {ℋ : Set (Set X)} {f h : Set X} {x : Fin m → X}\n    (hh : h ∈ minDisagreementSet ℋ (fun _ : Fin m ↦ f) x) (hf : f ∈ ℋ) :\n    empDisagreement f h x = 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

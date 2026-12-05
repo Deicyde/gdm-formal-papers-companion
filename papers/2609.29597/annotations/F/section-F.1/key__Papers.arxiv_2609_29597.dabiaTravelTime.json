@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.dabiaTravelTime",
+        "module": "Papers.arxiv_2609_29597.MasterAndDabia"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.dabiaTravelTime",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L739-L740"
+          },
+          "snippet": {
+            "line": 739,
+            "text": "noncomputable def dabiaTravelTime (T : ℝ) (cat : SpeedCategory) (d t : ℝ) : ℝ :=\n  igpTravelTime (dabiaZones T cat) (igpZoneSpeed cat 4) d t"
+          }
+        }
+      }
+    }
+  ]
+}

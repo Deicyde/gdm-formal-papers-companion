@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “**Remark 2.1 (`\\label{r.2}`, DBC as a subcase of PBC for `α = 0`)**: when `α = 0` and `φ₀` is odd, the periodic Theorem 2.1 trajectory `z` in `PhaseSpace N s 0` preserves `IsSkewSymmetric` on `[-T / μ², T / μ²]` and projects via `dbcProject` to the unique exact solution `dbcProject ∘ z` of the intrinsic Dirichlet Hami…” GDM's correspondence table lists it as: `Theorem 2.1` & `Remark 2.1`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.dbcProject",
+        "module": "Papers.arxiv_0802_2211.KleinGordonNormalFormTheorem"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.dbcProject",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L973-L981",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/KleinGordonNormalFormTheorem.lean"
+          },
+          "snippet": {
+            "line": 973,
+            "text": "noncomputable def dbcProject (N : ℕ) (s σ : ℝ) : PhaseSpace N s σ →L[ℝ] DBCPhaseSpace N s σ :=\n  LinearMap.toContinuousLinearMap\n    { toFun := fun z ↦\n        ⟨fun j ↦ toSiteSeq z.1 ⟨(j.1 : ℤ) + 1, by omega⟩,\n         fun j ↦ toSiteSeq z.2 ⟨(j.1 : ℤ) + 1, by omega⟩⟩\n      map_add' := fun z w ↦ by\n        ext j <;> simp [toSiteSeq_add]\n      map_smul' := fun c z ↦ by\n        ext j <;> simp [toSiteSeq_smul] }",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Definition 2.1 (lines 193–203): `IsAsymptoticallyEquicontinuousSeq`, `isAsymptoticallyEquicontinuousSeq_iff_nhds`.” GDM's correspondence table lists it as: Definition 2.1 (lines 189–203).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.isAsymptoticallyEquicontinuousSeq_iff_nhds",
+        "module": "Papers.arxiv_2302_06722.AsymptoticEquicontinuity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.isAsymptoticallyEquicontinuousSeq_iff_nhds",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L120-L124"
+          },
+          "snippet": {
+            "line": 120,
+            "text": "theorem isAsymptoticallyEquicontinuousSeq_iff_nhds (T : ℕ → X →L[𝕜] Y) :\n    IsAsymptoticallyEquicontinuousSeq T ↔\n      ∀ V ∈ 𝓝 (0 : Y), ∃ U ∈ 𝓝 (0 : X), ∀ x ∈ U, ∃ N : ℕ, ∀ n ≥ N, T n x ∈ V := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

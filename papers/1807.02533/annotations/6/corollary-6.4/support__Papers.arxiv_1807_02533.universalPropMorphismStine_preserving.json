@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…reserving clause of Corollary 6.4: if `T` is a morphism of operator states (`Isometry T.toCLM`), then the unique morphism `𝒯 = stineUniversalMorphism T S` consists of two isometries (hence lift”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.universalPropMorphismStine_preserving",
+        "module": "Papers.arxiv_1807_02533.UniversalProperties"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.universalPropMorphismStine_preserving",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L446-L452",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/UniversalProperties.lean"
+          },
+          "snippet": {
+            "line": 446,
+            "text": "theorem universalPropMorphismStine_preserving {A : CAlg.{u}} {X : OpSt.{u, v} A}\n    {Y : OCP.{u, v} A} (T : X.1 ⟶ Y) (hT : Isometry T.toCLM)\n    (S : StinespringRep Y) :\n    Isometry (stineUniversalMorphism T S).baseHom ∧\n      Isometry (stineUniversalMorphism T S).hilbertHom := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

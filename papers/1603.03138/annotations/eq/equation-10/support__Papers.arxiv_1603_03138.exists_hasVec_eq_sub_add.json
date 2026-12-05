@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…xistential form of Theorem 4.2 (Equation (10)): if reduced expressions `a` and `b` for `w` are related by a simple braid move for `p : braidPairs cs`, then there exists `q : W` such that `hasVec cs b.1 = h” GDM's correspondence table lists it as: Section 4 main identity (Theorem 4.2, Equation (10)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.exists_hasVec_eq_sub_add",
+        "module": "Papers.arxiv_1603_03138.HasVector"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.exists_hasVec_eq_sub_add"
+          },
+          "destination": {
+            "fragment": "L357-L370"
+          },
+          "snippet": {
+            "line": 357,
+            "text": "theorem exists_hasVec_eq_sub_add {w : W} (a b : ReducedWord cs w) (p : braidPairs cs)\n    (hmove : IsSimpleBraidMove cs p.1.1 p.1.2 a.1 b.1) :\n    ∃ q : W,\n      hasVec cs b.1 =\n        hasVec cs a.1 -\n          Finsupp.single\n            ⟨(q * p.1.1 * q⁻¹, q * p.1.2 * q⁻¹),\n              conjBraidPairs_conj_mem cs q (braidPairs_subset_conjBraidPairs cs p.2)⟩ 1 +\n          Finsupp.single\n            ⟨(q * p.1.2 * q⁻¹, q * p.1.1 * q⁻¹),\n              conjBraidPairs_conj_mem cs q\n                (braidPairs_subset_conjBraidPairs cs ((braidPairs_swap_iff cs).mpr p.2))⟩ 1 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "problem-1",
+  "kind": "problem",
+  "note": "GDM's docstring says: “…ptimal expected revenue achievable by any adaptive strategy (`Problem 1`).”",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.11438, 0.69024, 0.77124, 0.04798]
+      },
+      "title": "Problem 1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "problem-1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.optAdaptiveRevenue",
+        "module": "Papers.arxiv_0902_3485.Model"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.optAdaptiveRevenue",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L777-L778",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0902.3485/Papers/arxiv_0902_3485/Model.lean"
+          },
+          "snippet": {
+            "line": 777,
+            "text": "noncomputable def optAdaptiveRevenue (S₀ : Finset V) : ℝ :=\n  sSup {x : ℝ | ∃ π : AdaptiveStrategy V M.Action, x = expectedRevenue M G S₀ π}",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Sec. 3 boundary & complementarity checks (lines 317–417)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.exists_at_threshold_yBar_one_discrete",
+        "module": "Papers.arxiv_2211_14080.ErrataDisproofs"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.exists_at_threshold_yBar_one_discrete",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L200-L240",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2211.14080/Papers/arxiv_2211_14080/ErrataDisproofs.lean"
+          },
+          "snippet": {
+            "line": 200,
+            "text": "theorem exists_at_threshold_yBar_one_discrete :\n    let g := fiveLevelGrid 1 10 5 5 1 1 10 10\n    g.IsWellFormed ∧\n      ∃ s : DiscreteStorageSchedule 5 1,\n        IsDiscreteStorageFeasible g s ∧\n          s.energy 0 = 1 ∧\n          s.energy 1 = g.levelEnergy 1 ∧\n          s.y 1 0 = 0 ∧\n          s.yHat 1 0 = 0 ∧\n          s.yBar 1 0 = 1 ∧\n          0 < s.pIn 1 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

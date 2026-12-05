@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section II.A & II.C (`preprint_pre.tex:158–185, 263–270`, Eqs. (13)–(14), (25))” GDM's formalization note: **Discrepancy**: Evaluating the Laurent-drift limit of the multifinger Loewner equation Eq. (13) (`preprint_pre.tex:160`) as $\\tilde{g}_t \\to \\tilde{a}_i$ — as well as the paper's own two-finger specialization in Eqs. (15)–(16) (`preprint_pre.tex:188-193`) — produces $d_j(t)$ in the numerator of the interaction term: $$\\dot{\\tilde{a}}_i = -\\frac{\\pi^2}{8} d_i(t) \\tilde{a}_i + \\frac{\\pi^2}{4}(1 - \\tilde{a}_i^2) \\sum_{\\substack{j=1 \\\\ j \\ne i}}^n \\frac{d_j(t)}{\\tilde{a}_i - \\tilde{a}_j}.$$",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.tripolarLoewnerChain_diracSum_eq_multiFingerField",
+        "module": "Papers.arxiv_1107_1915.ChannelFingers"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.tripolarLoewnerChain_diracSum_eq_multiFingerField",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1477-L1494",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/ChannelFingers.lean"
+          },
+          "snippet": {
+            "line": 1477,
+            "text": "theorem tripolarLoewnerChain_diracSum_eq_multiFingerField {n : ℕ} {d aTilde : Fin n → ℝ}\n    (hd : ∀ i : Fin n, 0 ≤ d i) (ha : ∀ i : Fin n, aTilde i ∈ Icc (-1 : ℝ) 1) (w : ℂ) :\n    (1 - w ^ 2) *\n      ∫ x in Icc (-1 : ℝ) 1, (w - (x : ℂ))⁻¹\n        ∂(∑ i : Fin n, ENNReal.ofReal (π ^ 2 / 4 * d i) • Measure.dirac (aTilde i)) =\n      tripolarUHPMultiFingerField d aTilde w := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercatSecondMoment",
+        "module": "Papers.arxiv_1910_08180.PhotonMomentsMandel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercatSecondMoment",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L97-L99"
+          },
+          "snippet": {
+            "line": 97,
+            "text": "def kHypercatSecondMoment {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ) (k j : ℕ) (x : ℝ) : ℝ :=\n  (∑' n : ℕ, ((n * k + j : ℕ) : ℝ) ^ 2 * x ^ (n * k) / hypergeomRho α β (n * k + j)) /\n    (∑' n : ℕ, x ^ (n * k) / hypergeomRho α β (n * k + j))"
+          }
+        }
+      }
+    }
+  ]
+}

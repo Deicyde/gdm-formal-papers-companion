@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Section 2 (*The Finite Algebras*, Theorem 2, lines 124–172)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.withBotBoolProd_nonForestLike_regime_benchmark",
+        "module": "Papers.arxiv_1409_5920.OrderCharacterizations"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.withBotBoolProd_nonForestLike_regime_benchmark",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L961-L985",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1409.5920/Papers/arxiv_1409_5920/OrderCharacterizations.lean"
+          },
+          "snippet": {
+            "line": 961,
+            "text": "theorem withBotBoolProd_nonForestLike_regime_benchmark :\n    Nat.card (WithBot (Bool × Bool)) = 5 ∧\n      ¬ IsForestLike (JoinIrred (WithBot (Bool × Bool))) ∧\n      ¬ (∀ a b c : WithBot (Bool × Bool),\n          dollarOp (dollarOp a b) c = dollarOp a (dollarOp b c)) ∧\n      (dollarOp : WithBot (Bool × Bool) → WithBot (Bool × Bool) → WithBot (Bool × Bool)) ≠\n        (· ⊓ ·) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 1, Eq. (1.2) (lines 445–448): `fermionicQIntegralXd_shift_eq`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.fermionicQIntegralXd_shift_eq",
+        "module": "Papers.arxiv_1201_5490.ProfiniteSpace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.fermionicQIntegralXd_shift_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L439-L515",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ProfiniteSpace.lean"
+          },
+          "snippet": {
+            "line": 439,
+            "text": "theorem fermionicQIntegralXd_shift_eq (hp2 : p ≠ 2) (hd : Odd d) {q : K} (hq : ‖q - 1‖ < 1)\n    (f : C(Xd p d, E)) :\n    q • fermionicQIntegralXd p d hp2 hd q hq (f.comp (Xd.shiftMap p d hd.pos.ne' 1)) +\n      fermionicQIntegralXd p d hp2 hd q hq f =\n      (1 + q) • f (Xd.ofNat p d hd.pos.ne' 0) := by"
+          }
+        }
+      }
+    }
+  ]
+}

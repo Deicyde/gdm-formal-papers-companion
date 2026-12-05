@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Proposition 4.1, Lemma 4.6: `restAnRep`, `restPAnRep`, `restAnRep_natural`, `restPAnRep_natural`, `restAnRepNatTrans`, `restPAnRepNatTrans`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.restAnRepNatTrans",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.restAnRepNatTrans",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L600-L607"
+          },
+          "snippet": {
+            "line": 600,
+            "text": "noncomputable def restAnRepNatTrans : AnRepFunctor.{u, v} ⟶ OCPFunctor.{u, v} where\n  app A := (restAnRep A.unop).toCatHom\n  naturality {A B} f := by\n    apply Cat.ext\n    change ((anRepMap f.unop).toCatHom ≫ (restAnRep B.unop).toCatHom).toFunctor =\n      ((restAnRep A.unop).toCatHom ≫ (ocpMap f.unop).toCatHom).toFunctor\n    rw [Cat.Hom.comp_toFunctor, Cat.Hom.comp_toFunctor]\n    exact restAnRep_natural.{u, v} f.unop"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

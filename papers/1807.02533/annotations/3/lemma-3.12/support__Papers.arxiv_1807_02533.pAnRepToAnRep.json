@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Canonical subcategory inclusion $\\mathbf{PAnRep}(\\mathcal{A}) \\hookrightarrow \\mathbf{AnRep}(\\mathcal{A})$ (Lemma 3.12)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pAnRepToAnRep",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pAnRepToAnRep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L205-L209"
+          },
+          "snippet": {
+            "line": 205,
+            "text": "noncomputable def pAnRepToAnRep (A : CAlg.{u}) : PAnRep.{u, v} A ⥤ AnRep.{u, v} A where\n  obj R := R.1\n  map f := f.toAnRepHom\n  map_id _ := rfl\n  map_comp _ _ := rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

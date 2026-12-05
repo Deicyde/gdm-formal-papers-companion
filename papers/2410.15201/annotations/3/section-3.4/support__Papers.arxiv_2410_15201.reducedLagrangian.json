@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.reducedLagrangian",
+        "module": "Papers.arxiv_2410_15201.HamelFormalism"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.reducedLagrangian",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L138-L140"
+          },
+          "snippet": {
+            "line": 138,
+            "text": "def reducedLagrangian [Fintype ι] (L : (ι → ℝ) × (ι → ℝ) → ℝ)\n    (ψ : (ι → ℝ) → Matrix ι ι ℝ) (p : (ι → ℝ) × (ι → ℝ)) : ℝ :=\n  L (p.1, ψ p.1 *ᵥ p.2)"
+          }
+        }
+      }
+    }
+  ]
+}

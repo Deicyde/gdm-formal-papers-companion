@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedRate_eq_neg_logb_sharedMinMSE",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedRate_eq_neg_logb_sharedMinMSE",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L249-L255"
+          },
+          "snippet": {
+            "line": 249,
+            "text": "theorem sharedRate_eq_neg_logb_sharedMinMSE {Nt K : ℕ} (hcheck : Fin K → Fin Nt → ℂ)\n    (Pcheck : Matrix (Fin Nt) (Fin K) ℂ) (k : Fin K) :\n    sharedRate hcheck Pcheck k = -Real.logb 2 (sharedMinMSE hcheck Pcheck k) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 2, lines 181–190 (uniform discretization and dyadic refinement): `Papers.arxiv_2010_00867.gridNode`, `Papers.arxiv_2010_00867.gridMidpoint`, `Papers.arxiv_2010_00867.dyadicStep`, `Papers.arxiv_2010_00867.dyadicNode`, `Papers.arxiv_2010_00867.dyadicStep_two_mul`, `Papers.arxiv_2010_00867.dyadicNode_two_mul_even…” GDM's correspondence table lists it as: Sections 2 & 4 (grid & polynomial foundations); Sections 2, 3.1 & 4 (optimal weights); Sections 2 & 3 (smoothness indicators & low-order schemes).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.dyadicStep",
+        "module": "Papers.arxiv_2010_00867.StencilInterpolation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.dyadicStep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L205-L206",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2010.00867/Papers/arxiv_2010_00867/StencilInterpolation.lean"
+          },
+          "snippet": {
+            "line": 205,
+            "text": "noncomputable def dyadicStep (N : ℕ) : ℝ :=\n  1 / (N : ℝ)"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “`counterexample_theorem7_suboptimal_stationary`: Coordinatewise-globally-optimal stationary suboptimal `Algorithm2Iterate` counterexample to unqualified finite-time global optimality.” GDM's correspondence table lists it as: Section III-E & III-F, Theorem 7 & eq. (30); Theorem 2 & Theorem 7 Counterexamples. GDM's formalization notes: ### 2. Theorem 7 (Section III-F, Algorithm 2): Suboptimal Coordinatewise-Optimal Stationary Schedules Under Energy-Budget Coupling ¶ **Source location**: `arXiv:2602.17123v1`, Section III-F, Theorem 7 (`main.tex:531–533`, following Algorithm 2). ¶ **Statement in source**: Theorem 7 states that the alternating optimization method (Algorithm 2) converges to the optimal solution within a finite number of iterations. ¶ **Formal counterexample**: Verified in [`counterexample_theorem7_suboptimal_stationary`](Papers/arxiv_2602_17123/ErrataTheorem7.lean) (also re-exported by [`Errata.lean`](Papers/arxiv_2602_17123/Errata.lean)) on the single-user single-element network `errataNetwork` (`K = 1, N = 1`, `h_{d,0} = h_r = h_{I,0} = 1`, `f_{0,max} = 2`, `P_{0,max} = 4`, `E_{0,max} = 31/16`, all other physical and budget parameters `1`): the constant trajectory at `f_l = 5/4`, `p = 3/4`, `cfg = StarRisConfig.reflectingOnly 1` (attaining the global channel-gain maximum `4`), `f_s = 1` has tight total energy `25/16 + 6/16 = 31/16` and constant worst-case service latency `23/10 = 2.3`. It satisfies `Algorithm2Iterate` for all `n : ℕ`, achieves the exact global minimum `23/10` over all `StarRisConfig 1` configurations and over the full SDP relaxation (15), and is realized as a constant rank-1 `Algorithm1Iterate` trajectory for every `ν > 0`. Meanwhile, the jointly feasible schedule `sOpt` (`f_l = 1`, `p = 15/4`, `cfg = StarRisConfig.reflectingOnly 1`, `f_s = 1`, total energy `16/16 + 15/16 = 31/16`) achieves strictly lower worst-case service latency `9/4 = 2.25 < 23/10`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.Algorithm2Iterate",
+        "module": "Papers.arxiv_2602_17123.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.Algorithm2Iterate",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L1402-L1428",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2602.17123/Papers/arxiv_2602_17123/Defs.lean"
+          },
+          "snippet": {
+            "line": 1402,
+            "text": "structure Algorithm2Iterate (K N : ℕ) (net : StarRisNetwork K N) where\n  /-- SDMA resource schedule at outer iteration `n`. -/\n  schedule : ℕ → SdmaSchedule K N\n  /-- Auxiliary Fenchel conjugate variables `y^{(n)}`. -/\n  y : ℕ → Fin K → ℝ\n  /-- Initial schedule `schedule 0` is strictly feasible for the SDMA problem. -/\n  init_feasible : IsSdmaFeasible net (schedule 0)\n  /-- Closed-form Fenchel auxiliary variable update at each outer iteration `n`. -/\n  y_eq : ∀ n k, y n k = auxUpdate net (schedule n).p (schedule n).cfg k\n  /-- Step 1: globally optimal transmit power control `p^{(n+1)}` given `(schedule n, y n)`. -/\n  power_step : ∀ n, ∃ t1,\n    IsOptimalPowerStep net (schedule n).fL (schedule n).fS (schedule n).cfg (y n)\n      (schedule (n + 1)).p t1\n  /-- Step 2: improving passive STAR-RIS configuration update `cfg^{(n+1)}`. -/\n  beam_step : ∀ n, ∃ t2,\n    IsImprovingBeamformingStep net (schedule n).fL (schedule (n + 1)).p (schedule n).fS\n      (schedule n).cfg (schedule (n + 1)).cfg (y n) t2\n  /-- Step 3: closed-form optimal local CPU frequencies `f_l^{(n+1)}`. -/\n  freq_step : ∀ n,\n    (schedule (n + 1)).fL =\n      optimalLocalFreq net (schedule (n + 1)).p (schedule (n + 1)).cfg (y n)\n  /-- Step 4: globally optimal base station computation resource allocation `f_s^{(n+1)}`. -/\n  bs_step : ∀ n, ∃ t4,\n    IsOptimalBsStep net (localLatency net (schedule (n + 1)).fL)\n      (fun k ↦ net.pixelBits * net.modelSize k ^ 2 /\n        sdmaRateSurrogate net (schedule (n + 1)).p (schedule (n + 1)).cfg (y n) k)\n      (schedule (n + 1)).fS t4",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

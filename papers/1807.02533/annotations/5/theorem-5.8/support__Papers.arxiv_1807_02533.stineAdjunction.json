@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Pointwise adjunction $\\mathbf{Stine}_{\\mathcal{A}} \\dashv \\mathbf{rest}_{\\mathcal{A}}$ between `OCP A` and `AnRep A` (Theorem 5.8 steps (vii”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stineAdjunction",
+        "module": "Papers.arxiv_1807_02533.StinespringCounit"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stineAdjunction",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L584-L594",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringCounit.lean"
+          },
+          "snippet": {
+            "line": 584,
+            "text": "noncomputable def stineAdjunction (A : CAlg.{u}) :\n    stineFunctor.{u, v} A ⊣ restAnRep.{u, v} A where\n  unit := eqToHom (restAnRep_comp_stineFunctor.{u, v} A).symm\n  counit := counitAnRep.{u, v} A\n  left_triangle_components X := by\n    rw [CategoryTheory.eqToHom_app]\n    exact stine_left_triangle_aux X (Functor.congr_obj (restAnRep_comp_stineFunctor A).symm X)\n  right_triangle_components R := by\n    rw [CategoryTheory.eqToHom_app]\n    exact stine_right_triangle_aux R\n      (Functor.congr_obj (restAnRep_comp_stineFunctor A).symm ((restAnRep A).obj R))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "equation-6",
+  "kind": "equation",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Root-product identity (Equation (6))”",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.10269, 0.79372, 0.79798, 0.03027]
+      },
+      "title": "(6)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-6@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.rootProductIdentity",
+        "module": "Papers.arxiv_1908_08741.LogScores"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.rootProductIdentity",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L256-L260",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1908.08741/Papers/arxiv_1908_08741/LogScores.lean"
+          },
+          "snippet": {
+            "line": 256,
+            "text": "theorem rootProductIdentity {p : ℝ} (hp : 0 ≤ p) {d : ℕ} (hd : 0 < d) :\n    p = (∏ _ ∈ Finset.range d, p) ^ ((1 : ℝ) / (d : ℝ)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

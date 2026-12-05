@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “**Proposition 3.3**: `Papers.arxiv_1603_03138.rhoWord_isReflection_of_mem`, `Papers.arxiv_1603_03138.rhoWord_mem_dihedralSubgroup_of_mem`, `Papers.arxiv_1603_03138.rhoWord_nodup`, `Papers.arxiv_1603_03138.mem_rhoWord_of_isReflection_of_mem_dihedralSubgroup`, `Papers.arxiv_1603_03138.mem_rhoWord_iff_isReflection_mem_di…” GDM's correspondence table lists it as: Section 3 (Propositions 3.3, 3.6, 3.7; Definition 3.4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.rhoWord_nodup",
+        "module": "Papers.arxiv_1603_03138.Inversions"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.rhoWord_nodup"
+          },
+          "destination": {
+            "fragment": "L119-L124"
+          },
+          "snippet": {
+            "line": 119,
+            "text": "theorem rhoWord_nodup (s t : W) : (rhoWord s t).Nodup := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

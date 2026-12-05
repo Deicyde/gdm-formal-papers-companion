@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.BandedLRInit",
+        "module": "Papers.arxiv_2107_11708.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.BandedLRInit",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L527-L553"
+          },
+          "snippet": {
+            "line": 527,
+            "text": "structure BandedLRInit (N ma : ℕ) where\n  /-- Initial banded state matrix `D₀^A`. -/\n  dA0 : Matrix (Fin N) (Fin N) ℝ\n  /-- Initial left low-rank factor `L_{10}^A`. -/\n  l10 : Matrix (Fin N) (Fin ma) ℝ\n  /-- Initial right low-rank factor `L_{20}^A`. -/\n  l20 : Matrix (Fin N) (Fin ma) ℝ\n  /-- Initial banded nonlinear matrix `D₀^G`. -/\n  dG0 : Matrix (Fin N) (Fin N) ℝ\n  /-- Initial banded constant matrix `D₀^H`. -/\n  dH0 : Matrix (Fin N) (Fin N) ℝ\n  /-- Lower and upper bandwidths of `D₀^A`. -/\n  bwA : ℕ × ℕ\n  /-- Lower and upper bandwidths of `D₀^G`. -/\n  bwG : ℕ × ℕ\n  /-- Lower and upper bandwidths of `D₀^H`. -/\n  bwH : ℕ × ℕ\n  /-- Bandedness certificate for `D₀^A`. -/\n  dA0_isBanded : dA0.IsBanded bwA.1 bwA.2\n  /-- Bandedness certificate for `D₀^G`. -/\n  dG0_isBanded : dG0.IsBanded bwG.1 bwG.2\n  /-- Bandedness certificate for `D₀^H`. -/\n  dH0_isBanded : dH0.IsBanded bwH.1 bwH.2\n  /-- Symmetry of `D₀^G`. -/\n  dG0_isSymm : dG0.IsSymm\n  /-- Symmetry of `D₀^H`. -/\n  dH0_isSymm : dH0.IsSymm"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…ounterexample showing `OpSt A` and `PAnRep A` are not closed under the same dagger operation because the adjoint of an isometry need not be an isometry (Proposition 6.20 note).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.exists_opStHom_and_pAnRepHom_adjoint_not_isometry",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.exists_opStHom_and_pAnRepHom_adjoint_not_isometry",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L177-L220",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/PartialIsometries.lean"
+          },
+          "snippet": {
+            "line": 177,
+            "text": "theorem exists_opStHom_and_pAnRepHom_adjoint_not_isometry :\n    let A : CAlg.{0} := CAlg.of ℂ\n    (∃ (X Y : OpSt.{0, 0} A) (T : X ⟶ Y), ¬ Isometry T.toOCPHom.toCLM.adjoint) ∧\n      (∃ (R S : PAnRep.{0, 0} A) (T : R ⟶ S), ¬ Isometry T.toAnRepHom.hilbertHom.adjoint) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

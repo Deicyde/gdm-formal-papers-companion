@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…reedy one-step selection $(a_{k_0}, b_{k_0}) = \\arg\\max_{(a, b) \\in \\widetilde{\\mathbb{D}}^2} \\|\\mathbf{D}_{k_0}(\\mathbf{F})\\|^2$ in Algorithm 1.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.discreteProductAFDStep",
+        "module": "Papers.arxiv_1710_09277.DiscreteAlgorithms"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.discreteProductAFDStep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L273-L280"
+          },
+          "snippet": {
+            "line": 273,
+            "text": "def discreteProductAFDStep {m n : ℕ} (Nt Ns : ℕ) (F : Matrix (Fin m) (Fin n) ℂ)\n    (a b : List (Metric.ball (0 : ℂ) 1)) :\n    Metric.ball (0 : ℂ) 1 × Metric.ball (0 : ℂ) 1 :=\n  if hne : (discreteDiskGrid Nt Ns ×ˢ discreteDiskGrid Nt Ns).Nonempty then\n    (Finset.exists_max_image (discreteDiskGrid Nt Ns ×ˢ discreteDiskGrid Nt Ns)\n      (fun p ↦ discreteProductAFDShellEnergy F a b p.1 p.2) hne).choose\n  else\n    (⟨0, by simp⟩, ⟨0, by simp⟩)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

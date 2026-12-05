@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Applying Theorem 1 to the $[4, 2]_3$ ternary Hamming code yields the $\\{0, 1, -1\\}$-feasible pair $(13/4, 1/2) = (3.25, 0.5)$” GDM's correspondence table lists it as: **Section III-A, Theorem 1**, **Eq. (1)**, **Def. 1**, **Theorem 2**, **Corollary 1**: General and reduced $\\mathbb{F}_p$/$\\mathbb{F}_3$ covering-code schemes + Note 1.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.isFeasiblePair_hamming42Code_general",
+        "module": "Papers.arxiv_2405_05845.TernaryRepetitionHamming"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.isFeasiblePair_hamming42Code_general",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L760-L763",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2405.05845/Papers/arxiv_2405_05845/TernaryRepetitionHamming.lean"
+          },
+          "snippet": {
+            "line": 760,
+            "text": "theorem isFeasiblePair_hamming42Code_general :\n    IsFeasiblePair ({0, 1, -1} : Set ℝ) (13 / 4) (1 / 2) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

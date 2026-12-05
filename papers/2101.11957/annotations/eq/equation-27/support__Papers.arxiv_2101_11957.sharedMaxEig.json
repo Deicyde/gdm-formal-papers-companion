@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Lemma 1 and Eqs. (26)–(30): `lemma1_hermitian_quad_maj`, `sharedMaxEig`, `sharedMajorant`, `isMajorizerOn_sharedMajorant`, `mmLinearVec`, `sharedMajorant_eq_sub_two_re_dotProduct`.” GDM's formalization notes: **Omitted regularization parameter $\\rho$, weight-log term, and conjugation in vectorized shared WMMSE** (Section IV.B, Eq. (23) and the definition of $\\mathbf{q}$ following Eq. (27), `arXiv:2101.11957v1`): ¶ **Discrepancy**: Eq. (23) omits $\\rho$ in the linear term of $f(\\mathbf{p}_{\\mathrm{v}})$ and omits $-\\rho \\sum_{k \\in \\mathcal{K}} \\mu_k \\log_2(\\check{w}_k)$ from Eq. (19); the definition of $\\mathbf{q}$ following Eq. (27) writes $\\mathbf{q} = \\sum_{k \\in \\mathcal{K}} \\mu_k \\check{w}_k \\check{g}_k \\mathbf{D}_{\\mathrm{p},k}^H \\check{\\mathbf{h}}_k$, omitting $\\rho$ and complex conjugation on $\\check{g}_k$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedMaxEig",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedMaxEig",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L931-L935"
+          },
+          "snippet": {
+            "line": 931,
+            "text": "noncomputable def sharedMaxEig {Nt K : ℕ} (hNt : 0 < Nt) (hK : 0 < K) (ρ : ℝ)\n    (μ w : Fin K → ℝ) (g : Fin K → ℂ) (hcheck : Fin K → Fin Nt → ℂ) (a : Fin Nt → ℂ)\n    (Pt : ℝ) : ℝ :=\n  (isHermitian_sharedQuadMat ρ μ w g hcheck a Pt).eigenvalues₀\n    ⟨0, by rw [Fintype.card_fin]; exact Nat.mul_pos hK hNt⟩",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

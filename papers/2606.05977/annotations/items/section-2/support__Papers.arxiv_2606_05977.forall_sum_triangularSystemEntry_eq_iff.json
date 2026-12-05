@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 2, Angularly decoupled triangular systems (`\\eqref{eq:reduced_b}`–`\\eqref{eq:F_comp}`, `\\label{Theorem:main}`, `\\eqref{eq:forward_substitution}`): `systemMatrixEntry_diag_of_nonneg`, `systemMatrixEntry_diag_eq_neg`, `systemMatrixEntry_diag_eq_zero_of_gt`, `triangularSystemEntry`, `forwardSubstCoeff`, `forall_s…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.forall_sum_triangularSystemEntry_eq_iff",
+        "module": "Papers.arxiv_2606_05977.RadialGramSchmidt"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.forall_sum_triangularSystemEntry_eq_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L734-L742",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2606.05977/Papers/arxiv_2606_05977/RadialGramSchmidt.lean"
+          },
+          "snippet": {
+            "line": 734,
+            "text": "theorem forall_sum_triangularSystemEntry_eq_iff {κ R : ℝ} (hκ : 0 < κ) (hR : 0 < R)\n    (a : ℤ → ℤ → ℂ) (j : ℤ) (c : ℕ → ℂ) :\n    (∀ m : ℕ, ∑ k ∈ Finset.range (m + 1), triangularSystemEntry κ R j m k * c k =\n      a ((m : ℤ) + ⌈(j : ℝ) / 2⌉) ((m : ℤ) - ⌊(j : ℝ) / 2⌋)) ↔\n      ∀ k : ℕ, c k = forwardSubstCoeff κ R a j k :="
+          }
+        }
+      }
+    }
+  ]
+}

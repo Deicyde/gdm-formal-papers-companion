@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…*$n p + 1$ form of Section 4, Theorem II** (`\\label{t:4-2}`, `main.tex:1469`): If $p^\\kappa$ divides $|H|$, $\\vartheta \\le \\kappa$, and $P \\le H$ has order $p^\\vartheta$, then the number o” GDM's correspondence table lists it as: Intro, § 3 & § 4 (`main.tex:132-174, 1156-1470`, Thms I–II).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.exists_mul_add_one_eq_natCard_subgroup_le_card_eq_prime_pow",
+        "module": "Papers.arxiv_1608_08813.SylowCounting"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.exists_mul_add_one_eq_natCard_subgroup_le_card_eq_prime_pow"
+          },
+          "destination": {
+            "fragment": "L884-L896",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/SylowCounting.lean"
+          },
+          "snippet": {
+            "line": 884,
+            "text": "theorem exists_mul_add_one_eq_natCard_subgroup_le_card_eq_prime_pow {H : Type*} [Group H]\n    [Finite H] {p κ ϑ : ℕ} (hp : p.Prime) (hdvd : p ^ κ ∣ Nat.card H)\n    (P : Subgroup H) (hP : Nat.card P = p ^ ϑ) (hϑκ : ϑ ≤ κ) :\n    ∃ n : ℕ, Nat.card {Q : Subgroup H | Nat.card Q = p ^ κ ∧ P ≤ Q} = n * p + 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (section heading)"
+      }
+    }
+  }
+}

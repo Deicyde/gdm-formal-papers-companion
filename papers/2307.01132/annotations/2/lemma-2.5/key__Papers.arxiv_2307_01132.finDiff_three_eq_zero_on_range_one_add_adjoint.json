@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Lemma 2.5 Step 1 (3rd-order finite differences on $\\operatorname{Range}(I + \\widetilde{\\alpha})$)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.finDiff_three_eq_zero_on_range_one_add_adjoint",
+        "module": "Papers.arxiv_2307_01132.FiniteDifferences"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.finDiff_three_eq_zero_on_range_one_add_adjoint",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L92-L356",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.01132/Papers/arxiv_2307_01132/FiniteDifferences.lean"
+          },
+          "snippet": {
+            "line": 92,
+            "text": "theorem finDiff_three_eq_zero_on_range_one_add_adjoint {E : Type*} [NormedAddCommGroup E]\n    [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] (α : E →ₗ[ℝ] E)\n    (hα_bij : Function.Bijective α)\n    (hsub_bij : Function.Bijective ((LinearMap.id : E →ₗ[ℝ] E) - LinearMap.adjoint α))\n    {P₁ P₂ : E → ℝ} {δ : ℝ} (hδ : 0 < δ)\n    (heq : ∀ u v : E, ‖u‖ < δ → ‖v‖ < δ →\n      P₁ (u + v) + P₂ (u + LinearMap.adjoint α v) -\n        P₁ (u - v) - P₂ (u - LinearMap.adjoint α v) = 0) :\n    ∃ η : ℝ, 0 < η ∧\n      ∀ y ∈ LinearMap.range ((LinearMap.id : E →ₗ[ℝ] E) + LinearMap.adjoint α),\n        ∀ h ∈ LinearMap.range ((LinearMap.id : E →ₗ[ℝ] E) + LinearMap.adjoint α),\n          ‖y‖ < η → ‖h‖ < η →\n            (finDiff h)^[3] P₁ y = 0 ∧ (finDiff h)^[3] P₂ y = 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

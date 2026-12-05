@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Sec. 2 (Energy Carrier, lines 128–244) & Sec. 4 `Example` (lines 434–642)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.sfh_nominal_cop_evaluation",
+        "module": "Papers.arxiv_2211_14080.CarrierDispatch"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.sfh_nominal_cop_evaluation",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L676-L697"
+          },
+          "snippet": {
+            "line": 676,
+            "text": "theorem sfh_nominal_cop_evaluation :\n    let cop : Fin 2 → ℝ := fun _ ↦ 3.8\n    IsSFHFeasible cop cop (sfhOptimalSchedule cop cop) ∧\n      (∀ s : SFHSchedule, IsSFHFeasible cop cop s →\n        electricityCost sfhTariff sfhDt (sfhOptimalSchedule cop cop).pGrid ≤\n          electricityCost sfhTariff sfhDt s.pGrid) ∧\n      ∑ t : Fin 2, sfhDt t * (sfhOptimalSchedule cop cop).pGrid t = 15.4 + 67.37 / 3.8 ∧\n      electricityCost sfhTariff sfhDt (sfhOptimalSchedule cop cop).pGrid =\n        35 * (15.4 + 67.37 / 3.8) ∧\n      electricityCost sfhTariff sfhDt (sfhOptimalSchedule cop cop).pGrid = 88123 / 76 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.symmetricTwoTip_drivingField_symm",
+        "module": "Papers.arxiv_1107_1915.InterfaceExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.symmetricTwoTip_drivingField_symm",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L707-L725"
+          },
+          "snippet": {
+            "line": 707,
+            "text": "theorem symmetricTwoTip_drivingField_symm (aT1 aT2 dT0 dT1 dT2 : ℝ) :\n    let aTilde : Fin 5 → ℝ := ![-aT1, -aT2, 0, aT2, aT1]\n    let dTilde : Fin 5 → ℝ := ![dT0, dT1, dT2, dT1, dT0]\n    interfaceDrivingField aTilde dTilde 2 = 0 ∧\n      interfaceDrivingField aTilde dTilde 4 = -interfaceDrivingField aTilde dTilde 0 ∧\n      interfaceDrivingField aTilde dTilde 3 = -interfaceDrivingField aTilde dTilde 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

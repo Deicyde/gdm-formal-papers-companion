@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.electricityCost",
+        "module": "Papers.arxiv_2211_14080.CarrierDispatch"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.electricityCost",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L396-L399"
+          },
+          "snippet": {
+            "line": 396,
+            "text": "def electricityCost {T : ℕ} [NeZero T] (tariff : ElectricityTariff)\n    (dt pGrid : Fin T → ℝ) : ℝ :=\n  tariff.workingPrice * (∑ t : Fin T, dt t * pGrid t) +\n    tariff.demandRate * peakPower pGrid",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

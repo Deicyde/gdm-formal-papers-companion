@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Appendix B (lines 256–338, equations (17)–(27)): `onSupportPart`, `offSupportPart`, `vecL1NormCompl_add_of_support_split`, `norm_toLp2_residual_perturbation_split`, `modBpdnObj_perturbation_sub_eq`, `maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_linfty_opNorm`,…” GDM's correspondence table lists it as: Appendix B: Perturbation splitting & local-to-global convexity (eqs. (17)–(24)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.norm_dotProduct_star_mulVec_le_maxOffSupportCorr",
+        "module": "Papers.arxiv_0910_1623.GlobalRecovery"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.norm_dotProduct_star_mulVec_le_maxOffSupportCorr",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L321-L342"
+          },
+          "snippet": {
+            "line": 321,
+            "text": "theorem norm_dotProduct_star_mulVec_le_maxOffSupportCorr [Fintype I] [Fintype J] [DecidableEq J]\n    (A : Matrix I J 𝕜) {Ne : Finset J} (r : I → 𝕜) {v : J → 𝕜}\n    (hv : ∀ j ∈ Ne, v j = 0) :\n    ‖dotProduct (star r) (A *ᵥ v)‖ ≤ maxOffSupportCorr A Ne r * ‖WithLp.toLp 1 v‖ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

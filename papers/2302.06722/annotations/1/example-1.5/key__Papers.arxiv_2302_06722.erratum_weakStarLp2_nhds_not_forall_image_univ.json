@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.erratum_weakStarLp2_nhds_not_forall_image_univ",
+        "module": "Papers.arxiv_2302_06722.WeakStarCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.erratum_weakStarLp2_nhds_not_forall_image_univ",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L390-L420"
+          },
+          "snippet": {
+            "line": 390,
+            "text": "theorem erratum_weakStarLp2_nhds_not_forall_image_univ :\n    ∃ U ∈ 𝓝 (0 : WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 2)),\n      (∃ W : Submodule ℝ (WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 2)), W ≠ ⊥ ∧ (W : Set _) ⊆ U) ∧\n        weakStarLp2Coord 0 '' U ≠ Set.univ := by"
+          }
+        }
+      }
+    }
+  ]
+}

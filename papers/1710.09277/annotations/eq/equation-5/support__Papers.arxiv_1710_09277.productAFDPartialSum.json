@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…_{0 \\le k, l < N} \\langle B_k^{\\mathbf{a}} \\otimes B_l^{\\mathbf{b}}, f \\rangle B_k^{\\mathbf{a}} \\otimes B_l^{\\mathbf{b}}$ in $H^2(\\mathbb{T}^2)$ (`\\label{sn}`, eq. (5)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.productAFDPartialSum",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.productAFDPartialSum",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L309-L313"
+          },
+          "snippet": {
+            "line": 309,
+            "text": "def productAFDPartialSum (a b : ℕ → Metric.ball (0 : ℂ) 1) (f : HardySpace2D) (N : ℕ) :\n    HardySpace2D :=\n  ∑ p : Fin N × Fin N,\n    ⟪takenakaMalmquist2D (fun i : Fin N ↦ a i.1) (fun j : Fin N ↦ b j.1) p.1 p.2, f⟫_ℂ •\n      takenakaMalmquist2D (fun i : Fin N ↦ a i.1) (fun j : Fin N ↦ b j.1) p.1 p.2"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

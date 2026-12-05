@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Sections 2–6 definitions (Definitions 2.1, 2.2, 3.1, 3.2, 3.4, 4.1)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.dihedralSubgroup",
+        "module": "Papers.arxiv_1603_03138.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.dihedralSubgroup",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1120-L1121"
+          },
+          "snippet": {
+            "line": 1120,
+            "text": "@[expose] def dihedralSubgroup {W : Type*} [Group W] (s t : W) : Subgroup W :=\n  Subgroup.closure ({s, t} : Set W)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

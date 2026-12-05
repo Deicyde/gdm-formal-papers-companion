@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…bject action of `pGNS A` (Remark 7.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pGNSObj",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pGNSObj",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L427-L428"
+          },
+          "snippet": {
+            "line": 427,
+            "text": "noncomputable def pGNSObj (A : CAlg.{0}) (ω : StateCat A) : PRep A :=\n  ⟨ω.down.1.GNS, ω.down.1.gnsStarAlgHom, ω.down.1.gnsVector, ω.down.1.norm_gnsVector ω.down.2⟩",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

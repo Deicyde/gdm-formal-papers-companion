@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Step (i) (Eqs. (7)–(10), lines 398–425): `boundaryMean`, `lowerMeanSublevel`, `upperMeanSuperlevel`, `boundaryLowerMean`, `boundaryUpperMean`, `boundaryAlpha`, `boundaryBeta`, `boundaryAlpha_le_boundaryBeta_of_mem_Icc`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.lowerMeanSublevel",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.lowerMeanSublevel",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L279-L280"
+          },
+          "snippet": {
+            "line": 279,
+            "text": "noncomputable def lowerMeanSublevel (Λ : Finset Ω) (f : Ω → ℝ) : Finset Ω :=\n  Λ.filter fun j ↦ f j ≤ boundaryMean Λ f"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

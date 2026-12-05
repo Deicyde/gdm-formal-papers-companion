@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Section III.D, Corollary 5 (Eq. 46): `discreteCircleSuperposition`, `discreteCircleSuperposition_eq_phase_smul_truncFockKet`, `truncFockKet_eq_discrete_circle`, `discrete_circle_eq_truncFockKet_of_pos_real`.” GDM's formalization notes: ### 13. Relative phase in Corollary 5 (Eq. 46) ¶ **Compiled location**: Section III.D, Corollary 5, Eq. (46) (`GCS190910.tex:763–769`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.discreteCircleSuperposition_eq_phase_smul_truncFockKet",
+        "module": "Papers.arxiv_1910_08180.TruncatedHypercats"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.discreteCircleSuperposition_eq_phase_smul_truncFockKet",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L463-L539"
+          },
+          "snippet": {
+            "line": 463,
+            "text": "theorem discreteCircleSuperposition_eq_phase_smul_truncFockKet {p q : ℕ}\n    {α : Fin p → ℝ} {β : Fin q → ℝ} {N : ℕ} (n : Fin (N + 1)) {z : ℂ} (hz : z ≠ 0)\n    (hα_neg : ∀ i, α i < 0 → α i ≤ -(N : ℝ)) (hα_pos : ∀ i, 0 ≤ α i → 0 < α i)\n    (hβ_neg : ∀ r, β r < 0 → β r ≤ -(N : ℝ)) (hβ_pos : ∀ r, 0 ≤ β r → 0 < β r) :\n    discreteCircleSuperposition α β N n z =\n      ((z / (‖z‖ : ℂ)) ^ (n : ℕ) *\n        ((‖deformedFactorial (truncHypergeomDeformation α β) (n : ℕ)‖ : ℂ) /\n          deformedFactorial (truncHypergeomDeformation α β) (n : ℕ))) •\n        truncFockKet N n := by"
+          }
+        }
+      }
+    }
+  ]
+}

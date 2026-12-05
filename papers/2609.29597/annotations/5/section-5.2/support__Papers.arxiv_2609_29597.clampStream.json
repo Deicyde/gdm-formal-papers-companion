@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 5.2 & Appendix F.4”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.clampStream",
+        "module": "Papers.arxiv_2609_29597.AnytimeMetrics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.clampStream",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L389-L390"
+          },
+          "snippet": {
+            "line": 389,
+            "text": "noncomputable def clampStream (Γ : ℝ) (stream : List (ℝ × ℝ)) : List (ℝ × ℝ) :=\n  stream.map fun p ↦ (clampTimestamp Γ p.1, p.2)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

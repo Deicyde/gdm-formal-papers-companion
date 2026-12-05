@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Proposition 4.1, Lemma 4.6: `restAnRep`, `restPAnRep`, `restAnRep_natural`, `restPAnRep_natural`, `restAnRepNatTrans`, `restPAnRepNatTrans`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.restAnRep_natural",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.restAnRep_natural",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L580-L586"
+          },
+          "snippet": {
+            "line": 580,
+            "text": "theorem restAnRep_natural {A' A : CAlg.{u}} (f : A' ⟶ A) :\n    anRepMap.{u, v} f ⋙ restAnRep A' = restAnRep A ⋙ ocpMap f := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

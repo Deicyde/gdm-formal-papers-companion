@@ -1,0 +1,32 @@
+{
+  "note": "GDM's module doc says: “**Lemma 13 (`eckhoff.tex:577-596`)**: `sec_r23_lemma_false_infinite` (infinite `T₀` space), `sec_r23_maximal_proof_counterexample` (`Fin 4` maximal-nerve failure of `(J3)`), and `exists_radonThreeFamily_finset` (repaired finite-`P` trimmed maximal families).” GDM's formalization notes: **Lemma 13 (`eckhoff.tex:577-596`)**: ¶ *Counterexample & Repair*: `Papers.arxiv_1009_2384.sec_r23_lemma_false_infinite` (`RadonThree.lean`) constructs an infinite $T_0$ `Convex.ConvexStructure` on `ℕ ⊕ ℕ ⊕ ℕ` with `radonNumber 2 = 3` admitting no families in `nerve C Set.univ` satisfying `(J1)` and `(J2)`. `Papers.arxiv_1009_2384.sec_r23_maximal_proof_counterexample` constructs a `Fin 4` closure space with `radonNumber 2 = 3` where every maximal nerve assignment fails `(J3)`. `Papers.arxiv_1009_2384.exists_radonThreeFamily_finset` repairs Lemma 13 for every finite `P : Finset X` via trimmed maximal nerve families of subsets of `P`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.sec_r23_maximal_proof_counterexample",
+        "module": "Papers.arxiv_1009_2384.RadonThree"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.sec_r23_maximal_proof_counterexample"
+          },
+          "destination": {
+            "fragment": "L414-L462"
+          },
+          "snippet": {
+            "line": 414,
+            "text": "theorem sec_r23_maximal_proof_counterexample :\n    ∃ C : Convex.ClosureSpace (Fin 4),\n      C.radonNumber 2 = 3 ∧\n      (∃ M : Fin 4 → Set (Set (Fin 4)),\n        ∀ p, M p ∈ nerve C Set.univ ∧ ({p} : Set (Fin 4)) ∈ M p ∧\n          ∀ F ∈ nerve C Set.univ, M p ⊆ F → F = M p) ∧\n      (∀ M : Fin 4 → Set (Set (Fin 4)),\n        (∀ p, M p ∈ nerve C Set.univ ∧ ({p} : Set (Fin 4)) ∈ M p ∧\n          ∀ F ∈ nerve C Set.univ, M p ⊆ F → F = M p) →\n        ({0, 1} : Set (Fin 4)) ∈ M 3 ∧ ({1, 2} : Set (Fin 4)) ∈ M 0 ∧\n          ({1, 2} : Set (Fin 4)) ∉ M 3) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

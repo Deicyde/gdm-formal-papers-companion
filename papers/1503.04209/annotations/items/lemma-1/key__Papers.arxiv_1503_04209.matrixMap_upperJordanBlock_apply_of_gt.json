@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Lemma 1 & Note on superdiagonal / $\\mathrm{char}\\,k = 0$ (lines 98–120)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1503_04209.matrixMap_upperJordanBlock_apply_of_gt",
+        "module": "Papers.arxiv_1503_04209.Polynomial"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1503_04209.matrixMap_upperJordanBlock_apply_of_gt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L282-L285",
+            "href": "https://github.com/google-deepmind/formal-papers-2015/blob/d1a09f942eaaff36124e16b989eb6fd3aa29d7e9/arxiv/1503.04209/Papers/arxiv_1503_04209/Polynomial.lean"
+          },
+          "snippet": {
+            "line": 282,
+            "text": "theorem matrixMap_upperJordanBlock_apply_of_gt (r : ℕ) (lam : k) (p : k[X]) {i j : Fin r}\n    (hij : (j : ℕ) < (i : ℕ)) :\n    matrixMap r p (Matrix.upperJordanBlock r lam) i j = 0 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

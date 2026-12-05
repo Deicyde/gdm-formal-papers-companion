@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…ack identity for Hamiltonian vector fields in rescaled Fourier coordinates: `X_{H ∘ fromRescaledFourier}(z) = toRescaledFourier (X_H (fromRescaledFourier z))` (Remark 3.3 `\\label{re.non}`).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.hamiltonianVectorField_comp_fromRescaledFourier",
+        "module": "Papers.arxiv_0802_2211.LatticeNonlinearitySmoothness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.hamiltonianVectorField_comp_fromRescaledFourier"
+          },
+          "destination": {
+            "fragment": "L374-L401"
+          },
+          "snippet": {
+            "line": 374,
+            "text": "theorem hamiltonianVectorField_comp_fromRescaledFourier {N : ℕ} {s σ a : ℝ} (ha : 0 ≤ a)\n    {H : PhaseSpace N s σ → ℝ} (hDiff : Differentiable ℝ H) (z : PhaseSpace N s σ) :\n    (phaseSymplecticForm N s σ).hamiltonianVectorField\n        (fun w ↦ H (fromRescaledFourier N s σ a ha w)) z =\n      toRescaledFourier N s σ a ha\n        ((phaseSymplecticForm N s σ).hamiltonianVectorField H\n          (fromRescaledFourier N s σ a ha z)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

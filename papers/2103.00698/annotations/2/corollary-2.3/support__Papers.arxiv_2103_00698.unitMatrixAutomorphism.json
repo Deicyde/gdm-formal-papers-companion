@@ -1,0 +1,58 @@
+{
+  "note": "GDM's docstring says: “Corollary 2.3(ii) (`main.tex` `\\label{Anicktype1}`)” GDM's correspondence table lists it as: Corollary 2.3(i)–(ii) (L261–278).",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.18946, 0.77989, 0.65022, 0.06334]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-2.3@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.19507, 0.11006, 0.65135, 0.18448]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-2.3@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.unitMatrixAutomorphism",
+        "module": "Papers.arxiv_2103_00698.AnickAutomorphisms"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.unitMatrixAutomorphism",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L175-L182"
+          },
+          "snippet": {
+            "line": 175,
+            "text": "noncomputable def unitMatrixAutomorphism\n    (hfix : ∀ i j : Fin n, unitMatrixEndomorphism e he P hwP (P.val i j) = P.val i j) :\n    RowFiniteLeavittPathAlgebra K V ≃ₐ[K] RowFiniteLeavittPathAlgebra K V :=\n  upgradeToAlgEquiv\n    (matrixAutomorphism e he P.val (↑P⁻¹) hwP (vertexDiag_mul_inv_eq_inv_mul_vertexDiag P hwP)\n      (by rw [P.mul_inv, Matrix.mul_one]) (by rw [P.inv_mul, Matrix.mul_one])\n      (unitMatrix_hfix_to_nonUnital e he P hwP hfix))\n    (by rw [matrixAutomorphism_apply]; exact matrixEndomorphism_unit_map_one e he P hwP)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Section 4 necessary condition (`CC.tex` line 311)” GDM's correspondence table lists it as: Section 4: Forest chain & necessary condition.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_10968.conclusion_tree_subgraph_frequently",
+        "module": "Papers.arxiv_2204_10968.Conclusion"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_10968.conclusion_tree_subgraph_frequently"
+          },
+          "destination": {
+            "fragment": "L280-L329"
+          },
+          "snippet": {
+            "line": 280,
+            "text": "theorem conclusion_tree_subgraph_frequently\n    {V ι : ℕ → Type} [∀ d, Finite (V d)] [∀ d, Fintype (ι d)]\n    (G : ∀ d : ℕ, ι d → SimpleGraph (V d))\n    (hcard : ∃ c : ℝ, 0 < c ∧ ∀ᶠ d : ℕ in atTop, c * Real.log (d : ℝ) ≤ (Fintype.card (ι d) : ℝ))\n    (hdeg : ∀ᶠ d : ℕ in atTop, ∀ i : ι d, HasMaxDegreeLe (G d i) d)\n    (hno : ∀ᶠ d : ℕ in atTop, ¬ HasCooperativeColoring (G d))\n    {W : Type*} [Finite W] {T : SimpleGraph W} (hT : T.IsTree) :\n    ∃ᶠ d : ℕ in atTop, ∃ i : ι d, T ⊑ G d i := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

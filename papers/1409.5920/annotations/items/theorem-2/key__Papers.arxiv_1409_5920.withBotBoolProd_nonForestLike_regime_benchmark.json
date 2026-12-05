@@ -1,0 +1,50 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.17756, 0.58502, 0.64161, 0.30724]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.17756, 0.16077, 0.64161, 0.22306]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.withBotBoolProd_nonForestLike_regime_benchmark",
+        "module": "Papers.arxiv_1409_5920.OrderCharacterizations"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.withBotBoolProd_nonForestLike_regime_benchmark",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L961-L985"
+          },
+          "snippet": {
+            "line": 961,
+            "text": "theorem withBotBoolProd_nonForestLike_regime_benchmark :\n    Nat.card (WithBot (Bool × Bool)) = 5 ∧\n      ¬ IsForestLike (JoinIrred (WithBot (Bool × Bool))) ∧\n      ¬ (∀ a b c : WithBot (Bool × Bool),\n          dollarOp (dollarOp a b) c = dollarOp a (dollarOp b c)) ∧\n      (dollarOp : WithBot (Bool × Bool) → WithBot (Bool × Bool) → WithBot (Bool × Bool)) ≠\n        (· ⊓ ·) := by"
+          }
+        }
+      }
+    }
+  ]
+}

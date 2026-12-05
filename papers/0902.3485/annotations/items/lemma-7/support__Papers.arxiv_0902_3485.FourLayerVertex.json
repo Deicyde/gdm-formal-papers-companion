@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Four-layer reduction graph (`main.tex:1035-1065`) and Lemma 7 (`main.tex:1076-1079`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.FourLayerVertex",
+        "module": "Papers.arxiv_0902_3485.FourLayerReduction"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.FourLayerVertex",
+            "kind": "inductive"
+          },
+          "destination": {
+            "fragment": "L75-L80"
+          },
+          "snippet": {
+            "line": 75,
+            "text": "inductive FourLayerVertex {V' : Type u} [Fintype V'] [DecidableEq V']\n    (G' : SimpleGraph V') [DecidableRel G'.Adj] (k : ℕ) : Type u\n  | seed : FourLayerVertex G' k\n  | layer1 : V' → FourLayerVertex G' k\n  | layer2 : G'.edgeFinset → FourLayerVertex G' k\n  | layer3 : G'.edgeFinset → Fin k → FourLayerVertex G' k",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

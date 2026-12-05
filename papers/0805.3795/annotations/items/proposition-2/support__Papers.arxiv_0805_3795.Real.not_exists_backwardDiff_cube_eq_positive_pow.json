@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…ounterexample for the missing `(-1) ^ (n + 1)` sign factor in the backward-difference remainder display of Section 2 (proof of Proposition 2, `arXiv:0805.3795v1`, lines 412–425): for `n = 2`, `g(y) = y ^ 3`, `x = 0`, and `t = 1`, replacing `(-k) ^ (n + 1)` by `k ^ (n + 1)` fails for every `ξ : Fin 3” GDM's correspondence table lists it as: §2 (Proposition 2), §6 (Appendix, Equations (8)–(9)). GDM's formalization notes: #### 1. Backward-difference remainder sign and mean-value interval in Section 2 (proof of Proposition 2) ¶ **Source location**: Section 2, proof of Proposition 2 (lines 412–426 of `arXiv:0805.3795v1`). ¶ **Formalization**: `Real.exists_iteratedDeriv_eq_backwardDiff_sub_error` (`Papers/arxiv_0805_3795/FiniteDifference.lean`) establishes the exact remainder with `(-k : ℝ) ^ (n + 1)` and `ξ_k` between `x` and `x - k t`, from which Proposition 2 (`Real.isBigO_lp_div_backward_diff_gaussian`) follows cleanly.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.Real.not_exists_backwardDiff_cube_eq_positive_pow",
+        "module": "Papers.arxiv_0805_3795.FiniteDifference"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.Real.not_exists_backwardDiff_cube_eq_positive_pow",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L638-L664"
+          },
+          "snippet": {
+            "line": 638,
+            "text": "theorem not_exists_backwardDiff_cube_eq_positive_pow :\n    let g : ℝ → ℝ := fun y ↦ y ^ 3\n    ¬ ∃ ξ : Fin 3 → ℝ,\n      iteratedDeriv 2 g 0 =\n        (1 / (1 : ℝ) ^ 2) * ∑ k : Fin 3,\n          (-1 : ℝ) ^ (k : ℕ) * (Nat.choose 2 k : ℝ) * g (0 - (k : ℝ) * 1) -\n        (1 / ((2 + 1).factorial : ℝ)) * ∑ k : Fin 3,\n          (-1 : ℝ) ^ (k : ℕ) * (Nat.choose 2 k : ℝ) * (k : ℝ) ^ (2 + 1) *\n            iteratedDeriv (2 + 1) g (ξ k) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

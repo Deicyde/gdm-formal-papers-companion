@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Section 5, Second proof of § 4 Lemma (`main.tex:1479-1610`, `\\label{e:5-1}`–`\\label{e:5-3}`): `natCard_subgroup_card_eq_prime_of_card_prime_sq`, `natCard_subgroup_le_inf_eq_prime_add_one`, `natCard_subgroup_card_eq_prime_pow_sub_one_modEq_one_alt`, `natCard_subgroup_le_card_eq_prime_pow_sub_one_modEq_one_alt`, `natCar…” GDM's correspondence table lists it as: Intro, § 3 & § 4 (`main.tex:132-174, 1156-1470`, Thms I–II).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.natCard_subgroup_le_inf_eq_prime_add_one",
+        "module": "Papers.arxiv_1608_08813.NormalPSubgroups"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.natCard_subgroup_le_inf_eq_prime_add_one"
+          },
+          "destination": {
+            "fragment": "L239-L365",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/NormalPSubgroups.lean"
+          },
+          "snippet": {
+            "line": 239,
+            "text": "theorem natCard_subgroup_le_inf_eq_prime_add_one {H : Type*} [Group H] [Finite H]\n    {p lam : ℕ} (hp : p.Prime) (hlam : 2 ≤ lam) (hH : Nat.card H = p ^ lam)\n    {A B : Subgroup H} (hA : Nat.card A = p ^ (lam - 1))\n    (hB : Nat.card B = p ^ (lam - 1)) (hAB : A ≠ B) :\n    (A ⊓ B).Normal ∧ Nat.card (A ⊓ B : Subgroup H) = p ^ (lam - 2) ∧\n      (∀ [(A ⊓ B).Normal], ¬ IsCyclic (H ⧸ (A ⊓ B))) ∧\n      Nat.card {C : Subgroup H | Nat.card C = p ^ (lam - 1) ∧ A ⊓ B ≤ C} = p + 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

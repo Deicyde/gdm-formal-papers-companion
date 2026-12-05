@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…ilbert-space direct sum $\\bigoplus_{j=1}^t (\\mathbb{C}^{n_j} \\otimes \\mathbb{C}^{c_j})$ supporting internal block-diagonal operators (Example 7.27, Corollary 7.38).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.BlockSpace",
+        "module": "Papers.arxiv_1807_02533.Commutants"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.BlockSpace",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L944-L946"
+          },
+          "snippet": {
+            "line": 944,
+            "text": "abbrev BlockSpace {t : ℕ} (n c : Fin t → ℕ) : Type :=\n  PiLp 2 fun j : Fin t ↦\n    HilbertTensor ℂ (EuclideanSpace ℂ (Fin (n j))) (EuclideanSpace ℂ (Fin (c j)))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

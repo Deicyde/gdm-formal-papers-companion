@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Theorem 4.8 (`L666-711`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.isGroupLikeSubsemigroup_greenHClass",
+        "module": "Papers.arxiv_1701_01282.CompletelyRegular"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.isGroupLikeSubsemigroup_greenHClass",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L383-L467",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/CompletelyRegular.lean"
+          },
+          "snippet": {
+            "line": 383,
+            "text": "theorem isGroupLikeSubsemigroup_greenHClass [IsCompletelyRegularOrderedSemigroup S] (c : S) :\n    IsGroupLikeSubsemigroup (relClass greenH c) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

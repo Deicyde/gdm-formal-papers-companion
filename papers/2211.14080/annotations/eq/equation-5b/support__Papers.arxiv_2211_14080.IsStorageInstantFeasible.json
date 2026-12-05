@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsStorageInstantFeasible",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsStorageInstantFeasible",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L289-L301"
+          },
+          "snippet": {
+            "line": 289,
+            "text": "def IsStorageInstantFeasible {N : ℕ} (g : StorageGrid N) (energy : ℝ)\n    (y yHat yBar pOut pIn : Fin N → ℝ) : Prop :=\n  0 ≤ energy ∧\n    energy ≤ g.maxEnergy ∧\n    (∀ n,\n      (0 < g.levelEnergy n →\n        IsLinearStatusComplementary energy (g.levelEnergy n) g.maxEnergy\n          (y n) (yHat n) (yBar n)) ∧\n      (g.levelEnergy n = 0 → y n = 1 ∧ yHat n = 1 ∧ yBar n = 0)) ∧\n    (∀ n, IsPowerFlowBounded (y n) (yBar n) (pOut n) (pIn n)\n      (g.outPowerMax n) (g.inPowerMax n)) ∧\n    IsWeightedFlowBounded g.outWeight pOut g.totalOutMax ∧\n    IsWeightedFlowBounded g.inWeight pIn g.totalInMax"
+          }
+        }
+      }
+    }
+  ]
+}

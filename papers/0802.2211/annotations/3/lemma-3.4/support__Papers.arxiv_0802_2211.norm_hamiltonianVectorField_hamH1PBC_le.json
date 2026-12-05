@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…niform `N`- and `σ`-independent bound on `X_{H₁^{PBC}}` for `1 / 2 < s` and `σ ≥ 0` (Lemma 3.4 `(3.50)` `\\label{p.f.1}`, PBC case).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.norm_hamiltonianVectorField_hamH1PBC_le",
+        "module": "Papers.arxiv_0802_2211.LatticeNonlinearitySmoothness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.norm_hamiltonianVectorField_hamH1PBC_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L476-L482"
+          },
+          "snippet": {
+            "line": 476,
+            "text": "theorem norm_hamiltonianVectorField_hamH1PBC_le (N : ℕ) {s σ : ℝ} (hs : 1 / 2 < s) (hσ : 0 ≤ σ)\n    (α : ℝ) (z : PhaseSpace N s σ) :\n    ‖(phaseSymplecticForm N s σ).hamiltonianVectorField (hamH1PBC α) z‖ ≤\n      cubicPBCHamConst s * |α| * ‖z‖ ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

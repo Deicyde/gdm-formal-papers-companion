@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercatPhotonVar",
+        "module": "Papers.arxiv_1910_08180.PhotonMomentsMandel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercatPhotonVar",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L133-L134"
+          },
+          "snippet": {
+            "line": 133,
+            "text": "def kHypercatPhotonVar {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ) (k j : ℕ) (x : ℝ) : ℝ :=\n  kHypercatSecondMoment α β k j x - (kHypercatMeanPhoton α β k j x) ^ 2"
+          }
+        }
+      }
+    }
+  ]
+}

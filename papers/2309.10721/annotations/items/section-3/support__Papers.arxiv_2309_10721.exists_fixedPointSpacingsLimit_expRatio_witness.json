@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 3 Proposition 6 (limiting CDFs of $m, M$ and exponential-ratio laws of $\\delta, \\Delta$)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.exists_fixedPointSpacingsLimit_expRatio_witness",
+        "module": "Papers.arxiv_2309_10721.CycleFixedPointLaws"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.exists_fixedPointSpacingsLimit_expRatio_witness",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L715-L749",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2309.10721/Papers/arxiv_2309_10721/CycleFixedPointLaws.lean"
+          },
+          "snippet": {
+            "line": 715,
+            "text": "theorem exists_fixedPointSpacingsLimit_expRatio_witness (θ : ℕ → ℝ≥0) :\n    let Ω' := ℕ × (ℕ → ℝ)\n    let P' : Measure Ω' := (poissonMeasure (θ 1)).prod (Measure.infinitePi fun _ : ℕ ↦ expMeasure 1)\n    let ν : Ω' → ℕ := Prod.fst\n    let X : ℕ → Ω' → ℝ := fun i p ↦ p.2 i\n    IsProbabilityMeasure P' ∧\n    HasLaw ν (poissonMeasure (θ 1)) P' ∧\n    (∀ i, HasLaw (X i) (expMeasure 1) P') ∧\n    iIndepFun X P' ∧\n    IndepFun ν (fun ω' i ↦ X i ω') P' ∧\n    IdentDistrib\n      (fun μ ↦ (minFixedPointSpacingLimit μ, maxFixedPointSpacingLimit μ))\n      (fun ω' ↦ (X (ν ω') ω' / (((ν ω' + 1 : ℕ) : ℝ) * ∑ i ∈ Finset.range (ν ω' + 1), X i ω'),\n        (∑ i ∈ Finset.range (ν ω' + 1), X i ω' / ((i + 1 : ℕ) : ℝ)) /\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README says: “`Papers/arxiv_1701_01282/Preliminaries.lean` — Section 2 (Part 1): subset products (`setMul`), congruences, semilattice and complete semilattice congruences, left/right/two-sided/$t$-simple ordered semigroups, principal ideal characterizations of Green's relations in regular ordered semigroups, ordered semigroup filte…” GDM's correspondence table lists it as: Section 2: $\\mathcal{N}$ least complete semilattice congruence (`L208-214`); Section 2: congruence vs. indexed decomposition (`L216-237`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.setMul",
+        "module": "Papers.arxiv_1701_01282.Preliminaries"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.setMul",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L46-L47",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/Preliminaries.lean"
+          },
+          "snippet": {
+            "line": 46,
+            "text": "def setMul {S : Type*} [Mul S] (A B : Set S) : Set S :=\n  {z | ∃ a ∈ A, ∃ b ∈ B, z = a * b}"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

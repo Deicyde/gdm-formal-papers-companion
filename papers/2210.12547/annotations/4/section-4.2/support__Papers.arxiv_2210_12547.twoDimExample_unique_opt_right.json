@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 4.2 Concrete 2D Example (`04_theoretical_understandings.tex:106`): `twoDimExampleDomain`, `twoDimExampleFeasible`, `mem_twoDimExampleFeasible_iff`, `twoDimExampleObj`, `twoDimExampleSurrogate`, `lipschitzWith_twoDimExampleSurrogate`, `twoDimExample_unique_opt_left`, `twoDimExample_unique_opt_right`, `twoDimExa…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.twoDimExample_unique_opt_right",
+        "module": "Papers.arxiv_2210_12547.ConnectedComponentsLipschitz"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.twoDimExample_unique_opt_right",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L757-L811",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.12547/Papers/arxiv_2210_12547/ConnectedComponentsLipschitz.lean"
+          },
+          "snippet": {
+            "line": 757,
+            "text": "theorem twoDimExample_unique_opt_right {y : ℝ} (hy : y ∈ Set.Ioc (Real.pi / 4) (Real.pi / 2)) :\n    (∀ x ∈ twoDimExampleFeasible,\n      twoDimExampleObj x y ≤ twoDimExampleObj twoDimExampleE2 y ∧\n      (twoDimExampleObj x y = twoDimExampleObj twoDimExampleE2 y → x = twoDimExampleE2)) ∧\n    (∀ x ∈ twoDimExampleFeasible,\n      ⟪-twoDimExampleSurrogate y, twoDimExampleE2⟫_ℝ ≤ ⟪-twoDimExampleSurrogate y, x⟫_ℝ ∧\n      (⟪-twoDimExampleSurrogate y, twoDimExampleE2⟫_ℝ = ⟪-twoDimExampleSurrogate y, x⟫_ℝ →\n        x = twoDimExampleE2)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

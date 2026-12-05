@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Algorithm 1 `(3)`–`(6)` (``, ``, ``, ``)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.slpmmAvg",
+        "module": "Papers.arxiv_2106_11577.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.slpmmAvg",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L936-L942"
+          },
+          "snippet": {
+            "line": 936,
+            "text": "noncomputable def slpmmAvg (C : Set (EuclideanSpace ℝ (Fin n)))\n    (G : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin p))\n    (v0 : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin n))\n    (v : EuclideanSpace ℝ (Fin n) → Ξ → Fin p → EuclideanSpace ℝ (Fin n))\n    (σ α : ℝ) (x0 : EuclideanSpace ℝ (Fin n)) (ξ : ℕ → Ω → Ξ)\n    (K : ℕ) (ω : Ω) : EuclideanSpace ℝ (Fin n) :=\n  ((K : ℝ)⁻¹) • ∑ k ∈ Finset.range K, slpmmPrimal C G v0 v σ α x0 ξ k ω"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

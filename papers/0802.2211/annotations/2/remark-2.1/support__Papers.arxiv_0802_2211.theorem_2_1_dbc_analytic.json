@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “`Theorem 2.1` & `Remark 2.1`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.theorem_2_1_dbc_analytic",
+        "module": "Papers.arxiv_0802_2211.MainTheorems"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.theorem_2_1_dbc_analytic",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L550-L623",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/MainTheorems.lean"
+          },
+          "snippet": {
+            "line": 550,
+            "text": "theorem theorem_2_1_dbc_analytic {s σ a α β T : ℝ} (hs1 : 1 / 2 < s) (hs2 : s < 5 / 2)\n    (hσ : 0 < σ) (ha0 : 0 < a) (ha1 : a < 1 / 3) (hT : 0 ≤ T)\n    {φ₀ : AnalyticCircleSobolev s σ} (hφ₀ : ‖φ₀‖ ≤ 1) (hodd : IsOddAnalytic φ₀) :\n    ∃ (σ' : ℝ) (hσ' : 0 < σ') (hσσ' : σ' < σ)\n      (φ : ℝ → ℝ → ℂ) (φ_an : ℝ → AnalyticCircleSobolev (s + 4) σ') (μ_star C : ℝ),\n      0 < μ_star ∧ 0 ≤ C ∧\n      IsTwoSidedPeriodicNLS (nlsGamma a α β) (a * T) φ ∧\n      (∀ x : ℝ, φ 0 x = evalPaper hs1 hσ.le φ₀ x) ∧\n      (∀ τ ∈ Set.Icc (-(a * T)) (a * T), ∀ x : ℝ,\n        evalPaper (by linarith : 1 / 2 < s + 4) hσ'.le (φ_an τ) x = φ τ x) ∧\n      (∀ τ ∈ Set.Icc (-(a * T)) (a * T), IsOddAnalytic (φ_an τ) ∧ ∀ x : ℝ, φ τ (-x) = -φ τ x) ∧\n      ∀ N : ℕ, latticeSpacing N ≤ μ_star →\n        (let μ := latticeSpacing N\n        let T_dom := T / μ ^ 2\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

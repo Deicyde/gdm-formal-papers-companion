@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 3.3 & Appendix D.1 (Theorem 3.5)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.bbtRoot_spec",
+        "module": "Papers.arxiv_2609_29597.RouteTreesAndSplice"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.bbtRoot_spec",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L254-L283",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/RouteTreesAndSplice.lean"
+          },
+          "snippet": {
+            "line": 254,
+            "text": "theorem bbtRoot_spec {a : ℝ} {leaves : List (List (ℝ × ℝ))} {B : ℕ}\n    (htl : TemporalLeafList a leaves) (hB : ∀ β ∈ leaves, β.length ≤ B) : ∃ hne : leaves ≠ [],\n      RepresentsChain (bbtRoot leaves) (leaves.tail.foldl (fun acc β ↦ (selectedFun β).comp acc)\n          (selectedFun (leaves.head hne))) ∧\n      (bbtLevels leaves).length = Nat.clog 2 leaves.length + 1 ∧\n      (bbtRoot leaves).length ≤ leaves.length * B ∧\n      (∀ lvl ∈ bbtLevels leaves, chainListBreakpoints lvl ≤ leaves.length * B) ∧\n      (∀ lvl ∈ (bbtLevels leaves).dropLast, bbtLevelWork lvl ≤ leaves.length * B) ∧\n      bbtTotalWork leaves ≤ Nat.clog 2 leaves.length * (leaves.length * B) ∧\n      bbtTotalBreakpoints leaves ≤ (Nat.clog 2 leaves.length + 1) * (leaves.length * B) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section II.A, Eqs. (9)--(10) (`arXiv:1910.08180v1`): `planarMomentDomain`, `integrableOn_planar_angular_moment`, `integral_planar_angular_moment`, `inner_resolutionOfIdentity_of_moment_eq`, `moment_eq_of_inner_resolutionOfIdentity`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.integral_planar_angular_moment",
+        "module": "Papers.arxiv_1910_08180.MomentProblemExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.integral_planar_angular_moment",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L370-L431",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/MomentProblemExamples.lean"
+          },
+          "snippet": {
+            "line": 370,
+            "text": "theorem integral_planar_angular_moment {I : Set ℝ} (hI : MeasurableSet I)\n    (hI_pos : I ⊆ Ioi 0) {g : ℝ → ℂ} (hg_meas : AEStronglyMeasurable g (volume.restrict I))\n    {m k : ℕ} (hg_int : IntegrableOn (fun x : ℝ ↦ ‖g x‖ * x ^ (((m + k : ℕ) : ℝ) / 2)) I) :\n    (1 / Real.pi : ℂ) *\n        ∫ z in planarMomentDomain I, g (‖z‖ ^ 2) * (starRingEnd ℂ z) ^ m * z ^ k =\n      if m = k then ∫ x in I, g x * (x : ℂ) ^ m else 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

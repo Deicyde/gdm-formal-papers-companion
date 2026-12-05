@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Corollary 6.4”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.universalPropMorphismStine",
+        "module": "Papers.arxiv_1807_02533.UniversalProperties"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.universalPropMorphismStine",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L391-L414",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/UniversalProperties.lean"
+          },
+          "snippet": {
+            "line": 391,
+            "text": "theorem universalPropMorphismStine {A : CAlg.{u}} {X Y : OCP.{u, v} A}\n    (T : X ⟶ Y) (S : StinespringRep Y) :\n    ∃! 𝒯 : stineObj A X ⟶ S.toAnRep,\n      (restAnRep A).map 𝒯 =\n        eqToHom (rest_stine_obj_eq X) ≫ T ≫ eqToHom S.restAnRep_toAnRep.symm := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…iscrete Gram–Schmidt orthogonalization and normalization $\\xi_k^\\psi = \\mathrm{GS}(\\psi, \\{\\xi_l\\}_{l=1}^{k-1})$ in Algorithm 3 (`\\label{poga}`, line 747), returning `0` when $\\psi$ already lies in $\\mathrm{span}\\{\\xi_l\\}$.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.discreteGramSchmidtCandidate",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.discreteGramSchmidtCandidate",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L837-L841"
+          },
+          "snippet": {
+            "line": 837,
+            "text": "def discreteGramSchmidtCandidate {m n : ℕ} (basis : List (Matrix (Fin m) (Fin n) ℂ))\n    (ψ : Matrix (Fin m) (Fin n) ℂ) : Matrix (Fin m) (Fin n) ℂ :=\n  let raw := ψ - (basis.map fun ξ ↦ discreteMatrixInner ξ ψ • ξ).sum\n  let nsq := discreteMatrixNormSq raw\n  if nsq = 0 then 0 else ((Real.sqrt nsq)⁻¹ : ℂ) • raw"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

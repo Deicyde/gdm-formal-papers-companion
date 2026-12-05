@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.algorithm2Complexity_eq_sum_steps",
+        "module": "Papers.arxiv_2602_17123.ConvergenceComplexity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.algorithm2Complexity_eq_sum_steps"
+          },
+          "destination": {
+            "fragment": "L399-L405"
+          },
+          "snippet": {
+            "line": 399,
+            "text": "theorem algorithm2Complexity_eq_sum_steps (N₂ N₁ K N : ℕ) (ε₁ ε₂ ε₃ : ℝ) :\n    algorithm2Complexity N₂ N₁ K N ε₁ ε₂ ε₃ =\n      N₂ * (sdmaPowerIpmComplexity K ε₁ + N₁ * algorithm1PerIterComplexity K N ε₂ +\n        localFreqClosedFormComplexity K + bsAllocIpmComplexity K ε₃ + auxUpdateComplexity K) := by"
+          }
+        }
+      }
+    }
+  ]
+}

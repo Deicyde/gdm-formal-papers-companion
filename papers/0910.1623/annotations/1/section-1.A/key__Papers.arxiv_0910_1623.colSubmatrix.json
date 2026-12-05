@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section I-A: Subvectors, submatrices & canonical norm helpers”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.colSubmatrix",
+        "module": "Papers.arxiv_0910_1623.Setup"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.colSubmatrix",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L303-L304"
+          },
+          "snippet": {
+            "line": 303,
+            "text": "abbrev colSubmatrix (A : Matrix I J 𝕜) (S : Finset J) : Matrix I S 𝕜 :=\n  A.submatrix id (Subtype.val : S → J)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

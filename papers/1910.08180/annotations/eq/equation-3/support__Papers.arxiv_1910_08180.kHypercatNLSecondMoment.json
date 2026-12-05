@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Appendix C (Eqs. C1--C3, lines 1004--1020, `arXiv:1910.08180v1`): `kHypercatNLMean`, `kHypercatNLFactMoment2`, `kHypercatNLSecondMoment`, `kHypercatNLVar`, `kHypercatNLMandel`, `kHypercatNLNormOrderedVar`, `kHypercatNLNormOrderedMandel`, `kHypercatNLMean_eq_shifted_ratio`, `kHypercatNLFactMoment2_eq_shifted_ratio`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercatNLSecondMoment",
+        "module": "Papers.arxiv_1910_08180.NonlinearNumberStatistics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercatNLSecondMoment",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L250-L253",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/NonlinearNumberStatistics.lean"
+          },
+          "snippet": {
+            "line": 250,
+            "text": "def kHypercatNLSecondMoment {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ) (k j : ℕ) (x : ℝ) : ℝ :=\n  (∑' n : ℕ, (deformedNumberWeight α β (n * k + j)) ^ 2 * x ^ (n * k) /\n      hypergeomRho α β (n * k + j)) /\n    (∑' n : ℕ, x ^ (n * k) / hypergeomRho α β (n * k + j))"
+          }
+        }
+      }
+    }
+  ]
+}

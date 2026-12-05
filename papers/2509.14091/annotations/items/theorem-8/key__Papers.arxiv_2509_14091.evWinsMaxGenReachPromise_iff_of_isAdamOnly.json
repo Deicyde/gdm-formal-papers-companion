@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Theorem 8 (`thm:maxgrprad`, `main.tex:711–715`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.evWinsMaxGenReachPromise_iff_of_isAdamOnly",
+        "module": "Papers.arxiv_2509_14091.MaxGenReachAdamPoly"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.evWinsMaxGenReachPromise_iff_of_isAdamOnly",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L51-L65",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/MaxGenReachAdamPoly.lean"
+          },
+          "snippet": {
+            "line": 51,
+            "text": "theorem evWinsMaxGenReachPromise_iff_of_isAdamOnly (G : GenReachGame) (hAdam : G.IsAdamOnly)\n    (k : ℕ) :\n    G.EvWinsMaxGenReachPromise k ↔\n      k ≤ (G.targetFamily.filter fun F => G.start ∈ G.attr F).card := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

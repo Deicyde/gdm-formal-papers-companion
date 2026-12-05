@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 3.3 (Definition 3.1, NDLCF class, Hypothesis `(H)`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.selectedFun",
+        "module": "Papers.arxiv_2609_29597.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.selectedFun",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L626-L643",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/Defs.lean"
+          },
+          "snippet": {
+            "line": 626,
+            "text": "noncomputable def selectedFun (β : List (ℝ × ℝ)) : ℝ →. ℝ := by\n  classical\n  exact if hβ : β = [] then emptyPFun else\n    PFun.res\n      (fun t ↦\n        if hex : ∃ p ∈ β, p.1 = t then\n          let S := ((β.filter fun p ↦ decide (p.1 = t)).map Prod.snd).toFinset\n          have hS : S.Nonempty := by\n            obtain ⟨p, hp, rfl⟩ := hex\n            exact ⟨p.2, List.mem_toFinset.2 (List.mem_map.2 ⟨p, by simp [hp], rfl⟩)⟩\n          S.min' hS\n        else\n          let L := β.filter fun p ↦ decide (p.1 < t)\n          let R := β.filter fun p ↦ decide (t < p.1)\n          if hLR : L ≠ [] ∧ R ≠ [] then\n            linearInterp (L.getLast hLR.1) (R.head hLR.2) t\n          else 0)\n      (Set.Icc (β.head hβ).1 (β.getLast hβ).1)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

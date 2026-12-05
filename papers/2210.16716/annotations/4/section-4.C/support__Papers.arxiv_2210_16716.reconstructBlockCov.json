@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section IV-C (`\\label{prop2}`, `\\eqref{P1_opt}`): `reconstructBlockCov`, `nullspaceCompletionFeasible`, `prop2_optimal_iff_nullspaceCompletionFeasible`, `exists_prop2_optimal_of_slater`, `compositeNullity_eq_zero_of_posDef`, `unique_optimal_eq_dualOptCovZeroExt_of_posDef`, `achievableRate_reconstructBlockCov_eq_zeroEx…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.reconstructBlockCov",
+        "module": "Papers.arxiv_2210_16716.PrimalSolution"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.reconstructBlockCov",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L875-L883",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/PrimalSolution.lean"
+          },
+          "snippet": {
+            "line": 875,
+            "text": "noncomputable def reconstructBlockCov {M : ℕ} {D : Matrix (Fin M) (Fin M) ℂ}\n    (hDh : D.IsHermitian)\n    (S11 : Matrix (Fin (compositeRank hDh)) (Fin (compositeRank hDh)) ℂ)\n    (S10 : Matrix (Fin (compositeRank hDh)) (Fin (compositeNullity hDh)) ℂ)\n    (S00 : Matrix (Fin (compositeNullity hDh)) (Fin (compositeNullity hDh)) ℂ) :\n    Matrix (Fin M) (Fin M) ℂ :=\n  let Q1 := compositeQNonnull hDh\n  let Q0 := compositeQNull hDh\n  Q1 * S11 * Q1ᴴ + Q1 * S10 * Q0ᴴ + Q0 * S10ᴴ * Q1ᴴ + Q0 * S00 * Q0ᴴ",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

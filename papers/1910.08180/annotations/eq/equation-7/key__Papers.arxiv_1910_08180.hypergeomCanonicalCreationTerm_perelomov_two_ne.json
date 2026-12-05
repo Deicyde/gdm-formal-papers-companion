@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section II.A, Eq. (7) (`arXiv:1910.08180v1`): ${}_p F_q(\\alpha, \\beta; z \\hat{a}^\\dagger) |0\\rangle$ agrees with $|z; \\alpha, \\beta\\rangle$ iff $\\prod_i (\\alpha_i)_n = \\prod_j (\\beta_j)_n$ for all $n$ (`hasSum_hypergeomCoherentState_canonicalCreation_iff`; counterexample at $\\alpha = (2), z = 1/2$ in `hypergeomCanonic…” GDM's formalization note: **Compiled location**: Section II.A, Eq. (7) (`GCS190910.tex:253–257`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.hypergeomCanonicalCreationTerm_perelomov_two_ne",
+        "module": "Papers.arxiv_1910_08180.HypergeomSpecializations"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.hypergeomCanonicalCreationTerm_perelomov_two_ne",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L210-L229",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/HypergeomSpecializations.lean"
+          },
+          "snippet": {
+            "line": 210,
+            "text": "theorem hypergeomCanonicalCreationTerm_perelomov_two_ne :\n    hypergeomCanonicalCreationTerm ![(2 : ℝ)] ![] (1 / 2 : ℂ) 1 1 = 1 ∧\n      ((1 / 2 : ℂ) ^ 1 / (Real.sqrt (hypergeomRho ![(2 : ℝ)] ![] 1) : ℂ)) =\n        (Real.sqrt 2 : ℂ) * (1 / 2 : ℂ) ∧\n      hypergeomCanonicalCreationTerm ![(2 : ℝ)] ![] (1 / 2 : ℂ) 1 1 ≠\n        ((1 / 2 : ℂ) ^ 1 / (Real.sqrt (hypergeomRho ![(2 : ℝ)] ![] 1) : ℂ)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

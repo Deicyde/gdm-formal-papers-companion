@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “**Missing regularization parameter $\\rho$ in vectorized objective (`access.tex`, eq. (23))**: Eq. (23) writes the linear term of $f(\\mathbf{p}_{\\mathrm{v}})$ as $-2\\mathfrak{R}\\{\\sum_k \\mu_k \\check{w}_k \\check{g}_k \\check{\\mathbf{h}}_k^H \\mathbf{D}_{\\mathrm{p},k} \\mathbf{p}_{\\mathrm{v}}\\}$, omitting the factor $\\rho$…” GDM's formalization notes: **Omitted regularization parameter $\\rho$, weight-log term, and conjugation in vectorized shared WMMSE** (Section IV.B, Eq. (23) and the definition of $\\mathbf{q}$ following Eq. (27), `arXiv:2101.11957v1`): ¶ **Discrepancy**: Eq. (23) omits $\\rho$ in the linear term of $f(\\mathbf{p}_{\\mathrm{v}})$ and omits $-\\rho \\sum_{k \\in \\mathcal{K}} \\mu_k \\log_2(\\check{w}_k)$ from Eq. (19); the definition of $\\mathbf{q}$ following Eq. (27) writes $\\mathbf{q} = \\sum_{k \\in \\mathcal{K}} \\mu_k \\check{w}_k \\check{g}_k \\mathbf{D}_{\\mathrm{p},k}^H \\check{\\mathbf{h}}_k$, omitting $\\rho$ and complex conjugation on $\\check{g}_k$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.erratum_sharedQuadObj_missing_rho",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.erratum_sharedQuadObj_missing_rho",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L807-L858"
+          },
+          "snippet": {
+            "line": 807,
+            "text": "theorem erratum_sharedQuadObj_missing_rho :\n    let Nt : ℕ := 1\n    let K : ℕ := 1\n    let Pt : ℝ := 1\n    let ρ : ℝ := 2\n    let μ : Fin K → ℝ := fun _ ↦ 1\n    let w : Fin K → ℝ := fun _ ↦ 1\n    let g : Fin K → ℂ := fun _ ↦ 1\n    let hcheck : Fin K → Fin Nt → ℂ := fun _ _ ↦ 1\n    let a : Fin Nt → ℂ := fun _ ↦ 1\n    let pv : Fin (K * Nt) → ℂ := fun _ ↦ 1\n    pv ∈ sharedVecFeasibleSet Nt K Pt ∧\n      Matrix.hermQuadForm (sharedQuadMat ρ μ w g hcheck a Pt) pv -\n          2 * RCLike.re (∑ k : Fin K,\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “§2.2, §3.6 `thm:LI_swap`, `thm:LI`, `eq:thm-LI`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.thm_LI_swap_boundary",
+        "module": "Papers.arxiv_2508_15907.LocalIndistinguishability"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.thm_LI_swap_boundary",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L316-L335",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/LocalIndistinguishability.lean"
+          },
+          "snippet": {
+            "line": 316,
+            "text": "theorem thm_LI_swap_boundary (R : ℕ) (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n    {v₁ v₂ : (x : Lattice D) → LocalAlg (latticeBall R x) q} (β : ℝ)\n    (Λ Λ' Y : Finset (Lattice D)) (hYconn : IsRConnected R Y)\n    {y₀ : Lattice D} (hy₀ : y₀ ∈ Y)\n    (hv : ∀ x ∈ regionInterior R Λ', v₁ x = v₂ x) (B : LocalAlg Y q) :\n    ∑ p ∈ ((regionInterior R Λ).powerset.attach ×ˢ (regionInterior R Λ).powerset.attach).filter\n        (fun p ↦ Disjoint (rConnComponent R (p.1.1 ∪ p.2.1 ∪ Y) y₀)\n          (regionInterior R Λ \\ regionInterior R Λ')),\n        obsConfigWeight R h v₁ β Λ p.1.1 Y (Finset.mem_powerset.mp p.1.2) B *\n          configWeight R h v₂ β Λ p.2.1 (Finset.mem_powerset.mp p.2.2) =\n      ∑ p ∈ ((regionInterior R Λ).powerset.attach ×ˢ (regionInterior R Λ).powerset.attach).filter\n          (fun p ↦ Disjoint (rConnComponent R (p.1.1 ∪ p.2.1 ∪ Y) y₀)\n            (regionInterior R Λ \\ regionInterior R Λ')),\n          obsConfigWeight R h v₂ β Λ p.1.1 Y (Finset.mem_powerset.mp p.1.2) B *\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

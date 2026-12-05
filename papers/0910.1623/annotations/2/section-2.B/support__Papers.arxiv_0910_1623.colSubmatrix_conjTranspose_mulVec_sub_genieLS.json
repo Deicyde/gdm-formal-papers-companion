@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Section II-B & Appendix A: Genie-aided least squares $c$ & $\\|c - x\\|$ bounds (eq. (5))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.colSubmatrix_conjTranspose_mulVec_sub_genieLS",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.colSubmatrix_conjTranspose_mulVec_sub_genieLS",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L545-L549",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0910.1623/Papers/arxiv_0910_1623/RestrictedMinimizer.lean"
+          },
+          "snippet": {
+            "line": 545,
+            "text": "theorem colSubmatrix_conjTranspose_mulVec_sub_genieLS [Fintype I] [DecidableEq J]\n    {A : Matrix I J 𝕜} {Ne : Finset J} (hfull : HasFullColRank A Ne) (y : I → 𝕜) :\n    (colSubmatrix A Ne)ᴴ *ᵥ (y - colSubmatrix A Ne *ᵥ genieLSOn A Ne y) = 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “**Uniform Gaussian approximation on `C[a, b]`, non-algebra structure, and dyadic shifts (§2)**: Uniform approximation on `[a, b]` (`ContinuousMap.exists_norm_sub_sum_gaussianTranslate_lt`, `Real.exists_uniform_sub_sum_gaussianTranslate_lt_of_continuousOn`), failure of multiplicative closure (`Real.not_mul_mem_span_gau…” GDM's correspondence table lists it as: §1 (Theorem 1), §2 (Theorem 3); §2 (Proposition 2), §6 (Appendix, Equations (8)–(9)); §2 (Hermite orthogonality and expansion, Equations (3)–(5)); §2 (Theorem 3, `L¹(e^{x²/2})` regime); §2 (Remark 4, Remark 5), §4 (4D non-density), §5 (flows & Corollary 9).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.Real.exists_uniform_sub_sum_gaussianTranslate_lt_of_continuousOn",
+        "module": "Papers.arxiv_0805_3795.SignalApplications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.Real.exists_uniform_sub_sum_gaussianTranslate_lt_of_continuousOn",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L834-L942",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0805.3795/Papers/arxiv_0805_3795/SignalApplications.lean"
+          },
+          "snippet": {
+            "line": 834,
+            "text": "theorem exists_uniform_sub_sum_gaussianTranslate_lt_of_continuousOn\n    (a b : ℝ) {f : ℝ → ℝ} (hf : ContinuousOn f (Set.Icc a b)) {ε : ℝ} (hε : 0 < ε) :\n    ∃ N : ℕ, ∃ t₀ > 0, ∀ t : ℝ, t ≠ 0 → |t| < t₀ →\n      ∃ c : Fin (N + 1) → ℝ, ∀ x ∈ Set.Icc a b,\n        |f x - ∑ n : Fin (N + 1), c n * Real.exp (-(x - (n : ℝ) * t) ^ 2)| < ε := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

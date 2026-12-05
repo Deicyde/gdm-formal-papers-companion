@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README table says: “Lemma 4.7 (`L641-662`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.lemma_4_7_mul_mem",
+        "module": "Papers.arxiv_1701_01282.CompletelyRegular"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.lemma_4_7_mul_mem"
+          },
+          "destination": {
+            "fragment": "L328-L356"
+          },
+          "snippet": {
+            "line": 328,
+            "text": "theorem lemma_4_7_mul_mem [IsCompletelyRegularOrderedSemigroup S] (c : S) :\n    ∀ ⦃a b : S⦄, a ∈ relClass greenH c → b ∈ relClass greenH c → a * b ∈ relClass greenH c := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

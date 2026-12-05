@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.adaptiveStepsize_le_quad_model",
+        "module": "Papers.arxiv_2507_17272.AdaptiveConvergence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.adaptiveStepsize_le_quad_model"
+          },
+          "destination": {
+            "fragment": "L474-L490"
+          },
+          "snippet": {
+            "line": 474,
+            "text": "theorem adaptiveStepsize_le_quad_model {n : ℕ} {C : Set (EuclideanSpace ℝ (Fin n))} {L Lk β : ℝ}\n    {f : EuclideanSpace ℝ (Fin n) → ℝ}\n    {p : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n)}\n    {x : EuclideanSpace ℝ (Fin n)}\n    (hC : Convex ℝ C) (hL : HasLipschitzGradOn C L f) (hp : IsLinearOracleOn C f p)\n    (hx : x ∈ C) (hgap : oracleGap f p x < 0) (hLk : 0 < Lk)\n    (hβ0 : 0 ≤ β) (hβ1 : β ≤ 1) :\n    f (fwStep p x (adaptiveStepsize f p Lk x)) ≤\n      f x - |oracleGap f p x| * β +\n        ((2 : ℝ) ^ adaptiveBacktrackIndex f p Lk x * Lk / 2) * ‖fwDirection p x‖ ^ 2 * β ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

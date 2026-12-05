@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Sharp Pre-OGA error bound (`\\label{poganeb}`, eq”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.preoga_error_bound_subspaceAdapted",
+        "module": "Papers.arxiv_1710_09277.ErrorBounds"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.preoga_error_bound_subspaceAdapted"
+          },
+          "destination": {
+            "fragment": "L1070-L1083"
+          },
+          "snippet": {
+            "line": 1070,
+            "text": "theorem preoga_error_bound_subspaceAdapted {D : Set H} (hD : IsUnitDictionary D)\n    {N : ℝ} (hN : 0 < N) {f : H} (hf : f ∈ variationClass D N) {ψ : ℕ → H}\n    (hwpre : IsWPreOGARealization D (fun _ ↦ 1) f ψ) (n : ℕ)\n    (hf_step : ∀ m < n, ∃ (B : ℕ → H) (d : ℕ → ℂ),\n      (∀ j, B j ∈ subspaceAdaptedCompleteDict (prefixSpan ψ m) D) ∧\n        Summable (fun j ↦ ‖d j‖) ∧ HasSum (fun j ↦ d j • B j) f ∧ ∑' j, ‖d j‖ ≤ N) :\n    ‖orthoRemainder ψ f n‖ ≤ N / Real.sqrt ((n : ℝ) + 1) := by"
+          }
+        }
+      }
+    }
+  ]
+}

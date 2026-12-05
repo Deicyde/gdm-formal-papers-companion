@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.exists_bangBang_exact_gaussianTranslate_neg_ten",
+        "module": "Papers.arxiv_0805_3795.BangBangControl"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.exists_bangBang_exact_gaussianTranslate_neg_ten"
+          },
+          "destination": {
+            "fragment": "L789-L840"
+          },
+          "snippet": {
+            "line": 789,
+            "text": "theorem exists_bangBang_exact_gaussianTranslate_neg_ten :\n    ∃ (c₁ c₂ : ℝ → ℝ) (u : ℝ → ℝ → ℝ) (τ : ℕ → ℝ) (hu : ∀ t : ℝ, MemLp (u t) 2 volume),\n      τ 0 = 0 ∧ τ 2 = 11 ∧ Monotone τ ∧\n      (∀ t : ℝ, c₁ t ∈ ({-1, 0, 1} : Set ℝ) ∧ c₂ t ∈ ({-1, 0, 1} : Set ℝ)) ∧\n      (∀ x : ℝ, u 0 x = 0) ∧\n      (Continuous fun p : ℝ × ℝ ↦ u p.1 p.2) ∧\n      Continuous (fun t : ℝ ↦ (hu t).toLp (u t)) ∧\n      (∀ k : ℕ, k < 2 → ∀ t ∈ Set.Ioo (τ k) (τ (k + 1)), ∀ x : ℝ,\n        ∃ ut ux : ℝ,\n          HasDerivAt (fun s ↦ u s x) ut t ∧\n          HasDerivAt (fun y ↦ u t y) ux x ∧\n          ut = c₁ t * ux + c₂ t * Real.exp (-x ^ 2)) ∧\n      (∀ x : ℝ, u 11 x = Real.exp (-(x + 10) ^ 2)) ∧\n      (hu 11).toLp (u 11) = gaussianTranslateLp (-10) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

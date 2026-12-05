@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…inimal-`|V_0|` inductive core of Theorem 5.17: if `G'` is a square commutative `Q_h`-hypercube graph (`1 ≤ h`) with nonempty `V_0(G')` achieving `μ_1(G')`, then `|im_{G'}(V_0(G'), V_h(G'))| ≤ (μ_1(G') / h)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph.card_im_top_le_of_layerZero_achieving",
+        "module": "Papers.arxiv_1309_2191.StrongerPlunnecke"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph.card_im_top_le_of_layerZero_achieving"
+          },
+          "destination": {
+            "fragment": "L208-L517"
+          },
+          "snippet": {
+            "line": 208,
+            "text": "private theorem card_im_top_le_of_layerZero_achieving {h : ℕ} (hh : 1 ≤ h) :\n    ∀ n : ℕ, ∀ (G' : HypercubeGraph.{u} h),\n      G'.IsSquareCommutative →\n      (G'.toLayeredGraph.layerSet 0).card = n →\n      (G'.toLayeredGraph.layerSet 0).Nonempty →\n      G'.toLayeredGraph.magRatio ⟨1, Nat.succ_le_succ hh⟩ =\n        ((G'.im (G'.toLayeredGraph.layerSet 0)\n          (G'.toLayeredGraph.layerSet ⟨1, Nat.succ_le_succ hh⟩)).card : ℝ) /\n          ((G'.toLayeredGraph.layerSet 0).card : ℝ) →\n      ((G'.im (G'.toLayeredGraph.layerSet 0)\n        (G'.toLayeredGraph.layerSet ⟨h, Nat.lt_succ_self h⟩)).card : ℝ) ≤\n          (G'.toLayeredGraph.magRatio ⟨1, Nat.succ_le_succ hh⟩ / (h : ℝ)) ^ h *\n            ((G'.toLayeredGraph.layerSet 0).card : ℝ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

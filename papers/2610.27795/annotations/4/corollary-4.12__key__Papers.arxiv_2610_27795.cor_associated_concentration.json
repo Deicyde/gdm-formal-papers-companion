@@ -1,0 +1,55 @@
+{
+  "id": "corollary-4.12",
+  "kind": "corollary",
+  "status": "formalized",
+  "note": "GDM's module doc says: “Corollary 4.12: `cor_associated_concentration`.”",
+  "subject": [
+    {
+      "location": {
+        "page": 13,
+        "rect": [0.2037, 0.49411, 0.59259, 0.01515]
+      },
+      "title": "Corollary 4.12",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-4.12@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.cor_associated_concentration",
+        "module": "Papers.arxiv_2610_27795.Concentration"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.cor_associated_concentration",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L59-L76",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2610.27795/Papers/arxiv_2610_27795/Concentration.lean"
+          },
+          "snippet": {
+            "line": 59,
+            "text": "theorem cor_associated_concentration {X : ℕ → MMClass} {X₀ : MMClass} :\n    Tendsto (fun n ↦ mmDFin (X n) X₀) atTop (𝓝 0) ↔\n      Tendsto (fun n ↦ (X n).obsDist X₀) atTop (𝓝 0) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [13]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

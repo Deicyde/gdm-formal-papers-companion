@@ -1,0 +1,50 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.17756, 0.58502, 0.64161, 0.30724]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.17756, 0.16077, 0.64161, 0.22306]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.forestLike_distrib_tfae",
+        "module": "Papers.arxiv_1409_5920.OrderCharacterizations"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.forestLike_distrib_tfae",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L463-L472"
+          },
+          "snippet": {
+            "line": 463,
+            "text": "theorem forestLike_distrib_tfae :\n    [∀ a b c : D, dollarOp (dollarOp a b) c = dollarOp a (dollarOp b c),\n     (dollarOp : D → D → D) = (· ⊓ ·),\n     ¬ ∃ x y z : JoinIrred D, Incomp y z ∧ (x : D) ≤ (y : D) ⊓ (z : D)].TFAE := by"
+          }
+        }
+      }
+    }
+  ]
+}

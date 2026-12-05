@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.isPoissonRandomMeasure_restrictCycleLevel",
+        "module": "Papers.arxiv_2309_10721.CycleRestrict"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.isPoissonRandomMeasure_restrictCycleLevel",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L368-L410"
+          },
+          "snippet": {
+            "line": 368,
+            "text": "theorem isPoissonRandomMeasure_restrictCycleLevel (θ : ℕ → ℝ≥0) {k : ℕ} (hk : 0 < k) :\n    TauCeti.Probability.IsPoissonRandomMeasure\n      (cyclePoissonLaw θ : Measure (LocallyFiniteMeasure CycleSpace))\n      (fun μ ↦ (restrictCycleLevel k hk μ : Measure (CycleLevel k)))\n      ((θ k : ℝ≥0∞) • ((volume : Measure (EuclideanSpace ℝ (Fin k))).comap\n        (Subtype.val : CycleLevel k → EuclideanSpace ℝ (Fin k)))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

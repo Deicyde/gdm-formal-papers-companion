@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section III.B (`preprint_pre.tex:428–543`, Eqs. (43)–(46))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.errata_eq_ast_counterexample",
+        "module": "Papers.arxiv_1107_1915.InterfaceExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.errata_eq_ast_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L506-L519",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/InterfaceExamples.lean"
+          },
+          "snippet": {
+            "line": 506,
+            "text": "theorem errata_eq_ast_counterexample :\n    symmetricSingleTipDrivingFieldPrinted 1 (1 / 2) ≠\n      symmetricSingleTipDrivingField 1 (1 / 2) ∧\n    symmetricSingleTipDrivingFieldPrinted 1 (1 / 2) ≠\n      interfaceDrivingField ![-(1 / 2), 0, 1 / 2] ![1 / 2, -1, 1 / 2] 2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

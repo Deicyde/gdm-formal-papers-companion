@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 3 (Propositions 3.3, 3.6, 3.7; Definition 3.4)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.prop_has_b",
+        "module": "Papers.arxiv_1603_03138.Inversions"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.prop_has_b"
+          },
+          "destination": {
+            "fragment": "L534-L537"
+          },
+          "snippet": {
+            "line": 534,
+            "text": "theorem prop_has_b {w s t : W} (hs : cs.IsReflection s) (ht : cs.IsReflection t)\n    (hne : s ≠ t) (hord : orderOf (s * t) ≠ 0) (a : ReducedWord cs w) :\n    ¬ (rhoWord s t <+ cs.leftInvSeq a.1 ∧ rhoWord t s <+ cs.leftInvSeq a.1) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

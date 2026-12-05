@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.isOptimalBsStep_sum_eq_bsMaxFreq",
+        "module": "Papers.arxiv_2602_17123.ResourceAllocation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.isOptimalBsStep_sum_eq_bsMaxFreq"
+          },
+          "destination": {
+            "fragment": "L623-L627"
+          },
+          "snippet": {
+            "line": 623,
+            "text": "theorem isOptimalBsStep_sum_eq_bsMaxFreq [NeZero K] {tL tC fS : Fin K → ℝ} {t : ℝ}\n    (hopt : IsOptimalBsStep net tL tC fS t) :\n    ∑ k : Fin K, fS k = net.bsMaxFreq := by"
+          }
+        }
+      }
+    }
+  ]
+}

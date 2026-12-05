@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Eqs. (26)–(42) (`preprint_pre.tex:311-425`): `SatisfiesLinearMomentSumRules`, `transformedVertexHeight`, `tripolarNormalizedMap`, `firstOrderSCPrimitive`, `interfaceCoeffA`, `interfaceCoeffB`, `interfaceLoewnerField`, `interfaceDrivingField`, `channelVertexHeightCoeff`, `transformedInteriorGrowthFactor`, `transformedG…” GDM's correspondence table lists it as: Section III.A (`preprint_pre.tex:286–427`, Eqs. (26)–(42), Figs. 3–4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.firstOrderSCPrimitive",
+        "module": "Papers.arxiv_1107_1915.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.firstOrderSCPrimitive",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L514-L515",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/Defs.lean"
+          },
+          "snippet": {
+            "line": 514,
+            "text": "noncomputable def firstOrderSCPrimitive {N : ℕ} (aTilde alphaTilde : Fin N → ℝ) (ζ : ℂ) : ℂ :=\n  ζ - ∑ i : Fin N, (alphaTilde i : ℂ) * (ζ - (aTilde i : ℂ)) * log (ζ - (aTilde i : ℂ))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…*Normalization illustration for all-injective-$k$-tuple sums (Equations (11) and (12))**: on a uniform 4-outcome probability space with $d = 3$ correlated data events and logarithm base $b = 2$, summing over all $\\binom{d}{k} \\cdot k!$ (respecti” GDM's formalization notes: **Notation clarification for \"ordered $k$-tuples\" in Equations (11) and (12)** (`pglpm190808-evidence_vs_scores.tex`, Section 2, lines 1087–1120): ¶ In Equations (11) and (12) (lines 1087–1096 and 1112–1120), the summation index is written as \"ordered $k$-tuples\" (respectively \"ordered $k$-tuples, $j$ excluded\") alongside the binomial prefactors $\\binom{d}{k}^{-1}$ and $\\binom{d-1}{k}^{-1}$. ¶ In context—Equation (10)'s explicit $i < j$ index ordering, the binomial prefactors $\\binom{d}{k}^{-1}$ and $\\binom{d-1}{k}^{-1}$, the inner sum over cyclic permutations in Equation (11) (which would be redundant over all $k!$ orderings), and the accompanying prose at lines 1100–1103 and 1106–1110 describing averages over the $\\binom{d}{k}$ (respectively $\\binom{d-1}{k}$) subsets of cardinality $k$—\"ordered $k$-tuples\" denotes strictly index-ordered (increasing) $k$-tuples $i_1 < \\dots < i_k$, one per $k$-element subset.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.orderedTuple_unnormalized_counterexample",
+        "module": "Papers.arxiv_1908_08741.MainEquivalence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.orderedTuple_unnormalized_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L740-L1051"
+          },
+          "snippet": {
+            "line": 740,
+            "text": "theorem orderedTuple_unnormalized_counterexample :\n    ∃ (μ : Measure (Fin 4)) (_ : IsProbabilityMeasure μ)\n      (D : Fin 3 → Set (Fin 4)) (H I : Set (Fin 4)),\n      (∀ i : Fin 3, MeasurableSet (D i)) ∧\n      MeasurableSet H ∧\n      MeasurableSet I ∧\n      μ (dataEvent D Finset.univ ∩ H ∩ I) ≠ 0 ∧\n      (∑ k ∈ (Finset.Icc 1 (Finset.univ : Finset (Fin 3)).card).attach,\n        ((Nat.choose (Finset.univ : Finset (Fin 3)).card k.1 : ℝ))⁻¹ *\n          ∑ t ∈ injTuples (Finset.univ : Finset (Fin 3)) k.1,\n            (k.1 : ℝ)⁻¹ *\n              ∑ r : Fin k.1,\n                Real.logb 2\n                  (condProb μ (D (t r))\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

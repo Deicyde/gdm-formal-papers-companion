@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.PAnRep",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.PAnRep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L173-L174"
+          },
+          "snippet": {
+            "line": 173,
+            "text": "def PAnRep (A : CAlg.{u}) : Type (max u v + 1) :=\n  { R : AnRep.{u, v} A // R.IsPreserving }"
+          }
+        }
+      }
+    }
+  ]
+}

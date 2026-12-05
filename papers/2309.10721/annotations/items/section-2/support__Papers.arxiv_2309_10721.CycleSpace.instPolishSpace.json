@@ -1,0 +1,27 @@
+{
+  "note": "GDM's README table says: “Section 2 (Eqs. (4), (5), Polish space $\\mathbb{X}$, Borel $\\mathcal{B}(\\mathbb{X})$, $\\Psi$)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.CycleSpace.instPolishSpace",
+        "module": "Papers.arxiv_2309_10721.CycleSpace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.CycleSpace.instPolishSpace",
+            "kind": "instance"
+          },
+          "destination": {
+            "fragment": "L742-L742",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2309.10721/Papers/arxiv_2309_10721/CycleSpace.lean"
+          },
+          "snippet": {
+            "line": 742,
+            "text": "instance instPolishSpace : PolishSpace CycleSpace := inferInstance"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Transformation of a lab-frame passive particle trajectory $z(t)$ into the autonomous co-moving ODE `\\label{eq:dw_a}`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_13478.hasDerivAt_zeroSumComovingCoord",
+        "module": "Papers.arxiv_2307_13478.ZeroCirculation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_13478.hasDerivAt_zeroSumComovingCoord",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L174-L227"
+          },
+          "snippet": {
+            "line": 174,
+            "text": "theorem hasDerivAt_zeroSumComovingCoord {k d t : ℝ} (hd : d ≠ 0) {z : ℝ → ℂ} {z' : ℂ}\n    (hz : HasDerivAt z z' t)\n    (hode : z' = star (twoPassiveConjugateVelocity k (-k)\n      (zeroSumVortex₁ k d t) (zeroSumVortex₂ k d t) (z t))) :\n    HasDerivAt (fun s : ℝ ↦ zeroSumComovingCoord k d s (z s))\n      (star (zeroSumComovingConjugateVelocity k d (zeroSumComovingCoord k d t (z t)))) t := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (section heading)"
+      }
+    }
+  }
+}

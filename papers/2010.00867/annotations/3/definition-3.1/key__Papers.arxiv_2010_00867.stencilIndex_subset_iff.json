@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.stencilIndex_subset_iff",
+        "module": "Papers.arxiv_2010_00867.OptimalWeights"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.stencilIndex_subset_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L131-L140"
+          },
+          "snippet": {
+            "line": 131,
+            "text": "theorem stencilIndex_subset_iff {j : ℤ} {r a b k : ℕ} (hra : r ≤ a) :\n    stencilIndex j r k ⊆ stencilIndex j a b ↔ b ≤ a - r + k ∧ k ≤ b := by"
+          }
+        }
+      }
+    }
+  ]
+}

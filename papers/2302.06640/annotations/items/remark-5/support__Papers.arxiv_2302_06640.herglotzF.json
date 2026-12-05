@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06640.herglotzF",
+        "module": "Papers.arxiv_2302_06640.HypergeometricHerglotz"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06640.herglotzF",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L428-L430"
+          },
+          "snippet": {
+            "line": 428,
+            "text": "noncomputable def herglotzF (q : ℝ) : ℝ :=\n  ∑' n : ℕ,\n    (digamma (q * ((n + 1 : ℕ) : ℝ)) - log (q * ((n + 1 : ℕ) : ℝ))) / ((n + 1 : ℕ) : ℝ)"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Example 2.12, Example 2.14, Example 2.17, Example 2.22: `cpOfPositiveFunctional`, `ocpHom_complex_iff`, `tracialCP`, `tracial_any_morphism`, `exImplication1_witness`, `exImplication2_witness`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.tracialCP",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.tracialCP",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L570-L574"
+          },
+          "snippet": {
+            "line": 570,
+            "text": "noncomputable def tracialCP (m p : ℕ) :\n    CStarMatrix (Fin m) (Fin m) ℂ →CP\n      (EuclideanSpace ℂ (Fin p) →L[ℂ] EuclideanSpace ℂ (Fin p)) :=\n  compCP (cpOfStarAlgHom ((scalarEndStarAlgHom p).comp evalOneStarAlgHom))\n    (cpOfPositiveFunctional (normalizedTracePositive m))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

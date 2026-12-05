@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Section II.B (`arXiv:1910.08180v1`): in the $SU(2)$ BG coordinate expansion (Eq. 20), $1 / i^n = (-i)^n$ gives $(-i z)^n$ rather than $(+i z)^n$ (`su2BGCoherentState_apply`, spin-$1/2$ counterexample `normSq_su2BGPlusSignState_spin_half_eq_five_halves`); in the $SU(2)$ Perelomov paragraph, parameters are $p = 1, q = 0…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.normSq_su2BGPlusSignState_spin_half_eq_five_halves",
+        "module": "Papers.arxiv_1910_08180.TruncatedCoherentStates"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.normSq_su2BGPlusSignState_spin_half_eq_five_halves",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1282-L1316"
+          },
+          "snippet": {
+            "line": 1282,
+            "text": "theorem normSq_su2BGPlusSignState_spin_half_eq_five_halves :\n    ‖truncFAnnihilationOp (truncHypergeomDeformation (![] : Fin 0 → ℝ) ![(-1 : ℝ)]) 1\n        (su2BGPlusSignState 1 1) - (1 : ℂ) • su2BGPlusSignState 1 1‖ ^ 2 = 5 / 2 ∧\n      (1 : ℝ) <\n        ‖truncFAnnihilationOp (truncHypergeomDeformation (![] : Fin 0 → ℝ) ![(-1 : ℝ)]) 1\n          (su2BGPlusSignState 1 1) - (1 : ℂ) • su2BGPlusSignState 1 1‖ ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

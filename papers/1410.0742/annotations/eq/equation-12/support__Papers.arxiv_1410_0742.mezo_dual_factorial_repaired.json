@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…epaired Mező dual of Spivey's identity (Remark 4, Eq. (12), `main.tex:291`, replacing $\\binom{m}{j}$ by $\\binom{n}{r}$), obtained from `genBell_add_oh` at $s = 1, q = 1$.” GDM's formalization note: **Remark 4, Eq. (12) (`main.tex:291`): Mező's dual factorial identity**",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.mezo_dual_factorial_repaired",
+        "module": "Papers.arxiv_1410_0742.BellIdentities"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.mezo_dual_factorial_repaired"
+          },
+          "destination": {
+            "fragment": "L337-L362",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/BellIdentities.lean"
+          },
+          "snippet": {
+            "line": 337,
+            "text": "theorem mezo_dual_factorial_repaired (n m : ℕ) :\n    (n + m).factorial =\n      ∑ r ∈ Finset.range (n + 1), ∑ j ∈ Finset.range (m + 1),\n        m.stirlingFirst j * m.ascFactorial (n - r) * n.choose r * r.factorial := by"
+          }
+        }
+      }
+    }
+  ]
+}

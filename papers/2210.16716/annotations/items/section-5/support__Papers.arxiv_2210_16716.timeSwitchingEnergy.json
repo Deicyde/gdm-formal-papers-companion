@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section V, lines 346–352 (Time-switching benchmark): `timeSwitchingCov`, `timeSwitchingRate`, `timeSwitchingEnergy`, `timeSwitchingCrb`, `timeSwitchingTriple_mem_creRegion`, `timeSwitchingCov_mem_p1Feasible`, `timeSwitchingRate_le_p1OptVal`, `timeSwitchingRate_le_p1OptVal_of_crb_le_energy_ge`.” GDM's correspondence table lists it as: Section V (benchmarks & LoS geometry).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.timeSwitchingEnergy",
+        "module": "Papers.arxiv_2210_16716.Benchmarks"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.timeSwitchingEnergy",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L120-L125",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/Benchmarks.lean"
+          },
+          "snippet": {
+            "line": 120,
+            "text": "noncomputable def timeSwitchingEnergy {NID NEH M : ℕ}\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    (theta sigmaIDSq P t_ID t_EH t_S : ℝ) : ℝ :=\n  t_ID * harvestedEnergy H_EH (rmaxCov H_ID sigmaIDSq P) +\n    t_EH * harvestedEnergy H_EH (emaxCov H_EH P) +\n    t_S * harvestedEnergy H_EH (cminCov M theta P)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

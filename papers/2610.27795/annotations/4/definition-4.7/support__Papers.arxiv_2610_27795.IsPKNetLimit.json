@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.IsPKNetLimit",
+        "module": "Papers.arxiv_2610_27795.Hyperspace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.IsPKNetLimit",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L404-L407"
+          },
+          "snippet": {
+            "line": 404,
+            "text": "def IsPKNetLimit {Λ : Type*} [Preorder Λ]\n    (A : Λ → TopologicalSpace.Closeds MMClass) (A₀ : TopologicalSpace.Closeds MMClass) : Prop :=\n  liNet (fun i ↦ (A i : Set MMClass)) = (A₀ : Set MMClass) ∧\n    lsNet (fun i ↦ (A i : Set MMClass)) = (A₀ : Set MMClass)"
+          }
+        }
+      }
+    }
+  ]
+}

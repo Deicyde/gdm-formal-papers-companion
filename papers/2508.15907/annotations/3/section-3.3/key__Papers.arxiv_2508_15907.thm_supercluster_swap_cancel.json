@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.thm_supercluster_swap_cancel",
+        "module": "Papers.arxiv_2508_15907.ClusterExpansion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.thm_supercluster_swap_cancel",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L725-L834"
+          },
+          "snippet": {
+            "line": 725,
+            "text": "theorem thm_supercluster_swap_cancel (R : ℕ) (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n    (v : (x : Lattice D) → LocalAlg (latticeBall R x) q) (β : ℝ)\n    (Λ X Y : Finset (Lattice D)) (hXconn : IsRConnected R X) (hYconn : IsRConnected R Y)\n    (A : LocalAlg X q) (B : LocalAlg Y q) :\n    ∑ p ∈ ((regionInterior R Λ).powerset.attach ×ˢ (regionInterior R Λ).powerset.attach).filter\n        (fun p ↦ ¬ InSameSupercluster R (p.1.1 ∪ p.2.1 ∪ X ∪ Y) X Y),\n        configWeight R h v β Λ p.1.1 (Finset.mem_powerset.mp p.1.2) *\n          obsConfigWeight R h v β Λ p.2.1 (X ∪ Y) (Finset.mem_powerset.mp p.2.2)\n            (TauCeti.QuantumSpin.inclusion Finset.subset_union_left A *\n              TauCeti.QuantumSpin.inclusion Finset.subset_union_right B) =\n      ∑ p ∈ ((regionInterior R Λ).powerset.attach ×ˢ (regionInterior R Λ).powerset.attach).filter\n          (fun p ↦ ¬ InSameSupercluster R (p.1.1 ∪ p.2.1 ∪ X ∪ Y) X Y),\n          obsConfigWeight R h v β Λ p.1.1 X (Finset.mem_powerset.mp p.1.2) A *\n            obsConfigWeight R h v β Λ p.2.1 Y (Finset.mem_powerset.mp p.2.2) B := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

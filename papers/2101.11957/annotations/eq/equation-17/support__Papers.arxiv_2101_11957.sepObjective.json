@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “**Refutation of trace-inequality equivalence in the SDP reformulation (Eqs. (17)–(18))**: In Eq. (17), substituting $N_{\\mathrm{tc}} \\mathrm{tr}(\\mathbf{P} \\mathbf{P}^H)$ in place of $N_{\\mathrm{tc}} P_{\\mathrm{c}}$ and dropping the constant $-N_{\\mathrm{tc}} P_{\\mathrm{c}}$ in Eq. (18) produces `sepSDPObj = sepWMMSEO…” GDM's correspondence table lists it as: Section IV.A (Eqs. (11)–(18), Algorithm 1). GDM's formalization note: **Refutation of convex-SDP equivalence for the trace-substituted reformulation under $\\mathrm{tr}(\\mathbf{P}\\mathbf{P}^H) \\le P_{\\mathrm{c}}$** (Section IV.A, Eqs. (17)–(18), `arXiv:2101.11957v1`):",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sepObjective",
+        "module": "Papers.arxiv_2101_11957.SystemModel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sepObjective",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L509-L513",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/SystemModel.lean"
+          },
+          "snippet": {
+            "line": 509,
+            "text": "noncomputable def sepObjective {Ntr Ntc K : ℕ} (ρ : ℝ) (μ : Fin K → ℝ)\n    (h : Fin K → Fin Ntc → ℂ) (f : Fin K → Fin Ntr → ℂ)\n    (a₁ : Fin Ntr → ℂ) (a₂ : Fin Ntc → ℂ) (P : Matrix (Fin Ntc) (Fin K) ℂ)\n    (Rx : Matrix (Fin Ntr) (Fin Ntr) ℂ) : ℝ :=\n  ρ * sepWSR μ h f P Rx + sepProbingPower a₁ a₂ Rx P",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

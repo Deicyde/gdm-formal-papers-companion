@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Lemma 2.5 (`lem13`, `main.tex:213-342`).” GDM's correspondence table lists it as: Lemma 2.5 Step 1 (3rd-order finite differences on $\\operatorname{Range}(I + \\widetilde{\\alpha})$); Lemma 2.5 Step 2 ($2 \\times 2$ Jordan block); Lemma 2.5 ($n \\times n$ Jordan block & sharpness).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.exists_shift_supported_in_ker_jordanNegOneOp",
+        "module": "Papers.arxiv_2307_01132.JordanInduction"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.exists_shift_supported_in_ker_jordanNegOneOp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L546-L579",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.01132/Papers/arxiv_2307_01132/JordanInduction.lean"
+          },
+          "snippet": {
+            "line": 546,
+            "text": "theorem exists_shift_supported_in_ker_jordanNegOneOp {Ω : Type*} [MeasurableSpace Ω]\n    {P : Measure Ω} [IsProbabilityMeasure P] {n : ℕ} (hn : 2 ≤ n)\n    {ξ₁ ξ₂ : Ω → EuclideanSpace ℝ (Fin n)} (hξ₁ : Measurable ξ₁) (hξ₂ : Measurable ξ₂)\n    (hind : IndepFun ξ₁ ξ₂ P)\n    (hsymm : IsCondDistribSymmetric (fun ω ↦ ξ₁ ω + jordanNegOneOp n (ξ₂ ω))\n      (fun ω ↦ ξ₁ ω + ξ₂ ω) P) :\n    ∃ (t₁ t₂ : EuclideanSpace ℝ (Fin n)) (τ : Measure (EuclideanSpace ℝ (Fin n))),\n      IsProbabilityMeasure τ ∧\n      (P.map ξ₁) ∗ Measure.dirac t₁ = τ ∧\n      (P.map ξ₂) ∗ Measure.dirac t₂ = τ ∧\n      τ ((LinearMap.ker ((LinearMap.id : EuclideanSpace ℝ (Fin n) →ₗ[ℝ] EuclideanSpace ℝ (Fin n)) +\n        jordanNegOneOp n) : Set (EuclideanSpace ℝ (Fin n)))ᶜ) = 0 ∧\n      ∀ {Ω' : Type*} [MeasurableSpace Ω'] {P' : Measure Ω'} [IsProbabilityMeasure P']\n        {η₁ η₂ : Ω' → EuclideanSpace ℝ (Fin n)},\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

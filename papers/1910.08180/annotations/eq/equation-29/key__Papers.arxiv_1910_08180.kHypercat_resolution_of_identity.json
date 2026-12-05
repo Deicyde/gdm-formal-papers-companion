@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercat_resolution_of_identity",
+        "module": "Papers.arxiv_1910_08180.KHypercatCircle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercat_resolution_of_identity"
+          },
+          "destination": {
+            "fragment": "L299-L470"
+          },
+          "snippet": {
+            "line": 299,
+            "text": "theorem kHypercat_resolution_of_identity {p q : ℕ} {α : Fin p → ℝ} {β : Fin q → ℝ}\n    (hα : ∀ i, 0 < α i) (hβ : ∀ l, 0 < β l) {k : ℕ} (hk : 1 ≤ k)\n    {D : Set ℂ} (hD_meas : MeasurableSet D)\n    (hD_rot : ∀ z ∈ D, ∀ l : ℕ, z * Complex.exp (2 * Real.pi * Complex.I * l / k) ∈ D)\n    (hD_conv : ∀ z ∈ D, Summable (fun n : ℕ ↦ (‖z‖ ^ 2) ^ n / hypergeomRho α β n))\n    (hD_mp : ∀ l : ℕ,\n      MeasurePreserving (fun z : ℂ ↦ z * Complex.exp (2 * Real.pi * Complex.I * l / k))\n        volume volume)\n    {w : ℝ → ℝ} (ψ φ : BosonicFockSpace)\n    (hint : IntegrableOn (fun z : ℂ ↦\n        (w (‖z‖ ^ 2) * genHypergeomReal α β (‖z‖ ^ 2) : ℂ) *\n          ⟪ψ, hypergeomCoherentState α β z⟫_ℂ * ⟪hypergeomCoherentState α β z, φ⟫_ℂ) D)\n    (hres : (1 / Real.pi : ℂ) * ∫ z in D,\n        (w (‖z‖ ^ 2) * genHypergeomReal α β (‖z‖ ^ 2) : ℂ) *\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

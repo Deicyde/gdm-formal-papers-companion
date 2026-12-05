@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section IV (Slater strong duality): `IsP1SlaterPoint`, `strong_duality_p1_of_slater`, `p1OptVal_eq_p1DualOptVal_of_slater`.” GDM's correspondence table lists it as: Sections IV & IV-A (Eqs. (11)–(16)); Sections IV & IV-A (Lemma 1, Eq. (13); Eqs. (18)–(21)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.p1OptVal_eq_p1DualOptVal_of_slater",
+        "module": "Papers.arxiv_2210_16716.PrimalSolution"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.p1OptVal_eq_p1DualOptVal_of_slater",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L849-L863",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/PrimalSolution.lean"
+          },
+          "snippet": {
+            "line": 849,
+            "text": "theorem p1OptVal_eq_p1DualOptVal_of_slater {NID NEH M L : ℕ} (NS : ℕ)\n    (hNS : 1 < NS) (hL : 0 < L)\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    {theta : ℝ} (hcos : Real.cos theta ≠ 0) {alpha : ℂ} (halpha : alpha ≠ 0)\n    {sigmaSSq sigmaIDSq P GammaEH GammaS : ℝ}\n    (hsigmaS : 0 < sigmaSSq) (hsigmaID : 0 < sigmaIDSq) (hGammaS : 0 < GammaS)\n    (hill_all : ∀ S ∈ p1SchurFeasible NS H_EH theta alpha L sigmaSSq P GammaEH GammaS,\n      0 < (((targetResponse NS M theta)ᴴ * targetResponse NS M theta * S).trace).re)\n    (hslater : ∃ S₀, IsP1SlaterPoint NS H_EH theta alpha L sigmaSSq P GammaEH GammaS S₀) :\n    p1OptVal NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P GammaEH GammaS =\n      p1DualOptVal NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P GammaEH GammaS := by"
+          }
+        }
+      }
+    }
+  ]
+}

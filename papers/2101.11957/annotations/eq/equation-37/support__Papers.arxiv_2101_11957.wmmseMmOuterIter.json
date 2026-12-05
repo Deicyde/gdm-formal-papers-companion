@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.wmmseMmOuterIter",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.wmmseMmOuterIter",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1426-L1432"
+          },
+          "snippet": {
+            "line": 1426,
+            "text": "noncomputable def wmmseMmOuterIter {Nt K : ℕ} (hNt : 0 < Nt) (hK : 0 < K) (ρ : ℝ)\n    (μ : Fin K → ℝ) (hcheck : Fin K → Fin Nt → ℂ) (a : Fin Nt → ℂ) (Pt : ℝ)\n    (innerSteps : ℕ) (P₀ : Matrix (Fin Nt) (Fin K) ℂ) : ℕ → Matrix (Fin Nt) (Fin K) ℂ\n  | 0 => P₀\n  | t + 1 =>\n      wmmseMmOuterStep hNt hK ρ μ hcheck a Pt innerSteps\n        (wmmseMmOuterIter hNt hK ρ μ hcheck a Pt innerSteps P₀ t)"
+          }
+        }
+      }
+    }
+  ]
+}

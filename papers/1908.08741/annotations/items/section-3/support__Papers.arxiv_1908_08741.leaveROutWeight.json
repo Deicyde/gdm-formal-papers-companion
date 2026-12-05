@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Section 3 (`pglpm190808-evidence_vs_scores.tex`, lines 1149–1156): `leaveROutLogScore`, `leaveROut_oneStep_expansion`, `leaveROutWeight`, `logLikelihood_eq_weighted_leaveROutLogScore`, and `leaveROutWeight_one_eq`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.leaveROutWeight",
+        "module": "Papers.arxiv_1908_08741.KFoldGeneralization"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.leaveROutWeight",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L214-L230"
+          },
+          "snippet": {
+            "line": 214,
+            "text": "noncomputable def leaveROutWeight {α : Type*} (r : ℕ) (S U : Finset α) : ℝ :=\n  if h : 1 ≤ r ∧ S.Nonempty then\n    let _ := Classical.decEq α\n    (if S = U then 1 else 0) +\n      (Nat.choose S.card (min r S.card) : ℝ)⁻¹ *\n        ∑ A ∈ (S.powersetCard (min r S.card)).attach,\n          have : (S \\ A.1).card < S.card := by\n            have hA := Finset.mem_powersetCard.mp A.2\n            have hpos : 0 < A.1.card := by\n              rw [hA.2]\n              exact lt_min (by omega) (Finset.card_pos.mpr h.2)\n            rw [Finset.card_sdiff_of_subset hA.1]\n            omega\n          leaveROutWeight r (S \\ A.1) U\n  else\n    0\ntermination_by S.card"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

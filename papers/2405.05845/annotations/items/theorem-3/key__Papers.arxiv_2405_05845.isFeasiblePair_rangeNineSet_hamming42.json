@@ -1,0 +1,59 @@
+{
+  "note": "GDM's docstring says: “Combining Theorem 3 (`C_3({0, ..., 8}) = 2`) with the $[4, 2]_3$ Hamming feasible pair $(2, 1/2)$ yields the $\\{0, 1, 2, 3, 4, 5, 6, 7, 8\\}$” GDM's correspondence table lists it as: **Section III-B, Def. 2**, **Example 2**, **Lemma 1**, **Theorem 3**, **Section IV** complexity evaluations.",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.07625, 0.91162, 0.41721, 0.0303]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.50654, 0.09512, 0.41721, 0.03283]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.isFeasiblePair_rangeNineSet_hamming42",
+        "module": "Papers.arxiv_2405_05845.AmalgamatedHamming"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.isFeasiblePair_rangeNineSet_hamming42",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L762-L766",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2405.05845/Papers/arxiv_2405_05845/AmalgamatedHamming.lean"
+          },
+          "snippet": {
+            "line": 762,
+            "text": "theorem isFeasiblePair_rangeNineSet_hamming42 :\n    IsFeasiblePair rangeNineSet 2 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

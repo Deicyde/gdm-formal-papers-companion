@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.eq_optimalWeight_of_eval_midpoint",
+        "module": "Papers.arxiv_2010_00867.OptimalWeights"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.eq_optimalWeight_of_eval_midpoint",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L481-L529"
+          },
+          "snippet": {
+            "line": 481,
+            "text": "theorem eq_optimalWeight_of_eval_midpoint {x₀ h : ℝ} {j : ℤ} {r a b : ℕ} {c : ℕ → ℝ}\n    (hr : 1 ≤ r) (hra : r ≤ a) (harb : a - r ≤ b) (hbr : b ≤ r - 1) (hh : h ≠ 0)\n    (hc : ∀ f : ℝ → ℝ, ContDiff ℝ ⊤ f →\n      (stencilPoly f x₀ h j a b).eval (gridMidpoint x₀ h j) =\n        ∑ k ∈ Finset.Icc (b - (a - r)) b,\n          c k * (stencilPoly f x₀ h j r k).eval (gridMidpoint x₀ h j)) :\n    ∀ k ∈ Finset.Icc (b - (a - r)) b, c k = optimalWeight r a b k := by"
+          }
+        }
+      }
+    }
+  ]
+}

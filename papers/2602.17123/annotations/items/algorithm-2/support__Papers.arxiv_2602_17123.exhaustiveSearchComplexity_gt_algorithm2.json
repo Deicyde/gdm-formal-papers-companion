@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…xponential complexity separation against exhaustive search: for any grid size `G_v ≥ 2`, `algorithm2Complexity` is strictly smaller than `exhaustiveSearchComplexity Gv K M` once `K` is sufficiently large relative to `(N₂, N₁, N, ε₁, ε₂, ε₃)`.” GDM's correspondence table lists it as: Algorithms 1–3 Trajectory Witnesses. GDM's formalization notes: ### 2. Theorem 7 (Section III-F, Algorithm 2): Suboptimal Coordinatewise-Optimal Stationary Schedules Under Energy-Budget Coupling ¶ **Source location**: `arXiv:2602.17123v1`, Section III-F, Theorem 7 (`main.tex:531–533`, following Algorithm 2). ¶ **Statement in source**: Theorem 7 states that the alternating optimization method (Algorithm 2) converges to the optimal solution within a finite number of iterations. ¶ **Note**: Even when every block subproblem of Algorithm 2 is solved to exact **global optimality** — transmit power control (11), passive STAR-RIS beamforming (13) over all `StarRisConfig` configurations as well as its full SDP relaxation (15) and exact rank-1 Algorithm 1 (18) for every penalty parameter `ν > 0`, closed-form local CPU frequency (21), BS computation allocation (24), and the auxiliary update (30) — the non-separable per-user energy budget constraint `E_{l,k}(f_{l,k}) + E_{c,k}(p_k, Γ) ≤ E_{k,max}` couples the local CPU frequency block `f_l` and transmit power block `p`. At a feasible point where this energy budget is active, fixing `f_l` forbids any increase in `p` (since `E_{c,k}` is strictly increasing in `p_k`), while fixing `p` locks `f_l` at its energy-limited upper bound; yet jointly decreasing `f_l` and increasing `p` along the energy boundary strictly reduces the total service latency. ¶ **Formal counterexample**: Verified in [`counterexample_theorem7_suboptimal_stationary`](Papers/arxiv_2602_17123/ErrataTheorem7.lean) (also re-exported by [`Errata.lean`](Papers/arxiv_2602_17123/Errata.lean)) on the single-user single-element network `errataNetwork` (`K = 1, N = 1`, `h_{d,0} = h_r = h_{I,0} = 1`, `f_{0,max} = 2`, `P_{0,max} = 4`, `E_{0,max} = 31/16`, all other physical and budget parameters `1`): the constant trajectory at `f_l = 5/4`, `p = 3/4`, `cfg = StarRisConfig.reflectingOnly 1` (attaining the global channel-gain maximum `4`), `f_s = 1` has tight total energy `25/16 + 6/16 = 31/16` and constant worst-case service latency `23/10 = 2.3`. It satisfies `Algorithm2Iterate` for all `n : ℕ`, achieves the exact global minimum `23/10` over all `StarRisConfig 1` configurations and over the full SDP relaxation (15), and is realized as a constant rank-1 `Algorithm1Iterate` trajectory for every `ν > 0`. Meanwhile, the jointly feasible schedule `sOpt` (`f_l = 1`, `p = 15/4`, `cfg = StarRisConfig.reflectingOnly 1`, `f_s = 1`, total energy `16/16 + 15/16 = 31/16`) achieves strictly lower worst-case service latency `9/4 = 2.25 < 23/10`. ¶ `algorithm2_schedule_feasible`, `algorithm2_latency_antitone`, and `algorithm2_latency_bddBelow`: feasibility preservation, monotone non-increasing descent of worst-case service latency, and boundedness below by `w_0 / f_{0,max}`. ¶ `algorithm2_latency_tendsto` and `algorithm2_epsilon_stationary`: convergence of the worst-case service latency sequence to its infimum as `n → ∞` and finite-iteration `ε`-stationarity (`T_{max}^{(n)} - T_{max}^{(n+1)} < ε`) for every `ε > 0`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.exhaustiveSearchComplexity_gt_algorithm2",
+        "module": "Papers.arxiv_2602_17123.ConvergenceComplexity"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.exhaustiveSearchComplexity_gt_algorithm2",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L672-L710",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2602.17123/Papers/arxiv_2602_17123/ConvergenceComplexity.lean"
+          },
+          "snippet": {
+            "line": 672,
+            "text": "theorem exhaustiveSearchComplexity_gt_algorithm2 {Gv : ℕ} (hGv : 2 ≤ Gv)\n    (N₂ N₁ N M : ℕ) {ε₁ ε₂ ε₃ : ℝ}\n    (hε₁ : 0 < ε₁ ∧ ε₁ < 1) (hε₂ : 0 < ε₂ ∧ ε₂ < 1) (hε₃ : 0 < ε₃ ∧ ε₃ < 1) :\n    ∃ K₀ : ℕ, ∀ K : ℕ, K₀ ≤ K →\n      algorithm2Complexity N₂ N₁ K N ε₁ ε₂ ε₃ < exhaustiveSearchComplexity Gv K M := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

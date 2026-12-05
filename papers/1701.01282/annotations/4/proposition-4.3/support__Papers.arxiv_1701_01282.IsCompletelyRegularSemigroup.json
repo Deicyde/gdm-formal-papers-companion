@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…semigroup $F$ (without order) is *completely regular* if $a = a^2 * x * a^2$ for every $a \\in F$ (Section 4, Proposition 4.3, lines 556–574).” GDM's correspondence table lists it as: Proposition 4.3 (`L556-574`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.IsCompletelyRegularSemigroup",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.IsCompletelyRegularSemigroup",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L575-L576",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/Defs.lean"
+          },
+          "snippet": {
+            "line": 575,
+            "text": "def IsCompletelyRegularSemigroup (F : Type*) [Semigroup F] : Prop :=\n  ∀ a : F, ∃ x : F, a = (a * a) * x * (a * a)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

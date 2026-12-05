@@ -1,0 +1,49 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.51273, 0.88671, 0.42708, 0.0477]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.05903, 0.07751, 0.44097, 0.37649]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedMajorant",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedMajorant",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L947-L954"
+          },
+          "snippet": {
+            "line": 947,
+            "text": "noncomputable def sharedMajorant {Nt K : ℕ} (hNt : 0 < Nt) (hK : 0 < K) (ρ : ℝ)\n    (μ w : Fin K → ℝ) (g : Fin K → ℂ) (hcheck : Fin K → Fin Nt → ℂ) (a : Fin Nt → ℂ)\n    (Pt : ℝ) (pv pv₀ : Fin (K * Nt) → ℂ) : ℝ :=\n  let Q := sharedQuadMat ρ μ w g hcheck a Pt\n  let q_rep := sharedLinVec ρ μ w g hcheck\n  let lamMax := sharedMaxEig hNt hK ρ μ w g hcheck a Pt\n  2 * RCLike.re (star pv ⬝ᵥ (Q - (lamMax : ℂ) • 1) *ᵥ pv₀ - star q_rep ⬝ᵥ pv) +\n    2 * lamMax * Pt - Matrix.hermQuadForm Q pv₀"
+          }
+        }
+      }
+    }
+  ]
+}

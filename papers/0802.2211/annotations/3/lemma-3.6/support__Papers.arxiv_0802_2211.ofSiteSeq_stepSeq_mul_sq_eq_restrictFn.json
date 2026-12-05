@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…xact factorization `T_1(q) = R (oddStepSq (I q))` for every skew-symmetric sequence `q` (Corollary 3.3 `\\label{l.13.1}` & Lemma 3.6 `\\label{A.3}`).” GDM's correspondence table lists it as: Fractional step multiplier `sgn(x)` & `s_j φ²` (`Lemma 3.6`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.ofSiteSeq_stepSeq_mul_sq_eq_restrictFn",
+        "module": "Papers.arxiv_0802_2211.LatticeNonlinearitySmoothness"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.ofSiteSeq_stepSeq_mul_sq_eq_restrictFn",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L526-L538",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/LatticeNonlinearitySmoothness.lean"
+          },
+          "snippet": {
+            "line": 526,
+            "text": "theorem ofSiteSeq_stepSeq_mul_sq_eq_restrictFn (N : ℕ) {s : ℝ} (hs1 : 1 / 2 < s)\n    (hs2 : s < 5 / 2) {q : WeightedSeq N s 0}\n    (hq : ∀ j : LatticeIdx N, toSiteSeq q (reflectIdx N j) = -toSiteSeq q j) :\n    ofSiteSeq N s 0 (fun j ↦ stepSeq j.1 * (toSiteSeq q j) ^ 2) =\n      restrictFn N s 0 hs1 le_rfl (oddStepSq hs1 hs2 (interpSeq N s 0 q)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

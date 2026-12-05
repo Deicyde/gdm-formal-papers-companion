@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Section II-A and Section II-B (lines 46–66, equations (2)–(5)): `modBpdnObj`, `IsModBpdnGlobalMin`, `IsUniqueModBpdnGlobalMin`, `IsModBpdnSupportMin`, `IsUniqueModBpdnSupportMin`, `existsUnique_isModBpdnSupportMin`, `restrictedModBpdnMin`, `genieLSOn`, `genieLS`, `norm_genieLS_sub_le`, `norm_toLp2_genieLS_sub_le`, `no…” GDM's correspondence table lists it as: Section II-A & II-B: Modified-BPDN objective & support-restricted minimizer $\\tilde{b}$ (eqs. (2)–(4)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.IsUniqueModBpdnGlobalMin",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.IsUniqueModBpdnGlobalMin",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L158-L160",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0910.1623/Papers/arxiv_0910_1623/RestrictedMinimizer.lean"
+          },
+          "snippet": {
+            "line": 158,
+            "text": "def IsUniqueModBpdnGlobalMin [Fintype I] [Fintype J] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T : Finset J) (γ : ℝ) (y : I → 𝕜) (bHat : J → 𝕜) : Prop :=\n  IsModBpdnGlobalMin A T γ y bHat ∧ ∀ b : J → 𝕜, IsModBpdnGlobalMin A T γ y b → b = bHat"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

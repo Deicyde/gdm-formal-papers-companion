@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…ounterexample at `a = 1 / 2` showing that the printed formula `(π / 2) tan(π a / 2)` in Eq. (46) (`preprint_pre.tex:452-454`) disagrees with the actual transformed growth factor `|d̃₂| = (π a / 2) / sin(π a / 2)` produced by Eqs.” GDM's correspondence table lists it as: Section III.B (`preprint_pre.tex:428–543`, Eqs. (43)–(46)). GDM's formalization notes: ### 3. Symmetric Single-Tip Transformed Growth Factor (Eq. (46), `preprint_pre.tex:452-454`) ¶ **Compiled source statement**: In Eq. (46) (`preprint_pre.tex:452-454`), substituting the symmetric single-tip data ($N = 3$, $a_1 = -a$, $a_2 = 0$, $a_3 = a$, $d_2 = -1$, $d_1 = d_3 = 1/2$) into Eq. (39) (`preprint_pre.tex:409`) and Eq. (40) (`preprint_pre.tex:414`), the text writes $$\\tilde{d}(t) = \\frac{\\pi}{2} \\tan\\!\\left[\\frac{\\pi}{2} a(t)\\right] = \\frac{\\pi}{2}\\frac{\\tilde{a}(t)}{\\sqrt{1 - \\tilde{a}^2(t)}}.$$",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.errata_symmetric_growth_factor_counterexample",
+        "module": "Papers.arxiv_1107_1915.InterfaceExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.errata_symmetric_growth_factor_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L524-L549",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/InterfaceExamples.lean"
+          },
+          "snippet": {
+            "line": 524,
+            "text": "theorem errata_symmetric_growth_factor_counterexample :\n    symmetricSingleTipGrowthFactorPrinted (1 / 2) ≠\n      symmetricSingleTipGrowthFactorActual (1 / 2) ∧\n    symmetricSingleTipGrowthFactorPrinted (1 / 2) ≠\n      -transformedGrowthFactorVec ![-(1 / 2), 0, 1 / 2] ![1 / 2, -1, 1 / 2] 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

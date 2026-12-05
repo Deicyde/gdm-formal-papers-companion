@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README says: “[`Papers/arxiv_1109_0217/Shrinkage.lean`](Papers/arxiv_1109_0217/Shrinkage.lean) — Section II (Eqs. (1)–(5)): tight-frame analysis transforms (`IsTightFrameAnalysis`, equivalence with `Matrix.IsTightFrameMatrix` and `InnerProductSpace.IsTightFrame`, perfect reconstruction $\\mathcal{A}^T \\mathcal{A} = I$, Parseval iden…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.weightedL1ProximalObj_le_forall_iff_eq_vecSoftThreshold",
+        "module": "Papers.arxiv_1109_0217.Shrinkage"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.weightedL1ProximalObj_le_forall_iff_eq_vecSoftThreshold",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L742-L760"
+          },
+          "snippet": {
+            "line": 742,
+            "text": "theorem weightedL1ProximalObj_le_forall_iff_eq_vecSoftThreshold {M : Type*} [Fintype M]\n    {lam w z : M → ℝ} (hlam : ∀ k : M, 0 ≤ lam k) :\n    (∀ v : M → ℝ, weightedL1ProximalObj lam w z ≤ weightedL1ProximalObj lam w v) ↔\n      z = vecSoftThreshold lam w := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

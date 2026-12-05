@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Section II-B & Section III: Standard BPDN ($T = \\emptyset$), known support ($\\Delta = \\emptyset$), $\\gamma^*$, formalization note & real/complex witnesses (eqs. (11)–(13))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.criticalGamma",
+        "module": "Papers.arxiv_0910_1623.BpdnComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.criticalGamma",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L337-L340"
+          },
+          "snippet": {
+            "line": 337,
+            "text": "noncomputable def criticalGamma [Fintype I] [DecidableEq I] [Fintype J] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T Δ : Finset J) (y : I → 𝕜) : ℝ :=\n  ‖Aᴴ *ᵥ (y - colSubmatrix A (T ∪ Δ) *ᵥ genieLSOn A (T ∪ Δ) y)‖ /\n    (1 - maxOffSupportERC A T Δ)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

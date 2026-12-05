@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.thm38_cycleGraph_four_counterexample",
+        "module": "Papers.arxiv_1308_3427.DistanceSignlessBounds"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.thm38_cycleGraph_four_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L581-L605"
+          },
+          "snippet": {
+            "line": 581,
+            "text": "theorem thm38_cycleGraph_four_counterexample :\n    (SimpleGraph.cycleGraph 4).Connected ∧\n      Antitone (SimpleGraph.cycleGraph 4).transmission ∧\n      (SimpleGraph.cycleGraph 4).distSignlessLapSpectralRadius =\n        distHongYouBound (SimpleGraph.cycleGraph 4) 1 ∧\n      (SimpleGraph.cycleGraph 4).distSignlessLapSpectralRadius = 8 ∧\n      SimpleGraph.cycleGraph 4 ≠ ⊤ ∧\n      ¬ Nonempty (SimpleGraph.cycleGraph 4 ≃g SimpleGraph.completeGraph (Fin 4)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

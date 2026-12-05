@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 3.3, Figure 1 & Appendix D.1”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.representsChain_composeChain_arcRTF_and_length_le",
+        "module": "Papers.arxiv_2609_29597.ContinuousAndTaxonomy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.representsChain_composeChain_arcRTF_and_length_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L714-L733",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/ContinuousAndTaxonomy.lean"
+          },
+          "snippet": {
+            "line": 714,
+            "text": "theorem representsChain_composeChain_arcRTF_and_length_le (I : RoutingInstance C)\n    (hI : I.IsWellPosed) {u v : Vertex C} (huv : (u, v) ∈ I.arcs) {βα : List (ℝ × ℝ)}\n    (hβα : RepresentsChain βα (I.arcATF u v)) (hlen : βα.length ≤ I.bpBound) :\n    MeetsDomainHyp (I.vertexRTF v) (I.arcATF u v) ∧\n      RepresentsChain (composeChain (I.vertexRTFChain v) βα) (I.arcRTF u v) ∧\n      (composeChain (I.vertexRTFChain v) βα).length ≤ I.bpBound + 3 ∧\n      composeEventCount (I.vertexRTFChain v) βα ≤ I.bpBound + 3 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

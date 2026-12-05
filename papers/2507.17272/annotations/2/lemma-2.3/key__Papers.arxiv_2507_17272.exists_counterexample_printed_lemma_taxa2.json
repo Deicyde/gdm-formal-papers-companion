@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.exists_counterexample_printed_lemma_taxa2",
+        "module": "Papers.arxiv_2507_17272.Preliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.exists_counterexample_printed_lemma_taxa2"
+          },
+          "destination": {
+            "fragment": "L437-L453"
+          },
+          "snippet": {
+            "line": 437,
+            "text": "theorem exists_counterexample_printed_lemma_taxa2 :\n    ∃ (a : ℕ → ℝ) (Γ : ℝ) (ℓ : ℕ),\n      0 < Γ ∧ 1 ≤ ℓ ∧ (∀ k, 0 ≤ a k) ∧\n        (∀ k ∈ Finset.Icc 1 ℓ, Γ * (a k) ^ 2 ≤ a k - a (k + 1)) ∧\n        ¬ (a ℓ ≤ a 0 / (1 + (ℓ : ℝ) * Γ * a 0)) ∧\n        ¬ (a ℓ < 1 / (Γ * (ℓ : ℝ))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

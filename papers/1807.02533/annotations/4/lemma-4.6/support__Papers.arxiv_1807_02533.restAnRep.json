@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Proposition 4.1, Lemma 4.6: `restAnRep`, `restPAnRep`, `restAnRep_natural`, `restPAnRep_natural`, `restAnRepNatTrans`, `restPAnRepNatTrans`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.restAnRep",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.restAnRep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L530-L555"
+          },
+          "snippet": {
+            "line": 530,
+            "text": "noncomputable def restAnRep (A : CAlg.{u}) : AnRep.{u, v} A ⥤ OCP.{u, v} A where\n  obj R := ⟨R.base, compCP (adjointActionCP R.anchor.adjoint) (cpOfStarAlgHom R.rep)⟩\n  map {R S} T :=\n    { toCLM := T.baseHom\n      comm := fun a ↦ by\n        change T.baseHom.comp (adjointActionCP R.anchor.adjoint (R.rep a)) =\n          (adjointActionCP S.anchor.adjoint (S.rep a)).comp T.baseHom\n        rw [adjointActionCP_apply, adjointActionCP_apply,\n          ContinuousLinearMap.adjoint_adjoint, ContinuousLinearMap.adjoint_adjoint]\n        calc T.baseHom.comp (R.anchor.adjoint.comp ((R.rep a).comp R.anchor))\n            = (T.baseHom.comp R.anchor.adjoint).comp ((R.rep a).comp R.anchor) := by\n                simp only [ContinuousLinearMap.comp_assoc]\n          _ = (S.anchor.adjoint.comp T.hilbertHom).comp ((R.rep a).comp R.anchor) := by\n                rw [T.anchor_adjoint_comm]\n          _ = S.anchor.adjoint.comp ((T.hilbertHom.comp (R.rep a)).comp R.anchor) := by\n                simp only [ContinuousLinearMap.comp_assoc]\n          _ = S.anchor.adjoint.comp (((S.rep a).comp T.hilbertHom).comp R.anchor) := by\n                rw [T.intertwine a]\n          _ = S.anchor.adjoint.comp ((S.rep a).comp (T.hilbertHom.comp R.anchor)) := by\n                simp only [ContinuousLinearMap.comp_assoc]\n          _ = S.anchor.adjoint.comp ((S.rep a).comp (S.anchor.comp T.baseHom)) := by\n                rw [T.anchor_comm]\n          _ = (S.anchor.adjoint.comp ((S.rep a).comp S.anchor)).comp T.baseHom := by\n                simp only [ContinuousLinearMap.comp_assoc] }\n  map_id _ := rfl\n  map_comp _ _ := rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

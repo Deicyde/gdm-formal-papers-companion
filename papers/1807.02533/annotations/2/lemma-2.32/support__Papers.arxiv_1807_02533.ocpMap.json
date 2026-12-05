@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “…ullback functor $\\mathbf{OCP}_f : \\mathbf{OCP}(\\mathcal{A}) \\to \\mathbf{OCP}(\\mathcal{A}')$ for a $^*$-homomorphism $f : \\mathcal{A}' \\to \\mathcal{A}$ (Lemma 2.32).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.ocpMap",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.ocpMap"
+          },
+          "destination": {
+            "fragment": "L1029-L1033"
+          },
+          "snippet": {
+            "line": 1029,
+            "text": "noncomputable def ocpMap {A' A : CAlg.{u}} (f : A' ⟶ A) : OCP.{u, v} A ⥤ OCP.{u, v} A' where\n  obj X := ⟨X.space, compCP X.map (cpOfStarAlgHom f)⟩\n  map {_X _Y} T := let f' : A' →⋆ₐ[ℂ] A := f; ⟨T.toCLM, fun a' ↦ T.comm (f' a')⟩\n  map_id _ := rfl\n  map_comp _ _ := rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

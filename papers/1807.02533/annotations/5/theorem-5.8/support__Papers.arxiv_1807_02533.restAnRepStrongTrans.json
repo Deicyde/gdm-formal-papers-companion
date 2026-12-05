@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…rest` promoted to a `StrongTrans` on `LocallyDiscrete CAlgᵒᵖ ⥤ᵒᵖᴸ Cat` for the 2-categorical adjunction in Theorem 5.8.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.restAnRepStrongTrans",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.restAnRepStrongTrans",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L622-L631",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/AnchoredRep.lean"
+          },
+          "snippet": {
+            "line": 622,
+            "text": "noncomputable def restAnRepStrongTrans :\n    Oplax.StrongTrans AnRepFunctor.{u, v}.toOplaxFunctor' OCPFunctor.{u, v}.toOplaxFunctor' :=\n  strongTransOfStrictNatTrans (F := OCPFunctor.{u, v}) (G := AnRepFunctor.{u, v})\n    (fun A ↦ (restAnRep A.unop).toCatHom)\n    (fun {A B} f ↦ by\n      apply Cat.ext\n      change ((anRepMap f.unop).toCatHom ≫ (restAnRep B.unop).toCatHom).toFunctor =\n        ((restAnRep A.unop).toCatHom ≫ (ocpMap f.unop).toCatHom).toFunctor\n      rw [Cat.Hom.comp_toFunctor, Cat.Hom.comp_toFunctor]\n      exact (restAnRep_natural.{u, v} f.unop).symm)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

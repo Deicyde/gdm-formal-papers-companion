@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 2, lines 804–807 and Theorem 3 / Eq. (2.8) (lines 830–849): `modifiedDirichletGenFunC_functional_eq`, `modifiedDirichletEulerPolyC_binomial_expansion`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedDirichletGenFunC_functional_eq",
+        "module": "Papers.arxiv_1201_5490.ComplexGeneratingFunctions"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedDirichletGenFunC_functional_eq"
+          },
+          "destination": {
+            "fragment": "L735-L746",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ComplexGeneratingFunctions.lean"
+          },
+          "snippet": {
+            "line": 735,
+            "text": "theorem modifiedDirichletGenFunC_functional_eq {d : ℕ} (χ : DirichletCharacter ℂ d)\n    (t x q : ℂ) {q_α w : ℂ} (hq0 : q_α ≠ 0) :\n    modifiedDirichletGenFunC χ t x q q_α w =\n      Complex.exp (t * complexQBracket q_α x) *\n        modifiedDirichletGenFunC χ (q_α ^ x * t) 0 q q_α w := by"
+          }
+        }
+      }
+    }
+  ]
+}

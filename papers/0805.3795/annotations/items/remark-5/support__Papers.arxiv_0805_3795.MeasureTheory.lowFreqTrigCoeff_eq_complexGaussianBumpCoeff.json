@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Corollary 7 on `[a, b]` and dyadic frequency consequence (via Remark 5, lines 1278–1319): `MeasureTheory.exists_lowFreqTrig_interval_lt`, `MeasureTheory.exists_dyadic_lowFreqTrig_interval_lt`, `MeasureTheory.lowFreqTrigCoeff`, `MeasureTheory.lowFreqTrigCoeff_eq_complexGaussianBumpCoeff`, `MeasureTheory.exists_lowFreqT…” GDM's correspondence table lists it as: §2 (Remark 4, Remark 5), §4 (4D non-density), §5 (flows & Corollary 9).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.lowFreqTrigCoeff_eq_complexGaussianBumpCoeff",
+        "module": "Papers.arxiv_0805_3795.LowFrequencyTrig"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.lowFreqTrigCoeff_eq_complexGaussianBumpCoeff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1023-L1075",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0805.3795/Papers/arxiv_0805_3795/LowFrequencyTrig.lean"
+          },
+          "snippet": {
+            "line": 1023,
+            "text": "theorem lowFreqTrigCoeff_eq_complexGaussianBumpCoeff\n    (f : Lp ℂ 2 (volume : Measure ℝ))\n    (hf₂ : MemLp (fun x : ℝ ↦\n      (gaussianConvLp (paperFourierTransformLp.symm f) : ℝ → ℂ) x *\n        (Real.exp (x ^ 2 / 2) : ℂ)) 2 volume)\n    (N : ℕ) (t : ℝ) (n : Fin (N + 1)) :\n    lowFreqTrigCoeff f N t n =\n      complexGaussianBumpCoeff (gaussianConvLp (paperFourierTransformLp.symm f)) N t n := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

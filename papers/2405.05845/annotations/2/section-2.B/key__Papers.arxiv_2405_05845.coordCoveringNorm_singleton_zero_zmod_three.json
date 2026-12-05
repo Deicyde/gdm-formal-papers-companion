@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.coordCoveringNorm_singleton_zero_zmod_three",
+        "module": "Papers.arxiv_2405_05845.AmalgamatedBridge"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.coordCoveringNorm_singleton_zero_zmod_three",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L235-L242"
+          },
+          "snippet": {
+            "line": 235,
+            "text": "theorem coordCoveringNorm_singleton_zero_zmod_three :\n    InformationTheory.coordCoveringNorm ({0} : Set (Fin 1 → ZMod 3)) 0 = ⊤ := by"
+          }
+        }
+      }
+    }
+  ]
+}

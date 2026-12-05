@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.not_summable_modifiedDirichletLSeriesC_witnesses",
+        "module": "Papers.arxiv_1201_5490.ComplexLCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.not_summable_modifiedDirichletLSeriesC_witnesses"
+          },
+          "destination": {
+            "fragment": "L117-L130"
+          },
+          "snippet": {
+            "line": 117,
+            "text": "theorem not_summable_modifiedDirichletLSeriesC_witnesses (s : ℂ) :\n    (IsPRootOfUnity 3 (1 : ℂ) ∧ ¬ Summable fun m : ℕ ↦ (-1 : ℂ) ^ m * (1 : ℂ) ^ m *\n      (1 : DirichletCharacter ℂ 1) m * complexQBracket (1 / 2 : ℂ) (1 + m) ^ (-s)) ∧\n    (IsPRootOfUnity 5 (1 : ℂ) ∧ quadCharModThree.IsPrimitive ∧ ¬ Summable fun m : ℕ ↦\n      (-1 : ℂ) ^ m * (1 : ℂ) ^ m * quadCharModThree m *\n      complexQBracket (1 / 2 : ℂ) (1 + m) ^ (-s)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

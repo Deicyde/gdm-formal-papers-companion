@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Discrete splitting & smoothing (`Remarks 3.5`–`3.7`, `Lemma 3.8`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.norm_cast_fromRescaledFourier_sub_le",
+        "module": "Papers.arxiv_0802_2211.SobolevDiscreteOperators"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.norm_cast_fromRescaledFourier_sub_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L713-L733"
+          },
+          "snippet": {
+            "line": 713,
+            "text": "theorem norm_cast_fromRescaledFourier_sub_le (N : ℕ) {s σ a s₁ : ℝ} (ha : 0 ≤ a)\n    (hs0 : 0 ≤ s₁) (hs2 : s₁ ≤ 2) (z : PhaseSpace N (s + s₁) σ) :\n    ‖phaseCast N (s + s₁) σ s σ (fromRescaledFourier N (s + s₁) σ a ha z - z)‖ ≤\n      a * (latticeSpacing N) ^ s₁ * ‖z‖ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Theorem 2, Appendix B & Eq. (25) counterexamples” GDM's formalization notes: ### 2. Index Typo in the Rolling-Disk Momentum Formula (`Eq. (25)` / `eq:p`, `main.tex:301`) ¶ **Source statement**: For the reduced rolling-disk Lagrangian (`main.tex:296`) $$l(\\theta, \\dot{\\theta}, \\xi^1, \\xi^2, \\xi^3) = \\frac{1}{2} I \\dot{\\theta}^2 + \\frac{1}{2} J (\\xi^1)^2 + \\frac{1}{2} m \\bigl((-y\\xi^1 + \\xi^2)^2 + (x\\xi^1 + \\xi^3)^2\\bigr),$$ `Eq. (25)` (`main.tex:301`, `\\label{eq:p}`) writes $$p_2 = \\frac{\\partial l}{\\partial \\Omega^1} = \\frac{\\partial l}{\\partial \\xi^1} = J\\xi^1 - my(-y\\xi^1 + \\xi^2) + mx(x\\xi^2 + \\xi^3).$$ ¶ [`UniqueDynamicsCounterexamples.lean`](Papers/arxiv_2410_15201/UniqueDynamicsCounterexamples.lean): `fderiv_paperReducedRollingDiskLagrangian_zero` computes the exact partial derivative, `paperEq22Printed_sub_fderiv` proves the exact discrepancy $m x^2 (\\xi^2 - \\xi^1)$, and `paperEq22Printed_counterexample` evaluates both at $I = J = m = 1$, $q = (0, 0, 1, 0)$, $\\dot{\\theta} = 0$, $\\xi = (0, 1, 0)$ (giving $0$ vs. $1$). (The Lean identifiers retain `Eq22` for stability while referring to `Eq. (25)` / `\\label{eq:p}`.)",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.nonuniqueness_constPerturbedFrame_unit",
+        "module": "Papers.arxiv_2410_15201.UniqueDynamicsCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.nonuniqueness_constPerturbedFrame_unit",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L363-L378"
+          },
+          "snippet": {
+            "line": 363,
+            "text": "theorem nonuniqueness_constPerturbedFrame_unit (I J : ℝ) (q v : ℝ → Fin 2 → ℝ) (t : ℝ) (i : Fin 2) :\n    constPerturbedFrame 1 ≠ constPerturbedFrame 0 ∧\n      (HasDerivAt (fun s ↦ velPartial\n          (reducedLagrangian (kineticProdLagrangian I J) (constPerturbedFrame 1)) i (q s) (v s))\n        (∑ j : Fin 2, ∑ m : Fin 2,\n          structureCoeff (constPerturbedFrame 1) j i m (q t) *\n            velPartial (reducedLagrangian (kineticProdLagrangian I J) (constPerturbedFrame 1))\n              m (q t) (v t) * v t j +\n          directionalDeriv (frameVec (constPerturbedFrame 1) i)\n            (fun y ↦ reducedLagrangian (kineticProdLagrangian I J) (constPerturbedFrame 1)\n              (y, v t)) (q t)) t ↔\n        HasDerivAt (fun s ↦ velPartial\n          (reducedLagrangian (kineticProdLagrangian I J) (constPerturbedFrame 1)) i (q s) (v s))\n        0 t) :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

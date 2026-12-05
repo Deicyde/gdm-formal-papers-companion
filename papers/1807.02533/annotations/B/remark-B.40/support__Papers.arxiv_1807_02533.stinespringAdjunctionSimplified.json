@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…implified 2-categorical adjunction $\\mathbf{Stine} \\dashv \\mathbf{rest}$ via `adjunctionFunctorCatOfPointwise` (Remark B.40).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stinespringAdjunctionSimplified",
+        "module": "Papers.arxiv_1807_02533.StinespringAdjunction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stinespringAdjunctionSimplified"
+          },
+          "destination": {
+            "fragment": "L1102-L1115",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringAdjunction.lean"
+          },
+          "snippet": {
+            "line": 1102,
+            "text": "noncomputable def stinespringAdjunctionSimplified :\n    Bicategory.Adjunction\n      (B := LocallyDiscrete CAlg.{u}ᵒᵖ ⥤ᵒᵖᴸ Cat.{max u v, max u v + 1})\n      stinespringOplaxSimplified.{u, v} restAnRepStrongTrans.{u, v}.toOplax :=\n  adjunctionFunctorCatOfPointwise (F := OCPFunctor.{u, v}) (G := AnRepFunctor.{u, v})\n    (fun A ↦ (restAnRep A.unop).toCatHom)\n    (fun {A B} f ↦ by\n      apply Cat.ext\n      change ((anRepMap f.unop).toCatHom ≫ (restAnRep B.unop).toCatHom).toFunctor =\n        ((restAnRep A.unop).toCatHom ≫ (ocpMap f.unop).toCatHom).toFunctor\n      rw [Cat.Hom.comp_toFunctor, Cat.Hom.comp_toFunctor]\n      exact (restAnRep_natural.{u, v} f.unop).symm)\n    (fun A ↦ (stineFunctor.{u, v} A.unop).toCatHom)\n    (fun A ↦ (stineAdjunction.{u, v} A.unop).toCat)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

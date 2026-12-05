@@ -1,0 +1,55 @@
+{
+  "id": "definition-B.18",
+  "kind": "definition",
+  "note": "GDM's module doc says: “Definitions B.1, B.9, B.14, B.18, Notation B.21, Definition B.22: mapped onto Mathlib `CategoryTheory.Oplax.OplaxTrans`, `CategoryTheory.Oplax.StrongTrans`, `Oplax.OplaxTrans.Modification`, `Oplax.OplaxTrans.OplaxFunctor.bicategory`, and `Bicategory.Adjunction` (`strongTransInvLax` witnesses Remark B.8 on vertical inv…”",
+  "subject": [
+    {
+      "location": {
+        "page": 37,
+        "rect": [0.14013, 0.59746, 0.72197, 0.09509]
+      },
+      "title": "Definition B.18",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "definition-B.18@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.strongTransInvLax",
+        "module": "Papers.arxiv_1807_02533.TwoCategory"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.strongTransInvLax",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L212-L248",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/TwoCategory.lean"
+          },
+          "snippet": {
+            "line": 212,
+            "text": "noncomputable def strongTransInvLax {F G : B ⥤ᵒᵖᴸ C} (ρ : Oplax.StrongTrans F G) :\n    Oplax.LaxTrans F G where\n  app := ρ.app\n  naturality f := (ρ.naturality f).inv\n  naturality_naturality {a b} {f g} θ := by\n    rw [← cancel_epi (ρ.naturality f).hom, Iso.hom_inv_id_assoc,\n      ← cancel_mono (ρ.naturality g).hom, Category.assoc, Category.assoc,\n      Iso.inv_hom_id, Category.comp_id]\n    exact ρ.naturality_naturality θ\n  naturality_id a := by\n    rw [← cancel_epi (ρ.naturality (𝟙 a)).hom, Iso.hom_inv_id_assoc]\n    have hid := ρ.naturality_id a\n    calc\n      F.mapId a ▷ ρ.app a\n        = (F.mapId a ▷ ρ.app a ≫ (λ_ (ρ.app a)).hom ≫ (ρ_ (ρ.app a)).inv) ≫\n            (ρ_ (ρ.app a)).hom ≫ (λ_ (ρ.app a)).inv := by bicategory\n      _ = ((ρ.naturality (𝟙 a)).hom ≫ ρ.app a ◁ G.mapId a) ≫\n            (ρ_ (ρ.app a)).hom ≫ (λ_ (ρ.app a)).inv := by\n          rw [← hid]\n      _ = (ρ.naturality (𝟙 a)).hom ≫ ρ.app a ◁ G.mapId a ≫\n            (ρ_ (ρ.app a)).hom ≫ (λ_ (ρ.app a)).inv := by\n          simp only [Category.assoc]\n  naturality_comp {a b c} f g := by\n    rw [← cancel_epi (ρ.naturality (f ≫ g)).hom, Iso.hom_inv_id_assoc]\n    have hcomp := ρ.naturality_comp f g\n    calc\n      F.mapComp f g ▷ ρ.app c\n        = (F.mapComp f g ▷ ρ.app c ≫ (α_ _ _ _).hom ≫ F.map f ◁ (ρ.naturality g).hom ≫\n            (α_ _ _ _).inv ≫ (ρ.naturality f).hom ▷ G.map g ≫ (α_ _ _ _).hom) ≫\n            (α_ _ _ _).inv ≫ (ρ.naturality f).inv ▷ G.map g ≫ (α_ _ _ _).hom ≫\n            F.map f ◁ (ρ.naturality g).inv ≫ (α_ _ _ _).inv := by\n          simp [Category.assoc]\n      _ = ((ρ.naturality (f ≫ g)).hom ≫ ρ.app a ◁ G.mapComp f g) ≫\n            (α_ _ _ _).inv ≫ (ρ.naturality f).inv ▷ G.map g ≫ (α_ _ _ _).hom ≫\n            F.map f ◁ (ρ.naturality g).inv ≫ (α_ _ _ _).inv := by\n          rw [← hcomp]\n      _ = _ := by simp only [Category.assoc]",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [37]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

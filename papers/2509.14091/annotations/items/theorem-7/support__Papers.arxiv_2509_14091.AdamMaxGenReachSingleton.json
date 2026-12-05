@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…ne-player Adam `MaxGenReach` with singleton target sets (Theorem 7(1)).” GDM's correspondence table lists it as: Theorem 7 (`thm:maxgrad`, `main.tex:682–689`, `811`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.AdamMaxGenReachSingleton",
+        "module": "Papers.arxiv_2509_14091.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.AdamMaxGenReachSingleton",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1236-L1237",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/Defs.lean"
+          },
+          "snippet": {
+            "line": 1236,
+            "text": "def AdamMaxGenReachSingleton : Set MaxGenReachInstance :=\n  {x | x.game.IsAdamOnly ∧ x.game.AllTargetsSingleton ∧ x.game.EvWinsMaxGenReach x.threshold}"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

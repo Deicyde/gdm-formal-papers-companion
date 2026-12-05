@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README says: “**Section V analytical benchmarks and Remark 1 structure (with Figs. 2–4 illustrations)**: All analytical claims in Sections IV-C and V are proved formally—including the time-switching benchmark dominance (`timeSwitchingCov`, `timeSwitchingTriple_mem_creRegion`, `timeSwitchingCov_mem_p1Feasible`, `timeSwitchingRate_le…” GDM's correspondence table lists it as: Section V (benchmarks & LoS geometry).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.timeSwitchingCov",
+        "module": "Papers.arxiv_2210_16716.Benchmarks"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.timeSwitchingCov",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L98-L101",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/Benchmarks.lean"
+          },
+          "snippet": {
+            "line": 98,
+            "text": "noncomputable def timeSwitchingCov {NID NEH M : ℕ}\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    (theta sigmaIDSq P t_ID t_EH t_S : ℝ) : Matrix (Fin M) (Fin M) ℂ :=\n  t_ID • rmaxCov H_ID sigmaIDSq P + t_EH • emaxCov H_EH P + t_S • cminCov M theta P",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

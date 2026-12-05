@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 3 Characterization (`thm:genReachSingletons`, `main.tex:374–460`)” GDM's correspondence table lists it as: Theorem 3 (`thm:genReachSingletons`, `main.tex:360–362`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.GenReachGame.evWinsGenReach_allButOne_chain_iff",
+        "module": "Papers.arxiv_2509_14091.Singletons"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.GenReachGame.evWinsGenReach_allButOne_chain_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L566-L977",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/Singletons.lean"
+          },
+          "snippet": {
+            "line": 566,
+            "text": "theorem evWinsGenReach_allButOne_chain_iff (u₀ : Fin G.numVerts)\n    (ts : List (Fin G.numVerts)) (F₀ : Finset (Fin G.numVerts))\n    (hmono : ∀ i (hi : i + 1 < ts.length),\n      G.attr {ts[i]'(by omega)} ⊆ G.attr {ts[i + 1]'hi})\n    (hstart : ∀ i (hi : i < ts.length), u₀ ∈ G.attr {ts[i]'hi}) :\n    G.EvWinsGenReachFamilyFrom u₀ (insert F₀ (ts.toFinset.image fun t => {t})) ↔\n      ∃ i : Fin (ts.length + 1),\n        (if hi0 : i.val = 0 then u₀ else ts[i.val - 1]'(by omega)) ∈\n          G.attr ((if hir : i.val < ts.length then G.attr {ts[i.val]'hir} else Finset.univ) ∩ F₀)\n    := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

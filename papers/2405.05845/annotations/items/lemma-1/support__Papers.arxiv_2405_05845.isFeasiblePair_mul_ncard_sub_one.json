@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…orst-case consequence of Lemma 1 and Theorem 3: for prime $p > 2$ and finite $A$ with $|A| \\ge 2$, $(\\alpha, C_p(A) \\beta)$ is $A$-feasible and $C_p(A) \\beta \\le (|A| - 1)\\beta$.” GDM's correspondence table lists it as: **Section III-B, Def. 2**, **Example 2**, **Lemma 1**, **Theorem 3**, **Section IV** complexity evaluations.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.isFeasiblePair_mul_ncard_sub_one",
+        "module": "Papers.arxiv_2405_05845.CoefficientComplexity"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.isFeasiblePair_mul_ncard_sub_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L645-L654"
+          },
+          "snippet": {
+            "line": 645,
+            "text": "theorem isFeasiblePair_mul_ncard_sub_one {p : ℕ} (hp : Nat.Prime p) (hp2 : 2 < p)\n    {A : Set ℝ} (hA : A.Finite) (hA2 : 2 ≤ A.ncard) {α β : ℝ}\n    (hfeas : IsFeasiblePair (coeffSetFp p) α β) :\n    IsFeasiblePair A α ((pComplexity p A : ℝ) * β) ∧\n      (pComplexity p A : ℝ) * β ≤ ((A.ncard - 1 : ℕ) : ℝ) * β := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

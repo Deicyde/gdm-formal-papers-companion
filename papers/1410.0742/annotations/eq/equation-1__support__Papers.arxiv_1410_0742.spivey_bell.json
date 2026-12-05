@@ -1,0 +1,55 @@
+{
+  "id": "equation-1",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…pivey's Bell number formula, Eq. (1) (`main.tex:122`): $B(n+m) = \\sum_{k=0}^n \\sum_{j=0}^m j^{n-k} \\binom{n}{k} S(m,j) B(k)$.”",
+  "subject": [
+    {
+      "location": {
+        "page": 1,
+        "rect": [0.07516, 0.36953, 0.84967, 0.03114]
+      },
+      "title": "(1)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.spivey_bell",
+        "module": "Papers.arxiv_1410_0742.BellIdentities"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.spivey_bell",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L329-L333",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/BellIdentities.lean"
+          },
+          "snippet": {
+            "line": 329,
+            "text": "theorem spivey_bell (n m : ℕ) :\n    Nat.bell (n + m) =\n      ∑ k ∈ Finset.range (n + 1), ∑ j ∈ Finset.range (m + 1),\n        j ^ (n - k) * n.choose k * m.stirlingSecond j * k.bell := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

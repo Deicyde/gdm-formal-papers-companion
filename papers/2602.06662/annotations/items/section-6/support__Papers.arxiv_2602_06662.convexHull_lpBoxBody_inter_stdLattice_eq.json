@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.convexHull_lpBoxBody_inter_stdLattice_eq",
+        "module": "Papers.arxiv_2602_06662.LpStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.convexHull_lpBoxBody_inter_stdLattice_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L311-L318"
+          },
+          "snippet": {
+            "line": 311,
+            "text": "theorem convexHull_lpBoxBody_inter_stdLattice_eq {d : ℕ} (hd : 2 ≤ d) {α : Fin d → ℝ}\n    (hα : ∀ i, 0 < α i) (hα_nonint : ∀ i, 1 < α i ∧ ¬∃ n : ℕ, α i = n)\n    {p : ℝ} (hp : 1 ≤ p) (hp_ge : lpHullThreshold (by omega) α ≤ p) :\n    convexHull ℝ ((lpBoxBody p hp α hα : Set (EuclideanSpace ℝ (Fin d))) ∩\n        (stdLattice d : Set (EuclideanSpace ℝ (Fin d)))) =\n      convexHull ℝ ((boxBody α hα : Set (EuclideanSpace ℝ (Fin d))) ∩\n        (stdLattice d : Set (EuclideanSpace ℝ (Fin d)))) :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

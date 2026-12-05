@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Line 196 (Note following Theorem 2): `Papers.arxiv_1503_04209.exists_nonzero_entire_not_target_dichotomy`, `Papers.arxiv_1503_04209.entireEigenvalueTarget_eq_univ_or_exists_compl_eigenvalue`.” GDM's correspondence table lists it as: Theorem 2 (lines 191–193). GDM's formalization notes: The notes below record two minor constant-function statement discrepancies encountered while formalizing Shubhodip Mondal, *Surjectivity of maps induced on matrices by polynomials and entire functions* (`main.tex`, `arXiv:1503.04209v2`, dated March 17, 2015). Both occur in auxiliary remarks and examples in the entire-functions section and are resolved by making the standard non-constancy hypothesis of Picard's and Nevanlinna's theorems explicit. All main theorems (Theorem 1 and Theorem 2) hold unconditionally as stated, including for constant polynomials and constant entire functions. ¶ ### 1. Note after Theorem 2 (`main.tex`, line 196) — Non-Constant vs. Non-Zero Hypothesis in Picard's Little Theorem",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1503_04209.entireEigenvalueTarget_eq_univ_or_exists_compl_eigenvalue",
+        "module": "Papers.arxiv_1503_04209.Entire"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1503_04209.entireEigenvalueTarget_eq_univ_or_exists_compl_eigenvalue"
+          },
+          "destination": {
+            "fragment": "L581-L595"
+          },
+          "snippet": {
+            "line": 581,
+            "text": "theorem entireEigenvalueTarget_eq_univ_or_exists_compl_eigenvalue (n : ℕ) {f : ℂ → ℂ}\n    (hf : Differentiable ℂ f) (hnc : ∃ z w : ℂ, f z ≠ f w) :\n    entireEigenvalueTarget n f = Set.univ ∨\n      ∃ p_f : ℂ,\n        entireEigenvalueTarget n f =\n          {A : Matrix (Fin n) (Fin n) ℂ | ¬ Module.End.HasEigenvalue A.mulVecLin p_f} := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

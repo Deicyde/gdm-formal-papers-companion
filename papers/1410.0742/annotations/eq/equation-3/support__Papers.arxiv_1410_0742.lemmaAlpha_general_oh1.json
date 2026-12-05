@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…eneralized Lemma 4, Eq. (3) (`main.tex:205`) on `jGeneralPrimeBoard n α c`: for all $k \\le n$ and $q > 0$, $\\sum_{\\phi \\in C^R_{n-k}(J'_{n;\\alpha,c}; s)} \\mathrm{wt}(\\phi) = \\sum_{r=0}^n”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.lemmaAlpha_general_oh1",
+        "module": "Papers.arxiv_1410_0742.LemmaAlpha"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.lemmaAlpha_general_oh1"
+          },
+          "destination": {
+            "fragment": "L718-L728",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/LemmaAlpha.lean"
+          },
+          "snippet": {
+            "line": 718,
+            "text": "theorem lemmaAlpha_general_oh1 (n k : ℕ) (hkn : k ≤ n) (α c : ℝ)\n    (R : RookRule (jGeneralPrimeBoard n α c).height) (s : ℝ) {q : ℝ} (hq : 0 < q) :\n    rookWeightSum (jGeneralPrimeBoard n α c) R s q (n - k) =\n      ∑ r ∈ Finset.range (n + 1),\n        q ^ (α * (k : ℝ)) * genStirlingCD c 0 s q n r *\n          QAnalogue.qBinom (q ^ (s - 1)) r k *\n          ∏ i ∈ Finset.range (r - k), Real.qBracket q (α + (i : ℝ) * (s - 1)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

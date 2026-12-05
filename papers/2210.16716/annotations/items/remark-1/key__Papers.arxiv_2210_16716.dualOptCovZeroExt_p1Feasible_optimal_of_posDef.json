@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Remark 1 constructive theorem directly on `p1Feasible` and `p1OptVal` under positive target illumination” GDM's correspondence table lists it as: Sections III-B–C, IV & IV-C (Proposition 1, Eqs. (22)–(23); Remark 1).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.dualOptCovZeroExt_p1Feasible_optimal_of_posDef",
+        "module": "Papers.arxiv_2210_16716.ParetoAndDuality"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.dualOptCovZeroExt_p1Feasible_optimal_of_posDef",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L414-L447",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/ParetoAndDuality.lean"
+          },
+          "snippet": {
+            "line": 414,
+            "text": "theorem dualOptCovZeroExt_p1Feasible_optimal_of_posDef {NID NEH M L : ℕ} (NS : ℕ)\n    (hNS : 1 < NS) (hL : 0 < L)\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    {theta : ℝ} (hcos : Real.cos theta ≠ 0) {alpha : ℂ} (halpha : alpha ≠ 0)\n    {sigmaSSq sigmaIDSq P GammaEH GammaS : ℝ}\n    (hsigmaS : 0 < sigmaSSq) (hsigmaID : 0 < sigmaIDSq) (hGammaS : 0 < GammaS)\n    (hill_all : ∀ S ∈ p1SchurFeasible NS H_EH theta alpha L sigmaSSq P GammaEH GammaS,\n      0 < (((targetResponse NS M theta)ᴴ * targetResponse NS M theta * S).trace).re)\n    (hslater : ∃ S₀, IsP1SlaterPoint NS H_EH theta alpha L sigmaSSq P GammaEH GammaS S₀)\n    {lam_star nu_star : ℝ} {Z_star : Matrix (Fin 2) (Fin 2) ℂ}\n    (hd : (lam_star, nu_star, Z_star) ∈ p1DualDomain NS H_ID H_EH theta)\n    (hgap : p1DualFunc NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P GammaEH GammaS\n      lam_star nu_star Z_star =\n      p1OptVal NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P GammaEH GammaS)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

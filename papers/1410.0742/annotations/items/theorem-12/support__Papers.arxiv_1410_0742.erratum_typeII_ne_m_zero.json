@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…ounterexample to Theorem 12 (`main.tex:397`) at `m = 0`, `n = 2, k = 2, c = 1, d = 1, s = 0, q = 2`, giving `4 ≠ 8`.” GDM's formalization note: **Theorem 10 (`main.tex:366`) and Theorem 12 (`main.tex:397`): two-parameter convolutions at $m = 0$**",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.erratum_typeII_ne_m_zero",
+        "module": "Papers.arxiv_1410_0742.Errata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.erratum_typeII_ne_m_zero"
+          },
+          "destination": {
+            "fragment": "L404-L437"
+          },
+          "snippet": {
+            "line": 404,
+            "text": "theorem erratum_typeII_ne_m_zero :\n    let n : ℕ := 2\n    let m : ℕ := 0\n    let k : ℕ := 2\n    let c : ℝ := 1\n    let d : ℝ := 1\n    let s : ℝ := 0\n    let q : ℝ := 2\n    genStirlingCD c d s q (n + m) k ≠\n      ∑ r ∈ Finset.range (n + 1), ∑ j ∈ Finset.range (m + 1),\n        if j ≤ k then\n          genStirlingCD c d s q m j *\n            q ^ ((d + (m : ℝ) * c + ((m : ℝ) - (j : ℝ)) * (s - 1)) * ((k : ℝ) - (j : ℝ))) *\n            QAnalogue.qBinom (q ^ (s - 1)) r (k - j) *\n  …"
+          }
+        }
+      }
+    }
+  ]
+}

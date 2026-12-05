@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Theorem 2 (``)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.theta1",
+        "module": "Papers.arxiv_2106_11577.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.theta1",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1171-L1172",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/Defs.lean"
+          },
+          "snippet": {
+            "line": 1171,
+            "text": "noncomputable def theta1 (p : ℕ) (νg κg ε0 R σc : ℝ) : ℝ :=\n  σc + (1 + Real.sqrt (p : ℝ) * κg ^ 2) * (16 * beta0 p νg κg R / ε0)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

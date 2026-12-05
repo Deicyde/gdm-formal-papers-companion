@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README says: “`lemma_alon_sudakov_counterexample` and `lemma_alon_sudakov` (Lemma 10)” GDM's formalization note: **Lemma 10 (`eckhoff.tex:425-429`)**:",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.lemma_alon_sudakov_counterexample",
+        "module": "Papers.arxiv_1009_2384.UpperBoundLemmas"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.lemma_alon_sudakov_counterexample"
+          },
+          "destination": {
+            "fragment": "L134-L147"
+          },
+          "snippet": {
+            "line": 134,
+            "text": "theorem lemma_alon_sudakov_counterexample :\n    ∃ (V : Type) (_ : Fintype V) (G : SimpleGraph V) (t s : ℕ),\n      t < s ∧ s ≤ 2 * s - 3 ∧ s ≤ Fintype.card V ∧\n      (∀ S : Finset V, #S = s → ∃ I ⊆ S, #I = t ∧ G.IsIndepSet (I : Set V)) ∧\n      G.indepNum < Fintype.card V - s + 1 ∧\n      ¬ ∃ I : Finset V, #I = Fintype.card V - s + 1 ∧ G.IsIndepSet (I : Set V) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

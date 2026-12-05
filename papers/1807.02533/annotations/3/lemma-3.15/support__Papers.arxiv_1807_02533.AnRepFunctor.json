@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…ontravariant functor $\\mathbf{AnRep} : \\mathbf{C^*\\text{-}Alg}^{\\mathrm{op}} \\to \\mathcal{CAT}$ (Lemma 3.15).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.AnRepFunctor",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.AnRepFunctor",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L476-L488"
+          },
+          "snippet": {
+            "line": 476,
+            "text": "noncomputable def AnRepFunctor : CAlg.{u}ᵒᵖ ⥤ Cat.{max u v, max u v + 1} where\n  obj A := Cat.of (AnRep.{u, v} A.unop)\n  map f := (anRepMap f.unop).toCatHom\n  map_id _ := by\n    apply Cat.ext\n    refine Functor.hext (fun R ↦ ?_) (fun {R S} T ↦ ?_)\n    · cases R; congr 1\n    · refine heq_anRepHom ?_ ?_ _ _ HEq.rfl HEq.rfl <;> (cases ‹_›; congr 1)\n  map_comp _ _ := by\n    apply Cat.ext\n    refine Functor.hext (fun R ↦ ?_) (fun {R S} T ↦ ?_)\n    · cases R; congr 1\n    · refine heq_anRepHom ?_ ?_ _ _ HEq.rfl HEq.rfl <;> (cases ‹_›; congr 1)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

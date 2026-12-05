@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README table says: “Proposition 3.1 (`L293-312`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.prop_3_1_groupLike",
+        "module": "Papers.arxiv_1701_01282.GroupLike"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.prop_3_1_groupLike"
+          },
+          "destination": {
+            "fragment": "L190-L192"
+          },
+          "snippet": {
+            "line": 190,
+            "text": "theorem prop_3_1_groupLike (F : Type*) [Semigroup F] :\n    IsGroupSemigroup F ↔ IsGroupLikeOrderedSemigroup (FiniteSubsets F) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

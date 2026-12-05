@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Lemma 12 (Jamison's nerve lemma, `eckhoff.tex:473-496`)” GDM's formalization note: *Counterexample & Repair*: `Papers.arxiv_1009_2384.not_isNerveInterUnion_three_counterexample` (`Nerves.lean`) constructs a closure space on `Fin 6` with `radonNumber 2 = 5`, `radonNumber 3 = 6`, and six families violating `IsNerveInterUnion (nerve C Set.univ) 3 6`. Sharp repairs are `Papers.arxiv_1009_2384.nerve_isNerveInterUnion_two` (unconditional for $t = 2$, which suffices for Lemma 12 and Theorem 1) and `Papers.arxiv_1009_2384.nerve_isNerveInterUnion_of_injective` (for general $t \\ge 1$ when the witness map $q$ is injective).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.nerve_pow_radon_two",
+        "module": "Papers.arxiv_1009_2384.UpperBoundLemmas"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.nerve_pow_radon_two"
+          },
+          "destination": {
+            "fragment": "L725-L875",
+            "href": "https://github.com/google-deepmind/formal-papers-2010/blob/8ef21e87ee9c53c1abf525ad7743b416cadc8419/arxiv/1009.2384/Papers/arxiv_1009_2384/UpperBoundLemmas.lean"
+          },
+          "snippet": {
+            "line": 725,
+            "text": "theorem nerve_pow_radon_two {X : Type*} (C : Convex.ClosureSpace X) {r₂ : ℕ}\n    (hr₂ : C.radonNumber 2 ≤ (r₂ : ℕ∞)) :\n    ∀ (t : ℕ) (P : Finset X), #P = r₂ ^ t →\n      ∃ parts : Fin (2 ^ t) → Finset X,\n        Pairwise (Disjoint on parts) ∧ (∀ j, (parts j).Nonempty) ∧\n          (∀ j, parts j ⊆ P) ∧\n          Set.range (fun j ↦ (parts j : Set X)) ∈ nerve C (P : Set X) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

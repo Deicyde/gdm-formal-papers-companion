@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.fwStep",
+        "module": "Papers.arxiv_2507_17272.ProblemAndOracle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.fwStep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L689-L691"
+          },
+          "snippet": {
+            "line": 689,
+            "text": "def fwStep {n : ℕ} (p : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n))\n    (x : EuclideanSpace ℝ (Fin n)) (lam : ℝ) : EuclideanSpace ℝ (Fin n) :=\n  x + lam • fwDirection p x"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…iscrete cubic site-power bound `‖(q_j³)‖_{s,σ} ≤ quarticHamConst s * ‖q‖_{s,σ}³` via `R ∘ T^c_2 ∘ I` (Corollary 3.3 `\\label{l.13.1}`).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.norm_ofSiteSeq_cube_le",
+        "module": "Papers.arxiv_0802_2211.LatticeNonlinearitySmoothness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.norm_ofSiteSeq_cube_le"
+          },
+          "destination": {
+            "fragment": "L684-L721"
+          },
+          "snippet": {
+            "line": 684,
+            "text": "theorem norm_ofSiteSeq_cube_le (N : ℕ) {s σ : ℝ} (hs : 1 / 2 < s) (hσ : 0 ≤ σ)\n    (q : WeightedSeq N s σ) :\n    ‖ofSiteSeq N s σ (fun j ↦ (toSiteSeq q j) ^ 3)‖ ≤ quarticHamConst s * ‖q‖ ^ 3 := by"
+          }
+        }
+      }
+    }
+  ]
+}

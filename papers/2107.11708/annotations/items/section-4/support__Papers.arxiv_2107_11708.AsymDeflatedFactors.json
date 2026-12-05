@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Formalization of Section 4 (`HrGH.tex`, lines 790--964) in `namespace Papers.arxiv_2107_11708`: operator-norm helpers for block matrices and telescoping bounds, three-part / two-part deflated factor structures (`DeflatedFactors`, `AsymDeflatedFactors`) with assembly and reconstruction APIs, partial truncation and comp…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.AsymDeflatedFactors",
+        "module": "Papers.arxiv_2107_11708.PTC"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.AsymDeflatedFactors",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L300-L322",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/PTC.lean"
+          },
+          "snippet": {
+            "line": 300,
+            "text": "structure AsymDeflatedFactors (N nlin m2G m2H ma : ℕ) where\n  /-- Linearly growing prefix `L^{Gd}_k(1)` of `L^{Gd}_k`. -/\n  lG1 : Matrix (Fin N) (Fin nlin) ℝ\n  /-- Middle block `L^{Gd}_k(2) = L^{Ad}_{1,k}(1)` of width `m2G`. -/\n  lG2 : Matrix (Fin N) (Fin m2G) ℝ\n  /-- Trailing block `L^{Gd}_k(3)` of `L^{Gd}_k`. -/\n  lG3 : Matrix (Fin N) (Fin ma) ℝ\n  /-- Linearly growing prefix `L^{Hd}_k(1)` of `L^{Hd}_k`. -/\n  lH1 : Matrix (Fin N) (Fin nlin) ℝ\n  /-- Middle block `L^{Hd}_k(2) = L^{Ad}_{2,k}(1)` of width `m2H`. -/\n  lH2 : Matrix (Fin N) (Fin m2H) ℝ\n  /-- Trailing block `L^{Hd}_k(3)` of `L^{Hd}_k`. -/\n  lH3 : Matrix (Fin N) (Fin ma) ℝ\n  /-- Trailing block `L^{Ad}_{1,k}(2)` of `L^{Ad}_{1,k}`. -/\n  lA12 : Matrix (Fin N) (Fin ma) ℝ\n  /-- Trailing block `L^{Ad}_{2,k}(2)` of `L^{Ad}_{2,k}`. -/\n  lA22 : Matrix (Fin N) (Fin ma) ℝ\n  /-- Deflated kernel `K^{Gd}_k`. -/\n  kGd : Matrix (Fin (nlin + m2G + ma)) (Fin (nlin + m2G + ma)) ℝ\n  /-- Deflated kernel `K^{Hd}_k`. -/\n  kHd : Matrix (Fin (nlin + m2H + ma)) (Fin (nlin + m2H + ma)) ℝ\n  /-- Deflated kernel `K^{Ad}_k`. -/\n  kAd : Matrix (Fin (m2G + ma)) (Fin (m2H + ma)) ℝ"
+          }
+        }
+      }
+    }
+  ]
+}

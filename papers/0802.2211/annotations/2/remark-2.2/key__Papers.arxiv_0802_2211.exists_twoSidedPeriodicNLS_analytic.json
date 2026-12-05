@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README says: “**Remark 2.2 (Periodic cubic NLS well-posedness)**: proved unconditionally for arbitrary coupling `(α, β : ℝ)` both in global `H^r` Sobolev spaces (`σ' = 0`, `exists_twoSidedPeriodicNLS_sobolev`) and with finite-time (`[-T₀, T₀]`) analytic-strip persistence (`0 < σ' < σ` for any `0 < σ`, `exists_twoSidedPeriodicNLS_an…” GDM's correspondence table lists it as: Periodic cubic NLS & `Remark 2.2`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.exists_twoSidedPeriodicNLS_analytic",
+        "module": "Papers.arxiv_0802_2211.AnalyticNLS"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.exists_twoSidedPeriodicNLS_analytic",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1318-L1386",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/AnalyticNLS.lean"
+          },
+          "snippet": {
+            "line": 1318,
+            "text": "theorem exists_twoSidedPeriodicNLS_analytic {r s σ γ T₀ B₀ : ℝ}\n    (hs : 1 / 2 < s) (hr : 1 / 2 < r) (hσ : 0 < σ) (hT₀ : 0 ≤ T₀) (hB₀ : 0 ≤ B₀) :\n    ∃ (σ' B_an : ℝ) (hσ' : 0 < σ') (hσσ' : σ' < σ), 0 ≤ B_an ∧\n      ∀ {φ₀ : AnalyticCircleSobolev s σ}, ‖φ₀‖ ≤ B₀ →\n        ∃ (φ : ℝ → ℝ → ℂ) (φ_an : ℝ → AnalyticCircleSobolev r σ'),\n          IsTwoSidedPeriodicNLS γ T₀ φ ∧\n          (∀ x : ℝ, φ 0 x = evalPaper hs hσ.le φ₀ x) ∧\n          (∀ ψ : ℝ → ℝ → ℂ, IsTwoSidedPeriodicNLS γ T₀ ψ →\n            (∀ x : ℝ, ψ 0 x = evalPaper hs hσ.le φ₀ x) →\n            ∀ τ ∈ Set.Icc (-T₀) T₀, ∀ x : ℝ, ψ τ x = φ τ x) ∧\n          Continuous φ_an ∧\n          φ_an 0 = expStripLift s r hσσ' φ₀ ∧\n          (∀ τ ∈ Set.Icc (-T₀) T₀, HasDerivAt\n            (fun τ' : ℝ ↦ AnalyticCircleSobolev.inclusion (by linarith : r - 2 ≤ r) le_rfl\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

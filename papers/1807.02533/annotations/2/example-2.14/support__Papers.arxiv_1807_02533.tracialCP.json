@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…he tracial CPU map $\\tau : M_m(\\mathbb{C}) \\to \\mathcal{B}(\\mathbb{C}^p)$ sending $A \\mapsto \\frac{1}{m}\\mathrm{tr}(A)\\mathds{1}_p$ (Example 2.14).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.tracialCP",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.tracialCP",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L570-L574"
+          },
+          "snippet": {
+            "line": 570,
+            "text": "noncomputable def tracialCP (m p : ℕ) :\n    CStarMatrix (Fin m) (Fin m) ℂ →CP\n      (EuclideanSpace ℂ (Fin p) →L[ℂ] EuclideanSpace ℂ (Fin p)) :=\n  compCP (cpOfStarAlgHom ((scalarEndStarAlgHom p).comp evalOneStarAlgHom))\n    (cpOfPositiveFunctional (normalizedTracePositive m))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

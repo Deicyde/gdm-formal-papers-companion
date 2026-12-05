@@ -1,0 +1,54 @@
+{
+  "id": "section-2",
+  "kind": "section",
+  "note": "GDM's docstring says: “Ruzsa's dense-subset sumset bound (Section 2, `main.tex:184–186`, with local boundary hypotheses `2 ≤ h` and `0 < ε ≤ 1`)”",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.09193, 0.64529, 0.81726, 0.02138]
+      },
+      "title": "Section 2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.exists_dense_subset_sumset_le",
+        "module": "Papers.arxiv_1309_2191.Existing"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.exists_dense_subset_sumset_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L503-L552",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1309.2191/Papers/arxiv_1309_2191/Existing.lean"
+          },
+          "snippet": {
+            "line": 503,
+            "text": "theorem exists_dense_subset_sumset_le {h m : ℕ} (hh : 2 ≤ h) (hm : 1 ≤ m) {α : Fin h → ℝ}\n    (hα : ∀ i, 0 < α i) {M : Type*} [AddCommGroup M] [DecidableEq M]\n    (A : Finset M) (B : Fin h → Finset M) (hA : A.card = m)\n    (hAB : ∀ i, ((A + B i).card : ℝ) ≤ α i * (m : ℝ))\n    {ε : ℝ} (hε0 : 0 < ε) (hε1 : ε ≤ 1) :\n    ∃ X ⊆ A, X.Nonempty ∧ (1 - ε) * (A.card : ℝ) < (X.card : ℝ) ∧\n      ((X + Finset.univ.sum B).card : ℝ) ≤\n        (((h : ℝ) * ε ^ (1 - (h : ℝ)) - 1) / ((h : ℝ) - 1)) *\n          (∏ i : Fin h, α i) * (X.card : ℝ) ∧\n      (((h : ℝ) * ε ^ (1 - (h : ℝ)) - 1) / ((h : ℝ) - 1)) *\n          (∏ i : Fin h, α i) * (X.card : ℝ) ≤\n        2 * ε ^ (1 - (h : ℝ)) * (∏ i : Fin h, α i) * (X.card : ℝ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

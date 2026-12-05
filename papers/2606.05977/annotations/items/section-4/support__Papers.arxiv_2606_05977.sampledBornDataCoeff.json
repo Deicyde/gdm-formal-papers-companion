@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Section 4, Eqs. `(4.1)`–`(4.2)` (`\\label{sec:NumericalExamples}`, `\\label{eq:observation}`, `\\label{eq:meas_a}`): `equiangularAngle`, `equiangularDir`, `bornObservationMatrix`, `modulatedObservationMatrix`, `modulatedObservationMatrix_zero_center`, `sampledBornDataCoeff`, `sampledBornDataCoeff_eq_sum_modulatedFourier`…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.sampledBornDataCoeff",
+        "module": "Papers.arxiv_2606_05977.SamplingExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.sampledBornDataCoeff",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L193-L198"
+          },
+          "snippet": {
+            "line": 193,
+            "text": "def sampledBornDataCoeff (Ω : Set (EuclideanSpace ℝ (Fin 2))) (c : EuclideanSpace ℝ (Fin 2))\n    (κ : ℝ) (q : Lp ℂ 2 (volume.restrict Ω)) (L : ℕ) (m n : ℤ) : ℂ :=\n  ((2 * (L : ℝ))⁻¹ : ℂ) * ∑ p : Fin (2 * L), ∑ s : Fin (2 * L),\n    modulatedObservationMatrix Ω c κ q L p s *\n      Complex.exp (-Complex.I * (m : ℂ) * (equiangularAngle L p : ℂ)) *\n      Complex.exp (Complex.I * (n : ℂ) * (equiangularAngle L s : ℂ))"
+          }
+        }
+      }
+    }
+  ]
+}

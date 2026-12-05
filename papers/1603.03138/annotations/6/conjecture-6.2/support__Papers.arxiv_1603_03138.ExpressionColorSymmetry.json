@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 6 (Conjectures 6.1, 6.2; Equation (20))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.ExpressionColorSymmetry",
+        "module": "Papers.arxiv_1603_03138.SpinExtension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.ExpressionColorSymmetry",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L54-L56"
+          },
+          "snippet": {
+            "line": 54,
+            "text": "def ExpressionColorSymmetry (cs : CoxeterSystem M W) : Prop :=\n  ∀ (w : W) (C : ExpressionCycle cs w) (c : BraidColor cs),\n    C.countColor c = C.countColor (braidColorOp cs c)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

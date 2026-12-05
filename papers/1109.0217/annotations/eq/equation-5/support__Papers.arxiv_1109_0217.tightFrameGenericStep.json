@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README says: “[`Papers/arxiv_1109_0217/Shrinkage.lean`](Papers/arxiv_1109_0217/Shrinkage.lean) — Section II (Eqs. (1)–(5)): tight-frame analysis transforms (`IsTightFrameAnalysis`, equivalence with `Matrix.IsTightFrameMatrix` and `InnerProductSpace.IsTightFrame`, perfect reconstruction $\\mathcal{A}^T \\mathcal{A} = I$, Parseval iden…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.tightFrameGenericStep",
+        "module": "Papers.arxiv_1109_0217.Shrinkage"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.tightFrameGenericStep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L829-L831"
+          },
+          "snippet": {
+            "line": 829,
+            "text": "def tightFrameGenericStep {M Ω : Type*} [Fintype M] [Fintype Ω] (U : (Ω → ℝ) → (Ω → ℝ))\n    (A : Matrix M Ω ℝ) (lam : M → ℝ) (f : Ω → ℝ) : Ω → ℝ :=\n  frameShrinkage A lam (U f)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

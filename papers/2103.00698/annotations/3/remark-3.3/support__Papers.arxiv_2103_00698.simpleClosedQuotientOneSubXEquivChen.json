@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Remark 3.3(2) (Quotient-to-Chen equivalence)” GDM's correspondence table lists it as: Theorem 3.2 (L398–441) & Remark 3.3(1)–(3) (L445–459).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.simpleClosedQuotientOneSubXEquivChen",
+        "module": "Papers.arxiv_2103_00698.SimpleClosedModules"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.simpleClosedQuotientOneSubXEquivChen",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L855-L860",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2103.00698/Papers/arxiv_2103_00698/SimpleClosedModules.lean"
+          },
+          "snippet": {
+            "line": 855,
+            "text": "noncomputable def simpleClosedQuotientOneSubXEquivChen {v : V} {c : Path v v}\n    (hc : c.IsPrimitiveClosed) :\n    SimpleClosedQuotientModule K c (1 - Polynomial.X) ≃ₗ[LPAUnitization K V]\n      ChenModule K (c.periodicInfinitePath hc.length_pos) :=\n  (simpleClosedQuotEquiv hc isConstOneIrreducible_one_sub_X).symm.trans\n    (simpleClosedOneSubXEquivChen hc)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

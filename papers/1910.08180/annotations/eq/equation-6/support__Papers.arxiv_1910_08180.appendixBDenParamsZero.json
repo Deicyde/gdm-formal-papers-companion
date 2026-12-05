@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Appendix B, Eqs. (B1)--(B6): `deltaParams`, `appendixBNumParams`, `appendixBDenParams`, `appendixBDenParamsZero`, `kHypercatNorm_eq_genHypergeomReal`, `kHypercatNorm_zero_eq_genHypergeomReal`.” GDM's formalization note: **Compiled location**: Section II.A, paragraph following Eq. (6) (`GCS190910.tex:250–251`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.appendixBDenParamsZero",
+        "module": "Papers.arxiv_1910_08180.KHypercatAppendixB"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.appendixBDenParamsZero",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L238-L240",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/KHypercatAppendixB.lean"
+          },
+          "snippet": {
+            "line": 238,
+            "text": "def appendixBDenParamsZero {q : ℕ} (β : Fin q → ℝ) (k : ℕ) : Fin (q * k + (k - 1)) → ℝ :=\n  Fin.append (fun i : Fin (q * k) ↦\n    (β ⟨i.1 / k, div_lt_of_lt_mul_right i.2⟩ + ((i.1 % k : ℕ) : ℝ)) / k) (deltaParams 1 k (k - 1))"
+          }
+        }
+      }
+    }
+  ]
+}

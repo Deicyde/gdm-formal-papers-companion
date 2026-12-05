@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 1 (lines 125–127): $r(K_t) \\le r(B_n^{(k)})$ for $n = r(K_{t-k}, K_t) \\le \\binom{2t - k}{t - k}$ (`Papers.arxiv_1808_03157.cliqueRamsey_le_bookRamsey_cliqueRamsey`, `Papers.arxiv_1808_03157.cliqueRamsey_sub_le_choose`).” GDM's correspondence table lists it as: Section 1, 2 & 4 core definitions; Section 1 classical bounds (`2^k n + o_k(n) ≤ r(B_n^{(k)}) ≤ 4^k n`) & clique reduction; Abstract & Section 1 Theorem 1.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.cliqueRamsey_sub_le_choose",
+        "module": "Papers.arxiv_1808_03157.BoundsAndRemarks"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.cliqueRamsey_sub_le_choose",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L696-L713",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/BoundsAndRemarks.lean"
+          },
+          "snippet": {
+            "line": 696,
+            "text": "theorem cliqueRamsey_sub_le_choose {k t : ℕ} (hkt : k ≤ t) :\n    cliqueRamsey (t - k) t ≤ (2 * t - k).choose (t - k) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

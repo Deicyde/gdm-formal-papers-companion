@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “One-step multiplicative expansion (Equation (8))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.oneStepMultiplicativeExpansion",
+        "module": "Papers.arxiv_1908_08741.LogScores"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.oneStepMultiplicativeExpansion"
+          },
+          "destination": {
+            "fragment": "L312-L336"
+          },
+          "snippet": {
+            "line": 312,
+            "text": "theorem oneStepMultiplicativeExpansion {α : Type*} [DecidableEq α]\n    (μ : Measure Ω) [IsFiniteMeasure μ]\n    {D : α → Set Ω} {H I : Set Ω} {S : Finset α} (hS_ne : S.Nonempty)\n    (hD : ∀ j ∈ S, MeasurableSet (D j)) (hH : MeasurableSet H) (hI : MeasurableSet I)\n    (hS : μ (dataEvent D S ∩ H ∩ I) ≠ 0) :\n    condProb μ (dataEvent D S) (H ∩ I) =\n      (∏ i ∈ S,\n        (condProb μ (D i) (dataEvent D (S.erase i) ∩ H ∩ I) *\n          condProb μ (dataEvent D (S.erase i)) (H ∩ I))) ^\n        ((1 : ℝ) / (S.card : ℝ)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

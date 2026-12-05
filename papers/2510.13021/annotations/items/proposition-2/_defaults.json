@@ -1,0 +1,34 @@
+{
+  "id": "proposition-2",
+  "kind": "proposition",
+  "status": "formalized",
+  "note": "GDM's module doc says: “Proposition 2: global coercivity on `CellDisp` fails on every nonempty mesh (`not_tendsto_primalEnergy_cobounded_atTop`), and `IsNonInterpenetrating` is a proper cone when $\\mathcal{E}^i \\neq \\emptyset$. Coercivity on `IsPrimalFeasible` plus zero net boundary load restores existence.” GDM's correspondence table lists it as: Sections 2.4–2.5 (Primal & Prop. 2). GDM's formalization notes: ### 1. Proposition 2 (`arxiv.tex` lines 410–428): Global Coercivity on $V$ vs. Coercivity on the Zero-Mean Feasible Cone ¶ ### Compiled Statement and Proof Step In Section 2.5 (`arxiv.tex` lines 408–414), after omitting the zero-mean constraint $\\sum_{i=1}^N \\mathbf{u}_i = \\mathbf{0}$ from Eq. (10) in defining $\\mathtt{E}(\\mathbf{u}) = E(\\mathbf{u}) + \\sum_{e \\in \\mathcal{E}^i} I([\\mathbf{u}]_e \\cdot \\mathbf{n}_e)$, Proposition 2 assumes global coercivity $$E(\\mathbf{u}) \\to +\\infty \\quad \\text{as } \\|\\mathbf{u}\\|_V \\to +\\infty$$ on the unconstrained displacement space $V$, and its proof (`arxiv.tex` lines 424–425) states that $\\mathcal{V} := \\{ \\mathbf{v} \\in V \\mid \\forall e \\in \\mathcal{E}^i,\\, [\\mathbf{v}]_e \\cdot \\mathbf{n}_e \\ge 0 \\}$ is a closed vector subspace of $V$.",
+  "subject": {
+    "location": {
+      "page": 7,
+      "rect": [0.1122, 0.10101, 0.7756, 0.03788]
+    },
+    "title": "Proposition 2",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "proposition-2@0"
+      }
+    }
+  },
+  "object": {
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      }
+    }
+  }
+}

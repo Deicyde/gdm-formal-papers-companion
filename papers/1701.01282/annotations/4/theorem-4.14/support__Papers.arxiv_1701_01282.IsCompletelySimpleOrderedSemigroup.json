@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “An ordered semigroup $S$ is *completely simple* if it is both simple and completely regular (Section 4.2, Theorem 4.14, lines 858–892)” GDM's correspondence table lists it as: Theorem 4.14 (`L858-892`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.IsCompletelySimpleOrderedSemigroup",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.IsCompletelySimpleOrderedSemigroup",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L630-L632",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/Defs.lean"
+          },
+          "snippet": {
+            "line": 630,
+            "text": "def IsCompletelySimpleOrderedSemigroup (S : Type*) [Semigroup S] [PartialOrder S]\n    [MulLeftMono S] [MulRightMono S] : Prop :=\n  IsSimpleOrderedSemigroup S ∧ IsCompletelyRegularOrderedSemigroup S"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

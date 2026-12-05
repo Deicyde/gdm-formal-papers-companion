@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section II-B & Section III: Standard BPDN ($T = \\emptyset$), known support ($\\Delta = \\emptyset$), $\\gamma^*$, formalization note & real/complex witnesses (eqs. (11)–(13))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.erc_cond_iff_criticalGamma_lt",
+        "module": "Papers.arxiv_0910_1623.BpdnComparison"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.erc_cond_iff_criticalGamma_lt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L352-L361"
+          },
+          "snippet": {
+            "line": 352,
+            "text": "theorem erc_cond_iff_criticalGamma_lt [Fintype I] [DecidableEq I] [Fintype J] [DecidableEq J]\n    {A : Matrix I J 𝕜} {T Δ : Finset J}\n    (herc : maxOffSupportERC A T Δ < 1) (y : I → 𝕜) (γ : ℝ) :\n    0 ≤ criticalGamma A T Δ y ∧\n      (‖Aᴴ *ᵥ (y - colSubmatrix A (T ∪ Δ) *ᵥ genieLSOn A (T ∪ Δ) y)‖ <\n        γ * (1 - maxOffSupportERC A T Δ) ↔\n        criticalGamma A T Δ y < γ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

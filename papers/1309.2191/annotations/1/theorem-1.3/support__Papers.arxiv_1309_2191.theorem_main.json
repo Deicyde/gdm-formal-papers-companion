@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…symptotic `1 + o_{m → ∞}(1)` form of Theorem 1.3 (`main.tex:119–126`): for every `h ≥ 1`, positive real tuple `α : Fin h → ℝ`, and `ε > 0`, there exists `M₀` such that for all `m ≥ M₀`, commutative groups `M`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.theorem_main",
+        "module": "Papers.arxiv_1309_2191.MainTheorem"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.theorem_main"
+          },
+          "destination": {
+            "fragment": "L291-L315"
+          },
+          "snippet": {
+            "line": 291,
+            "text": "theorem theorem_main {h : ℕ} (hh : 1 ≤ h) (α : Fin h → ℝ) (hα : ∀ i : Fin h, 0 < α i)\n    {ε : ℝ} (hε : 0 < ε) :\n    ∃ M₀ : ℕ, ∀ m ≥ M₀, ∀ {M : Type u} [AddCommGroup M] [DecidableEq M]\n      (A : Finset M) (B : Fin h → Finset M),\n      A.card = m → (∀ i : Fin h, ((A + B i).card : ℝ) ≤ α i * (m : ℝ)) →\n      ((A + Finset.univ.sum B).card : ℝ) ≤\n        (1 + ε) *\n          (((1 - 1 / (h : ℝ)) ^ (h - 1) / (h : ℝ)) * (∏ i : Fin h, α i) *\n            (m : ℝ) ^ (2 - (1 : ℝ) / (h : ℝ))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

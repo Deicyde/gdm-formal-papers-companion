@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.lieSeriesTerm",
+        "module": "Papers.arxiv_0802_2211.LieSeries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.lieSeriesTerm"
+          },
+          "destination": {
+            "fragment": "L68-L70",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/LieSeries.lean"
+          },
+          "snippet": {
+            "line": 68,
+            "text": "noncomputable def lieSeriesTerm {N : ℕ} {s σ : ℝ} (χ f : PhaseSpace N s σ → ℝ) :\n    ℕ → (PhaseSpace N s σ → ℝ) :=\n  Nat.rec f fun l prev ↦ ((l + 1 : ℝ)⁻¹) • (phaseSymplecticForm N s σ).poissonBracket prev χ"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 4, Proposition 4.2, lines 750–755 (weight reflection symmetry): `Papers.arxiv_2010_00867.optimalWeight_reflect`, `Papers.arxiv_2010_00867.optimalWeight_sub_one_symm`.” GDM's correspondence table lists it as: Section 4 (general order-`2r` adaptive rational method).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.optimalWeight_sub_one_symm",
+        "module": "Papers.arxiv_2010_00867.OptimalWeights"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.optimalWeight_sub_one_symm",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1019-L1023",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2010.00867/Papers/arxiv_2010_00867/OptimalWeights.lean"
+          },
+          "snippet": {
+            "line": 1019,
+            "text": "theorem optimalWeight_sub_one_symm {r l k : ℕ} (hl₁ : 1 ≤ l) (hlr : l ≤ r - 1) (hk : k ≤ l - 1) :\n    optimalWeight r (r + l - 1) (l - 1) k = optimalWeight r (r + l - 1) (r - 1) (r - 1 - k) := by"
+          }
+        }
+      }
+    }
+  ]
+}

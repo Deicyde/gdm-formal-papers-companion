@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…repsilon)}{\\varepsilon^2} \\big(\\ln\\frac{8}{\\delta} + d \\ln\\frac{40(4\\overline{\\mu} + \\varepsilon)}{\\varepsilon^2}\\big)\\big\\}$ in Theorem 2 (`arXiv:2408.04406`, Eq. (10)).” GDM's correspondence table lists it as: Section 3 (`3-FiniteSampleProbabilisticCertificates.tex`, Theorem 3.1, Eqs. (10)–(21)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.movingTargetSampleBound",
+        "module": "Papers.arxiv_2408_04406.MovingTargetCertificate"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.movingTargetSampleBound",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L90-L93"
+          },
+          "snippet": {
+            "line": 90,
+            "text": "def movingTargetSampleBound (d : ℕ) (ε δ μUnder μBar : ℝ) : ℝ :=\n  max ((1 / (2 * μUnder ^ 2)) * Real.log (2 / δ))\n    ((5 * (4 * μBar + ε) / ε ^ 2) *\n      (Real.log (8 / δ) + (d : ℝ) * Real.log (40 * (4 * μBar + ε) / ε ^ 2)))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

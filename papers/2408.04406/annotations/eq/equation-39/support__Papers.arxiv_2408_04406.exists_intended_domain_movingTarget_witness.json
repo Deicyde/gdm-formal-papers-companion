@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Section 5.1 (`5-NumericalExample.tex`, Eqs. (37)–(39), Figure 4)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.exists_intended_domain_movingTarget_witness",
+        "module": "Papers.arxiv_2408_04406.AEBExample"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.exists_intended_domain_movingTarget_witness",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L337-L482"
+          },
+          "snippet": {
+            "line": 337,
+            "text": "theorem exists_intended_domain_movingTarget_witness :\n    ∃ (P : Measure (EuclideanSpace ℝ (Fin 2))) (_ : IsProbabilityMeasure P)\n      (m d : ℕ) (ℋ : Set (Set (EuclideanSpace ℝ (Fin 2))))\n      (fSeq : Fin m → Set (EuclideanSpace ℝ (Fin 2)))\n      (fNext : Set (EuclideanSpace ℝ (Fin 2)))\n      (μUnder μBar ε δ : ℝ)\n      (hSeq : (Fin m → EuclideanSpace ℝ (Fin 2)) → Set (EuclideanSpace ℝ (Fin 2))),\n      ℋ.Countable ∧\n      (∀ H ∈ ℋ, MeasurableSet H) ∧\n      ProbabilityTheory.HasVCDimLe ℋ d ∧\n      (∀ i, fSeq i ∈ ℋ) ∧\n      fNext ∈ ℋ ∧\n      TargetDriftBounds P fSeq fNext μUnder μBar ∧\n      μBar < 1 / 4 ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

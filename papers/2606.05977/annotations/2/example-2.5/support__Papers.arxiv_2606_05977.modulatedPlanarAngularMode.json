@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 2, Example 2.5 (`\\label{exa:analytic_example}`) and Section 4, Example 4.1 (`\\label{exa:three_discs}`): `discContrastLp`, `bornFarFieldPattern_discContrastLp_eq`, `hasSum_bornFarFieldPattern_discContrastLp`, `threeDiscsCenter`, `threeDiscsRadius`, `threeDiscsWeight`, `threeDiscsContrast`, `threeDiscs_subset_un…” GDM's formalization note: **Discrepancy with Eq. `(1.5)`**: Comparing the displayed series with the integral definition $u_B^\\infty(\\widehat{x}, d) = \\kappa^2 \\int_{B_1(0)} q(y) e^{-i \\kappa (\\widehat{x} - d) \\cdot y} \\, dy$ and the single-disc Lommel–Bessel coefficients from Example 2.5 shows three typographical omissions in the displayed expression:",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.modulatedPlanarAngularMode",
+        "module": "Papers.arxiv_2606_05977.SamplingExamples"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.modulatedPlanarAngularMode",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L811-L813",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2606.05977/Papers/arxiv_2606_05977/SamplingExamples.lean"
+          },
+          "snippet": {
+            "line": 811,
+            "text": "def modulatedPlanarAngularMode (κ : ℝ) (c : EuclideanSpace ℝ (Fin 2)) (l : ℤ)\n    (z : EuclideanSpace ℝ (Fin 2)) : ℂ :=\n  Complex.exp (-Complex.I * (κ : ℂ) * (⟪c, z⟫_ℝ : ℂ)) * MeasureTheory.planarAngularMode l z"
+          }
+        }
+      }
+    }
+  ]
+}

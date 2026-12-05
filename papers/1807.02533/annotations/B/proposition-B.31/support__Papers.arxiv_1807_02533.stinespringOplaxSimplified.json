@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…x-natural transformation $\\mathbf{Stine} : \\mathbf{OCP} \\Rightarrow \\mathbf{AnRep}$ obtained automatically from the pointwise adjunctions `stineAdjunction` via Proposition B.31 (Remark B.40).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stinespringOplaxSimplified",
+        "module": "Papers.arxiv_1807_02533.StinespringAdjunction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stinespringOplaxSimplified"
+          },
+          "destination": {
+            "fragment": "L1094-L1098",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringAdjunction.lean"
+          },
+          "snippet": {
+            "line": 1094,
+            "text": "noncomputable def stinespringOplaxSimplified :\n    OCPFunctor.{u, v}.toOplaxFunctor' ⟶ AnRepFunctor.{u, v}.toOplaxFunctor' :=\n  oplaxTransOfPointwiseAdjunction restAnRepStrongTrans.{u, v}\n    (fun A ↦ (stineFunctor.{u, v} A.as.unop).toCatHom)\n    (fun A ↦ (stineAdjunction.{u, v} A.as.unop).toCat)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

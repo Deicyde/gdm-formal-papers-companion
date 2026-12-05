@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…ounit modification $m : \\mathbf{Stine} \\circ \\mathbf{rest} \\Rrightarrow \\mathrm{id}_{\\mathbf{AnRep}}$ (Equation (5.50), Theorem 5.8 step (vi)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.counitMod",
+        "module": "Papers.arxiv_1807_02533.StinespringAdjunction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.counitMod",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L705-L712"
+          },
+          "snippet": {
+            "line": 705,
+            "text": "noncomputable def counitMod :\n    restAnRepStrongTrans.{u, v}.toOplax ≫ stineOplaxTrans.{u, v} ⟶\n      𝟙 AnRepFunctor.{u, v}.toOplaxFunctor' where\n  as := {\n    app A := (counitAnRep.{u, v} A.as.unop).toCatHom₂\n    naturality {A B} f := by\n      obtain ⟨A⟩ := A; obtain ⟨B⟩ := B; obtain ⟨f⟩ := f\n      exact counit_mod_naturality f }"
+          }
+        }
+      }
+    }
+  ]
+}

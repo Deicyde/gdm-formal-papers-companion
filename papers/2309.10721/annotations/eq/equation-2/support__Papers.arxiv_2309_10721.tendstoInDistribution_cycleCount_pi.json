@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.tendstoInDistribution_cycleCount_pi",
+        "module": "Papers.arxiv_2309_10721.CycleRestrict"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.tendstoInDistribution_cycleCount_pi",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L540-L599"
+          },
+          "snippet": {
+            "line": 540,
+            "text": "theorem tendstoInDistribution_cycleCount_pi {θ : ℕ → ℝ≥0} (hθ : CycleWeightStable θ) :\n    TendstoInDistribution\n      (fun (n : {m : ℕ // 0 < cycleWeightNorm θ m}) (σ : Equiv.Perm (Fin n.1))\n          (k : ℕ+) ↦ cycleCount σ k.1)\n      (Filter.comap Subtype.val atTop)\n      (fun (μ : LocallyFiniteMeasure CycleSpace) (k : ℕ+) ↦\n        ⌊((μ : Measure CycleSpace) (CycleSpace.levelSet k.1)).toNNReal⌋₊)\n      (fun n ↦ (cycleWeightedProbMeasure θ n.1 n.2 : Measure (Equiv.Perm (Fin n.1))))\n      (cyclePoissonLaw θ : Measure (LocallyFiniteMeasure CycleSpace)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06640.integral_unit_log_cube_add_one_div_add_one",
+        "module": "Papers.arxiv_2302_06640.DilogarithmIntegralExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06640.integral_unit_log_cube_add_one_div_add_one"
+          },
+          "destination": {
+            "fragment": "L838-L874"
+          },
+          "snippet": {
+            "line": 838,
+            "text": "theorem integral_unit_log_cube_add_one_div_add_one :\n    (∫ x in (0 : ℝ)..1, log (x ^ 3 + 1) / (x + 1)) =\n      1 / 2 * MultipleZeta.polylog 2 (-1 / 3) + (log 2) ^ 2 / 2 + (log 3) ^ 2 / 4 -\n        π ^ 2 / 36 := by"
+          }
+        }
+      }
+    }
+  ]
+}

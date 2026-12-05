@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.algorithm1_penalizedObj_tendsto",
+        "module": "Papers.arxiv_2602_17123.StarRisBeamforming"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.algorithm1_penalizedObj_tendsto"
+          },
+          "destination": {
+            "fragment": "L920-L924"
+          },
+          "snippet": {
+            "line": 920,
+            "text": "theorem algorithm1_penalizedObj_tendsto {K N : ℕ} [NeZero K] {net : StarRisNetwork K N}\n    {fL p fS y : Fin K → ℝ} {ν : ℝ} (alg : Algorithm1Iterate K N net fL p fS y ν) :\n    Filter.Tendsto (algorithm1Obj alg) Filter.atTop (nhds (⨅ j, algorithm1Obj alg j)) :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

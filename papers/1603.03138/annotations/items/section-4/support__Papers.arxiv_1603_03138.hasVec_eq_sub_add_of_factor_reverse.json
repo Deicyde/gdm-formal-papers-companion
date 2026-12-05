@@ -1,0 +1,27 @@
+{
+  "note": "GDM's README table says: “Section 4 main identity (Theorem 4.2, Equation (10))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.hasVec_eq_sub_add_of_factor_reverse",
+        "module": "Papers.arxiv_1603_03138.HasVector"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.hasVec_eq_sub_add_of_factor_reverse"
+          },
+          "destination": {
+            "fragment": "L287-L330",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1603.03138/Papers/arxiv_1603_03138/HasVector.lean"
+          },
+          "snippet": {
+            "line": 287,
+            "text": "theorem hasVec_eq_sub_add_of_factor_reverse\n    {a b : List B} {s t : W} (ha : cs.IsReduced a) (hb : cs.IsReduced b)\n    (hp : (s, t) ∈ braidPairs cs) (q : W)\n    (hq : ∃ pre₁ suf₁ : List W,\n      cs.leftInvSeq a = pre₁ ++ conjWord q (rhoWord s t) ++ suf₁ ∧\n      cs.leftInvSeq b = pre₁ ++ (conjWord q (rhoWord s t)).reverse ++ suf₁) :\n    hasVec cs b =\n      hasVec cs a -\n        Finsupp.single\n          ⟨(q * s * q⁻¹, q * t * q⁻¹),\n            conjBraidPairs_conj_mem cs q (braidPairs_subset_conjBraidPairs cs hp)⟩ 1 +\n        Finsupp.single\n          ⟨(q * t * q⁻¹, q * s * q⁻¹),\n            conjBraidPairs_conj_mem cs q\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

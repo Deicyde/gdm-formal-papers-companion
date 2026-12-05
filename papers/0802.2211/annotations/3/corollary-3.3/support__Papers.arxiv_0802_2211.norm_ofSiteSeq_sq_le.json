@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…iscrete quadratic site-power bound `‖(q_j²)‖_{s,σ} ≤ cubicPBCHamConst s * ‖q‖_{s,σ}²` via `R ∘ T^c ∘ I` (Corollary 3.3 `\\label{l.13.1}`).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.norm_ofSiteSeq_sq_le",
+        "module": "Papers.arxiv_0802_2211.LatticeNonlinearitySmoothness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.norm_ofSiteSeq_sq_le"
+          },
+          "destination": {
+            "fragment": "L447-L472"
+          },
+          "snippet": {
+            "line": 447,
+            "text": "theorem norm_ofSiteSeq_sq_le (N : ℕ) {s σ : ℝ} (hs : 1 / 2 < s) (hσ : 0 ≤ σ)\n    (q : WeightedSeq N s σ) :\n    ‖ofSiteSeq N s σ (fun j ↦ (toSiteSeq q j) ^ 2)‖ ≤ cubicPBCHamConst s * ‖q‖ ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

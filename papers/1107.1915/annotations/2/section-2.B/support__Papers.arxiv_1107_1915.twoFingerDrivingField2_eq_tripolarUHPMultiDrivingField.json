@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “`\\label{eq:h2}`, `\\label{eq:h3}` (`preprint_pre.tex:187-194`): `twoFingerDrivingField1_eq_tripolarUHPMultiDrivingField`, `twoFingerDrivingField2_eq_tripolarUHPMultiDrivingField`.” GDM's correspondence table lists it as: Section II.B (`preprint_pre.tex:186–222`, Eqs. (15)–(20)); Section II.B (`preprint_pre.tex:225–261`, Eqs. (21)–(24)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.twoFingerDrivingField2_eq_tripolarUHPMultiDrivingField",
+        "module": "Papers.arxiv_1107_1915.TwoFingerStationary"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.twoFingerDrivingField2_eq_tripolarUHPMultiDrivingField"
+          },
+          "destination": {
+            "fragment": "L118-L125",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/TwoFingerStationary.lean"
+          },
+          "snippet": {
+            "line": 118,
+            "text": "theorem twoFingerDrivingField2_eq_tripolarUHPMultiDrivingField (d1 d2 a1 a2 : ℝ) :\n    twoFingerDrivingField2 d1 d2 a1 a2 =\n      tripolarUHPMultiDrivingField ![d1, d2] ![a1, a2] 1 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “**Section III-A, Theorem 1**, **Eq. (1)**, **Def. 1**, **Theorem 2**, **Corollary 1**: General and reduced $\\mathbb{F}_p$/$\\mathbb{F}_3$ covering-code schemes + Note 1”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.IsReducedCode",
+        "module": "Papers.arxiv_2405_05845.CoveringSchemes"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.IsReducedCode",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L424-L427",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2405.05845/Papers/arxiv_2405_05845/CoveringSchemes.lean"
+          },
+          "snippet": {
+            "line": 424,
+            "text": "def IsReducedCode {p m : ℕ} (C C_tilde : Set (Fin m → ZMod p)) : Prop :=\n  C_tilde ⊆ C \\ lowWeightSubcode C ∧\n    (∀ c ∈ C \\ lowWeightSubcode C, c ∈ C_tilde ∨ -c ∈ C_tilde) ∧\n    (∀ c ∈ C_tilde, -c ∉ C_tilde)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

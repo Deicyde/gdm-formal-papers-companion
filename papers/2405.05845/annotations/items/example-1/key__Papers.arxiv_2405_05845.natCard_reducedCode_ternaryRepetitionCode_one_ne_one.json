@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “**Example 1** & **Sections IV.1–IV.3**: Entire space $\\mathbb{F}_3^i$, ternary repetition code (`TauCeti.repetitionCode`) + Note 2, and $[4, 2]_3$ Hamming code (`Matrix.generatedBy`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.natCard_reducedCode_ternaryRepetitionCode_one_ne_one",
+        "module": "Papers.arxiv_2405_05845.TernaryRepetitionHamming"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.natCard_reducedCode_ternaryRepetitionCode_one_ne_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L496-L499"
+          },
+          "snippet": {
+            "line": 496,
+            "text": "theorem natCard_reducedCode_ternaryRepetitionCode_one_ne_one :\n    Nat.card (reducedCode (ternaryRepetitionCode 1)) ≠ 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

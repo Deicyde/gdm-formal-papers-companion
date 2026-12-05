@@ -1,0 +1,29 @@
+{
+  "note": "GDM's module doc says: “Appendix C (Eqs. C1--C3, lines 1004--1020, `arXiv:1910.08180v1`): `kHypercatNLMean`, `kHypercatNLFactMoment2`, `kHypercatNLSecondMoment`, `kHypercatNLVar`, `kHypercatNLMandel`, `kHypercatNLNormOrderedVar`, `kHypercatNLNormOrderedMandel`, `kHypercatNLMean_eq_shifted_ratio`, `kHypercatNLFactMoment2_eq_shifted_ratio`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercatNLNormOrderedVar",
+        "module": "Papers.arxiv_1910_08180.NonlinearNumberStatistics"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercatNLNormOrderedVar",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L302-L305",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/NonlinearNumberStatistics.lean"
+          },
+          "snippet": {
+            "line": 302,
+            "text": "def kHypercatNLNormOrderedVar {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ) (k j : ℕ) (x : ℝ) :\n    ℝ :=\n  kHypercatNLFactMoment2 α β k j x + kHypercatNLMean α β k j x -\n    (kHypercatNLMean α β k j x) ^ 2",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

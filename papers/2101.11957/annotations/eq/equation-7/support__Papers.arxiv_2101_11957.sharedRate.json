@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedRate",
+        "module": "Papers.arxiv_2101_11957.SystemModel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedRate"
+          },
+          "destination": {
+            "fragment": "L962-L964"
+          },
+          "snippet": {
+            "line": 962,
+            "text": "noncomputable def sharedRate {Nt K : ℕ} (hcheck : Fin K → Fin Nt → ℂ)\n    (Pcheck : Matrix (Fin Nt) (Fin K) ℂ) (k : Fin K) : ℝ :=\n  Real.logb 2 (1 + sharedSINR hcheck Pcheck k)"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 2, Proposition 2.1, lines 220–225 (centered `(2r)`-point optimal weights): `Papers.arxiv_2010_00867.optimalWeight_centered_eq`.” GDM's correspondence table lists it as: Sections 2 & 4 (grid & polynomial foundations); Sections 2, 3.1 & 4 (optimal weights); Sections 2 & 3 (smoothness indicators & low-order schemes).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.optimalWeight_centered_eq",
+        "module": "Papers.arxiv_2010_00867.OptimalWeights"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.optimalWeight_centered_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L600-L635",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2010.00867/Papers/arxiv_2010_00867/OptimalWeights.lean"
+          },
+          "snippet": {
+            "line": 600,
+            "text": "theorem optimalWeight_centered_eq {r k : ℕ} (hr : 1 ≤ r) (hk : k < r) :\n    optimalWeight r (2 * r - 1) (r - 1) k =\n      (1 / (2 : ℝ) ^ (2 * r - 1)) * ((2 * r).choose (2 * k + 1) : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

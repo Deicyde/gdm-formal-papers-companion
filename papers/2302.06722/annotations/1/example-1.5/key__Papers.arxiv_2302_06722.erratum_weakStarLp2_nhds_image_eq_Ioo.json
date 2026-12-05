@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.erratum_weakStarLp2_nhds_image_eq_Ioo",
+        "module": "Papers.arxiv_2302_06722.WeakStarCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.erratum_weakStarLp2_nhds_image_eq_Ioo",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L361-L386"
+          },
+          "snippet": {
+            "line": 361,
+            "text": "theorem erratum_weakStarLp2_nhds_image_eq_Ioo :\n    { φ : WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 2) | |φ (lp.single 2 0 (1 : ℝ))| < 1 } ∈\n        𝓝 (0 : WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 2)) ∧\n      weakStarLp2Coord 0 ''\n          { φ : WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 2) | |φ (lp.single 2 0 (1 : ℝ))| < 1 } =\n        Set.Ioo (-1 : ℝ) 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

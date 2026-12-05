@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Examples 3.7(5) (`main.tex` lines 561–562)” GDM's correspondence table lists it as: Examples 3.7(1)–(5) (L557–562).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.petalOne_mul_ghost_petalTwo_sub_petalOne",
+        "module": "Papers.arxiv_2103_00698.ClassificationAndExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.petalOne_mul_ghost_petalTwo_sub_petalOne"
+          },
+          "destination": {
+            "fragment": "L456-L464"
+          },
+          "snippet": {
+            "line": 456,
+            "text": "theorem petalOne_mul_ghost_petalTwo_sub_petalOne (K : Type w) [CommRing K]\n    {n : ℕ} (hn : 2 ≤ n) :\n    arrow (k := K) (petalOne hn) * ghost (k := K) (petalTwo hn) -\n        arrow (k := K) (petalOne hn) =\n      (arrow (k := K) (petalOne hn) * ghost (k := K) (petalTwo hn)) *\n        evalClosedPathVal K (petalTwo hn).toPath (1 - Polynomial.X) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

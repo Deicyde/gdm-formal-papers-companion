@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…dentity connecting `fourierCoeff2D f k 0` to the 1D Fourier coefficient of the second-variable marginal integral $t \\mapsto \\int_{\\mathbb{T}} f(t, s)\\,ds$ (eq. (4)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.fourierCoeff2D_zero_right_eq_fourierCoeff_integral",
+        "module": "Papers.arxiv_1710_09277.TorusHardy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.fourierCoeff2D_zero_right_eq_fourierCoeff_integral"
+          },
+          "destination": {
+            "fragment": "L414-L447"
+          },
+          "snippet": {
+            "line": 414,
+            "text": "theorem fourierCoeff2D_zero_right_eq_fourierCoeff_integral (f : L2Torus2) (k : ℤ) :\n    fourierCoeff2D f k 0 =\n      fourierCoeff (T := 1) (fun t : UnitAddCircle ↦ ∫ s : UnitAddCircle, f ![t, s]) k := by"
+          }
+        }
+      }
+    }
+  ]
+}

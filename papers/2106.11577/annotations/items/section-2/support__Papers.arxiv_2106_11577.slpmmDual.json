@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 2, Algorithm 1 (``, ``, ``, ``, ``, ``, ``): `augLagrangian`, `slpmmSubObj`, `slpmmStep`, `slpmmDualStep`, `slpmmState`, `slpmmPrimal`, `slpmmDual`, `measurable_slpmmState`, `beta0`, `vartheta`, `kappa0`, `kappa1`, `kappa2`, `kappa3`, `psi`, `phi`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.slpmmDual",
+        "module": "Papers.arxiv_2106_11577.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.slpmmDual",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L927-L933",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/Defs.lean"
+          },
+          "snippet": {
+            "line": 927,
+            "text": "noncomputable def slpmmDual (C : Set (EuclideanSpace ℝ (Fin n)))\n    (G : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin p))\n    (v0 : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin n))\n    (v : EuclideanSpace ℝ (Fin n) → Ξ → Fin p → EuclideanSpace ℝ (Fin n))\n    (σ α : ℝ) (x0 : EuclideanSpace ℝ (Fin n)) (ξ : ℕ → Ω → Ξ)\n    (k : ℕ) (ω : Ω) : EuclideanSpace ℝ (Fin p) :=\n  (slpmmState C G v0 v σ α x0 ξ k ω).2",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

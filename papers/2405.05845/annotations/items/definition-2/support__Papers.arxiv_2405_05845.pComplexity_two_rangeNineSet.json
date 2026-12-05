@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “**Section III-B, Def. 2**, **Example 2**, **Lemma 1**, **Theorem 3**, **Section IV** complexity evaluations”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.pComplexity_two_rangeNineSet",
+        "module": "Papers.arxiv_2405_05845.CoefficientComplexity"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.pComplexity_two_rangeNineSet",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L881-L911"
+          },
+          "snippet": {
+            "line": 881,
+            "text": "theorem pComplexity_two_rangeNineSet :\n    pComplexity 2 rangeNineSet = 4 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

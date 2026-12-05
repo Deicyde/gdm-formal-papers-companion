@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 4 (`4-HypothesisComputation.tex`, Eqs. (22)–(36), Remark 4)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.milp_minimizer_mem_minDisagreementSet",
+        "module": "Papers.arxiv_2408_04406.PolytopeMILP"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.milp_minimizer_mem_minDisagreementSet",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L515-L539"
+          },
+          "snippet": {
+            "line": 515,
+            "text": "theorem milp_minimizer_mem_minDisagreementSet (hnf : 1 ≤ nf)\n    {C : Fin nf → Set (EuclideanSpace ℝ (Fin n) × ℝ)}\n    {mVec MVec : Fin nf → ℝ} (hm_neg : ∀ j, mVec j < 0) (hM_pos : ∀ j, 0 < MVec j)\n    {fSeq : Fin m → Set (EuclideanSpace ℝ (Fin n))}\n    {x : Fin m → EuclideanSpace ℝ (Fin n)}\n    (hbdd_all : ∀ (A : Fin nf → EuclideanSpace ℝ (Fin n)) (b : Fin nf → ℝ),\n      (∀ j, (A j, b j) ∈ C j) →\n      ∀ i j, mVec j < inner ℝ (A j) (x i) + b j ∧ inner ℝ (A j) (x i) + b j ≤ MVec j)\n    {A_opt : Fin nf → EuclideanSpace ℝ (Fin n)} {b_opt : Fin nf → ℝ}\n    {z_opt : Fin m → Fin nf → ℝ} {s_opt : Fin m → Fin nf → ℝ} {v_opt : Fin m → ℝ}\n    (hopt_feas : MILPFeasible C mVec MVec fSeq x A_opt b_opt z_opt s_opt v_opt)\n    (hopt_min : ∀ A b z s v, MILPFeasible C mVec MVec fSeq x A b z s v →\n      ∑ i : Fin m, v_opt i ≤ ∑ i : Fin m, v i) :\n    convexPolytope A_opt b_opt ∈ minDisagreementSet (polytopeConceptClass C) fSeq x := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

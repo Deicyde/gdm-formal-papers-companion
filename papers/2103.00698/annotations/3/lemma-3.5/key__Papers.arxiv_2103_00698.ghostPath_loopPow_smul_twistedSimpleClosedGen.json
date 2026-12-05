@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Lemma 3.5(2) (`\\label{Scalarmult}`, `main.tex` line 474)” GDM's correspondence table lists it as: Lemma 3.5(1)–(2) (L469–486).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.ghostPath_loopPow_smul_twistedSimpleClosedGen",
+        "module": "Papers.arxiv_2103_00698.TwistedSimpleModules"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.ghostPath_loopPow_smul_twistedSimpleClosedGen",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L395-L412"
+          },
+          "snippet": {
+            "line": 395,
+            "text": "theorem ghostPath_loopPow_smul_twistedSimpleClosedGen\n    {c : Path (@WeightedRoseQuiver.base n) WeightedRoseQuiver.base}\n    (hc : IsSpecialClosedPath hn c) (f : Polynomial K) (p : anickRoseSubalgebra K hn)\n    (m : ℕ) :\n    ghostPath (k := K) (c.loopPow m) • twistedSimpleClosedGen K hn c f p =\n      Algebra.TwistModule.of (anickRoseAutomorphism hn p.2).toAlgHom (SimpleClosedModule K c f)\n        (ghostPath (k := K) (c.loopPow m) • simpleClosedGen K c f) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

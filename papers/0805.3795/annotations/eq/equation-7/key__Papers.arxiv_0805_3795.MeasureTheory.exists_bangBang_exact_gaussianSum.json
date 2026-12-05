@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.exists_bangBang_exact_gaussianSum",
+        "module": "Papers.arxiv_0805_3795.BangBangControl"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.exists_bangBang_exact_gaussianSum"
+          },
+          "destination": {
+            "fragment": "L660-L719"
+          },
+          "snippet": {
+            "line": 660,
+            "text": "theorem exists_bangBang_exact_gaussianSum\n    (N : ℕ) {h : ℝ} (hh : 0 < h) (a : Fin (N + 1) → ℝ) :\n    ∃ (T : ℝ) (_ : 0 ≤ T) (c₁ c₂ : ℝ → ℝ) (u : ℝ → ℝ → ℝ)\n      (K : ℕ) (τ : ℕ → ℝ) (hu : ∀ t : ℝ, MemLp (u t) 2 volume),\n      T = h * (N : ℝ) + ∑ n : Fin (N + 1), |a n| ∧\n      τ 0 = 0 ∧ τ K = T ∧ Monotone τ ∧\n      (∀ t : ℝ, c₁ t ∈ ({-1, 0, 1} : Set ℝ) ∧ c₂ t ∈ ({-1, 0, 1} : Set ℝ)) ∧\n      (∀ x : ℝ, u 0 x = 0) ∧\n      (Continuous fun p : ℝ × ℝ ↦ u p.1 p.2) ∧\n      Continuous (fun t : ℝ ↦ (hu t).toLp (u t)) ∧\n      (∀ k : ℕ, k < K → ∀ t ∈ Set.Ioo (τ k) (τ (k + 1)), ∀ x : ℝ,\n        ∃ ut ux : ℝ,\n          HasDerivAt (fun s ↦ u s x) ut t ∧\n          HasDerivAt (fun y ↦ u t y) ux x ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

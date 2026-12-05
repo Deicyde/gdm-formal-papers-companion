@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.realSpectralRadius_add_diagonal_eq_madenBound_of_rowSum_eq",
+        "module": "Papers.arxiv_1308_3427.NonnegMatrixBounds"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.realSpectralRadius_add_diagonal_eq_madenBound_of_rowSum_eq"
+          },
+          "destination": {
+            "fragment": "L922-L933"
+          },
+          "snippet": {
+            "line": 922,
+            "text": "theorem realSpectralRadius_add_diagonal_eq_madenBound_of_rowSum_eq [DecidableEq V] [Nonempty V]\n    {A : Matrix V V ℝ} (hIrr : A.IsIrreducible)\n    (hrow : ∀ i j : V, matrixRowSum A i = matrixRowSum A j) :\n    (A + Matrix.diagonal (matrixRowSum A)).realSpectralRadius = madenBound A := by"
+          }
+        }
+      }
+    }
+  ]
+}

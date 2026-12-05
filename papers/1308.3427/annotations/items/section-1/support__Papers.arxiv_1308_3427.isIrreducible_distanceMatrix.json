@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.isIrreducible_distanceMatrix",
+        "module": "Papers.arxiv_1308_3427.DistancePreliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.isIrreducible_distanceMatrix",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L226-L241"
+          },
+          "snippet": {
+            "line": 226,
+            "text": "theorem isIrreducible_distanceMatrix {V : Type*} [Nontrivial V] {G : SimpleGraph V}\n    (hG : G.Connected) : (G.distanceMatrix ℝ).IsIrreducible := by"
+          }
+        }
+      }
+    }
+  ]
+}

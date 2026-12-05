@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06640.tendsto_eulerBBP_example_twenty_seven_three",
+        "module": "Papers.arxiv_2302_06640.EulerBBPSums"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06640.tendsto_eulerBBP_example_twenty_seven_three"
+          },
+          "destination": {
+            "fragment": "L891-L928"
+          },
+          "snippet": {
+            "line": 891,
+            "text": "theorem tendsto_eulerBBP_example_twenty_seven_three :\n    Tendsto\n      (fun N : ℕ ↦ ∑ n ∈ Finset.Icc 1 N, (-1 : ℝ) ^ (n + 1) *\n        ((harmonic n : ℝ) / (12 * (n : ℝ) + 1) + (harmonic n : ℝ) / (12 * (n : ℝ) + 3) -\n          (harmonic n : ℝ) / (12 * (n : ℝ) + 5) - (harmonic n : ℝ) / (12 * (n : ℝ) + 7) +\n          (harmonic n : ℝ) / (12 * (n : ℝ) + 9) + (harmonic n : ℝ) / (12 * (n : ℝ) + 11)))\n      atTop\n      (𝓝 (3 / 16 * (polygamma 1 (7 / 8) - polygamma 1 (3 / 8)) +\n        3 * π * √2 / 4 * log 2 - 3 * π ^ 2 * √2 / 8 +\n        π * √2 / 4 * log (21 + 12 * √3))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

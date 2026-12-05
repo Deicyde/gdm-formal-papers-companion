@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.existsUnique_isModBpdnSupportMin",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.existsUnique_isModBpdnSupportMin",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L416-L421"
+          },
+          "snippet": {
+            "line": 416,
+            "text": "theorem existsUnique_isModBpdnSupportMin [Fintype I] [Fintype J] [DecidableEq J]\n    {A : Matrix I J 𝕜} (T : Finset J) {Ne : Finset J} {γ : ℝ} (y : I → 𝕜)\n    (hfull : HasFullColRank A Ne) (hγ : 0 ≤ γ) :\n    ∃! bTilde : J → 𝕜, IsModBpdnSupportMin A T Ne γ y bTilde := by"
+          }
+        }
+      }
+    }
+  ]
+}

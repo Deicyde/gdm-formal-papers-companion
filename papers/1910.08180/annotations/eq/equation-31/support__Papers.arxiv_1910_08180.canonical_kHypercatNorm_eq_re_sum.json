@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.canonical_kHypercatNorm_eq_re_sum",
+        "module": "Papers.arxiv_1910_08180.KHypercatAppendixB"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.canonical_kHypercatNorm_eq_re_sum"
+          },
+          "destination": {
+            "fragment": "L511-L630"
+          },
+          "snippet": {
+            "line": 511,
+            "text": "theorem canonical_kHypercatNorm_eq_re_sum {k j : ℕ} (hk : 1 ≤ k) (hjk : j < k) (x : ℝ) :\n    (kHypercatNorm (p := 0) (q := 0) ![] ![] k j x : ℂ) =\n      (1 / (k : ℂ)) * ∑ l ∈ Finset.range k,\n        Complex.exp (-2 * Real.pi * Complex.I * j * l / k) *\n          Complex.exp ((x : ℂ) * Complex.exp (2 * Real.pi * Complex.I * l / k)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

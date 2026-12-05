@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “`explicit_radius_noninteger_counterexample` (Theorem 6, `V2.tex:230-256`)” GDM's correspondence table lists it as: Section 5 (Theorem 6, `V2.tex:230-236`). GDM's formalization notes: ### 2. Exterior Lattice Norm Bound & Non-Integer Semi-Axes in Rotation Stability (Theorems 5–6, `V2.tex:207, 230-256`) ¶ **Compiled source statement**: Theorem 6 (`V2.tex:230-236`) states for any box $K_0 = \\prod_{i=1}^d [-\\alpha_i, \\alpha_i]$ with $\\alpha_1 \\ge \\dots \\ge \\alpha_d$ and $\\Delta = \\operatorname{dist}(\\partial K_0, \\mathbb{Z}^d \\setminus K_0)$ that $G(K_R, \\mathbb{Z}^d) \\le \\mathcal{R}(K_R, \\mathbb{Z}^d)$ whenever $\\|R - I\\|_{\\mathrm{op}} < \\frac{\\Delta}{\\sqrt{d}(\\alpha_1 + \\Delta)}$, claiming in the proof (`V2.tex:245-255`) that candidate entering lattice points satisfy $\\|y\\|_2 \\le (\\alpha_1 + \\Delta)\\sqrt{d}$ and that $\\mathcal{R}(K_R)$ remains at least $\\mathcal{R}(K_0)$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.explicit_radius_noninteger_counterexample",
+        "module": "Papers.arxiv_2602_06662.Errata"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.explicit_radius_noninteger_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L821-L895",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2602.06662/Papers/arxiv_2602_06662/Errata.lean"
+          },
+          "snippet": {
+            "line": 821,
+            "text": "theorem explicit_radius_noninteger_counterexample :\n    let α : Fin 2 → ℝ := ![10, 149 / 100]\n    have hα : ∀ i, 0 < α i := fun i ↦ by fin_cases i <;> norm_num [α]\n    let K₀ := boxBody α hα\n    let Δ : ℝ := 51 / 100\n    let θ : ℝ := 3 / 100\n    let R : EuclideanSpace ℝ (Fin 2) ≃ₗᵢ[ℝ] EuclideanSpace ℝ (Fin 2) := rot2D θ\n    LinearMap.det (R : EuclideanSpace ℝ (Fin 2) →ₗ[ℝ] EuclideanSpace ℝ (Fin 2)) = 1 ∧\n      sInf {r : ℝ | ∃ x ∈ frontier (K₀ : Set (EuclideanSpace ℝ (Fin 2))),\n        ∃ y ∈ (stdLattice 2 : Set (EuclideanSpace ℝ (Fin 2))) \\ (K₀ : Set _),\n        r = dist x y} = Δ ∧\n      ‖(R : EuclideanSpace ℝ (Fin 2) →L[ℝ] EuclideanSpace ℝ (Fin 2)) -\n        ContinuousLinearMap.id ℝ _‖ < Δ / (Real.sqrt 2 * (10 + Δ)) ∧\n      61 ≤ latticePointCount (stdLattice 2)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

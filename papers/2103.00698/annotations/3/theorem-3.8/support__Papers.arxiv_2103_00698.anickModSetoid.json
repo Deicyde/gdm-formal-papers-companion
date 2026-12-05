@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Relation $\\equiv_{f,c}$ (L564–565) & Theorem 3.8 (L569–582)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.anickModSetoid",
+        "module": "Papers.arxiv_2103_00698.ClassificationAndExamples"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.anickModSetoid",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L538-L545"
+          },
+          "snippet": {
+            "line": 538,
+            "text": "def anickModSetoid (K : Type w) [CommRing K] {n : ℕ} (hn : 2 ≤ n)\n    (c : Path (@WeightedRoseQuiver.base n) WeightedRoseQuiver.base) (f : Polynomial K) :\n    Setoid (anickRoseSubalgebra K hn) where\n  r := anickModRel K hn c f\n  iseqv :=\n    ⟨fun p ↦ ⟨0, by rw [sub_self, zero_mul]⟩,\n     fun ⟨r, hr⟩ ↦ ⟨-r, by rw [neg_mul, ← hr, neg_sub]⟩,\n     fun ⟨r₁, h₁⟩ ⟨r₂, h₂⟩ ↦ ⟨r₁ + r₂, by rw [add_mul, ← h₁, ← h₂, sub_add_sub_cancel]⟩⟩",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

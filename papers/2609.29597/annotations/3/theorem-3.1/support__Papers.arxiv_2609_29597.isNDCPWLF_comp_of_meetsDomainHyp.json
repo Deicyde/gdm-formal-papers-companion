@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “**Closure under `(H)` (Theorem 3.1)**: `isNDLCF_comp_of_meetsDomainHyp`, `isNDCPWLF_comp_of_meetsDomainHyp`, `comp_eq_emptyPFun_iff_of_meetsDomainHyp`, `domLower_comp_of_meetsDomainHyp`, `dom_comp_eq_Icc_and_isGreatest_domUpper_of_meetsDomainHyp`, `meetsDomainHyp_comp_left_iff`.” GDM's correspondence table lists it as: Section 3.3 & Appendix D.2 (Theorem 3.1, Propositions 3.3–3.4).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.isNDCPWLF_comp_of_meetsDomainHyp",
+        "module": "Papers.arxiv_2609_29597.CompositionClosure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.isNDCPWLF_comp_of_meetsDomainHyp"
+          },
+          "destination": {
+            "fragment": "L379-L389",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/CompositionClosure.lean"
+          },
+          "snippet": {
+            "line": 379,
+            "text": "theorem isNDCPWLF_comp_of_meetsDomainHyp {f g : ℝ →. ℝ}\n    (hf : IsNDCPWLF f) (hg : IsNDCPWLF g) (hH : MeetsDomainHyp f g) :\n    IsNDCPWLF (f.comp g) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

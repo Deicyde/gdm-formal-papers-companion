@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 1, Eq. (1.8) (lines 555–560): `modifiedEulerGenFunC`, `hasSum_modifiedEulerGenFunC`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.hasSum_modifiedEulerGenFunC",
+        "module": "Papers.arxiv_1201_5490.ComplexGeneratingFunctions"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.hasSum_modifiedEulerGenFunC",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L528-L532",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ComplexGeneratingFunctions.lean"
+          },
+          "snippet": {
+            "line": 528,
+            "text": "theorem hasSum_modifiedEulerGenFunC (t x q : ℂ) {q_α w : ℂ} (hw : ‖w‖ < 1) (hq1 : q_α ≠ 1)\n    (hq0 : q_α ≠ 0) (hq_le : ‖q_α‖ ≤ 1) :\n    HasSum (fun n : ℕ ↦ modifiedEulerSeriesC q q_α w n x * (t ^ n / (n.factorial : ℂ)))\n      (modifiedEulerGenFunC t x q q_α w) :="
+          }
+        }
+      }
+    }
+  ]
+}

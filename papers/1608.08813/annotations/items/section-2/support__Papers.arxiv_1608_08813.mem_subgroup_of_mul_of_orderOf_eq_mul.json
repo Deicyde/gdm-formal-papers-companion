@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Section 2, Theorem I (`\\label{t:2-1}`, `main.tex:544-601`, `730-748`, `1123-1129`): `existsUnique_mul_of_orderOf_eq_mul`, `mem_zpowers_of_mul_of_orderOf_eq_mul`, `mem_subgroup_of_mul_of_orderOf_eq_mul`, `existsUnique_mul_of_orderOf_dvd_mul`.” GDM's correspondence table lists it as: Intro & § 2 (`main.tex:117-190, 540-956`, Thms I–II); § 2 (`main.tex:959-1153`, Thms III–IV).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.mem_subgroup_of_mul_of_orderOf_eq_mul",
+        "module": "Papers.arxiv_1608_08813.PowerSolutions"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.mem_subgroup_of_mul_of_orderOf_eq_mul"
+          },
+          "destination": {
+            "fragment": "L194-L199",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1608.08813/Papers/arxiv_1608_08813/PowerSolutions.lean"
+          },
+          "snippet": {
+            "line": 194,
+            "text": "theorem mem_subgroup_of_mul_of_orderOf_eq_mul {H : Type*} [Group H] {a b : ℕ}\n    (hcop : Nat.Coprime a b) {c x y : H} (hc : c = x * y) (hcomm : Commute x y)\n    (hx : orderOf x = a) (hy : orderOf y = b) {K : Subgroup H} (hcK : c ∈ K) :\n    x ∈ K ∧ y ∈ K := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Eqs. (5a)–(5b) (lines 351–367): `IsPowerFlowBounded`, `IsPowerFlowBounded.out_eq_zero_of_y_eq_zero`, `IsPowerFlowBounded.in_eq_zero_of_yBar_eq_zero`, `IsPowerFlowBounded.y_eq_one_of_out_pos`, `IsPowerFlowBounded.yBar_eq_one_of_in_pos`, `IsPowerFlowBounded.not_both_pos_of_sum_eq_one`, `IsStorageInstantFeasible`, `IsSto…” GDM's correspondence table lists it as: Sec. 3, Eqs. (5a)–(8) & 5-level grid (lines 349–433).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsPowerFlowBounded.in_eq_zero_of_yBar_eq_zero",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsPowerFlowBounded.in_eq_zero_of_yBar_eq_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L223-L227"
+          },
+          "snippet": {
+            "line": 223,
+            "text": "theorem IsPowerFlowBounded.in_eq_zero_of_yBar_eq_zero {y yBar pOut pIn pOutMax pInMax : ℝ}\n    (h : IsPowerFlowBounded y yBar pOut pIn pOutMax pInMax) (hyBar : yBar = 0) :\n    pIn = 0 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

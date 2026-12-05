@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section II.B (`preprint_pre.tex:186–222`, Eqs. (15)–(20))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.twoFingerStationary_unique",
+        "module": "Papers.arxiv_1107_1915.TwoFingerStationary"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.twoFingerStationary_unique",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L220-L279",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/TwoFingerStationary.lean"
+          },
+          "snippet": {
+            "line": 220,
+            "text": "theorem twoFingerStationary_unique {d1 d2 a1 a2 : ℝ}\n    (hd1 : 0 < d1) (hd2 : 0 < d2) (hsum : d1 + d2 = 1)\n    (ha1 : a1 ∈ Ioo (-1 : ℝ) 0) (ha2 : a2 ∈ Ioo (0 : ℝ) 1) :\n    (twoFingerDrivingField1 d1 d2 a1 a2 = 0 ∧ twoFingerDrivingField2 d1 d2 a1 a2 = 0) ↔\n      (a1 = twoFingerStationaryLeft d1 d2 ∧ a2 = twoFingerStationaryRight d1 d2) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

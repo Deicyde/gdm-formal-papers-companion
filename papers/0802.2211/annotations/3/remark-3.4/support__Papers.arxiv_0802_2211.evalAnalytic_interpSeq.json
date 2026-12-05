@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.evalAnalytic_interpSeq",
+        "module": "Papers.arxiv_0802_2211.SobolevInterpolation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.evalAnalytic_interpSeq"
+          },
+          "destination": {
+            "fragment": "L567-L628"
+          },
+          "snippet": {
+            "line": 567,
+            "text": "theorem evalAnalytic_interpSeq (N : ℕ) {s σ : ℝ} (hs : 1 / 2 < s) (hσ : 0 ≤ σ)\n    (q : WeightedSeq N s σ) (j : LatticeIdx N) :\n    ((Real.sqrt (2 * Real.pi) : ℂ)⁻¹ *\n      evalAnalytic hs hσ (interpSeq N s σ q) (latticeSpacing N * j.1)).re = toSiteSeq q j := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Section 4, Eqs. `(4.1)`–`(4.2)` (`\\label{sec:NumericalExamples}`, `\\label{eq:observation}`, `\\label{eq:meas_a}`): `equiangularAngle`, `equiangularDir`, `bornObservationMatrix`, `modulatedObservationMatrix`, `modulatedObservationMatrix_zero_center`, `sampledBornDataCoeff`, `sampledBornDataCoeff_eq_sum_modulatedFourier`…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.modulatedObservationMatrix_zero_center",
+        "module": "Papers.arxiv_2606_05977.SamplingExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.modulatedObservationMatrix_zero_center",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L186-L189"
+          },
+          "snippet": {
+            "line": 186,
+            "text": "theorem modulatedObservationMatrix_zero_center (Ω : Set (EuclideanSpace ℝ (Fin 2))) (κ : ℝ)\n    (q : Lp ℂ 2 (volume.restrict Ω)) (L : ℕ) :\n    modulatedObservationMatrix Ω 0 κ q L = bornObservationMatrix Ω κ q L := by"
+          }
+        }
+      }
+    }
+  ]
+}

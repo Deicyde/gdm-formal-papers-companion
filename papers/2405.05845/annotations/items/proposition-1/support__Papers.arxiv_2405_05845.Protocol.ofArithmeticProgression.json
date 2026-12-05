@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Proposition 1 (`\\label{proposition:equivalence}`, lines 571–601): `IsArithmeticProgressionOfCard`, `adjoinOnesMatrix`, `Protocol.toArithmeticProgression`, `Protocol.toArithmeticProgression_of_exists_col_ones`, `exists_protocol_toArithmeticProgression_at_most_one`, `Protocol.ofArithmeticProgression`, `isFeasiblePair_if…” GDM's correspondence table lists it as: **Section III-B, Proposition 1** & **Section IV** 3-AP equivalence.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.Protocol.ofArithmeticProgression",
+        "module": "Papers.arxiv_2405_05845.FpEquivalence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.Protocol.ofArithmeticProgression",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L401-L439",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2405.05845/Papers/arxiv_2405_05845/FpEquivalence.lean"
+          },
+          "snippet": {
+            "line": 401,
+            "text": "noncomputable def Protocol.ofArithmeticProgression {p k n ℓ : ℕ} {A : Set ℝ} (hp : Odd p)\n    (hA : IsArithmeticProgressionOfCard A p) (P : Protocol A k n ℓ) :\n    Protocol (coeffSetFp p) k (n + 1) (ℓ + 1) where\n  encodingMatrix := adjoinOnesMatrix P.encodingMatrix\n  isSystematic := P.isSystematic.adjoinOnes\n  recover := by\n    classical\n    intro w hw\n    obtain ⟨a, d, hd, hA_eq⟩ := hA\n    have hd_ne : d ≠ 0 := ne_of_gt hd\n    let w' : Fin k → ℝ := fun j ↦ a + ((((p - 1 : ℕ) : ℝ) / 2) + w j) * d\n    have hw' : ∀ j : Fin k, w' j ∈ A := by\n      intro j\n      rw [hA_eq, Set.mem_range]\n      rcases hp with ⟨m, rfl⟩\n      have hm_int : (((2 * m + 1 - 1 : ℕ) : ℤ) / 2) = (m : ℤ) := by omega\n      rcases mem_coeffSetFp.mp (hw j) with ⟨k_int, hk_int, hwj_eq⟩\n      rw [hm_int, abs_le] at hk_int\n      have h_nonneg : 0 ≤ (m : ℤ) + k_int := by omega\n      let idx : ℕ := ((m : ℤ) + k_int).toNat\n      have hidx_eq : (idx : ℤ) = (m : ℤ) + k_int := Int.toNat_of_nonneg h_nonneg\n      refine ⟨⟨idx, by omega⟩, ?_⟩\n      dsimp [w']\n      have hreal : (idx : ℝ) = (m : ℝ) + (k_int : ℝ) := by exact_mod_cast hidx_eq\n      rw [hreal, hwj_eq]\n      push_cast; ring\n    have hrec' : CanRecoverWithinAccess (adjoinOnesMatrix P.encodingMatrix) ℓ w' := by\n      obtain ⟨S₀, hS₀, c₀, hc₀⟩ := canRecoverWithinAccess_iff.mp (P.recover w' hw')\n      refine canRecoverWithinAccess_iff.mpr\n        ⟨S₀.map Fin.castSuccEmb, by simpa using hS₀,\n          fun r ↦ if h : r.1 < n then c₀ ⟨r.1, h⟩ else 0, fun x ↦ ?_⟩\n      rw [Finset.sum_map]\n      simp only [Fin.castSuccEmb_apply, Fin.val_castSucc, Fin.is_lt, ↓reduceDIte, Fin.eta,\n        vecMul_adjoinOnesMatrix_castSucc]\n      exact hc₀ x\n    exact recover_add_ones_node (adjoinOnesMatrix P.encodingMatrix) (Fin.last n)\n      (funext fun i ↦ adjoinOnesMatrix_last P.encodingMatrix i) w\n      (1 / d) (-((((p - 1 : ℕ) : ℝ) / 2) + a / d))\n      (fun j ↦ by dsimp [w']; field_simp [hd_ne]; ring) hrec'"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

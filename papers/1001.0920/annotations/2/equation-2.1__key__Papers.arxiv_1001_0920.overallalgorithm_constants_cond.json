@@ -1,0 +1,96 @@
+{
+  "id": "equation-2.1",
+  "kind": "equation",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Numeric helper verifying Equation (2.1) at the concrete parameters of `corollary:overallalgorithm`” GDM's formalization note: **Concrete numerical constants (Corollary 2, `corollary:overallalgorithm`, `main.tex:235-240`)**: The paper's exact parameters `α = 10⁻¹²`, `τ = 1.0946`, `η = 0.0555`, and `p = 4.5 × 10⁻¹³` are formally verified to satisfy Equation (2.1) and yield competitive ratio at least `1/2 + 2 × 10⁻¹⁴` (`corollary_overallalgorithm`).",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1001.0920v1",
+      "location": {
+        "page": 4,
+        "rect": [0.17647, 0.5665, 0.70697, 0.04125]
+      },
+      "title": "(2.1)",
+      "sha256": "9427f972354455b9a6849bc1228ae12f693527fd24bea3523d7616d523354068",
+      "citation": {
+        "type": "article",
+        "URL": "https://arxiv.org/abs/1001.0920v1",
+        "author": [
+          {
+            "family": "Mathieu",
+            "given": "Claire"
+          },
+          {
+            "family": "Sankur",
+            "given": "Ocan"
+          },
+          {
+            "family": "Schudy",
+            "given": "Warren"
+          }
+        ],
+        "id": "arxiv-1001.0920v1",
+        "issued": {
+          "date-parts": [
+            [2010]
+          ]
+        },
+        "title": "Online Correlation Clustering"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1001.0920v1"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 234728,
+          "physical_page_count": 12,
+          "region": "equation-2.1@0",
+          "source_id": "arxiv-1001.0920v1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers-2010",
+      "version": "8ef21e87ee9c53c1abf525ad7743b416cadc8419",
+      "location": {
+        "declaration": "Papers.arxiv_1001_0920.overallalgorithm_constants_cond",
+        "module": "Papers.arxiv_1001_0920.DenseMain"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1001_0920.overallalgorithm_constants_cond",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L680-L691",
+            "href": "https://github.com/google-deepmind/formal-papers-2010/blob/8ef21e87ee9c53c1abf525ad7743b416cadc8419/arxiv/1001.0920/Papers/arxiv_1001_0920/DenseMain.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 680,
+            "text": "private theorem overallalgorithm_constants_cond :\n    (555 / 10000 : ℝ) ≤ 3 / 2 - (10946 / 10000 : ℝ) ^ 2 -\n      ((2 * Real.sqrt 3 + 9 / 2) * epsOfAlpha ((10 : ℝ) ^ (-12 : ℤ)) +\n        epsOfAlpha ((10 : ℝ) ^ (-12 : ℤ)) / (1 - epsOfAlpha ((10 : ℝ) ^ (-12 : ℤ))) +\n        (10 : ℝ) ^ (-12 : ℤ) / 2) *\n      (2 * (2 * (10946 / 10000 : ℝ) - 1) / ((10946 / 10000 : ℝ) - 1)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

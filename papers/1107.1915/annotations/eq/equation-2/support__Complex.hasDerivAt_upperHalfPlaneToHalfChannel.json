@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section II.A (`preprint_pre.tex:63–108`, Eqs. (1)–(4), Fig. 1)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Complex.hasDerivAt_upperHalfPlaneToHalfChannel",
+        "module": "PaperLib.Analysis.Complex.HalfChannelMap"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Complex.hasDerivAt_upperHalfPlaneToHalfChannel",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L516-L565"
+          },
+          "snippet": {
+            "line": 516,
+            "text": "theorem hasDerivAt_upperHalfPlaneToHalfChannel {w : ℂ} (hw : w ∈ upperHalfPlaneSet) :\n    HasDerivAt upperHalfPlaneToHalfChannel ((2 / π : ℂ) / sqrt (1 - w ^ 2)) w := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

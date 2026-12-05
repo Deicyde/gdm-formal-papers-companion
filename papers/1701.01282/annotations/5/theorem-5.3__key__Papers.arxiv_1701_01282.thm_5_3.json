@@ -1,0 +1,56 @@
+{
+  "id": "theorem-5.3",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Theorem 5.3” GDM's correspondence table lists it as: Theorem 5.3 (`L990-1005`).",
+  "subject": [
+    {
+      "location": {
+        "page": 13,
+        "rect": [0.09804, 0.91162, 0.84205, 0.03872]
+      },
+      "title": "Theorem 5.3",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-5.3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.thm_5_3",
+        "module": "Papers.arxiv_1701_01282.Clifford"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.thm_5_3",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L285-L312",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/Clifford.lean"
+          },
+          "snippet": {
+            "line": 285,
+            "text": "theorem thm_5_3 [IsRegularOrderedSemigroup S] :\n    IsCliffordOrderedSemigroup S ↔ IsHCommutativeOrderedSemigroup S := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [13]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

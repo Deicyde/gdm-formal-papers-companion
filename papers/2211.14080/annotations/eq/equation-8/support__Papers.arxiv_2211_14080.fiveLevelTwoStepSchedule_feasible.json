@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Sec. 3, Eqs. (5a)–(8) & 5-level grid (lines 349–433)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.fiveLevelTwoStepSchedule_feasible",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.fiveLevelTwoStepSchedule_feasible",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L899-L941"
+          },
+          "snippet": {
+            "line": 899,
+            "text": "theorem fiveLevelTwoStepSchedule_feasible :\n    (fiveLevelGrid 2 10 5 4 2 3 10 12).IsWellFormed ∧\n      IsDiscreteStorageFeasible (fiveLevelGrid 2 10 5 4 2 3 10 12) fiveLevelTwoStepSchedule ∧\n      fiveLevelTwoStepSchedule.energy 0 = 10 ∧\n      fiveLevelTwoStepSchedule.energy 1 = 6 ∧\n      fiveLevelTwoStepSchedule.energy 2 = 9 ∧\n      0 < fiveLevelTwoStepSchedule.pOut 2 0 ∧\n      0 < fiveLevelTwoStepSchedule.pIn 3 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

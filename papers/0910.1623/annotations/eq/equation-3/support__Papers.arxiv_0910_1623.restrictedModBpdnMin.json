@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.restrictedModBpdnMin",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.restrictedModBpdnMin",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L425-L430"
+          },
+          "snippet": {
+            "line": 425,
+            "text": "noncomputable def restrictedModBpdnMin [Fintype I] [Fintype J] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T Ne : Finset J) (γ : ℝ) (y : I → 𝕜) : J → 𝕜 := by\n  classical\n  exact if h : ∃ bTilde : J → 𝕜, IsModBpdnSupportMin A T Ne γ y bTilde then\n    Classical.choose h\n  else 0"
+          }
+        }
+      }
+    }
+  ]
+}

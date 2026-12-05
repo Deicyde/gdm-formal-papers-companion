@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…$^*$-category (dagger category): a category equipped with an involutive contravariant endofunctor acting as the identity on objects (Definition 6.19).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.DaggerCategory",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.DaggerCategory",
+            "kind": "class"
+          },
+          "destination": {
+            "fragment": "L55-L60",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/PartialIsometries.lean"
+          },
+          "snippet": {
+            "line": 55,
+            "text": "class DaggerCategory (C : Type*) [Category C] where\n  /-- The contravariant involutive dagger operation on morphisms. -/\n  dagger : ∀ {X Y : C}, (X ⟶ Y) → (Y ⟶ X)\n  dagger_id : ∀ X : C, dagger (𝟙 X) = 𝟙 X\n  dagger_comp : ∀ {X Y Z : C} (f : X ⟶ Y) (g : Y ⟶ Z), dagger (f ≫ g) = dagger g ≫ dagger f\n  dagger_dagger : ∀ {X Y : C} (f : X ⟶ Y), dagger (dagger f) = f"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “`\\label{sec:MLSetting}` (`ml_method.tex` lines 15–26): `Papers.arxiv_2407_07642.rkhsCovOp`, `Papers.arxiv_2407_07642.rkhsCovOp_apply`, `Papers.arxiv_2407_07642.dualCovKernel`, `Papers.arxiv_2407_07642.canonicalGPLaw`, `Papers.arxiv_2407_07642.IsCanonicalGaussianProcess`, `Papers.arxiv_2407_07642.isCanonicalGaussianPro…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2407_07642.canonicalGPLaw",
+        "module": "Papers.arxiv_2407_07642.GaussianProcessRKHS"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2407_07642.canonicalGPLaw",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L290-L291",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2407.07642/Papers/arxiv_2407_07642/GaussianProcessRKHS.lean"
+          },
+          "snippet": {
+            "line": 290,
+            "text": "def canonicalGPLaw : Measure (StrongDual ℝ U → ℝ) :=\n  ProbabilityTheory.gaussianProcessLaw 0 (dualCovKernel U) (isCovarianceKernel_dualCovKernel U)"
+          }
+        }
+      }
+    }
+  ]
+}

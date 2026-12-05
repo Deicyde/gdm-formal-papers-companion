@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 4.2 Integer Programming Application (`04_theoretical_understandings.tex:102-103`): `one_le_componentInterDist_of_subset_intPoints`, `infiniteLipschitz_of_intPoints_of_isConnected`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.infiniteLipschitz_of_intPoints_of_isConnected",
+        "module": "Papers.arxiv_2210_12547.ConnectedComponentsLipschitz"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.infiniteLipschitz_of_intPoints_of_isConnected",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L486-L502",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.12547/Papers/arxiv_2210_12547/ConnectedComponentsLipschitz.lean"
+          },
+          "snippet": {
+            "line": 486,
+            "text": "theorem infiniteLipschitz_of_intPoints_of_isConnected\n    {d n : ℕ} {xStar : EuclideanSpace ℝ (Fin d) → EuclideanSpace ℝ (Fin n)}\n    {Y : Set (EuclideanSpace ℝ (Fin d))} (hY : IsConnected Y)\n    (hint : ∀ y ∈ Y, xStar y ∈ WithLp.ofLp ⁻¹' intPoints (Fin n))\n    {y₁ y₂ : EuclideanSpace ℝ (Fin d)} (hy₁ : y₁ ∈ Y) (hy₂ : y₂ ∈ Y)\n    (hne : xStar y₁ ≠ xStar y₂) :\n    HasInfiniteLipschitzOn xStar Y := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…oint intended-domain witness verifying global attainment (with saturated separated communication trace) and monotone Algorithm 1 (`wmmseSdpIter`) and Algorithm 2 (`wmmseMmOuterIter`) trajectories on the 16-antenna / 4-user benchmark.” GDM's correspondence table lists it as: Section IV.B (Eqs. (19)–(37), Lemma 1, Algorithm 2).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sectionV_optimization_nonvacuity",
+        "module": "Papers.arxiv_2101_11957.TradeoffComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sectionV_optimization_nonvacuity",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L812-L852",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/TradeoffComparison.lean"
+          },
+          "snippet": {
+            "line": 812,
+            "text": "theorem sectionV_optimization_nonvacuity :\n    let μ : Fin 4 → ℝ := fun _ ↦ 1\n    let f : Fin 4 → Fin 8 → ℂ := fun _ _ ↦ 1\n    let h : Fin 4 → Fin 8 → ℂ := fun _ ↦ ulaSteeringComm 8 8 (1 / 2) 0\n    let a₁ := ulaSteeringRadar 8 (1 / 2) 0\n    let a₂ := ulaSteeringComm 8 8 (1 / 2) 0\n    let a := ulaSteeringVec 16 (1 / 2) 0\n    let hcheck := matchedChannel f h\n    ∃ (Psep : Matrix (Fin 8) (Fin 4) ℂ) (Rxsep : Matrix (Fin 8) (Fin 8) ℂ)\n      (Pshared : Matrix (Fin 16) (Fin 4) ℂ),\n      IsSepFeasible 8 8 4 50 50 Psep Rxsep ∧\n      IsMaxOn (fun x ↦ sepObjective 1 μ h f a₁ a₂ x.1 x.2)\n        {x | IsSepFeasible 8 8 4 50 50 x.1 x.2} (Psep, Rxsep) ∧\n      ((Psep * Psepᴴ).trace).re = 50 ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

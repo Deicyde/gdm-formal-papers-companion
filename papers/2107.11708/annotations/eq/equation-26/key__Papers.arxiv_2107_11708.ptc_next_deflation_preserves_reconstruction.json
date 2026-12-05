@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.ptc_next_deflation_preserves_reconstruction",
+        "module": "Papers.arxiv_2107_11708.PTCNext"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.ptc_next_deflation_preserves_reconstruction",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L265-L287"
+          },
+          "snippet": {
+            "line": 265,
+            "text": "theorem ptc_next_deflation_preserves_reconstruction {N nlin rg rh ma : ℕ}\n    (df : AsymDeflatedFactors N nlin rg rh ma) (dA dG dH : Matrix (Fin N) (Fin N) ℝ) :\n    let s := df.toBandedLRState dA dG dH\n    let s1 := fsdaStep s\n    let df1 := ptcNextDeflatedFactors df dA dG dH\n    df1.reconstructG = s1.lG * s1.kG * s1.lGᵀ ∧\n      df1.reconstructH = s1.lH * s1.kH * s1.lHᵀ ∧\n      df1.reconstructA = s1.l1A * s1.kA * s1.l2Aᵀ := by"
+          }
+        }
+      }
+    }
+  ]
+}

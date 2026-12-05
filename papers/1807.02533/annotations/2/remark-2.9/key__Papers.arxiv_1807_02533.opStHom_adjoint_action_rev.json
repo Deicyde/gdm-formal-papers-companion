@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.opStHom_adjoint_action_rev",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.opStHom_adjoint_action_rev"
+          },
+          "destination": {
+            "fragment": "L389-L399"
+          },
+          "snippet": {
+            "line": 389,
+            "text": "theorem opStHom_adjoint_action_rev {A : CAlg.{u}} (X Y : OCP.{u, v} A)\n    (T : X.space →L[ℂ] Y.space) (hT : Isometry T)\n    (h25 : ∀ a : A, T.comp (X.map a) = (Y.map a).comp T) :\n    ∀ a : A, X.map a = adjointActionCP T.adjoint (Y.map a) := fun a ↦ by"
+          }
+        }
+      }
+    }
+  ]
+}

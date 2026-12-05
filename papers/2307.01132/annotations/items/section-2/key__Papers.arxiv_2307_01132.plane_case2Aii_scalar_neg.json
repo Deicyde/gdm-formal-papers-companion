@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 2 $\\mathbb{R}^2$ Case 2A(ii) ($[[\\lambda_0, 1], [0, \\lambda_0]]$ & $\\lambda_0 I$)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.plane_case2Aii_scalar_neg",
+        "module": "Papers.arxiv_2307_01132.PlaneCases"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.plane_case2Aii_scalar_neg",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L974-L1049",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.01132/Papers/arxiv_2307_01132/PlaneCases.lean"
+          },
+          "snippet": {
+            "line": 974,
+            "text": "theorem plane_case2Aii_scalar_neg\n    {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]\n    {lam₀ : ℝ} (hlam₀ : lam₀ < 0) (hlam₀_ne1 : lam₀ ≠ -1)\n    {ξ₁ ξ₂ : Ω → EuclideanSpace ℝ (Fin 2)} (hξ₁ : Measurable ξ₁) (hξ₂ : Measurable ξ₂)\n    (hind : IndepFun ξ₁ ξ₂ P)\n    (hsymm : IsCondDistribSymmetric\n      (fun ω ↦ ξ₁ ω + diagEquiv₂ lam₀ lam₀ hlam₀.ne hlam₀.ne (ξ₂ ω))\n      (fun ω ↦ ξ₁ ω + ξ₂ ω) P) :\n    ∃ (γ₁ γ₂ : Measure (EuclideanSpace ℝ (Fin 2))) (x₁ x₂ : EuclideanSpace ℝ (Fin 2)),\n      IsGaussian γ₁ ∧ IsGaussian γ₂ ∧\n      γ₁.map (-id) = γ₁ ∧ γ₂.map (-id) = γ₂ ∧\n      P.map ξ₁ = γ₁ ∗ Measure.dirac x₁ ∧\n      P.map ξ₂ = γ₂ ∗ Measure.dirac x₂ ∧\n      ((γ₁ = Measure.dirac 0 ∧ γ₂ = Measure.dirac 0) ∨\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

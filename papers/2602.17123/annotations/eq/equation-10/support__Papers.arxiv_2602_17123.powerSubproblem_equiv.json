@@ -1,0 +1,25 @@
+{
+  "note": "GDM's README table says: “Section III-A, Theorem 1 & eqs. (9)–(11)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.powerSubproblem_equiv",
+        "module": "Papers.arxiv_2602_17123.PowerControl"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.powerSubproblem_equiv"
+          },
+          "destination": {
+            "fragment": "L203-L250"
+          },
+          "snippet": {
+            "line": 203,
+            "text": "theorem powerSubproblem_equiv (fL fS : Fin K → ℝ) (cfg : StarRisConfig N)\n    (y p : Fin K → ℝ) (t : ℝ)\n    (hEl : ∀ k, localEnergy net fL k < net.userMaxEnergy k) :\n    ((∀ k, 0 ≤ p k ∧ p k ≤ net.userMaxPower k) ∧\n     (∀ k, 0 < sdmaRateSurrogate net p cfg y k) ∧\n     (∀ k, localLatency net fL k +\n       net.pixelBits * net.modelSize k ^ 2 / sdmaRateSurrogate net p cfg y k +\n       edgeLatency net fS k ≤ t) ∧\n     (∀ k, localEnergy net fL k +\n       net.pixelBits * p k * net.modelSize k ^ 2 / sdmaRateSurrogate net p cfg y k ≤\n       net.userMaxEnergy k)) ↔\n    IsPowerSubproblemFeasible net fL fS cfg y p t := by"
+          }
+        }
+      }
+    }
+  ]
+}

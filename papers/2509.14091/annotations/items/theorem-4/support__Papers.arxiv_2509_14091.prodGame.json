@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Theorem 4 (`main.tex:469–471`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.prodGame",
+        "module": "Papers.arxiv_2509_14091.MostlySingletons"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.prodGame",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L145-L177",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/MostlySingletons.lean"
+          },
+          "snippet": {
+            "line": 145,
+            "text": "def prodGame (G : GenReachGame) (ns : List (Finset (Fin G.numVerts))) : GenReachGame where\n  numVerts := G.numVerts * 2 ^ ns.length\n  adj x y :=\n    let u : Fin G.numVerts := ⟨x.val % G.numVerts, Nat.mod_lt _ (Fin.pos G.start)⟩\n    let v : Fin G.numVerts := ⟨y.val % G.numVerts, Nat.mod_lt _ (Fin.pos G.start)⟩\n    G.adj u v && decide (y.val / G.numVerts = (x.val / G.numVerts) ||| hitMask ns v)\n  deadlockFree x := by\n    let u : Fin G.numVerts := ⟨x.val % G.numVerts, Nat.mod_lt _ (Fin.pos G.start)⟩\n    obtain ⟨v, hv⟩ := G.deadlockFree u\n    have hm_lt : x.val / G.numVerts < 2 ^ ns.length := Nat.div_lt_of_lt_mul x.isLt\n    have hm'_lt : (x.val / G.numVerts) ||| hitMask ns v < 2 ^ ns.length :=\n      or_lt_two_pow hm_lt (hitMask_lt ns v)\n    let y : Fin (G.numVerts * 2 ^ ns.length) :=\n      ⟨((x.val / G.numVerts) ||| hitMask ns v) * G.numVerts + v.val, by\n        have h1 := Nat.mul_add_lt_mul_of_lt_of_lt hm'_lt v.isLt\n        linarith [Nat.mul_comm G.numVerts (2 ^ ns.length)]⟩\n    refine ⟨y, ?_⟩\n    have hy_mod : y.val % G.numVerts = v.val := by\n      simp [y, Nat.add_mod, Nat.mod_eq_of_lt v.isLt]\n    have hy_div : y.val / G.numVerts = (x.val / G.numVerts) ||| hitMask ns v := by\n      simp only [y]\n      rw [Nat.mul_comm, Nat.mul_add_div (Fin.pos G.start), Nat.div_eq_of_lt v.isLt, Nat.add_zero]\n    have hv_eq : (⟨y.val % G.numVerts, Nat.mod_lt _ (Fin.pos G.start)⟩ : Fin G.numVerts) = v :=\n      Fin.ext hy_mod\n    simp only [Bool.and_eq_true, decide_eq_true_eq]\n    rw [hv_eq, hy_div]\n    exact ⟨hv, rfl⟩\n  isEve x := G.isEve ⟨x.val % G.numVerts, Nat.mod_lt _ (Fin.pos G.start)⟩\n  start := ⟨hitMask ns G.start * G.numVerts + G.start.val, by\n    have h1 := Nat.mul_add_lt_mul_of_lt_of_lt (hitMask_lt ns G.start) G.start.isLt\n    linarith [Nat.mul_comm G.numVerts (2 ^ ns.length)]⟩\n  numTargets := 0\n  targets i := Fin.elim0 i"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

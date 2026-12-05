@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 2, lines 804–807 and Theorem 3 / Eq. (2.8) (lines 830–849): `modifiedDirichletGenFunC_functional_eq`, `modifiedDirichletEulerPolyC_binomial_expansion`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedDirichletEulerPolyC_binomial_expansion",
+        "module": "Papers.arxiv_1201_5490.ComplexGeneratingFunctions"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedDirichletEulerPolyC_binomial_expansion",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L678-L709",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ComplexGeneratingFunctions.lean"
+          },
+          "snippet": {
+            "line": 678,
+            "text": "theorem modifiedDirichletEulerPolyC_binomial_expansion {d : ℕ} (χ : DirichletCharacter ℂ d)\n    (q : ℂ) {q_α : ℂ} (hq1 : q_α ≠ 1) (w : ℂ) (n : ℕ) (x : ℂ) :\n    modifiedDirichletEulerPolyC χ q q_α w n x = ∑ m ∈ Finset.range (n + 1),\n      (n.choose m : ℂ) * (q_α ^ x) ^ m * modifiedDirichletEulerPolyC χ q q_α w m 0 *\n        complexQBracket q_α x ^ (n - m) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

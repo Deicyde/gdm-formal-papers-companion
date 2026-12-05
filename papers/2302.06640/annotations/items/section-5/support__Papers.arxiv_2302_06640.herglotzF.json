@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Section 5, Remark 5 (`main.tex:1160-1173`): `herglotzF`, `herglotzF_def`, `summable_herglotzF_term`, `intervalIntegrable_log_rpow_add_one_div_add_one`, `integral_unit_log_rpow_add_one_div_add_one_eq_herglotzF`, `integral_unit_log_rpow_add_one_div_add_one_eq_herglotzF_zeta`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06640.herglotzF",
+        "module": "Papers.arxiv_2302_06640.HypergeometricHerglotz"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06640.herglotzF",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L428-L430"
+          },
+          "snippet": {
+            "line": 428,
+            "text": "noncomputable def herglotzF (q : ℝ) : ℝ :=\n  ∑' n : ℕ,\n    (digamma (q * ((n + 1 : ℕ) : ℝ)) - log (q * ((n + 1 : ℕ) : ℝ))) / ((n + 1 : ℕ) : ℝ)"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.beta0",
+        "module": "Papers.arxiv_2106_11577.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.beta0",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1087-L1088",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/Defs.lean"
+          },
+          "snippet": {
+            "line": 1087,
+            "text": "noncomputable def beta0 (p : ℕ) (νg κg R : ℝ) : ℝ :=\n  νg + Real.sqrt (p : ℝ) * κg * R",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

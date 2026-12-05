@@ -1,0 +1,27 @@
+{
+  "note": "GDM's README table says: “Section 4 main identity (Theorem 4.2, Equation (10))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.hasVec_of_isSimpleBraidMove",
+        "module": "Papers.arxiv_1603_03138.HasVector"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.hasVec_of_isSimpleBraidMove"
+          },
+          "destination": {
+            "fragment": "L335-L351",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1603.03138/Papers/arxiv_1603_03138/HasVector.lean"
+          },
+          "snippet": {
+            "line": 335,
+            "text": "theorem hasVec_of_isSimpleBraidMove {w s t : W} (a b : ReducedWord cs w)\n    (hmove : IsSimpleBraidMove cs s t a.1 b.1) (q : W)\n    (hq : ∃ pre₁ suf₁ : List W,\n      cs.leftInvSeq a.1 = pre₁ ++ conjWord q (rhoWord s t) ++ suf₁ ∧\n      cs.leftInvSeq b.1 = pre₁ ++ (conjWord q (rhoWord s t)).reverse ++ suf₁) :\n    hasVec cs b.1 =\n      hasVec cs a.1 -\n        Finsupp.single\n          ⟨(q * s * q⁻¹, q * t * q⁻¹),\n            conjBraidPairs_conj_mem cs q\n              (braidPairs_subset_conjBraidPairs cs hmove.mem_braidPairs)⟩ 1 +\n        Finsupp.single\n          ⟨(q * t * q⁻¹, q * s * q⁻¹),\n            conjBraidPairs_conj_mem cs q\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

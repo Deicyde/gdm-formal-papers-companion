@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Sec. 2 (Energy Carrier, lines 128–244) & Sec. 4 `Example` (lines 434–642)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.electricityCost",
+        "module": "Papers.arxiv_2211_14080.CarrierDispatch"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.electricityCost",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L396-L399"
+          },
+          "snippet": {
+            "line": 396,
+            "text": "def electricityCost {T : ℕ} [NeZero T] (tariff : ElectricityTariff)\n    (dt pGrid : Fin T → ℝ) : ℝ :=\n  tariff.workingPrice * (∑ t : Fin T, dt t * pGrid t) +\n    tariff.demandRate * peakPower pGrid",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "note": "GDM's docstring says: “Examples 3.7(2) (`main.tex` lines 559–560)” GDM's correspondence table lists it as: Examples 3.7(1)–(5) (L557–562).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.mem_anickRoseSubalgebra_two_iff",
+        "module": "Papers.arxiv_2103_00698.ClassificationAndExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.mem_anickRoseSubalgebra_two_iff"
+          },
+          "destination": {
+            "fragment": "L185-L283"
+          },
+          "snippet": {
+            "line": 185,
+            "text": "theorem mem_anickRoseSubalgebra_two_iff (K : Type w) [CommRing K]\n    {x : RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver 2)} :\n    x ∈ anickRoseSubalgebra K (le_refl 2) ↔\n      x ∈ Submodule.span K\n        {y : RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver 2) |\n          ∃ m l : ℕ,\n            y = arrow (k := K) (petalOne (le_refl 2)) ^ m *\n              ghost (k := K) (petalTwo (le_refl 2)) ^ l} := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

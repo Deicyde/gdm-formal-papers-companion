@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.minTransmission",
+        "module": "Papers.arxiv_1308_3427.DistancePreliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.minTransmission",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L317-L318"
+          },
+          "snippet": {
+            "line": 317,
+            "text": "noncomputable def minTransmission (G : SimpleGraph V) : ℕ :=\n  if h : (Finset.univ : Finset V).Nonempty then Finset.univ.inf' h G.transmission else 0"
+          }
+        }
+      }
+    }
+  ]
+}

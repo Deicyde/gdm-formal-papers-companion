@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.sdmaRate",
+        "module": "Papers.arxiv_2602_17123.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.sdmaRate",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L518-L519"
+          },
+          "snippet": {
+            "line": 518,
+            "text": "noncomputable def sdmaRate (p : Fin K → ℝ) (cfg : StarRisConfig N) (k : Fin K) : ℝ :=\n  net.bandwidth * Real.logb 2 (1 + p k * effectiveGain net cfg k / sdmaInterference net p cfg k)"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 1 definitions (`ll. 93–158`, `190–194`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2401_02507.weightOmega",
+        "module": "Papers.arxiv_2401_02507.Weights"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2401_02507.weightOmega"
+          },
+          "destination": {
+            "fragment": "L375-L376",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2401.02507/Papers/arxiv_2401_02507/Weights.lean"
+          },
+          "snippet": {
+            "line": 375,
+            "text": "def weightOmega (Φ : ℝ → ℝ) (ε : Bool × Bool) (t : ℝ) : ℝ :=\n  1 + (if ε.1 then max (Real.log (Φ t⁻¹)) 0 else 0) + (if ε.2 then max (Real.log (Φ t)) 0 else 0)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

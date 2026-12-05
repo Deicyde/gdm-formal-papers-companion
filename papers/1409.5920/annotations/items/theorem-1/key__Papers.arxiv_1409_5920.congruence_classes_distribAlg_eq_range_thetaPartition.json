@@ -1,0 +1,27 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.congruence_classes_distribAlg_eq_range_thetaPartition",
+        "module": "Papers.arxiv_1409_5920.CongruenceRepresentation"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.congruence_classes_distribAlg_eq_range_thetaPartition",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L654-L661"
+          },
+          "snippet": {
+            "line": 654,
+            "text": "theorem congruence_classes_distribAlg_eq_range_thetaPartition :\n    {P_part | ∃ θ : ternaryBinLanguage.Congruence (DistribAlg D),\n      P_part = θ.toSetoid.classes} = Set.range (thetaPartition (D := D)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

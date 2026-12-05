@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section III.B (items (1)--(2) following Eq. 39, Figures 4--5, lines 647--682, `arXiv:1910.08180v1`): `nonlinearCoherent_mandel_pos_of_strictAnti`, `nonlinearCoherent_mandel_neg_of_strictMono`, `kHypercatMandel_one_zero_pos_of_strictAnti`, `kHypercatMandel_one_zero_neg_of_strictMono`, `confluent_k1_mandel_pos`, `conflu…” GDM's formalization note: **Compiled location**: Section III.B, items (1)–(2) following Eq. (39) (`GCS190910.tex:666–671`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercatMandel_one_zero_neg_of_strictMono",
+        "module": "Papers.arxiv_1910_08180.MonotoneMandel"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercatMandel_one_zero_neg_of_strictMono",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L702-L709",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/MonotoneMandel.lean"
+          },
+          "snippet": {
+            "line": 702,
+            "text": "theorem kHypercatMandel_one_zero_neg_of_strictMono {p q : ℕ} {α : Fin p → ℝ} {β : Fin q → ℝ}\n    (hα : ∀ i, 0 < α i) (hβ : ∀ l, 0 < β l)\n    (hmono : StrictMonoOn (hypergeomDeformation α β) (Set.Ici 1))\n    {x : ℝ} (hx : 0 < x) (hpq : p < q + 1 ∨ (p = q + 1 ∧ |x| < 1)) :\n    kHypercatMandel α β 1 0 x < 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Step (iii) boundary-masked tight-frame update (Eq. (14), lines 492–514): `boundaryMaskMatrix`, `maskedFrameUpdate`, `maskedFrameUpdate_apply`, `maskedFrameUpdate_eq_of_notMem`, `maskedFrameUpdate_eq_frameShrinkage_of_mem`, `maskedFrameUpdate_eq_self_of_empty`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.maskedFrameUpdate_eq_frameShrinkage_of_mem",
+        "module": "Papers.arxiv_1109_0217.Segmentation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.maskedFrameUpdate_eq_frameShrinkage_of_mem",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L129-L133"
+          },
+          "snippet": {
+            "line": 129,
+            "text": "theorem maskedFrameUpdate_eq_frameShrinkage_of_mem {M Ω : Type*} [Fintype M] [Fintype Ω]\n    [DecidableEq Ω] {Λ : Finset Ω} (A : Matrix M Ω ℝ) (lam : M → ℝ) (fHalf : Ω → ℝ)\n    {j : Ω} (hj : j ∈ Λ) :\n    maskedFrameUpdate Λ A lam fHalf j = frameShrinkage A lam fHalf j := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

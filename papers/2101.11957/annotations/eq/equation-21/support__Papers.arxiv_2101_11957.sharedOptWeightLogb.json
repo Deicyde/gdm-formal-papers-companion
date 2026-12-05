@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedOptWeightLogb",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedOptWeightLogb",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L270-L272"
+          },
+          "snippet": {
+            "line": 270,
+            "text": "noncomputable def sharedOptWeightLogb {Nt K : ℕ} (hcheck : Fin K → Fin Nt → ℂ)\n    (Pcheck : Matrix (Fin Nt) (Fin K) ℂ) (k : Fin K) : ℝ :=\n  (sharedMinMSE hcheck Pcheck k * Real.log 2)⁻¹"
+          }
+        }
+      }
+    }
+  ]
+}

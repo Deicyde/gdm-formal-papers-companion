@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.dabiaTruncDist_bounds",
+        "module": "Papers.arxiv_2609_29597.MasterAndDabia"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.dabiaTruncDist_bounds",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L588-L596"
+          },
+          "snippet": {
+            "line": 588,
+            "text": "theorem dabiaTruncDist_bounds (p q : ℤ × ℤ) :\n    0 ≤ fullScaledDist p q ∧ 0 ≤ dabiaTruncDist p q ∧\n      dabiaTruncDist p q ≤ fullScaledDist p q ∧\n      fullScaledDist p q - dabiaTruncDist p q < 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

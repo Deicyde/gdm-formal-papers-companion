@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.radialBesselProdLp_comp_halfIntGeEquivNat_abs",
+        "module": "Papers.arxiv_2606_05977.Reconstruction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.radialBesselProdLp_comp_halfIntGeEquivNat_abs",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L240-L245"
+          },
+          "snippet": {
+            "line": 240,
+            "text": "theorem radialBesselProdLp_comp_halfIntGeEquivNat_abs (κ R : ℝ) (j : ℤ) :\n    (fun k : ℕ ↦ radialBesselProdLp κ R j (halfIntGeEquivNat j k).1) =\n      fun k : ℕ ↦ radialBesselProdLp κ R |j| (halfIntGeEquivNat |j| k).1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

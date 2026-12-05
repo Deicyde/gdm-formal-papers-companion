@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.surcoPriorRegLoss_zero",
+        "module": "Papers.arxiv_2210_12547.Formulation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.surcoPriorRegLoss_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L655-L663"
+          },
+          "snippet": {
+            "line": 655,
+            "text": "theorem surcoPriorRegLoss_zero {Y Θ : Type*} {n N : ℕ}\n    (f : EuclideanSpace ℝ (Fin n) → Y → ℝ)\n    (g : Set (EuclideanSpace ℝ (Fin n)) → EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n))\n    (Ω : Y → Set (EuclideanSpace ℝ (Fin n))) (y : Fin N → Y)\n    (cHat : Y → Θ → EuclideanSpace ℝ (Fin n)) (θ : Θ)\n    (cVec : Fin N → EuclideanSpace ℝ (Fin n)) :\n    surcoPriorRegLoss f g Ω y cHat θ cVec 0 =\n      ∑ i : Fin N, surcoZeroLoss (fun x ↦ f x (y i)) (g (Ω (y i))) (cVec i) := by"
+          }
+        }
+      }
+    }
+  ]
+}

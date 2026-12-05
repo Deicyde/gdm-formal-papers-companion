@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.tripolarChannelFingerField",
+        "module": "Papers.arxiv_1107_1915.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.tripolarChannelFingerField"
+          },
+          "destination": {
+            "fragment": "L221-L224"
+          },
+          "snippet": {
+            "line": 221,
+            "text": "noncomputable def tripolarChannelFingerField (d a : ℝ) (g : ℂ) : ℂ :=\n  ((π / 2 * d : ℝ) : ℂ) *\n    (cos ((π / 2 : ℂ) * g) /\n      (sin ((π / 2 : ℂ) * g) - (Real.sin (π / 2 * a) : ℂ)))"
+          }
+        }
+      }
+    }
+  ]
+}

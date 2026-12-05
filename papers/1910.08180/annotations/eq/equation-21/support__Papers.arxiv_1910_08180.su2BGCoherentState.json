@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.su2BGCoherentState",
+        "module": "Papers.arxiv_1910_08180.TruncatedCoherentStates"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.su2BGCoherentState"
+          },
+          "destination": {
+            "fragment": "L1206-L1207"
+          },
+          "snippet": {
+            "line": 1206,
+            "text": "def su2BGCoherentState (twoS : ℕ) (z : ℂ) : TruncatedFockSpace twoS :=\n  truncHypergeomCoherentState (![] : Fin 0 → ℝ) ![-(twoS : ℝ)] twoS z"
+          }
+        }
+      }
+    }
+  ]
+}

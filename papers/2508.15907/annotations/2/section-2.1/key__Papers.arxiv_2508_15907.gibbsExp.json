@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “§2.1 `sec:setup`, `eq:relative-boundedness-assumption`, `eq:partition-function`, `eq:Gibbs-state`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.gibbsExp",
+        "module": "Papers.arxiv_2508_15907.Defs"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.gibbsExp",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L370-L374",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/Defs.lean"
+          },
+          "snippet": {
+            "line": 370,
+            "text": "noncomputable def gibbsExp [NeZero q] (R : ℕ)\n    (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n    (v : (x : Lattice D) → LocalAlg (latticeBall R x) q)\n    (Λ : Finset (Lattice D)) (hH : (H R h v Λ).IsHermitian) (β : ℝ) (A : LocalAlg Λ q) : ℂ :=\n  Matrix.gibbsState (H R h v Λ) hH β A"
+          }
+        }
+      }
+    }
+  ]
+}

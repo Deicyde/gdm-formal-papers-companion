@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.commute_of_coprime_card_of_le_normalizer",
+        "module": "Papers.arxiv_1608_08813.PGroupNormal"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.commute_of_coprime_card_of_le_normalizer"
+          },
+          "destination": {
+            "fragment": "L316-L320"
+          },
+          "snippet": {
+            "line": 316,
+            "text": "theorem commute_of_coprime_card_of_le_normalizer {H : Type*} [Group H]\n    {A B : Subgroup H} (hcop : Nat.Coprime (Nat.card A) (Nat.card B))\n    (hAB : A ≤ Subgroup.normalizer (B : Set H)) (hBA : B ≤ Subgroup.normalizer (A : Set H)) :\n    ∀ a ∈ A, ∀ b ∈ B, Commute a b :="
+          }
+        }
+      }
+    }
+  ]
+}

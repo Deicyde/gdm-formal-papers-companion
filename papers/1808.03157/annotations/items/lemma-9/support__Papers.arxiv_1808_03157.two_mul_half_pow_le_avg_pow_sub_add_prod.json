@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 2.3 Lemmas 8–9”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.two_mul_half_pow_le_avg_pow_sub_add_prod",
+        "module": "Papers.arxiv_1808_03157.TechnicalLemmas"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.two_mul_half_pow_le_avg_pow_sub_add_prod",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L629-L655"
+          },
+          "snippet": {
+            "line": 629,
+            "text": "theorem two_mul_half_pow_le_avg_pow_sub_add_prod {k : ℕ} (hk : 1 ≤ k) {t : ℝ}\n    {x : Fin k → ℝ} (hx0 : ∀ i, 0 ≤ x i) (hxt : ∀ i, x i ≤ t) :\n    2 * (t / 2) ^ k ≤\n      (1 / (k : ℝ)) * (∑ i : Fin k, (t - x i) ^ k) + ∏ i : Fin k, x i := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

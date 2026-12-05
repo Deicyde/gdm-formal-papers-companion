@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README table says: “Corollary 1.3 (, lines 109–131)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.tendsto_weakSpace_iff_tendsto_dense_and_bddAbove_norm_one_based",
+        "module": "Papers.arxiv_2302_06722.NormAndWeakBanachSteinhaus"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.tendsto_weakSpace_iff_tendsto_dense_and_bddAbove_norm_one_based"
+          },
+          "destination": {
+            "fragment": "L185-L193"
+          },
+          "snippet": {
+            "line": 185,
+            "text": "theorem tendsto_weakSpace_iff_tendsto_dense_and_bddAbove_norm_one_based\n    {D : Set X} (hD : Dense (toWeakSpace 𝕜 X '' D)) (T : ℕ → X →L[𝕜] Y) (g : X →L[𝕜] Y) :\n    (∀ x : X, Tendsto (fun n : {n : ℕ // 1 ≤ n} ↦ toWeakSpace 𝕜 Y (T n.1 x))\n        atTop (𝓝 (toWeakSpace 𝕜 Y (g x)))) ↔\n      (∀ x ∈ D, Tendsto (fun n : {n : ℕ // 1 ≤ n} ↦ toWeakSpace 𝕜 Y (T n.1 x))\n          atTop (𝓝 (toWeakSpace 𝕜 Y (g x)))) ∧\n        BddAbove (Set.range fun n ↦ ‖T n‖) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

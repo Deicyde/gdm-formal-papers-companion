@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 1 definitions (`ll. 93–158`, `190–194`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2401_02507.IsGrowthFunction",
+        "module": "Papers.arxiv_2401_02507.Weights"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2401_02507.IsGrowthFunction"
+          },
+          "destination": {
+            "fragment": "L84-L86",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2401.02507/Papers/arxiv_2401_02507/Weights.lean"
+          },
+          "snippet": {
+            "line": 84,
+            "text": "def IsGrowthFunction (Φ : ℝ → ℝ) : Prop :=\n  (∀ t, 0 ≤ t → 0 ≤ Φ t) ∧ ContinuousOn Φ (Set.Ici 0) ∧\n    MonotoneOn Φ (Set.Ici 0) ∧ Set.SurjOn Φ (Set.Ici 0) (Set.Ici 0)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

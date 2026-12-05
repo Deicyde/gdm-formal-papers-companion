@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Subsection 2.1, Lemma 5 (lines 173–190) and its five applications in Section 3 (lines 257–294): `Papers.arxiv_1808_03157.exists_eta_exists_partiteClique_sum_extensions_ge`, `Papers.arxiv_1808_03157.exists_eta_exists_partiteClique_sum_extensions_ge_of_two_le`, `Papers.arxiv_1808_03157.exists_eta_exists_partiteClique_ex…” GDM's correspondence table lists it as: Section 3 regularity proof for $k \\ge 2$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.completeEquipartiteGraph_three_ten_extensions_counterexample",
+        "module": "Papers.arxiv_1808_03157.CountingLemmas"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.completeEquipartiteGraph_three_ten_extensions_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1027-L1096",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/CountingLemmas.lean"
+          },
+          "snippet": {
+            "line": 1027,
+            "text": "theorem completeEquipartiteGraph_three_ten_extensions_counterexample :\n    let G := completeEquipartiteGraph 3 10\n    let U : Fin 2 → Finset (Fin 3 × Fin 10) := fun i ↦\n      if i = 0 then Finset.univ.map ⟨fun x ↦ (0, x), fun _ _ h ↦ (Prod.mk.inj h).2⟩\n      else Finset.univ.map ⟨fun x ↦ (1, x), fun _ _ h ↦ (Prod.mk.inj h).2⟩\n    let W : Fin 2 → Finset (Fin 3 × Fin 10) := fun _ ↦\n      Finset.univ.map ⟨fun x ↦ (2, x), fun _ _ h ↦ (Prod.mk.inj h).2⟩\n    (0 : ℝ) < 1 / 4 ∧\n      ∀ {η : ℝ}, 0 < η →\n        ((U 0).Nonempty ∧ (U 1).Nonempty ∧ (W 0).Nonempty ∧ (W 1).Nonempty) ∧\n        (∀ i i' : Fin 2, i < i' →\n          IsEpsRegular G η (U i) (U i') ∧ (1 / 4 : ℝ) ≤ (G.edgeDensity (U i) (U i') : ℝ)) ∧\n        (∀ (i : Fin 2) (j : Fin 2), IsEpsRegular G η (U i) (W j)) ∧\n        ¬ ∃ x ∈ partiteCliques G U,\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

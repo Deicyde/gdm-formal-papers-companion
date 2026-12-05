@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Theorem 1 (lines 546–559): `segmentationIterateFrom_outside_binary`, `segmentationIterateFrom_succ_snd_subset`, `segmentationIterateFrom_card_add_two_le`, `segmentationIterateFrom_card_bound`, `tightFrameSegmentation_converges`, `tightFrameSegmentationGrid_converges`, `tightFrameSegmentation2D_converges`, `tightFrameS…” GDM's formalization notes: ### 2. Initial-Step ($i = 0$) Candidate-Boundary Cardinality Non-Monotonicity (Eq. (6), Eq. (13), and Theorem 1, lines 391, 468, 546–559) ¶ In the proof of Theorem 1 (lines 550–559), the paper argues that at every non-binary step $i \\ge 0$, at least one pixel $j \\in \\Lambda^{(i)}$ with $f^{(i)}_j = M_i$ is mapped to $1$ and excluded from $\\Lambda^{(i+1)}$, concluding $|\\Lambda^{(i+1)}| < |\\Lambda^{(i)}|$ for all $i \\ge 0$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.segmentationIterateFrom_succ_snd_subset",
+        "module": "Papers.arxiv_1109_0217.Segmentation"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.segmentationIterateFrom_succ_snd_subset",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L261-L266",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1109.0217/Papers/arxiv_1109_0217/Segmentation.lean"
+          },
+          "snippet": {
+            "line": 261,
+            "text": "theorem segmentationIterateFrom_succ_snd_subset (Λ₀ : Finset Ω) (A : Matrix M Ω ℝ) (lam : M → ℝ)\n    (f : Ω → ℝ) (k : ℕ) :\n    (segmentationIterateFrom Λ₀ A lam f (k + 2)).2 ⊆\n      (segmentationIterateFrom Λ₀ A lam f (k + 1)).2 :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

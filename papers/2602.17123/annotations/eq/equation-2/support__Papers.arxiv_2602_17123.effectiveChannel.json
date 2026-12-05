@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.effectiveChannel",
+        "module": "Papers.arxiv_2602_17123.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.effectiveChannel",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L424-L426"
+          },
+          "snippet": {
+            "line": 424,
+            "text": "noncomputable def effectiveChannel (cfg : StarRisConfig N) (k : Fin K) : ℂ :=\n  net.directChannel k +\n    star net.bsRisChannel ⬝ᵥ (cfg.coeffMatrix (net.space k) *ᵥ net.risUserChannel k)"
+          }
+        }
+      }
+    }
+  ]
+}

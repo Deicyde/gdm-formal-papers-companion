@@ -1,0 +1,27 @@
+{
+  "note": "GDM's README table says: “Section 2 (Eqs. (4), (5), Polish space $\\mathbb{X}$, Borel $\\mathcal{B}(\\mathbb{X})$, $\\Psi$)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.cycleSpaceIntensity",
+        "module": "Papers.arxiv_2309_10721.CycleSpace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.cycleSpaceIntensity",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L926-L927",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2309.10721/Papers/arxiv_2309_10721/CycleSpace.lean"
+          },
+          "snippet": {
+            "line": 926,
+            "text": "def cycleSpaceIntensity (θ : ℕ → ℝ≥0) : Measure CycleSpace :=\n  Measure.sum fun k : ℕ ↦ (θ (k + 1) : ℝ≥0∞) • cycleLevelMeasure (k + 1) (Nat.succ_pos k)"
+          }
+        }
+      }
+    }
+  ]
+}

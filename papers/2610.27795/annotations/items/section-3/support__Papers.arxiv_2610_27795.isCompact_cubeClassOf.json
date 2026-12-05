@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.isCompact_cubeClassOf",
+        "module": "Papers.arxiv_2610_27795.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.isCompact_cubeClassOf",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L71-L72"
+          },
+          "snippet": {
+            "line": 71,
+            "text": "theorem isCompact_cubeClassOf (T : MMClass) : IsCompact (cubeClassOf T) :="
+          }
+        }
+      }
+    }
+  ]
+}

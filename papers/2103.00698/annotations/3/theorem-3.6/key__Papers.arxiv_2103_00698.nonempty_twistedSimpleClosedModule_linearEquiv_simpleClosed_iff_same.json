@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Theorem 3.6(3) (`\\label{Irrrep1}`, `main.tex` line 495)” GDM's correspondence table lists it as: Theorem 3.6(1)–(5) (L487–553) & FP (L578).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.nonempty_twistedSimpleClosedModule_linearEquiv_simpleClosed_iff_same",
+        "module": "Papers.arxiv_2103_00698.TwistedSimpleModules"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.nonempty_twistedSimpleClosedModule_linearEquiv_simpleClosed_iff_same",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L984-L995"
+          },
+          "snippet": {
+            "line": 984,
+            "text": "theorem nonempty_twistedSimpleClosedModule_linearEquiv_simpleClosed_iff_same\n    {c α : Path (@WeightedRoseQuiver.base n) WeightedRoseQuiver.base}\n    (hc : IsSpecialClosedPath hn c) (hα : α.IsPrimitiveClosed)\n    {f : Polynomial K} (hf : IsConstOneIrreducible f) (p : anickRoseSubalgebra K hn) :\n    Nonempty (TwistedSimpleClosedModule K hn c f p ≃ₗ[\n        RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver n)]\n      SimpleClosedModule K α f) ↔\n      α.IsCyclicRotation c ∧\n        ∃ r : RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver n),\n          p.1 = r * evalClosedPathVal K c f := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

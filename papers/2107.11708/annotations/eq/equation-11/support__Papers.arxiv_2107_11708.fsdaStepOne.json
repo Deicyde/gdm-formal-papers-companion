@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.fsdaStepOne",
+        "module": "Papers.arxiv_2107_11708.FSDA"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.fsdaStepOne"
+          },
+          "destination": {
+            "fragment": "L886-L897"
+          },
+          "snippet": {
+            "line": 886,
+            "text": "noncomputable def fsdaStepOne (init : BandedLRInit N ma) :\n    BandedLRState N (ma + ma) (ma + ma) (ma + ma) (ma + ma) where\n  dA := fsdaDAGH init.dA0 init.dG0 init.dH0 * init.dA0\n  dG := init.dG0 + fsdaDAGHG init.dA0 init.dG0 init.dH0 * init.dA0ᵀ\n  dH := init.dH0 + fsdaDAtHGH init.dA0 init.dG0 init.dH0 * init.dA0\n  l1A := fsdaK1L1A init\n  l2A := fsdaK1L2A init\n  lG := fsdaK1LG init\n  lH := fsdaK1LH init\n  kA := fsdaK1KA init\n  kG := fsdaK1KG init\n  kH := fsdaK1KH init"
+          }
+        }
+      }
+    }
+  ]
+}

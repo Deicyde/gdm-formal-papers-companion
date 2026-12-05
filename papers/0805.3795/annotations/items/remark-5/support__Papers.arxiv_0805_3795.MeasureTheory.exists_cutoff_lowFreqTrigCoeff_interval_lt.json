@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Corollary 7 on `[a, b]` and dyadic frequency consequence (via Remark 5, lines 1278–1319): `MeasureTheory.exists_lowFreqTrig_interval_lt`, `MeasureTheory.exists_dyadic_lowFreqTrig_interval_lt`, `MeasureTheory.lowFreqTrigCoeff`, `MeasureTheory.lowFreqTrigCoeff_eq_complexGaussianBumpCoeff`, `MeasureTheory.exists_lowFreqT…” GDM's correspondence table lists it as: §2 (Remark 4, Remark 5), §4 (4D non-density), §5 (flows & Corollary 9).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.exists_cutoff_lowFreqTrigCoeff_interval_lt",
+        "module": "Papers.arxiv_0805_3795.LowFrequencyTrig"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.exists_cutoff_lowFreqTrigCoeff_interval_lt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1103-L1135",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0805.3795/Papers/arxiv_0805_3795/LowFrequencyTrig.lean"
+          },
+          "snippet": {
+            "line": 1103,
+            "text": "theorem exists_cutoff_lowFreqTrigCoeff_interval_lt\n    (a b : ℝ) {ω : ℝ} (hω : 0 < ω)\n    (f : Lp ℝ 2 (volume.restrict (Set.Icc a b))) {ε : ℝ} (hε : 0 < ε) :\n    ∃ M > 0, ∃ N : ℕ, ∃ t > 0, (N : ℝ) * t < ω ∧\n      let f_ext := (zero_ext_Icc_memLp f).toLp\n        (Set.indicator (Set.Icc a b) (fun y : ℝ ↦ ((f : ℝ → ℝ) y : ℂ)))\n      let f₂_M : ℝ → ℂ := Set.indicator (Set.Icc (-M) M)\n        (gaussianConvLp (paperFourierTransformLp.symm f_ext) : ℝ → ℂ)\n      let coeff := complexGaussianBumpCoeff f₂_M N t\n      ‖f - (memLp_trigPoly_restrict_Icc a b\n        (fun n ↦ (coeff n).re) (fun n ↦ (coeff n).im) t).toLp\n        (fun x : ℝ ↦ ∑ n : Fin (N + 1),\n          ((coeff n).re * Real.cos ((n : ℝ) * t * x) +\n            (coeff n).im * Real.sin ((n : ℝ) * t * x)))‖ < ε := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

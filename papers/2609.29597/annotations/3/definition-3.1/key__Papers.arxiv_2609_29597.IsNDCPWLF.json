@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.IsNDCPWLF",
+        "module": "Papers.arxiv_2609_29597.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.IsNDCPWLF",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L327-L327"
+          },
+          "snippet": {
+            "line": 327,
+            "text": "def IsNDCPWLF (h : ℝ →. ℝ) : Prop := IsNDLCF h ∧ ContinuousOn (evalTotal h) h.Dom"
+          }
+        }
+      }
+    }
+  ]
+}

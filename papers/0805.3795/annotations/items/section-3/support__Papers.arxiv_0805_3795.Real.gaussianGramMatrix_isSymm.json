@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Section 3 (Least-squares normal equations): `MeasureTheory.leastSquaresError`, `Real.gaussianGramMatrix`, `MeasureTheory.gaussianInnerVec`, `MeasureTheory.leastSquaresCoeffs`, `MeasureTheory.deriv_leastSquaresError_eq_zero_iff`, `Real.gaussianGramMatrix_isSymm`, `Real.isUnit_det_gaussianGramMatrix`, and `MeasureTheory…” GDM's correspondence table lists it as: §3 (Least-squares normal equations).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.Real.gaussianGramMatrix_isSymm",
+        "module": "Papers.arxiv_0805_3795.LeastSquares"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.Real.gaussianGramMatrix_isSymm",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L128-L131"
+          },
+          "snippet": {
+            "line": 128,
+            "text": "theorem gaussianGramMatrix_isSymm (N : ℕ) (t : ℝ) : (gaussianGramMatrix N t).IsSymm := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

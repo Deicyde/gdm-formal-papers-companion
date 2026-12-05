@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…ullback functor $\\mathbf{Rep}^{\\bullet}_f : \\mathbf{Rep}^{\\bullet}(\\mathcal{A}) \\to \\mathbf{Rep}^{\\bullet}(\\mathcal{A}')$ (Remark 7.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pRepMap",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pRepMap",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L310-L316"
+          },
+          "snippet": {
+            "line": 310,
+            "text": "noncomputable def pRepMap {A' A : CAlg.{0}} (f : A' ⟶ A) : PRep A ⥤ PRep A' where\n  obj R := ⟨R.hilbert, R.rep.comp f, R.vec, R.norm_vec⟩\n  map T :=\n    let f' : A' →⋆ₐ[ℂ] A := f\n    ⟨T.hilbertHom, T.isometry, fun a' ↦ T.intertwine (f' a'), T.vec_eq⟩\n  map_id _ := rfl\n  map_comp _ _ := rfl",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

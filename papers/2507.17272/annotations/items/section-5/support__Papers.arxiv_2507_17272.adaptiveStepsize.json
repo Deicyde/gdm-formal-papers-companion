@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “`\\label{ls:adaptive}` and `\\eqref{deq:fixed.steps}`–`\\eqref{deq:iterations}` (Section 5, lines 385–406 & 426): `Papers.arxiv_2507_17272.adaptiveTrialStepsize`, `Papers.arxiv_2507_17272.adaptiveTrialStepsize_minimizes_quad`, `Papers.arxiv_2507_17272.adaptiveTestPred`, `Papers.arxiv_2507_17272.adaptiveBacktrackIndex`, `…” GDM's correspondence table lists it as: Section 4 (The optimization problem) & Section 5 (Algorithm 1); Section 5 (Armijo backtracking) & Subsection 5.1; Section 5 (Adaptive stepsize, Remark 1, Diminishing stepsize) & Subsection 5.2.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.adaptiveStepsize",
+        "module": "Papers.arxiv_2507_17272.AdaptiveConvergence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.adaptiveStepsize",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L329-L332",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2507.17272/Papers/arxiv_2507_17272/AdaptiveConvergence.lean"
+          },
+          "snippet": {
+            "line": 329,
+            "text": "def adaptiveStepsize {n : ℕ} (f : EuclideanSpace ℝ (Fin n) → ℝ)\n    (p : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n)) (Lk : ℝ)\n    (x : EuclideanSpace ℝ (Fin n)) : ℝ :=\n  adaptiveTrialStepsize f p Lk x (adaptiveBacktrackIndex f p Lk x)"
+          }
+        }
+      }
+    }
+  ]
+}

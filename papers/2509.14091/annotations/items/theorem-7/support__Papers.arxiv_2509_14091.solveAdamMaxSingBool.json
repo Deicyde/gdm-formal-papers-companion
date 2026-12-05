@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…xecutable polynomial-time decider for `AdamMaxGenReachSingleton` (Theorem 7(1)).” GDM's correspondence table lists it as: Theorem 7 (`thm:maxgrad`, `main.tex:682–689`, `811`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.solveAdamMaxSingBool",
+        "module": "Papers.arxiv_2509_14091.MaxGenReachAdamPoly"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.solveAdamMaxSingBool",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L354-L364",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/MaxGenReachAdamPoly.lean"
+          },
+          "snippet": {
+            "line": 354,
+            "text": "private def solveAdamMaxSingBool (x : MaxGenReachInstance) : Bool :=\n  let G := x.game\n  let n := G.numVerts\n  let dist := bfTable G\n  let ws := singWtNat G G.start.val\n  isAdamOnlyBool G && allTargetsCardBool 1 G &&\n    (List.range n).all fun t =>\n      let d1 := dist.getD (G.start.val * n + t) 0\n      let d2 := bfCycVal G dist t\n      !(decide (d1 ≤ n) && decide (d2 ≤ n)) ||\n        decide (x.threshold ≤ ws + d1 + d2 - singWtNat G t)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

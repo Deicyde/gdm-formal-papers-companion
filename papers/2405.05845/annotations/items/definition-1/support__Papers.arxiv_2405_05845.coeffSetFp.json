@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “**Section III-A, Theorem 1**, **Eq. (1)**, **Def. 1**, **Theorem 2**, **Corollary 1**: General and reduced $\\mathbb{F}_p$/$\\mathbb{F}_3$ covering-code schemes + Note 1” GDM's formalization notes: By Definition 1 (`\\label{def:hatC}`, `arXiv.tex` lines 503–507), $\\mathcal{S} = \\{\\bar{\\mathbf{c}} \\in \\mathcal{C} \\mid w_{\\mathrm{H}}(\\bar{\\mathbf{c}}) \\le 1\\}$ removes all codewords of Hamming weight at most $1$ before pairing $\\pm \\bar{\\mathbf{c}}$ into $\\tilde{\\mathcal{C}}$: ¶ By Definition 1 (`\\label{def:hatC}`, `arXiv.tex` lines 503–507; see also line 672), $\\mathcal{S} = \\{\\bar{\\mathbf{c}} \\in \\mathcal{C}_i \\mid w_{\\mathrm{H}}(\\bar{\\mathbf{c}}) \\le 1\\}$ consists of the codewords of Hamming weight at most $1$, and $\\tilde{c} = |\\tilde{\\mathcal{C}}_i| = |\\mathcal{C}_i \\setminus \\mathcal{S}| / 2$. ¶ When $i \\ge 2$, however, the two codewords $(\\bar{0}, \\bar{0}, \\bar{0}, \\bar{0}, \\bar{1}^i)$ and $(\\bar{0}, \\bar{0}, \\bar{0}, \\bar{0}, \\bar{2}^i)$ have Hamming weight $i \\ge 2 > 1$, so they do not belong to $\\mathcal{S}$. Consequently $\\mathcal{S} = \\{\\bar{0}\\}$ has cardinality $1$, $|\\mathcal{C}_i \\setminus \\mathcal{S}| = 26$, and Definition 1 yields $\\tilde{c} = |\\tilde{\\mathcal{C}}_i| = 26 / 2 = 13 \\ne 12$, so Theorem 2 / Corollary 1 gives the redundancy ratio $\\frac{(i+4) + 13}{i+4} = \\frac{i+17}{i+4}$.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.coeffSetFp",
+        "module": "Papers.arxiv_2405_05845.CoveringSchemes"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.coeffSetFp",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L253-L254"
+          },
+          "snippet": {
+            "line": 253,
+            "text": "def coeffSetFp (p : ℕ) : Set ℝ :=\n  {x : ℝ | ∃ k : ℤ, |k| ≤ ((p - 1 : ℕ) : ℤ) / 2 ∧ x = (k : ℝ)}"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

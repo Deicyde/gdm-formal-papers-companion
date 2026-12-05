@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1608_08813.normal_of_card_eq_prime_pow_sub_one",
+        "module": "Papers.arxiv_1608_08813.PGroupNormal"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1608_08813.normal_of_card_eq_prime_pow_sub_one"
+          },
+          "destination": {
+            "fragment": "L216-L283"
+          },
+          "snippet": {
+            "line": 216,
+            "text": "theorem normal_of_card_eq_prime_pow_sub_one {H : Type*} [Group H] [Finite H] {p k : ℕ}\n    (hp : p.Prime) (hk : 1 ≤ k) (hH : Nat.card H = p ^ k) (G : Subgroup H)\n    (hG : Nat.card G = p ^ (k - 1)) : G.Normal := by"
+          }
+        }
+      }
+    }
+  ]
+}

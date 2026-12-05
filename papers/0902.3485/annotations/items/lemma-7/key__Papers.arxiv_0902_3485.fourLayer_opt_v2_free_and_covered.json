@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Lemma 7 (`\\label{lem:v2}`, `main.tex:1076-1099`)” GDM's correspondence table lists it as: Four-layer reduction graph (`main.tex:1035-1065`) and Lemma 7 (`main.tex:1076-1079`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.fourLayer_opt_v2_free_and_covered",
+        "module": "Papers.arxiv_0902_3485.FourLayerReduction"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.fourLayer_opt_v2_free_and_covered",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L437-L854"
+          },
+          "snippet": {
+            "line": 437,
+            "text": "theorem fourLayer_opt_v2_free_and_covered {d : ℕ} (hd : 1 ≤ d)\n    (hreg : ∀ v : V', G'.degree v = d)\n    (isFree : FourLayerVertex G' (20 * d) → Bool)\n    (hopt :\n      let p : ℝ := 1 / (4 * (d : ℝ))\n      have hp0 : 0 < p := by positivity\n      have hp1 : p < 1 := by\n        have hd1 : (1 : ℝ) ≤ (d : ℝ) := Nat.one_le_cast.mpr hd\n        rw [div_lt_one (by positivity)]; linarith\n      expectedRevenue (icmBuyerModel.{u} (twoCouponCostFn p hp0 hp1))\n          (fourLayerGraph G' (20 * d)) {.seed}\n          (NonAdaptiveStrategy.toAdaptive (twoCouponStrategy p hp0 hp1 isFree)) =\n        optNonAdaptiveRevenue (icmBuyerModel.{u} (twoCouponCostFn p hp0 hp1))\n          (fourLayerGraph G' (20 * d)) {.seed}) :\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

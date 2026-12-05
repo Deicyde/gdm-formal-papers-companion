@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.dFin",
+        "module": "Papers.arxiv_2610_27795.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.dFin",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L98-L101"
+          },
+          "snippet": {
+            "line": 98,
+            "text": "def dFin (A B : DownwardFamily) : ℝ :=\n  ⨆ T : {T : MMClass // T.IsFinite},\n    |boxInfDist T.1 (A : Set MMClass) - boxInfDist T.1 (B : Set MMClass)| /\n      ((T.1.supportCard : ℝ) + T.1.diam)"
+          }
+        }
+      }
+    }
+  ]
+}

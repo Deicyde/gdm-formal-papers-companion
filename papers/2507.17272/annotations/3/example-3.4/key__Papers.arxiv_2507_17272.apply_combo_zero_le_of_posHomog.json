@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.apply_combo_zero_le_of_posHomog",
+        "module": "Papers.arxiv_2507_17272.StarConvexExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.apply_combo_zero_le_of_posHomog"
+          },
+          "destination": {
+            "fragment": "L765-L782"
+          },
+          "snippet": {
+            "line": 765,
+            "text": "theorem apply_combo_zero_le_of_posHomog {n : ℕ} {f : EuclideanSpace ℝ (Fin n) → ℝ} {r : ℝ}\n    (hcont : ContinuousAt f 0) (hr : 1 ≤ r)\n    (hhom : ∀ lam > 0, ∀ x, f (lam • x) = lam ^ r * f x) (hnonneg : ∀ x, 0 ≤ f x) :\n    f 0 = 0 ∧ (0 : EuclideanSpace ℝ (Fin n)) ∈ globalMinSet Set.univ f ∧\n      ∀ x, ∀ lam ∈ Set.Icc (0 : ℝ) 1,\n        f (lam • (0 : EuclideanSpace ℝ (Fin n)) + (1 - lam) • x) ≤ lam * f 0 + (1 - lam) * f x := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.ptc_exists_exact_cpqr",
+        "module": "Papers.arxiv_2107_11708.PTC"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.ptc_exists_exact_cpqr",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L673-L694"
+          },
+          "snippet": {
+            "line": 673,
+            "text": "theorem ptc_exists_exact_cpqr (df : AsymDeflatedFactors N nlin m2G m2H ma) :\n    ∃ (QG : Matrix (Fin N) (Fin df.lG2.rank) ℝ) (UG : Matrix (Fin df.lG2.rank) (Fin m2G) ℝ)\n      (QH : Matrix (Fin N) (Fin df.lH2.rank) ℝ) (UH : Matrix (Fin df.lH2.rank) (Fin m2H) ℝ),\n      QG.IsUnitaryCols ∧ QH.IsUnitaryCols ∧\n      df.lG2 = QG * UG ∧ df.lH2 = QH * UH ∧\n      df.lG2.rank ≤ m2G ∧ df.lH2.rank ≤ m2H ∧\n      ptcLGdt df QG * ptcKGdt df UG * (ptcLGdt df QG)ᵀ = df.reconstructG ∧\n      ptcLHdt df QH * ptcKHdt df UH * (ptcLHdt df QH)ᵀ = df.reconstructH ∧\n      ptcL1Adt df QG * ptcKAdt df UG UH * (ptcL2Adt df QH)ᵀ = df.reconstructA ∧\n      (df.kGd.IsSymm → (ptcKGdt df UG).IsSymm) ∧\n      (df.kHd.IsSymm → (ptcKHdt df UH).IsSymm) := by"
+          }
+        }
+      }
+    }
+  ]
+}

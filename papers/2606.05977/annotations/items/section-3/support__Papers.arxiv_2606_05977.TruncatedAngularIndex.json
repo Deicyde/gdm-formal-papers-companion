@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.TruncatedAngularIndex",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.TruncatedAngularIndex",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L429-L429"
+          },
+          "snippet": {
+            "line": 429,
+            "text": "abbrev TruncatedAngularIndex (N : ℕ) : Type := ↥(Finset.Icc (-2 * (N : ℤ)) (2 * (N : ℤ)))"
+          }
+        }
+      }
+    }
+  ]
+}

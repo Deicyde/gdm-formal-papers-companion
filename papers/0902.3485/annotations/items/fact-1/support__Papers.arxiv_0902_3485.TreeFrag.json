@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…Used in the Kleitman–West dead-leaf charging proof of Fact 1.” GDM's correspondence table lists it as: Fact 1 (`main.tex:585-589`): Kleitman–West theorem.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.TreeFrag",
+        "module": "Papers.arxiv_0902_3485.KleitmanWest"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.TreeFrag",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L230-L237",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0902.3485/Papers/arxiv_0902_3485/KleitmanWest.lean"
+          },
+          "snippet": {
+            "line": 230,
+            "text": "private structure TreeFrag {V : Type u} (G : SimpleGraph V) where\n  U : Finset V\n  H : SimpleGraph V\n  hU_card : 2 ≤ U.card\n  hle : H ≤ G\n  hedges : ∀ x y, H.Adj x y → x ∈ U ∧ y ∈ U\n  hacyc : H.IsAcyclic\n  hconn : ∀ x ∈ U, ∀ y ∈ U, H.Reachable x y"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

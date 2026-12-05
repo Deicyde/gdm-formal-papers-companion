@@ -1,0 +1,33 @@
+GDM formal papers companion
+Copyright 2026 the GDM formal papers companion contributors
+
+Licensed under the Apache License, Version 2.0 (LICENSE).
+
+This repository includes the following material from other projects, each
+under the Apache License, Version 2.0:
+
+- Excerpts of Google DeepMind's formal-papers repositories
+  <https://github.com/google-deepmind/formal-papers> and
+  google-deepmind/formal-papers-<period>, at the commits named in
+  data/pilot.json and in each paper's produce-report.json: the "snippet"
+  text and the quoted README, docstring and module-doc text in
+  papers/*/annotations/ and papers/*/pdf-overlay/annotations.bundle.json.
+  GDM's files are adapted from the papers they formalize, each under the
+  licence its formalization.yaml names (CC BY 3.0 or 4.0, CC0 or public
+  domain), with the attribution at the head of each Lean file.
+
+- papers/*/pdf-overlay/viewer/, schema/ and tools/, except
+  tools/literature_links/: the formal-companion tool of the Mathlib
+  Initiative. Copyright 2026 the formal-companion contributors.
+
+- papers/*/pdf-overlay/tools/literature_links/: Literature Links
+  <https://github.com/mathlib-initiative/literature-links>, at the commit
+  named in each pdf-overlay/GENERATED.json.
+  Copyright 2026 the Literature Links contributors.
+
+- papers/*/pdf-overlay/vendor/pdfjs/: PDF.js, npm package pdfjs-dist 6.2.108
+  <https://github.com/mozilla/pdf.js>. Copyright 2024 Mozilla Foundation.
+  See pdf-overlay/THIRD_PARTY.md.
+
+The papers themselves are not included. The annotations quote their titles,
+authors and item labels; that material is not covered by the license above.

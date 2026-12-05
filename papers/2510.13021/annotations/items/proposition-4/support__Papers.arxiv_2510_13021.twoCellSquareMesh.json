@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2510_13021.twoCellSquareMesh",
+        "module": "Papers.arxiv_2510_13021.PolygonalPacking"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2510_13021.twoCellSquareMesh"
+          },
+          "destination": {
+            "fragment": "L1217-L1309",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2510.13021/Papers/arxiv_2510_13021/PolygonalPacking.lean"
+          },
+          "snippet": {
+            "line": 1217,
+            "text": "def twoCellSquareMesh : PolygonalPackingMesh (Fin 2) (Fin 7) where\n  domain := unitSquareDomain\n  domain_bounded := by\n    rw [coe_unitSquareDomain, ← interior_hull_rectPolygon zero_lt_one zero_lt_one]\n    exact (rectPolygon 0 1 0 1).isBounded_hull.subset interior_subset\n  numVertices := fun _ ↦ 4\n  cellPolygon := ![rectPolygon 0 2⁻¹ 0 1, rectPolygon 2⁻¹ 1 0 1]\n  cell_strictlyPosConvex := by\n    intro c; fin_cases c\n    exacts [isStrictlyPosConvex_rectPolygon half_pos_real zero_lt_one,\n      isStrictlyPosConvex_rectPolygon half_lt_one_real zero_lt_one]\n  cellCenter := ![!₂[4⁻¹, 2⁻¹], !₂[3 / 4, 2⁻¹]]\n  cellCenter_mem_interior := by\n    intro c; fin_cases c\n    · dsimp; rw [interior_hull_rectPolygon half_pos_real zero_lt_one]; simp; norm_num\n    · dsimp; rw [interior_hull_rectPolygon half_lt_one_real zero_lt_one]; simp; norm_num\n  closure_domain_eq_iUnion := by\n    rw [closure_unitSquareDomain]; ext p; rw [mem_iUnion, Fin.exists_fin_two]; dsimp\n    rw [hull_rectPolygon half_pos_real zero_lt_one, hull_rectPolygon half_lt_one_real zero_lt_one]\n    simp only [Set.mem_ofPred_eq]; refine ⟨fun ⟨hx0, hx1, hy0, hy1⟩ ↦ ?_, ?_⟩\n    · exact (le_total (p 0) 2⁻¹).imp (fun hle ↦ ⟨hx0, hle, hy0, hy1⟩)\n        (fun hge ↦ ⟨hge, hx1, hy0, hy1⟩)\n    · rintro (⟨hx0, hle, hy0, hy1⟩ | ⟨hge, hx1, hy0, hy1⟩) <;>\n        exact ⟨by linarith, by linarith, hy0, hy1⟩\n  disjoint_interior_cells := by\n    intro c₁ c₂ hne; rw [Set.disjoint_left]; intro p hp1 hp2\n    fin_cases c₁ <;> fin_cases c₂ <;> try exact hne rfl\n    · dsimp at hp1 hp2; rw [interior_hull_rectPolygon half_pos_real zero_lt_one] at hp1\n      rw [interior_hull_rectPolygon half_lt_one_real zero_lt_one] at hp2; linarith [hp1.2.1, hp2.1]\n    · dsimp at hp1 hp2; rw [interior_hull_rectPolygon half_lt_one_real zero_lt_one] at hp1\n      rw [interior_hull_rectPolygon half_pos_real zero_lt_one] at hp2; linarith [hp1.1, hp2.2.1]\n  edgeStart := ![!₂[2⁻¹, 0], !₂[0, 0], !₂[2⁻¹, 1], !₂[0, 1], !₂[2⁻¹, 0], !₂[1, 0], !₂[1, 1]]\n  edgeEnd := ![!₂[2⁻¹, 1], !₂[2⁻¹, 0], !₂[0, 1], !₂[0, 0], !₂[1, 0], !₂[1, 1], !₂[2⁻¹, 1]]\n  edge_ne := by\n    intro e; fin_cases e <;>\n      { intro heq; have h0 := congrArg (fun v : EuclideanSpace ℝ (Fin 2) ↦ v 0) heq\n        have h1 := congrArg (fun v : EuclideanSpace ℝ (Fin 2) ↦ v 1) heq; simp at h0 h1 }\n  interiorEdges := {0}\n  cellEdge := ![![1, 0, 2, 3], ![4, 5, 6, 0]]\n  cellEdge_injective := by decide\n  edgeSegment_cellEdge := by\n    intro c i; fin_cases c <;> fin_cases i <;>\n      { dsimp [Polygon.edgeSet, finRotate_apply, rectPolygon]\n        rw [affineSegment_eq_segment]\n        first | rfl | exact segment_symm ℝ _ _ }\n  edgeNormal := ![!₂[1, 0], !₂[0, -1], !₂[0, 1], !₂[-1, 0], !₂[0, -1], !₂[1, 0], !₂[0, 1]]\n  norm_edgeNormal := by intro e; fin_cases e <;> simp [EuclideanSpace.norm_eq, Fin.sum_univ_two]\n  minusCell := fun _ ↦ 0\n  plusCell := fun _ ↦ 1\n  bdryCell := ![0, 0, 0, 0, 1, 1, 1]\n  minusCell_ne_plusCell := by decide\n  mem_cellEdge_interior_iff := by decide\n  mem_cellEdge_bdry_iff := by decide\n  outwardNormal_minusCell := by\n    intro e he i hi; have he0 : e = 0 := Finset.mem_singleton.mp he; subst he0\n    fin_cases i <;> try exact (by revert hi; decide : False).elim\n    exact (rectPolygon_outwardNormal half_pos_real zero_lt_one).2.1\n  outwardNormal_plusCell := by\n    intro e he i hi; have he0 : e = 0 := Finset.mem_singleton.mp he; subst he0\n    fin_cases i <;> try exact (by revert hi; decide : False).elim\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

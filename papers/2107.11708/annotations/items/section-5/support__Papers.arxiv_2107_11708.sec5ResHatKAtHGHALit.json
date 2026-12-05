@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.sec5ResHatKAtHGHALit",
+        "module": "Papers.arxiv_2107_11708.Errata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.sec5ResHatKAtHGHALit",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L660-L666"
+          },
+          "snippet": {
+            "line": 660,
+            "text": "noncomputable def sec5ResHatKAtHGHALit {N ma tail : ℕ} (init : BandedLRInit N ma)\n    (dH : Matrix (Fin N) (Fin N) ℝ) (lH : Matrix (Fin N) (Fin (ma + tail)) ℝ)\n    (kH : Matrix (Fin (ma + tail)) (Fin (ma + tail)) ℝ) :\n    Matrix (Fin (ma + tail)) (Fin (ma + tail)) ℝ :=\n  kH + finFromBlocks\n    (resKAtHGHA init dH lH kH - 2 • kH.submatrix (Fin.castAdd tail) (Fin.castAdd tail))\n    (0 : Matrix (Fin ma) (Fin tail) ℝ) 0 0",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

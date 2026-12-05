@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Erratum 11 (Theorem `2.2` `\\label{t.22.1}`, `(2.22)`)” GDM's correspondence table lists it as: `Lemma 4.2` & `Theorem 2.2` (`(2.21)`–`(2.22)`). GDM's formalization note: **Short-time asymptotic exponent `μ^{1 - b}` in `Theorem 2.2`** (`BambusiCaratiPenati.tex:533–542` `Theorem 2.2`, `(2.22)`, `arXiv:0802.2211v1`): Theorem `2.2` (`(2.22)`) claims `‖z₁(t) - z₁₀(t)‖_{s,0} ≤ C μ^{1 - b}` on `|t| ≤ T / μ^b` for all `0 < b < 1` and `1 / 2 < s < 5 / 2`, whereas for `3 / 2 < s < 5 / 2` the spatial `H^{r,0}` approximation error contributes `μ^{r - s}` with `r < 5 / 2`, exceeding `μ^{1 - b}` whenever `b ≤ s - 3 / 2`. We prove the full bound `O(μ^{1 - b} + μ^{r - s})` (`theorem_2_2_dbc_general`) and the pure `O(μ^{1 - b})` form for all `0 < b < 1` when `1 / 2 < s ≤ 3 / 2` and for `s - 3 / 2 < b < 1` when `3 / 2 < s < 5 / 2` (`theorem_2_2_dbc_analytic`, `theorem_2_2_dbc_sobolev`). Verified both structurally in `Papers.arxiv_0802_2211.erratum_11_theorem_2_2_short_time_exponent` and on the exact `hamTotal` trajectory at `s = 2, b = 1 / 4` in `Papers.arxiv_0802_2211.erratum_theorem_2_2_s2_b14_trajectory_counterexample`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.erratum_11_theorem_2_2_short_time_exponent",
+        "module": "Papers.arxiv_0802_2211.Errata"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.erratum_11_theorem_2_2_short_time_exponent",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L670-L674",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/Errata.lean"
+          },
+          "snippet": {
+            "line": 670,
+            "text": "theorem erratum_11_theorem_2_2_short_time_exponent :\n    (∀ s b : ℝ, 3 / 2 < s → s < 5 / 2 → 0 < b → b ≤ s - 3 / 2 →\n      ∀ r : ℝ, r < 5 / 2 → r - s < 1 - b) ∧\n    (∀ s b : ℝ, 1 / 2 < s → s ≤ 3 / 2 → 0 < b → s - 3 / 2 < b) :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

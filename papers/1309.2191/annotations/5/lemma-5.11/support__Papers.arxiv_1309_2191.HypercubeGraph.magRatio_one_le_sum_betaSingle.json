@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…pecialization of Lemma 5.11 to layer `1`: `μ_1(G) ≤ ∑ i, β_i(X)`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph.magRatio_one_le_sum_betaSingle",
+        "module": "Papers.arxiv_1309_2191.HypercubeProduct"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph.magRatio_one_le_sum_betaSingle"
+          },
+          "destination": {
+            "fragment": "L358-L380"
+          },
+          "snippet": {
+            "line": 358,
+            "text": "theorem magRatio_one_le_sum_betaSingle {h : ℕ} (hh : 1 ≤ h) (G : HypercubeGraph h)\n    {X : Finset G.V} (hX_ne : X.Nonempty) (hX_sub : X ⊆ G.toLayeredGraph.layerSet 0) :\n    G.toLayeredGraph.magRatio ⟨1, Nat.succ_le_succ hh⟩ ≤\n      ∑ i : Fin h, G.betaSingle i X := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

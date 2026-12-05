@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Sec. 3 (Linearized Formulation of Energy Storage), Eqs. (1)–(4d) (lines 280–348)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.existsUnique_isLinearStatusComplementary_of_ne",
+        "module": "Papers.arxiv_2211_14080.StorageLinearization"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.existsUnique_isLinearStatusComplementary_of_ne",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L574-L585",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2211.14080/Papers/arxiv_2211_14080/StorageLinearization.lean"
+          },
+          "snippet": {
+            "line": 574,
+            "text": "theorem existsUnique_isLinearStatusComplementary_of_ne {energy level maxEnergy : ℝ}\n    (henergy : 0 ≤ energy) (hEmax : energy ≤ maxEnergy)\n    (hlevel : 0 < level) (hmax : 0 < maxEnergy) (hne : energy ≠ level) :\n    ∃! p : ℝ × ℝ × ℝ, IsLinearStatusComplementary energy level maxEnergy p.1 p.2.1 p.2.2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

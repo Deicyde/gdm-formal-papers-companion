@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “`nonzeroSumCorotatingConjugateVelocity` (Section 2.2)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_13478.nonzeroSumCorotatingConjugateVelocity",
+        "module": "Papers.arxiv_2307_13478.NonzeroCirculation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_13478.nonzeroSumCorotatingConjugateVelocity",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L391-L394",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.13478/Papers/arxiv_2307_13478/NonzeroCirculation.lean"
+          },
+          "snippet": {
+            "line": 391,
+            "text": "noncomputable def nonzeroSumCorotatingConjugateVelocity (Γ₁ Γ₂ : ℝ) (d w : ℂ) : ℂ :=\n  let γ := circulationRatio Γ₁ Γ₂\n  ((Γ₁ + Γ₂ : ℝ) : ℂ) / (2 * (Real.pi : ℂ) * ((Complex.normSq d : ℝ) : ℂ) * Complex.I) *\n    ((γ : ℂ) / (w - ((1 - γ : ℝ) : ℂ)) + ((1 - γ : ℝ) : ℂ) / (w + (γ : ℂ)) - star w)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “The alternating reflection word $\\rho_{s,t} = ((st)^0 s, (st)^1 s, \\dots, (st)^{m-1} s)$ where `m = orderOf (s * t)` (Definition 3.2)” GDM's correspondence table lists it as: Sections 2–6 definitions (Definitions 2.1, 2.2, 3.1, 3.2, 3.4, 4.1).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.rhoWord",
+        "module": "Papers.arxiv_1603_03138.Defs"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.rhoWord",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1170-L1171"
+          },
+          "snippet": {
+            "line": 1170,
+            "text": "@[expose] noncomputable def rhoWord {W : Type*} [Group W] (s t : W) : List W :=\n  (List.range (orderOf (s * t))).map (fun k ↦ (s * t) ^ k * s)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

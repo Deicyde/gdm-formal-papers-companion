@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.su11BGAnnihilationOp",
+        "module": "Papers.arxiv_1910_08180.HypergeomSpecializations"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.su11BGAnnihilationOp",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L240-L241"
+          },
+          "snippet": {
+            "line": 240,
+            "text": "def su11BGAnnihilationOp (s : ℝ) : BosonicFockSpace →ₗ.[ℂ] BosonicFockSpace :=\n  fAnnihilationOp (fun n ↦ (hypergeomDeformation ![] ![2 * s] n : ℂ))"
+          }
+        }
+      }
+    }
+  ]
+}

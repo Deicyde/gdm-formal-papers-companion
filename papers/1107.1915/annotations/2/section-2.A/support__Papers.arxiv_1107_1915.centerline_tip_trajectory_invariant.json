@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section II.A & II.C (`preprint_pre.tex:158–185, 263–270`, Eqs. (13)–(14), (25))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.centerline_tip_trajectory_invariant",
+        "module": "Papers.arxiv_1107_1915.ChannelFingers"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.centerline_tip_trajectory_invariant",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1384-L1429",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/ChannelFingers.lean"
+          },
+          "snippet": {
+            "line": 1384,
+            "text": "theorem centerline_tip_trajectory_invariant {t : ℝ} (ht : 0 ≤ t) :\n    let γ : ℂ := I * ((2 / π * Real.arcosh (Real.exp (π ^ 2 * t / 4)) : ℝ) : ℂ)\n    (0 < t → γ ∈ Complex.halfChannel) ∧\n      exp (-((π ^ 2 / 2 * t : ℝ) : ℂ)) *\n        (Complex.halfChannelToUpperHalfPlane γ ^ 2 - 1) = -1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

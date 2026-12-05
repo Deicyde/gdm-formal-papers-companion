@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…*Sharpness remark for Lemma 5.13** (`main.tex:624`): There exist finite `Q_2`-hypercube graphs `G₁` and `G₂` whose induced layered graphs are both Plünnecke-commutative (`LayeredGraph.IsCommut”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph.exists_isCommutative_hypercube_prod_magRatio_ne",
+        "module": "Papers.arxiv_1309_2191.TopLevelMag"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph.exists_isCommutative_hypercube_prod_magRatio_ne",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L507-L678",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1309.2191/Papers/arxiv_1309_2191/TopLevelMag.lean"
+          },
+          "snippet": {
+            "line": 507,
+            "text": "theorem exists_isCommutative_hypercube_prod_magRatio_ne :\n    ∃ G₁ G₂ : HypercubeGraph.{0} 2,\n      G₁.toLayeredGraph.IsCommutative ∧\n      G₂.toLayeredGraph.IsCommutative ∧\n      (G₁.prod G₂).toLayeredGraph.magRatio ⟨2, Nat.lt_succ_self 2⟩ ≠\n        G₁.toLayeredGraph.magRatio ⟨2, Nat.lt_succ_self 2⟩ *\n          G₂.toLayeredGraph.magRatio ⟨2, Nat.lt_succ_self 2⟩ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

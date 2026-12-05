@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Line 196 (Note following Theorem 2): `Papers.arxiv_1503_04209.exists_nonzero_entire_not_target_dichotomy`, `Papers.arxiv_1503_04209.entireEigenvalueTarget_eq_univ_or_exists_compl_eigenvalue`.” GDM's correspondence table lists it as: Theorem 2 (lines 191–193). GDM's formalization notes: The notes below record two minor constant-function statement discrepancies encountered while formalizing Shubhodip Mondal, *Surjectivity of maps induced on matrices by polynomials and entire functions* (`main.tex`, `arXiv:1503.04209v2`, dated March 17, 2015). Both occur in auxiliary remarks and examples in the entire-functions section and are resolved by making the standard non-constancy hypothesis of Picard's and Nevanlinna's theorems explicit. All main theorems (Theorem 1 and Theorem 2) hold unconditionally as stated, including for constant polynomials and constant entire functions. ¶ ### 1. Note after Theorem 2 (`main.tex`, line 196) — Non-Constant vs. Non-Zero Hypothesis in Picard's Little Theorem",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1503_04209.exists_nonzero_entire_not_target_dichotomy",
+        "module": "Papers.arxiv_1503_04209.Entire"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1503_04209.exists_nonzero_entire_not_target_dichotomy"
+          },
+          "destination": {
+            "fragment": "L516-L576"
+          },
+          "snippet": {
+            "line": 516,
+            "text": "theorem exists_nonzero_entire_not_target_dichotomy {n : ℕ} (hn : 1 ≤ n) :\n    Differentiable ℂ (fun _ : ℂ ↦ (1 : ℂ)) ∧\n      ((fun _ : ℂ ↦ (1 : ℂ)) ≠ 0) ∧\n      ¬ (Set.range (fun _ : ℂ ↦ (1 : ℂ)))ᶜ.Subsingleton ∧\n      entireEigenvalueTarget n (fun _ : ℂ ↦ (1 : ℂ)) ≠ Set.univ ∧\n      ¬ ∃ p_f : ℂ,\n        entireEigenvalueTarget n (fun _ : ℂ ↦ (1 : ℂ)) =\n          {A : Matrix (Fin n) (Fin n) ℂ | ¬ Module.End.HasEigenvalue A.mulVecLin p_f} := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Lines 185–190 (power-series evaluation $M_n(f)$, critical values, $D_n(f)$, conjugation and block-diagonal compatibility, and entire extensions of Lemmas 1–5): `Papers.arxiv_1503_04209.entireEigenvalueTarget`, `Papers.arxiv_1503_04209.IsSimilar.mem_entireEigenvalueTarget_iff`, `Papers.arxiv_1503_04209.IsSimilar.entire…” GDM's correspondence table lists it as: Lemma 5 (lines 145–154, 178); Entire matrix evaluation $M_n(f)$, $D_n(f)$, and Lemmas 1–5 extensions (lines 185–190).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1503_04209.entireEval_upperJordanBlock_superdiag",
+        "module": "Papers.arxiv_1503_04209.Entire"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1503_04209.entireEval_upperJordanBlock_superdiag",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L258-L262",
+            "href": "https://github.com/google-deepmind/formal-papers-2015/blob/d1a09f942eaaff36124e16b989eb6fd3aa29d7e9/arxiv/1503.04209/Papers/arxiv_1503_04209/Entire.lean"
+          },
+          "snippet": {
+            "line": 258,
+            "text": "theorem entireEval_upperJordanBlock_superdiag {r : ℕ} {f : ℂ → ℂ} (hf : Differentiable ℂ f)\n    (lam : ℂ) {i j : Fin r} (hij : (j : ℕ) = (i : ℕ) + 1) :\n    entireEval f (upperJordanBlock r lam) i j = deriv f lam := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

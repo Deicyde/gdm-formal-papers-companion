@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 4.4.2 and Algorithm 3: `saaTotalPDESolves`, `doublePassHessianActions`, `doublePassLinearizedPDESolves`, `taylorCostLinearizedPDESolvesActual`, `taylorCostLinearizedPDESolvesStated`, `taylorGradLinearizedPDESolves`, `taylorCostLinearizedPDESolvesActual_eq_stated_add`, `taylorGradLinearizedPDESolves_eq`.” GDM's correspondence table lists it as: Section 4.4.2 (`L_2`, `q`-block); Section 4.4.2 (`f`-block); Section 4.4.2 (chain rules); Section 4.4.2 (`eq:vStar`, `eq:gradient_z`); Section 4.4.2 (Alg. 3 specializations).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.doublePassLinearizedPDESolves",
+        "module": "Papers.arxiv_2011_09985.RandomizedEigen"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.doublePassLinearizedPDESolves",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1120-L1120",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/RandomizedEigen.lean"
+          },
+          "snippet": {
+            "line": 1120,
+            "text": "def doublePassLinearizedPDESolves (N c : ℕ) : ℕ := 2 * doublePassHessianActions N c",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.IsBinaryMasterFeasible",
+        "module": "Papers.arxiv_2609_29597.MasterAndDabia"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.IsBinaryMasterFeasible",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L268-L271"
+          },
+          "snippet": {
+            "line": 268,
+            "text": "def IsBinaryMasterFeasible [DecidableEq C] (I : RoutingInstance C) (pool : Finset (List C))\n    (lam : pool → ℝ) : Prop :=\n  (∀ r : pool, lam r = 0 ∨ lam r = 1) ∧ (∀ v : C, ∑ r : pool, routeServes r.1 v * lam r = 1) ∧\n    ∑ r : pool, lam r ≤ (I.fleetBound : ℝ)"
+          }
+        }
+      }
+    }
+  ]
+}

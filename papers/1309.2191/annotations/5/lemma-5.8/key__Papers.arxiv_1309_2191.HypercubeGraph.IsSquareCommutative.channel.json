@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Lemma 5.8 (general part, `main.tex:512–514`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph.IsSquareCommutative.channel",
+        "module": "Papers.arxiv_1309_2191.AdditionGraph"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph.IsSquareCommutative.channel",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L521-L552"
+          },
+          "snippet": {
+            "line": 521,
+            "text": "theorem IsSquareCommutative.channel {h : ℕ} {G : HypercubeGraph h}\n    (hsq : G.IsSquareCommutative) (X Y : Finset G.V) :\n    (G.channel X Y).IsSquareCommutative := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

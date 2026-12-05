@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section III-B (Tradeoff edges): `isCompact_crSchurFeasible`, `exists_isMaxOn_crSchurFeasible`, `exists_isMaxOn_crEdgeFeasible`, `isCompact_reEdgeFeasible`, `exists_isMaxOn_reEdgeFeasible`, `isCompact_ceSchurFeasible`, `exists_isMaxOn_ceSchurFeasible`, `exists_isMaxOn_ceEdgeFeasible`.” GDM's correspondence table lists it as: Sections III-B–C (Eqs. (9a)–(9d), (10)); Sections III-B–C, IV & IV-C (Proposition 1, Eqs. (22)–(23); Remark 1); Sections III-B–C & IV-C (Edge attainment & Pareto sufficiency).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.exists_isMaxOn_ceEdgeFeasible",
+        "module": "Papers.arxiv_2210_16716.ParetoAndDuality"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.exists_isMaxOn_ceEdgeFeasible",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L237-L252",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/ParetoAndDuality.lean"
+          },
+          "snippet": {
+            "line": 237,
+            "text": "theorem exists_isMaxOn_ceEdgeFeasible {NEH M L : ℕ} (NS : ℕ) (hNS : 1 < NS) (hL : 0 < L)\n    (H_EH : Matrix (Fin NEH) (Fin M) ℂ) {theta : ℝ} (hcos : Real.cos theta ≠ 0)\n    {alpha : ℂ} (halpha : alpha ≠ 0) {sigmaSSq P crbCap : ℝ}\n    (hsigmaS : 0 < sigmaSSq) (hcrbCap : 0 < crbCap)\n    (hill_all : ∀ S ∈ ceSchurFeasible NS (M := M) theta alpha L sigmaSSq P crbCap,\n      0 < (((targetResponse NS M theta)ᴴ * targetResponse NS M theta * S).trace).re)\n    (hne : (ceEdgeFeasible NS (M := M) theta alpha L sigmaSSq P crbCap).Nonempty) :\n    ∃ S_opt ∈ ceEdgeFeasible NS (M := M) theta alpha L sigmaSSq P crbCap,\n      IsMaxOn (harvestedEnergy H_EH)\n        (ceEdgeFeasible NS (M := M) theta alpha L sigmaSSq P crbCap) S_opt ∧\n      ceEdgeOptVal NS H_EH theta alpha L sigmaSSq P crbCap = harvestedEnergy H_EH S_opt := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

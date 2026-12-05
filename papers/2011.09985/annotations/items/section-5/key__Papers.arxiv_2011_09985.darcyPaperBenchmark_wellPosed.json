@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 5 (benchmark & prior)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.darcyPaperBenchmark_wellPosed",
+        "module": "Papers.arxiv_2011_09985.DarcyBenchmark"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.darcyPaperBenchmark_wellPosed",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1291-L1319",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/DarcyBenchmark.lean"
+          },
+          "snippet": {
+            "line": 1291,
+            "text": "theorem darcyPaperBenchmark_wellPosed :\n    let zBar : EuclideanSpace ℝ (Fin 25) := WithLp.toLp 2 (fun _ => (18 : ℝ))\n    let m0 : darcyDomain →ᵇ ℝ := 0\n    (∀ l : Fin 25, darcyPaperWells l ∈ darcyDomain ∧ zBar l ∈ Set.Icc (0 : ℝ) 36) ∧\n      (∃! u : TauCeti.W1p0 volume darcyDomainOpens 2,\n        TauCeti.PDE.IsWeakSolutionDirichlet (darcyDiffusivity 1 (extendParam m0)) 0 0\n          (darcySourceLp (1 / 10) darcyPaperWells zBar) u) ∧\n      darcyObjective zBar zBar = 0 ∧\n      0 < darcyPenalty ((10 : ℝ) ^ (-5 : ℤ)) zBar ∧\n      (darcyReducedConstraint zero_lt_one (1 / 10) darcyPaperWells 2 m0 0 = -2 ∧\n        darcyReducedConstraint zero_lt_one (1 / 10) darcyPaperWells 2 m0 0 < 0 ∧\n        (1 / 20 : ℝ) ∈ Set.Ioo (0 : ℝ) 1) ∧\n      ((maternCovOp (by norm_num : (0 : ℝ) < 1 / 10)\n        (by norm_num : (0 : ℝ) < 10)).IsPositive ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

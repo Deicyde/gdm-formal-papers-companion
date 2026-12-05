@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Eqs. (31)–(37) and Algorithm 2: `antennaSliceVec`, `realFormVec`, `re_dotProduct_eq_sum_realFormVec`, `mem_sharedVecFeasibleSet_iff_realFormVec`, `normSq_realFormVec_eq`, `cauchy_schwarz_mm_bound`, `mmClosedFormUpdate`, `mmClosedFormUpdate_mem_sharedVecFeasibleSet`, `isMaxOn_mmClosedFormUpdate`, `isMinOn_sharedMajoran…” GDM's correspondence table lists it as: Section IV.B (Eqs. (19)–(37), Lemma 1, Algorithm 2).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.mem_sharedVecFeasibleSet_iff_realFormVec",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.mem_sharedVecFeasibleSet_iff_realFormVec",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1093-L1098",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/SharedWMMSE.lean"
+          },
+          "snippet": {
+            "line": 1093,
+            "text": "theorem mem_sharedVecFeasibleSet_iff_realFormVec {Nt K : ℕ} {Pt : ℝ} {pv : Fin (K * Nt) → ℂ} :\n    pv ∈ sharedVecFeasibleSet Nt K Pt ↔\n      ∀ j : Fin Nt,\n        ∑ idx : Fin (2 * K), (realFormVec (antennaSliceVec pv j) idx) ^ 2 = Pt / (Nt : ℝ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

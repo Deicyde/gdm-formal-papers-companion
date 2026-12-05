@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “`phOperator` and `phPerturbedOperator` (Proposition 4.1)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2104_12364.PortHamiltonianSystem.phPerturbedOperator",
+        "module": "Papers.arxiv_2104_12364.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2104_12364.PortHamiltonianSystem.phPerturbedOperator",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L852-L853",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2104.12364/Papers/arxiv_2104_12364/Defs.lean"
+          },
+          "snippet": {
+            "line": 852,
+            "text": "def phPerturbedOperator : EnergyVec sys →ₗ.[ℂ] EnergyVec sys :=\n  (-(sys.reG₀H.toLinearMap)) +ᵥ sys.phOperator"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

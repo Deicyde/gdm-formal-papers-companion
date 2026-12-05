@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…tion of Postulate 7.17, requiring existence of a finite-dimensional purification and essential uniqueness among finite-dimensional purifications (Theorem 7.30, Corollary 7.38).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.PurificationPostulateFinDimFor",
+        "module": "Papers.arxiv_1807_02533.Purification"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.PurificationPostulateFinDimFor",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L275-L286",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/Purification.lean"
+          },
+          "snippet": {
+            "line": 275,
+            "text": "def PurificationPostulateFinDimFor (A : CAlg.{u}) (K : Type (max u v))\n    [NormedAddCommGroup K] [InnerProductSpace ℂ K] [CompleteSpace K] : Prop :=\n  ∀ φ : A →CP (K →L[ℂ] K),\n    (∃ S : StinespringRep.{u, v} (A := A) ⟨K, φ⟩, FiniteDimensional ℂ S.hilbert) ∧\n    ∀ (S₁ S₂ : StinespringRep.{u, v} (A := A) ⟨K, φ⟩),\n      [FiniteDimensional ℂ S₁.hilbert] → [FiniteDimensional ℂ S₂.hilbert] →\n      UnitaryEquivReps S₁.rep S₂.rep →\n      ∃ U : S₁.hilbert ≃ₗᵢ[ℂ] S₂.hilbert,\n        (∀ a : A,\n          (U.toLinearIsometry.toContinuousLinearMap).comp (S₁.rep a) =\n            (S₂.rep a).comp U.toLinearIsometry.toContinuousLinearMap) ∧\n        (U.toLinearIsometry.toContinuousLinearMap).comp S₁.anchor = S₂.anchor"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

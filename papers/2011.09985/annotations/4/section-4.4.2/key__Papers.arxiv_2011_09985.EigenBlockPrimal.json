@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Section 4.4.2 (`L_2`, `q`-block)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.EigenBlockPrimal",
+        "module": "Papers.arxiv_2011_09985.TaylorLagrangian"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.EigenBlockPrimal",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L245-L253",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/TaylorLagrangian.lean"
+          },
+          "snippet": {
+            "line": 245,
+            "text": "structure EigenBlockPrimal (U V M : Type*) (N : ℕ) where\n  /-- Dominant generalized eigenvalues `λ_n`. -/\n  lam : Fin N → ℝ\n  /-- Generalized eigenvectors `ψ_n`. -/\n  psi : Fin N → M\n  /-- Incremental forward state solutions `û_n` at direction `ψ_n`. -/\n  uHat : Fin N → U\n  /-- Incremental adjoint solutions `v̂_n` at direction `ψ_n`. -/\n  vHat : Fin N → V",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

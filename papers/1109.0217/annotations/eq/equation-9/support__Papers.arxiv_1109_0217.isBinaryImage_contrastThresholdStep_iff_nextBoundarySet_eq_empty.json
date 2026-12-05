@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README says: “[`Papers/arxiv_1109_0217/Thresholding.lean`](Papers/arxiv_1109_0217/Thresholding.lean) — Section III (Eqs. (6)–(13)): binary and unit-dynamic-range predicates (`IsBinaryImage`, `HasUnitDynamicRange`), discrete forward gradients and initial candidate boundary sets in $d$D, 2D, and 3D (`initialBoundarySetGrid`, `initial…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.isBinaryImage_contrastThresholdStep_iff_nextBoundarySet_eq_empty",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.isBinaryImage_contrastThresholdStep_iff_nextBoundarySet_eq_empty",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L624-L632"
+          },
+          "snippet": {
+            "line": 624,
+            "text": "theorem isBinaryImage_contrastThresholdStep_iff_nextBoundarySet_eq_empty\n    (Λ : Finset Ω) (f : Ω → ℝ) :\n    IsBinaryImage (contrastThresholdStep Λ f) ↔ nextBoundarySet Λ f = ∅ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

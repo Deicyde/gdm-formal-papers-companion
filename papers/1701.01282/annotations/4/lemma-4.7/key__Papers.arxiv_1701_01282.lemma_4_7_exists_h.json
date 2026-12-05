@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README table says: “Lemma 4.7 (`L641-662`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.lemma_4_7_exists_h",
+        "module": "Papers.arxiv_1701_01282.CompletelyRegular"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.lemma_4_7_exists_h"
+          },
+          "destination": {
+            "fragment": "L361-L368"
+          },
+          "snippet": {
+            "line": 361,
+            "text": "theorem lemma_4_7_exists_h [IsCompletelyRegularOrderedSemigroup S] (c : S) :\n    ∀ ⦃a : S⦄, a ∈ relClass greenH c →\n      ∃ h ∈ relClass greenH c,\n        h ∈ orderedInverses a ∧ a ≤ a * h * a ∧ a ≤ (a * a) * h ∧ a ≤ h * (a * a) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

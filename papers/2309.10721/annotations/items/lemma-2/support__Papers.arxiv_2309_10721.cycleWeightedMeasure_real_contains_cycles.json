@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.cycleWeightedMeasure_real_contains_cycles",
+        "module": "Papers.arxiv_2309_10721.CycleWeightedPerm"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.cycleWeightedMeasure_real_contains_cycles",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L857-L944"
+          },
+          "snippet": {
+            "line": 857,
+            "text": "theorem cycleWeightedMeasure_real_contains_cycles (θ : ℕ → ℝ≥0) (n : ℕ)\n    [MeasurableSpace (Perm (Fin n))] [MeasurableSingletonClass (Perm (Fin n))]\n    (hn : 0 < cycleWeightNorm θ n)\n    {r : ℕ} {k : Fin r → ℕ} (hk : ∀ j, 0 < k j)\n    (tup : ∀ j : Fin r, Fin (k j) → Fin n)\n    (hinj : ∀ j, Function.Injective (tup j))\n    (hdisj : Pairwise (fun j₁ j₂ ↦ _root_.Disjoint (Set.range (tup j₁)) (Set.range (tup j₂)))) :\n    (cycleWeightedMeasure θ n).real\n        {σ : Perm (Fin n) | ∀ j : Fin r, IsCycleTuple σ (hk j) (tup j)} =\n      ((cycleWeightNorm θ (n - ∑ j : Fin r, k j) : ℝ) *\n        (((n - ∑ j : Fin r, k j).factorial : ℝ)) /\n        ((cycleWeightNorm θ n : ℝ) * (n.factorial : ℝ))) *\n        ∏ j : Fin r, (θ (k j) : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

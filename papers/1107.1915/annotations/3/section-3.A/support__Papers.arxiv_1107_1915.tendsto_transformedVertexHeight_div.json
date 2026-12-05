@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section III.A (`preprint_pre.tex:286–427`, Eqs. (26)–(42), Figs. 3–4)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.tendsto_transformedVertexHeight_div",
+        "module": "Papers.arxiv_1107_1915.InterfaceEvolution"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.tendsto_transformedVertexHeight_div",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1160-L1195"
+          },
+          "snippet": {
+            "line": 1160,
+            "text": "theorem tendsto_transformedVertexHeight_div {N : ℕ} (a d : Fin N → ℝ)\n    {α : ℝ → Fin N → ℝ}\n    (hd : ∀ k : Fin N, Tendsto (fun τ : ℝ ↦ α τ k / τ) (𝓝[>] 0) (𝓝 (d k)))\n    (i : Fin N) :\n    Tendsto\n      (fun τ : ℝ ↦ transformedVertexHeight (a i) (reconstructPolygonalHeight a (α τ) i) / (π * τ))\n      (𝓝[>] 0) (𝓝 (channelVertexHeightCoeff a d i)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

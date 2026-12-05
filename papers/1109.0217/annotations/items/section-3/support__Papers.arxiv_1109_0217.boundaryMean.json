@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README says: “[`Papers/arxiv_1109_0217/Thresholding.lean`](Papers/arxiv_1109_0217/Thresholding.lean) — Section III (Eqs. (6)–(13)): binary and unit-dynamic-range predicates (`IsBinaryImage`, `HasUnitDynamicRange`), discrete forward gradients and initial candidate boundary sets in $d$D, 2D, and 3D (`initialBoundarySetGrid`, `initial…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.boundaryMean",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.boundaryMean",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L274-L274",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1109.0217/Papers/arxiv_1109_0217/Thresholding.lean"
+          },
+          "snippet": {
+            "line": 274,
+            "text": "noncomputable def boundaryMean (Λ : Finset Ω) (f : Ω → ℝ) : ℝ := (∑ j ∈ Λ, f j) / (Λ.card : ℝ)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

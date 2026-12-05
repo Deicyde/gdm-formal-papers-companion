@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 2.2 Lemmas 6–7”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.colored_erdos_stone_almost_complete",
+        "module": "Papers.arxiv_1808_03157.ColoredErdosStone"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.colored_erdos_stone_almost_complete"
+          },
+          "destination": {
+            "fragment": "L751-L776"
+          },
+          "snippet": {
+            "line": 751,
+            "text": "theorem colored_erdos_stone_almost_complete {k : ℕ} (hk : 2 ≤ k) (t : ℕ)\n    {δ : ℝ} (hδ : 0 < δ) :\n    ∃ n₁ : ℕ, ∃ ε > 0, ∀ {V : Type*} [Fintype V]\n      (H : SimpleGraph V) [DecidableRel H.Adj],\n      n₁ ≤ Fintype.card V →\n      (1 - ε) * ((Fintype.card V).choose 2 : ℝ) ≤ (#H.edgeFinset : ℝ) →\n      ∀ (C : H.EdgeLabeling (Fin 2)),\n        (1 - 1 / ((k : ℝ) - 1) + δ) * (#H.edgeFinset : ℝ) ≤\n          (#(C.labelGraph 1).edgeFinset : ℝ) →\n        ∃ P : Fin k → Finset V,\n          IsBlueBlowUpMonoParts (C.labelGraph 0) (C.labelGraph 1) k t P := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

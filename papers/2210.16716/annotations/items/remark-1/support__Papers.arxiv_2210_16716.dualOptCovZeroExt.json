@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “`compositeNullity_eq_zero_of_posDef`, `unique_optimal_eq_dualOptCovZeroExt_of_posDef`, and `achievableRate_reconstructBlockCov_eq_zeroExt` (Remark 1): when `D* ≻ 0`, the nullspace block vanishes (`M - r_p = 0`) and `dualOptCovZeroExt` is the unique global optimal covariance; in general, `(S_{10}, S_{00})` does not aff…” GDM's correspondence table lists it as: Sections III-B–C, IV & IV-C (Proposition 1, Eqs. (22)–(23); Remark 1).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.dualOptCovZeroExt",
+        "module": "Papers.arxiv_2210_16716.DualAnalysis"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.dualOptCovZeroExt",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L397-L401",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/DualAnalysis.lean"
+          },
+          "snippet": {
+            "line": 397,
+            "text": "noncomputable def dualOptCovZeroExt {NID M : ℕ}\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (sigmaIDSq : ℝ)\n    {D : Matrix (Fin M) (Fin M) ℂ} (hD : D.IsHermitian) :\n    Matrix (Fin M) (Fin M) ℂ :=\n  compositeQNonnull hD * dualSubspaceOptCov H_ID sigmaIDSq hD * (compositeQNonnull hD)ᴴ",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

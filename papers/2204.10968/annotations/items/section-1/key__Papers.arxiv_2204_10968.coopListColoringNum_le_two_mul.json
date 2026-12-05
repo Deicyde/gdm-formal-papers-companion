@@ -1,0 +1,26 @@
+{
+  "note": "GDM's README table says: “Section 1: $m_{\\mathcal H}(d) \\le \\ell_{\\mathcal H}(d) \\le 2d$”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_10968.coopListColoringNum_le_two_mul",
+        "module": "Papers.arxiv_2204_10968.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_10968.coopListColoringNum_le_two_mul"
+          },
+          "destination": {
+            "fragment": "L510-L513",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2204.10968/Papers/arxiv_2204_10968/Defs.lean"
+          },
+          "snippet": {
+            "line": 510,
+            "text": "theorem coopListColoringNum_le_two_mul (ℋ : GraphClass) {d : ℕ} (hd : 1 ≤ d) :\n    coopListColoringNum ℋ d ≤ 2 * d :="
+          }
+        }
+      }
+    }
+  ]
+}

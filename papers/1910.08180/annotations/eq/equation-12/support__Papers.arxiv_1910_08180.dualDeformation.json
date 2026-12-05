@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Section II.A, Eq. (7) and Eq. (12): `dualDeformation`, `hasSum_nonlinearCoherentState_dualCreation`.” GDM's formalization notes: **Note**: Because $(\\hat{a}^\\dagger)^n |0\\rangle = \\sqrt{n!}\\,|n\\rangle$, the $n$-th Fock coordinate of ${}_p F_q(\\alpha, \\beta; z \\hat{a}^\\dagger)|0\\rangle$ is $\\frac{(\\alpha)_n}{(\\beta)_n \\sqrt{n!}} z^n$, whereas $|z; \\alpha, \\beta\\rangle$ has unnormalized $n$-th coordinate $\\frac{z^n}{\\sqrt{{}_p\\rho_q(n)}} = \\sqrt{\\frac{(\\alpha)_n}{(\\beta)_n n!}}\\,z^n$. For $z \\ne 0$ on the convergence domain, the canonical creation series agrees with $|z; \\alpha, \\beta\\rangle$ if and only if $\\prod_{i=1}^p (\\alpha_i)_n = \\prod_{j=1}^q (\\beta_j)_n$ for every $n \\in \\mathbb{N}$ (whereas the dual exponential representation using $\\hat{a}_{1/f}^\\dagger = f(\\hat{n})^{-1} \\hat{a}^\\dagger$ in Eq. (12) holds generally). ¶ General dual exponential representation (Eq. 12): `Papers.arxiv_1910_08180.hasSum_nonlinearCoherentState_dualCreation`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.dualDeformation",
+        "module": "Papers.arxiv_1910_08180.NonlinearOscillator"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.dualDeformation",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L282-L282"
+          },
+          "snippet": {
+            "line": 282,
+            "text": "def dualDeformation (f : ℕ → ℂ) (n : ℕ) : ℂ := (f n)⁻¹"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

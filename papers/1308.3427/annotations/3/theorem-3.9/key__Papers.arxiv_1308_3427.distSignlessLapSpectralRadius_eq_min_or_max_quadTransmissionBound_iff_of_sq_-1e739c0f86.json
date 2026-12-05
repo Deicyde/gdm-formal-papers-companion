@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.distSignlessLapSpectralRadius_eq_min_or_max_quadTransmissionBound_iff_of_sq_isIrreducible",
+        "module": "Papers.arxiv_1308_3427.DistanceSignlessBounds"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.distSignlessLapSpectralRadius_eq_min_or_max_quadTransmissionBound_iff_of_sq_isIrreducible",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1162-L1172"
+          },
+          "snippet": {
+            "line": 1162,
+            "text": "theorem distSignlessLapSpectralRadius_eq_min_or_max_quadTransmissionBound_iff_of_sq_isIrreducible\n    [DecidableEq V] [Nonempty V] {G : SimpleGraph V}\n    (hIrr : ((G.distSignlessLapMatrix ℝ) ^ 2).IsIrreducible) :\n    (G.distSignlessLapSpectralRadius = minQuadTransmissionBound G ∨\n      G.distSignlessLapSpectralRadius = maxQuadTransmissionBound G) ↔\n      ∀ u v : V,\n        secondDistanceDegree G u + G.transmission u ^ 2 =\n          secondDistanceDegree G v + G.transmission v ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

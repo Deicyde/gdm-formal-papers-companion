@@ -1,0 +1,27 @@
+{
+  "note": "GDM's README table says: “Appendix D.2–D.3 (Lemmas D.1–D.2, Proposition D.3)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.chainDispatchTime_dedupFlatVertical",
+        "module": "Papers.arxiv_2609_29597.ChainNormalization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.chainDispatchTime_dedupFlatVertical",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L494-L497",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/ChainNormalization.lean"
+          },
+          "snippet": {
+            "line": 494,
+            "text": "theorem chainDispatchTime_dedupFlatVertical {β : List (ℝ × ℝ)} (hβ : IsBreakpointChain β) :\n    chainDispatchTime (dedupFlatVertical β) = chainDispatchTime β :="
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.sfh_python_yaml_equivalent",
+        "module": "Papers.arxiv_2211_14080.CarrierDispatch"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.sfh_python_yaml_equivalent",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L760-L805"
+          },
+          "snippet": {
+            "line": 760,
+            "text": "theorem sfh_python_yaml_equivalent :\n    sfhYamlDt = sfhDt ∧\n      sfhYamlTariff = sfhTariff ∧\n      sfhYamlElecDemand = sfhElecDemand ∧\n      sfhYamlHeatCarrier = sfhHeatCarrier ∧\n      sfhYamlSpaceHeating = sfhSpaceHeating ∧\n      sfhYamlHotWater = sfhHotWater ∧\n      sfhYamlAirSource = sfhAirSource ∧\n      (∀ copSH copHW s, IsSFHYamlFeasible copSH copHW s ↔ IsSFHFeasible copSH copHW s) ∧\n      (∀ copSH copHW : Fin 2 → ℝ,\n        electricityCost sfhYamlTariff sfhYamlDt (sfhOptimalSchedule copSH copHW).pGrid =\n          electricityCost sfhTariff sfhDt (sfhOptimalSchedule copSH copHW).pGrid) ∧\n      (∀ copSH copHW : Fin 2 → ℝ, (∀ t, 1 ≤ copSH t ∧ 1 ≤ copHW t) →\n        IsSFHYamlFeasible copSH copHW (sfhOptimalSchedule copSH copHW) ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

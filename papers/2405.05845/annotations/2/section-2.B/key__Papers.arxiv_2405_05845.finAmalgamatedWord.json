@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.finAmalgamatedWord",
+        "module": "Papers.arxiv_2405_05845.AmalgamatedBridge"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.finAmalgamatedWord",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L127-L131"
+          },
+          "snippet": {
+            "line": 127,
+            "text": "def finAmalgamatedWord {m₁ m₂ : ℕ} {α : Type*}\n    (u : Fin m₁ → α) (z : α) (v : Fin m₂ → α) (i : Fin (m₁ + m₂ + 1)) : α :=\n  if h₁ : i.1 < m₁ then u ⟨i.1, h₁⟩\n  else if _h₂ : i.1 = m₁ then z\n  else v ⟨i.1 - (m₁ + 1), by have := i.isLt; omega⟩"
+          }
+        }
+      }
+    }
+  ]
+}

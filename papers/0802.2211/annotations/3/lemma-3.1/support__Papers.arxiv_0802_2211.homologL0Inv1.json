@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.homologL0Inv1",
+        "module": "Papers.arxiv_0802_2211.HomologicalEquation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.homologL0Inv1"
+          },
+          "destination": {
+            "fragment": "L495-L497",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/HomologicalEquation.lean"
+          },
+          "snippet": {
+            "line": 495,
+            "text": "noncomputable def homologL0Inv1 {N : ℕ} {s σ : ℝ} (f : PhaseSpace N s σ → ℝ)\n    (z : PhaseSpace N s σ) : ℝ :=\n  (1 / 2 : ℝ) * ∫ t in (0 : ℝ)..Real.pi, f (harmonicFlow N s σ t z)"
+          }
+        }
+      }
+    }
+  ]
+}

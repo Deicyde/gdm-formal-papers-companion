@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 2.2 (`2-LearningMovingTargets.tex`, Proposition 1, Eq. (5), Theorem 2.1, Eqs. (6)–(7))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.relativeVCSampleBound",
+        "module": "Papers.arxiv_2408_04406.ConcentrationAndPAC"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.relativeVCSampleBound",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L838-L839"
+          },
+          "snippet": {
+            "line": 838,
+            "text": "def relativeVCSampleBound (d : ℕ) (ε δ ρ : ℝ) : ℝ :=\n  (5 * (ρ + ε) / ε ^ 2) * (Real.log (4 / δ) + d * Real.log (40 * (ρ + ε) / ε ^ 2))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

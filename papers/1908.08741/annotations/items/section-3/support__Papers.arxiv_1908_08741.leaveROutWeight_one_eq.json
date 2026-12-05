@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Section 3 (`pglpm190808-evidence_vs_scores.tex`, lines 1149–1156): `leaveROutLogScore`, `leaveROut_oneStep_expansion`, `leaveROutWeight`, `logLikelihood_eq_weighted_leaveROutLogScore`, and `leaveROutWeight_one_eq`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.leaveROutWeight_one_eq",
+        "module": "Papers.arxiv_1908_08741.KFoldGeneralization"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.leaveROutWeight_one_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L402-L476"
+          },
+          "snippet": {
+            "line": 402,
+            "text": "theorem leaveROutWeight_one_eq {α : Type*} (S U : Finset α)\n    (hU_sub : U ⊆ S) (hU_ne : U.Nonempty) :\n    leaveROutWeight 1 S U = ((Nat.choose S.card U.card : ℝ))⁻¹ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

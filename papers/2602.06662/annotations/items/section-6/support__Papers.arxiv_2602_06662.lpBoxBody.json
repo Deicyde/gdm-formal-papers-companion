@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.lpBoxBody",
+        "module": "Papers.arxiv_2602_06662.LpStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.lpBoxBody",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L48-L152"
+          },
+          "snippet": {
+            "line": 48,
+            "text": "noncomputable def lpBoxBody {d : ℕ} (p : ℝ) (hp : 1 ≤ p) (α : Fin d → ℝ)\n    (hα : ∀ i, 0 < α i) : ConvexBody (EuclideanSpace ℝ (Fin d)) where\n  carrier := {x : EuclideanSpace ℝ (Fin d) | ∑ i : Fin d, |x i / α i| ^ p ≤ 1}\n  convex' := by\n    intro x hx y hy a b ha hb hab\n    have hp_pos : 0 < p := by linarith\n    let f : Fin d → ℝ := fun i ↦ a * (x i / α i)\n    let g : Fin d → ℝ := fun i ↦ b * (y i / α i)\n    have hfg : ∀ i : Fin d, ((a • x + b • y) i) / α i = f i + g i := by\n      intro i\n      simp only [f, g, PiLp.add_apply, PiLp.smul_apply, smul_eq_mul]\n      ring\n    have hf_sum : ∑ i : Fin d, |f i| ^ p ≤ a ^ p := by\n      calc ∑ i : Fin d, |f i| ^ p\n          = ∑ i : Fin d, a ^ p * |x i / α i| ^ p := by\n            refine Finset.sum_congr rfl fun i _ ↦ ?_\n            simp only [f, abs_mul, abs_of_nonneg ha]\n            exact Real.mul_rpow ha (abs_nonneg _)\n        _ = a ^ p * ∑ i : Fin d, |x i / α i| ^ p := (Finset.mul_sum _ _ _).symm\n        _ ≤ a ^ p * 1 := mul_le_mul_of_nonneg_left hx (Real.rpow_nonneg ha p)\n        _ = a ^ p := mul_one _\n    have hg_sum : ∑ i : Fin d, |g i| ^ p ≤ b ^ p := by\n      calc ∑ i : Fin d, |g i| ^ p\n          = ∑ i : Fin d, b ^ p * |y i / α i| ^ p := by\n            refine Finset.sum_congr rfl fun i _ ↦ ?_\n            simp only [g, abs_mul, abs_of_nonneg hb]\n            exact Real.mul_rpow hb (abs_nonneg _)\n        _ = b ^ p * ∑ i : Fin d, |y i / α i| ^ p := (Finset.mul_sum _ _ _).symm\n        _ ≤ b ^ p * 1 := mul_le_mul_of_nonneg_left hy (Real.rpow_nonneg hb p)\n        _ = b ^ p := mul_one _\n    have hf_norm : (∑ i : Fin d, |f i| ^ p) ^ (1 / p) ≤ a := by\n      calc (∑ i : Fin d, |f i| ^ p) ^ (1 / p)\n          ≤ (a ^ p) ^ (1 / p) :=\n            Real.rpow_le_rpow (Finset.sum_nonneg fun i _ ↦ Real.rpow_nonneg (abs_nonneg _) _)\n              hf_sum (one_div_nonneg.2 hp_pos.le)\n        _ = a ^ (p * (1 / p)) := (Real.rpow_mul ha p (1 / p)).symm\n        _ = a ^ (1 : ℝ) := by rw [mul_one_div_cancel hp_pos.ne']\n        _ = a := Real.rpow_one a\n    have hg_norm : (∑ i : Fin d, |g i| ^ p) ^ (1 / p) ≤ b := by\n      calc (∑ i : Fin d, |g i| ^ p) ^ (1 / p)\n          ≤ (b ^ p) ^ (1 / p) :=\n            Real.rpow_le_rpow (Finset.sum_nonneg fun i _ ↦ Real.rpow_nonneg (abs_nonneg _) _)\n              hg_sum (one_div_nonneg.2 hp_pos.le)\n        _ = b ^ (p * (1 / p)) := (Real.rpow_mul hb p (1 / p)).symm\n        _ = b ^ (1 : ℝ) := by rw [mul_one_div_cancel hp_pos.ne']\n        _ = b := Real.rpow_one b\n    have hmink : (∑ i : Fin d, |f i + g i| ^ p) ^ (1 / p) ≤ 1 := by\n      calc (∑ i : Fin d, |f i + g i| ^ p) ^ (1 / p)\n          ≤ (∑ i : Fin d, |f i| ^ p) ^ (1 / p) + (∑ i : Fin d, |g i| ^ p) ^ (1 / p) :=\n            Real.Lp_add_le Finset.univ f g hp\n        _ ≤ a + b := add_le_add hf_norm hg_norm\n        _ = 1 := hab\n    have hS_nonneg : 0 ≤ ∑ i : Fin d, |f i + g i| ^ p :=\n      Finset.sum_nonneg fun i _ ↦ Real.rpow_nonneg (abs_nonneg _) _\n    have hpow : ∑ i : Fin d, |f i + g i| ^ p ≤ 1 := by\n      calc ∑ i : Fin d, |f i + g i| ^ p\n          = (∑ i : Fin d, |f i + g i| ^ p) ^ ((1 / p) * p) := by\n            rw [one_div_mul_cancel hp_pos.ne', Real.rpow_one]\n        _ = ((∑ i : Fin d, |f i + g i| ^ p) ^ (1 / p)) ^ p :=\n            Real.rpow_mul hS_nonneg (1 / p) p\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

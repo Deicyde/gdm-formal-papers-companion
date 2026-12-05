@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 2 $\\mathbb{R}^2$ operators & covariance equation”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.rotScaleOp₂",
+        "module": "Papers.arxiv_2307_01132.PlaneOperators"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.rotScaleOp₂",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L192-L196",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.01132/Papers/arxiv_2307_01132/PlaneOperators.lean"
+          },
+          "snippet": {
+            "line": 192,
+            "text": "noncomputable def rotScaleOp₂ (x₀ y₀ : ℝ) :\n    EuclideanSpace ℝ (Fin 2) →ₗ[ℝ] EuclideanSpace ℝ (Fin 2) where\n  toFun x := WithLp.toLp 2 ![x₀ * x 0 + y₀ * x 1, -y₀ * x 0 + x₀ * x 1]\n  map_add' x y := by ext i; fin_cases i <;> simp <;> ring\n  map_smul' r x := by ext i; fin_cases i <;> simp <;> ring",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

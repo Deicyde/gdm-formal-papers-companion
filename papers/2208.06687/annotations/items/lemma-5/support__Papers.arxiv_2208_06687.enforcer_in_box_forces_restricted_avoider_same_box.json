@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2208_06687.enforcer_in_box_forces_restricted_avoider_same_box",
+        "module": "Papers.arxiv_2208_06687.BoxLemma"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2208_06687.enforcer_in_box_forces_restricted_avoider_same_box",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L925-L978",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2208.06687/Papers/arxiv_2208_06687/BoxLemma.lean"
+          },
+          "snippet": {
+            "line": 925,
+            "text": "theorem enforcer_in_box_forces_restricted_avoider_same_box {n : ℕ}\n    {Loses : Finset (Fin (4 * n)) → Prop}\n    (hBox : ∀ (k : Fin n) (A : Finset (Fin (4 * n))), 3 ≤ (A ∩ boxFinset k).card → Loses A)\n    {A E : Finset (Fin (4 * n))} (hDisj : Disjoint A E) (hBal : BalancedBoxes A E)\n    {e : Fin (4 * n)} (he : e ∈ Combinatorics.legalMoves (boxPrec n) (Finset.univ \\ (A ∪ E)))\n    {m : Fin (4 * n)}\n    (hm : m ∈ Combinatorics.legalMoves (boxPrec n) (Finset.univ \\ (A ∪ insert e E)))\n    (hWin : Combinatorics.RestrictedAvoiderWinsFrom Finset.univ (boxPrec n) Loses false\n      (insert m A) (insert e E)) :\n    boxOf m = boxOf e := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.tendsto_card_levelBox_div_pow",
+        "module": "Papers.arxiv_2309_10721.CyclePointMeasure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.tendsto_card_levelBox_div_pow",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L898-L991"
+          },
+          "snippet": {
+            "line": 898,
+            "text": "theorem tendsto_card_levelBox_div_pow {k : ℕ} (hk : 0 < k) (c : Fin k → Set ℝ)\n    (hc : ∀ a : Fin k, IsCubeInterval (c a)) :\n    Tendsto\n      (fun n : ℕ ↦ if 0 < n then\n        ((Nat.card {tup : Fin k → Fin n //\n          (∀ a, tup ⟨0, hk⟩ ≤ tup a) ∧ ∀ a, (((tup a).val + 1 : ℕ) : ℝ) / (n : ℝ) ∈ c a} : ℝ) /\n          (n : ℝ) ^ k)\n        else 0)\n      atTop\n      (𝓝 ((volume : Measure (Fin k → ℝ)).real\n        {x : Fin k → ℝ | (∀ a, x a ∈ c a) ∧ ∀ a, x ⟨0, hk⟩ ≤ x a})) := by"
+          }
+        }
+      }
+    }
+  ]
+}

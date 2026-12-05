@@ -1,0 +1,50 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.17756, 0.58502, 0.64161, 0.30724]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.17756, 0.16077, 0.64161, 0.22306]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.governing_inequalities_of_natCard_eq",
+        "module": "Papers.arxiv_1409_5920.OrderCharacterizations"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.governing_inequalities_of_natCard_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L259-L269"
+          },
+          "snippet": {
+            "line": 259,
+            "text": "theorem governing_inequalities_of_natCard_eq {D B : Type*} [DistribLattice D] [BoundedOrder D]\n    [Finite D] [BooleanAlgebra B] [Finite B]\n    (hcard : Nat.card {b : B // IsAtom b} = Nat.card (JoinIrred D)) :\n    (∀ a b : B,\n      (boolSharpOp (atomEquivJoinIrredOfNatCardEq hcard) a b ≤\n          boolDollarOp (atomEquivJoinIrredOfNatCardEq hcard) a b ∧\n        boolDollarOp (atomEquivJoinIrredOfNatCardEq hcard) a b ≤ a ⊔ b) ∧\n      (boolSharpOp (atomEquivJoinIrredOfNatCardEq hcard) a b ≤ a ⊓ b ∧ a ⊓ b ≤ a ⊔ b)) ∧\n    (∀ c d : D, sharpOp c d ≤ dollarOp c d ∧ dollarOp c d ≤ c ⊓ d ∧ c ⊓ d ≤ c ⊔ d) :="
+          }
+        }
+      }
+    }
+  ]
+}

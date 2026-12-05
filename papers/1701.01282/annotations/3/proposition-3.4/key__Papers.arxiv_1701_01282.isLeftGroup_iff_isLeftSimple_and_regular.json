@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README table says: “Proposition 3.4 (`L342-347`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.isLeftGroup_iff_isLeftSimple_and_regular",
+        "module": "Papers.arxiv_1701_01282.GroupLike"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.isLeftGroup_iff_isLeftSimple_and_regular"
+          },
+          "destination": {
+            "fragment": "L245-L280"
+          },
+          "snippet": {
+            "line": 245,
+            "text": "theorem isLeftGroup_iff_isLeftSimple_and_regular (F : Type*) [Semigroup F] :\n    Semigroup.IsLeftGroup F ↔ Semigroup.IsLeftSimple F ∧ ∀ a : F, ∃ x : F, a * x * a = a := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

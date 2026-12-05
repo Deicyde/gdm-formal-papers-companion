@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 5 (membership, single target)” GDM's correspondence table lists it as: Theorem 5 (`main.tex:540–542`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.adamGenReachOneTarget_mem_NL",
+        "module": "Papers.arxiv_2509_14091.AdamOnePlayerNL"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.adamGenReachOneTarget_mem_NL",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1330-L1338",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/AdamOnePlayerNL.lean"
+          },
+          "snippet": {
+            "line": 1330,
+            "text": "theorem adamGenReachOneTarget_mem_NL : AdamGenReachOneTarget ∈ NL encGame := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

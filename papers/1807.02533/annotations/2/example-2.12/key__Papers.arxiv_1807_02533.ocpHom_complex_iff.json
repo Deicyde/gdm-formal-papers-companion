@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Example 2.12”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.ocpHom_complex_iff",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.ocpHom_complex_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L456-L491",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/OCP.lean"
+          },
+          "snippet": {
+            "line": 456,
+            "text": "theorem ocpHom_complex_iff {A : CAlg.{0}} (ω₁ ω₂ : A →ₚ[ℂ] ℂ) :\n    let X₁ : OCP.{0, 0} A := ⟨ℂ, cpOfPositiveFunctional ω₁⟩\n    let X₂ : OCP.{0, 0} A := ⟨ℂ, cpOfPositiveFunctional ω₂⟩\n    ∀ T : ℂ →L[ℂ] ℂ,\n      (∀ a : A, T.comp (X₁.map a) = (X₂.map a).comp T) ↔\n        (T 1 = 0 ∨ ω₁ = ω₂) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

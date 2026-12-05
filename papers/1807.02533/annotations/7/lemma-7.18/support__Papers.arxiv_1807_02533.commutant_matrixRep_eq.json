@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…7.27 (part 3): for $\\pi : M_n(\\mathbb{C}) \\to \\mathcal{B}(\\mathcal{H})$ with unitary equivalence $R : \\mathcal{H} \\to \\mathbb{C}^n \\otimes \\mathbb{C}^p$ as in Lemma 7.18, $\\pi(M_n(\\mathbb{C}))' = R^*(\\mathds{1}_n \\otimes M_p(\\mathbb{C}))R$.” GDM's formalization note: **Lemma 7.18 (`finDimStinespringDilation_iso`)**: Notation 2.1 sets $\\mathbb{N} = \\{1, 2, 3, \\dots\\}$, under which Lemma 7.18 states the existence of a multiplicity $p \\in \\mathbb{N}$ and a unitary $R : \\mathcal{H} \\to \\mathbb{C}^n \\otimes \\mathbb{C}^p$ for every finite-dimensional Stinespring representation $(\\mathbb{C}^k, \\mathcal{H}, \\pi, V)$ of an OCP map $\\varphi : \\mathcal{M}_n(\\mathbb{C}) \\leadsto \\mathcal{B}(\\mathbb{C}^k)$. At the zero-space boundary ($\\varphi = 0$ and $\\mathcal{H} = \\{0\\}$), the dimension identity $\\dim \\mathcal{H} = np$ with $n \\ge 1$ forces $p = 0$. In `Papers/arxiv_1807_02533/Commutants.lean`, `finDimStinespringDilation_iso` allows $p : \\mathbb{N}$ (including $p = 0$ when $\\mathcal{H}$ is trivial) and records the exact positivity condition `Nontrivial S.hilbert → 0 < p`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.commutant_matrixRep_eq",
+        "module": "Papers.arxiv_1807_02533.Commutants"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.commutant_matrixRep_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L803-L936"
+          },
+          "snippet": {
+            "line": 803,
+            "text": "theorem commutant_matrixRep_eq {n p : ℕ} (hn : 0 < n) {H : Type*}\n    [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]\n    (π : CStarMatrix (Fin n) (Fin n) ℂ →⋆ₐ[ℂ] (H →L[ℂ] H))\n    (R : H ≃ₗᵢ[ℂ] HilbertTensor ℂ (EuclideanSpace ℂ (Fin n)) (EuclideanSpace ℂ (Fin p)))\n    (hR : ∀ A : CStarMatrix (Fin n) (Fin n) ℂ,\n      (R : _ →L[ℂ] _) ∘L π A ∘L (R.symm : _ →L[ℂ] _) = matrixTensorLeftRep n p A)\n    (T : H →L[ℂ] H) :\n    T ∈ commutantSubalgebra (H →L[ℂ] H) (Set.range π) ↔\n      ∃! B : CStarMatrix (Fin p) (Fin p) ℂ,\n        T = (R.symm : _ →L[ℂ] H) ∘L\n          HilbertTensor.mapL (.id ℂ (EuclideanSpace ℂ (Fin n)))\n            (Matrix.toEuclideanCLM (n := Fin p) (𝕜 := ℂ) (CStarMatrix.ofMatrix.symm B)) ∘L\n          (R : H →L[ℂ] HilbertTensor ℂ (EuclideanSpace ℂ (Fin n)) (EuclideanSpace ℂ (Fin p))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

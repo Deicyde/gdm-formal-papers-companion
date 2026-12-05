@@ -1,0 +1,59 @@
+{
+  "note": "GDM's docstring says: “Corollary 2.5 uniqueness (`main.tex` `\\label{Anicktype2}`, lines 289–295)” GDM's correspondence table lists it as: Corollary 2.5 (L287–306).",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.19507, 0.68409, 0.65135, 0.15914]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-2.5@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.18946, 0.11243, 0.65022, 0.01584]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-2.5@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.existsUnique_anickAutomorphism",
+        "module": "Papers.arxiv_2103_00698.AnickAutomorphisms"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.existsUnique_anickAutomorphism",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L513-L545",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2103.00698/Papers/arxiv_2103_00698/AnickAutomorphisms.lean"
+          },
+          "snippet": {
+            "line": 513,
+            "text": "theorem existsUnique_anickAutomorphism {e₁ e₂ : v ⟶ w} (hne : e₁ ≠ e₂)\n    {p : RowFiniteLeavittPathAlgebra K V} (hp : p ∈ anickSubalgebra K e₁ e₂)\n    (hwp : vertex (k := K) w * p = p * vertex w) :\n    ∃! σ : RowFiniteLeavittPathAlgebra K V ≃ₐ[K] RowFiniteLeavittPathAlgebra K V,\n      σ (arrow e₂) = arrow e₂ + arrow e₁ * p ∧\n      σ (ghost e₁) = ghost e₁ - p * ghost e₂ ∧\n      σ.symm (arrow e₂) = arrow e₂ - arrow e₁ * p ∧\n      σ.symm (ghost e₁) = ghost e₁ + p * ghost e₂ ∧\n      (∀ q ∈ anickSubalgebra K e₁ e₂, σ q = q) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

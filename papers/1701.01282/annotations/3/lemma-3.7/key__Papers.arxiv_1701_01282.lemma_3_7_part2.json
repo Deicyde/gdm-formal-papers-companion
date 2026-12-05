@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Lemma 3.7(2)” GDM's correspondence table lists it as: Lemma 3.7 (`L386-418`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.lemma_3_7_part2",
+        "module": "Papers.arxiv_1701_01282.GroupLike"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.lemma_3_7_part2"
+          },
+          "destination": {
+            "fragment": "L442-L456"
+          },
+          "snippet": {
+            "line": 442,
+            "text": "theorem lemma_3_7_part2 {R : Set S} (hR : IsRightSemigroupIdeal R) (e : S) :\n    R ∩ downClosure {z : S | ∃ s : S, z = s * e} = downClosure {z : S | ∃ r ∈ R, z = r * e} := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.NonAdaptiveStrategy",
+        "module": "Papers.arxiv_0902_3485.Model"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.NonAdaptiveStrategy",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L77-L78"
+          },
+          "snippet": {
+            "line": 77,
+            "text": "abbrev NonAdaptiveStrategy (V : Type u) (Action : Type) : Type u :=\n  V → Action"
+          }
+        }
+      }
+    }
+  ]
+}

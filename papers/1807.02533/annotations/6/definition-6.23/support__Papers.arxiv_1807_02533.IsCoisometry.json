@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…bounded linear map `L : H →L[ℂ] I` is a co-isometry iff `L^*` is an isometry (Definition 6.23).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.IsCoisometry",
+        "module": "Papers.arxiv_1807_02533.PartialIsometries"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.IsCoisometry",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L234-L236"
+          },
+          "snippet": {
+            "line": 234,
+            "text": "def IsCoisometry {H I : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]\n    [NormedAddCommGroup I] [InnerProductSpace ℂ I] [CompleteSpace I] (L : H →L[ℂ] I) : Prop :=\n  Isometry L.adjoint"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

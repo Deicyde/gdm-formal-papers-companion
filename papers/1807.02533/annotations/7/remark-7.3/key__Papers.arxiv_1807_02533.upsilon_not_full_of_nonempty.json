@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Remark 7.3”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.upsilon_not_full_of_nonempty",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.upsilon_not_full_of_nonempty",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L624-L643"
+          },
+          "snippet": {
+            "line": 624,
+            "text": "theorem upsilon_not_full_of_nonempty {A : CAlg.{0}} (hA : Nonempty (StateCat A)) :\n    ¬ (upsilon A).Full := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.ICMCostFn",
+        "module": "Papers.arxiv_0902_3485.ICM"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.ICMCostFn",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L67-L81"
+          },
+          "snippet": {
+            "line": 67,
+            "text": "structure ICMCostFn where\n  /-- Cost (price) function `C(x)` associated with acceptance probability `x ∈ [0, 1]`. -/\n  C : ℝ → ℝ\n  /-- `C(0) = 1`: full price yields acceptance probability `0`. -/\n  C_zero : C 0 = 1\n  /-- `C(1) = 0`: price `0` yields acceptance probability `1`. -/\n  C_one : C 1 = 0\n  /-- Prices on `[0, 1]` are nonnegative. -/\n  C_nonneg : ∀ x ∈ Set.Icc (0 : ℝ) 1, 0 ≤ C x\n  /-- Prices on `[0, 1]` are at most `1`. -/\n  C_le_one : ∀ x ∈ Set.Icc (0 : ℝ) 1, C x ≤ 1\n  /-- Differentiability of `C` at `0` within `[0, 1]`. -/\n  diff_zero : DifferentiableWithinAt ℝ C (Set.Icc 0 1) 0\n  /-- Differentiability of `C` at `1` within `[0, 1]`. -/\n  diff_one : DifferentiableWithinAt ℝ C (Set.Icc 0 1) 1"
+          }
+        }
+      }
+    }
+  ]
+}

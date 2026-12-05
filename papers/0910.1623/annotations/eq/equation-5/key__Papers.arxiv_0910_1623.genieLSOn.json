@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section II-B & Appendix A: Genie-aided least squares $c$ & $\\|c - x\\|$ bounds (eq. (5))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.genieLSOn",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.genieLSOn",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L491-L493"
+          },
+          "snippet": {
+            "line": 491,
+            "text": "noncomputable def genieLSOn [Fintype I] [DecidableEq J]\n    (A : Matrix I J 𝕜) (Ne : Finset J) (y : I → 𝕜) : Ne → 𝕜 :=\n  (gramSubmatrix A Ne)⁻¹ *ᵥ ((colSubmatrix A Ne)ᴴ *ᵥ y)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

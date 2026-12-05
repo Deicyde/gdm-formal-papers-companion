@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.hasSum_forwardSubstCoeff_unshift_bornPolarMode",
+        "module": "Papers.arxiv_2606_05977.Reconstruction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.hasSum_forwardSubstCoeff_unshift_bornPolarMode",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L648-L656"
+          },
+          "snippet": {
+            "line": 648,
+            "text": "theorem hasSum_forwardSubstCoeff_unshift_bornPolarMode {κ R : ℝ} (hκ : 0 < κ) (hR : 0 < R)\n    (c : EuclideanSpace ℝ (Fin 2)) (q : Lp ℂ 2 (volume.restrict (Metric.ball c R))) :\n    HasSum (fun p : ℤ × ℕ ↦\n      forwardSubstCoeff κ R (bornDataMatrix R c κ q) p.1 p.2 •\n        unshiftScaleContrast R hR c (bornPolarMode κ R p.1 p.2)) q := by"
+          }
+        }
+      }
+    }
+  ]
+}

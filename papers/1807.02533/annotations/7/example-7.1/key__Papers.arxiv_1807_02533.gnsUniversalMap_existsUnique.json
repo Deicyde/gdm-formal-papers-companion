@@ -1,0 +1,58 @@
+{
+  "note": "GDM's docstring says: “Example 7.1”",
+  "subject": [
+    {
+      "location": {
+        "page": 26,
+        "rect": [0.14013, 0.83756, 0.72197, 0.06339]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "example-7.1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 27,
+        "rect": [0.14013, 0.09746, 0.72197, 0.11173]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "example-7.1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.gnsUniversalMap_existsUnique",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.gnsUniversalMap_existsUnique",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L193-L208"
+          },
+          "snippet": {
+            "line": 193,
+            "text": "theorem gnsUniversalMap_existsUnique {A : CAlg.{0}} {ω : A →ₚ[ℂ] ℂ}\n    (R : StinespringRep.{0, 0} ⟨ℂ, cpOfPositiveFunctional ω⟩) :\n    ∃! m : ω.GNS →L[ℂ] R.hilbert,\n      (∀ a : A, m.comp (ω.gnsStarAlgHom a) = (R.rep a).comp m) ∧ m ω.gnsVector = R.anchor 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

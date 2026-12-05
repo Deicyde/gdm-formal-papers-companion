@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.sum_exp_two_pi_mul_I_div",
+        "module": "Papers.arxiv_1910_08180.KHypercatStates"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.sum_exp_two_pi_mul_I_div",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L123-L142"
+          },
+          "snippet": {
+            "line": 123,
+            "text": "theorem sum_exp_two_pi_mul_I_div {k : ℕ} (hk : 1 ≤ k) (n j : ℕ) :\n    (∑ l ∈ Finset.range k,\n        Complex.exp (2 * Real.pi * Complex.I * ((n : ℤ) - (j : ℤ)) * l / k)) =\n      if n % k = j % k then (k : ℂ) else 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

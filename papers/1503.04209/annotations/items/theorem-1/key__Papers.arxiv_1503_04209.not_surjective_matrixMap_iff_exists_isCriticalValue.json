@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1503_04209.not_surjective_matrixMap_iff_exists_isCriticalValue",
+        "module": "Papers.arxiv_1503_04209.Polynomial"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1503_04209.not_surjective_matrixMap_iff_exists_isCriticalValue"
+          },
+          "destination": {
+            "fragment": "L596-L607"
+          },
+          "snippet": {
+            "line": 596,
+            "text": "theorem not_surjective_matrixMap_iff_exists_isCriticalValue {n : ℕ} (hn : 2 ≤ n) (f : k[X]) :\n    ¬ Function.Surjective (matrixMap n f) ↔ ∃ t : k, IsCriticalValue f t := by"
+          }
+        }
+      }
+    }
+  ]
+}

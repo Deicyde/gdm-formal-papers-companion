@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “**Section 3 / Appendix B `k ≥ 3` Shift 1 (`HrGH.tex` lines 719--724, 742, 1596, 1653)**: `sec3_shift1_counterexample_underflow`, `sec3LitMapGenG`, `sec3LitMergeMatrix`, `sec3LitKernelGenG`, `sec3_shift1_counterexample_nonempty`, `sec3_shift1_repaired`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.sec3_shift1_counterexample_underflow",
+        "module": "Papers.arxiv_2107_11708.Errata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.sec3_shift1_counterexample_underflow",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L364-L368",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/Errata.lean"
+          },
+          "snippet": {
+            "line": 364,
+            "text": "theorem sec3_shift1_counterexample_underflow :\n    let k := 3; let ma := 2; let midG := 1\n    let mgPrev := (k - 2) * ma + midG + ma\n    mgPrev < k * ma ∧ (k - 1) * ma ≤ mgPrev ∧ (k - 2) * ma < (k - 1) * ma := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

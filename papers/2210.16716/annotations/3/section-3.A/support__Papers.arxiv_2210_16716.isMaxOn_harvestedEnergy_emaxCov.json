@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section III-A (E-max vertex): `dominantRightSingularVec`, `emaxCov`, `isMaxOn_harvestedEnergy_emaxCov`, `emaxVertex`.” GDM's correspondence table lists it as: Section III intro & Section III-A.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.isMaxOn_harvestedEnergy_emaxCov",
+        "module": "Papers.arxiv_2210_16716.Vertices"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.isMaxOn_harvestedEnergy_emaxCov",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L895-L994",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/Vertices.lean"
+          },
+          "snippet": {
+            "line": 895,
+            "text": "theorem isMaxOn_harvestedEnergy_emaxCov {NEH M : ℕ} (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    (P : ℝ) :\n    IsMaxOn (harvestedEnergy H_EH)\n      {S : Matrix (Fin M) (Fin M) ℂ | S.PosSemidef ∧ (S.trace).re ≤ P}\n      (emaxCov H_EH P) := by"
+          }
+        }
+      }
+    }
+  ]
+}

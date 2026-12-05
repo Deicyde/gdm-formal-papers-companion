@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.HasSlitGrowthFactor",
+        "module": "Papers.arxiv_1107_1915.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.HasSlitGrowthFactor"
+          },
+          "destination": {
+            "fragment": "L179-L180"
+          },
+          "snippet": {
+            "line": 179,
+            "text": "def HasSlitGrowthFactor (h : ℝ → ℝ) (d : ℝ) : Prop :=\n  Tendsto (fun τ : ℝ ↦ h τ ^ 2 / (2 * τ)) (𝓝[>] 0) (𝓝 d)"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_11187.polynomial_partial_fraction_one_sub_sq",
+        "module": "Papers.arxiv_2204_11187.SecantIntegrals"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_11187.polynomial_partial_fraction_one_sub_sq"
+          },
+          "destination": {
+            "fragment": "L357-L404"
+          },
+          "snippet": {
+            "line": 357,
+            "text": "theorem polynomial_partial_fraction_one_sub_sq :\n    (1 : RatFunc ℝ) / (1 - RatFunc.X ^ 2) =\n      (1 / 2 : RatFunc ℝ) / (1 + RatFunc.X) + (1 / 2 : RatFunc ℝ) / (1 - RatFunc.X) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's README table says: “Section 3.4 & Appendix D.2 (Algorithm 1, Theorem 3.2)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.noHyp_bracketing_non_associative",
+        "module": "Papers.arxiv_2609_29597.BracketingAndSharpness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.noHyp_bracketing_non_associative",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L717-L748",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/BracketingAndSharpness.lean"
+          },
+          "snippet": {
+            "line": 717,
+            "text": "theorem noHyp_bracketing_non_associative :\n    composeChain (composeChain noHypOuter noHypInner) noHypInnerRight ≠\n        composeChain noHypOuter (composeChain noHypInner noHypInnerRight) ∧\n      selectedFun (composeChain (composeChain noHypOuter noHypInner) noHypInnerRight) ≠\n        selectedFun (composeChain noHypOuter (composeChain noHypInner noHypInnerRight)) ∧\n      ((selectedFun noHypOuter).comp (selectedFun noHypInner)).comp\n          (selectedFun noHypInnerRight) = emptyPFun ∧\n      (selectedFun noHypOuter).comp\n          ((selectedFun noHypInner).comp (selectedFun noHypInnerRight)) = emptyPFun ∧\n      selectedFun (composeChain (composeChain noHypOuter noHypInner) noHypInnerRight) ≠\n        emptyPFun ∧\n      selectedFun (composeChain noHypOuter (composeChain noHypInner noHypInnerRight)) ≠\n        emptyPFun := by"
+          }
+        }
+      }
+    }
+  ]
+}

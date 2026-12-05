@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.guardedPublishStream_pairwise_gt",
+        "module": "Papers.arxiv_2609_29597.SearchAndSqueeze"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.guardedPublishStream_pairwise_gt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L466-L470"
+          },
+          "snippet": {
+            "line": 466,
+            "text": "theorem guardedPublishStream_pairwise_gt {C : Type*} (I : RoutingInstance C)\n    (obj : Finset (List C) → ℝ) (routeCap : Option ℕ)\n    (cands : List (ℝ × Finset (List C))) :\n    ((guardedPublishStream I obj routeCap cands).map (fun x ↦ x.2.1)).Pairwise (· > ·) :="
+          }
+        }
+      }
+    }
+  ]
+}

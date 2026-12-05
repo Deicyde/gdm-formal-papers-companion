@@ -1,0 +1,41 @@
+{
+  "id": "example-3.4",
+  "kind": "example",
+  "status": "formalized",
+  "note": "GDM's module doc says: “Example 3.4 (`\\label{ex:homog_star}`, lines 186–200): `Papers.arxiv_2507_17272.apply_combo_zero_le_of_posHomog`, `Papers.arxiv_2507_17272.isStarConvexFunOn_univ_of_posHomog`, `Papers.arxiv_2507_17272.exists_counterexample_posHomog_not_starConvex`.” GDM's correspondence table lists it as: Section 3 (Star-Convex Functions, Examples 3.2–3.7). GDM's formalization notes: ### 4. Non-zero global minimizers in Example 3.4 (lines 186–200) ¶ **Source statement**: Example 3.4 states that every continuous, nonnegative, positively homogeneous function `f : \\mathbb{R}^n \\to \\mathbb{R}` of degree `r \\ge 1` is star-convex, checking the secant inequality only at `x^* = 0`. ¶ **Source statement**: For `0 < r < 1`, Example 3.6 applies Example 3.4 to `f_r(x) := \\|x\\|^r` to conclude star-convexity and also states that `f_r` is concave on `\\mathbb{R}^n`. ¶ **Discrepancy**: Example 3.4 requires degree `r \\ge 1`. For `n \\ge 1` and `0 < r < 1`, `\\|x\\|^r` is strictly subadditive along rays from `0` (hence not star-convex), and for every `r > 0` it has a strict global minimum at `0` (hence is not concave on `\\mathbb{R}^n`).",
+  "subject": {
+    "location": {
+      "page": 3,
+      "rect": [0.122, 0.65488, 0.75599, 0.05051]
+    },
+    "title": "Example 3.4",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "example-3.4@0"
+      }
+    }
+  },
+  "object": {
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2507.17272/Papers/arxiv_2507_17272/StarConvexExamples.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

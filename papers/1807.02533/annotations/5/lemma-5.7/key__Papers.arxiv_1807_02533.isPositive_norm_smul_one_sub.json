@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Lemma 5.7 (positive-operator form)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.isPositive_norm_smul_one_sub",
+        "module": "Papers.arxiv_1807_02533.StinespringFunctor"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.isPositive_norm_smul_one_sub"
+          },
+          "destination": {
+            "fragment": "L116-L134"
+          },
+          "snippet": {
+            "line": 116,
+            "text": "theorem isPositive_norm_smul_one_sub {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]\n    (M : H →L[ℂ] H) (hM : M.IsPositive) :\n    ((‖M‖ : ℂ) • (1 : H →L[ℂ] H) - M).IsPositive := by"
+          }
+        }
+      }
+    }
+  ]
+}

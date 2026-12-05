@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercatNLVar",
+        "module": "Papers.arxiv_1910_08180.NonlinearNumberStatistics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercatNLVar",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L271-L272"
+          },
+          "snippet": {
+            "line": 271,
+            "text": "def kHypercatNLVar {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ) (k j : ℕ) (x : ℝ) : ℝ :=\n  kHypercatNLSecondMoment α β k j x - (kHypercatNLMean α β k j x) ^ 2"
+          }
+        }
+      }
+    }
+  ]
+}

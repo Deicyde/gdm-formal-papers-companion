@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…*Proposition 2.1** (Section 2, lines 254–275): Let $F$ be a semigroup, $S$ be a semilattice ordered semigroup, and $f : F \\to S$ be a semigroup homomorphism.” GDM's correspondence table lists it as: Section 2: $\\mathcal{N}$ least complete semilattice congruence (`L208-214`); Section 2: congruence vs. indexed decomposition (`L216-237`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.prop_2_1",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.prop_2_1",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L470-L474",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/Defs.lean"
+          },
+          "snippet": {
+            "line": 470,
+            "text": "theorem prop_2_1 {F S : Type*} [Semigroup F] [Semigroup S] [SemilatticeSup S]\n    [IsSemilatticeOrderedSemigroup S] (f : F →ₙ* S) :\n    ∃ ϕ : OrderSemigroupHom (FiniteSubsets F) S,\n      ∀ x : F, ϕ (FiniteSubsets.singletonHom F x) = f x :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (section heading)"
+      }
+    }
+  }
+}

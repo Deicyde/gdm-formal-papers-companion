@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.signlessLapSpectralRadius_eq_signlessMadenBound_iff",
+        "module": "Papers.arxiv_1308_3427.SignlessLaplacianBounds"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.signlessLapSpectralRadius_eq_signlessMadenBound_iff"
+          },
+          "destination": {
+            "fragment": "L574-L579"
+          },
+          "snippet": {
+            "line": 574,
+            "text": "theorem signlessLapSpectralRadius_eq_signlessMadenBound_iff [Nontrivial V] {G : SimpleGraph V}\n    [DecidableRel G.Adj] (hG : G.Connected) :\n    G.signlessLapSpectralRadius = signlessMadenBound G ↔\n      G.IsRegular ∨ G.IsSemiRegularBipartite :="
+          }
+        }
+      }
+    }
+  ]
+}

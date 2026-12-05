@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.ptc_closedForm_linear_and_trailing",
+        "module": "Papers.arxiv_2107_11708.PTCNext"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.ptc_closedForm_linear_and_trailing",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1382-L1407"
+          },
+          "snippet": {
+            "line": 1382,
+            "text": "theorem ptc_closedForm_linear_and_trailing {N ma : ℕ} (init : BandedLRInit N ma)\n    (comp : ℕ → (m2G m2H : ℕ) → PtcCompression N m2G m2H) :\n    let bd := fsdaBandedSeq init.dA0 init.dG0 init.dH0\n    let prodAGH := bandedProdLeft (fun i ↦ fsdaDAGH (bd i).1 (bd i).2.1 (bd i).2.2)\n    let prodATHG := bandedProdLeft (fun i ↦ fsdaDAtHG (bd i).1 (bd i).2.1 (bd i).2.2)\n    let termG : ℕ → Matrix (Fin N) (Fin ma) ℝ :=\n      fun j ↦ fsdaDAGHG (bd j).1 (bd j).2.1 (bd j).2.2 * (prodATHG j * init.l20)\n    let termH : ℕ → Matrix (Fin N) (Fin ma) ℝ :=\n      fun j ↦ fsdaDAtHGH (bd j).1 (bd j).2.1 (bd j).2.2 * (prodAGH j * init.l10)\n    ∀ s : ℕ,\n      let df := (algFsdaTrajectory init comp s).df\n      df.lA12 = prodAGH (s + 1) * init.l10 ∧\n      df.lA22 = prodATHG (s + 1) * init.l20 ∧\n      df.lG3 = termG s ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

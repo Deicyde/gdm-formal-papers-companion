@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 1 (motivating examples in $S_4$, $S_5$, $S_n$)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.permCoxeterSystem_two_classes",
+        "module": "Papers.arxiv_1603_03138.Example"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.permCoxeterSystem_two_classes",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L512-L550"
+          },
+          "snippet": {
+            "line": 512,
+            "text": "theorem permCoxeterSystem_two_classes (n : ℕ) (hn : 4 ≤ n) :\n    ∃ i₁ j₁ i₂ j₂ : Fin (n - 1),\n      i₁ ≠ j₁ ∧ i₂ ≠ j₂ ∧\n      CoxeterMatrix.A (n - 1) i₁ j₁ = 3 ∧\n      CoxeterMatrix.A (n - 1) i₂ j₂ = 2 ∧\n      (¬ ∃ q : Equiv.Perm (Fin n),\n        q * (TauCeti.permCoxeterSystem n).simple i₁ * q⁻¹ =\n          (TauCeti.permCoxeterSystem n).simple i₂ ∧\n        q * (TauCeti.permCoxeterSystem n).simple j₁ * q⁻¹ =\n          (TauCeti.permCoxeterSystem n).simple j₂) ∧\n      ∀ i j : Fin (n - 1), i ≠ j →\n        Xor\n          (∃ q : Equiv.Perm (Fin n),\n            q * (TauCeti.permCoxeterSystem n).simple i * q⁻¹ =\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

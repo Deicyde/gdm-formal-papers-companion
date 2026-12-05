@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “**Algorithm 2 and outer-loop monotonicity**: `wmmseMmInnerStep`, `wmmseMmInnerIter`, `wmmseMmOuterStep`, `wmmseMmOuterIter`, `isSharedFeasible_wmmseMmOuterIter`, `sharedObjective_wmmseMmOuterIter_le`, `monotone_sharedObjective_wmmseMmOuterIter`.” GDM's correspondence table lists it as: Section IV.B (Eqs. (19)–(37), Lemma 1, Algorithm 2).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedObjective_wmmseMmOuterIter_le",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedObjective_wmmseMmOuterIter_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1462-L1470",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/SharedWMMSE.lean"
+          },
+          "snippet": {
+            "line": 1462,
+            "text": "theorem sharedObjective_wmmseMmOuterIter_le {Nt K : ℕ} (hNt : 0 < Nt) (hK : 0 < K) {ρ : ℝ}\n    {μ : Fin K → ℝ} (hρ : 0 ≤ ρ) (hμ : ∀ k, 0 ≤ μ k) (hcheck : Fin K → Fin Nt → ℂ)\n    (a : Fin Nt → ℂ) {Pt : ℝ} (innerSteps : ℕ) {P₀ : Matrix (Fin Nt) (Fin K) ℂ}\n    (hfeas : IsSharedFeasible Nt K Pt P₀) (t : ℕ) :\n    sharedObjective ρ μ hcheck a (wmmseMmOuterIter hNt hK ρ μ hcheck a Pt innerSteps P₀ t) ≤\n      sharedObjective ρ μ hcheck a\n        (wmmseMmOuterIter hNt hK ρ μ hcheck a Pt innerSteps P₀ (t + 1)) :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

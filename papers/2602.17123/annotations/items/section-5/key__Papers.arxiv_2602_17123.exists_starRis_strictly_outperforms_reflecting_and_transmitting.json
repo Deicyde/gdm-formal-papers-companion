@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.exists_starRis_strictly_outperforms_reflecting_and_transmitting",
+        "module": "Papers.arxiv_2602_17123.BenchmarksAndWitnesses"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.exists_starRis_strictly_outperforms_reflecting_and_transmitting",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L279-L396"
+          },
+          "snippet": {
+            "line": 279,
+            "text": "theorem exists_starRis_strictly_outperforms_reflecting_and_transmitting :\n    ∃ sStar : SdmaSchedule 2 1,\n      IsSdmaFeasible starRisAdvantageNetwork sStar ∧\n      (∀ sRefl : SdmaSchedule 2 1,\n        IsReflectingRisFeasible starRisAdvantageNetwork sRefl →\n        maxServiceLatency starRisAdvantageNetwork sStar <\n          maxServiceLatency starRisAdvantageNetwork sRefl) ∧\n      (∀ sTrans : SdmaSchedule 2 1,\n        IsTransmittingRisFeasible starRisAdvantageNetwork sTrans →\n        maxServiceLatency starRisAdvantageNetwork sStar <\n          maxServiceLatency starRisAdvantageNetwork sTrans) := by"
+          }
+        }
+      }
+    }
+  ]
+}

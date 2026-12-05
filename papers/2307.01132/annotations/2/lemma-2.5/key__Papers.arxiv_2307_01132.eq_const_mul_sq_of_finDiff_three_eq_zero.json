@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Lemma 2.5 Step 1 (3rd-order finite differences on $\\operatorname{Range}(I + \\widetilde{\\alpha})$)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.eq_const_mul_sq_of_finDiff_three_eq_zero",
+        "module": "Papers.arxiv_2307_01132.FiniteDifferences"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.eq_const_mul_sq_of_finDiff_three_eq_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L362-L542",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.01132/Papers/arxiv_2307_01132/FiniteDifferences.lean"
+          },
+          "snippet": {
+            "line": 362,
+            "text": "theorem eq_const_mul_sq_of_finDiff_three_eq_zero {g : ℝ → ℝ}\n    (hcont : Continuous g) (heven : ∀ t : ℝ, g (-t) = g t) (hzero : g 0 = 0)\n    {δ₀ : ℝ} (hδ₀ : 0 < δ₀)\n    (hdiff : ∀ t h : ℝ, |t| < δ₀ → |h| < δ₀ → (finDiff h)^[3] g t = 0) :\n    ∃ c : ℝ, ∀ t : ℝ, |t| ≤ δ₀ / 2 → g t = c * t ^ 2 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

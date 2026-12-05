@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.isWeakLimit_iff_tendsto_finite_coords",
+        "module": "Papers.arxiv_2610_27795.FiniteMetric"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.isWeakLimit_iff_tendsto_finite_coords"
+          },
+          "destination": {
+            "fragment": "L216-L221"
+          },
+          "snippet": {
+            "line": 216,
+            "text": "theorem isWeakLimit_iff_tendsto_finite_coords {P : ℕ → Pyramid} {P₀ : Pyramid} :\n    Pyramid.IsWeakLimit atTop P P₀ ↔\n      ∀ T : MMClass, T.IsFinite →\n        Tendsto (fun n ↦ boxInfDist T (P n : Set MMClass)) atTop\n          (𝓝 (boxInfDist T (P₀ : Set MMClass))) :="
+          }
+        }
+      }
+    }
+  ]
+}

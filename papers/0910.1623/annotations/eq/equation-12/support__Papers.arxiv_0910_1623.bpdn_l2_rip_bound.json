@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Section II-B & Section III: Standard BPDN ($T = \\emptyset$), known support ($\\Delta = \\emptyset$), $\\gamma^*$, formalization note & real/complex witnesses (eqs. (11)–(13))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.bpdn_l2_rip_bound",
+        "module": "Papers.arxiv_0910_1623.BpdnComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.bpdn_l2_rip_bound",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L235-L253"
+          },
+          "snippet": {
+            "line": 235,
+            "text": "theorem bpdn_l2_rip_bound [Fintype I] [Fintype J] [DecidableEq J]\n    {A : Matrix I J 𝕜} {N : Finset J} {δN γ : ℝ}\n    (hrip : Matrix.IsRCLikeRestrictedIsometry A N.card δN) (hδN : δN < 1) (hγ : 0 ≤ γ)\n    {x : J → 𝕜} (hx : ∀ j ∉ N, x j = 0) (w : I → 𝕜)\n    (herc :\n      ‖Aᴴ *ᵥ (noisyMeasurement A x w -\n        colSubmatrix A N *ᵥ genieLSOn A N (noisyMeasurement A x w))‖ <\n        γ * (1 - bpdnMaxOffSupportERC A N))\n    {bBpdn : J → 𝕜} (hmin : IsModBpdnGlobalMin A ∅ γ (noisyMeasurement A x w) bBpdn) :\n    ‖WithLp.toLp 2 (bBpdn - x)‖ ≤\n      γ * Real.sqrt N.card * (1 / (1 - δN)) + ‖WithLp.toLp 2 w‖ / Real.sqrt (1 - δN) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

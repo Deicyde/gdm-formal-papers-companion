@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.stdLattice",
+        "module": "Papers.arxiv_2602_06662.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.stdLattice"
+          },
+          "destination": {
+            "fragment": "L62-L63"
+          },
+          "snippet": {
+            "line": 62,
+            "text": "@[expose] noncomputable def stdLattice (d : ℕ) : Submodule ℤ (EuclideanSpace ℝ (Fin d)) :=\n  Submodule.span ℤ (Set.range fun i : Fin d ↦ EuclideanSpace.single i (1 : ℝ))"
+          }
+        }
+      }
+    }
+  ]
+}

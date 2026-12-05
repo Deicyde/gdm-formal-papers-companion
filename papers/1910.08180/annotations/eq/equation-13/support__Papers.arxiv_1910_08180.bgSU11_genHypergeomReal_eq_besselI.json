@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.bgSU11_genHypergeomReal_eq_besselI",
+        "module": "Papers.arxiv_1910_08180.HypergeomSpecializations"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.bgSU11_genHypergeomReal_eq_besselI",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L271-L284"
+          },
+          "snippet": {
+            "line": 271,
+            "text": "theorem bgSU11_genHypergeomReal_eq_besselI {s : ℝ} (hs : 0 < s) {z : ℂ} (hz : z ≠ 0) :\n    genHypergeomReal ![] ![2 * s] (‖z‖ ^ 2) =\n      Real.Gamma (2 * s) * ‖z‖ ^ (1 - 2 * s) * Real.besselI (2 * s - 1) (2 * ‖z‖) := by"
+          }
+        }
+      }
+    }
+  ]
+}

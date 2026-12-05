@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Sec. 3, Eqs. (5a)–(8) & 5-level grid (lines 349–433)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.StorageGrid",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.StorageGrid",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L111-L129"
+          },
+          "snippet": {
+            "line": 111,
+            "text": "structure StorageGrid (N : ℕ) where\n  /-- Storage energy-to-pressure proportionality constant `cE`. -/\n  cE : ℝ\n  /-- Maximum storage energy content `E_max`. -/\n  maxEnergy : ℝ\n  /-- Discrete pressure levels `p_n`. -/\n  pressureLevels : Fin N → ℝ\n  /-- Per-level maximum discharge power `P_{out, max, n}`. -/\n  outPowerMax : Fin N → ℝ\n  /-- Per-level maximum charge power `P_{in, max, n}`. -/\n  inPowerMax : Fin N → ℝ\n  /-- Per-level discharge weighting factors `w_{out}(p_n)`. -/\n  outWeight : Fin N → ℝ\n  /-- Per-level charge weighting factors `w_{in}(p_n)`. -/\n  inWeight : Fin N → ℝ\n  /-- Weighted total discharge power limit `P_{out, max}`. -/\n  totalOutMax : ℝ\n  /-- Weighted total charge power limit `P_{in, max}`. -/\n  totalInMax : ℝ"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

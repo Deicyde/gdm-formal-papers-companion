@@ -1,0 +1,27 @@
+{
+  "note": "GDM's README table says: “Section 3.4 & Appendix D.2 (Algorithm 1, Theorem 3.2)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.normalizeChain_composeChain_eq_canonicalChain",
+        "module": "Papers.arxiv_2609_29597.BracketingAndSharpness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.normalizeChain_composeChain_eq_canonicalChain",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L89-L93",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/BracketingAndSharpness.lean"
+          },
+          "snippet": {
+            "line": 89,
+            "text": "theorem normalizeChain_composeChain_eq_canonicalChain {f g : ℝ →. ℝ} {βf βg : List (ℝ × ℝ)}\n    (hH : MeetsDomainHyp f g) (hβf : RepresentsChain βf f) (hβg : RepresentsChain βg g) :\n    normalizeChain (composeChain βf βg) = canonicalChain (f.comp g) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Subsection 2.2, Lemma 6 (lines 196–202): `Papers.arxiv_1808_03157.colored_erdos_stone_compl` and `Papers.arxiv_1808_03157.colored_erdos_stone_complete` (sharpness at $\\delta = 0$: `Papers.arxiv_1808_03157.not_exists_isBlueBlowUpMonoParts_turanGraph`, `Papers.arxiv_1808_03157.colored_erdos_stone_compl_sharp_zero`).” GDM's correspondence table lists it as: Section 2.2 Lemmas 6–7.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.not_exists_isBlueBlowUpMonoParts_turanGraph",
+        "module": "Papers.arxiv_1808_03157.ColoredErdosStone"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.not_exists_isBlueBlowUpMonoParts_turanGraph",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L866-L883",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/ColoredErdosStone.lean"
+          },
+          "snippet": {
+            "line": 866,
+            "text": "theorem not_exists_isBlueBlowUpMonoParts_turanGraph {k t : ℕ} (hk : 2 ≤ k) (ht : 1 ≤ t)\n    (n : ℕ) (G_red : SimpleGraph (Fin n)) :\n    ¬ ∃ P : Fin k → Finset (Fin n),\n        IsBlueBlowUpMonoParts G_red (turanGraph n (k - 1)) k t P := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

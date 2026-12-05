@@ -1,0 +1,25 @@
+{
+  "note": "GDM's module doc says: “`\\label{Example7}`: `integral_unit_sq_add_one_mul_log_pow_eight_add_one_div_pow_four_add_one`.” GDM's formalization notes: **Section 4, Example 6 (`main.tex:709-714`)** ¶ **Lean declarations (`Papers.arxiv_2302_06640` in `IntegralExamples.lean`)**: - Disproof (principal complex logarithm): `example6_complex_printed_rhs_ne` - Positivity guard and adjusted formulation: `three_mul_sqrt_three_sub_five_div_four_pos`, `integral_unit_add_one_mul_log_pow_six_add_one_div_cube_add_one`",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06640.integral_unit_sq_add_one_mul_log_pow_eight_add_one_div_pow_four_add_one",
+        "module": "Papers.arxiv_2302_06640.IntegralExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06640.integral_unit_sq_add_one_mul_log_pow_eight_add_one_div_pow_four_add_one"
+          },
+          "destination": {
+            "fragment": "L341-L368"
+          },
+          "snippet": {
+            "line": 341,
+            "text": "theorem integral_unit_sq_add_one_mul_log_pow_eight_add_one_div_pow_four_add_one :\n    (∫ x in (0 : ℝ)..1, (x ^ 2 + 1) * log (x ^ 8 + 1) / (x ^ 4 + 1)) =\n      1 / 8 * (polygamma 1 (7 / 8) - polygamma 1 (3 / 8)) - π ^ 2 * √2 / 4 +\n        π * √2 / 4 * log (14 + 8 * √2 + 4 * √(20 + 14 * √2)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

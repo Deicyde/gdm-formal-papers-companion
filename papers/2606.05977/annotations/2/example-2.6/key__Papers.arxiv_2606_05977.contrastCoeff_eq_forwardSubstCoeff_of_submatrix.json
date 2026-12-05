@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.contrastCoeff_eq_forwardSubstCoeff_of_submatrix",
+        "module": "Papers.arxiv_2606_05977.Regularization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.contrastCoeff_eq_forwardSubstCoeff_of_submatrix",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L802-L809"
+          },
+          "snippet": {
+            "line": 802,
+            "text": "theorem contrastCoeff_eq_forwardSubstCoeff_of_submatrix {κ R : ℝ} (hκ : 0 < κ) (hR : 0 < R)\n    (c : EuclideanSpace ℝ (Fin 2)) (q : Lp ℂ 2 (volume.restrict (Metric.ball c R))) {N : ℕ}\n    {a : ℤ → ℤ → ℂ}\n    (ha : ∀ m n : ℤ, |m| ≤ (N : ℤ) → |n| ≤ (N : ℤ) → a m n = bornDataMatrix R c κ q m n)\n    {j : ℤ} (hj : |j| ≤ 2 * (N : ℤ)) {k : ℕ} (hk : (k : ℤ) ≤ (N : ℤ) - ⌈(|j| : ℝ) / 2⌉) :\n    contrastCoeff R hR c κ q j k = forwardSubstCoeff κ R a j k := by"
+          }
+        }
+      }
+    }
+  ]
+}

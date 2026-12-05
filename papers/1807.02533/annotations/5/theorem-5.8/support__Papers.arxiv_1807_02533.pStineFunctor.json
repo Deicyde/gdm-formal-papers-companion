@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…estricted Stinespring functor $\\mathbf{Stine}_{\\mathcal{A}} : \\mathbf{OpSt}(\\mathcal{A}) \\to \\mathbf{PAnRep}(\\mathcal{A})$ (Theorem 5.8 steps (i)–(ii)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pStineFunctor",
+        "module": "Papers.arxiv_1807_02533.StinespringFunctor"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pStineFunctor",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L462-L467",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringFunctor.lean"
+          },
+          "snippet": {
+            "line": 462,
+            "text": "noncomputable def pStineFunctor (A : CAlg.{u}) : OpSt.{u, v} A ⥤ PAnRep.{u, v} A where\n  obj X := ⟨(stineFunctor A).obj X.1, stineObj_isPreserving X⟩\n  map T := ⟨(stineFunctor A).map T.toOCPHom, T.isometry,\n    stineHilbertMap_isometry T.toOCPHom T.isometry⟩\n  map_id X := PAnRepHom.ext ((stineFunctor A).map_id X.1)\n  map_comp T S := PAnRepHom.ext ((stineFunctor A).map_comp T.toOCPHom S.toOCPHom)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

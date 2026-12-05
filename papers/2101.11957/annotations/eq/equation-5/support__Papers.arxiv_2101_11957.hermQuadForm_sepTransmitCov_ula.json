@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.hermQuadForm_sepTransmitCov_ula",
+        "module": "Papers.arxiv_2101_11957.SystemModel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.hermQuadForm_sepTransmitCov_ula",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L355-L364"
+          },
+          "snippet": {
+            "line": 355,
+            "text": "theorem hermQuadForm_sepTransmitCov_ula {Ntr Ntc K : ℕ} (δ θm : ℝ)\n    (Rx : Matrix (Fin Ntr) (Fin Ntr) ℂ) (P : Matrix (Fin Ntc) (Fin K) ℂ) :\n    Matrix.hermQuadForm ((sepTransmitCov Rx P).submatrix finSumFinEquiv.symm finSumFinEquiv.symm)\n        (ulaSteeringVec (Ntr + Ntc) δ θm) =\n      sepProbingPower (ulaSteeringRadar Ntr δ θm) (ulaSteeringComm Ntr Ntc δ θm) Rx P := by"
+          }
+        }
+      }
+    }
+  ]
+}

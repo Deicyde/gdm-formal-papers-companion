@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.symmetricTwoInterface_drivingField_symm",
+        "module": "Papers.arxiv_1107_1915.InterfaceExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.symmetricTwoInterface_drivingField_symm",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L897-L913"
+          },
+          "snippet": {
+            "line": 897,
+            "text": "theorem symmetricTwoInterface_drivingField_symm (bT0 bT1 bT2 dT0 dT1 dT2 : ℝ) :\n    let aTilde : Fin 6 → ℝ := ![-bT2, -bT1, -bT0, bT0, bT1, bT2]\n    let dTilde : Fin 6 → ℝ := ![dT0, dT1, dT2, dT2, dT1, dT0]\n    interfaceDrivingField aTilde dTilde 5 = -interfaceDrivingField aTilde dTilde 0 ∧\n      interfaceDrivingField aTilde dTilde 4 = -interfaceDrivingField aTilde dTilde 1 ∧\n      interfaceDrivingField aTilde dTilde 3 = -interfaceDrivingField aTilde dTilde 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

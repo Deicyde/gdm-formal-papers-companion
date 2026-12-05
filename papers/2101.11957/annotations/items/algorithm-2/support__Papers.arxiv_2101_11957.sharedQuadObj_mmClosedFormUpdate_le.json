@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Eqs. (31)–(37) and Algorithm 2: `antennaSliceVec`, `realFormVec`, `re_dotProduct_eq_sum_realFormVec`, `mem_sharedVecFeasibleSet_iff_realFormVec`, `normSq_realFormVec_eq`, `cauchy_schwarz_mm_bound`, `mmClosedFormUpdate`, `mmClosedFormUpdate_mem_sharedVecFeasibleSet`, `isMaxOn_mmClosedFormUpdate`, `isMinOn_sharedMajoran…” GDM's correspondence table lists it as: Section IV.B (Eqs. (19)–(37), Lemma 1, Algorithm 2).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedQuadObj_mmClosedFormUpdate_le",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedQuadObj_mmClosedFormUpdate_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1266-L1277",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2101.11957/Papers/arxiv_2101_11957/SharedWMMSE.lean"
+          },
+          "snippet": {
+            "line": 1266,
+            "text": "theorem sharedQuadObj_mmClosedFormUpdate_le {Nt K : ℕ} (hNt : 0 < Nt) (hK : 0 < K)\n    (ρ : ℝ) (μ w : Fin K → ℝ) (g : Fin K → ℂ) (hcheck : Fin K → Fin Nt → ℂ)\n    (a : Fin Nt → ℂ) {Pt : ℝ} {pv₀ : Fin (K * Nt) → ℂ}\n    (hpv₀ : pv₀ ∈ sharedVecFeasibleSet Nt K Pt) :\n    sharedQuadObj ρ μ w g hcheck a Pt\n        (mmClosedFormUpdate Nt K Pt (mmLinearVec hNt hK ρ μ w g hcheck a Pt pv₀)) ≤\n      sharedQuadObj ρ μ w g hcheck a Pt pv₀ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

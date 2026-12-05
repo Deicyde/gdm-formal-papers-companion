@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.fsdaStep",
+        "module": "Papers.arxiv_2107_11708.FSDA"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.fsdaStep"
+          },
+          "destination": {
+            "fragment": "L1121-L1128"
+          },
+          "snippet": {
+            "line": 1121,
+            "text": "noncomputable def fsdaStep (s : BandedLRState N ma₁ ma₂ mg mh) :\n    BandedLRState N (ma₁ + (mg + mh) + ma₁) (ma₂ + (mh + mg) + ma₂)\n      (mg + ma₁ + (mg + mh) + ma₂) (mh + ma₂ + (mh + mg) + ma₁) where\n  dA := fsdaDAGH s.dA s.dG s.dH * s.dA\n  dG := s.dG + fsdaDAGHG s.dA s.dG s.dH * s.dAᵀ\n  dH := s.dH + fsdaDAtHGH s.dA s.dG s.dH * s.dA\n  l1A := fsdaStepL1A s; l2A := fsdaStepL2A s; lG := fsdaStepLG s; lH := fsdaStepLH s\n  kA := fsdaStepKA s; kG := fsdaStepKG s; kH := fsdaStepKH s"
+          }
+        }
+      }
+    }
+  ]
+}

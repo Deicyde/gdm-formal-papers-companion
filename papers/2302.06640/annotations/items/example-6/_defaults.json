@@ -1,0 +1,40 @@
+{
+  "id": "example-6",
+  "kind": "example",
+  "status": "formalized",
+  "subject": {
+    "location": {
+      "page": 21,
+      "rect": [0.2037, 0.69781, 0.59259, 0.1271]
+    },
+    "title": "Example 6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "example-6@0"
+      }
+    }
+  },
+  "object": {
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2302.06640/Papers/arxiv_2302_06640/IntegralExamples.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [21]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

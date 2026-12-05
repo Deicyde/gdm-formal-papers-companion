@@ -1,0 +1,25 @@
+{
+  "note": "GDM's README table says: “Section III, Lemma 1 & eqs. (6)–(10)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.sdmaRateSurrogate_le_sdmaRate",
+        "module": "Papers.arxiv_2602_17123.PowerControl"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.sdmaRateSurrogate_le_sdmaRate"
+          },
+          "destination": {
+            "fragment": "L107-L119"
+          },
+          "snippet": {
+            "line": 107,
+            "text": "theorem sdmaRateSurrogate_le_sdmaRate {p : Fin K → ℝ} (hp : ∀ j, 0 ≤ p j)\n    (cfg : StarRisConfig N) {y : Fin K → ℝ} (k : Fin K) (hy : 0 < y k) :\n    sdmaRateSurrogate net p cfg y k ≤ sdmaRate net p cfg k := by"
+          }
+        }
+      }
+    }
+  ]
+}

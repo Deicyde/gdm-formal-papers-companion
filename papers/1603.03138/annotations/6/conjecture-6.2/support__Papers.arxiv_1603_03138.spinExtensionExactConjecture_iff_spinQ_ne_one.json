@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…quivalent formulation of Conjecture 6.2 in terms of nontriviality of the central element $q$.” GDM's correspondence table lists it as: Section 6 (Conjectures 6.1, 6.2; Equation (20)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.spinExtensionExactConjecture_iff_spinQ_ne_one",
+        "module": "Papers.arxiv_1603_03138.SpinExtension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.spinExtensionExactConjecture_iff_spinQ_ne_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L510-L523"
+          },
+          "snippet": {
+            "line": 510,
+            "text": "theorem spinExtensionExactConjecture_iff_spinQ_ne_one (cs : CoxeterSystem M W) :\n    SpinExtensionExactConjecture cs ↔\n      ∀ (cSign : braidPairs cs → ℤˣ),\n        (∀ p p' : braidPairs cs, (braidPairSetoid cs).r p p' → cSign p = cSign p') →\n        (∀ p : braidPairs cs,\n          cSign p = cSign ⟨p.1.swap, (braidPairs_swap_iff cs).mpr p.2⟩) →\n        spinQ cs cSign ≠ 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

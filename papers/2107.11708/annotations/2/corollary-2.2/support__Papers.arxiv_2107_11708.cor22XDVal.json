@@ -1,0 +1,29 @@
+{
+  "note": "GDM's module doc says: “Corollary 2.2 counterexample and repaired theorem (`HrGH.tex` lines 545--564): `cor22DA0`, `cor22L10`, `cor22L20`, `cor22DG0`, `cor22DH0`, `cor22WitnessInit`, `cor22Witness_hypotheses`, `cor22XDVal`, `cor22SDVal`, `cor22XD`, `cor22_counterexample`, `cor22_repaired`.” GDM's formalization notes: ### 1. Corollary 2.2 (`HrGH.tex` lines 545–564): Banded/Low-Rank Rates and Growing Factor Dimensions ¶ #### Literal statement Under Theorem 2.1 (`X, Y > 0` solving DARE and dual DARE, `ρ(S) < 1`, `ρ(T) < 1`) with splittings `X = D^X + L^X K^X (L^X)ᵀ` and `Y = D^Y + L^Y K^Y (L^Y)ᵀ`, Corollary 2.2 states:",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2107_11708.cor22XDVal",
+        "module": "Papers.arxiv_2107_11708.ErrataConvergence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2107_11708.cor22XDVal",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L252-L252",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2107.11708/Papers/arxiv_2107_11708/ErrataConvergence.lean"
+          },
+          "snippet": {
+            "line": 252,
+            "text": "noncomputable def cor22XDVal : ℝ := 2 + Real.sqrt 5",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.isLeast_cubeClassOf_boxInfDist",
+        "module": "Papers.arxiv_2610_27795.FiniteMetric"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.isLeast_cubeClassOf_boxInfDist"
+          },
+          "destination": {
+            "fragment": "L175-L181"
+          },
+          "snippet": {
+            "line": 175,
+            "text": "theorem isLeast_cubeClassOf_boxInfDist (A : DownwardFamily) {T : MMClass} (hT : T.IsFinite) :\n    IsLeast ((fun Z ↦ dist T Z) '' ((A : Set MMClass) ∩ cubeClassOf T))\n      (boxInfDist T (A : Set MMClass)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

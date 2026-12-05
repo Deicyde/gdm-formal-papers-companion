@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Remark 6.8”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stineRep_isInitial",
+        "module": "Papers.arxiv_1807_02533.UniversalProperties"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stineRep_isInitial",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L485-L490"
+          },
+          "snippet": {
+            "line": 485,
+            "text": "noncomputable def stineRep_isInitial (A : CAlg.{u}) (X : OCP.{u, v} A) :\n    Limits.IsInitial (stineRep A X) :=\n  Limits.IsInitial.ofUniqueHom (fun S ↦ stineInitialMorphism S) fun S f ↦ by\n    apply (stinespringRepToAnRep_faithful X).map_injective\n    exact (stineUniversalMorphism_unique (𝟙 X) S rfl).trans\n      (stineInitialMorphism_toAnRepHom_eq S).symm"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

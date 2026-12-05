@@ -1,0 +1,55 @@
+{
+  "id": "section-1",
+  "kind": "section",
+  "note": "GDM's docstring says: “Binary hypothesis comparison ratio (Section 1, lines 803–806)”",
+  "subject": [
+    {
+      "location": {
+        "page": 1,
+        "rect": [0.10438, 0.35987, 0.84848, 0.02242]
+      },
+      "title": "Section 1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.posteriorRatio_eq_likelihoodRatio_mul_priorRatio",
+        "module": "Papers.arxiv_1908_08741.ProbabilityRules"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.posteriorRatio_eq_likelihoodRatio_mul_priorRatio",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L278-L297",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1908.08741/Papers/arxiv_1908_08741/ProbabilityRules.lean"
+          },
+          "snippet": {
+            "line": 278,
+            "text": "theorem posteriorRatio_eq_likelihoodRatio_mul_priorRatio\n    (μ : Measure Ω) [IsFiniteMeasure μ] {D H₁ H₂ I : Set Ω}\n    (hD : MeasurableSet D) (hH₁ : MeasurableSet H₁) (hH₂ : MeasurableSet H₂)\n    (hI : MeasurableSet I)\n    (hDI : μ (D ∩ I) ≠ 0) (hH₁I : μ (H₁ ∩ I) ≠ 0) (hH₂I : μ (H₂ ∩ I) ≠ 0)\n    (hDH₂I : μ (D ∩ H₂ ∩ I) ≠ 0) :\n    condProb μ H₁ (D ∩ I) / condProb μ H₂ (D ∩ I) =\n      (condProb μ D (H₁ ∩ I) * condProb μ H₁ I) /\n        (condProb μ D (H₂ ∩ I) * condProb μ H₂ I) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "proposition-2",
+  "kind": "proposition",
+  "note": "GDM's docstring says: “…erving bijection between their non-empty columns with matching column default pre-weight sums have equal `k`-rook placement weight sums under any causal rules (Proposition 2, `main.tex:180-183`).” GDM's formalization note: *Discrepancy*: First, $J^{c,d}_{n-1}$ has $n - 1$ columns (heights $0, \\dots, n - 2$), whereas $Jb_{n,m}$ has $n$ columns (heights $0, m, \\dots, (n - 1)m$), so their rook weight sums disagree literally (at $n = 2, m = 2, k = 1, s = 0, q = 2$, $Jb_{2,2}$ has $1$-rook weight sum $3$ whereas $J^{2,0}_1$ has $0$ and $S^{2,0}_{0,2}[1,1] = 1$; at $n = 2, m = 1, k = 2, s = 0, q = 2$, $Jb_{2,1}$ has $0$-rook weight sum $2$ whereas $J^{1,0}_1$ has $1$ and $S^{1,0}_{0,2}[1,2] = 0$). Second, even after repairing width $n - 1 \\to n$, for $m \\neq 1$ and $n \\ge 2$ the boards $Jb_{n,m}$ and $J^{m,0}_n$ have different column heights ($mj \\neq j$, e.g. $2 \\neq 1$ at $j = 1$) and cell pre-weights; only their *column pre-weight sums* agree ($\\sum_r \\mathrm{defaultPW}_{Jb}(j, r) = mj = \\sum_r \\mathrm{defaultPW}_{J^{m,0}_n}(j, r)$), which implies equality of rook weight sums by Proposition 2.",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.07516, 0.58586, 0.84967, 0.06481]
+      },
+      "title": "Proposition 2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.rookWeightSum_board_eq_of_colSum",
+        "module": "Papers.arxiv_1410_0742.RookModel"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.rookWeightSum_board_eq_of_colSum",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L899-L934",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/RookModel.lean"
+          },
+          "snippet": {
+            "line": 899,
+            "text": "theorem rookWeightSum_board_eq_of_colSum {n₁ n₂ : ℕ} (B₁ : WeightedBoard n₁)\n    (B₂ : WeightedBoard n₂) (R₁ : RookRule B₁.height) (R₂ : RookRule B₂.height)\n    (s : ℝ) {q : ℝ} (hq : 0 < q) (k : ℕ)\n    (e : {j : Fin n₁ // 0 < B₁.height j} ≃o {j : Fin n₂ // 0 < B₂.height j})\n    (hsum : ∀ j : {j : Fin n₁ // 0 < B₁.height j},\n      (∑ r : Fin (B₁.height j.1), B₁.defaultPW j.1 r) =\n        ∑ r : Fin (B₂.height (e j).1), B₂.defaultPW (e j).1 r) :\n    rookWeightSum B₁ R₁ s q k = rookWeightSum B₂ R₂ s q k := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

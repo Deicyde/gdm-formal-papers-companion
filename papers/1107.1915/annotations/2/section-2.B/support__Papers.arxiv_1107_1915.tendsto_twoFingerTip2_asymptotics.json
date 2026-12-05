@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section II.B (`preprint_pre.tex:225–261`, Eqs. (21)–(24))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.tendsto_twoFingerTip2_asymptotics",
+        "module": "Papers.arxiv_1107_1915.TwoFingerAsymptotics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.tendsto_twoFingerTip2_asymptotics"
+          },
+          "destination": {
+            "fragment": "L658-L829",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/TwoFingerAsymptotics.lean"
+          },
+          "snippet": {
+            "line": 658,
+            "text": "theorem tendsto_twoFingerTip2_asymptotics {d1 d2 a1 a2 : ℝ}\n    (hd2 : 0 < d2) (ha1 : -1 < a1) (ha : a1 < a2) (ha2 : a2 < 1)\n    {γ₂ : ℝ → ℂ} (hγ₂ : ∀ᶠ t in atTop, γ₂ t ∈ Complex.halfChannel)\n    (hy₂ : Tendsto (fun t ↦ (γ₂ t).im) atTop atTop)\n    (hmod : ∀ᶠ t in atTop,\n      let w := Complex.halfChannelToUpperHalfPlane (γ₂ t)\n      let c := twoFingerZeroPoint d1 d2 a1 a2\n      ‖(w + 1) / ((a2 : ℂ) + 1)‖ ^ twoFingerAlpha1 d1 d2 a1 a2 *\n        ‖(w - 1) / ((a2 : ℂ) - 1)‖ ^ twoFingerAlpha2 d1 d2 a1 a2 *\n        ‖(w - (c : ℂ)) / ((d2 * (a2 - a1) : ℝ) : ℂ)‖ ^ twoFingerAlpha3 d1 d2 a1 a2 =\n        Real.exp (π ^ 2 / 2 * t))\n    (harg : ∀ᶠ t in atTop,\n      let w := Complex.halfChannelToUpperHalfPlane (γ₂ t)\n      let c := twoFingerZeroPoint d1 d2 a1 a2\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

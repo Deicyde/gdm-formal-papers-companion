@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Entire Example 3: Picard's theorem for matrices (lines 207–209)” GDM's formalization note: ### 2. Example 3: Picard's Theorem for Matrices (`main.tex`, lines 207–209) — Non-Constancy Hypothesis for $|C_f| \\le 2$",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1503_04209.picard_matrix_sin_fin_three_witness",
+        "module": "Papers.arxiv_1503_04209.Entire"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1503_04209.picard_matrix_sin_fin_three_witness"
+          },
+          "destination": {
+            "fragment": "L766-L792",
+            "href": "https://github.com/google-deepmind/formal-papers-2015/blob/d1a09f942eaaff36124e16b989eb6fd3aa29d7e9/arxiv/1503.04209/Papers/arxiv_1503_04209/Entire.lean"
+          },
+          "snippet": {
+            "line": 766,
+            "text": "theorem picard_matrix_sin_fin_three_witness :\n    Differentiable ℂ Complex.sin ∧\n      (∃ z w : ℂ, Complex.sin z ≠ Complex.sin w) ∧\n      (Complex.totallyRamifiedValues Complex.sin).ncard = 2 ∧\n      Matrix.diagonal ![0, 2, (3 : ℂ)] ∈\n        Set.range\n          (entireEval Complex.sin : Matrix (Fin 3) (Fin 3) ℂ → Matrix (Fin 3) (Fin 3) ℂ) ∧\n      upperJordanBlock 3 (1 : ℂ) ∉\n        Set.range\n          (entireEval Complex.sin : Matrix (Fin 3) (Fin 3) ℂ → Matrix (Fin 3) (Fin 3) ℂ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (number)"
+      }
+    }
+  }
+}

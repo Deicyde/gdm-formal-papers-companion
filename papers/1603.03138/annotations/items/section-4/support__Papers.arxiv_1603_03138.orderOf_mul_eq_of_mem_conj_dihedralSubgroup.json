@@ -1,0 +1,27 @@
+{
+  "note": "GDM's README table says: “Section 4 lemmas (Lemmas 4.3, 4.4)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.orderOf_mul_eq_of_mem_conj_dihedralSubgroup",
+        "module": "Papers.arxiv_1603_03138.DihedralLemmas"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.orderOf_mul_eq_of_mem_conj_dihedralSubgroup"
+          },
+          "destination": {
+            "fragment": "L206-L211",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1603.03138/Papers/arxiv_1603_03138/DihedralLemmas.lean"
+          },
+          "snippet": {
+            "line": 206,
+            "text": "theorem orderOf_mul_eq_of_mem_conj_dihedralSubgroup (cs : CoxeterSystem M W)\n    {p : braidPairs cs} {r : conjBraidPairs cs} {q : W}\n    (hu : r.1.1 ∈ (dihedralSubgroup p.1.1 p.1.2).map (MulAut.conj q).toMonoidHom)\n    (hv : r.1.2 ∈ (dihedralSubgroup p.1.1 p.1.2).map (MulAut.conj q).toMonoidHom) :\n    orderOf (p.1.1 * p.1.2) = orderOf (r.1.1 * r.1.2) :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.latency_hardware_lower_bound",
+        "module": "Papers.arxiv_2602_17123.ConvergenceComplexity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.latency_hardware_lower_bound"
+          },
+          "destination": {
+            "fragment": "L265-L284"
+          },
+          "snippet": {
+            "line": 265,
+            "text": "theorem latency_hardware_lower_bound [NeZero K] {s : SdmaSchedule K N}\n    (hs : IsSdmaFeasible net s) (k : Fin K) :\n    net.workload k / net.userMaxFreq k ≤ maxServiceLatency net s := by"
+          }
+        }
+      }
+    }
+  ]
+}

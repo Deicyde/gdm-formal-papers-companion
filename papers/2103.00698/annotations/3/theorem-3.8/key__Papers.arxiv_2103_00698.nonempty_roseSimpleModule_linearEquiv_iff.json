@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 3.8(2) (`\\label{Irrrep2}`, `main.tex` lines 570–582)” GDM's correspondence table lists it as: Relation $\\equiv_{f,c}$ (L564–565) & Theorem 3.8 (L569–582).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.nonempty_roseSimpleModule_linearEquiv_iff",
+        "module": "Papers.arxiv_2103_00698.ClassificationAndExamples"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.nonempty_roseSimpleModule_linearEquiv_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L684-L744"
+          },
+          "snippet": {
+            "line": 684,
+            "text": "theorem nonempty_roseSimpleModule_linearEquiv_iff {K : Type w} [Field K] {n : ℕ} (hn : 2 ≤ n)\n    (i₁ i₂ : RoseSimpleFamilyIndex K hn) :\n    Nonempty (roseSimpleModule K hn i₁ ≃ₗ[\n        RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver n)]\n      roseSimpleModule K hn i₂) ↔ i₁ = i₂ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

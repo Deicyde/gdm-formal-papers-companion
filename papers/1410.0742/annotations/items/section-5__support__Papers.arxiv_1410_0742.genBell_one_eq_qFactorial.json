@@ -1,0 +1,55 @@
+{
+  "id": "section-5",
+  "kind": "section",
+  "note": "GDM's module doc says: “Refutation of the Section 5 remark (`main.tex:407`) claiming $[n]_q! \\neq \\sum_k S_{1,q}[n,k]$: by `genBell_one_eq_qFactorial`, the identity holds for all $q > 0$ and $n \\in \\mathbb{N}$, evaluating to $21 = 21$ at $q = 2, n = 3$.”",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.07516, 0.71633, 0.84967, 0.01684]
+      },
+      "title": "Section 5",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-5@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.genBell_one_eq_qFactorial",
+        "module": "Papers.arxiv_1410_0742.StirlingSpecialization"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.genBell_one_eq_qFactorial",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L419-L422",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/StirlingSpecialization.lean"
+          },
+          "snippet": {
+            "line": 419,
+            "text": "theorem genBell_one_eq_qFactorial {q : ℝ} (hq : 0 < q) (n : ℕ) :\n    genBell 1 q n = QAnalogue.qFactorial q n := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Fact 1 (`\\label{fact:maxleaf}`, `main.tex:585-588`, Kleitman–West 1991)” GDM's correspondence table lists it as: Fact 1 (`main.tex:585-589`): Kleitman–West theorem.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.kleitman_west_min_deg_three",
+        "module": "Papers.arxiv_0902_3485.KleitmanWest"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.kleitman_west_min_deg_three",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L664-L1230",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0902.3485/Papers/arxiv_0902_3485/KleitmanWest.lean"
+          },
+          "snippet": {
+            "line": 664,
+            "text": "theorem kleitman_west_min_deg_three {V : Type u} [Fintype V] (G : SimpleGraph V)\n    [DecidableRel G.Adj] (hconn : G.Connected) (hdeg : ∀ x : V, 3 ≤ G.degree x) :\n    Fintype.card V + 8 ≤ 4 * maxLeafNum G := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

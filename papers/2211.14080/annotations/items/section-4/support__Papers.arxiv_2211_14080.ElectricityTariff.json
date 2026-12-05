@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.ElectricityTariff",
+        "module": "Papers.arxiv_2211_14080.CarrierDispatch"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.ElectricityTariff",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L364-L368"
+          },
+          "snippet": {
+            "line": 364,
+            "text": "@[ext] structure ElectricityTariff where\n  /-- Price per unit of imported electrical energy (e.g. `ct/kWh`). -/\n  workingPrice : ℝ\n  /-- Charge per unit of peak imported electrical power (e.g. `ct/kW`). -/\n  demandRate : ℝ",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README says: “[`Papers/arxiv_1109_0217/Shrinkage.lean`](Papers/arxiv_1109_0217/Shrinkage.lean) — Section II (Eqs. (1)–(5)): tight-frame analysis transforms (`IsTightFrameAnalysis`, equivalence with `Matrix.IsTightFrameMatrix` and `InnerProductSpace.IsTightFrame`, perfect reconstruction $\\mathcal{A}^T \\mathcal{A} = I$, Parseval iden…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.dcwt2DAnalysisMatrix",
+        "module": "Papers.arxiv_1109_0217.Shrinkage"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.dcwt2DAnalysisMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L597-L600"
+          },
+          "snippet": {
+            "line": 597,
+            "text": "noncomputable def dcwt2DAnalysisMatrix {M Ω : Type*} (Agg Ahh Ahg Agh : Matrix M Ω ℝ) :\n    Matrix (Fin 4 × M) Ω ℝ :=\n  (1 / Real.sqrt 8) •\n    stackAnalysisMatrix ![Agg - Ahh, Agg + Ahh, Ahg + Agh, Ahg - Agh]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.isSharedFeasible_wmmseMmOuterIter",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.isSharedFeasible_wmmseMmOuterIter",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1452-L1458"
+          },
+          "snippet": {
+            "line": 1452,
+            "text": "theorem isSharedFeasible_wmmseMmOuterIter {Nt K : ℕ} (hNt : 0 < Nt) (hK : 0 < K) (ρ : ℝ)\n    (μ : Fin K → ℝ) (hcheck : Fin K → Fin Nt → ℂ) (a : Fin Nt → ℂ) {Pt : ℝ} (innerSteps : ℕ)\n    {P₀ : Matrix (Fin Nt) (Fin K) ℂ} (hfeas : IsSharedFeasible Nt K Pt P₀) (t : ℕ) :\n    IsSharedFeasible Nt K Pt (wmmseMmOuterIter hNt hK ρ μ hcheck a Pt innerSteps P₀ t) := by"
+          }
+        }
+      }
+    }
+  ]
+}

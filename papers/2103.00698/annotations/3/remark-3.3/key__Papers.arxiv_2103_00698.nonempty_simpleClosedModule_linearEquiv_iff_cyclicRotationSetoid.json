@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Remark 3.3(1)” GDM's correspondence table lists it as: Theorem 3.2 (L398–441) & Remark 3.3(1)–(3) (L445–459).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.nonempty_simpleClosedModule_linearEquiv_iff_cyclicRotationSetoid",
+        "module": "Papers.arxiv_2103_00698.SimpleClosedModules"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.nonempty_simpleClosedModule_linearEquiv_iff_cyclicRotationSetoid",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L722-L731",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2103.00698/Papers/arxiv_2103_00698/SimpleClosedModules.lean"
+          },
+          "snippet": {
+            "line": 722,
+            "text": "theorem nonempty_simpleClosedModule_linearEquiv_iff_cyclicRotationSetoid\n    (c d : BundledSimpleClosedPath V) {f g : Polynomial K}\n    (hf : IsConstOneIrreducible f) (hg : IsConstOneIrreducible g) :\n    Nonempty (SimpleClosedModule K c.path f ≃ₗ[LPAUnitization K V]\n        SimpleClosedModule K d.path g) ↔\n      f = g ∧ Quotient.mk (cyclicRotationSetoid V) c = Quotient.mk (cyclicRotationSetoid V) d := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.hasLaw_cycleCount_pi_cyclePoissonLaw",
+        "module": "Papers.arxiv_2309_10721.CycleRestrict"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.hasLaw_cycleCount_pi_cyclePoissonLaw",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L672-L680"
+          },
+          "snippet": {
+            "line": 672,
+            "text": "theorem hasLaw_cycleCount_pi_cyclePoissonLaw (θ : ℕ → ℝ≥0) :\n    HasLaw (fun (μ : LocallyFiniteMeasure CycleSpace) (k : ℕ+) ↦\n        ⌊((μ : Measure CycleSpace) (CycleSpace.levelSet k.1)).toNNReal⌋₊)\n      (Measure.infinitePi fun k : ℕ+ ↦ poissonMeasure (θ k.1 / (k.1 : ℝ≥0)))\n      (cyclePoissonLaw θ : Measure (LocallyFiniteMeasure CycleSpace)) :="
+          }
+        }
+      }
+    }
+  ]
+}

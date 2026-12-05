@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Section 1 (`arXiv:1409.5920v1`, lines 56–72): `isAtom_imp_supIrred`, `supIrred_two_fin3`, `not_isAtom_two_fin3`, `supIrred_iff_isAtom`, `joinIrredEquivAtoms`, `natCard_joinIrred_eq_natCard_atoms`, `maxSet`, `birkhoffOrderIso`, `complementedLattice_lowerSet_iff`, `complementedLattice_iff_forall_joinIrred_le_imp_eq`, `c…” GDM's correspondence table lists it as: Section 1 (*Introduction*, lines 32–73) & Section 2 setup (lines 74–108).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.birkhoffOrderIso",
+        "module": "Papers.arxiv_1409_5920.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.birkhoffOrderIso",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L571-L591",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1409.5920/Papers/arxiv_1409_5920/Defs.lean"
+          },
+          "snippet": {
+            "line": 571,
+            "text": "noncomputable def birkhoffOrderIso (D : Type*) [DistribLattice D] [BoundedOrder D] [Finite D] :\n    D ≃o LowerSet (JoinIrred D) :=\n  Equiv.toOrderIso\n    { toFun := fun a ↦ ⟨{x : JoinIrred D | (x : D) ≤ a},\n        fun _ _ hle hx ↦ (Subtype.coe_le_coe.mpr hle).trans hx⟩\n      invFun := fun A ↦ (A : Set (JoinIrred D)).toFinite.toFinset.sup Subtype.val\n      left_inv := fun a ↦ by\n        refine le_antisymm (Finset.sup_le fun x hx ↦ (Set.Finite.mem_toFinset _).mp hx) ?_\n        obtain ⟨s, rfl, hs⟩ := exists_supIrred_decomposition a\n        refine Finset.sup_le fun b hb ↦ Finset.le_sup (f := Subtype.val)\n          (b := (⟨b, hs hb⟩ : JoinIrred D))\n          ((Set.Finite.mem_toFinset _).mpr (Finset.le_sup (f := id) hb))\n      right_inv := fun A ↦ by\n        ext x\n        change (x : D) ≤ (A : Set (JoinIrred D)).toFinite.toFinset.sup Subtype.val ↔ x ∈ A\n        rw [x.2.supPrime.le_finset_sup]\n        exact ⟨fun ⟨y, hy, hxy⟩ ↦ A.lower hxy ((Set.Finite.mem_toFinset _).mp hy),\n          fun hx ↦ ⟨x, (Set.Finite.mem_toFinset _).mpr hx, le_rfl⟩⟩ }\n    (fun _ _ hab _ hx ↦ hx.trans hab)\n    (fun _ _ hAB ↦ Finset.sup_mono fun _ hx ↦\n      (Set.Finite.mem_toFinset _).mpr (hAB ((Set.Finite.mem_toFinset _).mp hx)))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

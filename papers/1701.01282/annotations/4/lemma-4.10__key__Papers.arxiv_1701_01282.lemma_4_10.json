@@ -1,0 +1,56 @@
+{
+  "id": "lemma-4.10",
+  "kind": "lemma",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Lemma 4.10” GDM's correspondence table lists it as: Lemma 4.10 (`L734-737`).",
+  "subject": [
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.09804, 0.63973, 0.84205, 0.01599]
+      },
+      "title": "Lemma 4.10",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-4.10@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.lemma_4_10",
+        "module": "Papers.arxiv_1701_01282.CompletelyRegularStructure"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.lemma_4_10",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L101-L112",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/CompletelyRegularStructure.lean"
+          },
+          "snippet": {
+            "line": 101,
+            "text": "theorem lemma_4_10 {e a : S} (he : e ∈ orderedIdempotents S)\n    (ha : a ∈ {z : S | ∃ s : S, z = e * s * e}) :\n    a ≤ e * a ∧ a ≤ a * e := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

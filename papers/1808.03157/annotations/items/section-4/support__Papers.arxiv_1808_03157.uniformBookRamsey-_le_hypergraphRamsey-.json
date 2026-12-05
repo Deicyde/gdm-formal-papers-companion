@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 4 (lines 300–304): $B_n^{(k, s)}$ and $r(B_n^{(k, s)}) \\ge (r(K_{k/s}^{(s)}) - 1) n$ for $s \\ge 3$ and $s \\mid k$ (`Papers.arxiv_1808_03157.uniformBookEdges`, `Papers.arxiv_1808_03157.uniformBookEdges_def`, `Papers.arxiv_1808_03157.mem_uniformBookEdges`, `Papers.arxiv_1808_03157.mem_uniformBookEdges_iff_spine_…” GDM's correspondence table lists it as: Section 4 multicolour & hypergraph books and disproofs.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.uniformBookRamsey₂_le_hypergraphRamsey₂",
+        "module": "Papers.arxiv_1808_03157.BoundsAndRemarks"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.uniformBookRamsey₂_le_hypergraphRamsey₂",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L985-L989",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/BoundsAndRemarks.lean"
+          },
+          "snippet": {
+            "line": 985,
+            "text": "theorem uniformBookRamsey₂_le_hypergraphRamsey₂ (s k n : ℕ) :\n    uniformBookRamsey₂ s k n ≤ hypergraphRamsey₂ s (k + n) (k + n) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

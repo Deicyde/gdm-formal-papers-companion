@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 1, lines 436–441 ($\\lim_{q \\to 1} [x]_q = x$): `complexQBracket`, `tendsto_complexQBracket_one`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.complexQBracket",
+        "module": "Papers.arxiv_1201_5490.ComplexGeneratingFunctions"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.complexQBracket",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L99-L100",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ComplexGeneratingFunctions.lean"
+          },
+          "snippet": {
+            "line": 99,
+            "text": "noncomputable def complexQBracket (u z : ℂ) : ℂ :=\n  @ite ℂ (u = 1) (Classical.propDecidable (u = 1)) z ((1 - u ^ z) / (1 - u))"
+          }
+        }
+      }
+    }
+  ]
+}

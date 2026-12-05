@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “§4 (Gaussian-weighted Fourier & convolution bounds)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.gaussianConvLp",
+        "module": "Papers.arxiv_0805_3795.GaussianWeightedFourier"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.gaussianConvLp",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L651-L654",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0805.3795/Papers/arxiv_0805_3795/GaussianWeightedFourier.lean"
+          },
+          "snippet": {
+            "line": 651,
+            "text": "noncomputable def gaussianConvLp :\n    Lp ℂ 2 (volume : Measure ℝ) →L[ℂ] Lp ℂ 2 (volume : Measure ℝ) :=\n  (1 / Real.sqrt 2 : ℂ) •\n    Lp.fourierMultiplierCLM ℂ (memLp_top_gaussianConvSymbol.toLp gaussianConvSymbol)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

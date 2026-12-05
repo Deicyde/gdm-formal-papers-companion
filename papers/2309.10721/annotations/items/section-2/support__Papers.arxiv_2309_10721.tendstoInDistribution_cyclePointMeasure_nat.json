@@ -1,0 +1,27 @@
+{
+  "note": "GDM's README table says: “Section 2 Theorem 1 ($\\Psi_n \\xrightarrow{vd} \\Psi$)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.tendstoInDistribution_cyclePointMeasure_nat",
+        "module": "Papers.arxiv_2309_10721.CyclePointProcess"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.tendstoInDistribution_cyclePointMeasure_nat",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L720-L730",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2309.10721/Papers/arxiv_2309_10721/CyclePointProcess.lean"
+          },
+          "snippet": {
+            "line": 720,
+            "text": "theorem tendstoInDistribution_cyclePointMeasure_nat {θ : ℕ → ℝ≥0}\n    (hθ : CycleWeightStable θ) (hpos : ∀ n, 0 < cycleWeightNorm θ n) :\n    TendstoInDistribution\n      (fun n : ℕ ↦ cyclePointMeasure n)\n      atTop\n      (id : LocallyFiniteMeasure CycleSpace → LocallyFiniteMeasure CycleSpace)\n      (fun n ↦ (cycleWeightedProbMeasure θ n (hpos n) : Measure (Equiv.Perm (Fin n))))\n      (cyclePoissonLaw θ : Measure (LocallyFiniteMeasure CycleSpace)) :="
+          }
+        }
+      }
+    }
+  ]
+}

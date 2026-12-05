@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…ositive Sobolev bound constant `C₇(s)` for `oddStepBilin` and `oddStepSq` across `1 / 2 < s < 5 / 2` (Lemma 3.6 `\\label{A.3}`).” GDM's correspondence table lists it as: Fractional step multiplier `sgn(x)` & `s_j φ²` (`Lemma 3.6`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.oddStepSqConst",
+        "module": "Papers.arxiv_0802_2211.OddStepSmoothness"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.oddStepSqConst",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L578-L579",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/OddStepSmoothness.lean"
+          },
+          "snippet": {
+            "line": 578,
+            "text": "def oddStepSqConst (s : ℝ) : ℝ :=\n  max 1 (oddStepRawConst s)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

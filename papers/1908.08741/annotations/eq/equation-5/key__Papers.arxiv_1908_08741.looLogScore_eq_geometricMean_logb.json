@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Equation (5) and lines 885–888 (line 878): `looLogScore`, `looLogScoreFin`, and `looLogScore_eq_geometricMean_logb`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1908_08741.looLogScore_eq_geometricMean_logb",
+        "module": "Papers.arxiv_1908_08741.LogScores"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1908_08741.looLogScore_eq_geometricMean_logb",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L235-L252"
+          },
+          "snippet": {
+            "line": 235,
+            "text": "theorem looLogScore_eq_geometricMean_logb {α : Type*} [DecidableEq α]\n    (b : ℝ) (μ : Measure Ω) [IsFiniteMeasure μ]\n    {D : α → Set Ω} {H I : Set Ω} {S : Finset α}\n    (hD : ∀ i ∈ S, MeasurableSet (D i)) (hH : MeasurableSet H) (hI : MeasurableSet I)\n    (hS : μ (dataEvent D S ∩ H ∩ I) ≠ 0) :\n    looLogScore b μ D H I S =\n      Real.logb b\n        ((∏ i ∈ S, condProb μ (D i) (dataEvent D (S.erase i) ∩ H ∩ I)) ^\n          ((1 : ℝ) / (S.card : ℝ))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

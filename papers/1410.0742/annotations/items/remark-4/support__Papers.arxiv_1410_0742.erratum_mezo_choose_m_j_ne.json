@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…ounterexample to the literal Mező dual formula (Remark 4, Eq.” GDM's formalization note: **Remark 4, Eq. (12) (`main.tex:291`): Mező's dual factorial identity**",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.erratum_mezo_choose_m_j_ne",
+        "module": "Papers.arxiv_1410_0742.Errata"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.erratum_mezo_choose_m_j_ne"
+          },
+          "destination": {
+            "fragment": "L175-L192",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/Errata.lean"
+          },
+          "snippet": {
+            "line": 175,
+            "text": "theorem erratum_mezo_choose_m_j_ne :\n    let n : ℕ := 1\n    let m : ℕ := 2\n    ((n + m).factorial : ℝ) ≠\n      ∑ r ∈ Finset.range (n + 1), ∑ j ∈ Finset.range (m + 1),\n        (Nat.stirlingFirst m j : ℝ) * (m.ascFactorial (n - r) : ℝ) *\n          (Nat.choose m j : ℝ) * (r.factorial : ℝ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (number)"
+      }
+    }
+  }
+}

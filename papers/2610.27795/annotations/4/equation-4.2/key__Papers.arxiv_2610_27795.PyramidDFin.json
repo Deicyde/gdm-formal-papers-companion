@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Equation (4.2): `mmDFin`, `PullbackMMClass`, `PyramidDFin`, `pyramidDFinMetricSpace`.” GDM's correspondence table lists it as: Equation (4.2), Proposition 1.4, Proposition 4.11.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.PyramidDFin",
+        "module": "Papers.arxiv_2610_27795.Defs"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.PyramidDFin",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L432-L434",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2610.27795/Papers/arxiv_2610_27795/Defs.lean"
+          },
+          "snippet": {
+            "line": 432,
+            "text": "structure PyramidDFin : Type 1 where\n  /-- The underlying metric measure pyramid. -/\n  toPyramid : Pyramid"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Appendix B (lines 256–338, equations (17)–(27)): `onSupportPart`, `offSupportPart`, `vecL1NormCompl_add_of_support_split`, `norm_toLp2_residual_perturbation_split`, `modBpdnObj_perturbation_sub_eq`, `maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_linfty_opNorm`,…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.exists_delta_pos_modBpdnObj_add_gt_of_direct_cond",
+        "module": "Papers.arxiv_0910_1623.GlobalRecovery"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.exists_delta_pos_modBpdnObj_add_gt_of_direct_cond",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L417-L465"
+          },
+          "snippet": {
+            "line": 417,
+            "text": "theorem exists_delta_pos_modBpdnObj_add_gt_of_direct_cond [Fintype I] [Fintype J] [DecidableEq J]\n    {A : Matrix I J 𝕜} {T Ne : Finset J} (hT : T ⊆ Ne) (hfull : HasFullColRank A Ne)\n    {γ : ℝ} {y : I → 𝕜} {bTilde : J → 𝕜} (hmin : IsModBpdnSupportMin A T Ne γ y bTilde)\n    (hdirect : maxOffSupportCorr A Ne (y - A *ᵥ bTilde) < γ) :\n    ∃ δ > 0, ∀ h : J → 𝕜, h ≠ 0 → ‖h‖ ≤ δ →\n      0 < modBpdnObj A T γ y (bTilde + h) - modBpdnObj A T γ y bTilde := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

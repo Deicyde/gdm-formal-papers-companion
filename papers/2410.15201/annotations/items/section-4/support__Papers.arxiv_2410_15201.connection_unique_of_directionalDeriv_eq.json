@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.connection_unique_of_directionalDeriv_eq",
+        "module": "Papers.arxiv_2410_15201.LieReductionAndIdentifiability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.connection_unique_of_directionalDeriv_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L683-L702"
+          },
+          "snippet": {
+            "line": 683,
+            "text": "theorem connection_unique_of_directionalDeriv_eq {ιr ιg κ : Type*}\n    [Fintype ιg] [DecidableEq ιr] [Finite ιr]\n    {ψ_G : (ιg → ℝ) → Matrix ιg ιg ℝ}\n    {𝒜 𝒜' : ((ιr ⊕ ιg) → ℝ) → Matrix ιg ιr ℝ}\n    {f : κ → ((ιr ⊕ ιg) → ℝ) → ℝ} {q : (ιr ⊕ ιg) → ℝ}\n    (hhor : ∀ (k : κ) (α : ιr),\n      directionalDeriv (frameVec (adaptedFrameMatrix ψ_G 𝒜) (Sum.inl α)) (f k) q =\n        directionalDeriv (frameVec (adaptedFrameMatrix ψ_G 𝒜') (Sum.inl α)) (f k) q)\n    (hvert : ∀ c : ιg → ℝ,\n      (∀ k : κ, (∑ a : ιg, c a *\n        directionalDeriv (frameVec (adaptedFrameMatrix ψ_G 𝒜) (Sum.inr a)) (f k) q) = 0) →\n      c = 0) :\n    𝒜 q = 𝒜' q := by"
+          }
+        }
+      }
+    }
+  ]
+}

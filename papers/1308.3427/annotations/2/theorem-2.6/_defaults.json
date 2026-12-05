@@ -1,0 +1,41 @@
+{
+  "id": "theorem-2.6",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's module doc says: “**`\\label{thm 3.4}` (Theorem 2.6)**: Equal row sums are sufficient (`realSpectralRadius_add_diagonal_eq_madenBound_of_rowSum_eq`), whereas equality holds iff $r_i + s_i / r_i$ is constant (`realSpectralRadius_add_diagonal_eq_madenBound_iff`); $A(S_3)$ ordered with row sums $(2, 1, 1)$ is a counterexample (`thm34_equal…” GDM's formalization notes: ### 1. Section 2, Theorem 2.6 (`\\label{thm 3.4}`, lines 152–159): Equality Condition for the Pairwise Weighted-Row-Sum Bound ¶ Theorem 2.6 states that if $A = (a_{ij})$ is an $n \\times n$ nonnegative irreducible matrix with $a_{ii} = 0$ and nonincreasing row sums $r_1 \\ge r_2 \\ge \\dots \\ge r_n$, $s_i = \\sum_{j=1}^n a_{ij} r_j$, and $B = A + \\mathrm{diag}(r_1, \\dots, r_n)$ is a positive semidefinite Hermitian matrix, then ¶ **Theorem 3.6 (`\\label{thm 3.7}`, lines 408–418)**: Although Theorem 2.6 requires $r_i + s_i / r_i$ constant rather than equal row sums for general zero-diagonal irreducible matrices, in $A = \\mathcal{D}(G)$ of a connected graph on $n \\ge 2$ vertices every off-diagonal distance $d_G(u, v)$ ($u \\ne v$) is strictly positive, which forces $\\mathcal{D}_u + T_u / \\mathcal{D}_u$ constant if and only if $G$ is transmission-regular (`forall_transmission_add_div_eq_iff_isTransmissionRegular`). Thus Theorem 3.6 holds verbatim as stated (`distSignlessLapSpectralRadius_eq_distMadenBound_iff`).",
+  "subject": {
+    "location": {
+      "page": 3,
+      "rect": [0.1122, 0.54966, 0.7756, 0.16582]
+    },
+    "title": "Theorem 2.6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "theorem-2.6@0"
+      }
+    }
+  },
+  "object": {
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1308.3427/Papers/arxiv_1308_3427/NonnegMatrixBounds.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

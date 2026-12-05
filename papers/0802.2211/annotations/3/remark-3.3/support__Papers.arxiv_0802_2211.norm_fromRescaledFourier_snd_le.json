@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…harp contraction `‖(fromRescaledFourier z).2‖ ≤ ‖z.2‖` of the position rescaling map 1 in Remark 3.3 (`\\label{re.non}`), uniform in `a ≥ 0` and `N`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.norm_fromRescaledFourier_snd_le",
+        "module": "Papers.arxiv_0802_2211.LatticeNonlinearitySmoothness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.norm_fromRescaledFourier_snd_le"
+          },
+          "destination": {
+            "fragment": "L344-L353"
+          },
+          "snippet": {
+            "line": 344,
+            "text": "theorem norm_fromRescaledFourier_snd_le (N : ℕ) (s σ : ℝ) {a : ℝ} (ha : 0 ≤ a)\n    (z : PhaseSpace N s σ) :\n    ‖(fromRescaledFourier N s σ a ha z).2‖ ≤ ‖z.2‖ := by"
+          }
+        }
+      }
+    }
+  ]
+}

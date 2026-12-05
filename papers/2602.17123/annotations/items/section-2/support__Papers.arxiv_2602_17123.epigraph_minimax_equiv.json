@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.epigraph_minimax_equiv",
+        "module": "Papers.arxiv_2602_17123.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.epigraph_minimax_equiv",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L703-L715"
+          },
+          "snippet": {
+            "line": 703,
+            "text": "theorem epigraph_minimax_equiv [NeZero K] (sStar : SdmaSchedule K N) :\n    (IsSdmaFeasible net sStar ∧\n      ∀ s, IsSdmaFeasible net s → maxServiceLatency net sStar ≤ maxServiceLatency net s) ↔\n    (IsEpigraphFeasible net sStar (maxServiceLatency net sStar) ∧\n      ∀ s t, IsEpigraphFeasible net s t → maxServiceLatency net sStar ≤ t) := by"
+          }
+        }
+      }
+    }
+  ]
+}

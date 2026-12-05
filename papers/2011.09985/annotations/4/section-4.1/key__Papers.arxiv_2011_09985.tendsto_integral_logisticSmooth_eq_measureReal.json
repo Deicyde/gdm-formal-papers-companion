@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Sections 4.1–4.3”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.tendsto_integral_logisticSmooth_eq_measureReal",
+        "module": "Papers.arxiv_2011_09985.SmoothingPenalty"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.tendsto_integral_logisticSmooth_eq_measureReal",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L296-L315"
+          },
+          "snippet": {
+            "line": 296,
+            "text": "theorem tendsto_integral_logisticSmooth_eq_measureReal {M : Type*} [MeasurableSpace M]\n    (μ : Measure M) [IsProbabilityMeasure μ] {g : M → ℝ} (hg : Measurable g)\n    (hzero : μ {m | g m = 0} = 0) :\n    Tendsto (fun β ↦ ∫ m, logisticSmooth β (g m) ∂μ) atTop\n      (𝓝 (μ.real {m | 0 ≤ g m})) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

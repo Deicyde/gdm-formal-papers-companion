@@ -1,0 +1,32 @@
+{
+  "note": "GDM's module doc says: “`OCPFunctor` and `OpStFunctor` (Lemma 2.32, Lemma 2.34)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.OCPFunctor",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.OCPFunctor"
+          },
+          "destination": {
+            "fragment": "L1055-L1067"
+          },
+          "snippet": {
+            "line": 1055,
+            "text": "noncomputable def OCPFunctor : CAlg.{u}ᵒᵖ ⥤ Cat.{max u v, max u v + 1} where\n  obj A := Cat.of (OCP.{u, v} A.unop)\n  map {A B} f := (ocpMap f.unop).toCatHom\n  map_id _ := by\n    apply Cat.ext\n    refine Functor.hext (fun X ↦ ?_) (fun {X Y} T ↦ ?_)\n    · cases X; congr 1\n    · refine heq_ocpHom_of_toCLM ?_ ?_ _ _ HEq.rfl <;> (cases ‹_›; congr 1)\n  map_comp _ _ := by\n    apply Cat.ext\n    refine Functor.hext (fun X ↦ ?_) (fun {X Y} T ↦ ?_)\n    · cases X; congr 1\n    · refine heq_ocpHom_of_toCLM ?_ ?_ _ _ HEq.rfl <;> (cases ‹_›; congr 1)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

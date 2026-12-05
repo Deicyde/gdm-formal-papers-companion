@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.isPKNetLimit_iff_isPainleveKuratowskiLimit",
+        "module": "Papers.arxiv_2610_27795.Hyperspace"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.isPKNetLimit_iff_isPainleveKuratowskiLimit",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L419-L430"
+          },
+          "snippet": {
+            "line": 419,
+            "text": "theorem isPKNetLimit_iff_isPainleveKuratowskiLimit {Λ : Type*} [Preorder Λ]\n    [IsDirected Λ (· ≤ ·)] [Nonempty Λ]\n    {A : Λ → TopologicalSpace.Closeds MMClass} {A₀ : TopologicalSpace.Closeds MMClass} :\n    IsPKNetLimit A A₀ ↔ TopologicalSpace.Closeds.IsPainleveKuratowskiLimit atTop A A₀ := by"
+          }
+        }
+      }
+    }
+  ]
+}

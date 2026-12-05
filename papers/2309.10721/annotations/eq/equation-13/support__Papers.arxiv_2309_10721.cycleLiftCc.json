@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.cycleLiftCc",
+        "module": "Papers.arxiv_2309_10721.CycleAdditiveStats"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.cycleLiftCc",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L169-L200"
+          },
+          "snippet": {
+            "line": 169,
+            "text": "def cycleLiftCc (k : ℕ) (f : (m : ℕ) → CycleLevel m → ℝ)\n    (hf_cont : ∀ m ∈ Finset.Icc 1 k, Continuous (f m)) : C_c(CycleSpace, ℝ) where\n  toFun x := if 1 ≤ x.level ∧ x.level ≤ k then f x.level ⟨x.coords, x.mem_level⟩ else 0\n  continuous_toFun := by\n    rw [continuous_iff_continuousAt]\n    intro x\n    by_cases hx : 1 ≤ x.level ∧ x.level ≤ k\n    · have hm : x.level ∈ Finset.Icc 1 k := Finset.mem_Icc.mpr hx\n      have hopen := CycleSpace.isOpenEmbedding_levelEmbed x.level x.level_pos\n      have hx_eq : CycleSpace.levelEmbed x.level x.level_pos ⟨x.coords, x.mem_level⟩ = x :=\n        CycleSpace.ext (CycleSpace.level_levelEmbed _ _ _) fun j ↦ by\n          rw [CycleSpace.coords_levelEmbed]\n          exact congrArg x.coords (Fin.ext rfl)\n      rw [← hx_eq, ← hopen.continuousAt_iff]\n      refine (hf_cont x.level hm).continuousAt.congr (Eventually.of_forall fun u ↦ ?_)\n      simp [CycleSpace.level_levelEmbed, CycleSpace.coords_levelEmbed, hx]\n    · refine (continuousAt_const (y := (0 : ℝ))).congr ?_\n      filter_upwards [(CycleSpace.isClopen_levelSet x.level).isOpen.mem_nhds rfl] with y hy\n      have hy_lev : y.level = x.level := CycleSpace.mem_levelSet_iff.mp hy\n      simp [hy_lev, hx]\n  hasCompactSupport' := by\n    let K : Set CycleSpace := ⋃ m ∈ Finset.Icc 1 k, CycleSpace.levelSet m\n    have hK_comp : IsCompact K :=\n      (Finset.Icc 1 k).isCompact_biUnion fun m _ ↦ CycleSpace.isCompact_levelSet m\n    have hsupp_sub : tsupport (fun x : CycleSpace ↦\n        if 1 ≤ x.level ∧ x.level ≤ k then f x.level ⟨x.coords, x.mem_level⟩ else 0) ⊆ K := by\n      refine closure_minimal (fun x hx ↦ ?_) hK_comp.isClosed\n      by_contra hnot\n      have hx_not : ¬ (1 ≤ x.level ∧ x.level ≤ k) := fun h ↦\n        hnot (Set.mem_biUnion (Finset.mem_Icc.mpr h) rfl)\n      exact hx (ite_eq_right hx_not)\n    exact hK_comp.of_isClosed_subset isClosed_closure hsupp_sub"
+          }
+        }
+      }
+    }
+  ]
+}

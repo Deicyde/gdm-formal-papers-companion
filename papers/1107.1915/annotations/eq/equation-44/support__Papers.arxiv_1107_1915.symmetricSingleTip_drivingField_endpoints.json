@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section III.B (`preprint_pre.tex:428–543`, Eqs. (43)–(46))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.symmetricSingleTip_drivingField_endpoints",
+        "module": "Papers.arxiv_1107_1915.InterfaceExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.symmetricSingleTip_drivingField_endpoints",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L374-L423",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/InterfaceExamples.lean"
+          },
+          "snippet": {
+            "line": 374,
+            "text": "theorem symmetricSingleTip_drivingField_endpoints {aTilde : ℝ} (ha0 : 0 < aTilde) (dTilde : ℝ) :\n    interfaceDrivingField ![-aTilde, 0, aTilde] ![dTilde / 2, -dTilde, dTilde / 2] 0 =\n      -symmetricSingleTipDrivingField dTilde aTilde ∧\n    interfaceDrivingField ![-aTilde, 0, aTilde] ![dTilde / 2, -dTilde, dTilde / 2] 1 = 0 ∧\n    interfaceDrivingField ![-aTilde, 0, aTilde] ![dTilde / 2, -dTilde, dTilde / 2] 2 =\n      symmetricSingleTipDrivingField dTilde aTilde := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

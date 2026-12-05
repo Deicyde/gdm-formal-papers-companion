@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README says: “**Section II-A & II-B (Modified-BPDN, Lemma 1, Lemma 2, Theorem 1, and BPDN comparison)**: Modified-BPDN convex objective $L(b) = \\frac{1}{2}\\|y - A b\\|_2^2 + \\gamma \\|b_{T^c}\\|_1$ (`modBpdnObj`), existence and uniqueness of the support-restricted minimizer $\\tilde{b}$ on $N_e = T \\cup \\Delta$ when $A_{N_e}$ has full…” GDM's correspondence table lists it as: Section II-B & Appendix B: Lemma 2 & Theorem 1 (eqs. (7)–(10), (25)–(27)). GDM's formalization notes: Two minor repairable mathematical discrepancies and one set of implicit domain-positivity / convexity parameter guards were recorded while formalizing `ModifiedBPDN.tex` (`arXiv:0910.1623v1`). All three are strictly local or reflect standard sparse-regime conventions and do not affect the validity of Lemma 1 (parts 1–3 bounds), Lemma 2, Theorem 1, or the BPDN specializations. ¶ **Formalization**: Unconditionally, every $g \\in \\partial(\\|\\tilde{b}_{T^c}\\|_1)$ satisfies $\\|g_\\Delta\\|_\\infty \\le 1$ (`Papers.arxiv_0910_1623.norm_vecSub_le_one_of_mem_subgradL1Compl`), and equality $\\|g_\\Delta\\|_\\infty = 1$ holds under the additional condition $\\tilde{b}_\\Delta \\ne 0$ (`Papers.arxiv_0910_1623.norm_vecSub_eq_one_of_mem_subgradL1Compl`). The inequality $\\|g_\\Delta\\|_\\infty \\le 1$ suffices for all downstream bounds in Lemma 1 (parts 2 and 3), Lemma 2, and Theorem 1. ¶ **Formalization**: `Papers.arxiv_0910_1623.lemma1_l2_rip_bound` explicitly assumes $\\delta_{|T|} < 1$ and $0 < 1 - \\delta_{|\\Delta|} - \\theta_{|T|,|\\Delta|}^2 / (1 - \\delta_{|T|})$; `Papers.arxiv_0910_1623.theorem1_part2_l2_rip_bound` additionally assumes $\\delta_{|N_e|} < 1$ (and `Papers.arxiv_0910_1623.bpdn_l2_rip_bound` assumes $\\delta_{|N|} < 1$); and all optimization and recovery theorems include the standing convexity guard $0 \\le \\gamma$. These explicit hypotheses clarify the domain of the paper's stated bounds without weakening any intended sparse-recovery claim.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.modBpdnObj",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.modBpdnObj",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L120-L122",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0910.1623/Papers/arxiv_0910_1623/RestrictedMinimizer.lean"
+          },
+          "snippet": {
+            "line": 120,
+            "text": "noncomputable def modBpdnObj [Fintype I] [Fintype J] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T : Finset J) (γ : ℝ) (y : I → 𝕜) (b : J → 𝕜) : ℝ :=\n  (1 / 2 : ℝ) * ‖WithLp.toLp 2 (y - A *ᵥ b)‖ ^ 2 + γ * vecL1NormCompl T b",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

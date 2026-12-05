@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.weakStarLp1Coord",
+        "module": "Papers.arxiv_2302_06722.WeakStarCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.weakStarLp1Coord",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L93-L98"
+          },
+          "snippet": {
+            "line": 93,
+            "text": "noncomputable def weakStarLp1Coord (n : ℕ) : WeakDual ℝ (lp (fun _ : ℕ ↦ ℝ) 1) →L[ℝ] ℝ where\n  toLinearMap :=\n    { toFun := fun φ ↦ φ (lp.single (E := fun _ : ℕ ↦ ℝ) 1 n (1 : ℝ))\n      map_add' := fun _ _ ↦ rfl\n      map_smul' := fun _ _ ↦ rfl }\n  cont := WeakDual.eval_continuous (lp.single (E := fun _ : ℕ ↦ ℝ) 1 n (1 : ℝ))"
+          }
+        }
+      }
+    }
+  ]
+}

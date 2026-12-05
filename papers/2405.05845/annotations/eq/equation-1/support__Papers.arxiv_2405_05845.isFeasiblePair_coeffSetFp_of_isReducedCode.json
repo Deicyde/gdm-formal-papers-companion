@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “**Section III-A, Theorem 1**, **Eq. (1)**, **Def. 1**, **Theorem 2**, **Corollary 1**: General and reduced $\\mathbb{F}_p$/$\\mathbb{F}_3$ covering-code schemes + Note 1”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.isFeasiblePair_coeffSetFp_of_isReducedCode",
+        "module": "Papers.arxiv_2405_05845.CoveringSchemes"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.isFeasiblePair_coeffSetFp_of_isReducedCode",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L654-L659"
+          },
+          "snippet": {
+            "line": 654,
+            "text": "theorem isFeasiblePair_coeffSetFp_of_isReducedCode {p m r : ℕ} [NeZero p]\n    (hp : Nat.Prime p) (hp2 : 2 < p) (hm : 0 < m) {C C_tilde : Set (Fin m → ZMod p)}\n    (hC : C.Nonempty) (hr : TauCeti.coveringRadius C ≤ r) (hred : IsReducedCode C C_tilde) :\n    IsFeasiblePair (coeffSetFp p) (((m : ℝ) + (Nat.card C_tilde : ℝ)) / (m : ℝ))\n      (((r : ℝ) + 1) / (m : ℝ)) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

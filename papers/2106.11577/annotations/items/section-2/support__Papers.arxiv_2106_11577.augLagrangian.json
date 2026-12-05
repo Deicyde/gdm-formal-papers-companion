@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 2, Algorithm 1 (``, ``, ``, ``, ``, ``, ``): `augLagrangian`, `slpmmSubObj`, `slpmmStep`, `slpmmDualStep`, `slpmmState`, `slpmmPrimal`, `slpmmDual`, `measurable_slpmmState`, `beta0`, `vartheta`, `kappa0`, `kappa1`, `kappa2`, `kappa3`, `psi`, `phi`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.augLagrangian",
+        "module": "Papers.arxiv_2106_11577.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.augLagrangian",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L264-L270",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/Defs.lean"
+          },
+          "snippet": {
+            "line": 264,
+            "text": "noncomputable def augLagrangian (Fval : ℝ) (v0val y : EuclideanSpace ℝ (Fin n))\n    (gval : EuclideanSpace ℝ (Fin p)) (vval : Fin p → EuclideanSpace ℝ (Fin n))\n    (σ : ℝ) (x : EuclideanSpace ℝ (Fin n)) (lam : EuclideanSpace ℝ (Fin p)) : ℝ :=\n  Fval + ⟪v0val, x - y⟫_ℝ +\n    (1 / (2 * σ)) *\n      (∑ i : Fin p, (max (lam.ofLp i + σ * (gval.ofLp i + ⟪vval i, x - y⟫_ℝ)) 0) ^ 2 -\n        ‖lam‖ ^ 2)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

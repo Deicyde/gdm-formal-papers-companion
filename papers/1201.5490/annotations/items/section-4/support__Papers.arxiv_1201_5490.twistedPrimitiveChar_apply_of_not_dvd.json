@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 4, lines 1203–1209 and lines 1320–1321 ($\\chi_n = \\chi \\omega^{-n}$, $(p, f_{\\chi_n}) = 1$, $f_{\\chi_n} \\mid F / p$): `twistedCharLevel`, `twistedConductor`, `twistedPrimitiveChar`, `isPrimitive_twistedPrimitiveChar`, `odd_twistedConductor`, `twistedConductor_dvd`, `twistedPrimitiveChar_apply_of_not_dvd`, `cop…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.twistedPrimitiveChar_apply_of_not_dvd",
+        "module": "Papers.arxiv_1201_5490.TeichmullerTwist"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.twistedPrimitiveChar_apply_of_not_dvd",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L398-L473",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/TeichmullerTwist.lean"
+          },
+          "snippet": {
+            "line": 398,
+            "text": "theorem twistedPrimitiveChar_apply_of_not_dvd {p : ℕ} [hp : Fact p.Prime] {K : Type*}\n    [NormedField K] [NormedAlgebra ℚ_[p] K] {f : ℕ} [NeZero f] (χ : DirichletCharacter K f)\n    (hχ : χ.IsPrimitive) (n : ℕ) {a : ℕ} (ha : ¬ p ∣ a) :\n    twistedPrimitiveChar p χ n a = χ a * (teichmullerChar p K a)⁻¹ ^ n := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 2, upper-interval and Boolean-case analysis on $E'$ and $F'$ (`arXiv:1409.5920v1`, lines 85, 89–90, 115–121): `powersetCongruence`, `powersetCongruence_bot`, `powersetAlgUpperCongrOrderIso`, `boolAtomAlgUpperCongrOrderIso`, `boolThetaPartition`, `boolAtomAlgEquivDistribAlgOfComplemented`, `boolAtomAlgCongrOrde…” GDM's correspondence table lists it as: Section 1 (*Introduction*, lines 32–73) & Section 2 setup (lines 74–108); Section 2 (*The Finite Algebras*, Theorem 1, lines 82–123); Section 2 (*The Finite Algebras*, Theorem 2, lines 124–172).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.congruence_classes_boolAtomAlg_ne_range_boolThetaPartition_fin3",
+        "module": "Papers.arxiv_1409_5920.CongruenceRepresentation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.congruence_classes_boolAtomAlg_ne_range_boolThetaPartition_fin3",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1216-L1224",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1409.5920/Papers/arxiv_1409_5920/CongruenceRepresentation.lean"
+          },
+          "snippet": {
+            "line": 1216,
+            "text": "theorem congruence_classes_boolAtomAlg_ne_range_boolThetaPartition_fin3 :\n    {P_part | ∃ θ : ternaryBinLanguage.Congruence (BoolAtomAlg fin3AtomEquiv),\n      P_part = θ.toSetoid.classes} ≠ Set.range (boolThetaPartition fin3AtomEquiv) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

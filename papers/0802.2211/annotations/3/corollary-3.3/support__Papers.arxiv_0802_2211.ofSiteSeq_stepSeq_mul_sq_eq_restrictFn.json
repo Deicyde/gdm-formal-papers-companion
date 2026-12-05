@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…xact factorization `T_1(q) = R (oddStepSq (I q))` for every skew-symmetric sequence `q` (Corollary 3.3 `\\label{l.13.1}` & Lemma 3.6 `\\label{A.3}`).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.ofSiteSeq_stepSeq_mul_sq_eq_restrictFn",
+        "module": "Papers.arxiv_0802_2211.LatticeNonlinearitySmoothness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.ofSiteSeq_stepSeq_mul_sq_eq_restrictFn"
+          },
+          "destination": {
+            "fragment": "L526-L538"
+          },
+          "snippet": {
+            "line": 526,
+            "text": "theorem ofSiteSeq_stepSeq_mul_sq_eq_restrictFn (N : ℕ) {s : ℝ} (hs1 : 1 / 2 < s)\n    (hs2 : s < 5 / 2) {q : WeightedSeq N s 0}\n    (hq : ∀ j : LatticeIdx N, toSiteSeq q (reflectIdx N j) = -toSiteSeq q j) :\n    ofSiteSeq N s 0 (fun j ↦ stepSeq j.1 * (toSiteSeq q j) ^ 2) =\n      restrictFn N s 0 hs1 le_rfl (oddStepSq hs1 hs2 (interpSeq N s 0 q)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

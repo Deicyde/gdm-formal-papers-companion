@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Theorem 3.4 (`\\label{thm:td}`, explicit quotient-treedepth family form)” GDM's correspondence table lists it as: Theorem 3.4 (quotient-treedepth upper bound). GDM's formalization note: **Treedepth Upper Bound (`Treedepth.lean`, Theorem 3.4)**: For small `d` where `⌊(Real.log d)^ε⌋₊ = 0`, the explicit family form `coopListColoringNum_quotientTreeDepthClass_upper_bound` uses `max 1 ⌊(Real.log d)^ε⌋₊`, which agrees with `⌊(Real.log d)^ε⌋₊` for all sufficiently large `d` and implies the exact `⌊(Real.log d)^ε⌋₊` statement in `coopListColoringNum_upper_bound_of_subset_quotientTreeDepthClass`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_10968.coopListColoringNum_quotientTreeDepthClass_upper_bound",
+        "module": "Papers.arxiv_2204_10968.Treedepth"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_10968.coopListColoringNum_quotientTreeDepthClass_upper_bound"
+          },
+          "destination": {
+            "fragment": "L521-L622"
+          },
+          "snippet": {
+            "line": 521,
+            "text": "theorem coopListColoringNum_quotientTreeDepthClass_upper_bound {ε : ℝ} (hε0 : 0 < ε)\n    (hεhalf : ε < 1 / 2) {h : ℕ} (hh : 1 ≤ h) :\n    ∀ γ : ℝ, 0 < γ → ∀ᶠ d : ℕ in atTop,\n      (coopListColoringNum\n        (quotientTreeDepthClass (max 1 ⌊(Real.log (d : ℝ)) ^ ε⌋₊) h) d : ℝ) ≤\n        (((h : ℝ) - 1 + γ) / (1 - 2 * ε)) *\n          (Real.log (d : ℝ) / Real.log (Real.log (d : ℝ))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

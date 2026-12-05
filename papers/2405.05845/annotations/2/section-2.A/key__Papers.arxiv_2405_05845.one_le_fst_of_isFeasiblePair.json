@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.one_le_fst_of_isFeasiblePair",
+        "module": "Papers.arxiv_2405_05845.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.one_le_fst_of_isFeasiblePair",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L536-L544"
+          },
+          "snippet": {
+            "line": 536,
+            "text": "theorem one_le_fst_of_isFeasiblePair {A : Set ℝ} {α β : ℝ}\n    (h : IsFeasiblePair A α β) : 1 ≤ α := by"
+          }
+        }
+      }
+    }
+  ]
+}

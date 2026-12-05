@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Equation (5.32)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stinespringOp_adjoint_apply_toStinespringSpace",
+        "module": "Papers.arxiv_1807_02533.StinespringFunctor"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stinespringOp_adjoint_apply_toStinespringSpace"
+          },
+          "destination": {
+            "fragment": "L182-L190"
+          },
+          "snippet": {
+            "line": 182,
+            "text": "@[simp] theorem stinespringOp_adjoint_apply_toStinespringSpace {A K : Type*}\n    [CStarAlgebra A] [PartialOrder A] [StarOrderedRing A]\n    [NormedAddCommGroup K] [InnerProductSpace ℂ K] [CompleteSpace K]\n    (φ : A →CP (K →L[ℂ] K)) (a : A) (v : K) :\n    φ.stinespringOp.adjoint (φ.toStinespringSpace (a ⊗ₜ[ℂ] v)) = φ a v := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (equation number)"
+      }
+    }
+  }
+}

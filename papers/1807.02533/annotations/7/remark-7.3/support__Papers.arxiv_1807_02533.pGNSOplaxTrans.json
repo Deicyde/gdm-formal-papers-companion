@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…plax-natural transformation $\\mathbf{GNS}^{\\bullet} : \\mathbf{States} \\Rightarrow \\mathbf{Rep}^{\\bullet}$ (Remark 7.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.pGNSOplaxTrans",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.pGNSOplaxTrans",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1062-L1167"
+          },
+          "snippet": {
+            "line": 1062,
+            "text": "noncomputable def pGNSOplaxTrans :\n    StateFunctor.toOplaxFunctor' ⟶ PRepFunctor.toOplaxFunctor' where\n  app A := (pGNS A.as.unop).toCatHom\n  naturality f := NatTrans.toCatHom₂ (pGNSPullbackTrans f.as.unop)\n  naturality_naturality {A B} {f g} η := by\n    obtain rfl := obj_ext_of_isDiscrete η\n    obtain rfl : η = 𝟙 f := Subsingleton.elim _ _\n    simp only [PrelaxFunctor.map₂_id]\n    bicategory\n  naturality_id A := by\n    rcases A with ⟨A₀⟩\n    have hidPR : (pRepMap (𝟙 A₀).unop).toCatHom = 𝟙 (Cat.of (PRep A₀.unop)) :=\n      PRepFunctor.map_id A₀\n    have hidSt : (stateMap (𝟙 A₀).unop).toCatHom = 𝟙 (Cat.of (StateCat A₀.unop)) :=\n      StateFunctor.map_id A₀\n    change NatTrans.toCatHom₂ (pGNSPullbackTrans (𝟙 A₀).unop) ≫\n        (pGNS A₀.unop).toCatHom ◁ eqToHom hidPR =\n      eqToHom hidSt ▷ (pGNS A₀.unop).toCatHom ≫\n        (λ_ (pGNS A₀.unop).toCatHom).hom ≫ (ρ_ (pGNS A₀.unop).toCatHom).inv\n    apply Cat.Hom₂.ext\n    ext ω\n    let ω₀ : StateCat A₀.unop := ω\n    let hPRobj : (pRepMap (𝟙 A₀).unop).obj ((pGNS A₀.unop).obj ω₀) =\n        (pGNS A₀.unop).obj ω₀ :=\n      Functor.congr_obj (congrArg Cat.Hom.toFunctor hidPR) ((pGNS A₀.unop).obj ω₀)\n    let hStobj : (stateMap (𝟙 A₀).unop).obj ω₀ = ω₀ :=\n      Functor.congr_obj (congrArg Cat.Hom.toFunctor hidSt) ω₀\n    let M₁ : (pGNS A₀.unop).obj ((stateMap (𝟙 A₀).unop).obj ω₀) ⟶\n        (pGNS A₀.unop).obj ω₀ :=\n      pGNSPullbackComponent (𝟙 A₀).unop ω₀ ≫ eqToHom hPRobj\n    let M₂ : (pGNS A₀.unop).obj ((stateMap (𝟙 A₀).unop).obj ω₀) ⟶\n        (pGNS A₀.unop).obj ω₀ :=\n      eqToHom (congrArg (pGNS A₀.unop).obj hStobj)\n    have hL : (NatTrans.toCatHom₂ (pGNSPullbackTrans (𝟙 A₀).unop) ≫\n        (pGNS A₀.unop).toCatHom ◁ eqToHom hidPR).toNatTrans.app ω = M₁ := by\n      change pGNSPullbackComponent (𝟙 A₀).unop ω₀ ≫\n        (eqToHom hidPR).toNatTrans.app ((pGNS A₀.unop).obj ω₀) = M₁\n      rw [Cat.eqToHom_app]\n    have hR : (eqToHom hidSt ▷ (pGNS A₀.unop).toCatHom ≫\n        (λ_ (pGNS A₀.unop).toCatHom).hom ≫\n        (ρ_ (pGNS A₀.unop).toCatHom).inv).toNatTrans.app ω = M₂ := by\n      change (pGNS A₀.unop).map ((eqToHom hidSt).toNatTrans.app ω₀) ≫\n        (λ_ (pGNS A₀.unop).toCatHom).hom.toNatTrans.app ω₀ ≫\n        (ρ_ (pGNS A₀.unop).toCatHom).inv.toNatTrans.app ω₀ = M₂\n      rw [Cat.eqToHom_app, eqToHom_map, Cat.leftUnitor_hom_app, Cat.rightUnitor_inv_app]\n      simp only [eqToHom_refl]\n      exact Category.comp_id _\n    exact hL.trans ((pGNS_id_core A₀.unop ω₀ hPRobj hStobj).trans hR.symm)\n  naturality_comp {A B C} f g := by\n    rcases A with ⟨A₀⟩; rcases B with ⟨B₀⟩; rcases C with ⟨C₀⟩\n    rcases f with ⟨f₀⟩; rcases g with ⟨g₀⟩\n    have hcompPR : (pRepMap (f₀ ≫ g₀).unop).toCatHom =\n        (pRepMap f₀.unop).toCatHom ≫ (pRepMap g₀.unop).toCatHom :=\n      PRepFunctor.map_comp f₀ g₀\n    have hcompSt : (stateMap (f₀ ≫ g₀).unop).toCatHom =\n        (stateMap f₀.unop).toCatHom ≫ (stateMap g₀.unop).toCatHom :=\n      StateFunctor.map_comp f₀ g₀\n    change NatTrans.toCatHom₂ (pGNSPullbackTrans (f₀ ≫ g₀).unop) ≫\n        (pGNS A₀.unop).toCatHom ◁ eqToHom hcompPR =\n      eqToHom hcompSt ▷ (pGNS C₀.unop).toCatHom ≫\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

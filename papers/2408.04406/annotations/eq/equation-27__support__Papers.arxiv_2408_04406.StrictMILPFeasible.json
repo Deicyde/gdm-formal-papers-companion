@@ -1,0 +1,55 @@
+{
+  "id": "equation-27",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…easibility predicate for the MILP written with strict `< 0` in the $I_0$ violation constraint (`arXiv:2408.04406`, Eqs. (27)–(28)).”",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.06754, 0.6734, 0.39869, 0.01599]
+      },
+      "title": "(27)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-27@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2408_04406.StrictMILPFeasible",
+        "module": "Papers.arxiv_2408_04406.PolytopeMILP"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2408_04406.StrictMILPFeasible",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L286-L302",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2408.04406/Papers/arxiv_2408_04406/PolytopeMILP.lean"
+          },
+          "snippet": {
+            "line": 286,
+            "text": "def StrictMILPFeasible (C : Fin nf → Set (EuclideanSpace ℝ (Fin n) × ℝ))\n    (mVec MVec : Fin nf → ℝ) (fSeq : Fin m → Set (EuclideanSpace ℝ (Fin n)))\n    (x : Fin m → EuclideanSpace ℝ (Fin n))\n    (A : Fin nf → EuclideanSpace ℝ (Fin n)) (b : Fin nf → ℝ)\n    (z : Fin m → Fin nf → ℝ) (s : Fin m → Fin nf → ℝ) (v : Fin m → ℝ) : Prop :=\n  (∀ j, (A j, b j) ∈ C j) ∧\n  (∀ i j, 0 ≤ s i j) ∧\n  (∀ i j, Optimization.IsBinary (z i j)) ∧\n  (∀ i, Optimization.IsBinary (v i)) ∧\n  (∀ i, x i ∈ fSeq i →\n    (∀ j, inner ℝ (A j) (x i) + b j ≤ s i j) ∧\n    ∑ j : Fin nf, s i j - v i * ∑ j : Fin nf, MVec j ≤ 0) ∧\n  (∀ i, x i ∉ fSeq i →\n    (∀ j, inner ℝ (A j) (x i) + b j ≤ MVec j * (1 - z i j)) ∧\n    (∀ j, mVec j * z i j - s i j < inner ℝ (A j) (x i) + b j) ∧\n    (∑ j : Fin nf, z i j ≤ (nf : ℝ) - 1) ∧\n    (∑ j : Fin nf, s i j + v i * ∑ j : Fin nf, mVec j < 0))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…b_k) = \\arg\\max_{(\\tilde{a}, \\tilde{b}) \\in \\widetilde{\\mathbb{D}}^2} |\\langle \\mathbf{F}, \\xi_k^{\\psi_{(\\tilde{a}, \\tilde{b})}} \\rangle|$ at iteration `k` of Algorithm 3 (`\\label{poga}`, lines 739–740).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.discretePreOGASelect",
+        "module": "Papers.arxiv_1710_09277.ProductAFDAndGreedy2D"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.discretePreOGASelect",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L879-L886"
+          },
+          "snippet": {
+            "line": 879,
+            "text": "def discretePreOGASelect {m n : ℕ} (Nt Ns : ℕ) (F : Matrix (Fin m) (Fin n) ℂ)\n    (st : DiscretePreOGAState m n) : Metric.ball (0 : ℂ) 1 × Metric.ball (0 : ℂ) 1 :=\n  if hne : (discreteDiskGrid Nt Ns ×ˢ discreteDiskGrid Nt Ns).Nonempty then\n    (Finset.exists_max_image (discreteDiskGrid Nt Ns ×ˢ discreteDiskGrid Nt Ns)\n      (fun p ↦ ‖discreteMatrixInner F\n        (discreteGramSchmidtCandidate st.orthonormalAtoms (st.dict p))‖) hne).choose\n  else\n    (⟨0, by simp⟩, ⟨0, by simp⟩)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

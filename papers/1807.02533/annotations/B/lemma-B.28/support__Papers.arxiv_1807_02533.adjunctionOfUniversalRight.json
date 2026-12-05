@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…onstruct an adjunction `F ⊣ G` from a natural transformation `ε : G ⋙ F ⟶ 𝟭 D` satisfying universal property (ii) of Lemma B.28.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.adjunctionOfUniversalRight",
+        "module": "Papers.arxiv_1807_02533.TwoCategory"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.adjunctionOfUniversalRight",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L157-L186"
+          },
+          "snippet": {
+            "line": 157,
+            "text": "noncomputable def adjunctionOfUniversalRight (ε : G ⋙ F ⟶ 𝟭 D)\n    (hright : ∀ c d (f : F.obj c ⟶ d), ∃! g : c ⟶ G.obj d, F.map g ≫ ε.app d = f) :\n    F ⊣ G := by\n  classical\n  let ηApp (c : C) : c ⟶ G.obj (F.obj c) := (hright c (F.obj c) (𝟙 (F.obj c))).choose\n  have hηSpec (c : C) : F.map (ηApp c) ≫ ε.app (F.obj c) = 𝟙 (F.obj c) :=\n    (hright c (F.obj c) (𝟙 (F.obj c))).choose_spec.1\n  let η : 𝟭 C ⟶ F ⋙ G :=\n    { app := ηApp\n      naturality := fun {c c'} k ↦ by\n        have huniq := (hright c (F.obj c') (F.map k)).choose_spec.2\n        have h₁ : F.map (k ≫ ηApp c') ≫ ε.app (F.obj c') = F.map k := by\n          rw [Functor.map_comp, Category.assoc, hηSpec c', Category.comp_id]\n        have h₂ : F.map (ηApp c ≫ G.map (F.map k)) ≫ ε.app (F.obj c') = F.map k := by\n          have hnat := ε.naturality (F.map k)\n          dsimp at hnat ⊢\n          rw [Functor.map_comp, Category.assoc, hnat, reassoc_of% (hηSpec c)]\n        exact (huniq _ h₁).trans (huniq _ h₂).symm }\n  refine {\n    unit := η\n    counit := ε\n    left_triangle_components c := hηSpec c\n    right_triangle_components d := ?_ }\n  have huniq := (hright (G.obj d) d (ε.app d)).choose_spec.2\n  have h₁ : F.map (ηApp (G.obj d) ≫ G.map (ε.app d)) ≫ ε.app d = ε.app d := by\n    have hnat := ε.naturality (ε.app d)\n    dsimp at hnat ⊢\n    rw [Functor.map_comp, Category.assoc, hnat, reassoc_of% (hηSpec (G.obj d))]\n  have h₂ : F.map (𝟙 (G.obj d)) ≫ ε.app d = ε.app d := by simp\n  exact (huniq _ h₁).trans (huniq _ h₂).symm"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

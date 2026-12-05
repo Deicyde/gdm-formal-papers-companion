@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Lemma 7 auxiliary” GDM's formalization note: **Lemma 7 (`eckhoff.tex:270-302`)**:",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1009_2384.not_pullbackNerve_eq_univ",
+        "module": "Papers.arxiv_1009_2384.Nerves"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1009_2384.not_pullbackNerve_eq_univ",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L696-L701"
+          },
+          "snippet": {
+            "line": 696,
+            "text": "theorem not_pullbackNerve_eq_univ {P : Type*} {X : Type*} (C : Convex.ClosureSpace X)\n    (φ : P → X) : pullbackNerve φ (nerve C (Set.range φ)) ≠ Set.univ := fun heq ↦ by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

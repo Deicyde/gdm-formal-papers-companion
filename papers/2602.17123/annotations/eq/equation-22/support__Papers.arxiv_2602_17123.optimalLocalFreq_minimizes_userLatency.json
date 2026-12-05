@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.optimalLocalFreq_minimizes_userLatency",
+        "module": "Papers.arxiv_2602_17123.ResourceAllocation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.optimalLocalFreq_minimizes_userLatency"
+          },
+          "destination": {
+            "fragment": "L155-L168"
+          },
+          "snippet": {
+            "line": 155,
+            "text": "theorem optimalLocalFreq_minimizes_userLatency (p : Fin K → ℝ) (cfg : StarRisConfig N)\n    (y : Fin K → ℝ) {fL : Fin K → ℝ} (hfeas : IsLocalFreqSubproblemFeasible net p cfg y fL)\n    (tC tS : Fin K → ℝ) (k : Fin K) :\n    localLatency net (optimalLocalFreq net p cfg y) k + tC k + tS k ≤\n      localLatency net fL k + tC k + tS k := by"
+          }
+        }
+      }
+    }
+  ]
+}

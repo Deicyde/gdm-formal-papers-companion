@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Theorem 7(2) Upper Bound (`thm:maxgrad`, `main.tex:687, 701`)” GDM's correspondence table lists it as: Theorem 7 (`thm:maxgrad`, `main.tex:682–689`, `811`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2509_14091.adamMaxGenReach_mem_coNP",
+        "module": "Papers.arxiv_2509_14091.MaxGenReachAdam"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2509_14091.adamMaxGenReach_mem_coNP",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L449-L451",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2509.14091/Papers/arxiv_2509_14091/MaxGenReachAdam.lean"
+          },
+          "snippet": {
+            "line": 449,
+            "text": "theorem adamMaxGenReach_mem_coNP : AdamMaxGenReach ∈ coNP encMaxGenReach :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

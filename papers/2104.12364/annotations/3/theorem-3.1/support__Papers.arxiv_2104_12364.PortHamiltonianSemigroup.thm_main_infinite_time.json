@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…nfinite-time exact observability for strongly stable port-Hamiltonian systems with invertible `W_BC` and `Re G₀ = 0` (Theorem 3.1 infinite-time consequence via Proposition 4.1, `JaZw20.tex:345-357, 472`).” GDM's formalization note: *(Note: Theorem 3.1 at `JaZw20.tex:345-357` and Theorem 3.2 at `JaZw20.tex:384-393` also list strong stability of `A` and of `A - (Re G₀) H` among their hypotheses; those extra assumptions are benign and unused in the proofs, so `PortHamiltonianSemigroup.thm_main` and `PortHamiltonianSemigroup.thm_main_2` prove the strictly stronger statements omitting them.)*",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2104_12364.PortHamiltonianSemigroup.thm_main_infinite_time",
+        "module": "Papers.arxiv_2104_12364.Section4"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2104_12364.PortHamiltonianSemigroup.thm_main_infinite_time"
+          },
+          "destination": {
+            "fragment": "L893-L934",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2104.12364/Papers/arxiv_2104_12364/Section4.lean"
+          },
+          "snippet": {
+            "line": 893,
+            "text": "theorem thm_main_infinite_time (sem : PortHamiltonianSemigroup sys)\n    (hWBC : IsUnit sys.W_BC) (hstab : sem.S.IsStronglyStable) (hre : sys.reG₀ = 0) :\n    IsExactObservableInfiniteTime sem.S sem.hS_lin sem.output := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

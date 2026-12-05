@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Eq. (1) and hydrodynamic capacity / asymptotics (`preprint_pre.tex:76-80, 151-155`): `tripolarChannelFingerField_one`, `tripolarChannelFingerField_neg_one`, `tripolarUHPFingerField_one`, `tripolarUHPFingerField_neg_one`, `tendsto_tripolarChannelFingerField_atTop_im_filter`, `tendsto_tripolarChannelFingerField_atTop_im…” GDM's correspondence table lists it as: Section II.A (`preprint_pre.tex:63–108`, Eqs. (1)–(4), Fig. 1); Section II.A (`preprint_pre.tex:76–155`, Eqs. (1), (5)–(12)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.hasDerivAt_channelCapacity_of_loewner",
+        "module": "Papers.arxiv_1107_1915.ChannelFingers"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.hasDerivAt_channelCapacity_of_loewner",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L922-L958",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/ChannelFingers.lean"
+          },
+          "snippet": {
+            "line": 922,
+            "text": "theorem hasDerivAt_channelCapacity_of_loewner {g : ℝ → ℂ → ℂ} {C d a : ℝ → ℝ} {s : ℝ}\n    (hHydro : SatisfiesChannelHydrodynamicCondition (g s) (C s))\n    (hCdiff : DifferentiableAt ℝ C s)\n    (hOde : ∀ᶠ z in comap Complex.im atTop ⊓ 𝓟 Complex.halfChannel,\n      HasDerivAt (fun r : ℝ ↦ g r z) (tripolarChannelFingerField (d s) (a s) (g s z)) s)\n    (hRem : Tendsto (fun z : ℂ ↦ deriv (fun r : ℝ ↦ g r z - (z - I * (C r : ℂ))) s)\n      (comap Complex.im atTop ⊓ 𝓟 Complex.halfChannel) (𝓝 0)) :\n    HasDerivAt C (π / 2 * d s) s := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

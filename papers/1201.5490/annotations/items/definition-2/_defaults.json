@@ -1,0 +1,43 @@
+{
+  "id": "definition-2",
+  "kind": "definition",
+  "note": "GDM's module doc says: “Raw complex Dirichlet series divergence on $w \\in T_p$ at $q_\\alpha = 1/2$ (Def. 2 / Eq. (3.1)): `not_summable_modifiedDirichletLSeriesC_of_isPRootOfUnity` and `not_summable_modifiedDirichletLSeriesC_witnesses`.”",
+  "subject": {
+    "location": {
+      "page": 8,
+      "rect": [0.2037, 0.49411, 0.59259, 0.14562]
+    },
+    "title": "Definition 2",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "definition-2@0"
+      }
+    }
+  },
+  "object": {
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ComplexLCounterexamples.lean"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

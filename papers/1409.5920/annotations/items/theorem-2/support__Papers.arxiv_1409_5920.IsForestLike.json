@@ -1,0 +1,50 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.17756, 0.58502, 0.64161, 0.30724]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.17756, 0.16077, 0.64161, 0.22306]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.IsForestLike",
+        "module": "Papers.arxiv_1409_5920.OrderCharacterizations"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.IsForestLike",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L141-L141"
+          },
+          "snippet": {
+            "line": 141,
+            "text": "def IsForestLike : Prop := ¬ ∃ x y z : P, Incomp y z ∧ x ≤ y ∧ x ≤ z"
+          }
+        }
+      }
+    }
+  ]
+}

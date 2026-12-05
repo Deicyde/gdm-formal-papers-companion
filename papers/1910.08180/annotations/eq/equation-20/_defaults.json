@@ -1,0 +1,43 @@
+{
+  "id": "equation-20",
+  "kind": "equation",
+  "note": "GDM's module doc says: “Section II.B (Eqs. 20--21) and Table II: `su2BGCoherentState`, `su2PerelomovNorm`, `su2PerelomovCoherentState`.” GDM's formalization notes: **Compiled location**: Section II.B, Eq. (20) (`GCS190910.tex:411–424`) and Table II (`GCS190910.tex:1070–1075`). ¶ **Printed statements**: Eq. (20) writes $(iz)^n$ inside $|z; \\cdot, -2s\\rangle$; the Perelomov paragraph writes $p = 0, q = 1, \\alpha_1 = -2s$ and $\\sum_{n=0}^{2s}$ for $\\hat{a}_f$; Table II lists `BG SU(1,1) CS` as the dual of GP $SU(2)$ CS and prints $\\sqrt{n - 2s - 1}$ in $f(n)$.",
+  "subject": {
+    "location": {
+      "page": 6,
+      "rect": [0.08497, 0.68855, 0.83769, 0.0362]
+    },
+    "title": "(20)",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "equation-20@0"
+      }
+    }
+  },
+  "object": {
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "def"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/TruncatedCoherentStates.lean"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

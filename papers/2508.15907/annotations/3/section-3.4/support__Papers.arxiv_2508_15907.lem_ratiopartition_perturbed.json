@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “§3.4 `lem:ratiopartition`, §3.5 `lem:counting`, §4.1 perturbed ratio”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.lem_ratiopartition_perturbed",
+        "module": "Papers.arxiv_2508_15907.PartitionAndCounting"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.lem_ratiopartition_perturbed"
+          },
+          "destination": {
+            "fragment": "L270-L287"
+          },
+          "snippet": {
+            "line": 270,
+            "text": "theorem lem_ratiopartition_perturbed [NeZero q] {R : ℕ}\n    {h : Lattice D → Matrix (Fin q) (Fin q) ℂ}\n    {v : (x : Lattice D) → LocalAlg (latticeBall R x) q}\n    {X Λ S : Finset (Lattice D)} {W : LocalAlg X q}\n    (hh : ∀ x, (h x).IsHermitian) (hv : ∀ x, (-(v x)).PosSemidef) (hW : W.IsHermitian)\n    (hXS : X ⊆ regionClosure R Λ S) {β : ℝ} (hβ : 0 ≤ β) :\n    ((Z0_tilde h W Λ (hXS.trans (regionClosure_subset_left R Λ S)) β).re /\n        (Z_tilde R h v W Λ (hXS.trans (regionClosure_subset_left R Λ S)) β).re) *\n      ((Z R h v (Λ \\ regionClosure R Λ S) β).re / (Z0 h (Λ \\ regionClosure R Λ S) β).re) ≤ 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

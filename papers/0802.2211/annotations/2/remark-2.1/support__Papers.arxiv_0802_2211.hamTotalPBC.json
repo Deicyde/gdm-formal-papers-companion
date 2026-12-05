@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “**Remark 2.1 (`\\label{r.2}`, flow invariance)**: when `α = 0` (even on-site potential `V(x) = V(-x)`), any `HasDerivAt` solution `z` of the periodic Klein–Gordon system `hamTotalPBC` on `[-T_dom, T_dom]` with skew-symmetric initial datum `z(0)` remains skew-symmetric for all `t ∈ [-T_dom, T_dom]`.” GDM's correspondence table lists it as: `Theorem 2.1` & `Remark 2.1`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.hamTotalPBC",
+        "module": "Papers.arxiv_0802_2211.KleinGordonHamiltonian"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.hamTotalPBC",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L136-L137",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/KleinGordonHamiltonian.lean"
+          },
+          "snippet": {
+            "line": 136,
+            "text": "noncomputable def hamTotalPBC (a α β : ℝ) (z : PhaseSpace N s σ) : ℝ :=\n  hamH0 a z + hamH1PBC α z + hamH2 β z",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

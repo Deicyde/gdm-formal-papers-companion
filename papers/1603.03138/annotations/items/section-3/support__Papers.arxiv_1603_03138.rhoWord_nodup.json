@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.rhoWord_nodup",
+        "module": "Papers.arxiv_1603_03138.Inversions"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.rhoWord_nodup"
+          },
+          "destination": {
+            "fragment": "L119-L124"
+          },
+          "snippet": {
+            "line": 119,
+            "text": "theorem rhoWord_nodup (s t : W) : (rhoWord s t).Nodup := by"
+          }
+        }
+      }
+    }
+  ]
+}

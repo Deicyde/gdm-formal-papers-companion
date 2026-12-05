@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Section 4 (lines 298–299): `Papers.arxiv_1808_03157.mul_pred_multicolorCliqueRamsey_le_add`, `Papers.arxiv_1808_03157.two_rpow_mul_div_four_le_pred_multicolorCliqueRamsey`, `Papers.arxiv_1808_03157.two_pow_mul_div_four_le_pred_multicolorCliqueRamsey`, `Papers.arxiv_1808_03157.two_rpow_mul_div_four_mul_le_multicolorBoo…” GDM's correspondence table lists it as: Section 4 multicolour & hypergraph books and disproofs.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.two_rpow_mul_div_four_le_pred_multicolorCliqueRamsey",
+        "module": "Papers.arxiv_1808_03157.ConcludingDisproofs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.two_rpow_mul_div_four_le_pred_multicolorCliqueRamsey",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L380-L400",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/ConcludingDisproofs.lean"
+          },
+          "snippet": {
+            "line": 380,
+            "text": "theorem two_rpow_mul_div_four_le_pred_multicolorCliqueRamsey {q k : ℕ} (hq : 2 ≤ q) (hk : 3 ≤ k) :\n    (2 : ℝ) ^ ((q : ℝ) * (k : ℝ) / 4) ≤\n      ((multicolorCliqueRamsey (fun _ : Fin q ↦ k) - 1 : ℕ) : ℝ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

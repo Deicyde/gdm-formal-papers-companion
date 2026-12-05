@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Repaired Proposition 3.1 (`JaZw20.tex:331-336`)” GDM's formalization note: **Missing invertibility of `W_BC` in Proposition 3.1** (`JaZw20.tex:331-336`, `arXiv:2104.12364v1`)",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2104_12364.PortHamiltonianSemigroup.prop_thmJaKa_repaired",
+        "module": "Papers.arxiv_2104_12364.Section4Main"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2104_12364.PortHamiltonianSemigroup.prop_thmJaKa_repaired",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1388-L1392",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2104.12364/Papers/arxiv_2104_12364/Section4Main.lean"
+          },
+          "snippet": {
+            "line": 1388,
+            "text": "theorem prop_thmJaKa_repaired (sem : PortHamiltonianSemigroup sys)\n    (hWBC : IsUnit sys.W_BC) (hskew : sys.G₀ᴴ = -sys.G₀) :\n    IsExactObservableFiniteTime sem.S sem.hS_lin sem.output := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

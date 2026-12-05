@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “**Iterated logarithm & Theorem 3.3 (`\\label{thm:forbidden}`)**: `iterLog`, `tendsto_iterLog_atTop`, `coopListColoringNum_subgraphFreeClass_qAryTree_upper_bound_of_two_le`, `coopListColoringNum_forbidden_qAryTree_upper_bound`.” GDM's correspondence table lists it as: Theorem 3.3 (forbidden $q$-ary tree upper bound). GDM's formalization note: **Forbidden $q$-ary Tree (`ForbiddenTree.lean`, Theorem 3.3)**: In `CC.tex` (line 269), the proof text writes \"height $h$\" where \"height $h - 1$\" is intended, as established in lines 263–267 and used immediately in the induction hypothesis on line 269.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_10968.iterLog",
+        "module": "Papers.arxiv_2204_10968.ForbiddenTree"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_10968.iterLog",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L784-L784"
+          },
+          "snippet": {
+            "line": 784,
+            "text": "@[expose] noncomputable def iterLog (k : ℕ) (x : ℝ) : ℝ := Real.log^[k] x"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

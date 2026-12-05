@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “**Equation (2)** of Theorem 1 (`main.tex:394`): when `q ≤ 2 ^ d` (no counter wrap-around), against a uniformly random function `f`, `oneBitReduction` produces the exact same output distribution as `G` against the normal-mail oracle `CT`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1506_04502.oneBitReduction",
+        "module": "Papers.arxiv_1506_04502.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1506_04502.oneBitReduction",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L879-L886",
+            "href": "https://github.com/google-deepmind/formal-papers-2015/blob/d1a09f942eaaff36124e16b989eb6fd3aa29d7e9/arxiv/1506.04502/Papers/arxiv_1506_04502/Defs.lean"
+          },
+          "snippet": {
+            "line": 879,
+            "text": "def oneBitReduction {d : ℕ} {Doc Addr : Type} (S : ChannelSampler Doc)\n    (tag0 tag1 : List Addr) (N₀ : BitVec d) (G : StegoOneBitAdversary Doc Addr) :\n    ProbOracleComp (fun _ : BitVec d × Doc => Bool) Bool :=\n  Prod.fst <$>\n    (OracleComp.interpret\n      (OracleComp.sumHandler\n        (fun n => StateT.lift (ProbOracleComp.sample (ProbComp.unifFin n)))\n        (oneBitReductionHandler S tag0 tag1)) G).run N₀"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

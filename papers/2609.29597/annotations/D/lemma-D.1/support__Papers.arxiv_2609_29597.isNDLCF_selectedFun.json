@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.isNDLCF_selectedFun",
+        "module": "Papers.arxiv_2609_29597.CanonicalChains"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.isNDLCF_selectedFun",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L292-L355",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/CanonicalChains.lean"
+          },
+          "snippet": {
+            "line": 292,
+            "text": "theorem isNDLCF_selectedFun {β : List (ℝ × ℝ)} (hβ : IsBreakpointChain β) :\n    IsNDLCF (selectedFun β) := by"
+          }
+        }
+      }
+    }
+  ]
+}

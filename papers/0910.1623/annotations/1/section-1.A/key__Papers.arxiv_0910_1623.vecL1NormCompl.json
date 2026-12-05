@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section I-A: Subvectors, submatrices & canonical norm helpers”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.vecL1NormCompl",
+        "module": "Papers.arxiv_0910_1623.Setup"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.vecL1NormCompl",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L367-L368"
+          },
+          "snippet": {
+            "line": 367,
+            "text": "noncomputable def vecL1NormCompl [Fintype J] [DecidableEq J] (T : Finset J) (b : J → 𝕜) : ℝ :=\n  ‖WithLp.toLp 1 (vecSub Tᶜ b)‖"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

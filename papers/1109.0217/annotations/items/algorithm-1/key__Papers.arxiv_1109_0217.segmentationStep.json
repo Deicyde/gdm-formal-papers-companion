@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Algorithm 1 (lines 528–543): `segmentationStep`, `segmentationIterateFrom`, `segmentationHalfStepFrom`, `segmentationIterateGrid`, `segmentationHalfStepGrid`, `segmentationIterate2D`, `segmentationHalfStep2D`, `segmentationIterate3D`, `segmentationHalfStep3D`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.segmentationStep",
+        "module": "Papers.arxiv_1109_0217.Segmentation"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.segmentationStep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L165-L168"
+          },
+          "snippet": {
+            "line": 165,
+            "text": "noncomputable def segmentationStep {M Ω : Type*} [Fintype M] [Fintype Ω] [DecidableEq Ω]\n    (A : Matrix M Ω ℝ) (lam : M → ℝ) (state : (Ω → ℝ) × Finset Ω) : (Ω → ℝ) × Finset Ω :=\n  let Λ' := nextBoundarySet state.2 state.1\n  (maskedFrameUpdate Λ' A lam (contrastThresholdStep state.2 state.1), Λ')",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

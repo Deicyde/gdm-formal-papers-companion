@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2401_02507.isBergmanProjPosBounded_of_param_lt",
+        "module": "Papers.arxiv_2401_02507.BergmanProjectionSufficiency"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2401_02507.isBergmanProjPosBounded_of_param_lt"
+          },
+          "destination": {
+            "fragment": "L745-L907"
+          },
+          "snippet": {
+            "line": 745,
+            "text": "theorem isBergmanProjPosBounded_of_param_lt {Φ : ℝ → ℝ} (hΦ : IsAdmissibleGrowth Φ)\n    {α β p q : ℝ} (hα : -1 < α) (hβ : -1 < β) (hp : 1 ≤ p) (hq : 1 ≤ q)\n    (ε : Bool × Bool) (k : ℝ) (hparam : α + 1 < q * (β + 1)) :\n    IsBergmanProjPosBounded β Φ ε k α p q := by"
+          }
+        }
+      }
+    }
+  ]
+}

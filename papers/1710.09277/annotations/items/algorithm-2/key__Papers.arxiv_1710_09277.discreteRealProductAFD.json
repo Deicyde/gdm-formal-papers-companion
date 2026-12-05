@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Algorithm 2 (`\\label{realsig}`, lines 642–664)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.discreteRealProductAFD",
+        "module": "Papers.arxiv_1710_09277.DiscreteAlgorithms"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.discreteRealProductAFD",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1358-L1378"
+          },
+          "snippet": {
+            "line": 1358,
+            "text": "def discreteRealProductAFD {m n : ℕ} (Nt Ns N : ℕ) (F : Matrix (Fin m) (Fin n) ℝ) :\n    DiscreteRealProductAFDResult m n :=\n  let Fc : Matrix (Fin m) (Fin n) ℂ := F.map (fun x ↦ (x : ℂ))\n  let F0 : Matrix (Fin m) (Fin n) ℂ := Matrix.of fun _ q ↦ ((m : ℂ))⁻¹ * ∑ p', Fc p' q\n  let G0 : Matrix (Fin m) (Fin n) ℂ := Matrix.of fun p _ ↦ ((n : ℂ))⁻¹ * ∑ q', Fc p q'\n  let c00 : Matrix (Fin m) (Fin n) ℂ :=\n    Matrix.of fun _ _ ↦ ((m * n : ℂ))⁻¹ * ∑ p', ∑ q', Fc p' q'\n  let Ftilde : Matrix (Fin m) (Fin n) ℂ := Fc + F0 + G0 + c00\n  let FtildeRefl : Matrix (Fin m) (Fin n) ℂ := reflectSecondFin Ftilde\n  let res1 := discreteProductAFD Nt Ns N Ftilde\n  let res2 := discreteProductAFD Nt Ns N FtildeRefl\n  let approx : Matrix (Fin m) (Fin n) ℝ :=\n    (2 : ℝ) • res1.approx.map Complex.re +\n      (2 : ℝ) • (reflectSecondFin res2.approx).map Complex.re -\n      F0.map Complex.re - G0.map Complex.re - c00.map Complex.re\n  { polesA := res1.polesA\n    polesB := res1.polesB\n    polesC := res2.polesA\n    polesD := res2.polesB\n    approx := approx\n    residual := F - approx }"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

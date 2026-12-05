@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…ounterexample to Lemma 3 (`main.tex:196`) on $J_1$: column `0` has height `0`, so neither case of the lemma's partition holds for the empty rook placement.” GDM's formalization note: **Lemma 3 (`main.tex:196`): greedy column partition**",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.erratum_lemma1_jBoard_false",
+        "module": "Papers.arxiv_1410_0742.Errata"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.erratum_lemma1_jBoard_false",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L149-L169",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/Errata.lean"
+          },
+          "snippet": {
+            "line": 149,
+            "text": "theorem erratum_lemma1_jBoard_false :\n    ¬ ∀ (n : ℕ) (ϕ : RookPlacement (jBoard n).height), ∃ C : Finset (Fin n),\n      (∀ j ∈ C, ∃ r₀ : Fin ((jBoard n).height j),\n        ϕ.pos j = some r₀ ∧ (jBoard n).height j - (1 + #{j' ∈ C | j' < j}) ≤ r₀.1) ∧\n      (∀ j ∉ C, 1 + #{j' ∈ C | j' < j} ≤\n        #{r : Fin ((jBoard n).height j) |\n          ¬ ∃ r₀ : Fin ((jBoard n).height j), ϕ.pos j = some r₀ ∧ r ≤ r₀}) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (number)"
+      }
+    }
+  }
+}

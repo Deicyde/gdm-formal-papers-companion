@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Polydisc maximum inequality (Lemma 2.3, part 2).” GDM's correspondence table lists it as: Lemma 2.3 (entire extension & polydisc bound).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_01132.norm_sliceEntireCharFun_le_zero_slice",
+        "module": "Papers.arxiv_2307_01132.EntireExtension"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_01132.norm_sliceEntireCharFun_le_zero_slice",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L408-L474"
+          },
+          "snippet": {
+            "line": 408,
+            "text": "theorem norm_sliceEntireCharFun_le_zero_slice {p q : ℕ}\n    (μ : Measure (WithLp 2 (EuclideanSpace ℝ (Fin p) × EuclideanSpace ℝ (Fin q))))\n    (s₁ : EuclideanSpace ℝ (Fin p)) {r : ℝ} (z : Fin q → ℂ) (hz : ∀ j : Fin q, ‖z j‖ ≤ r) :\n    ∃ w : Fin q → ℂ, (∀ j : Fin q, ‖w j‖ ≤ r) ∧\n      ‖sliceEntireCharFun μ s₁ z‖ ≤ ‖sliceEntireCharFun μ 0 w‖ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

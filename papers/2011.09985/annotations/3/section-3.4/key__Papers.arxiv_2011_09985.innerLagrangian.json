@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.innerLagrangian",
+        "module": "Papers.arxiv_2011_09985.AdjointDerivatives"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.innerLagrangian",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L258-L260"
+          },
+          "snippet": {
+            "line": 258,
+            "text": "def innerLagrangian (q : U × M → ℝ) (R : U × M → StrongDual ℝ V)\n    (u : U) (v : V) (m : M) : ℝ :=\n  q (u, m) + R (u, m) v",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

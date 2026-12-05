@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.dFinTop",
+        "module": "Papers.arxiv_2610_27795.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.dFinTop",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L239-L240"
+          },
+          "snippet": {
+            "line": 239,
+            "text": "def dFinTop : TopologicalSpace DownwardFamily :=\n  dFinMetricSpace.toUniformSpace.toTopologicalSpace"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section III-B (Three edges & Schur complement): `schurCrbMatrix`, `schurCrbMatrix_posSemidef_iff_crb_le`, `crEdgeFeasible`, `reEdgeFeasible`, `ceEdgeFeasible`, `ceSchurFeasible`.” GDM's correspondence table lists it as: Sections III-B–C (Eqs. (9a)–(9d), (10)); Sections III-B–C, IV & IV-C (Proposition 1, Eqs. (22)–(23); Remark 1); Sections III-B–C & IV-C (Edge attainment & Pareto sufficiency).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.ceSchurFeasible",
+        "module": "Papers.arxiv_2210_16716.EdgesAndP1"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.ceSchurFeasible",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L357-L362",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/EdgesAndP1.lean"
+          },
+          "snippet": {
+            "line": 357,
+            "text": "def ceSchurFeasible (NS : ℕ) {M : ℕ} (theta : ℝ) (alpha : ℂ) (L : ℕ)\n    (sigmaSSq P crbCap : ℝ) : Set (Matrix (Fin M) (Fin M) ℂ) :=\n  {S | S.PosSemidef ∧\n    (schurCrbMatrix (NS := NS) theta\n      (sigmaSSq / (2 * Complex.normSq alpha * (L : ℝ) * crbCap)) S).PosSemidef ∧\n    (S.trace).re ≤ P}",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

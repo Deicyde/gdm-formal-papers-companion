@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Definition 2.7: `OCP`, `OCPHom`, `OCP.IsOperatorState`, `OpSt`, `OpStHom`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.OpSt",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.OpSt",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L322-L323"
+          },
+          "snippet": {
+            "line": 322,
+            "text": "def OpSt (A : CAlg.{u}) : Type (max u v + 1) :=\n  { X : OCP.{u, v} A // X.IsOperatorState }"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

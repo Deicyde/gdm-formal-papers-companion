@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.isEquivalent_cycleWeightedMeasure_real_contains_cycles",
+        "module": "Papers.arxiv_2309_10721.CycleWeightedPerm"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.isEquivalent_cycleWeightedMeasure_real_contains_cycles",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1149-L1191"
+          },
+          "snippet": {
+            "line": 1149,
+            "text": "theorem isEquivalent_cycleWeightedMeasure_real_contains_cycles {θ : ℕ → ℝ≥0}\n    (hθ : CycleWeightStable θ) {r : ℕ} {k : Fin r → ℕ} (hk : ∀ j, 0 < k j)\n    (tup : ∀ (n : ℕ), 0 < n → ∀ j : Fin r, Fin (k j) → Fin n)\n    (hinj : ∀ᶠ n in Filter.atTop, ∀ (hn : 0 < n) (j : Fin r), Function.Injective (tup n hn j))\n    (hdisj : ∀ᶠ n in Filter.atTop, ∀ (hn : 0 < n),\n      Pairwise (fun j₁ j₂ ↦\n        _root_.Disjoint (Set.range (tup n hn j₁)) (Set.range (tup n hn j₂)))) :\n    (fun n : ℕ ↦ if hn : 0 < n then\n      (cycleWeightedMeasure θ n).real\n        {σ : Perm (Fin n) | ∀ j : Fin r, IsCycleTuple σ (hk j) (tup n hn j)}\n      else 0) ~[Filter.atTop]\n      (fun n : ℕ ↦ (∏ j : Fin r, (θ (k j) : ℝ)) / (n : ℝ) ^ (∑ j : Fin r, k j)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.cor26_starGraph_three_counterexample",
+        "module": "Papers.arxiv_1308_3427.SignlessLaplacianBounds"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.cor26_starGraph_three_counterexample"
+          },
+          "destination": {
+            "fragment": "L708-L737"
+          },
+          "snippet": {
+            "line": 708,
+            "text": "theorem cor26_starGraph_three_counterexample :\n    let G : SimpleGraph (Fin 3) := SimpleGraph.starGraph (0 : Fin 3)\n    G.Connected ∧ (G.degree ·) = ![2, 1, 1] ∧ Antitone (G.degree ·) ∧\n      G.signlessLapSpectralRadius = 3 ∧ signlessMadenBound G = 3 ∧\n      G.signlessLapSpectralRadius = signlessMadenBound G ∧\n      G.IsSemiRegularBipartite ∧ ¬ G.IsRegular := by"
+          }
+        }
+      }
+    }
+  ]
+}

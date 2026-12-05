@@ -1,0 +1,41 @@
+{
+  "id": "algorithm-1",
+  "kind": "algorithm",
+  "status": "formalized",
+  "note": "GDM's module doc says: “Section 3.3, Algorithm 1: `exists_covInv_qr`, `projectedHessian`, `exists_doublePassRitz`, `ritzVectors_covInv_orthonormal`, `ritzVectors_submatrix_covInv_orthonormal`, `ritzVectors_diagonalize_hessian`, `precondBasis_orthonormal`, `projectedHessian_eq_precond`, `precond_sketch_eq`, `whitenedProjector_eq_rangeProjecto…” GDM's formalization note: **Discrepancy**: Line 973 and Algorithm 3 Lines 5–6 count `2(N_q + c)` linearized PDE solves for `eq:GenEigen_q` and `2(N_f + c)` linearized PDE solves for `eq:GenEigen_f` (giving total `2(N_q + c) + 2(N_f + c) + 2` linearized solves for `E(z)` and `55` linearized solves in the Section 5 benchmark with `N_q = 0`, `N_f = 10`, `c = 5`). However, Algorithm 1 (`alg:RandomizedSVD`, lines 386–398) performs `2(N + c)` Hessian-vector actions (`N + c` for `Y = H Ω` and `N + c` for `T = H Q`), and by Section 3.4 (`eq:Hessian_q`, `eq:Hessian_f`) each Hessian-vector action requires `2` linearized PDE solves (one incremental forward solve `eq:incfwd_q/f` and one incremental adjoint solve `eq:incadj_q/f`). Hence each eigensolver uses `4(N + c)` linearized PDE solves, giving `4(N_q + c) + 4(N_f + c) + 2` linearized solves for `E(z)` (`85` linearized solves in Section 5 rather than `55`).",
+  "subject": {
+    "location": {
+      "page": 7,
+      "rect": [0.13617, 0.50421, 0.68192, 0.12626]
+    },
+    "title": "Algorithm 1",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "algorithm-1@0"
+      }
+    }
+  },
+  "object": {
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/RandomizedEigen.lean"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

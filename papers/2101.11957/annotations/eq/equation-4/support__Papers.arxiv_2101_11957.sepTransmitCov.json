@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sepTransmitCov",
+        "module": "Papers.arxiv_2101_11957.SystemModel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sepTransmitCov",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L286-L288"
+          },
+          "snippet": {
+            "line": 286,
+            "text": "def sepTransmitCov {Ntr Ntc K : ℕ} (Rx : Matrix (Fin Ntr) (Fin Ntr) ℂ)\n    (P : Matrix (Fin Ntc) (Fin K) ℂ) : Matrix (Fin Ntr ⊕ Fin Ntc) (Fin Ntr ⊕ Fin Ntc) ℂ :=\n  Matrix.fromBlocks Rx 0 0 (P * Pᴴ)"
+          }
+        }
+      }
+    }
+  ]
+}

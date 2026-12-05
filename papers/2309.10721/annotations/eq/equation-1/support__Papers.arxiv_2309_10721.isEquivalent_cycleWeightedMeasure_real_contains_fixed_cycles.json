@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.isEquivalent_cycleWeightedMeasure_real_contains_fixed_cycles",
+        "module": "Papers.arxiv_2309_10721.CycleWeightedPerm"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.isEquivalent_cycleWeightedMeasure_real_contains_fixed_cycles",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1257-L1310"
+          },
+          "snippet": {
+            "line": 1257,
+            "text": "theorem isEquivalent_cycleWeightedMeasure_real_contains_fixed_cycles {θ : ℕ → ℝ≥0}\n    (hθ : CycleWeightStable θ) {r : ℕ} {k : Fin r → ℕ} (hk : ∀ j, 0 < k j)\n    (tup : ∀ j : Fin r, Fin (k j) → ℕ) (hpos : ∀ j a, 1 ≤ tup j a)\n    (hinj : ∀ j, Function.Injective (tup j))\n    (hdisj : Pairwise (fun j₁ j₂ ↦ _root_.Disjoint (Set.range (tup j₁)) (Set.range (tup j₂)))) :\n    (fun n : ℕ ↦\n      if hbound : ∀ j a, tup j a ≤ n then\n        (cycleWeightedMeasure θ n).real\n          {σ : Perm (Fin n) | ∀ j : Fin r, IsCycleTuple σ (hk j)\n            (fun a ↦ ⟨tup j a - 1, Nat.sub_one_lt_of_le (hpos j a) (hbound j a)⟩)}\n      else 0) ~[Filter.atTop]\n      (fun n : ℕ ↦ (∏ j : Fin r, (θ (k j) : ℝ)) / (n : ℝ) ^ (∑ j : Fin r, k j)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

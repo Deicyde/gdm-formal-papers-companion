@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Relation $\\equiv_{f,c}$ (L564–565) & Theorem 3.8 (L569–582)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.irrationalTailSetoid",
+        "module": "Papers.arxiv_2103_00698.ClassificationAndExamples"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.irrationalTailSetoid",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L558-L561"
+          },
+          "snippet": {
+            "line": 558,
+            "text": "def irrationalTailSetoid (V : Type u) [Quiver.{v} V] :\n    Setoid {α : InfinitePath V // α.IsIrrational} where\n  r α₁ α₂ := α₁.1.TailEquiv α₂.1\n  iseqv := ⟨fun α ↦ .refl α.1, fun h ↦ h.symm, fun h₁ h₂ ↦ h₁.trans h₂⟩",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

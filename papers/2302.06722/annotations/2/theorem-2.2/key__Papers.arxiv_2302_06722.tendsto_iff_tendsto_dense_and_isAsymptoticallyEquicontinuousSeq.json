@@ -1,0 +1,32 @@
+{
+  "note": "GDM's module doc says: “Theorem 2.2 (, lines 224–234): `tendsto_iff_tendsto_dense_and_isAsymptoticallyEquicontinuousSeq`.” GDM's correspondence table lists it as: Theorem 2.2 (, lines 224–234).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.tendsto_iff_tendsto_dense_and_isAsymptoticallyEquicontinuousSeq",
+        "module": "Papers.arxiv_2302_06722.AsymptoticEquicontinuity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.tendsto_iff_tendsto_dense_and_isAsymptoticallyEquicontinuousSeq"
+          },
+          "destination": {
+            "fragment": "L227-L232"
+          },
+          "snippet": {
+            "line": 227,
+            "text": "theorem tendsto_iff_tendsto_dense_and_isAsymptoticallyEquicontinuousSeq\n    {D : Set X} (hD : Dense D) (T : ℕ → X →L[𝕜] Y) (g : X →L[𝕜] Y) :\n    (∀ x : X, Tendsto (fun n ↦ T n x) atTop (𝓝 (g x))) ↔\n      (∀ x ∈ D, Tendsto (fun n ↦ T n x) atTop (𝓝 (g x))) ∧\n        IsAsymptoticallyEquicontinuousSeq T :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section II.B (`preprint_pre.tex:186–222`, Eqs. (15)–(20))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.twoFingerAlpha_partial_fractions",
+        "module": "Papers.arxiv_1107_1915.TwoFingerStationary"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.twoFingerAlpha_partial_fractions",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L793-L815",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/TwoFingerStationary.lean"
+          },
+          "snippet": {
+            "line": 793,
+            "text": "theorem twoFingerAlpha_partial_fractions {d1 d2 a1 a2 : ℝ}\n    (hc_lo : -1 < twoFingerZeroPoint d1 d2 a1 a2)\n    (hc_hi : twoFingerZeroPoint d1 d2 a1 a2 < 1)\n    {w : ℂ} (hwm1 : w ≠ -1) (hwp1 : w ≠ 1)\n    (hwc : w ≠ (twoFingerZeroPoint d1 d2 a1 a2 : ℂ)) :\n    (twoFingerAlpha1 d1 d2 a1 a2 : ℂ) / (w + 1) +\n        (twoFingerAlpha2 d1 d2 a1 a2 : ℂ) / (w - 1) +\n        (twoFingerAlpha3 d1 d2 a1 a2 : ℂ) / (w - (twoFingerZeroPoint d1 d2 a1 a2 : ℂ)) =\n      2 * ((w - (a1 : ℂ)) * (w - (a2 : ℂ))) /\n        ((w ^ 2 - 1) * (w - (twoFingerZeroPoint d1 d2 a1 a2 : ℂ))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

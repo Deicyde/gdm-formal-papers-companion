@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “The semilattice partial order $\\alpha \\preceq \\beta \\iff \\alpha = \\alpha \\beta$ on an algebraic semilattice $Y$ (Section 2, lines 233–236)” GDM's correspondence table lists it as: Section 2: $\\mathcal{N}$ least complete semilattice congruence (`L208-214`); Section 2: congruence vs. indexed decomposition (`L216-237`).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.semilatticeLE",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.semilatticeLE",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L93-L94",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/Defs.lean"
+          },
+          "snippet": {
+            "line": 93,
+            "text": "def semilatticeLE {Y : Type*} [Semigroup Y] (α β : Y) : Prop :=\n  α = α * β"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.IsWeightedFlowBounded.le_div_of_pos",
+        "module": "Papers.arxiv_2211_14080.StorageFlows"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.IsWeightedFlowBounded.le_div_of_pos",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L270-L277"
+          },
+          "snippet": {
+            "line": 270,
+            "text": "theorem IsWeightedFlowBounded.le_div_of_pos {N : ℕ} {weights flows : Fin N → ℝ}\n    {totalMax : ℝ} (h : IsWeightedFlowBounded weights flows totalMax)\n    (hweights : ∀ m, 0 ≤ weights m) (hflows : ∀ m, 0 ≤ flows m)\n    {n : Fin N} (hw : 0 < weights n) :\n    flows n ≤ totalMax / weights n := by"
+          }
+        }
+      }
+    }
+  ]
+}

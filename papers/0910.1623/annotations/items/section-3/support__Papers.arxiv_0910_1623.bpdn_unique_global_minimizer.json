@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Section II-B & Section III: Standard BPDN ($T = \\emptyset$), known support ($\\Delta = \\emptyset$), $\\gamma^*$, formalization note & real/complex witnesses (eqs. (11)–(13))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.bpdn_unique_global_minimizer",
+        "module": "Papers.arxiv_0910_1623.BpdnComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.bpdn_unique_global_minimizer",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L154-L170"
+          },
+          "snippet": {
+            "line": 154,
+            "text": "theorem bpdn_unique_global_minimizer [Fintype I] [Fintype J] [DecidableEq J]\n    {A : Matrix I J 𝕜} {N : Finset J} (hfull : HasFullColRank A N) {γ : ℝ} (hγ : 0 ≤ γ)\n    (y : I → 𝕜)\n    (herc :\n      ‖Aᴴ *ᵥ (y - colSubmatrix A N *ᵥ genieLSOn A N y)‖ <\n        γ * (1 - bpdnMaxOffSupportERC A N)) :\n    IsUniqueModBpdnGlobalMin A ∅ γ y (restrictedModBpdnMin A ∅ N γ y) ∧\n      ∀ j ∉ N, restrictedModBpdnMin A ∅ N γ y j = 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

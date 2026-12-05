@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2610_27795.weakTop_eq_induced_restrWijsmanTop",
+        "module": "Papers.arxiv_2610_27795.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2610_27795.weakTop_eq_induced_restrWijsmanTop",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L359-L362"
+          },
+          "snippet": {
+            "line": 359,
+            "text": "theorem weakTop_eq_induced_restrWijsmanTop :\n    Pyramid.weakTop = restrWijsmanTop.induced Pyramid.toDownwardFamily := by"
+          }
+        }
+      }
+    }
+  ]
+}

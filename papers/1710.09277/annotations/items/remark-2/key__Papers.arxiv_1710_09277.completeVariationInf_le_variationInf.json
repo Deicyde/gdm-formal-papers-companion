@@ -1,0 +1,49 @@
+{
+  "note": "GDM's docstring says: “Remark 2 (infimum inequality)”",
+  "subject": [
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.07625, 0.84007, 0.41721, 0.10606]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "remark-2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.4902, 0.06566, 0.43355, 0.01347]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "remark-2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.completeVariationInf_le_variationInf",
+        "module": "Papers.arxiv_1710_09277.ErrorBounds"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.completeVariationInf_le_variationInf"
+          },
+          "destination": {
+            "fragment": "L1136-L1142"
+          },
+          "snippet": {
+            "line": 1136,
+            "text": "theorem completeVariationInf_le_variationInf (D : Set H) (f : H)\n    (hf : ∃ M, f ∈ variationClass D M) :\n    sInf {N : ℝ | f ∈ completeVariationClass D N} ≤ sInf {M : ℝ | f ∈ variationClass D M} := by"
+          }
+        }
+      }
+    }
+  ]
+}

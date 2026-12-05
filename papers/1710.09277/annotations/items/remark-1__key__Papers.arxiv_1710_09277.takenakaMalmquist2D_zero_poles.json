@@ -1,0 +1,56 @@
+{
+  "id": "remark-1",
+  "kind": "remark",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Zero-pole specialization (Section I, line 527 & Section II-A, Remark 1, line 608)”",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.07625, 0.88384, 0.41721, 0.06229]
+      },
+      "title": "Remark 1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "remark-1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.takenakaMalmquist2D_zero_poles",
+        "module": "Papers.arxiv_1710_09277.TorusHardy"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.takenakaMalmquist2D_zero_poles",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1038-L1044",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1710.09277/Papers/arxiv_1710_09277/TorusHardy.lean"
+          },
+          "snippet": {
+            "line": 1038,
+            "text": "theorem takenakaMalmquist2D_zero_poles {N M : ℕ} (k : Fin N) (l : Fin M) :\n    (takenakaMalmquist2D\n      (fun _ : Fin N ↦ (0 : Metric.ball (0 : ℂ) 1))\n      (fun _ : Fin M ↦ (0 : Metric.ball (0 : ℂ) 1)) k l : L2Torus2) =\n      fourierMode2D k.1 l.1 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

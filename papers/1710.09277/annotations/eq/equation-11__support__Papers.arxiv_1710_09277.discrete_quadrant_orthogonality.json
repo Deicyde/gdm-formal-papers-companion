@@ -1,0 +1,55 @@
+{
+  "id": "equation-11",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…iscrete quadrant orthogonality and lifting to $\\tilde{\\mathbf{F}} = \\mathbf{F} + \\mathbf{F}_0 + \\mathbf{G}_0 + \\tilde{c}_{00}$ (eqs. (10)–(13)): for any `u` in the span of positive-frequency modes `discretePosFreq m \\ {0}` and `v` in the span of `discretePosFreq n \\ {0}`, the pairings of `u ⊗ v` with”",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.50654, 0.91246, 0.41721, 0.02357]
+      },
+      "title": "(11)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-11@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1710_09277.discrete_quadrant_orthogonality",
+        "module": "Papers.arxiv_1710_09277.DiscreteAlgorithms"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1710_09277.discrete_quadrant_orthogonality",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1205-L1330",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1710.09277/Papers/arxiv_1710_09277/DiscreteAlgorithms.lean"
+          },
+          "snippet": {
+            "line": 1205,
+            "text": "theorem discrete_quadrant_orthogonality {m n : ℕ} [NeZero m] [NeZero n]\n    (F : Matrix (ZMod m) (ZMod n) ℂ)\n    {u : ZMod m → ℂ}\n    (hu : u ∈ Submodule.span ℂ ((discretePosFreq m \\ {0}).image (discreteExp1D m)))\n    {v : ZMod n → ℂ}\n    (hv : v ∈ Submodule.span ℂ ((discretePosFreq n \\ {0}).image (discreteExp1D n))) :\n    (((m * n : ℂ))⁻¹ * ∑ p : ZMod m, ∑ q : ZMod n,\n        starRingEnd ℂ (u p) * discreteQuadrantPM F p q * starRingEnd ℂ (v q)) = 0 ∧\n      (((m * n : ℂ))⁻¹ * ∑ p : ZMod m, ∑ q : ZMod n,\n        starRingEnd ℂ (u p) * discreteQuadrantMP F p q * starRingEnd ℂ (v q)) = 0 ∧\n      (((m * n : ℂ))⁻¹ * ∑ p : ZMod m, ∑ q : ZMod n,\n        starRingEnd ℂ (u p) * discreteQuadrantMM F p q * starRingEnd ℂ (v q)) = 0 ∧\n      (((m * n : ℂ))⁻¹ * ∑ p : ZMod m, ∑ q : ZMod n,\n        starRingEnd ℂ (u p) *\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Proposition 2.27: `opstHom_adjoint_comm`, `exists_opStHom_iff_directSum`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.opstHom_adjoint_comm",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.opstHom_adjoint_comm"
+          },
+          "destination": {
+            "fragment": "L362-L368"
+          },
+          "snippet": {
+            "line": 362,
+            "text": "theorem opstHom_adjoint_comm {A : CAlg.{u}} {X Y : OCP.{u, v} A}\n    (T : X ⟶ Y) (a : A) :\n    T.toCLM.adjoint.comp (Y.map a) = (X.map a).comp T.toCLM.adjoint := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

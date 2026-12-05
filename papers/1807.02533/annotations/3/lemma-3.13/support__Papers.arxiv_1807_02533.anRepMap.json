@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…ullback functor $\\mathbf{AnRep}_f : \\mathbf{AnRep}(\\mathcal{A}) \\to \\mathbf{AnRep}(\\mathcal{A}')$ along `f : A' ⟶ A` (Lemma 3.13).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.anRepMap",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.anRepMap",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L449-L459"
+          },
+          "snippet": {
+            "line": 449,
+            "text": "noncomputable def anRepMap {A' A : CAlg.{u}} (f : A' ⟶ A) : AnRep.{u, v} A ⥤ AnRep.{u, v} A' where\n  obj R := ⟨R.base, R.hilbert, R.rep.comp f, R.anchor⟩\n  map T :=\n    let f' : A' →⋆ₐ[ℂ] A := f\n    { baseHom := T.baseHom\n      hilbertHom := T.hilbertHom\n      intertwine := fun a' ↦ T.intertwine (f' a')\n      anchor_comm := T.anchor_comm\n      anchor_adjoint_comm := T.anchor_adjoint_comm }\n  map_id _ := rfl\n  map_comp _ _ := rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

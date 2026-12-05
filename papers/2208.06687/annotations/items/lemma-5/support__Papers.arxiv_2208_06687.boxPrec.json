@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2208_06687.boxPrec",
+        "module": "Papers.arxiv_2208_06687.Construction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2208_06687.boxPrec",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L630-L631",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2208.06687/Papers/arxiv_2208_06687/Construction.lean"
+          },
+          "snippet": {
+            "line": 630,
+            "text": "def boxPrec (n : ℕ) (u v : Fin (4 * n)) : Prop :=\n  boxOf u = boxOf v ∧ boxRank u < boxRank v"
+          }
+        }
+      }
+    }
+  ]
+}

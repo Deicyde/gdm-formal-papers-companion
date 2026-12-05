@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.latticePointCount_lpBoxBody_eq",
+        "module": "Papers.arxiv_2602_06662.LpStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.latticePointCount_lpBoxBody_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L323-L329"
+          },
+          "snippet": {
+            "line": 323,
+            "text": "theorem latticePointCount_lpBoxBody_eq {d : ℕ} (hd : 2 ≤ d) {α : Fin d → ℝ}\n    (hα : ∀ i, 0 < α i) (hα_nonint : ∀ i, 1 < α i ∧ ¬∃ n : ℕ, α i = n)\n    {p : ℝ} (hp : 1 ≤ p) (hp_ge : lpHullThreshold (by omega) α ≤ p) :\n    latticePointCount (stdLattice d) (lpBoxBody p hp α hα) =\n      latticePointCount (stdLattice d) (boxBody α hα) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

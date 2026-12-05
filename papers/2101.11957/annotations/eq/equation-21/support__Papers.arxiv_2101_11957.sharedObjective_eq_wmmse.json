@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2101_11957.sharedObjective_eq_wmmse",
+        "module": "Papers.arxiv_2101_11957.SharedWMMSE"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2101_11957.sharedObjective_eq_wmmse",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L406-L436"
+          },
+          "snippet": {
+            "line": 406,
+            "text": "theorem sharedObjective_eq_wmmse {Nt K : ℕ} {ρ Pt : ℝ} {μ : Fin K → ℝ}\n    {hcheck : Fin K → Fin Nt → ℂ} {a : Fin Nt → ℂ} (hρ : 0 ≤ ρ) (hμ : ∀ k, 0 ≤ μ k)\n    (Popt : Matrix (Fin Nt) (Fin K) ℂ) :\n    IsMaxOn (sharedObjective ρ μ hcheck a) {P | IsSharedFeasible Nt K Pt P} Popt ↔\n      IsMinOn\n        (fun x : Matrix (Fin Nt) (Fin K) ℂ × (Fin K → ℝ) × (Fin K → ℂ) ↦\n          sharedWMMSEObj ρ μ hcheck a x.1 x.2.1 x.2.2)\n        {x | IsSharedFeasible Nt K Pt x.1 ∧ ∀ k, 0 < x.2.1 k}\n        (Popt, sharedOptWeightLogb hcheck Popt, sharedMMSEEqualizer hcheck Popt) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…nnel of a `Q_h`-hypercube graph `G` between arbitrary vertex subsets `X, Y`, viewed as a `Q_h`-hypercube graph induced on `channelVerts G X Y` (Definition 5.3, Lemma 5.8, `main.tex:461–463, 512–514`).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph.channel",
+        "module": "Papers.arxiv_1309_2191.AdditionGraph"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph.channel",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L485-L489"
+          },
+          "snippet": {
+            "line": 485,
+            "text": "noncomputable def channel {h : ℕ} (G : HypercubeGraph h) (X Y : Finset G.V) :\n    HypercubeGraph h where\n  toDirectedGraph := G.toDirectedGraph.channel X Y\n  idx v := G.idx v.1\n  adj_idx h := G.adj_idx h"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

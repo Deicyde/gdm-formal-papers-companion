@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section II.A, Eqs. (9)--(10) (`arXiv:1910.08180v1`): `planarMomentDomain`, `integrableOn_planar_angular_moment`, `integral_planar_angular_moment`, `inner_resolutionOfIdentity_of_moment_eq`, `moment_eq_of_inner_resolutionOfIdentity`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.moment_eq_of_inner_resolutionOfIdentity",
+        "module": "Papers.arxiv_1910_08180.MomentProblemExamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.moment_eq_of_inner_resolutionOfIdentity",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1126-L1207",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/MomentProblemExamples.lean"
+          },
+          "snippet": {
+            "line": 1126,
+            "text": "theorem moment_eq_of_inner_resolutionOfIdentity {p q : ℕ}\n    {α : Fin p → ℝ} {β : Fin q → ℝ} (hα : ∀ i, 0 < α i) (hβ : ∀ j, 0 < β j)\n    {I : Set ℝ} (hI_meas : MeasurableSet I) (hI_pos : I ⊆ Ioi 0)\n    (hconv : ∀ x ∈ I, p < q + 1 ∨ (p = q + 1 ∧ x < 1))\n    {w : ℝ → ℝ} (hw_int : ∀ n : ℕ, IntegrableOn (fun x : ℝ ↦ w x * x ^ n) I)\n    (hres : ∀ n : ℕ,\n      (1 / Real.pi : ℂ) * ∫ z in planarMomentDomain I,\n        (w (‖z‖ ^ 2) * genHypergeomReal α β (‖z‖ ^ 2) : ℂ) *\n          ⟪fockKet n, hypergeomCoherentState α β z⟫_ℂ *\n          ⟪hypergeomCoherentState α β z, fockKet n⟫_ℂ = 1) :\n    ∀ n : ℕ, ∫ x in I, w x * x ^ n = hypergeomRho α β n := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

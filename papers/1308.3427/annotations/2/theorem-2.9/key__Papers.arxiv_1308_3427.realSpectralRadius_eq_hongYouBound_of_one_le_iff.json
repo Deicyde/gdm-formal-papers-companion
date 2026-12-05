@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.realSpectralRadius_eq_hongYouBound_of_one_le_iff",
+        "module": "Papers.arxiv_1308_3427.NonnegMatrixBounds"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.realSpectralRadius_eq_hongYouBound_of_one_le_iff"
+          },
+          "destination": {
+            "fragment": "L1347-L1392"
+          },
+          "snippet": {
+            "line": 1347,
+            "text": "theorem realSpectralRadius_eq_hongYouBound_of_one_le_iff {n : ℕ} {A : Matrix (Fin n) (Fin n) ℝ}\n    (hIrr : A.IsIrreducible) (hord : Antitone (matrixRowSum A)) {i : Fin n} (hi : 1 ≤ i.1) :\n    A.realSpectralRadius = hongYouBound A i ↔\n      (∀ u v : Fin n, matrixRowSum A u = matrixRowSum A v) ∨ IsHongYouExtremalBlock A i := by"
+          }
+        }
+      }
+    }
+  ]
+}

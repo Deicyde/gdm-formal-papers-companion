@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…haracterization of membership in `lemma1Set h ϕ` via the greedy bottom-row threshold.” GDM's formalization notes: *Counterexample*: `Papers.arxiv_1410_0742.erratum_lemma1_jBoard_false` ([`Errata.lean`](Papers/arxiv_1410_0742/Errata.lean)). ¶ *Repair*: Formulated and proved in `Papers.arxiv_1410_0742.lemma1_exists_unique` ([`LemmaAlpha.lean`](Papers/arxiv_1410_0742/LemmaAlpha.lean)) for all boards whose column heights satisfy $j + 1 \\le h(j)$, instantiated for `jGeneralPrimeBoard` in `lemma1_jGeneralPrimeBoard`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.mem_lemma1Set",
+        "module": "Papers.arxiv_1410_0742.LemmaAlpha"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.mem_lemma1Set"
+          },
+          "destination": {
+            "fragment": "L112-L124"
+          },
+          "snippet": {
+            "line": 112,
+            "text": "theorem mem_lemma1Set {n : ℕ} (h : Fin n → ℕ) (ϕ : RookPlacement h) (j : Fin n) :\n    j ∈ lemma1Set h ϕ ↔\n      ∃ r₀ : Fin (h j), ϕ.pos j = some r₀ ∧\n        h j - (1 + #{j' ∈ lemma1Set h ϕ | j' < j}) ≤ r₀.1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

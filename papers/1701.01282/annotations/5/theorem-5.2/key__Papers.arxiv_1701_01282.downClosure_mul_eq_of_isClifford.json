@@ -1,0 +1,32 @@
+{
+  "note": "GDM's README table says: “Theorem 5.2 (`L929-986`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.downClosure_mul_eq_of_isClifford",
+        "module": "Papers.arxiv_1701_01282.Clifford"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.downClosure_mul_eq_of_isClifford"
+          },
+          "destination": {
+            "fragment": "L276-L281"
+          },
+          "snippet": {
+            "line": 276,
+            "text": "theorem downClosure_mul_eq_of_isClifford [IsCliffordOrderedSemigroup S] (a : S) :\n    downClosure {z : S | ∃ s : S, z = a * s} = downClosure {z : S | ∃ s : S, z = s * a} := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.minQuadTransmissionBound",
+        "module": "Papers.arxiv_1308_3427.DistanceSignlessBounds"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.minQuadTransmissionBound",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L891-L892"
+          },
+          "snippet": {
+            "line": 891,
+            "text": "noncomputable def minQuadTransmissionBound [Nonempty V] (G : SimpleGraph V) : ℝ :=\n  Finset.univ.inf' Finset.univ_nonempty (quadTransmissionTerm G)"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.ciSup_norm_lpInftyCoordFunctional",
+        "module": "Papers.arxiv_2302_06722.WeakStarCounterexamples"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.ciSup_norm_lpInftyCoordFunctional",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L148-L150"
+          },
+          "snippet": {
+            "line": 148,
+            "text": "theorem ciSup_norm_lpInftyCoordFunctional : (⨆ n : ℕ, ‖lpInftyCoordFunctional n‖) = 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

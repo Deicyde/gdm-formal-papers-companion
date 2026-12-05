@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section II.A & II.C (`preprint_pre.tex:158–185, 263–270`, Eqs. (13)–(14), (25))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.errata_eq121_counterexample",
+        "module": "Papers.arxiv_1107_1915.ChannelFingers"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.errata_eq121_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1300-L1319",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/ChannelFingers.lean"
+          },
+          "snippet": {
+            "line": 1300,
+            "text": "theorem errata_eq121_counterexample :\n    let d : Fin 2 → ℝ := ![2 / 3, 1 / 3]\n    let aTilde : Fin 2 → ℝ := ![-(1 / 2), 1 / 2]\n    tripolarUHPMultiDrivingFieldPrinted d aTilde 0 ≠\n      twoFingerDrivingField1 (d 0) (d 1) (aTilde 0) (aTilde 1) ∧\n    tripolarUHPMultiDrivingFieldPrinted d aTilde 0 ≠\n      tripolarUHPMultiDrivingField d aTilde 0 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (subsection heading)"
+      }
+    }
+  }
+}

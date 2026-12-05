@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section II-B & Appendix A: Subgradient $\\partial(\\|b_{T^c}\\|_1)$, Lemma 1 & formalization note (eqs. (6), (14)–(16))”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.lemma1_subgrad_norm_eq_one_false_of_zero_unknown",
+        "module": "Papers.arxiv_0910_1623.RestrictedMinimizer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.lemma1_subgrad_norm_eq_one_false_of_zero_unknown",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1064-L1125"
+          },
+          "snippet": {
+            "line": 1064,
+            "text": "theorem lemma1_subgrad_norm_eq_one_false_of_zero_unknown :\n    ∃ (A : Matrix (Fin 2) (Fin 3) 𝕜) (T Δ : Finset (Fin 3)) (γ : ℝ)\n      (y : Fin 2 → 𝕜) (bTilde : Fin 3 → 𝕜),\n      Disjoint T Δ ∧ T.Nonempty ∧ Δ.Nonempty ∧ HasFullColRank A (T ∪ Δ) ∧ 0 < γ ∧\n      IsUniqueModBpdnSupportMin A T (T ∪ Δ) γ y bTilde ∧\n      ((0 : Fin 3 → 𝕜) ∈ subgradL1Compl T bTilde ∧\n        genieLSOn A (T ∪ Δ) y - vecSub (T ∪ Δ) bTilde =\n          vecPairExtend T Δ\n            (-((γ : 𝕜) • (blockInvTop A T Δ *ᵥ vecSub Δ (0 : Fin 3 → 𝕜))))\n            ((γ : 𝕜) • (blockInvBot A T Δ *ᵥ vecSub Δ (0 : Fin 3 → 𝕜)))) ∧\n      (∀ g ∈ subgradL1Compl T bTilde,\n        genieLSOn A (T ∪ Δ) y - vecSub (T ∪ Δ) bTilde =\n          vecPairExtend T Δ\n            (-((γ : 𝕜) • (blockInvTop A T Δ *ᵥ vecSub Δ g)))\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

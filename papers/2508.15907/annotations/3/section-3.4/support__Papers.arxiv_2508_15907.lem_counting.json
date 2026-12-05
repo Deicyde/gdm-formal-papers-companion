@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “§3.4 `lem:ratiopartition`, §3.5 `lem:counting`, §4.1 perturbed ratio”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.lem_counting",
+        "module": "Papers.arxiv_2508_15907.PartitionAndCounting"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.lem_counting"
+          },
+          "destination": {
+            "fragment": "L428-L431"
+          },
+          "snippet": {
+            "line": 428,
+            "text": "theorem lem_counting (D R : ℕ) :\n    ∃ C > 0, ∀ (v₁ : Lattice D) (k : ℕ),\n      ({S : Finset (Lattice D) | v₁ ∈ S ∧ #S = k ∧ IsRConnected R S}.ncard : ℝ) ≤ C ^ k :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

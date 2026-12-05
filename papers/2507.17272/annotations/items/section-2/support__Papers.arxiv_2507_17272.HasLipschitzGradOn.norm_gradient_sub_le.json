@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.HasLipschitzGradOn.norm_gradient_sub_le",
+        "module": "Papers.arxiv_2507_17272.Preliminaries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.HasLipschitzGradOn.norm_gradient_sub_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L173-L177"
+          },
+          "snippet": {
+            "line": 173,
+            "text": "theorem HasLipschitzGradOn.norm_gradient_sub_le {n : ℕ} {C : Set (EuclideanSpace ℝ (Fin n))}\n    {L : ℝ} {f : EuclideanSpace ℝ (Fin n) → ℝ} (h : HasLipschitzGradOn C L f)\n    {x y : EuclideanSpace ℝ (Fin n)} (hx : x ∈ C) (hy : y ∈ C) :\n    ‖gradient f x - gradient f y‖ ≤ L * ‖x - y‖ :="
+          }
+        }
+      }
+    }
+  ]
+}

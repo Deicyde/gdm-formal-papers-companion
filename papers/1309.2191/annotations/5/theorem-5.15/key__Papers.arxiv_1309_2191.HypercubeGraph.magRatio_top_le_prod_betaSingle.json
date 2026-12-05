@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Theorem 5.15 (first inequality) (`main.tex:665–728`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph.magRatio_top_le_prod_betaSingle",
+        "module": "Papers.arxiv_1309_2191.PlunneckeSquare"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph.magRatio_top_le_prod_betaSingle"
+          },
+          "destination": {
+            "fragment": "L404-L534"
+          },
+          "snippet": {
+            "line": 404,
+            "text": "theorem magRatio_top_le_prod_betaSingle {h : ℕ} (hh : 1 ≤ h) (G : HypercubeGraph.{u} h)\n    (hsq : G.IsSquareCommutative) {Z : Finset G.V} (hZ_ne : Z.Nonempty)\n    (hZ_sub : Z ⊆ G.toLayeredGraph.layerSet 0) :\n    G.toLayeredGraph.magRatio ⟨h, Nat.lt_succ_self h⟩ ≤ ∏ i : Fin h, G.betaSingle i Z := by"
+          }
+        }
+      }
+    }
+  ]
+}

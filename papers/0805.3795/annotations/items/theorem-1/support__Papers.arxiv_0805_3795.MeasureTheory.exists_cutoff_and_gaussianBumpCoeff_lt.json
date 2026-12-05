@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “§1 (Theorem 1), §2 (Theorem 3)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0805_3795.MeasureTheory.exists_cutoff_and_gaussianBumpCoeff_lt",
+        "module": "Papers.arxiv_0805_3795.MainTheorem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0805_3795.MeasureTheory.exists_cutoff_and_gaussianBumpCoeff_lt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L586-L597"
+          },
+          "snippet": {
+            "line": 586,
+            "text": "theorem exists_cutoff_and_gaussianBumpCoeff_lt\n    (f : Lp ℝ 2 (volume : Measure ℝ)) {ε : ℝ} (hε : 0 < ε) :\n    ∃ M > 0,\n      ‖f - ((Lp.memLp f).indicator\n          (measurableSet_Icc (a := -M) (b := M)).nullMeasurableSet).toLp\n          (Set.indicator (Icc (-M) M) (f : ℝ → ℝ))‖ < ε ∧\n        ∃ N : ℕ, ∃ t₀ > 0, ∀ t : ℝ, t ≠ 0 → |t| < t₀ →\n          ‖f - ∑ n ∈ Finset.range (N + 1),\n            Real.gaussianBumpCoeff (Set.indicator (Icc (-M) M) (f : ℝ → ℝ)) N t n •\n              gaussianTranslateLp ((n : ℝ) * t)‖ < ε := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

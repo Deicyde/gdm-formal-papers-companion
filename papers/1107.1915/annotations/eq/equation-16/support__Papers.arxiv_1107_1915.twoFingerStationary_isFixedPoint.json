@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section II.B (`preprint_pre.tex:186–222`, Eqs. (15)–(20))” GDM's formalization note: **Discrepancy**: Evaluating the Laurent-drift limit of the multifinger Loewner equation Eq. (13) (`preprint_pre.tex:160`) as $\\tilde{g}_t \\to \\tilde{a}_i$ — as well as the paper's own two-finger specialization in Eqs. (15)–(16) (`preprint_pre.tex:188-193`) — produces $d_j(t)$ in the numerator of the interaction term: $$\\dot{\\tilde{a}}_i = -\\frac{\\pi^2}{8} d_i(t) \\tilde{a}_i + \\frac{\\pi^2}{4}(1 - \\tilde{a}_i^2) \\sum_{\\substack{j=1 \\\\ j \\ne i}}^n \\frac{d_j(t)}{\\tilde{a}_i - \\tilde{a}_j}.$$",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.twoFingerStationary_isFixedPoint",
+        "module": "Papers.arxiv_1107_1915.TwoFingerStationary"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.twoFingerStationary_isFixedPoint",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L185-L216",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/TwoFingerStationary.lean"
+          },
+          "snippet": {
+            "line": 185,
+            "text": "theorem twoFingerStationary_isFixedPoint {d1 d2 : ℝ}\n    (hd1 : 0 < d1) (hd2 : 0 < d2) (hsum : d1 + d2 = 1) :\n    twoFingerDrivingField1 d1 d2\n        (twoFingerStationaryLeft d1 d2) (twoFingerStationaryRight d1 d2) = 0 ∧\n      twoFingerDrivingField2 d1 d2\n        (twoFingerStationaryLeft d1 d2) (twoFingerStationaryRight d1 d2) = 0 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (equation number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…sions: Conjecture 6.2 (`SpinExtensionExactConjecture`) also yields color-pair parity for every directed cycle in the reduced-expression graph $\\mathcal{R}(w)$ (Theorem 2.3(b)).” GDM's correspondence table lists it as: Sections 2 & 5 (Theorem 2.3) and non-vacuity.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.reducedWordCycle_even_countColorPair_of_spinExtensionExactConjecture",
+        "module": "Papers.arxiv_1603_03138.SpinExtension"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.reducedWordCycle_even_countColorPair_of_spinExtensionExactConjecture",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L836-L841",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1603.03138/Papers/arxiv_1603_03138/SpinExtension.lean"
+          },
+          "snippet": {
+            "line": 836,
+            "text": "theorem reducedWordCycle_even_countColorPair_of_spinExtensionExactConjecture\n    (cs : CoxeterSystem M W) (hconj : SpinExtensionExactConjecture cs)\n    (w : W) (C : ReducedWordCycle cs w) (c : BraidColor cs) :\n    Even (C.countColorPair c) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

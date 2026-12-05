@@ -1,0 +1,56 @@
+{
+  "id": "theorem-4.6",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Theorem 4.6” GDM's correspondence table lists it as: Theorem 4.6 (`L614-635`).",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.09804, 0.51178, 0.84205, 0.03956]
+      },
+      "title": "Theorem 4.6",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-4.6@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.thm_4_6",
+        "module": "Papers.arxiv_1701_01282.CompletelyRegular"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.thm_4_6",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L294-L318",
+            "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1701.01282/Papers/arxiv_1701_01282/CompletelyRegular.lean"
+          },
+          "snippet": {
+            "line": 294,
+            "text": "theorem thm_4_6 :\n    IsCompletelyRegularOrderedSemigroup S ↔\n      ∀ a : S, ∃ a' ∈ orderedInverses a, ∃ u v : S,\n        a * a' ≤ a' * u * a ∧ a' * a ≤ a * v * a' := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.algorithm3_latency_tendsto",
+        "module": "Papers.arxiv_2602_17123.FdmaExtension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.algorithm3_latency_tendsto"
+          },
+          "destination": {
+            "fragment": "L727-L731"
+          },
+          "snippet": {
+            "line": 727,
+            "text": "theorem algorithm3_latency_tendsto [NeZero K] (alg : Algorithm3Iterate K N net) :\n    Filter.Tendsto (fun n ↦ fdmaMaxServiceLatency net (alg.schedule n)) Filter.atTop\n      (nhds (⨅ n, fdmaMaxServiceLatency net (alg.schedule n))) :="
+          }
+        }
+      }
+    }
+  ]
+}

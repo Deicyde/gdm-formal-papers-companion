@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.convexOn_fObj",
+        "module": "Papers.arxiv_2106_11577.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.convexOn_fObj",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L173-L189"
+          },
+          "snippet": {
+            "line": 173,
+            "text": "theorem convexOn_fObj {C : Set (EuclideanSpace ℝ (Fin n))} {Pξ : Measure Ξ}\n    {F : EuclideanSpace ℝ (Fin n) → Ξ → ℝ} (hC : Convex ℝ C)\n    (hF_conv : ∀ z, ConvexOn ℝ C fun x ↦ F x z)\n    (hF_int : ∀ x ∈ C, Integrable (F x) Pξ) :\n    ConvexOn ℝ C (fObj Pξ F) := by"
+          }
+        }
+      }
+    }
+  ]
+}

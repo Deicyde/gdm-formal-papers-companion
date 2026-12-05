@@ -1,0 +1,54 @@
+{
+  "id": "definition-5.1",
+  "kind": "definition",
+  "note": "GDM's docstring says: “…finite directed hypercube graph indexed by `Q_h = 𝒫(Fin h)` (Definition 5.1, `main.tex:437–445`).”",
+  "subject": [
+    {
+      "location": {
+        "page": 12,
+        "rect": [0.09193, 0.48535, 0.81726, 0.04117]
+      },
+      "title": "Definition 5.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "definition-5.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.HypercubeGraph",
+        "module": "Papers.arxiv_1309_2191.GraphCore"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.HypercubeGraph",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L57-L61",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1309.2191/Papers/arxiv_1309_2191/GraphCore.lean"
+          },
+          "snippet": {
+            "line": 57,
+            "text": "structure HypercubeGraph (h : ℕ) extends DirectedGraph where\n  /-- The subset index `I ∈ Q_h` of each vertex. -/\n  idx : V → Finset (Fin h)\n  /-- Every edge steps from `U_I` to `U_{I ∪ {i}}` with `i ∉ I`. -/\n  adj_idx : ∀ {u v : V}, digraph.Adj u v → ∃ i : Fin h, i ∉ idx u ∧ idx v = insert i (idx u)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [12]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

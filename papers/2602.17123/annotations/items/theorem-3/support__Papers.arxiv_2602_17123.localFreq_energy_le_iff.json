@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.localFreq_energy_le_iff",
+        "module": "Papers.arxiv_2602_17123.ResourceAllocation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.localFreq_energy_le_iff"
+          },
+          "destination": {
+            "fragment": "L92-L113"
+          },
+          "snippet": {
+            "line": 92,
+            "text": "theorem localFreq_energy_le_iff {k : Fin K} {ec f : ℝ} (hf : 0 ≤ f)\n    (hEc : ec ≤ net.userMaxEnergy k) :\n    net.switchedCap * net.workload k * f ^ 2 + ec ≤ net.userMaxEnergy k ↔\n      f ≤ Real.sqrt ((net.userMaxEnergy k - ec) / (net.switchedCap * net.workload k)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

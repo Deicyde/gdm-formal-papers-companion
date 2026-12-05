@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_17123.algorithm3_latency_step",
+        "module": "Papers.arxiv_2602_17123.FdmaExtension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_17123.algorithm3_latency_step"
+          },
+          "destination": {
+            "fragment": "L569-L682"
+          },
+          "snippet": {
+            "line": 569,
+            "text": "theorem algorithm3_latency_step [NeZero K] (alg : Algorithm3Iterate K N net) (n : ℕ)\n    (hn : IsFdmaFeasible net (alg.schedule n)) :\n    IsFdmaFeasible net (alg.schedule (n + 1)) ∧\n      fdmaMaxServiceLatency net (alg.schedule (n + 1)) ≤\n        fdmaMaxServiceLatency net (alg.schedule n) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.tendstoInDistribution_cycleAdditiveStat",
+        "module": "Papers.arxiv_2309_10721.CycleAdditiveStats"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.tendstoInDistribution_cycleAdditiveStat",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L373-L390"
+          },
+          "snippet": {
+            "line": 373,
+            "text": "theorem tendstoInDistribution_cycleAdditiveStat {θ : ℕ → ℝ≥0}\n    (hθ : CycleWeightStable θ) (k : ℕ) (f : (m : ℕ) → CycleLevel m → ℝ)\n    (hf_cont : ∀ m ∈ Finset.Icc 1 k, Continuous (f m)) :\n    TendstoInDistribution\n      (fun (n : {m : ℕ // 0 < cycleWeightNorm θ m}) (σ : Equiv.Perm (Fin n.1)) ↦\n        cycleAdditiveStat n.1 k f σ)\n      (Filter.comap Subtype.val atTop)\n      (cycleAdditiveLimit k f hf_cont)\n      (fun n ↦ (cycleWeightedProbMeasure θ n.1 n.2 : Measure (Equiv.Perm (Fin n.1))))\n      (cyclePoissonLaw θ : Measure (LocallyFiniteMeasure CycleSpace)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README says: “**Constants and time-interval modulus in `Lemma A.3`** (`BambusiCaratiPenati.tex:1981–2014` `Lemma A.3`, `(A.8)`, `arXiv:0802.2211v1`): Estimate `(A.8)` writes `e^{ρ₁ t}` instead of `e^{12 ρ₁ C² |t|}`, omitting the factor `3 (2 C)² = 12 C²` from `‖dP(w)‖ ≤ 3 ρ₁ ‖w‖²` on `‖w‖ ≤ 2 C` and the absolute value `|t|` on symm…” GDM's formalization note: **Constants and time-interval modulus in `Lemma A.3`** (`BambusiCaratiPenati.tex:1981–2014` `Lemma A.3`, `(A.8)`, `arXiv:0802.2211v1`): Estimate `(A.8)` writes `e^{ρ₁ t}` instead of `e^{12 ρ₁ C² |t|}`, omitting the factor `3 (2 C)² = 12 C²` from `‖dP(w)‖ ≤ 3 ρ₁ ‖w‖²` on `‖w‖ ≤ 2 C` and the absolute value `|t|` on symmetric intervals `[-T, T]`. Formalized with `12 ρ₁ C² |t|` in `duhamel_gronwall_approx_osc` and `gronwallBound_le_exp_mul`, and refuted for the printed constant by an explicit cubic ODE counterexample on `[-1/100, 1/100]` in `Papers.arxiv_0802_2211.erratum_12_gronwall_lemma_a3_constants`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.gronwallBound_le_exp_mul",
+        "module": "Papers.arxiv_0802_2211.NLSBootstrap"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.gronwallBound_le_exp_mul"
+          },
+          "destination": {
+            "fragment": "L91-L112",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/NLSBootstrap.lean"
+          },
+          "snippet": {
+            "line": 91,
+            "text": "theorem gronwallBound_le_exp_mul {K L ε t : ℝ} (_hK : 0 ≤ K) (hL : 0 ≤ L)\n    (hε : 0 ≤ ε) (_ht : 0 ≤ t) :\n    gronwallBound K L ε t ≤ Real.exp (L * t) * (K + ε * t) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

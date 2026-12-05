@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…niqueness of left adjoints in any bicategory up to canonical 2-isomorphism (used in Proposition B.31 for uniqueness up to modification iso).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.leftAdjointIsoOfAdjunction",
+        "module": "Papers.arxiv_1807_02533.TwoCategory"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.leftAdjointIsoOfAdjunction"
+          },
+          "destination": {
+            "fragment": "L554-L558",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/TwoCategory.lean"
+          },
+          "snippet": {
+            "line": 554,
+            "text": "noncomputable def leftAdjointIsoOfAdjunction {D : Type u₁} [Bicategory.{w₁, v₁} D]\n    {a b : D} {σ₁ σ₂ : a ⟶ b} {ρ' : b ⟶ a}\n    (adj₁ : Bicategory.Adjunction σ₁ ρ') (adj₂ : Bicategory.Adjunction σ₂ ρ') :\n    σ₁ ≅ σ₂ :=\n  (Bicategory.conjugateIsoEquiv adj₂ adj₁).symm (Iso.refl ρ')",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

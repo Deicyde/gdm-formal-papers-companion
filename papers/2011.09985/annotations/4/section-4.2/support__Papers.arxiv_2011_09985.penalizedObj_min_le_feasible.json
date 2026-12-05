@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.penalizedObj_min_le_feasible",
+        "module": "Papers.arxiv_2011_09985.SmoothingPenalty"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.penalizedObj_min_le_feasible",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L655-L659"
+          },
+          "snippet": {
+            "line": 655,
+            "text": "theorem penalizedObj_min_le_feasible {Z : Type*} {J c : Z → ℝ} {K : Set Z} {γ : ℝ} {z x : Z}\n    (hmin : IsMinOn (penalizedObj J c γ) K z) (hxK : x ∈ K) (hxc : c x ≤ 0) :\n    penalizedObj J c γ z ≤ J x := by"
+          }
+        }
+      }
+    }
+  ]
+}

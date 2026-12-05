@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Section 1, 2 & 4 core definitions”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.IsIndexedEquipartition",
+        "module": "Papers.arxiv_1808_03157.Defs"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.IsIndexedEquipartition",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L787-L791",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/Defs.lean"
+          },
+          "snippet": {
+            "line": 787,
+            "text": "@[expose] def IsIndexedEquipartition (P : Fin m → Finset V) : Prop :=\n  (∀ i, (P i).Nonempty) ∧\n    Pairwise (fun i j ↦ Disjoint (P i) (P j)) ∧\n    Finset.univ.biUnion P = Finset.univ ∧\n    ∀ i j : Fin m, ((#(P i) : ℤ) - (#(P j) : ℤ)).natAbs ≤ 1",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

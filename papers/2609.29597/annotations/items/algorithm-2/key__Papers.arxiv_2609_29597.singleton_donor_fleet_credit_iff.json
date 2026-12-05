@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.singleton_donor_fleet_credit_iff",
+        "module": "Papers.arxiv_2609_29597.SearchAndSqueeze"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.singleton_donor_fleet_credit_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L593-L618"
+          },
+          "snippet": {
+            "line": 593,
+            "text": "theorem singleton_donor_fleet_credit_iff {C : Type*} [DecidableEq C] (I : RoutingInstance C)\n    {S : Finset (List C)} {c : C} {r r' : List C}\n    (hc : [c] ∈ S) (hr : r ∈ S) (hne : r ≠ [c]) (hr' : r' ∉ (S.erase [c]).erase r) :\n    let S' := insert r' ((S.erase [c]).erase r)\n    I.fleetCostDurationObjective S' < I.fleetCostDurationObjective S ↔\n      I.routeMinDuration r' - (I.routeMinDuration r + I.routeMinDuration [c]) < I.fleetCost := by"
+          }
+        }
+      }
+    }
+  ]
+}

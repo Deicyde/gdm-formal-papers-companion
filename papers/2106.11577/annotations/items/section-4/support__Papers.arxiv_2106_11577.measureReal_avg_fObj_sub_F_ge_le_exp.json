@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 4 (``, ``, ``): `measureReal_avg_fObj_sub_F_ge_le_exp`, `measureReal_avg_F_sub_fObj_ge_le_exp`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.measureReal_avg_fObj_sub_F_ge_le_exp",
+        "module": "Papers.arxiv_2106_11577.HighProbObjective"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.measureReal_avg_fObj_sub_F_ge_le_exp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L228-L269",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/HighProbObjective.lean"
+          },
+          "snippet": {
+            "line": 228,
+            "text": "theorem measureReal_avg_fObj_sub_F_ge_le_exp\n    {P : Measure Ω} [IsProbabilityMeasure P] {Pξ : Measure Ξ}\n    {C : Set (EuclideanSpace ℝ (Fin n))}\n    (hC_ne : C.Nonempty) (hC_comp : IsCompact C) (hC_conv : Convex ℝ C)\n    {F : EuclideanSpace ℝ (Fin n) → Ξ → ℝ}\n    {G : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin p)}\n    {v0 : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin n)}\n    {v : EuclideanSpace ℝ (Fin n) → Ξ → Fin p → EuclideanSpace ℝ (Fin n)}\n    (hF_meas : Measurable (Function.uncurry F))\n    (hG_meas : Measurable (Function.uncurry G))\n    (hv0_meas : Measurable (Function.uncurry v0))\n    (hv_meas : ∀ i : Fin p, Measurable (Function.uncurry fun x z ↦ v x z i))\n    {σ α : ℝ} (hσ : 0 < σ) (hα : 0 < α)\n    {x0 : EuclideanSpace ℝ (Fin n)} (hx0 : x0 ∈ C)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

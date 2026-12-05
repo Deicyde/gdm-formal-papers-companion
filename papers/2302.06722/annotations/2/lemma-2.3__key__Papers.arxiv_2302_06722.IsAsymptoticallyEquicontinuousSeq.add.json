@@ -1,0 +1,53 @@
+{
+  "id": "lemma-2.3",
+  "kind": "lemma",
+  "note": "GDM's module doc says: “Lemma 2.3 (, lines 238–254): `IsAsymptoticallyEquicontinuousSeq.add`.” GDM's correspondence table lists it as: Lemma 2.3 (, lines 238–254).",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.2037, 0.72727, 0.59259, 0.03367]
+      },
+      "title": "Lemma 2.3",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2302_06722.IsAsymptoticallyEquicontinuousSeq.add",
+        "module": "Papers.arxiv_2302_06722.AsymptoticEquicontinuity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2302_06722.IsAsymptoticallyEquicontinuousSeq.add",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L209-L213",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2302.06722/Papers/arxiv_2302_06722/AsymptoticEquicontinuity.lean"
+          },
+          "snippet": {
+            "line": 209,
+            "text": "theorem IsAsymptoticallyEquicontinuousSeq.add {S T : ℕ → X →L[𝕜] Y}\n    (hS : IsAsymptoticallyEquicontinuousSeq S) (hT : IsAsymptoticallyEquicontinuousSeq T) :\n    IsAsymptoticallyEquicontinuousSeq (fun n ↦ S n + T n) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

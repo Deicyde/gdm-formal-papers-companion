@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Step (ii), stopping criterion, and cardinality decrease (Eqs. (11)–(13) and Theorem 1, lines 428–475, 517–560): `activeRangeSet`, `boundaryMin`, `boundaryMax`, `contrastThresholdStep`, `nextBoundarySet`, `isBinaryImage_contrastThresholdStep_iff_nextBoundarySet_eq_empty`, `nextBoundarySet_subset_of_outside_extreme`, `c…” GDM's formalization notes: ### 1. Step (ii) Contrast-Stretch Degeneracy and Exterior Pixels (Eqs. (11)–(13), lines 439–473) ¶ ### 2. Initial-Step ($i = 0$) Candidate-Boundary Cardinality Non-Monotonicity (Eq. (6), Eq. (13), and Theorem 1, lines 391, 468, 546–559)",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.nextBoundarySet_subset_of_outside_extreme",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.nextBoundarySet_subset_of_outside_extreme",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L634-L640"
+          },
+          "snippet": {
+            "line": 634,
+            "text": "theorem nextBoundarySet_subset_of_outside_extreme {Λ : Finset Ω} {f : Ω → ℝ}\n    (hext : ∀ j ∉ Λ, f j ≤ 0 ∨ 1 ≤ f j) : nextBoundarySet Λ f ⊆ Λ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

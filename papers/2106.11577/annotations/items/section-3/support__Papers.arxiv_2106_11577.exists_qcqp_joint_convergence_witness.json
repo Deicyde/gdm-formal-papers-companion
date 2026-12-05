@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section 3 (``), Section 4 (``, ``), and Section 5.3: `qcqp_joint_convergence_rates`, `exists_qcqp_joint_convergence_witness`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.exists_qcqp_joint_convergence_witness",
+        "module": "Papers.arxiv_2106_11577.Witnesses"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.exists_qcqp_joint_convergence_witness",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L598-L645",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/Witnesses.lean"
+          },
+          "snippet": {
+            "line": 598,
+            "text": "theorem exists_qcqp_joint_convergence_witness :\n    ∃ (C : Set (EuclideanSpace ℝ (Fin 2))) (Pξ : Measure Bool)\n      (F : EuclideanSpace ℝ (Fin 2) → Bool → ℝ)\n      (G v0 : EuclideanSpace ℝ (Fin 2) → Bool → EuclideanSpace ℝ (Fin 2))\n      (v : EuclideanSpace ℝ (Fin 2) → Bool → Fin 2 → EuclideanSpace ℝ (Fin 2))\n      (P : Measure (ℕ → Bool)) (ξ : ℕ → (ℕ → Bool) → Bool)\n      (x_ne : EuclideanSpace ℝ (Fin 2)),\n      IsProbabilityMeasure Pξ ∧ IsProbabilityMeasure P ∧\n      C.Nonempty ∧ IsCompact C ∧ Convex ℝ C ∧\n      (∀ k, Measurable (ξ k)) ∧ iIndepFun ξ P ∧ (∀ k, Measure.map (ξ k) P = Pξ) ∧\n      x_ne ∈ C ∧ F x_ne true ≠ F x_ne false ∧ G x_ne true ≠ G x_ne false ∧\n      IsOptimal C Pξ F G 0 ∧\n      (∀ K : ℕ, 1 ≤ K → ∀ i : Fin 2,\n        ∫ ω, (gVec Pξ G (slpmmAvg C G v0 v (1 / Real.sqrt (K : ℝ)) (Real.sqrt (K : ℝ))\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

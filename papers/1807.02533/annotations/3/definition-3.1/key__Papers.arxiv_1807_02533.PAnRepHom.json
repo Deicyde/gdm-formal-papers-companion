@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.PAnRepHom",
+        "module": "Papers.arxiv_1807_02533.AnchoredRep"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.PAnRepHom",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L179-L183"
+          },
+          "snippet": {
+            "line": 179,
+            "text": "structure PAnRepHom {A : CAlg.{u}} (R S : PAnRep.{u, v} A) : Type (max u v) where\n  /-- The underlying anchored-representation morphism. -/\n  toAnRepHom : R.1 ⟶ S.1\n  base_isometry : Isometry toAnRepHom.baseHom\n  hilbert_isometry : Isometry toAnRepHom.hilbertHom"
+          }
+        }
+      }
+    }
+  ]
+}

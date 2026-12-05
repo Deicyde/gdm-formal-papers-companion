@@ -1,0 +1,56 @@
+{
+  "id": "equation-3.11",
+  "kind": "equation",
+  "status": "formalized",
+  "note": "GDM's module doc says: “Section 3, Eq. (3.11) (lines 1172–1175): `modifiedDirichletLFunctionC_neg_natCast_eq`.”",
+  "subject": [
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.2037, 0.44444, 0.59259, 0.02441]
+      },
+      "title": "(3.11)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-3.11@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1201_5490.modifiedDirichletLFunctionC_neg_natCast_eq",
+        "module": "Papers.arxiv_1201_5490.ComplexLValues"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1201_5490.modifiedDirichletLFunctionC_neg_natCast_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L171-L300",
+            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/ComplexLValues.lean"
+          },
+          "snippet": {
+            "line": 171,
+            "text": "theorem modifiedDirichletLFunctionC_neg_natCast_eq {d F : ℕ} (hF : Odd F) (hdF : d ∣ F)\n    (χ : DirichletCharacter ℂ d) {q q_α w : ℂ} (hqF : 1 + q ^ F ≠ 0) (hq : ‖q_α‖ < 1)\n    (hw : ‖w‖ ≤ 1) (hwF : w ^ F ≠ -1) {n : ℕ} (hn : χ 0 = 0 ∨ 0 < n) :\n    modifiedDirichletLFunctionC χ F q q_α w (-(n : ℂ)) =\n      modifiedDirichletEulerPolyC χ q q_α w n 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

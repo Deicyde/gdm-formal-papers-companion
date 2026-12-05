@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2309_10721.cyclePointMeasure",
+        "module": "Papers.arxiv_2309_10721.CyclePointMeasure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2309_10721.cyclePointMeasure",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L222-L229"
+          },
+          "snippet": {
+            "line": 222,
+            "text": "def cyclePointMeasure (n : ℕ) (σ : Equiv.Perm (Fin n)) : LocallyFiniteMeasure CycleSpace :=\n  if hn : 0 < n then\n    ∑ k ∈ (Finset.Icc 1 n).attach,\n      ∑ tup ∈ (canonCycleTuples σ (Finset.mem_Icc.mp k.2).1).attach,\n        LocallyFiniteMeasure.dirac\n          (normCycleSpace n hn (Finset.mem_Icc.mp k.2).1 tup.1\n            ((mem_canonCycleTuples_iff σ (Finset.mem_Icc.mp k.2).1 tup.1).mp tup.2).2)\n  else 0"
+          }
+        }
+      }
+    }
+  ]
+}

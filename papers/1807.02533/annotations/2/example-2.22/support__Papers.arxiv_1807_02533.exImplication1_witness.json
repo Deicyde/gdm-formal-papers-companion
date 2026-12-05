@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Example 2.12, Example 2.14, Example 2.17, Example 2.22: `cpOfPositiveFunctional`, `ocpHom_complex_iff`, `tracialCP`, `tracial_any_morphism`, `exImplication1_witness`, `exImplication2_witness`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.exImplication1_witness",
+        "module": "Papers.arxiv_1807_02533.OCP"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.exImplication1_witness",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L611-L660"
+          },
+          "snippet": {
+            "line": 611,
+            "text": "theorem exImplication1_witness :\n    let A := CAlg.of (CStarMatrix (Fin 2) (Fin 2) ℂ)\n    ∃ (X Y : OpSt.{0, 0} A) (T : X ⟶ Y),\n      ¬ (∀ M : A, adjointActionCP T.toOCPHom.toCLM (X.1.map M) = Y.1.map M) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.canonical_kHypercatMandel",
+        "module": "Papers.arxiv_1910_08180.MandelParameter"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.canonical_kHypercatMandel",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L240-L247"
+          },
+          "snippet": {
+            "line": 240,
+            "text": "theorem canonical_kHypercatMandel {k j : ℕ} (hk : 1 ≤ k) (hjk : j < k) {x : ℝ} (hx : 0 < x) :\n    kHypercatMandel (![] : Fin 0 → ℝ) (![] : Fin 0 → ℝ) k j x =\n      x * (kHypercatNorm (![] : Fin 0 → ℝ) (![] : Fin 0 → ℝ) k ((j + 2 * k - 2) % k) x /\n          kHypercatNorm (![] : Fin 0 → ℝ) (![] : Fin 0 → ℝ) k ((j + k - 1) % k) x -\n        kHypercatNorm (![] : Fin 0 → ℝ) (![] : Fin 0 → ℝ) k ((j + k - 1) % k) x /\n          kHypercatNorm (![] : Fin 0 → ℝ) (![] : Fin 0 → ℝ) k j x) := by"
+          }
+        }
+      }
+    }
+  ]
+}

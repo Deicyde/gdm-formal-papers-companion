@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.prop_has_a",
+        "module": "Papers.arxiv_1603_03138.Inversions"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.prop_has_a"
+          },
+          "destination": {
+            "fragment": "L480-L491"
+          },
+          "snippet": {
+            "line": 480,
+            "text": "theorem prop_has_a {w s t : W} (hs : cs.IsReflection s) (ht : cs.IsReflection t)\n    (hne : s ≠ t) (hord : orderOf (s * t) ≠ 0) (a : ReducedWord cs w) :\n    2 ≤ (rhoWord s t).length ∧\n      2 ≤ (rhoWord t s).length ∧\n      ∀ (f₁ f₂ : Fin (rhoWord s t).length ↪o Fin (cs.leftInvSeq a.1).length),\n        (∀ r, (rhoWord s t).get r = (cs.leftInvSeq a.1).get (f₁ r)) →\n        (∀ r, (rhoWord s t).get r = (cs.leftInvSeq a.1).get (f₂ r)) →\n        f₁ = f₂ := by"
+          }
+        }
+      }
+    }
+  ]
+}

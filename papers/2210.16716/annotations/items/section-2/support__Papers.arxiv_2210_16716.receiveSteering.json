@@ -1,0 +1,25 @@
+{
+  "note": "GDM's module doc says: “`\\label{atar}`: `steeringVec`, `transmitSteering`, `receiveSteering`.” GDM's correspondence table lists it as: Section II (Eqs. (2)–(8)).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.receiveSteering",
+        "module": "Papers.arxiv_2210_16716.SystemModel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.receiveSteering"
+          },
+          "destination": {
+            "fragment": "L150-L151"
+          },
+          "snippet": {
+            "line": 150,
+            "text": "noncomputable def receiveSteering (NS : ℕ) (theta : ℝ) : Fin NS → ℂ :=\n  steeringVec NS theta"
+          }
+        }
+      }
+    }
+  ]
+}

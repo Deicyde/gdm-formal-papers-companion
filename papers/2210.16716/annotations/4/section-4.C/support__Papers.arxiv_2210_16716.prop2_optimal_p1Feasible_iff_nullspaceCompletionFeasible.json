@@ -1,0 +1,28 @@
+{
+  "note": "GDM's module doc says: “Section IV-C (`\\label{prop2}`, `\\eqref{P1_opt}`): `exists_isMaxOn_p1Feasible`, `prop2_optimal_p1Feasible_iff_nullspaceCompletionFeasible`, `exists_prop2_optimal_p1Feasible_of_slater`, `dualOptCovZeroExt_optimal_of_posDef`, `dualOptCovZeroExt_p1Feasible_optimal_of_posDef`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_16716.prop2_optimal_p1Feasible_iff_nullspaceCompletionFeasible",
+        "module": "Papers.arxiv_2210_16716.ParetoAndDuality"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_16716.prop2_optimal_p1Feasible_iff_nullspaceCompletionFeasible",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L284-L327",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/ParetoAndDuality.lean"
+          },
+          "snippet": {
+            "line": 284,
+            "text": "theorem prop2_optimal_p1Feasible_iff_nullspaceCompletionFeasible {NID NEH M L : ℕ} (NS : ℕ)\n    (hNS : 1 < NS) (hL : 0 < L)\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    {theta : ℝ} (hcos : Real.cos theta ≠ 0) {alpha : ℂ} (halpha : alpha ≠ 0)\n    {sigmaSSq sigmaIDSq P GammaEH GammaS : ℝ}\n    (hsigmaS : 0 < sigmaSSq) (hsigmaID : 0 < sigmaIDSq) (hGammaS : 0 < GammaS)\n    (hill_all : ∀ S ∈ p1SchurFeasible NS H_EH theta alpha L sigmaSSq P GammaEH GammaS,\n      0 < (((targetResponse NS M theta)ᴴ * targetResponse NS M theta * S).trace).re)\n    {lam_star nu_star : ℝ} {Z_star : Matrix (Fin 2) (Fin 2) ℂ}\n    (hd : (lam_star, nu_star, Z_star) ∈ p1DualDomain NS H_ID H_EH theta)\n    (hgap : p1DualFunc NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P GammaEH GammaS\n      lam_star nu_star Z_star =\n      p1OptVal NS H_ID H_EH theta alpha L sigmaSSq sigmaIDSq P GammaEH GammaS) :\n    let hDh := isHermitian_compositeMatrix NS H_EH theta lam_star nu_star hd.2.2.1.isHermitian\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

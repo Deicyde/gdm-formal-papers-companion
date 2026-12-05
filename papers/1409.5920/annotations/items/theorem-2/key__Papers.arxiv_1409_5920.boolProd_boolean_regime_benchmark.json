@@ -1,0 +1,50 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.17756, 0.58502, 0.64161, 0.30724]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.17756, 0.16077, 0.64161, 0.22306]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.boolProd_boolean_regime_benchmark",
+        "module": "Papers.arxiv_1409_5920.OrderCharacterizations"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.boolProd_boolean_regime_benchmark",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L907-L922"
+          },
+          "snippet": {
+            "line": 907,
+            "text": "theorem boolProd_boolean_regime_benchmark :\n    Nat.card (Bool × Bool) = 4 ∧\n      (∃ y z : JoinIrred (Bool × Bool), Incomp y z) ∧\n      ComplementedLattice (Bool × Bool) ∧\n      IsForestLike (JoinIrred (Bool × Bool)) ∧\n      (sharpOp : Bool × Bool → Bool × Bool → Bool × Bool) = (· ⊓ ·) ∧\n      (dollarOp : Bool × Bool → Bool × Bool → Bool × Bool) = (· ⊓ ·) := by"
+          }
+        }
+      }
+    }
+  ]
+}

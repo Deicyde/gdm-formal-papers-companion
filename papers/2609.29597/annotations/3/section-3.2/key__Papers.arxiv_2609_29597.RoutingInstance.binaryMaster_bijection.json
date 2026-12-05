@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.binaryMaster_bijection",
+        "module": "Papers.arxiv_2609_29597.MasterAndDabia"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.binaryMaster_bijection",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L370-L381"
+          },
+          "snippet": {
+            "line": 370,
+            "text": "noncomputable def binaryMaster_bijection [DecidableEq C] (I : RoutingInstance C)\n    (pool : Finset (List C)) (hpool : ∀ r ∈ pool, I.IsFeasibleRoute r) :\n    {lam : pool → ℝ // I.IsBinaryMasterFeasible pool lam} ≃\n      {S : Finset (List C) // S ⊆ pool ∧ I.IsFeasibleSolution S} where\n  toFun x := ⟨selectedRoutesOfBinary pool x.1,\n    (I.isFeasibleSolution_selectedRoutesOfBinary hpool x.2).1,\n    (I.isFeasibleSolution_selectedRoutesOfBinary hpool x.2).2.1⟩\n  invFun y := ⟨binaryOfSelectedRoutes pool y.1,\n    (I.isBinaryMasterFeasible_binaryOfSelectedRoutes y.2.1 y.2.2).1⟩\n  left_inv x := Subtype.ext (binaryOfSelectedRoutes_selectedRoutesOfBinary\n    (I.isBinaryMasterFeasible_iff.1 x.2).1)\n  right_inv y := Subtype.ext (selectedRoutesOfBinary_binaryOfSelectedRoutes y.2.1)"
+          }
+        }
+      }
+    }
+  ]
+}

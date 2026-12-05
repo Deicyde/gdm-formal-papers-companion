@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.kHypercatPhotonProb",
+        "module": "Papers.arxiv_1910_08180.StatisticalProperties"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.kHypercatPhotonProb",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L78-L79"
+          },
+          "snippet": {
+            "line": 78,
+            "text": "def kHypercatPhotonProb {p q : ℕ} (α : Fin p → ℝ) (β : Fin q → ℝ) (k j m : ℕ) (z : ℂ) : ℝ :=\n  ‖⟪fockKet m, kHypercat α β k j z⟫_ℂ‖ ^ 2"
+          }
+        }
+      }
+    }
+  ]
+}

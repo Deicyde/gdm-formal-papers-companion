@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…StrongTrans` promotion of `Upsilon : StateFunctor ⟶ OpStFunctor` (Remark 7.3).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.upsilonStrongTrans",
+        "module": "Papers.arxiv_1807_02533.GNSComparison"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.upsilonStrongTrans",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L772-L779"
+          },
+          "snippet": {
+            "line": 772,
+            "text": "noncomputable def upsilonStrongTrans :\n    Oplax.StrongTrans StateFunctor.toOplaxFunctor' OpStFunctor.{0, 0}.toOplaxFunctor' :=\n  strongTransOfStrictNatTrans (F := OpStFunctor.{0, 0}) (G := StateFunctor)\n    (fun A ↦ (upsilon A.unop).toCatHom)\n    (fun {A B} f ↦ by\n      apply Cat.ext\n      rw [Cat.Hom.comp_toFunctor, Cat.Hom.comp_toFunctor]\n      exact upsilon_natural f.unop)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

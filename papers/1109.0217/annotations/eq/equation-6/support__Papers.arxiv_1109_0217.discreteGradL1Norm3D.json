@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Initialization (Eq. (6), lines 375–395) and Section IV (line 590): `IsBinaryImage`, `HasUnitDynamicRange`, `gridStepNext`, `discreteGradGrid`, `discreteGradL1NormGrid`, `discreteGrad2D`, `discreteGradL1Norm2D`, `discreteGradL1Norm3D`, `initialBoundarySetGrid`, `initialBoundarySet2D`, `initialBoundarySet3D`.” GDM's formalization note: ### 2. Initial-Step ($i = 0$) Candidate-Boundary Cardinality Non-Monotonicity (Eq. (6), Eq. (13), and Theorem 1, lines 391, 468, 546–559)",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.discreteGradL1Norm3D",
+        "module": "Papers.arxiv_1109_0217.Thresholding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.discreteGradL1Norm3D",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L182-L185"
+          },
+          "snippet": {
+            "line": 182,
+            "text": "def discreteGradL1Norm3D {n₁ n₂ n₃ : ℕ} (f : Fin n₁ × Fin n₂ × Fin n₃ → ℝ)\n    (p : Fin n₁ × Fin n₂ × Fin n₃) : ℝ :=\n  |f (gridStepNext p.1, p.2.1, p.2.2) - f p| + |f (p.1, gridStepNext p.2.1, p.2.2) - f p| +\n    |f (p.1, p.2.1, gridStepNext p.2.2) - f p|"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

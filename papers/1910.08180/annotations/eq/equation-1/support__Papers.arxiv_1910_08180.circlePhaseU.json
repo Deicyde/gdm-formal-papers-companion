@@ -1,0 +1,29 @@
+{
+  "note": "GDM's module doc says: “Appendix A (Eqs. A1--A2): `CircleHilbertSpace`, `circlePhaseU`, `circleNumberOp`, `not_memℓp_circlePhaseSeries`, `peggBarnettState`, `orthonormal_peggBarnettState`, `peggBarnettState_resolution_of_identity`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.circlePhaseU",
+        "module": "Papers.arxiv_1910_08180.HypergeomSpecializations"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.circlePhaseU",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L767-L776",
+            "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/HypergeomSpecializations.lean"
+          },
+          "snippet": {
+            "line": 767,
+            "text": "def circlePhaseU : CircleHilbertSpace ≃ₗᵢ[ℂ] CircleHilbertSpace where\n  toFun ψ := ⟨fun n ↦ ψ (n + 1), memℓp_int_shift 1 ψ⟩\n  invFun ψ := ⟨fun n ↦ ψ (n - 1), by\n    have h : (fun n : ℤ ↦ ψ (n - 1)) = fun n ↦ ψ (n + -1) := funext fun n ↦ by rw [sub_eq_add_neg]\n    change Memℓp _ 2; rw [h]; exact memℓp_int_shift (-1) ψ⟩\n  left_inv ψ := by ext n; exact congrArg ψ (sub_add_cancel n 1)\n  right_inv ψ := by ext n; exact congrArg ψ (add_sub_cancel_right n 1)\n  map_add' _ _ := by ext; rfl\n  map_smul' _ _ := by ext; rfl\n  norm_map' ψ := norm_int_shift_eq 1 ψ",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

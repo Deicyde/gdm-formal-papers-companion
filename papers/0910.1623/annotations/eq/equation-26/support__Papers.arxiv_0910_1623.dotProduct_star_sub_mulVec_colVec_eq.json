@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Appendix B (lines 256–338, equations (17)–(27)): `onSupportPart`, `offSupportPart`, `vecL1NormCompl_add_of_support_split`, `norm_toLp2_residual_perturbation_split`, `modBpdnObj_perturbation_sub_eq`, `maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_maxOffSupportCorr`, `norm_dotProduct_star_mulVec_le_linfty_opNorm`,…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0910_1623.dotProduct_star_sub_mulVec_colVec_eq",
+        "module": "Papers.arxiv_0910_1623.GlobalRecovery"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0910_1623.dotProduct_star_sub_mulVec_colVec_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L658-L683"
+          },
+          "snippet": {
+            "line": 658,
+            "text": "theorem dotProduct_star_sub_mulVec_colVec_eq [Fintype I] [DecidableEq I]\n    [Fintype J] [DecidableEq J] {A : Matrix I J 𝕜} {T Δ : Finset J} {γ : ℝ}\n    {y : I → 𝕜} {bTilde g : J → 𝕜}\n    (hb : ∀ j ∉ T ∪ Δ, bTilde j = 0)\n    (hres : colSubmatrix A (T ∪ Δ) *ᵥ (genieLSOn A (T ∪ Δ) y - vecSub (T ∪ Δ) bTilde) =\n      (γ : 𝕜) • ((projComplMatrix A T * colSubmatrix A Δ * (schurComplMatrix A T Δ)⁻¹) *ᵥ\n        vecSub Δ g))\n    (ω : J) :\n    dotProduct (star (colVec A ω)) (y - A *ᵥ bTilde) =\n      dotProduct (star (colVec A ω)) (y - colSubmatrix A (T ∪ Δ) *ᵥ genieLSOn A (T ∪ Δ) y) +\n        (γ : 𝕜) * dotProduct (star (offSupportERCVec A T Δ ω)) (vecSub Δ g) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

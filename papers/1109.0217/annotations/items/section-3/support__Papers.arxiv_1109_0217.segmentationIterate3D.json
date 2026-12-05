@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README says: “[`Papers/arxiv_1109_0217/Segmentation.lean`](Papers/arxiv_1109_0217/Segmentation.lean) — Section III (Eq. (14), Algorithm 1, Theorem 1): Step (iii) boundary-masked tight-frame update (`boundaryMaskMatrix`, `maskedFrameUpdate`), Algorithm 1 full iteration (`segmentationStep`, `segmentationIterateFrom`, `segmentationIte…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.segmentationIterate3D",
+        "module": "Papers.arxiv_1109_0217.Segmentation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.segmentationIterate3D",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L220-L224",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1109.0217/Papers/arxiv_1109_0217/Segmentation.lean"
+          },
+          "snippet": {
+            "line": 220,
+            "text": "noncomputable def segmentationIterate3D {M : Type*} [Fintype M] {n₁ n₂ n₃ : ℕ}\n    (A : Matrix M (Fin n₁ × Fin n₂ × Fin n₃) ℝ) (lam : M → ℝ) (ε : ℝ)\n    (f : Fin n₁ × Fin n₂ × Fin n₃ → ℝ) (k : ℕ) :\n    (Fin n₁ × Fin n₂ × Fin n₃ → ℝ) × Finset (Fin n₁ × Fin n₂ × Fin n₃) :=\n  segmentationIterateFrom (initialBoundarySet3D ε f) A lam f k",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

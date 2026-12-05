@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Sec. 2 (Energy Carrier, lines 128–244) & Sec. 4 `Example` (lines 434–642)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2211_14080.HeatCarrier",
+        "module": "Papers.arxiv_2211_14080.CarrierDispatch"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2211_14080.HeatCarrier",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L109-L113"
+          },
+          "snippet": {
+            "line": 109,
+            "text": "@[ext] structure HeatCarrier (K : ℕ) where\n  /-- Discrete temperature levels supported by the heat carrier. -/\n  tempLevels : Fin K → ℝ\n  /-- Baseline reference temperature for sensible enthalpy accounting. -/\n  refTemp : ℝ",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

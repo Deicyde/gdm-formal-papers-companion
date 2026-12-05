@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…nduced bounded Hilbert-space map $L_T : \\mathcal{H}_\\varphi \\to \\mathcal{H}_\\psi$ from a morphism `T : (K, φ) ⟶ (L, ψ)` of OCP maps (Theorem 5.8 step (ii)).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.stineHilbertMap",
+        "module": "Papers.arxiv_1807_02533.StinespringFunctor"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.stineHilbertMap",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L331-L337",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringFunctor.lean"
+          },
+          "snippet": {
+            "line": 331,
+            "text": "noncomputable def stineHilbertMap {A : CAlg.{u}} {X Y : OCP.{u, v} A} (T : X ⟶ Y) :\n    X.map.StinespringSpace →L[ℂ] Y.map.StinespringSpace :=\n  (LinearMap.mkContinuous\n    (Y.map.toStinespringSpace.comp\n      ((TensorProduct.map (LinearMap.id : A →ₗ[ℂ] A) T.toCLM.toLinearMap).comp\n        X.map.toPreStinespring.symm.toLinearMap))\n    ‖T.toCLM‖ (stinePreHilbert_norm_le T)).fromCompletion",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

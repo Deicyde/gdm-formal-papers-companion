@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “Theorem 3.6(5) (`\\label{Irrrep1}`, `main.tex` line 499)” GDM's correspondence table lists it as: Theorem 3.6(1)–(5) (L487–553) & FP (L578).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2103_00698.twistedSimpleClosedQuotEquiv",
+        "module": "Papers.arxiv_2103_00698.TwistedSimpleModules"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2103_00698.twistedSimpleClosedQuotEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L449-L494"
+          },
+          "snippet": {
+            "line": 449,
+            "text": "noncomputable def twistedSimpleClosedQuotEquiv\n    (c : Path (@WeightedRoseQuiver.base n) WeightedRoseQuiver.base)\n    {f : Polynomial K} (hf : IsConstOneIrreducible f)\n    (p : anickRoseSubalgebra K hn) :\n    TwistedSimpleClosedModule K hn c f p ≃ₗ[\n        RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver n)]\n      (RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver n) ⧸\n        Submodule.span (RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver n))\n          {Polynomial.aeval ((anickRoseAutomorphism hn p.2).symm (realPath (k := K) c)) f}) := by\n  let R := RowFiniteLeavittPathAlgebra K (WeightedRoseQuiver n)\n  let φ := anickRoseAutomorphism hn p.2\n  let π : R →ₗ[R] TwistedSimpleClosedModule K hn c f p :=\n    LinearMap.toSpanSingleton R (TwistedSimpleClosedModule K hn c f p)\n      (twistedSimpleClosedGen K hn c f p)\n  have hsurj : Function.Surjective π := fun y ↦ by\n    obtain ⟨r, rfl⟩ := exists_lpa_smul_twistedSimpleClosedGen y\n    exact ⟨r, by simp [π]⟩\n  obtain ⟨_, hf0⟩ := isConstOneIrreducible_iff.mp hf\n  have hker : LinearMap.ker π =\n      Submodule.span R {Polynomial.aeval (φ.symm (realPath (k := K) c)) f} := by\n    ext r\n    rw [LinearMap.mem_ker, LinearMap.toSpanSingleton_apply, Submodule.mem_span_singleton]\n    have hsmul : r • twistedSimpleClosedGen K hn c f p = 0 ↔\n        (φ r : LPAUnitization K (WeightedRoseQuiver n)) • simpleClosedGen K c f = 0 := by\n      rw [twistedSimpleClosedGen_def, Algebra.TwistModule.smul_of]\n      change Algebra.TwistModule.of φ.toAlgHom (SimpleClosedModule K c f)\n          ((φ r : R) • simpleClosedGen K c f) = 0 ↔ _\n      rw [lpa_smul_simpleClosedModule_def]\n      constructor\n      · intro h\n        have h' := congrArg\n          (Algebra.TwistModule.of φ.toAlgHom (SimpleClosedModule K c f)).symm h\n        simpa using h'\n      · intro h\n        rw [h, map_zero]\n    have hev : Polynomial.aeval (φ.symm (realPath (k := K) c)) f =\n        φ.symm (evalClosedPathVal K c f) := by\n      rw [evalClosedPathVal_weightedRose_eq_aeval]\n      exact Polynomial.aeval_algHom_apply φ.symm.toAlgHom (realPath (k := K) c) f\n    rw [hsmul, hev, lpa_smul_simpleClosedGen_eq_zero_iff c hf0,\n      vertex_weightedRose_base_eq_one, mul_one]\n    refine ⟨fun ⟨b, hb⟩ ↦ ⟨φ.symm b, ?_⟩, fun ⟨b, hb⟩ ↦ ⟨φ b, ?_⟩⟩\n    · rw [smul_eq_mul, ← map_mul, hb, φ.symm_apply_apply]\n    · rw [smul_eq_mul] at hb\n      rw [← φ.apply_symm_apply (evalClosedPathVal K c f), ← map_mul, hb]\n  exact (π.quotKerEquivOfSurjective hsurj).symm.trans (Submodule.quotEquivOfEq _ _ hker)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

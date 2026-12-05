@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “`\\label{ls:adaptive}` and `\\eqref{deq:fixed.steps}`–`\\eqref{deq:iterations}` (Section 5, lines 385–406 & 426): `Papers.arxiv_2507_17272.adaptiveTrialStepsize`, `Papers.arxiv_2507_17272.adaptiveTrialStepsize_minimizes_quad`, `Papers.arxiv_2507_17272.adaptiveTestPred`, `Papers.arxiv_2507_17272.adaptiveBacktrackIndex`, `…” GDM's correspondence table lists it as: Section 4 (The optimization problem) & Section 5 (Algorithm 1); Section 5 (Armijo backtracking) & Subsection 5.1; Section 5 (Adaptive stepsize, Remark 1, Diminishing stepsize) & Subsection 5.2.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2507_17272.IsAdaptiveFWTrajectoryOn",
+        "module": "Papers.arxiv_2507_17272.AdaptiveConvergence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2507_17272.IsAdaptiveFWTrajectoryOn",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L381-L387",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2507.17272/Papers/arxiv_2507_17272/AdaptiveConvergence.lean"
+          },
+          "snippet": {
+            "line": 381,
+            "text": "def IsAdaptiveFWTrajectoryOn {n : ℕ} (C : Set (EuclideanSpace ℝ (Fin n)))\n    (f : EuclideanSpace ℝ (Fin n) → ℝ)\n    (p : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin n)) (L₀ : ℝ)\n    (x : ℕ → EuclideanSpace ℝ (Fin n)) (Lseq : ℕ → ℝ) : Prop :=\n  IsLinearOracleOn C f p ∧ x 0 ∈ C ∧ Lseq 0 = L₀ ∧\n    ∀ k, Lseq (k + 1) = adaptiveNextLipschitz f p (Lseq k) (x k) ∧\n      x (k + 1) = fwStep p (x k) (adaptiveStepsize f p (Lseq k) (x k))"
+          }
+        }
+      }
+    }
+  ]
+}

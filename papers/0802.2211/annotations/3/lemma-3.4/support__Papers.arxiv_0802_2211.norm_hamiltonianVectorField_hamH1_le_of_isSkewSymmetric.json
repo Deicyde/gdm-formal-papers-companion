@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…niform `N`-independent bound on `X_{H₁}` on the skew-symmetric periodic subspace for `1 / 2 < s < 5 / 2` (Lemma 3.4 `(3.50)` `\\label{p.f.1}`, DBC case).”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.norm_hamiltonianVectorField_hamH1_le_of_isSkewSymmetric",
+        "module": "Papers.arxiv_0802_2211.LatticeNonlinearitySmoothness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.norm_hamiltonianVectorField_hamH1_le_of_isSkewSymmetric",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L552-L574"
+          },
+          "snippet": {
+            "line": 552,
+            "text": "theorem norm_hamiltonianVectorField_hamH1_le_of_isSkewSymmetric (N : ℕ) {s : ℝ}\n    (hs1 : 1 / 2 < s) (hs2 : s < 5 / 2) (α : ℝ) {z : PhaseSpace N s 0}\n    (hz : IsSkewSymmetric z) :\n    ‖(phaseSymplecticForm N s 0).hamiltonianVectorField (hamH1 α) z‖ ≤\n      cubicDBCHamConst s * |α| * ‖z‖ ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “Lemma 5.4 part (a)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1807_02533.quotLiftLeft_existsUnique",
+        "module": "Papers.arxiv_1807_02533.StinespringFunctor"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1807_02533.quotLiftLeft_existsUnique"
+          },
+          "destination": {
+            "fragment": "L92-L101"
+          },
+          "snippet": {
+            "line": 92,
+            "text": "theorem quotLiftLeft_existsUnique {X Y : Type*}\n    [AddCommGroup X] [Module ℂ X] [TopologicalSpace X]\n    [AddCommGroup Y] [Module ℂ Y] [TopologicalSpace Y]\n    (N : Submodule ℂ X) (f : X →L[ℂ] Y) (hf : ∀ x ∈ N, f x = 0) :\n    ∃! g : X ⧸ N →L[ℂ] Y, g.comp N.mkQL = f := by"
+          }
+        }
+      }
+    }
+  ]
+}

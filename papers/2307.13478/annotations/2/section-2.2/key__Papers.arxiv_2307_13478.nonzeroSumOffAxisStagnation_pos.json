@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “Positive off-axis equilateral stagnation point $p_3 = \\left(\\frac{1 - 2\\gamma}{2}, \\frac{\\sqrt{3}}{2}\\right)$ (Section 2.2)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2307_13478.nonzeroSumOffAxisStagnation_pos",
+        "module": "Papers.arxiv_2307_13478.NonzeroCirculation"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2307_13478.nonzeroSumOffAxisStagnation_pos",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L655-L656",
+            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2307.13478/Papers/arxiv_2307_13478/NonzeroCirculation.lean"
+          },
+          "snippet": {
+            "line": 655,
+            "text": "noncomputable def nonzeroSumOffAxisStagnation_pos (γ : ℝ) : ℝ × ℝ :=\n  ((1 - 2 * γ) / 2, √3 / 2)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

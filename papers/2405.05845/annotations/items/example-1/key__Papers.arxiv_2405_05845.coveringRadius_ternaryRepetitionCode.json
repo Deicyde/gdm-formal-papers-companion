@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “**Example 1** & **Sections IV.1–IV.3**: Entire space $\\mathbb{F}_3^i$, ternary repetition code (`TauCeti.repetitionCode`) + Note 2, and $[4, 2]_3$ Hamming code (`Matrix.generatedBy`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2405_05845.coveringRadius_ternaryRepetitionCode",
+        "module": "Papers.arxiv_2405_05845.TernaryRepetitionHamming"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2405_05845.coveringRadius_ternaryRepetitionCode",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L382-L399"
+          },
+          "snippet": {
+            "line": 382,
+            "text": "theorem coveringRadius_ternaryRepetitionCode (i : ℕ) :\n    TauCeti.coveringRadius (ternaryRepetitionCode i) = 2 * i / 3 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

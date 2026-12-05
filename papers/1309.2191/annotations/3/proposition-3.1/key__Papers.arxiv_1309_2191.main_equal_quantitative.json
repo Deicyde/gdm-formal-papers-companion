@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Quantitative Proposition 3.1 (`main.tex:199–205, 260–345`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.main_equal_quantitative",
+        "module": "Papers.arxiv_1309_2191.MainEqual"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.main_equal_quantitative"
+          },
+          "destination": {
+            "fragment": "L630-L755"
+          },
+          "snippet": {
+            "line": 630,
+            "text": "theorem main_equal_quantitative {M : Type*} [AddCommGroup M] [DecidableEq M]\n    {h m : ℕ} (hh : 1 ≤ h) (hm : 2 ≤ m) {α : ℚ} (hα : 0 < α)\n    (A : Finset M) (B : Fin h → Finset M)\n    (hA : A.card = m) (hB : ∀ i : Fin h, ((A + B i).card : ℝ) ≤ (α : ℝ) * (m : ℝ)) :\n    ((A + Finset.univ.sum B).card : ℝ) ≤\n      (1 + mainErrorTerm h m) *\n        (((1 - 1 / (h : ℝ)) ^ (h - 1) / (h : ℝ)) * (α : ℝ) ^ h *\n          (m : ℝ) ^ (2 - (1 : ℝ) / (h : ℝ))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

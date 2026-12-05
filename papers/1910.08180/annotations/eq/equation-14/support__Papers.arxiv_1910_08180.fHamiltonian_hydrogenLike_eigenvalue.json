@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1910_08180.fHamiltonian_hydrogenLike_eigenvalue",
+        "module": "Papers.arxiv_1910_08180.HypergeomSpecializations"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1910_08180.fHamiltonian_hydrogenLike_eigenvalue",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L704-L715"
+          },
+          "snippet": {
+            "line": 704,
+            "text": "theorem fHamiltonian_hydrogenLike_eigenvalue (ω : ℝ) (n : ℕ) :\n    fHamiltonian ω (fun m ↦ (hypergeomDeformation ![(2 : ℝ), 2] ![(3 : ℝ)] m : ℂ))\n        ⟨fockKet n, fockKet_mem_fHamiltonian_domain ω _ n⟩ =\n      ((ω * (1 - 1 / ((n : ℝ) + 1) ^ 2) : ℝ) : ℂ) • fockKet n := by"
+          }
+        }
+      }
+    }
+  ]
+}

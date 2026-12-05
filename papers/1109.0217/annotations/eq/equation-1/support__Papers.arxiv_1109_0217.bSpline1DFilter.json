@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Piecewise linear B-spline tight frame (Eqs. (1)–(2), lines 218–256): `bSpline1DFilter`, `bSpline1DAnalysisMatrix`, `isTightFrameAnalysis_bSpline1DAnalysisMatrix`, `bSpline2DAnalysisMatrix`, `isTightFrameAnalysis_bSpline2DAnalysisMatrix`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1109_0217.bSpline1DFilter",
+        "module": "Papers.arxiv_1109_0217.Shrinkage"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1109_0217.bSpline1DFilter",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L382-L390"
+          },
+          "snippet": {
+            "line": 382,
+            "text": "noncomputable def bSpline1DFilter (n : ℕ) (k : Fin 3) : Matrix (Fin n) (Fin n) ℝ :=\n  Matrix.of fun r c ↦\n    let a : ℝ := if c = bSplineStepPrev r then 1 else 0\n    let b : ℝ := if c = r then 1 else 0\n    let d : ℝ := if c = bSplineStepNext r then 1 else 0\n    match k with\n    | ⟨0, _⟩ => (1 / 4) * (a + 2 * b + d)\n    | ⟨1, _⟩ => (Real.sqrt 2 / 4) * (a - d)\n    | ⟨2, _⟩ => (1 / 4) * (-a + 2 * b - d)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

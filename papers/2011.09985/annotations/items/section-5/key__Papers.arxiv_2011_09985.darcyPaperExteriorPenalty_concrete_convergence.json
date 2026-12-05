@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “Section 5 (benchmark & prior)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.darcyPaperExteriorPenalty_concrete_convergence",
+        "module": "Papers.arxiv_2011_09985.DarcyBenchmark"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.darcyPaperExteriorPenalty_concrete_convergence",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1402-L1427",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/DarcyBenchmark.lean"
+          },
+          "snippet": {
+            "line": 1402,
+            "text": "theorem darcyPaperExteriorPenalty_concrete_convergence {L Mf : ℕ} {μ : ℝ} (hμ : 0 < μ)\n    (ε f_c : ℝ) (wells : Fin L → EuclideanSpace ℝ (Fin 2))\n    (mSamples : Fin Mf → darcyDomain →ᵇ ℝ) (zBar : EuclideanSpace ℝ (Fin L))\n    (η zMin zMax β α : ℝ) {zSeq : ℕ → EuclideanSpace ℝ (Fin L)}\n    {zStar : EuclideanSpace ℝ (Fin L)}\n    (hz_box : ∀ k l, zSeq k l ∈ Set.Icc zMin zMax)\n    (hmin : ∀ k, IsMinOn\n      (penalizedObj (fun z => darcyObjective zBar z + darcyPenalty η z)\n        (darcySAASmoothChanceGap hμ ε f_c wells mSamples β α) (darcyGammaSchedule k))\n      {z : EuclideanSpace ℝ (Fin L) | ∀ l : Fin L, z l ∈ Set.Icc zMin zMax} (zSeq k))\n    (hfeas : ∃ z : EuclideanSpace ℝ (Fin L),\n      (∀ l : Fin L, z l ∈ Set.Icc zMin zMax) ∧\n        darcySAASmoothChanceGap hμ ε f_c wells mSamples β α z ≤ 0)\n    (htend : Tendsto zSeq atTop (𝓝 zStar)) :\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

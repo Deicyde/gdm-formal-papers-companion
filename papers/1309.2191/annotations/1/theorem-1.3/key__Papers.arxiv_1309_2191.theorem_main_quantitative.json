@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “Quantitative Theorem 1.3 (`main.tex:119–126, 210–229`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1309_2191.theorem_main_quantitative",
+        "module": "Papers.arxiv_1309_2191.MainTheorem"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1309_2191.theorem_main_quantitative"
+          },
+          "destination": {
+            "fragment": "L128-L284"
+          },
+          "snippet": {
+            "line": 128,
+            "text": "theorem theorem_main_quantitative {M : Type*} [AddCommGroup M] [DecidableEq M]\n    {h m : ℕ} (hh : 1 ≤ h) (hm : 2 ≤ m) (α : Fin h → ℝ) (hα : ∀ i : Fin h, 0 < α i)\n    (A : Finset M) (B : Fin h → Finset M)\n    (hA : A.card = m) (hB : ∀ i : Fin h, ((A + B i).card : ℝ) ≤ α i * (m : ℝ)) :\n    ((A + Finset.univ.sum B).card : ℝ) ≤\n      (1 + mainErrorTerm h m) *\n        (((1 - 1 / (h : ℝ)) ^ (h - 1) / (h : ℝ)) * (∏ i : Fin h, α i) *\n          (m : ℝ) ^ (2 - (1 : ℝ) / (h : ℝ))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

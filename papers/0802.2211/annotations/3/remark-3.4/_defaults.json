@@ -1,0 +1,43 @@
+{
+  "id": "remark-3.4",
+  "kind": "remark",
+  "note": "GDM's README says: “**Nyquist-mode strict contraction in the interpolation operator `I` (`Remark 3.4`)** (`BambusiCaratiPenati.tex:1164–1171` `Remark 3.4`, `(3.49)`, `arXiv:0802.2211v1`): Remark `3.4` (`(3.49)`) states `‖I q‖_{s,σ} = ‖q‖_{s,σ}` for all lattice sequences `q`. At the Nyquist mode `k = -(N + 1)`, preserving exact grid inter…” GDM's formalization note: **Nyquist-mode strict contraction in the interpolation operator `I` (`Remark 3.4`)** (`BambusiCaratiPenati.tex:1164–1171` `Remark 3.4`, `(3.49)`, `arXiv:0802.2211v1`): Remark `3.4` (`(3.49)`) states `‖I q‖_{s,σ} = ‖q‖_{s,σ}` for all lattice sequences `q`. At the Nyquist mode `k = -(N + 1)`, preserving exact grid interpolation `(R ∘ I)(q) = q` (`evalAnalytic_interpSeq`) scales the continuous trigonometric coefficient by `√(μ / 2)` rather than `√μ` (reflecting the `√2` normalization ratio between the discrete Nyquist cosine and the continuous cosine basis), so a pure Nyquist mode satisfies `‖I q‖_{s,σ} = ‖q‖_{s,σ} / √2 < ‖q‖_{s,σ}`. The formalization proves the general contraction `‖I q‖_{s,σ} ≤ ‖q‖_{s,σ}` (`norm_interpSeq_le`), which suffices for Corollary `3.3`, and exact isometry `‖I q‖_{s,σ} = ‖q‖_{s,σ}` whenever the Nyquist coefficient vanishes (`norm_interpSeq_eq`), including all skew-symmetric DBC sequences (`norm_interpSeq_eq_of_skew`).",
+  "subject": {
+    "location": {
+      "page": 18,
+      "rect": [0.21569, 0.70707, 0.56863, 0.06061]
+    },
+    "title": "Remark 3.4",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "remark-3.4@0"
+      }
+    }
+  },
+  "object": {
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/SobolevInterpolation.lean"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [18]
+      },
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

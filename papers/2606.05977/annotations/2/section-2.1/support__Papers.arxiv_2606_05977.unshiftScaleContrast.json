@@ -1,0 +1,26 @@
+{
+  "note": "GDM's module doc says: “Subsection 2.1, Eqs. `(2.1)`–`(2.2)` (`\\label{eq:exp_coeff_FF}`, `\\label{eq:forward}`): `shiftScaleContrast`, `unshiftScaleContrast`, `shiftScaleContrastEquiv`, `bornDataMatrix`, `bornDataMatrixCLM`, `bornDataMatrix_eq_hilbertSchmidtRepr`, `bornDataMatrix_eq_integral_ball_arg`, `bornDataMatrix_eq_integral_ball`, `born…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2606_05977.unshiftScaleContrast",
+        "module": "Papers.arxiv_2606_05977.BornDataMatrix"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2606_05977.unshiftScaleContrast",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L214-L216"
+          },
+          "snippet": {
+            "line": 214,
+            "text": "def unshiftScaleContrast (R : ℝ) (hR : 0 < R) (c : EuclideanSpace ℝ (Fin 2)) :\n    Lp ℂ 2 MeasureTheory.unitDiskMeasure →L[ℂ] Lp ℂ 2 (volume.restrict (Metric.ball c R)) :=\n  compScaleCLM (inv_pos.mpr hR) (measurePreserving_diskAffineInv hR c)"
+          }
+        }
+      }
+    }
+  ]
+}

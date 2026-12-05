@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Section 3.3 & Appendix D.2 (Theorem 3.1, Propositions 3.3–3.4)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.comp_eq_emptyPFun_iff_of_meetsDomainHyp",
+        "module": "Papers.arxiv_2609_29597.CompositionClosure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.comp_eq_emptyPFun_iff_of_meetsDomainHyp"
+          },
+          "destination": {
+            "fragment": "L393-L407",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/CompositionClosure.lean"
+          },
+          "snippet": {
+            "line": 393,
+            "text": "theorem comp_eq_emptyPFun_iff_of_meetsDomainHyp {f g : ℝ →. ℝ}\n    (hf : IsNDLCF f) (hg : IsNDLCF g) (hH : MeetsDomainHyp f g)\n    (hne_f : f.Dom.Nonempty) (hne_g : g.Dom.Nonempty) :\n    f.comp g = emptyPFun ↔ domUpper f < evalTotal g (domLower g) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (label)"
+      }
+    }
+  }
+}

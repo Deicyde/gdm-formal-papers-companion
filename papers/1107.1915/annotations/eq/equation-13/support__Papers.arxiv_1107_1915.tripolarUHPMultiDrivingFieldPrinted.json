@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “Eqs. (13)–(14) (`preprint_pre.tex:159-172`): `tripolarUHPMultiFingerField`, `tripolarUHPMultiDrivingField`, `tripolarUHPMultiDrivingFieldPrinted`.” GDM's correspondence table lists it as: Section II.A & II.C (`preprint_pre.tex:158–185, 263–270`, Eqs. (13)–(14), (25)). GDM's formalization note: **Discrepancy**: Evaluating the Laurent-drift limit of the multifinger Loewner equation Eq. (13) (`preprint_pre.tex:160`) as $\\tilde{g}_t \\to \\tilde{a}_i$ — as well as the paper's own two-finger specialization in Eqs. (15)–(16) (`preprint_pre.tex:188-193`) — produces $d_j(t)$ in the numerator of the interaction term: $$\\dot{\\tilde{a}}_i = -\\frac{\\pi^2}{8} d_i(t) \\tilde{a}_i + \\frac{\\pi^2}{4}(1 - \\tilde{a}_i^2) \\sum_{\\substack{j=1 \\\\ j \\ne i}}^n \\frac{d_j(t)}{\\tilde{a}_i - \\tilde{a}_j}.$$",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1107_1915.tripolarUHPMultiDrivingFieldPrinted",
+        "module": "Papers.arxiv_1107_1915.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1107_1915.tripolarUHPMultiDrivingFieldPrinted",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L299-L303",
+            "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/Defs.lean"
+          },
+          "snippet": {
+            "line": 299,
+            "text": "noncomputable def tripolarUHPMultiDrivingFieldPrinted {n : ℕ} (d aTilde : Fin n → ℝ)\n    (i : Fin n) : ℝ :=\n  -(π ^ 2 / 8) * d i * aTilde i +\n    (π ^ 2 / 4) * (1 - aTilde i ^ 2) *\n      ∑ j ∈ Finset.univ.erase i, d i / (aTilde i - aTilde j)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (equation number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.isFeasibleSolution_and_objectives_le",
+        "module": "Papers.arxiv_2609_29597.MasterAndDabia"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.isFeasibleSolution_and_objectives_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L968-L983"
+          },
+          "snippet": {
+            "line": 968,
+            "text": "theorem isFeasibleSolution_and_objectives_le {I₁ I₂ : RoutingInstance C}\n    (hI₁ : I₁.IsWellPosed) (hI₂ : I₂.IsWellPosed) (hle : I₁.IsTravelTimeLowerBound I₂)\n    {S : Finset (List C)} (hsol₂ : I₂.IsFeasibleSolution S) :\n    I₁.IsFeasibleSolution S ∧\n      I₁.durationObjective S ≤ I₂.durationObjective S ∧\n      I₁.fleetCostDurationObjective S ≤ I₂.fleetCostDurationObjective S := by"
+          }
+        }
+      }
+    }
+  ]
+}
