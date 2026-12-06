@@ -1,0 +1,28 @@
+{
+  "note": "GDM's docstring says: “…Eswarathasan–Kolokolnikov 2021, *IMA J. Appl. Math.*, DOI `10.1093/imamat/hxab045`, Theorem 4): For `L : ℕ` and nonzero `(α, β, γ)…” (annotations/PaperLib/Geometry/Riemannian/EllipsoidPerturbation.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.Manifold.ek_triaxial_ellipsoid_perturbation",
+        "module": "PaperLib.Geometry.Riemannian.EllipsoidPerturbation"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.Manifold.ek_triaxial_ellipsoid_perturbation"
+          },
+          "destination": {
+            "fragment": "L740-L758",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Geometry/Riemannian/EllipsoidPerturbation.lean"
+          },
+          "snippet": {
+            "line": 740,
+            "text": "theorem ek_triaxial_ellipsoid_perturbation (L : ℕ) (α β γ : ℝ)\n    (hne : α ≠ 0 ∨ β ≠ 0 ∨ γ ≠ 0) :\n    ∃ ε₀ > 0, ∃ K > 0, ∀ ε : ℝ, 0 < ε → ε < ε₀ →\n      (0 < 1 + α * ε ∧ 0 < 1 + β * ε ∧ 0 < 1 + γ * ε) ∧\n      ∀ (hA : 0 < 1 + α * ε) (hB : 0 < 1 + β * ε) (hC : 0 < 1 + γ * ε),\n        ∀ l : ℕ, 1 ≤ l → l ≤ L →\n          ∃ μ : Fin (2 * l + 1) → ℝ,\n            Multiset.ofList (List.ofFn μ) = triaxialEigenvalues α β γ l ∧\n            ∀ j : Fin (2 * l + 1),\n              |laplaceEigenvalue (𝓡 2) (Ellipsoid hA hB hC) (l ^ 2 + j.1) -\n                ((l : ℝ) * ((l : ℝ) + 1) + μ j * ε)| ≤ K * ε ^ 2 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

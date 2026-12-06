@@ -1,0 +1,103 @@
+{
+  "id": "section-6",
+  "kind": "section",
+  "note": "GDM's docstring says: “…S. Hu, Z. Huang, C. Ling, and L. Qi, *J. Symbolic Comput.* 50 (2013), 508–531, §6, and A.…” (annotations/PaperLib/LinearAlgebra/NonnegativeTensor/TraceFormula.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1109.0348v3",
+      "version": "v3",
+      "location": {
+        "page": 12,
+        "rect": [0.11438, 0.33165, 0.76906, 0.02273]
+      },
+      "title": "Section 6",
+      "sha256": "7a58d921466b75af6a6379f8024bc0c3851a2c40220993c32ee0db021eeeb438",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1016/j.jsc.2012.10.001",
+        "URL": "https://arxiv.org/abs/1109.0348v3",
+        "author": [
+          {
+            "family": "Hu",
+            "given": "Shenglong"
+          },
+          {
+            "family": "Huang",
+            "given": "Zheng-Hai"
+          },
+          {
+            "family": "Ling",
+            "given": "Chen"
+          },
+          {
+            "family": "Qi",
+            "given": "Liqun"
+          }
+        ],
+        "container-title": "Journal of Symbolic Computation",
+        "id": "arxiv-1109.0348v3",
+        "issued": {
+          "date-parts": [
+            [2013]
+          ]
+        },
+        "title": "On determinants and eigenvalue theory of tensors"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1109.0348v3",
+        "openalex": "W1656443807"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 325427,
+          "physical_page_count": 33,
+          "region": "section-6@0",
+          "source_id": "arxiv-1109.0348v3"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "Hypermatrix.spectralMoment_eq_shaoQiHuTraceSum",
+        "module": "PaperLib.LinearAlgebra.NonnegativeTensor.TraceFormula"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Hypermatrix.spectralMoment_eq_shaoQiHuTraceSum",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L192-L196",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LinearAlgebra/NonnegativeTensor/TraceFormula.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 192,
+            "text": "theorem spectralMoment_eq_shaoQiHuTraceSum\n    {V : Type*} [Fintype V] [DecidableEq V] [Nonempty V] {r : ℕ} (hr : 2 ≤ r)\n    (A : Hypermatrix r V ℂ) {d : ℕ} (hd : 1 ≤ d) :\n    A.spectralMoment d = ((r - 1 : ℂ) ^ (Fintype.card V - 1)) * A.shaoQiHuTraceSum d :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [12]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (section heading)"
+      }
+    }
+  }
+}

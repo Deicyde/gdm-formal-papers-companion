@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.BooleanFunction.levy_gaussian_le_add_of_isTauRegular",
+        "module": "PaperLib.Combinatorics.BooleanFunction.MultilinearInvariance"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.BooleanFunction.levy_gaussian_le_add_of_isTauRegular"
+          },
+          "destination": {
+            "fragment": "L527-L562"
+          },
+          "snippet": {
+            "line": 527,
+            "text": "theorem levy_gaussian_le_add_of_isTauRegular {d : ℕ} {τ : ℝ} (hτ : 0 ≤ τ)\n    {p : (ι → Bool) → ℝ} (hp_deg : totalDegree p ≤ d) (hp_reg : IsTauRegular τ p)\n    (hV : 0 < cubeVariance p) (u : ℝ) :\n    let δ : ℝ := 4 * (2 : ℝ) ^ d * τ ^ (1 / 5 : ℝ)\n    let σ : ℝ := Real.sqrt (cubeVariance p)\n    (dens {x : ι → Bool | p x ≤ u} : ℝ) ≤\n      (stdGaussianCubeMeasure ι).real\n        {z : ι → ℝ | multilinearEval (fourierCoeff p) z ≤ u + δ * σ} + δ := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 5 (Section 4, label lm:boolean-influence-one)” (annotations/PaperLib/Computability/ProbabilisticProof/GowersInfluence.jsonl, line 8) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "BooleanFunction.gowersBoxDiag_re_boolToZModComplex_le_of_isBoolValued",
+        "module": "PaperLib.Computability.ProbabilisticProof.GowersInfluence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "BooleanFunction.gowersBoxDiag_re_boolToZModComplex_le_of_isBoolValued"
+          },
+          "destination": {
+            "fragment": "L418-L496"
+          },
+          "snippet": {
+            "line": 418,
+            "text": "theorem gowersBoxDiag_re_boolToZModComplex_le_of_isBoolValued {d : ℕ} (hd : 1 ≤ d)\n    {f : (ι → Bool) → ℝ} (hf : IsBoolValued f) :\n    (gowersBoxDiag d (boolToZModComplex f)).re ≤\n      cubeExpect f ^ 2 + ((2 : ℝ) ^ (d - 1) - 1) * maxCoordInf f := by"
+          }
+        }
+      }
+    }
+  ]
+}

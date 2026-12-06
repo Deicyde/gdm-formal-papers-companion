@@ -1,0 +1,71 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/0901.2352v3",
+    "version": "v3",
+    "sha256": "58a57bb85c97e5b2ee358cb43cc6ba7ac68d581da895ee89ff7597f1e15416de",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.4007/annals.2014.179.1.2",
+      "URL": "https://arxiv.org/abs/0901.2352v3",
+      "author": [
+        {
+          "family": "Medvedev",
+          "given": "Alice"
+        },
+        {
+          "family": "Scanlon",
+          "given": "Thomas"
+        }
+      ],
+      "container-title": "Annals of Mathematics",
+      "id": "arxiv-0901.2352v3",
+      "issued": {
+        "date-parts": [
+          [2014]
+        ]
+      },
+      "title": "Invariant varieties for polynomial dynamical systems"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:0901.2352v3",
+      "openalex": "W2129153740"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 870599,
+        "physical_page_count": 99,
+        "source_id": "arxiv-0901.2352v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Dynamics/Polynomial/MedvedevScanlon.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

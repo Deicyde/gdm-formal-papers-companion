@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ReducedPowerMonoid.restrictFinMulEquiv",
+        "module": "PaperLib.Algebra.Group.Pointwise.PowerMonoid.FinitaryRestriction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ReducedPowerMonoid.restrictFinMulEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L271-L286"
+          },
+          "snippet": {
+            "line": 271,
+            "text": "def restrictFinMulEquiv {H K : Type*} [Monoid H] [Monoid K]\n    (f : ReducedPowerMonoid H ≃* ReducedPowerMonoid K) :\n    ReducedFinPowerMonoid H ≃* ReducedFinPowerMonoid K where\n  toFun X := ⟨(f (ReducedFinPowerMonoid.toReducedPowerMonoid X) : Set K),\n    (finite_map_iff_of_mulEquiv f _).mpr X.coe_finite,\n    (f (ReducedFinPowerMonoid.toReducedPowerMonoid X)).one_mem⟩\n  invFun Y := ⟨(f.symm (ReducedFinPowerMonoid.toReducedPowerMonoid Y) : Set H),\n    (finite_map_iff_of_mulEquiv f.symm _).mpr Y.coe_finite,\n    (f.symm (ReducedFinPowerMonoid.toReducedPowerMonoid Y)).one_mem⟩\n  left_inv X := ReducedFinPowerMonoid.toReducedPowerMonoid_injective (f.symm_apply_apply _)\n  right_inv Y := ReducedFinPowerMonoid.toReducedPowerMonoid_injective (f.apply_symm_apply _)\n  map_mul' X₁ X₂ := ReducedFinPowerMonoid.toReducedPowerMonoid_injective (by\n    change f (ReducedFinPowerMonoid.toReducedPowerMonoid (X₁ * X₂)) =\n      f (ReducedFinPowerMonoid.toReducedPowerMonoid X₁) *\n        f (ReducedFinPowerMonoid.toReducedPowerMonoid X₂)\n    rw [map_mul, map_mul])"
+          }
+        }
+      }
+    }
+  ]
+}

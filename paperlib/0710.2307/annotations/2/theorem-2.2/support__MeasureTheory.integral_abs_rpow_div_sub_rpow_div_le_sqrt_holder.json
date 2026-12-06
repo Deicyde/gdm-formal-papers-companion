@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.integral_abs_rpow_div_sub_rpow_div_le_sqrt_holder",
+        "module": "PaperLib.MeasureTheory.Integral.HolderStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.integral_abs_rpow_div_sub_rpow_div_le_sqrt_holder"
+          },
+          "destination": {
+            "fragment": "L595-L632"
+          },
+          "snippet": {
+            "line": 595,
+            "text": "theorem integral_abs_rpow_div_sub_rpow_div_le_sqrt_holder (hpq : p.HolderConjugate q)\n    (hf : AEStronglyMeasurable f μ) (hg : AEStronglyMeasurable g μ)\n    (hfp : Integrable (fun x ↦ |f x| ^ p) μ) (hgq : Integrable (fun x ↦ |g x| ^ q) μ)\n    (hf_pos : 0 < (∫ x, |f x| ^ p ∂μ) ^ (1 / p))\n    (hg_pos : 0 < (∫ x, |g x| ^ q ∂μ) ^ (1 / q)) :\n    ∫ x, |(|f x| ^ p / ((∫ y, |f y| ^ p ∂μ) ^ (1 / p)) ^ p -\n        |g x| ^ q / ((∫ y, |g y| ^ q ∂μ) ^ (1 / q)) ^ q)| ∂μ ≤\n      2 * √(max p q * (1 - (∫ x, |f x * g x| ∂μ) /\n        ((∫ x, |f x| ^ p ∂μ) ^ (1 / p) * (∫ x, |g x| ^ q ∂μ) ^ (1 / q)))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

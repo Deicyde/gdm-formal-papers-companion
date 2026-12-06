@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Romano–Wolf (2007) Algorithm 2.1 starting from a rejection set `R` satisfying `k ≤ #R`.” (annotations/PaperLib/Statistics/MultipleTesting/RomanoWolf.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Statistics.romanoWolfLoop",
+        "module": "PaperLib.Statistics.MultipleTesting.RomanoWolf"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Statistics.romanoWolfLoop"
+          },
+          "destination": {
+            "fragment": "L343-L355"
+          },
+          "snippet": {
+            "line": 343,
+            "text": "noncomputable def romanoWolfLoop (k : ℕ) (T : ι → ℝ) (c : Finset ι → ℝ) (R : Finset ι) :\n    Finset ι :=\n  if k ≤ #R then\n    let A := Finset.univ \\ R\n    let d := romanoWolfStepThreshold k c R\n    let R_new := A.filter fun i ↦ d < T i\n    if R_new.Nonempty then\n      romanoWolfLoop k T c (R ∪ R_new)\n    else R\n  else R\ntermination_by #(Finset.univ \\ R)\ndecreasing_by\n  exact Finset.card_lt_card (sdiff_union_ssubset (Finset.filter_subset _ _) ‹R_new.Nonempty›)"
+          }
+        }
+      }
+    }
+  ]
+}

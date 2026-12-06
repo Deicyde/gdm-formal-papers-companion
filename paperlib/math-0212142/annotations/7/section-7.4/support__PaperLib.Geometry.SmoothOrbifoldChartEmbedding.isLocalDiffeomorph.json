@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Geometry.SmoothOrbifoldChartEmbedding.isLocalDiffeomorph",
+        "module": "PaperLib.Geometry.Orbifold.Bundle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Geometry.SmoothOrbifoldChartEmbedding.isLocalDiffeomorph"
+          },
+          "destination": {
+            "fragment": "L255-L265"
+          },
+          "snippet": {
+            "line": 255,
+            "text": "theorem isLocalDiffeomorph {C₁' : OrbifoldChart.{u, v₁} X dim₁}\n    {C₂' : OrbifoldChart.{u, v₂} X dim₁} (f : SmoothOrbifoldChartEmbedding C₁' C₂') :\n    IsLocalDiffeomorph 𝓘(ℝ, EuclideanSpace ℝ (Fin dim₁)) 𝓘(ℝ, EuclideanSpace ℝ (Fin dim₁)) ∞\n      (fun (x : C₁'.chartOpens) ↦ (⟨(f x).1, (f x).2⟩ : C₂'.chartOpens)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…P. Ara, M. Brustenga, and G. Cortiñas, *`K`-theory of Leavitt path algebras*, Münster Journal of Mathematics 2 (2009), 5–34, Theorem 7.6.” (annotations/PaperLib/Algebra/KTheory/LeavittPathAlgebra/RoseKTheory.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Algebra.KTheory.surjective_roseScalarK1Hom",
+        "module": "PaperLib.Algebra.KTheory.LeavittPathAlgebra.RoseKTheory"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Algebra.KTheory.surjective_roseScalarK1Hom"
+          },
+          "destination": {
+            "fragment": "L223-L254"
+          },
+          "snippet": {
+            "line": 223,
+            "text": "theorem surjective_roseScalarK1Hom (K : Type u) [Field K] {d : ℕ} (hd : 2 ≤ d) :\n    Function.Surjective (roseScalarK1Hom K d) := by"
+          }
+        }
+      }
+    }
+  ]
+}

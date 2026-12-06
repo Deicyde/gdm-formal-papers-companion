@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Rickard 2019, Lemma 6.1): if `J : Ideal R` is nilpotent and `P` contains `M[0]` for every `J`-annihilated left `R`-module `M`, then `P` contains `M[0]` for every `…” (annotations/PaperLib/RingTheory/Homological/InjectiveGeneration/FiniteCosyzygy.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.DerivedCategory.forall_single_of_nilpotent_ideal",
+        "module": "PaperLib.RingTheory.Homological.InjectiveGeneration.FiniteCosyzygy"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.DerivedCategory.forall_single_of_nilpotent_ideal"
+          },
+          "destination": {
+            "fragment": "L606-L612"
+          },
+          "snippet": {
+            "line": 606,
+            "text": "theorem forall_single_of_nilpotent_ideal (P : ObjectProperty (DerivedCategory (ModuleCat.{u} R)))\n    [P.IsTriangulated] [P.IsClosedUnderIsomorphisms] (J : Ideal R) (hnil : ∃ n : ℕ, J ^ n = ⊥)\n    (hann : ∀ M : ModuleCat.{u} R, (∀ r ∈ J, ∀ m : M, r • m = 0) →\n      P ((singleFunctor (ModuleCat.{u} R) 0).obj M))\n    (M : ModuleCat.{u} R) : P ((singleFunctor (ModuleCat.{u} R) 0).obj M) := by"
+          }
+        }
+      }
+    }
+  ]
+}

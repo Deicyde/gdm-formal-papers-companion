@@ -1,0 +1,83 @@
+{
+  "id": "theorem-4.1",
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1102.2650v5",
+    "version": "v5",
+    "location": {
+      "page": 11,
+      "rect": [0.20261, 0.67088, 0.59259, 0.03283]
+    },
+    "title": "Theorem 4.1",
+    "sha256": "28fa3e8cb802e2d14d1ee02aaa343ea898f75c05b2e6d400d83f1971129f68e9",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1214/13-aos1155",
+      "URL": "https://arxiv.org/abs/1102.2650v5",
+      "author": [
+        {
+          "family": "Chatterjee",
+          "given": "Sourav"
+        },
+        {
+          "family": "Diaconis",
+          "given": "Persi"
+        }
+      ],
+      "container-title": "The Annals of Statistics",
+      "id": "arxiv-1102.2650v5",
+      "issued": {
+        "date-parts": [
+          [2013]
+        ]
+      },
+      "title": "Estimating and understanding exponential random graph models"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1102.2650v5",
+      "openalex": "W1977990557"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 853574,
+        "physical_page_count": 36,
+        "region": "theorem-4.1@0",
+        "source_id": "arxiv-1102.2650v5"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/DenseGraphLimits/GeneralizedHolder.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [11]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

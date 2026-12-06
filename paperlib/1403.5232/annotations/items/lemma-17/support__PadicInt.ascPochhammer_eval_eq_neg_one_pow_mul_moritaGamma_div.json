@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PadicInt.ascPochhammer_eval_eq_neg_one_pow_mul_moritaGamma_div",
+        "module": "PaperLib.NumberTheory.Padics.MoritaPochhammer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PadicInt.ascPochhammer_eval_eq_neg_one_pow_mul_moritaGamma_div"
+          },
+          "destination": {
+            "fragment": "L353-L361"
+          },
+          "snippet": {
+            "line": 353,
+            "text": "theorem ascPochhammer_eval_eq_neg_one_pow_mul_moritaGamma_div {a : ℤ_[p]} {n : ℕ}\n    (ha : ∀ k < n, ¬ (p : ℤ_[p]) ∣ a + (k : ℤ_[p])) :\n    (((ascPochhammer ℤ_[p] n).eval a : ℤ_[p]) : ℚ_[p]) =\n      (-1 : ℚ_[p]) ^ n * (moritaGamma (p := p) (a + (n : ℤ_[p])) : ℚ_[p]) /\n        (moritaGamma (p := p) a : ℚ_[p]) := by"
+          }
+        }
+      }
+    }
+  ]
+}

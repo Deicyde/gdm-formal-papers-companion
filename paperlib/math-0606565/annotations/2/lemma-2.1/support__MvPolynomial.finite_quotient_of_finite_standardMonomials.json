@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MvPolynomial.finite_quotient_of_finite_standardMonomials",
+        "module": "PaperLib.RingTheory.Nullstellensatz.ZeroDimensional"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MvPolynomial.finite_quotient_of_finite_standardMonomials"
+          },
+          "destination": {
+            "fragment": "L511-L515"
+          },
+          "snippet": {
+            "line": 511,
+            "text": "theorem finite_quotient_of_finite_standardMonomials {K σ : Type*} [Field K]\n    (m : MonomialOrder σ) (I : Ideal (MvPolynomial σ K))\n    (hfin : (m.standardMonomials I).Finite) :\n    Module.Finite K (MvPolynomial σ K ⧸ I) :="
+          }
+        }
+      }
+    }
+  ]
+}

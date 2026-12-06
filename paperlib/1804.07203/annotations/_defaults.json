@@ -1,0 +1,81 @@
+{
+  "id": "theorem-2",
+  "kind": "theorem",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1804.07203v6",
+    "version": "v6",
+    "location": {
+      "page": 6,
+      "rect": [0.11771, 0.28605, 0.7657, 0.04913]
+    },
+    "title": "Theorem 2",
+    "sha256": "061df746480e2f2aa563e90a9583afd04250775240f5e5905ce484f035067576",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1214/19-aos1857",
+      "URL": "https://arxiv.org/abs/1804.07203v6",
+      "author": [
+        {
+          "family": "Shah",
+          "given": "Rajen D."
+        },
+        {
+          "family": "Peters",
+          "given": "Jonas"
+        }
+      ],
+      "container-title": "The Annals of Statistics",
+      "id": "arxiv-1804.07203v6",
+      "issued": {
+        "date-parts": [
+          [2020]
+        ]
+      },
+      "title": "The hardness of conditional independence testing and the generalised covariance measure"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1804.07203v6",
+      "openalex": "W2797510035"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 771051,
+        "physical_page_count": 46,
+        "region": "theorem-2@0",
+        "source_id": "arxiv-1804.07203v6"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Statistics/Nonparametric/ConditionalIndependenceHardness.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

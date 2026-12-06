@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 5.15” (annotations/PaperLib/Algebra/Vertex/HolomorphicC24/CartanLift.jsonl, line 1) GDM relates the paper to it by relatedMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.VertexOperatorAlgebra.HolomorphicC24.autEigenspaceModule",
+        "module": "PaperLib.Algebra.Vertex.HolomorphicC24.CartanLift"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.VertexOperatorAlgebra.HolomorphicC24.autEigenspaceModule",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L206-L209",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/Vertex/HolomorphicC24/CartanLift.lean"
+          },
+          "snippet": {
+            "line": 206,
+            "text": "def autEigenspaceModule {U : Type*} [AddCommGroup U] [Module ℂ U]\n    (A : FormalVertexAxioms ℂ U) (g : FormalVertexEquiv A A) (μ : ℂ) :\n    FormalVertexModule (fixedVOA A g) (autEigenspace A g μ) :=\n  (isSubmodule_autEigenspace A g μ).submodule"
+          }
+        }
+      }
+    }
+  ]
+}

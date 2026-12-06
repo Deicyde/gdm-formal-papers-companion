@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.hn_minima_compatibility",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.LatticeVolumeLimit"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.hn_minima_compatibility"
+          },
+          "destination": {
+            "fragment": "L692-L883"
+          },
+          "snippet": {
+            "line": 692,
+            "text": "theorem hn_minima_compatibility (L : NormFilteredGradedAlgebra K A) {m : ℕ} (hm : 1 ≤ m)\n    {d_deg : Submodule K (L.series m) → ℝ}\n    (F : Submodule.HarderNarasimhanFiltration d_deg) {ε : ℝ} (hε : 0 ≤ ε)\n    (h_sub₂ : ∀ t : ℝ,\n      Submodule.HarderNarasimhanFiltration.filtrationAt (K := K) (V := L.series m) F t ≤\n        L.filtration m ((m : ℝ) * (t - ε))) :\n    (Module.finrank ℚ K : ℝ) * (m : ℝ) *\n        Submodule.HarderNarasimhanFiltration.positiveDegree (K := K) (V := L.series m) F ≤\n      ∑ i, max (-Real.log (L.successiveMinima m i)) 0 +\n        (Module.finrank ℚ K * Module.finrank K (L.series m) : ℝ) *\n          ((m : ℝ) * ε + Real.log (numberFieldHouse K)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "conjecture-6.1",
+  "kind": "conjecture",
+  "note": "GDM's annotation note says: “Kabenyuk's alternating-group multifold subset-factorization conjecture (2024, Conjecture 6.1): every finite alternating group A_n with n > 5 is multifold-factorizable.” (annotations/PaperLib/GroupTheory/Finite/SubsetFactorization/Conjectures.jsonl, line 1) GDM's docstring says: “…Kabenyuk 2024, Conjecture 6.1): every finite alternating group `alternatingGroup (Fin n)` with `n > 5` is multifold-factorizable.…” (annotations/PaperLib/GroupTheory/Finite/SubsetFactorization/Conjectures.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/2401.09306v1",
+      "version": "v1",
+      "location": {
+        "page": 17,
+        "rect": [0.20261, 0.47391, 0.59259, 0.03367]
+      },
+      "title": "Conjecture 6.1",
+      "sha256": "a92b9e700d3ced2e37f6ba71b9b9e10a9d6c7288e7180638229bb14f7a8646c0",
+      "citation": {
+        "type": "article",
+        "DOI": "10.48550/arxiv.2401.09306",
+        "URL": "https://arxiv.org/abs/2401.09306v1",
+        "author": [
+          {
+            "family": "Kabenyuk",
+            "given": "Mikhail"
+          }
+        ],
+        "id": "arxiv-2401.09306v1",
+        "issued": {
+          "date-parts": [
+            [2024]
+          ]
+        },
+        "title": "Factorizations of simple groups of order 168 and 360"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:2401.09306v1",
+        "openalex": "W4391013530"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 168282,
+          "physical_page_count": 18,
+          "region": "conjecture-6.1@0",
+          "source_id": "arxiv-2401.09306v1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "PaperLib.Group.AlternatingGroupMultifoldConjecture",
+        "module": "PaperLib.GroupTheory.Finite.SubsetFactorization.Conjectures"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Group.AlternatingGroupMultifoldConjecture",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L53-L54",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/GroupTheory/Finite/SubsetFactorization/Conjectures.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 53,
+            "text": "def AlternatingGroupMultifoldConjecture : Prop :=\n  ∀ n : ℕ, 5 < n → IsMultifoldFactorizable (alternatingGroup (Fin n))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [17]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

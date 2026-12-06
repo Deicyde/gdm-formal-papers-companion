@@ -1,0 +1,92 @@
+{
+  "id": "proposition-1",
+  "kind": "proposition",
+  "note": "GDM's annotation note says: “…Genevay et al. 2019, Prop. 1)…” (annotations/PaperLib/MeasureTheory/OptimalTransport/EntropicPotentialBounds.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1810.02733v2",
+    "version": "v2",
+    "location": {
+      "page": 3,
+      "rect": [0.11874, 0.83754, 0.80501, 0.09933]
+    },
+    "title": "Proposition 1 (printed Theorem 1)",
+    "sha256": "e1d717bbbbb4d0e090b4229109c1109f7eb87bb2a5ebaf1d19a7be8c4fa2bfd5",
+    "citation": {
+      "type": "paper-conference",
+      "DOI": "10.48550/arxiv.1810.02733",
+      "URL": "https://arxiv.org/abs/1810.02733v2",
+      "author": [
+        {
+          "family": "Genevay",
+          "given": "Aude"
+        },
+        {
+          "family": "Chizat",
+          "given": "Lénaïc"
+        },
+        {
+          "family": "Bach",
+          "given": "Francis"
+        },
+        {
+          "family": "Cuturi",
+          "given": "Marco"
+        },
+        {
+          "family": "Peyré",
+          "given": "Gabriel"
+        }
+      ],
+      "container-title": "Proceedings of the 22nd International Conference on Artificial Intelligence and Statistics (AISTATS 2019)",
+      "id": "arxiv-1810.02733v2",
+      "issued": {
+        "date-parts": [
+          [2019]
+        ]
+      },
+      "title": "Sample Complexity of Sinkhorn divergences"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1810.02733v2",
+      "openalex": "W2895248218"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 831165,
+        "physical_page_count": 11,
+        "region": "proposition-1@0",
+        "source_id": "arxiv-1810.02733v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/OptimalTransport/EntropicPotentialBounds.lean",
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib note; box by printed label (number)"
+      }
+    }
+  }
+}

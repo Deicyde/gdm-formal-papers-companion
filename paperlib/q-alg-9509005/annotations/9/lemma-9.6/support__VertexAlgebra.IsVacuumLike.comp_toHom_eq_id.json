@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.IsVacuumLike.comp_toHom_eq_id",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.IsVacuumLike.comp_toHom_eq_id",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L520-L525"
+          },
+          "snippet": {
+            "line": 520,
+            "text": "theorem comp_toHom_eq_id (hω : A.IsConformalVector ω c) (hρ : IsVacuumLike W ω ρ)\n    (ψ : FormalVertexModuleHom W (PaperLib.Algebra.Vertex.FormalVertexAxioms.selfModule A))\n    (hψ : ψ ρ = A.vacuum) :\n    ψ.comp (hρ.toHom hω) =\n      FormalVertexModuleHom.id (PaperLib.Algebra.Vertex.FormalVertexAxioms.selfModule A) := by"
+          }
+        }
+      }
+    }
+  ]
+}

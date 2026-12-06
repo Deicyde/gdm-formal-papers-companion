@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Proposition 9.3, degree-2 interior-branch tree-extension reduction with leaf endpoint)” (annotations/PaperLib/Algebra/ClusterAlgebra/Deg2BranchZero.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.deg_eq_three_exists_third",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Deg2BranchZero"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.deg_eq_three_exists_third"
+          },
+          "destination": {
+            "fragment": "L79-L111",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Deg2BranchZero.lean"
+          },
+          "snippet": {
+            "line": 79,
+            "text": "theorem deg_eq_three_exists_third {V : Type*} [Fintype V] {T : SimpleGraph V}\n    [DecidableRel T.Adj] {b u₁ u₂ : V} (hdeg : T.degree b = 3)\n    (h1 : T.Adj b u₁) (h2 : T.Adj b u₂) (h12 : u₁ ≠ u₂) :\n    ∃ u₃ : V, T.Adj b u₃ ∧ u₃ ≠ u₁ ∧ u₃ ≠ u₂ ∧\n      ∀ y : V, T.Adj b y ↔ y = u₁ ∨ y = u₂ ∨ y = u₃ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

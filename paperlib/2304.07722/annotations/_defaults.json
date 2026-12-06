@@ -1,0 +1,78 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2304.07722v1",
+    "version": "v1",
+    "sha256": "4c6e0592f997d1ddcee3f035d0907bf5e379be8a1d052a38708914c566ddb58c",
+    "citation": {
+      "type": "paper-conference",
+      "DOI": "10.1109/isit54713.2023.10206975",
+      "URL": "https://arxiv.org/abs/2304.07722v1",
+      "author": [
+        {
+          "family": "Saeidian",
+          "given": "Sara"
+        },
+        {
+          "family": "Cervia",
+          "given": "Giulia"
+        },
+        {
+          "family": "Oechtering",
+          "given": "Tobias J."
+        },
+        {
+          "family": "Skoglund",
+          "given": "Mikael"
+        }
+      ],
+      "container-title": "IEEE International Symposium on Information Theory (ISIT 2023)",
+      "id": "arxiv-2304.07722v1",
+      "issued": {
+        "date-parts": [
+          [2023]
+        ]
+      },
+      "title": "Pointwise Maximal Leakage on General Alphabets"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2304.07722v1",
+      "openalex": "W4386065969"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 216867,
+        "physical_page_count": 9,
+        "source_id": "arxiv-2304.07722v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/InformationTheory/DifferentialPrivacy/PointwiseMaximalLeakage.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

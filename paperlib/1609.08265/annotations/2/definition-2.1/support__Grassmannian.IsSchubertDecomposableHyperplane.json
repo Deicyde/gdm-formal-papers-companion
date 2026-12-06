@@ -1,0 +1,32 @@
+{
+  "note": "GDM's annotation names the part as: “Definition 2.1” (annotations/PaperLib/LinearAlgebra/Grassmannian/SchubertDecomposable.jsonl, line 1) GDM's docstring says: “…Ghorpade–Singh Definition 2.1)…” (annotations/PaperLib/LinearAlgebra/Grassmannian/SchubertDecomposable.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Grassmannian.IsSchubertDecomposableHyperplane",
+        "module": "PaperLib.LinearAlgebra.Grassmannian.SchubertDecomposable"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Grassmannian.IsSchubertDecomposableHyperplane"
+          },
+          "destination": {
+            "fragment": "L629-L634"
+          },
+          "snippet": {
+            "line": 629,
+            "text": "def IsSchubertDecomposableHyperplane {ℓ m : ℕ} (b : Module.Basis (Fin m) K V)\n    (α : Fin ℓ ↪o Fin m) (P : Projectivization.Subspace K (⋀[K]^ℓ V)) : Prop :=\n  IsSchubertHyperplane b α P ∧\n    ∃ z : ⋀[K]^(m - ℓ) V, IsSchubertDecomposableElem b α z ∧\n      P = (LinearMap.ker (exteriorPower.wedge K V (m - ℓ) ℓ z)).projectivization ⊓\n        (pluckerSchubertSubspace b α).projectivization"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/title; box by printed label (label)"
+      }
+    }
+  }
+}

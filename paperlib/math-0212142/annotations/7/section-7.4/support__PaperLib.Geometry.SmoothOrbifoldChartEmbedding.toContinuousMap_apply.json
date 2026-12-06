@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Geometry.SmoothOrbifoldChartEmbedding.toContinuousMap_apply",
+        "module": "PaperLib.Geometry.Orbifold.Bundle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Geometry.SmoothOrbifoldChartEmbedding.toContinuousMap_apply"
+          },
+          "destination": {
+            "fragment": "L173-L175"
+          },
+          "snippet": {
+            "line": 173,
+            "text": "theorem toContinuousMap_apply (f : SmoothOrbifoldChartEmbedding C₁ C₂) (x : C₁.chartSet) :\n    f.toContinuousMap x = f x :="
+          }
+        }
+      }
+    }
+  ]
+}

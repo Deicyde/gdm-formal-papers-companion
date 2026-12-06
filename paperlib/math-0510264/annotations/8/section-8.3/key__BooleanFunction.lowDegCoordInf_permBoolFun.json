@@ -1,0 +1,29 @@
+{
+  "note": "GDM's annotation names the part as: “Section 8.3 (Low-degree influence under coordinate permutation)” (annotations/PaperLib/Computability/ProbabilisticProof/GowersInfluence.jsonl, line 15) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "BooleanFunction.lowDegCoordInf_permBoolFun",
+        "module": "PaperLib.Computability.ProbabilisticProof.GowersInfluence"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "BooleanFunction.lowDegCoordInf_permBoolFun",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L742-L756",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/GowersInfluence.lean"
+          },
+          "snippet": {
+            "line": 742,
+            "text": "theorem lowDegCoordInf_permBoolFun {ι : Type*} [Fintype ι] (d : ℕ) (π : Equiv.Perm ι) (i : ι)\n    (f : (ι → Bool) → ℝ) :\n    lowDegCoordInf d i (permBoolFun π f) = lowDegCoordInf d (π.symm i) f := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

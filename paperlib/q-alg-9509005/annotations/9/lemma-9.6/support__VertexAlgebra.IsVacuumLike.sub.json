@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.IsVacuumLike.sub",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.IsVacuumLike.sub",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L443-L444"
+          },
+          "snippet": {
+            "line": 443,
+            "text": "theorem sub (h₁ : IsVacuumLike W ω ρ₁) (h₂ : IsVacuumLike W ω ρ₂) :\n    IsVacuumLike W ω (ρ₁ - ρ₂) := by rw [isVacuumLike_iff, map_sub, h₁, h₂, sub_zero]"
+          }
+        }
+      }
+    }
+  ]
+}

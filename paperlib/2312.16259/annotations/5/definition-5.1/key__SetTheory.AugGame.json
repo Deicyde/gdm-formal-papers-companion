@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Siegel 2023, Definition 5.1, arXiv:2312.16259).” (annotations/PaperLib/SetTheory/Game/MisereForm.jsonl, line 3) GDM's docstring says: “…Siegel 2023, Definition 5.1): a hereditarily finite two-player game tree adorned at each node with Boolean Left and Right tombstone flags, taken modulo structural form…” (annotations/PaperLib/SetTheory/Game/MisereForm.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SetTheory.AugGame",
+        "module": "PaperLib.SetTheory.Game.MisereForm"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SetTheory.AugGame"
+          },
+          "destination": {
+            "fragment": "L182-L182"
+          },
+          "snippet": {
+            "line": 182,
+            "text": "def AugGame : Type := Quotient RawAugGame.instSetoid"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

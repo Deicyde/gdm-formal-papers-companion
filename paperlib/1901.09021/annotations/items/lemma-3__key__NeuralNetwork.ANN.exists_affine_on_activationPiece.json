@@ -1,0 +1,47 @@
+{
+  "id": "lemma-3",
+  "note": "GDM's docstring says: “…Hanin–Rolnick (2019, Lemma 3)**: on every ReLU activation piece `ℜ_Φ(a)`, the network realization `Φ.realize relu` coincides with an affine-linear map `x ↦ A x + b`.” (annotations/PaperLib/NumericalAnalysis/NeuralNetwork/ActivationRegions.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.49782, 0.63636, 0.39325, 0.12037]
+      },
+      "title": "Lemma 3 (printed Theorem 3)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "NeuralNetwork.ANN.exists_affine_on_activationPiece",
+        "module": "PaperLib.NumericalAnalysis.NeuralNetwork.ActivationRegions"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "NeuralNetwork.ANN.exists_affine_on_activationPiece"
+          },
+          "destination": {
+            "fragment": "L523-L526"
+          },
+          "snippet": {
+            "line": 523,
+            "text": "theorem exists_affine_on_activationPiece (Φ : ANN) (a : ActivationPattern Φ) :\n    ∃ (A : Matrix (Fin Φ.outDim) (Fin Φ.inDim) ℝ) (b : Fin Φ.outDim → ℝ),\n      ∀ u ∈ Φ.activationPiece a, Φ.realize relu u = A.mulVec u + b :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      }
+    }
+  }
+}

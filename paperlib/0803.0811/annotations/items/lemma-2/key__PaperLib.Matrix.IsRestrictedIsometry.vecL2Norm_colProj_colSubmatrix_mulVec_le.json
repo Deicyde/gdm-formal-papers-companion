@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Dai–Milenkovic (2009) Lemma 2 (Part 1)**: for disjoint supports $S, L \\subseteq n$ and $A$ satisfying $\\mathrm{RIP}(|S| + |L|, \\delta)$ with $\\delta < 1$, $\\|P_{A_L} A_S…” (annotations/PaperLib/Statistics/HighDimensional/SubspaceProjectionRIP.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Matrix.IsRestrictedIsometry.vecL2Norm_colProj_colSubmatrix_mulVec_le",
+        "module": "PaperLib.Statistics.HighDimensional.SubspaceProjectionRIP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Matrix.IsRestrictedIsometry.vecL2Norm_colProj_colSubmatrix_mulVec_le"
+          },
+          "destination": {
+            "fragment": "L523-L530"
+          },
+          "snippet": {
+            "line": 523,
+            "text": "theorem IsRestrictedIsometry.vecL2Norm_colProj_colSubmatrix_mulVec_le\n    {A : Matrix m n ℝ} {S L : Finset n} {δ : ℝ}\n    (hdisj : Disjoint S L) (hA : A.IsRestrictedIsometry (S.card + L.card) δ) (hδ : δ < 1)\n    (a : S → ℝ) :\n    vecL2Norm (orthColProjMatrix (colSubmatrix A L) *ᵥ ((colSubmatrix A S) *ᵥ a)) ≤\n      (δ / Real.sqrt (1 - δ)) * vecL2Norm a :="
+          }
+        }
+      }
+    }
+  ]
+}

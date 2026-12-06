@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Topology.stdClosedBallHomeomorphStdSimplex",
+        "module": "PaperLib.Topology.CWComplex.EquivariantTriangulationLift"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Topology.stdClosedBallHomeomorphStdSimplex",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L160-L163"
+          },
+          "snippet": {
+            "line": 160,
+            "text": "def stdClosedBallHomeomorphStdSimplex (k : ℕ) :\n    EquivariantCW.StdClosedBall k ≃ₜ StdSimplex ℝ (Fin (k + 2)) :=\n  (AbstractSimplicialComplex.realizationTopHomeomorphClosedBall (k + 1)).symm.trans\n    (topRealizationHomeomorphStdSimplex (k + 1))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5 (Canonical extension of ground type-informative interpretations to all finite types)” (annotations/PaperLib/Logic/ProofTheory/FunctionalInterpretation/CanonicalFunctionTypes.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "FunctionalInterpretation.canonicalTypeNeg",
+        "module": "PaperLib.Logic.ProofTheory.FunctionalInterpretation.CanonicalFunctionTypes"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FunctionalInterpretation.canonicalTypeNeg",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L47-L49"
+          },
+          "snippet": {
+            "line": 47,
+            "text": "abbrev canonicalTypeNeg (tPosG tNegG : L.Ground → List (StarType W))\n    (σ : FiniteType L.Ground) : List (StarType W) :=\n  (canonicalTypePosNeg tPosG tNegG σ).2",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

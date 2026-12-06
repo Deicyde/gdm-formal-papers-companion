@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 3” (annotations/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/LinearRate.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.sum_grad_eq_zero_of_isLocalMin",
+        "module": "PaperLib.Optimization.FirstOrder.IncrementalQuasiNewton.LinearRate"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.sum_grad_eq_zero_of_isLocalMin"
+          },
+          "destination": {
+            "fragment": "L403-L420"
+          },
+          "snippet": {
+            "line": 403,
+            "text": "theorem sum_grad_eq_zero_of_isLocalMin {m : ℕ} (hm : 0 < m)\n    {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [CompleteSpace E]\n    {f : Fin m → E → ℝ} {gradF : Fin m → E → E} {ω_star : E}\n    (hgrad : ∀ i : Fin m, HasGradientAt (f i) (gradF i ω_star) ω_star)\n    (hmin : IsLocalMin (fun x ↦ (1 / (m : ℝ)) * ∑ i : Fin m, f i x) ω_star) :\n    ∑ i : Fin m, gradF i ω_star = 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

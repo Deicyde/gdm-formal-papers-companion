@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 2.4” (annotations/PaperLib/RingTheory/SimpleRing/PurelyInfiniteK1.jsonl, line 2) GDM's docstring says: “…P. Ara, K. R. Goodearl, and E. Pardo, *`K₀` of purely infinite simple regular rings*, K-Theory 26(1) (2002), 69–100, Theorem 2.4.” (annotations/PaperLib/RingTheory/SimpleRing/PurelyInfiniteK1.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Ring.IsPurelyInfiniteSimple.isGERing",
+        "module": "PaperLib.RingTheory.SimpleRing.PurelyInfiniteK1"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Ring.IsPurelyInfiniteSimple.isGERing",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L96-L98",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/SimpleRing/PurelyInfiniteK1.lean"
+          },
+          "snippet": {
+            "line": 96,
+            "text": "theorem IsPurelyInfiniteSimple.isGERing {R : Type u} [Ring R]\n    (h : IsPurelyInfiniteSimple R) : IsGERing R :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/title; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "equation-18",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…Naor–Neiman coordinate (Eq. (18)): `(lbl(π(x))…” (annotations/PaperLib/Topology/MetricSpace/NaorNeimanAssouad/ScaleCoordinate.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.11438, 0.57492, 0.77124, 0.05135]
+      },
+      "title": "(18)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-18@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Metric.NaorNeiman.scaleCoord",
+        "module": "PaperLib.Topology.MetricSpace.NaorNeimanAssouad.ScaleCoordinate"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Metric.NaorNeiman.scaleCoord",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L202-L209",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Topology/MetricSpace/NaorNeimanAssouad/ScaleCoordinate.lean"
+          },
+          "snippet": {
+            "line": 202,
+            "text": "noncomputable def scaleCoord {s : ℝ} (hs : 0 < s) {M L : ℕ} (hM : 1 ≤ M) (τ_i β : ℝ) {n : ℕ}\n    (centers : Fin n → X) (hcov : ∀ z : X, ∃ j : Fin n, dist z (centers j) ≤ s / 4)\n    (ω : ∀ a : Fin n ⊕ Fin n, ScaleFiber M L n a) (x : X) : ℝ :=\n  let rad : Fin n → Fin (2 * M) := fun j ↦ ω (Sum.inl j)\n  let j := ballCutIdx hs hM centers hcov rad x\n  let lbl : Fin L := ω (Sum.inr j)\n  ((lbl.1 : ℝ) / (L : ℝ)) * τ_i *\n    (truncClusterDist hs hM β centers hcov rad x / (β * s))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (equation number)"
+      }
+    }
+  }
+}

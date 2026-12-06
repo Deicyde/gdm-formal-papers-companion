@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.PartialAcyclicityExample.novikovTorsionClass_def",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.PartialAcyclicityExample.novikovTorsionClass_def",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L826-L833"
+          },
+          "snippet": {
+            "line": 826,
+            "text": "theorem novikovTorsionClass_def :\n    novikovTorsionClass =\n      TauCeti.TorsionClass.mk\n        (AddMonoidAlgebra.deckUnitsHom ℤ\n          ((algebraMap (NovikovSeries ℤ (ZMod 2) 0)\n            (FractionRing (NovikovSeries ℤ (ZMod 2) 0))).comp ofAddMonoidAlgebra))\n        (twoTermComplex.componentwiseReidemeisterTorsion twoTermBasis\n          (algebraMap _ (FractionRing (NovikovSeries ℤ (ZMod 2) 0)))) := by rfl",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

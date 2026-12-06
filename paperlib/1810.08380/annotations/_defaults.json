@@ -1,0 +1,72 @@
+{
+  "id": "section-2",
+  "kind": "section",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1810.08380v3",
+    "version": "v3",
+    "location": {
+      "page": 2,
+      "rect": [0.10762, 0.07369, 0.74552, 0.01426]
+    },
+    "title": "Section 2",
+    "sha256": "373f2487c9baaf6bc26a53293eb38ab98513ba5c5dac5a05d0f9fe5ed2e81b64",
+    "citation": {
+      "type": "paper-conference",
+      "DOI": "10.4230/lipics.itp.2019.12",
+      "URL": "https://arxiv.org/abs/1810.08380v3",
+      "author": [
+        {
+          "family": "Carneiro",
+          "given": "Mario M."
+        }
+      ],
+      "container-title": "10th International Conference on Interactive Theorem Proving (ITP 2019), LIPIcs",
+      "id": "arxiv-1810.08380v3",
+      "issued": {
+        "date-parts": [
+          [2019]
+        ]
+      },
+      "title": "Formalizing Computability Theory via Partial Recursive Functions"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1810.08380v3",
+      "mathlib_bib": "carneiro2019",
+      "openalex": "W2897159003"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 511883,
+        "physical_page_count": 17,
+        "region": "section-2@0",
+        "source_id": "arxiv-1810.08380v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

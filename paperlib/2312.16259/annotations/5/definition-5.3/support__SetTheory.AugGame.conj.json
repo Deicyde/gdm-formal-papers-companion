@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Siegel 2023, Definition 5.3, arXiv:2312.16259).” (annotations/PaperLib/SetTheory/Game/MisereForm.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SetTheory.AugGame.conj",
+        "module": "PaperLib.SetTheory.Game.MisereForm"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SetTheory.AugGame.conj",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L889-L899"
+          },
+          "snippet": {
+            "line": 889,
+            "text": "noncomputable def conj (G : AugGame) : AugGame :=\n  mk\n    (G.rightOpts.attach.image fun ⟨y, hy⟩ ↦\n      have : formalBirthday y < formalBirthday G := formalBirthday_lt_of_mem_right hy\n      conj y)\n    (G.leftOpts.attach.image fun ⟨x, hx⟩ ↦\n      have : formalBirthday x < formalBirthday G := formalBirthday_lt_of_mem_left hx\n      conj x)\n    G.hasRightTomb\n    G.hasLeftTomb\ntermination_by formalBirthday G"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

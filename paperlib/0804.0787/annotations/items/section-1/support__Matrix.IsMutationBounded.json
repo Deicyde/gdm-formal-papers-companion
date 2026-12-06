@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Matrix.IsMutationBounded",
+        "module": "PaperLib.Algebra.ClusterAlgebra.WeightedQuiver"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Matrix.IsMutationBounded",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L590-L590"
+          },
+          "snippet": {
+            "line": 590,
+            "text": "def IsMutationBounded (B : Matrix K K ℝ) : Prop := B.mutationClassNorm < ⊤"
+          }
+        }
+      }
+    }
+  ]
+}

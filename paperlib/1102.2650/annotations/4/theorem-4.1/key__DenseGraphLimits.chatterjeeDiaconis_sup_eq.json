@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Chatterjee–Diaconis variational identity** (`[CD13, Thm 4.1]`): for `θ ≥ 0`, `p ∈ (0, 1)`, and any finite simple graph `F` with at least one edge, the supremum of `θ * homDensityOnSpace F x - graphon…” (annotations/PaperLib/Combinatorics/DenseGraphLimits/GeneralizedHolder.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "DenseGraphLimits.chatterjeeDiaconis_sup_eq",
+        "module": "PaperLib.Combinatorics.DenseGraphLimits.GeneralizedHolder"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "DenseGraphLimits.chatterjeeDiaconis_sup_eq"
+          },
+          "destination": {
+            "fragment": "L794-L810"
+          },
+          "snippet": {
+            "line": 794,
+            "text": "theorem chatterjeeDiaconis_sup_eq {V : Type*} [Fintype V] (F : SimpleGraph V)\n    [DecidableRel F.Adj] {θ p : ℝ} (hθ : 0 ≤ θ) (hp : p ∈ Set.Ioo (0 : ℝ) 1)\n    (hk : 1 ≤ F.edgeFinset.card) :\n    (⨆ x : GraphonSpace Ω μ, (θ * homDensityOnSpace F x - graphonRateOnSpace p x)) =\n      ⨆ u : I, (θ * (u : ℝ) ^ F.edgeFinset.card - bernoulliRate p (u : ℝ)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

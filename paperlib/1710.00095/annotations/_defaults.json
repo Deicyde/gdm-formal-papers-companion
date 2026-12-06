@@ -1,0 +1,83 @@
+{
+  "id": "proposition-2",
+  "kind": "proposition",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1710.00095v4",
+    "version": "v4",
+    "location": {
+      "page": 16,
+      "rect": [0.12745, 0.59007, 0.73094, 0.09259]
+    },
+    "title": "Proposition 2",
+    "sha256": "787b1c91d0be5b48da7411e4ff299dd2014f1cf0292196899d61fc199c109d5b",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/j.spa.2019.02.016",
+      "URL": "https://arxiv.org/abs/1710.00095v4",
+      "author": [
+        {
+          "family": "Dalalyan",
+          "given": "Arnak S."
+        },
+        {
+          "family": "Karagulyan",
+          "given": "Avetik"
+        }
+      ],
+      "container-title": "Stochastic Processes and their Applications",
+      "id": "arxiv-1710.00095v4",
+      "issued": {
+        "date-parts": [
+          [2019]
+        ]
+      },
+      "title": "User-friendly guarantees for the Langevin Monte Carlo with inaccurate gradient"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1710.00095v4",
+      "openalex": "W2762725970"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 638906,
+        "physical_page_count": 36,
+        "region": "proposition-2@0",
+        "source_id": "arxiv-1710.00095v4"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Probability/Diffusion/UnadjustedLangevin/Convergence.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": true
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [16]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

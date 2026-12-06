@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MonomialOrder.IsGroebnerBasis.finrank_quotient_eq_natCard_standardMonomials",
+        "module": "PaperLib.RingTheory.Nullstellensatz.ZeroDimensional"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MonomialOrder.IsGroebnerBasis.finrank_quotient_eq_natCard_standardMonomials"
+          },
+          "destination": {
+            "fragment": "L496-L501"
+          },
+          "snippet": {
+            "line": 496,
+            "text": "theorem IsGroebnerBasis.finrank_quotient_eq_natCard_standardMonomials\n    {σ R : Type*} [CommRing R] [StrongRankCondition R] {m : MonomialOrder σ}\n    {G : Set (MvPolynomial σ R)} {I : Ideal (MvPolynomial σ R)}\n    (h : m.IsGroebnerBasis G I) (hG : ∀ g ∈ G, g ≠ 0 → IsUnit (m.leadingCoeff g)) :\n    Module.finrank R (MvPolynomial σ R ⧸ I) = Nat.card (m.standardMonomials I) :="
+          }
+        }
+      }
+    }
+  ]
+}

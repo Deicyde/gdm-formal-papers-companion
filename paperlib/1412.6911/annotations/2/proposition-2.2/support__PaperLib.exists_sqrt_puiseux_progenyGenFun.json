@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.exists_sqrt_puiseux_progenyGenFun",
+        "module": "PaperLib.Probability.BranchingProcess.KestenLocalLimit.SingularityAnalysis"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.exists_sqrt_puiseux_progenyGenFun"
+          },
+          "destination": {
+            "fragment": "L670-L961"
+          },
+          "snippet": {
+            "line": 670,
+            "text": "theorem exists_sqrt_puiseux_progenyGenFun\n    {ι : Type*} [Fintype ι] [DecidableEq ι] [MeasurableSpace ι] [MeasurableSingletonClass ι]\n    (ζ : ι → PMF (List ι)) (hnondeg : IsNondegenerateMultitype ζ)\n    (hcrit : IsCriticalMultitype ζ) (hirr : IsIrreducibleMultitype ζ)\n    (hexp : HasSmallExpMomentsMultitype ζ) (γ : ι → ℕ) (hγ : ∃ l : ι, 0 < γ l) :\n    ∃ (κ : ℝ) (Y : ℂ → ι → ℂ), 0 < κ ∧ AnalyticAt ℂ Y 0 ∧\n      (∀ i, Y 0 i = 1) ∧\n      (∀ i, deriv (fun w ↦ Y w i) 0 = -((κ * multitypeRightPerronVec ζ i : ℝ) : ℂ)) ∧\n      (∀ᶠ z : ℂ in 𝓝 (1 : ℂ), ‖z‖ ≤ 1 →\n        ∀ i, progenyGenFun ζ γ i z = Y (Complex.sqrt (1 - z)) i) := by"
+          }
+        }
+      }
+    }
+  ]
+}

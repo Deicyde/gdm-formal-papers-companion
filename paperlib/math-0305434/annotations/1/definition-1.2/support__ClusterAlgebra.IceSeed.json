@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.IceSeed",
+        "module": "PaperLib.Algebra.ClusterAlgebra.IceCluster"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.IceSeed",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L36-L40"
+          },
+          "snippet": {
+            "line": 36,
+            "text": "@[ext] structure IceSeed (I K F : Type*) (row : K ↪ I) where\n  /-- The tuple of mutable and frozen variables indexed by `I`. -/\n  x : I → F\n  /-- The extended integer exchange matrix with rows `I` and mutable columns `K`. -/\n  B : Matrix I K ℤ"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "section-3",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “Section 3, Definition 3.1” (annotations/PaperLib/Algebra/ClusterAlgebra/QuantumSeed.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.1329, 0.39226, 0.70588, 0.01852]
+      },
+      "title": "Section 3",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "QuantumCluster.CompatiblePair",
+        "module": "PaperLib.Algebra.ClusterAlgebra.QuantumSeed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumCluster.CompatiblePair",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L761-L780"
+          },
+          "snippet": {
+            "line": 761,
+            "text": "structure CompatiblePair (I K L : Type*) [Fintype I] [DecidableEq I] [AddCommGroup L] where\n  /-- Embedding of mutable indices into all vertices. -/\n  row : K ↪ I\n  /-- Extended ensemble / exchange matrix `I × K`. -/\n  b : Matrix I K ℤ\n  /-- Skew-symmetry on the mutable principal block `b (row i) j = -b (row j) i`. -/\n  b_skew : ∀ i j : K, b (row i) j = -b (row j) i\n  /-- Alternating `ℤ`-bilinear form on the `𝒜`-lattice `L`. -/\n  ωA : L →ₗ[ℤ] L →ₗ[ℤ] ℤ\n  /-- Proof that `ω_A` is alternating. -/\n  hωA : IsAlternatingForm ωA\n  /-- Initial quantum cluster `𝒜`-basis `{f_i}_{i ∈ I}` of `L`. -/\n  basisA : Module.Basis I ℤ L\n  /-- Positive integer compatibility multiplier `d > 0`. -/\n  d : ℕ\n  /-- Positivity `0 < d`. -/\n  d_pos : 0 < d\n  /-- Compatibility identity `∑_r b_{rk} ω_A(f_r, f_j) = d δ_{j, row k}`. -/\n  compat : ∀ (k : K) (j : I),\n    ∑ r : I, b r k * ωA (basisA r) (basisA j) = if j = row k then (d : ℤ) else 0"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

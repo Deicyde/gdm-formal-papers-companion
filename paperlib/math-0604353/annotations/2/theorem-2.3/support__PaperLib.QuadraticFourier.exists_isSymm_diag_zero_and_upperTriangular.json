@@ -1,0 +1,25 @@
+{
+  "note": "GDM's annotation names the part as: “Appendix A, Corollary 6.4 & proof of Theorem 2.3 (Zero-diagonal alternating extension)” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/SymplecticSignPoly.jsonl, line 8) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.exists_isSymm_diag_zero_and_upperTriangular",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.SymplecticSignPoly"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.exists_isSymm_diag_zero_and_upperTriangular"
+          },
+          "destination": {
+            "fragment": "L224-L320"
+          },
+          "snippet": {
+            "line": 224,
+            "text": "theorem exists_isSymm_diag_zero_and_upperTriangular {n : ℕ}\n    {S : Matrix (Fin n) (Fin n) (ZMod 2)} (hS : S.IsSymm) :\n    ∃ B A : Matrix (Fin n) (Fin n) (ZMod 2),\n      B.IsSymm ∧ (∀ i, B i i = 0) ∧ B = A + A.transpose ∧\n        ∀ x : Fin n → ZMod 2, dotProduct x (Matrix.diag S) = 0 → B.mulVec x = S.mulVec x := by"
+          }
+        }
+      }
+    }
+  ]
+}

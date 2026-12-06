@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Proposition 9.3 and Section 7 (rank-2 criterion and tree classification)” (annotations/PaperLib/Algebra/ClusterAlgebra/FiniteTypeForward.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.isMutationOneBounded_of_clusterVariables_finite",
+        "module": "PaperLib.Algebra.ClusterAlgebra.FiniteTypeForward"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.isMutationOneBounded_of_clusterVariables_finite"
+          },
+          "destination": {
+            "fragment": "L576-L582",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/FiniteTypeForward.lean"
+          },
+          "snippet": {
+            "line": 576,
+            "text": "theorem isMutationOneBounded_of_clusterVariables_finite {K F : Type*} [Fintype K] [DecidableEq K]\n    [Field F] [CharZero F] {s₀ : ClusterSeed K F} (hAlg : AlgebraicIndependent ℚ s₀.x)\n    (hSkew : s₀.Bᵀ = -s₀.B) (hFin : s₀.clusterVariables.Finite) :\n    IsMutationOneBounded s₀.B := fun w i j ↦ by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

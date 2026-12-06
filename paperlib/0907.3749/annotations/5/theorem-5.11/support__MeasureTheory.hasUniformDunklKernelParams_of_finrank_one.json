@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Saïd–Kobayashi–Ørsted 2012, Theorem 5.11).” (annotations/PaperLib/Analysis/Fourier/DunklTransform/Core.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.hasUniformDunklKernelParams_of_finrank_one",
+        "module": "PaperLib.Analysis.Fourier.DunklTransform.Core"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.hasUniformDunklKernelParams_of_finrank_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L328-L331"
+          },
+          "snippet": {
+            "line": 328,
+            "text": "theorem hasUniformDunklKernelParams_of_finrank_one {R : RootSystem E} {k : E → ℝ} {a : ℝ}\n    (h : IsAdmissibleDunklParam R k a) (hdim : Module.finrank ℝ E = 1)\n    (hbound : 0 ≤ a + 4 * R.multiplicityIndex k - 2) :\n    HasUniformDunklKernelParams R k a := ⟨h, Or.inl ⟨hdim, hbound⟩⟩"
+          }
+        }
+      }
+    }
+  ]
+}

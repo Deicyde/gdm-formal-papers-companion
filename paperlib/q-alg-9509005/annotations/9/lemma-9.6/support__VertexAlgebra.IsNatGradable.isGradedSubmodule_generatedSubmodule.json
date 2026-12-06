@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.IsNatGradable.isGradedSubmodule_generatedSubmodule",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.IsNatGradable.isGradedSubmodule_generatedSubmodule",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L849-L863"
+          },
+          "snippet": {
+            "line": 849,
+            "text": "theorem isGradedSubmodule_generatedSubmodule (hW : IsNatGradable W weight grad)\n    (hV : DirectSum.IsInternal weight) {S : Set M} (hS : ∀ s ∈ S, ∃ n : ℕ, s ∈ grad n) :\n    Submodule.IsGradedSubmodule grad (generatedSubmodule W S) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "construction-1",
+  "kind": "construction",
+  "note": "GDM's docstring says: “…Blackburn 2015, Construction 1).” (annotations/PaperLib/Combinatorics/Words/NonOverlappingCode.jsonl, line 5) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.17756, 0.37879, 0.64161, 0.17172]
+      },
+      "title": "Construction 1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "construction-1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "List.isNonOverlappingCode_blackburnCode",
+        "module": "PaperLib.Combinatorics.Words.NonOverlappingCode"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "List.isNonOverlappingCode_blackburnCode"
+          },
+          "destination": {
+            "fragment": "L535-L546"
+          },
+          "snippet": {
+            "line": 535,
+            "text": "theorem isNonOverlappingCode_blackburnCode {n k : ℕ} {I J : Finset α} {S : Finset (List α)}\n    (hk1 : 1 ≤ k) (hIJ : _root_.Disjoint I J)\n    (hS : ∀ s ∈ S, s.length = k ∧ ∀ a ∈ s, a ∈ I) :\n    IsNonOverlappingCode n (blackburnCode n k J S) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

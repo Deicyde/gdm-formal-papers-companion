@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 6.3 (Influence of variables on arbitrary finite product spaces)” (annotations/PaperLib/Computability/ProbabilisticProof/ProductInfluence.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AddCommGroup.prodCoordInf",
+        "module": "PaperLib.Computability.ProbabilisticProof.ProductInfluence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddCommGroup.prodCoordInf",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L262-L263"
+          },
+          "snippet": {
+            "line": 262,
+            "text": "def prodCoordInf (i : ι) (f : (∀ j, α j) → ℂ) : ℝ :=\n  𝔼 x : (∀ j, α j), prodCoordVar i f x"
+          }
+        }
+      }
+    }
+  ]
+}

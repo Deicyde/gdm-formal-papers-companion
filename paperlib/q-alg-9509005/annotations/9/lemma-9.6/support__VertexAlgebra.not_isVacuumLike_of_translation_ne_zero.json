@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.not_isVacuumLike_of_translation_ne_zero",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.not_isVacuumLike_of_translation_ne_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1346-L1351"
+          },
+          "snippet": {
+            "line": 1346,
+            "text": "theorem not_isVacuumLike_of_translation_ne_zero {K V : Type*} [Field K] [CharZero K]\n    [AddCommGroup V] [Module K V] {A : FormalVertexAxioms K V} {ω : V} {c : K}\n    (hω : A.IsConformalVector ω c) {v : V} (hv : A.translation v ≠ 0) :\n    ¬ IsVacuumLike (PaperLib.Algebra.Vertex.FormalVertexAxioms.selfModule A) ω v := fun hvac ↦"
+          }
+        }
+      }
+    }
+  ]
+}

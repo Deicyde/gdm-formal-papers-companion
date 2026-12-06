@@ -1,0 +1,81 @@
+{
+  "id": "theorem-2.4",
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0111066v1",
+    "version": "v1",
+    "location": {
+      "page": 8,
+      "rect": [0.13399, 0.49074, 0.73203, 0.02189]
+    },
+    "title": "Theorem 2.4",
+    "sha256": "5af6a39f0e8c46d7f71206fb5e36ab5b766b48b0f6b5cdfa0a65b4e98a3e280c",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1023/a:1016358107918",
+      "URL": "https://arxiv.org/abs/math/0111066v1",
+      "author": [
+        {
+          "family": "Ara",
+          "given": "Pere"
+        },
+        {
+          "family": "Goodearl",
+          "given": "Ken R."
+        },
+        {
+          "family": "Pardo",
+          "given": "Enrique"
+        }
+      ],
+      "container-title": "K-Theory",
+      "id": "arxiv-math-0111066v1",
+      "issued": {
+        "date-parts": [
+          [2002]
+        ]
+      },
+      "title": "K0 of Purely Infinite Simple Regular Rings"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0111066v1",
+      "openalex": "W2964078237"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 375614,
+        "physical_page_count": 32,
+        "region": "theorem-2.4@0",
+        "source_id": "arxiv-math-0111066v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

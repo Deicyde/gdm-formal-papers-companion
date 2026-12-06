@@ -1,0 +1,29 @@
+{
+  "note": "GDM's annotation names the part as: “Section 8.3 (Single-query simulation of folded permuted tables)” (annotations/PaperLib/Computability/ProbabilisticProof/LongCodeComposition.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.foldedPermBoolOracle",
+        "module": "PaperLib.Computability.ProbabilisticProof.LongCodeComposition"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.foldedPermBoolOracle",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L80-L83",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/LongCodeComposition.lean"
+          },
+          "snippet": {
+            "line": 80,
+            "text": "def foldedPermBoolOracle {σ : ℕ} (hσ : 1 ≤ σ) (F : (Fin σ → Bool) → Bool)\n    (π : Equiv.Perm (Fin σ)) (z : Fin σ → Bool) : Bool :=\n  let y : Fin σ → Bool := z ∘ π\n  xor (F (if y ⟨0, hσ⟩ then BooleanFunction.antipodal y else y)) (y ⟨0, hσ⟩)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

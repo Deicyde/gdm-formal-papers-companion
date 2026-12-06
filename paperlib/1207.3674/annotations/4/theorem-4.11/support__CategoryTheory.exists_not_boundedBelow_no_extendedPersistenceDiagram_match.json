@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 4.11: Converse stability, algebraic stability, and Barcode Isometry Theorem for bounded-below tame modules” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/ExtendedBarcodeIsometry.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "CategoryTheory.exists_not_boundedBelow_no_extendedPersistenceDiagram_match",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.ExtendedBarcodeIsometry"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "CategoryTheory.exists_not_boundedBelow_no_extendedPersistenceDiagram_match"
+          },
+          "destination": {
+            "fragment": "L1178-L1240",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicTopology/PersistentHomology/ExtendedBarcodeIsometry.lean"
+          },
+          "snippet": {
+            "line": 1178,
+            "text": "theorem exists_not_boundedBelow_no_extendedPersistenceDiagram_match (K : Type u) [Field K] :\n    ∃ M : ℝ ⥤ ModuleCat.{u} K,\n      IsFiniteTypePersistenceModule M ∧\n        ¬ IsBoundedBelowPersistenceModule M ∧\n        realInterleavingDist M (intervalModule K (∅ : Set ℝ)) = ⊤ ∧\n        ∀ (D : AlgebraicTopology.ExtendedPersistenceDiagram) (S : Finset ℝ),\n          ¬ ∀ (s t : ℝ) (hst : s ≤ t), s ∉ S → t ∉ S →\n            D.persistentCount s t = persistentBetti M hst := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.exists_goodTimes_of_ergodic",
+        "module": "PaperLib.Dynamics.Ergodic.GoodTimesSubadditive"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.exists_goodTimes_of_ergodic"
+          },
+          "destination": {
+            "fragment": "L932-L942"
+          },
+          "snippet": {
+            "line": 932,
+            "text": "theorem exists_goodTimes_of_ergodic [IsProbabilityMeasure μ]\n    (hT : Ergodic T μ) {F : ℕ → Ω → ℝ} (hF : IsSubadditiveCocycle T F μ)\n    (hbdd : BddBelow ((fun n : ℕ ↦ (∫ ω, F n ω ∂μ) / (n : ℝ)) '' Set.Ici 1)) :\n    ∀ᵐ ω ∂μ, ∃ (δ : ℕ → ℝ) (n : ℕ → ℕ),\n      Antitone δ ∧ (∀ m : ℕ, 0 < δ m) ∧ Tendsto δ atTop (𝓝 0) ∧ StrictMono n ∧\n      ∀ i : ℕ, ∀ m : ℕ, 1 ≤ m → m < n i →\n        F (n i - m) (T^[m] ω) - F (n i) ω ≤\n          -(m : ℝ) * (subadditiveConstant F μ - δ m) := by"
+          }
+        }
+      }
+    }
+  ]
+}

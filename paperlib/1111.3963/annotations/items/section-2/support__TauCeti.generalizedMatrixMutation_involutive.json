@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, eq. (2.2) and Lemma 2.4” (annotations/PaperLib/Algebra/ClusterAlgebra/Generalized.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.generalizedMatrixMutation_involutive",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Generalized"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.generalizedMatrixMutation_involutive",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L207-L209"
+          },
+          "snippet": {
+            "line": 207,
+            "text": "theorem generalizedMatrixMutation_involutive [DecidableEq K] (r : K → ℕ) (k : K) :\n    Function.Involutive fun B : Matrix K K ℤ ↦ generalizedMatrixMutation r B k :="
+          }
+        }
+      }
+    }
+  ]
+}

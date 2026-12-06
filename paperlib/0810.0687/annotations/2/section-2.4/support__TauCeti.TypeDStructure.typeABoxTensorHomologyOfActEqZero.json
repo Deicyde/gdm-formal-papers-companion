@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 2, §2.4” (annotations/PaperLib/LowDimTopology/Bordered/TypeA/Basic.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.TypeDStructure.typeABoxTensorHomologyOfActEqZero",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeA.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.TypeDStructure.typeABoxTensorHomologyOfActEqZero",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L338-L340",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/TypeA/Basic.lean"
+          },
+          "snippet": {
+            "line": 338,
+            "text": "abbrev typeABoxTensorHomologyOfActEqZero {K : ℕ} (hK : ∀ n, K ≤ n → Mm.act n = 0) : Type _ :=\n  (N.typeABoxTensorDifferentialOfActEqZero Mm hι hM hK).homology\n    (N.typeABoxTensorDifferentialOfActEqZero_comp_self Mm hι hM hK)"
+          }
+        }
+      }
+    }
+  ]
+}

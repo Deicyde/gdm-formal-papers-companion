@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 2, §2.4” (annotations/PaperLib/LowDimTopology/Bordered/TypeA/Homotopy.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.LowDimTopology.Bordered.TypeA.dualNumberMasseyModule_act_two_eps",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeA.Homotopy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.LowDimTopology.Bordered.TypeA.dualNumberMasseyModule_act_two_eps",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L875-L877",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/TypeA/Homotopy.lean"
+          },
+          "snippet": {
+            "line": 875,
+            "text": "@[simp] theorem dualNumberMasseyModule_act_two_eps :\n    dualNumberMasseyModule.act 2 ![DualNumber.eps, DualNumber.eps] (1, 0) = (0, 1) := by"
+          }
+        }
+      }
+    }
+  ]
+}

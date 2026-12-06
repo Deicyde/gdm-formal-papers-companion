@@ -1,0 +1,53 @@
+{
+  "id": "lemma-7.3",
+  "kind": "lemma",
+  "note": "GDM's docstring says: “…G. C. David and R. Schul, *Quantitative decompositions of Lipschitz mappings into metric spaces*, *Trans. Amer. Math. Soc.* **376** (2023), `doi:10.1090/tran/8930`, Lemma 7.3): for any $n \\ge 1$, $m \\in \\mathbb{N}$, and $\\delta > 0$, there exists a coercivity constant $c = c(n, m, \\delta)…” (annotations/PaperLib/MeasureTheory/Geometric/MappingContent/Pillars.jsonl, line 6) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 32,
+        "rect": [0.10131, 0.54461, 0.79847, 0.10185]
+      },
+      "title": "Lemma 7.3",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7.3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.davidSchul_exists_goodCube",
+        "module": "PaperLib.MeasureTheory.Geometric.MappingContent.Pillars"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.davidSchul_exists_goodCube"
+          },
+          "destination": {
+            "fragment": "L1140-L1363",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/Geometric/MappingContent/Pillars.lean"
+          },
+          "snippet": {
+            "line": 1140,
+            "text": "theorem davidSchul_exists_goodCube {n : ℕ} (hn : 1 ≤ n) (m : ℕ) {δ : ℝ} (hδ : 0 < δ) :\n    ∃ c > 0, ∀ {η : ℝ}, 0 < η → ∃ s₀ > 0,\n      ∀ (Y : Type u) [MetricSpace Y] (f : EuclideanSpace ℝ (Fin (n + m)) → Y),\n        LipschitzOnWith 1 f (closedUnitCube (n + m)) →\n        ENNReal.ofReal δ ≤ mappingContent n m f (closedUnitCube (n + m)) →\n        ∃ (Q : UnitDyadicCube (n + m))\n          (N : Seminorm ℝ (EuclideanSpace ℝ (Fin (n + m))))\n          (P : Submodule ℝ (EuclideanSpace ℝ (Fin (n + m)))),\n          s₀ ≤ UnitDyadicCube.side Q ∧\n          Module.finrank ℝ P = n ∧\n          (∀ x ∈ UnitDyadicCube.closedDilate 3 Q ∩ closedUnitCube (n + m),\n            ∀ y ∈ UnitDyadicCube.closedDilate 3 Q ∩ closedUnitCube (n + m),\n            |dist (f x) (f y) - N (x - y)| < η * (3 * UnitDyadicCube.side Q)) ∧\n          (∀ v ∈ P, c * ‖v‖ ≤ N v) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [32]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

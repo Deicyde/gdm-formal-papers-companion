@@ -1,0 +1,65 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0608453v1",
+    "version": "v1",
+    "sha256": "8fcbc9c8c295191d1dd6ce012239559edd3fc1bdb0427085b8ea73f089222282",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/j.jctb.2006.12.002",
+      "URL": "https://arxiv.org/abs/math/0608453v1",
+      "author": [
+        {
+          "family": "Bollobás",
+          "given": "Béla"
+        },
+        {
+          "family": "Nikiforov",
+          "given": "Vladimir"
+        }
+      ],
+      "container-title": "Journal of Combinatorial Theory Series B",
+      "id": "arxiv-math-0608453v1",
+      "issued": {
+        "date-parts": [
+          [2007]
+        ]
+      },
+      "title": "Cliques and the spectral radius"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0608453v1",
+      "openalex": "W2070821446"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 108857,
+        "physical_page_count": 9,
+        "source_id": "arxiv-math-0608453v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

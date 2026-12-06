@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 2, §2.4” (annotations/PaperLib/LowDimTopology/Bordered/TypeA/Homotopy.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.LowDimTopology.Bordered.TypeA.TypeDStructure.typeABoxMap_mem_boxTensor_of_act_eq_zero",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeA.Homotopy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.LowDimTopology.Bordered.TypeA.TypeDStructure.typeABoxMap_mem_boxTensor_of_act_eq_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L185-L191",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/TypeA/Homotopy.lean"
+          },
+          "snippet": {
+            "line": 185,
+            "text": "theorem typeABoxMap_mem_boxTensor_of_act_eq_zero [CharP R 2]\n    (Mm : UngradedAInfinityRightModule d M) (hι : ∀ s, d (ι s) = 0) (hM : Mm.IsIdempotentUnital ι)\n    {K : ℕ} (hK : ∀ n, K ≤ n → Mm.act n = 0) {F : Matrix X X' A} (hF : F ∈ morphisms N N')\n    (φ : X → M) : typeABoxMap N N' Mm F φ ∈ N'.boxTensor M :="
+          }
+        }
+      }
+    }
+  ]
+}

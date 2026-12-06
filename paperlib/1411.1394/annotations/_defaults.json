@@ -1,0 +1,74 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1411.1394v2",
+    "version": "v2",
+    "sha256": "141730d2b2e9fa31b49e8a8d1edfea759784950ca36a1531bef41b25525d4105",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1090/jams/890",
+      "URL": "https://arxiv.org/abs/1411.1394v2",
+      "author": [
+        {
+          "family": "Gross",
+          "given": "Mark"
+        },
+        {
+          "family": "Hacking",
+          "given": "Paul"
+        },
+        {
+          "family": "Keel",
+          "given": "Sean"
+        },
+        {
+          "family": "Kontsevich",
+          "given": "Maxim"
+        }
+      ],
+      "container-title": "Journal of the American Mathematical Society",
+      "id": "arxiv-1411.1394v2",
+      "issued": {
+        "date-parts": [
+          [2018]
+        ]
+      },
+      "title": "Canonical bases for cluster algebras"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1411.1394v2",
+      "openalex": "W1523097020"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 1321670,
+        "physical_page_count": 137,
+        "source_id": "arxiv-1411.1394v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

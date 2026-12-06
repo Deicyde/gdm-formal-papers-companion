@@ -1,0 +1,51 @@
+{
+  "note": "GDM's annotation note says: “…Yuan 2008, Theorem 2.2;…” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArithmeticBignessCriterion.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.11438, 0.7702, 0.77124, 0.14478]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.11438, 0.61953, 0.77124, 0.12121]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.Arakelov.ArithIntersectionCone.arakelovVol_pos_of_isBig",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.ArithmeticBignessCriterion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.Arakelov.ArithIntersectionCone.arakelovVol_pos_of_isBig"
+          },
+          "destination": {
+            "fragment": "L153-L164",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArithmeticBignessCriterion.lean"
+          },
+          "snippet": {
+            "line": 153,
+            "text": "theorem arakelovVol_pos_of_isBig {L M : E} (hL : S.IsBig L) (hM : M ∈ S.nefCone)\n    (hM_pos : 0 < S.selfInter M) : 0 < S.arakelovVol L := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

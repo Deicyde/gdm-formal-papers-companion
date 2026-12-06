@@ -1,0 +1,55 @@
+{
+  "id": "lemma-2.2",
+  "kind": "lemma",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Naor–Neiman Lemma 2.2): for `2 ≤ K`, `0 < s`, `0 < β ≤ 1 / 90`, `M = ⌊1 / (17 * β)⌋₊`, and any `(s / 4)`-covering net `centers : Fin n → X` satisfying the `K ^ 3…” (annotations/PaperLib/Topology/MetricSpace/NaorNeimanAssouad/LocalizedPadding.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.11438, 0.09007, 0.77124, 0.08333]
+      },
+      "title": "Lemma 2.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Metric.NaorNeiman.weightedPiProb_isBallPadded_ge",
+        "module": "PaperLib.Topology.MetricSpace.NaorNeimanAssouad.LocalizedPadding"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Metric.NaorNeiman.weightedPiProb_isBallPadded_ge",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L401-L979",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Topology/MetricSpace/NaorNeimanAssouad/LocalizedPadding.lean"
+          },
+          "snippet": {
+            "line": 401,
+            "text": "theorem weightedPiProb_isBallPadded_ge {K : ℕ} (hK : 2 ≤ K) {s β : ℝ} (hs : 0 < s)\n    (hβ0 : 0 < β) (hβ1 : β ≤ 1 / 90) {n : ℕ} (centers : Fin n → X)\n    (hcov : ∀ z : X, ∃ j : Fin n, dist z (centers j) ≤ s / 4)\n    (hpack : ∀ z : X, (Finset.univ.filter fun j : Fin n ↦ dist z (centers j) ≤ s).card ≤ K ^ 3)\n    (x : X) :\n    let M := Nat.floor (1 / (17 * β))\n    have hM1 : 1 ≤ M := by\n      have : (5 : ℝ) ≤ 1 / (17 * β) := by rw [le_div_iff₀ (by positivity)]; linarith\n      exact le_trans (by decide : 1 ≤ 5) (Nat.le_floor this)\n    (K : ℝ) ^ (-306 * β) ≤\n      weightedPiProb (fun _ : Fin n ↦ padWeight K M)\n        (fun rad ↦ isBallPadded hs hM1 β centers hcov rad x) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

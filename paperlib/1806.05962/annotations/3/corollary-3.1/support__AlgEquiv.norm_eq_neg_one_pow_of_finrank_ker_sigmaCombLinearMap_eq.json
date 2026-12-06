@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgEquiv.norm_eq_neg_one_pow_of_finrank_ker_sigmaCombLinearMap_eq",
+        "module": "PaperLib.FieldTheory.Finite.LinearizedKernel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgEquiv.norm_eq_neg_one_pow_of_finrank_ker_sigmaCombLinearMap_eq"
+          },
+          "destination": {
+            "fragment": "L430-L438"
+          },
+          "snippet": {
+            "line": 430,
+            "text": "theorem norm_eq_neg_one_pow_of_finrank_ker_sigmaCombLinearMap_eq {σ : E ≃ₐ[F] E}\n    (hσ : orderOf σ = Module.finrank F E) {k : ℕ}\n    {a : Fin (k + 1) → E} (ha : a (Fin.last k) = -1)\n    (hker : Module.finrank F (LinearMap.ker (sigmaCombLinearMap σ a)) = k) :\n    Algebra.norm F (a 0) = (-1 : F) ^ (Module.finrank F E * (k + 1)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

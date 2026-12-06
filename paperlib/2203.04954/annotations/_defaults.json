@@ -1,0 +1,71 @@
+{
+  "kind": "theorem",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2203.04954v1",
+    "version": "v1",
+    "sha256": "efe7a2cec461cc2a006f47a3d4b38f1b928708bde4cc2448ba81f595c577716f",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.5802/crmath.486",
+      "URL": "https://arxiv.org/abs/2203.04954v1",
+      "author": [
+        {
+          "family": "Chewi",
+          "given": "Sinho"
+        },
+        {
+          "family": "Pooladian",
+          "given": "Aram-Alexandre"
+        }
+      ],
+      "container-title": "Comptes Rendus Mathématique",
+      "id": "arxiv-2203.04954v1",
+      "issued": {
+        "date-parts": [
+          [2023]
+        ]
+      },
+      "title": "An entropic generalization of Caffarelli’s contraction theorem via covariance inequalities"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2203.04954v1",
+      "openalex": "W4388569001"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 210184,
+        "physical_page_count": 12,
+        "source_id": "arxiv-2203.04954v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": true
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

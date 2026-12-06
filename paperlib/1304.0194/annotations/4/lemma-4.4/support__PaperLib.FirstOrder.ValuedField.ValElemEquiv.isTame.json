@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 4.4” (annotations/PaperLib/ModelTheory/Algebra/TameValuedField.jsonl, line 1) GDM's docstring says: “…F.-V. Kuhlmann, *The algebra and model theory of tame valued fields*, J. Reine Angew. Math. **719** (2016), 1–43, DOI `10.1515/crelle-2014-0029`, Lemma 4.4): if `(K, A)` and `(L, B)` are $\\mathcal{L}_{\\mathrm{val}}$-elementarily equivalent valued fields and `A` is tame, then `B` is tame.” (annotations/PaperLib/ModelTheory/Algebra/TameValuedField.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.FirstOrder.ValuedField.ValElemEquiv.isTame",
+        "module": "PaperLib.ModelTheory.Algebra.TameValuedField"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.FirstOrder.ValuedField.ValElemEquiv.isTame",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L309-L322",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/ModelTheory/Algebra/TameValuedField.lean"
+          },
+          "snippet": {
+            "line": 309,
+            "text": "theorem ValElemEquiv.isTame {K : Type u} {L : Type v}\n    [_root_.Field K] [_root_.Field L] {A : ValuationSubring K} {B : ValuationSubring L}\n    (h : ValElemEquiv A B) (hA : A.IsTame) :\n    B.IsTame := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/title; box by printed label (label)"
+      }
+    }
+  }
+}

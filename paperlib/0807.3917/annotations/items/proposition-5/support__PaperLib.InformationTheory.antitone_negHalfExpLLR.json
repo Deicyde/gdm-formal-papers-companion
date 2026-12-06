@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…Arıkan's Proposition 5 Bhattacharyya inequality Z(W⁻)…” (annotations/PaperLib/InformationTheory/ChannelCapacity/BinarySymmetricKernel.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.InformationTheory.antitone_negHalfExpLLR",
+        "module": "PaperLib.InformationTheory.ChannelCapacity.BinarySymmetricKernel"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.InformationTheory.antitone_negHalfExpLLR",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L499-L506"
+          },
+          "snippet": {
+            "line": 499,
+            "text": "theorem antitone_negHalfExpLLR : Antitone negHalfExpLLR := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

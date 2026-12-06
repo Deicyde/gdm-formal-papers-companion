@@ -1,0 +1,68 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1210.7013v2",
+    "version": "v2",
+    "sha256": "a86feabd99bbad8e429e9c19fb34bd442988a0aa2915e3dca4f512f8a663c1d3",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1002/rsa.20536",
+      "URL": "https://arxiv.org/abs/1210.7013v2",
+      "author": [
+        {
+          "family": "Lubetzky",
+          "given": "Eyal"
+        },
+        {
+          "family": "Zhao",
+          "given": "Yufei"
+        }
+      ],
+      "container-title": "Random Structures & Algorithms",
+      "id": "arxiv-1210.7013v2",
+      "issued": {
+        "date-parts": [
+          [2014]
+        ]
+      },
+      "title": "On replica symmetry of large deviations in random graphs"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1210.7013v2",
+      "openalex": "W2952410842"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 896149,
+        "physical_page_count": 30,
+        "source_id": "arxiv-1210.7013v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/DenseGraphLimits/GeneralizedHolder.lean",
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

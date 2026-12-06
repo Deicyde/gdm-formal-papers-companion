@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (cycle leaf collapses and minimal cycle-plus-tail / fan obstructions)” (annotations/PaperLib/Algebra/ClusterAlgebra/CycleObstructions.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.exists_tree_of_four_cycle_two_leaves_tail",
+        "module": "PaperLib.Algebra.ClusterAlgebra.CycleObstructions"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.exists_tree_of_four_cycle_two_leaves_tail",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L615-L764",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/CycleObstructions.lean"
+          },
+          "snippet": {
+            "line": 615,
+            "text": "theorem exists_tree_of_four_cycle_two_leaves_tail {K : Type*} [Fintype K] [DecidableEq K]\n    {B : Matrix K K ℤ} (hSkew : Bᵀ = -B) (h1b : IsMutationOneBounded B)\n    (hConn : (TauCeti.diagramGraph B).Connected)\n    (hcard : (TauCeti.diagramGraph B).edgeFinset.card = Fintype.card K)\n    {k : ℕ} (c₀ c₁ c₃ l₀ l₁ : K) (t : Fin (k + 2) → K)\n    (ht_inj : Function.Injective t)\n    (hc₀ : c₀ ∉ Set.range t) (hc₁ : c₁ ∉ Set.range t) (hc₃ : c₃ ∉ Set.range t)\n    (hl₀ : l₀ ∉ Set.range t) (hl₁ : l₁ ∉ Set.range t)\n    (h01 : c₀ ≠ c₁) (h03 : c₀ ≠ c₃) (h0l0 : c₀ ≠ l₀) (h0l1 : c₀ ≠ l₁)\n    (h13 : c₁ ≠ c₃) (h1l0 : c₁ ≠ l₀) (h1l1 : c₁ ≠ l₁)\n    (h3l0 : c₃ ≠ l₀) (h3l1 : c₃ ≠ l₁) (hl01 : l₀ ≠ l₁)\n    (hB01 : B c₀ c₁ = 1) (hB12 : B c₁ (t ⟨k + 1, by omega⟩) = 1)\n    (hB23 : B (t ⟨k + 1, by omega⟩) c₃ = 1) (hB30 : B c₃ c₀ = 1)\n    (hc₀_adj : ∀ x : K, B c₀ x ≠ 0 ↔ x = c₁ ∨ x = c₃ ∨ x = l₀)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

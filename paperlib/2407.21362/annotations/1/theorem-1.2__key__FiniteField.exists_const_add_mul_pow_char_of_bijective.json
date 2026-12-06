@@ -1,0 +1,92 @@
+{
+  "id": "theorem-1.2",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Yip's Permutation Rigidity Theorem (2024, Theorem 1.2)**: over a finite field `F` of characteristic `p = ringChar F` and cardinality `q = Nat.card F`, if `f : F → F` is a bijection whose direct…” (annotations/PaperLib/FieldTheory/FiniteDirection/CarlitzMcConnel.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/2407.21362v3",
+      "version": "v3",
+      "location": {
+        "page": 2,
+        "rect": [0.11438, 0.63215, 0.77124, 0.18771]
+      },
+      "title": "Theorem 1.2",
+      "sha256": "cfa65e4a7ba02ea32c6986aa4fa7a39478ec3615e12c6d7c809083b411b43422",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.4153/s0008439524000742",
+        "URL": "https://arxiv.org/abs/2407.21362v3",
+        "author": [
+          {
+            "family": "Yip",
+            "given": "Chi Hoi"
+          }
+        ],
+        "container-title": "Canadian Mathematical Bulletin",
+        "id": "arxiv-2407.21362v3",
+        "issued": {
+          "date-parts": [
+            [2025]
+          ]
+        },
+        "title": "A strengthening of McConnel's theorem on permutations over finite fields"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:2407.21362v3",
+        "openalex": "W4405618081"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 107979,
+          "physical_page_count": 5,
+          "region": "theorem-1.2@0",
+          "source_id": "arxiv-2407.21362v3"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "FiniteField.exists_const_add_mul_pow_char_of_bijective",
+        "module": "PaperLib.FieldTheory.FiniteDirection.CarlitzMcConnel"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FiniteField.exists_const_add_mul_pow_char_of_bijective",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L486-L758",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/FieldTheory/FiniteDirection/CarlitzMcConnel.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 486,
+            "text": "theorem exists_const_add_mul_pow_char_of_bijective {F : Type*} [Field F] [Finite F] {f : F → F}\n    (hf : Function.Bijective f)\n    (hle : (nonzeroInvSet (directionSet f) ∪\n        nonzeroInvSet (directionSet f) * directionSet f * nonzeroInvSet (directionSet f)).ncard ≤\n      (Nat.card F + 1) / 2) :\n    ∃ (k : ℕ) (a b : F), ∀ x : F, f x = a * x ^ (ringChar F ^ k) + b := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

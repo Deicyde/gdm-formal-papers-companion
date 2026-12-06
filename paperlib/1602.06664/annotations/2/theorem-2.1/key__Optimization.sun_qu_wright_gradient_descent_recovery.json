@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Sun–Qu–Wright 2018, Thm. 2.1): for every `x_s : EuclideanSpace ℂ (Fin n)` with `m ≥ C * n * (Real.log n)…” (annotations/PaperLib/Statistics/HighDimensional/PhaseRetrievalRecovery.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.sun_qu_wright_gradient_descent_recovery",
+        "module": "PaperLib.Statistics.HighDimensional.PhaseRetrievalRecovery"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.sun_qu_wright_gradient_descent_recovery"
+          },
+          "destination": {
+            "fragment": "L623-L720",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Statistics/HighDimensional/PhaseRetrievalRecovery.lean"
+          },
+          "snippet": {
+            "line": 623,
+            "text": "theorem sun_qu_wright_gradient_descent_recovery :\n    ∃ C > 0, ∃ C_prob > 0,\n      ∀ {n m : ℕ}, 1 ≤ n → 1 ≤ m → C * (n : ℝ) * (Real.log n) ^ 3 ≤ (m : ℝ) →\n        ∀ x_s : EuclideanSpace ℂ (Fin n),\n          1 - C_prob / (m : ℝ) ≤\n            (Measure.pi fun _ : Fin m ↦ properComplexGaussianMeasure (0 : Fin n → ℂ) 1).real\n              {w : Fin m → Fin n → ℂ |\n                let v : Fin m → EuclideanSpace ℂ (Fin n) := fun k ↦ WithLp.toLp 2 (w k)\n                let b : Fin m → ℝ := fun k ↦ ‖⟪v k, x_s⟫_ℂ‖\n                ∃ μ₀ > 0, ∀ μ ∈ Set.Ioo 0 μ₀,\n                  (∀ x₀ ∈ Metric.ball (0 : EuclideanSpace ℂ (Fin n)) 1,\n                    ∃ x_star : EuclideanSpace ℂ (Fin n),\n                      Tendsto (wirtingerFlowIter v b μ x₀) atTop (𝓝 x_star) ∧\n                      fderiv ℝ (phaseQuarticLoss v b) x_star = 0) ∧\n  …"
+          }
+        }
+      }
+    }
+  ]
+}

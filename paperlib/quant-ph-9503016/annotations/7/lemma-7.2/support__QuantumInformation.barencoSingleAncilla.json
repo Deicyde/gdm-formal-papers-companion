@@ -1,0 +1,57 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 7.2 V-chain, Lemma 7.3 single-ancilla MCX/MCZ circuits, and controlled classical circuit lifting” (annotations/PaperLib/LinearAlgebra/QuantumInformation/BarencoDecomposition.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 18,
+        "rect": [0.14924, 0.59007, 0.71351, 0.04966]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7.2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 19,
+        "rect": [0.14924, 0.1069, 0.71242, 0.04798]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7.2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "QuantumInformation.barencoSingleAncilla",
+        "module": "PaperLib.LinearAlgebra.QuantumInformation.BarencoDecomposition"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumInformation.barencoSingleAncilla",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L463-L475"
+          },
+          "snippet": {
+            "line": 463,
+            "text": "noncomputable def barencoSingleAncilla {n : ℕ} (C : Finset (Fin n)) (t b : Fin n) :\n    List (ElementaryGate n) :=\n  match C.toList with\n  | [] => [.x t]\n  | [c] => if h : c ≠ t then [.cx c t h] else []\n  | [c₁, c₂] => if h : c₁ ≠ t ∧ c₂ ≠ t then [.toffoli c₁ c₂ t h.1 h.2] else []\n  | cs =>\n    let m₁ := (cs.length + 1) / 2\n    let cs₁ := cs.take m₁\n    let cs₂ := cs.drop m₁\n    let g₁ := barencoTwoOrVChain cs₁ b (cs₂.take (cs₁.length - 2))\n    let g₂ := barencoTwoOrVChain (b :: cs₂) t (cs₁.take (cs₂.length - 1))\n    g₁ ++ g₂ ++ g₁ ++ g₂"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

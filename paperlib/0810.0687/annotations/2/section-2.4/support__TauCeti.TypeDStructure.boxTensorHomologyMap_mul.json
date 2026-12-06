@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 2, §2.4” (annotations/PaperLib/LowDimTopology/Bordered/TypeD.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.TypeDStructure.boxTensorHomologyMap_mul",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeD"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.TypeDStructure.boxTensorHomologyMap_mul",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L742-L751",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/TypeD.lean"
+          },
+          "snippet": {
+            "line": 742,
+            "text": "theorem boxTensorHomologyMap_mul [CharP R 2] (hd : IsUngradedDGAlgebra d)\n    (hι : ∀ s, d (ι s) = 0) {dM : M →ₗ[R] M} (hM : IsUngradedDGRightModule d dM)\n    {F : Matrix X X' A} {G : Matrix X' X'' A} (hF : IsHomomorphism N N' F)\n    (hG : IsHomomorphism N' N'' G) :\n    boxTensorHomologyMap M hι hM (hF.mul hd hG) =\n      boxTensorHomologyMap M hι hM hG ∘ₗ boxTensorHomologyMap M hι hM hF := by"
+          }
+        }
+      }
+    }
+  ]
+}

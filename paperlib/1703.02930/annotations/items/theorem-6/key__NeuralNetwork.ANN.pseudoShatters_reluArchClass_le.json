@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Bartlett–Harvey–Liaw–Mehrabian (2019), Theorem 6** (coordinate input space `Fin z → ℝ`): for every scalar-output architecture `Φ₀ : ANN` (`Φ₀.inDim = z`, `Φ₀.outDim = 1`)…” (annotations/PaperLib/NumericalAnalysis/NeuralNetwork/PseudoDimension.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "NeuralNetwork.ANN.pseudoShatters_reluArchClass_le",
+        "module": "PaperLib.NumericalAnalysis.NeuralNetwork.PseudoDimension"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "NeuralNetwork.ANN.pseudoShatters_reluArchClass_le"
+          },
+          "destination": {
+            "fragment": "L660-L791"
+          },
+          "snippet": {
+            "line": 660,
+            "text": "theorem pseudoShatters_reluArchClass_le {z m : ℕ} (Φ₀ : ANN)\n    (hin₀ : Φ₀.inDim = z) (hout₀ : Φ₀.outDim = 1) (hS : 2 ≤ Φ₀.paramCount)\n    {x : Fin m → Fin z → ℝ} {y : Fin m → ℝ}\n    (hshat : ProbabilityTheory.PseudoShatters (reluArchClass z Φ₀.dims) x y) :\n    (m : ℝ) ≤ 24 * (Φ₀.paramCount : ℝ) * (Φ₀.length : ℝ) * Real.log (Φ₀.paramCount : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "section-12",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “Section 12” (annotations/PaperLib/RepresentationTheory/ClassicalGroups/TemperedBesselConvergence/BesselSubgroupModulus.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/0909.2999v1",
+    "version": "v1",
+    "location": {
+      "page": 43,
+      "rect": [0.13834, 0.14646, 0.7244, 0.01852]
+    },
+    "title": "Section 12",
+    "sha256": "97c28b21ece4cec640a43dc8c7136ec925001d46e9555e413df1b3f9865daae7",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.48550/arxiv.0909.2999",
+      "URL": "https://arxiv.org/abs/0909.2999v1",
+      "author": [
+        {
+          "family": "Gan",
+          "given": "Wee Teck"
+        },
+        {
+          "family": "Gross",
+          "given": "Benedict H."
+        },
+        {
+          "family": "Prasad",
+          "given": "Dipendra"
+        }
+      ],
+      "container-title": "Astérisque",
+      "id": "arxiv-0909.2999v1",
+      "issued": {
+        "date-parts": [
+          [2009]
+        ]
+      },
+      "title": "Symplectic local root numbers, central critical L-values, and restriction problems in the representation theory of classical groups"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:0909.2999v1",
+      "openalex": "W1837911550"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 839365,
+        "physical_page_count": 112,
+        "region": "section-12@0",
+        "source_id": "arxiv-0909.2999v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RepresentationTheory/ClassicalGroups/TemperedBesselConvergence/BesselSubgroupModulus.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [43]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

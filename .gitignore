@@ -8,11 +8,14 @@ _library/
 data/works.json
 data/arxiv-works.json
 data/results.json
+data/paperlib-results.json
 data/pilot-ids.txt
 data/*.log
 # What build_site.py publishes into each paper's site.
 papers/*/site/pdf-overlay/
 papers/*/site/annotations/
+paperlib/*/site/pdf-overlay/
+paperlib/*/site/annotations/
 __pycache__/
 *.pyc
 .DS_Store

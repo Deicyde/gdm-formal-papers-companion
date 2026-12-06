@@ -1,0 +1,51 @@
+{
+  "note": "GDM's annotation note says: “…Yuan 2008, Theorem 2.2;…” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArithmeticBignessCriterion.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.11438, 0.7702, 0.77124, 0.14478]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.11438, 0.61953, 0.77124, 0.12121]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.AdelicSectionVolume.exists_frequently_ne_zero_smallSection_of_arakelovVol_pos",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.ArithmeticBignessCriterion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.AdelicSectionVolume.exists_frequently_ne_zero_smallSection_of_arakelovVol_pos"
+          },
+          "destination": {
+            "fragment": "L316-L325",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArithmeticBignessCriterion.lean"
+          },
+          "snippet": {
+            "line": 316,
+            "text": "theorem exists_frequently_ne_zero_smallSection_of_arakelovVol_pos\n    {A : Type*} [CommRing A] (d : ℕ) (R : AdelicGradedSectionRing A)\n    (hpos : 0 < arakelovVol d R) (M₀ : ℕ) :\n    ∃ m ≥ M₀, ∃ s ∈ R.smallSections m, s ≠ 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

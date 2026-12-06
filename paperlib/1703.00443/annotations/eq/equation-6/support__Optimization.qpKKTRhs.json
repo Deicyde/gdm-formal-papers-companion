@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.qpKKTRhs",
+        "module": "PaperLib.Optimization.NonlinearProgramming.QuadraticSensitivity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.qpKKTRhs"
+          },
+          "destination": {
+            "fragment": "L323-L325"
+          },
+          "snippet": {
+            "line": 323,
+            "text": "def qpKKTRhs (p : ι → ℝ) (lam : κ → ℝ) (dH : Matrix ι ι ℝ) (dg : ι → ℝ) (dA : Matrix κ ι ℝ)\n    (db : κ → ℝ) : ι ⊕ κ → ℝ :=\n  Sum.elim (-(dH *ᵥ p + dg + dAᵀ *ᵥ lam)) (-(lam * (dA *ᵥ p - db)))"
+          }
+        }
+      }
+    }
+  ]
+}

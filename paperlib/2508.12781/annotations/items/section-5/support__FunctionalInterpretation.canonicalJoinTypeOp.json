@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5 (Characteristic equivalence, type-informativeness of combinators/conditionals, and canonical joining of bounds)” (annotations/PaperLib/Logic/ProofTheory/FunctionalInterpretation/CanonicalFunctionTypes.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "FunctionalInterpretation.canonicalJoinTypeOp",
+        "module": "PaperLib.Logic.ProofTheory.FunctionalInterpretation.CanonicalFunctionTypes"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FunctionalInterpretation.canonicalJoinTypeOp",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1242-L1253"
+          },
+          "snippet": {
+            "line": 1242,
+            "text": "def canonicalJoinTypeOp {C : StarType W → Type c}\n    (tPosG tNegG : L.Ground → List (StarType W))\n    (tJoinG : ∀ X : L.Ground, ClosedStarTermTuple C (funTuple (tPosG X ++ tPosG X) (tPosG X))) :\n    (σ : FiniteType L.Ground) →\n    ClosedStarTermTuple C\n      (funTuple (canonicalTypePos tPosG tNegG σ ++ canonicalTypePos tPosG tNegG σ)\n        (canonicalTypePos tPosG tNegG σ))\n  | .ground X => tJoinG X\n  | .arrow ρ σ =>\n      joinImpTuple (canonicalTypePos tPosG tNegG ρ) (canonicalTypeNeg tPosG tNegG ρ)\n        (canonicalTypePos tPosG tNegG σ) (canonicalTypeNeg tPosG tNegG σ)\n        (canonicalJoinTypeOp tPosG tNegG tJoinG σ)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

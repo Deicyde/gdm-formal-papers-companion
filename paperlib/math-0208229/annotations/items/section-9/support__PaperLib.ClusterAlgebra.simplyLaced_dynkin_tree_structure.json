@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Simply-laced Dynkin tree structure and branch decomposition)” (annotations/PaperLib/Algebra/ClusterAlgebra/DynkinTreeStructure.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.simplyLaced_dynkin_tree_structure",
+        "module": "PaperLib.Algebra.ClusterAlgebra.DynkinTreeStructure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.simplyLaced_dynkin_tree_structure",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L920-L1114",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/DynkinTreeStructure.lean"
+          },
+          "snippet": {
+            "line": 920,
+            "text": "theorem simplyLaced_dynkin_tree_structure {V : Type*} [Fintype V]\n    {T : SimpleGraph V} [DecidableRel T.Adj]\n    {t : TauCeti.DynkinType} (ht : t.Valid) (hsl : t.IsSimplyLaced)\n    (φ : T ≃g TauCeti.diagramGraph t.cartanMatrix) :\n    (∀ x : V, T.degree x ≤ 3) ∧\n    (∀ x y : V, T.degree x = 3 → T.degree y = 3 → x = y) ∧\n    (∀ b u₁ u₂ u₃ : V, T.Adj b u₁ → T.Adj b u₂ → T.Adj b u₃ →\n      u₁ ≠ u₂ → u₁ ≠ u₃ → u₂ ≠ u₃ →\n      let a₁ := armCard T b u₁\n      let a₂ := armCard T b u₂\n      let a₃ := armCard T b u₃\n      ((a₁ = 1 ∧ a₂ = 1) ∨ (a₁ = 1 ∧ a₃ = 1) ∨ (a₂ = 1 ∧ a₃ = 1)) ∨\n      (a₁ + a₂ + a₃ ≤ 7 ∧\n        ((a₁ = 1 ∧ (a₂ = 2 ∨ a₃ = 2)) ∨\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

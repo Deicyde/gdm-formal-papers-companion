@@ -1,0 +1,72 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/0909.4061v2",
+    "version": "v2",
+    "sha256": "d5d99d95b3d9657de6413f4c26d635238103ef9cf1a28ff1b7fde531cf11f6be",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1137/090771806",
+      "URL": "https://arxiv.org/abs/0909.4061v2",
+      "author": [
+        {
+          "family": "Halko",
+          "given": "Nathan"
+        },
+        {
+          "family": "Martinsson",
+          "given": "Per-Gunnar"
+        },
+        {
+          "family": "Tropp",
+          "given": "Joel A."
+        }
+      ],
+      "container-title": "SIAM Review",
+      "id": "arxiv-0909.4061v2",
+      "issued": {
+        "date-parts": [
+          [2011]
+        ]
+      },
+      "title": "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix Decompositions"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:0909.4061v2",
+      "openalex": "W2117756735"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 1287227,
+        "physical_page_count": 74,
+        "source_id": "arxiv-0909.4061v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

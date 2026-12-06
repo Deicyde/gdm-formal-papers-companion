@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Suárez-Alvarez–Vivas Theorem B**: group isomorphism `Kˣ ≃* (QWeylAlgebra K q 1 0 ≃ₐ[K] QWeylAlgebra K q 1 0)` for any field `K` with `q ≠ 0` and `q ^ 2 ≠ 1`.” (annotations/PaperLib/RingTheory/WeylAlgebra/QWeylAlgebra/Automorphism.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QWeylAlgebra.autMulEquivOfSqNeOne",
+        "module": "PaperLib.RingTheory.WeylAlgebra.QWeylAlgebra.Automorphism"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QWeylAlgebra.autMulEquivOfSqNeOne",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1007-L1012"
+          },
+          "snippet": {
+            "line": 1007,
+            "text": "noncomputable def autMulEquivOfSqNeOne {q : K} (hq0 : q ≠ 0) (hq2 : q ^ 2 ≠ 1) :\n    Kˣ ≃* (QWeylAlgebra K q 1 0 ≃ₐ[K] QWeylAlgebra K q 1 0) :=\n  MulEquiv.ofBijective (diagAutHom K q)\n    ⟨diagAutHom_injective K q, fun ρ ↦ by\n      obtain ⟨μ, rfl⟩ := aut_eq_diag_of_sq_ne_one hq0 hq2 ρ\n      exact ⟨μ, rfl⟩⟩"
+          }
+        }
+      }
+    }
+  ]
+}

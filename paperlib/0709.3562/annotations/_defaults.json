@@ -1,0 +1,65 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/0709.3562v6",
+    "version": "v6",
+    "sha256": "728af2688defdd5020b63086e7d5e65319f084dfd7618ee5079473d1a5d8adf0",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.4007/annals.2012.175.2.2",
+      "URL": "https://arxiv.org/abs/0709.3562v6",
+      "author": [
+        {
+          "family": "Green",
+          "given": "Ben"
+        },
+        {
+          "family": "Tao",
+          "given": "Terence"
+        }
+      ],
+      "container-title": "Annals of Mathematics",
+      "id": "arxiv-0709.3562v6",
+      "issued": {
+        "date-parts": [
+          [2012]
+        ]
+      },
+      "title": "The quantitative behaviour of polynomial orbits on nilmanifolds"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:0709.3562v6",
+      "openalex": "W2963575640"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 747636,
+        "physical_page_count": 64,
+        "source_id": "arxiv-0709.3562v6"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

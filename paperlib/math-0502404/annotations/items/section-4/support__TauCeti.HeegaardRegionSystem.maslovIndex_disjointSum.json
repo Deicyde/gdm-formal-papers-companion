@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 4” (annotations/PaperLib/LowDimTopology/Heegaard/ConnectedSum/DisjointSum.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.HeegaardRegionSystem.maslovIndex_disjointSum",
+        "module": "PaperLib.LowDimTopology.Heegaard.ConnectedSum.DisjointSum"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.HeegaardRegionSystem.maslovIndex_disjointSum"
+          },
+          "destination": {
+            "fragment": "L390-L397",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Heegaard/ConnectedSum/DisjointSum.lean"
+          },
+          "snippet": {
+            "line": 390,
+            "text": "@[grind =] theorem maslovIndex_disjointSum (χ₁ : Region₁ → ℤ) (χ₂ : Region₂ → ℤ)\n    (x₁ y₁ : H₁.Generator) (x₂ y₂ : H₂.Generator) (D : Region₁ ⊕ Region₂ → ℤ) :\n    (H₁.disjointSum H₂).maslovIndex (Sum.elim χ₁ χ₂)\n      ((H₁.disjointSumGeneratorEquiv H₂).symm (x₁, x₂))\n      ((H₁.disjointSumGeneratorEquiv H₂).symm (y₁, y₂)) D =\n      H₁.maslovIndex χ₁ x₁ y₁ (D ∘ Sum.inl) + H₂.maslovIndex χ₂ x₂ y₂ (D ∘ Sum.inr) := by"
+          }
+        }
+      }
+    }
+  ]
+}

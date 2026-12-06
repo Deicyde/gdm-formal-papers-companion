@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.isPolytope_of_weaklyTilesComplement",
+        "module": "PaperLib.Analysis.Fourier.SpectralMeasure.WeakTilingPolytope"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.isPolytope_of_weaklyTilesComplement"
+          },
+          "destination": {
+            "fragment": "L863-L928"
+          },
+          "snippet": {
+            "line": 863,
+            "text": "theorem isPolytope_of_weaklyTilesComplement {d : ℕ}\n    {Ω : Set (EuclideanSpace ℝ (Fin d))}\n    (hconv : Convex ℝ Ω) (hcomp : IsCompact Ω) (hint : (interior Ω).Nonempty)\n    (hwt : _root_.MeasureTheory.WeaklyTilesComplement Ω) :\n    _root_.Convex.IsPolytope Ω := by"
+          }
+        }
+      }
+    }
+  ]
+}

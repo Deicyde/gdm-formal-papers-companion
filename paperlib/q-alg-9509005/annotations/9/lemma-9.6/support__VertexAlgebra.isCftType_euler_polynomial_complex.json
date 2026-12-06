@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.isCftType_euler_polynomial_complex",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.isCftType_euler_polynomial_complex",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1275-L1280"
+          },
+          "snippet": {
+            "line": 1275,
+            "text": "theorem isCftType_euler_polynomial_complex :\n    IsCftType ((0 : Derivation ℂ (Polynomial ℂ) (Polynomial ℂ)).formalVertexAxioms)\n      TauCeti.FormalVertexAxioms.eulerWeightComplex := by"
+          }
+        }
+      }
+    }
+  ]
+}

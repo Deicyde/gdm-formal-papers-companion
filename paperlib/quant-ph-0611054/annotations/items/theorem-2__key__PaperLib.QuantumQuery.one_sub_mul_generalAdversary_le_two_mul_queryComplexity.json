@@ -1,0 +1,53 @@
+{
+  "id": "theorem-2",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Høyer–Lee–Špalek 2007, Theorem 2): for `0 ≤ ε ≤ 1/2`, `(1 - 2√(ε(1 - ε)))…” (annotations/PaperLib/Computability/QueryComplexity/QuantumComplexity.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.11438, 0.72306, 0.77124, 0.05471]
+      },
+      "title": "Theorem 2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuantumQuery.one_sub_mul_generalAdversary_le_two_mul_queryComplexity",
+        "module": "PaperLib.Computability.QueryComplexity.QuantumComplexity"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuantumQuery.one_sub_mul_generalAdversary_le_two_mul_queryComplexity"
+          },
+          "destination": {
+            "fragment": "L834-L847",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/QueryComplexity/QuantumComplexity.lean"
+          },
+          "snippet": {
+            "line": 834,
+            "text": "theorem one_sub_mul_generalAdversary_le_two_mul_queryComplexity {N : ℕ} {ε : ℝ}\n    (hε0 : 0 ≤ ε) (hε : 2 * ε ≤ 1) (f : BooleanFunction N) :\n    (1 - 2 * √(ε * (1 - ε))) * generalAdversary (fun _ ↦ True) f ≤\n      2 * (queryComplexity ε f : ℝ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

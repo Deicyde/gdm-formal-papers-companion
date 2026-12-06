@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Sections 2--4” (annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl, line 1) GDM relates the paper to it by relatedMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.computableInPolyTime_anyBitChunkSatisfies",
+        "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.computableInPolyTime_anyBitChunkSatisfies",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L197-L249",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean"
+          },
+          "snippet": {
+            "line": 197,
+            "text": "theorem computableInPolyTime_anyBitChunkSatisfies {α αΓ : Type} [Finite αΓ]\n    {ea : α → List αΓ} {pred : α × List Bool → Bool}\n    (hpred : ComputableInPolyTime (encodeProdList ea (id : List Bool → List Bool))\n      encodeBool pred) :\n    ComputableInPolyTime (encodeProdList ea (id : List Bool → List Bool)) encodeBool\n      (fun p ↦ anyBitChunkSatisfies pred p.1 p.2) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

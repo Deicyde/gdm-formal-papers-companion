@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation note says: “…Lemma 3 of De Palma–Mari–Giovannetti–Holevo (2015).” (annotations/PaperLib/InformationTheory/QuantumChannel/SymplecticInfimum.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "QuantumInformation.sympComplementProj",
+        "module": "PaperLib.InformationTheory.QuantumChannel.SymplecticInfimum"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumInformation.sympComplementProj",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L212-L215"
+          },
+          "snippet": {
+            "line": 212,
+            "text": "noncomputable def sympComplementProj {μ : Type*} [Fintype μ] [DecidableEq μ]\n    (x y : μ × Fin 2 → ℝ) : (μ × Fin 2 → ℝ) → (μ × Fin 2 → ℝ) :=\n  fun r ↦ r - ((1 / (x ⬝ᵥ sympForm μ *ᵥ y)) * ((sympForm μ *ᵥ y) ⬝ᵥ r)) • x +\n    ((1 / (x ⬝ᵥ sympForm μ *ᵥ y)) * ((sympForm μ *ᵥ x) ⬝ᵥ r)) • y"
+          }
+        }
+      }
+    }
+  ]
+}

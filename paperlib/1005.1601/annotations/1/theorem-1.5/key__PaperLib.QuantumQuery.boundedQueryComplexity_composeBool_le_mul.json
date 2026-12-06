@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Reichardt 2011, Theorem 1.5): `Q_2(f • g)…” (annotations/PaperLib/Computability/QueryComplexity/QuantumComposition.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuantumQuery.boundedQueryComplexity_composeBool_le_mul",
+        "module": "PaperLib.Computability.QueryComplexity.QuantumComposition"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuantumQuery.boundedQueryComplexity_composeBool_le_mul"
+          },
+          "destination": {
+            "fragment": "L877-L891"
+          },
+          "snippet": {
+            "line": 877,
+            "text": "theorem boundedQueryComplexity_composeBool_le_mul {n m : ℕ} (f : BooleanFunction n)\n    (g : BooleanFunction m) :\n    boundedQueryComplexity (composeBool f g) ≤\n      3888 * (boundedQueryComplexity f * boundedQueryComplexity g) := by"
+          }
+        }
+      }
+    }
+  ]
+}

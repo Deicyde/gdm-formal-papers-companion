@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 1 (Definition of PCP_{c,s}[r(n), q])” (annotations/PaperLib/Computability/ProbabilisticProof/PCPVerifier.jsonl, line 5) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.InPCP",
+        "module": "PaperLib.Computability.ProbabilisticProof.PCPVerifier"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.InPCP",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L431-L435"
+          },
+          "snippet": {
+            "line": 431,
+            "text": "def InPCP {α αΓ : Type} (ea : α → List αΓ) (r : ℕ → ℕ) (q : ℕ) (c s : ℝ) (L : Set α) : Prop :=\n  ∃ V : PCPVerifier ea q,\n    (∀ x, V.numCoins x ≤ r (ea x).length) ∧\n    (∀ x, x ∈ L → c ≤ V.maxAcceptProb x) ∧\n    (∀ x, x ∉ L → V.maxAcceptProb x ≤ s)"
+          }
+        }
+      }
+    }
+  ]
+}

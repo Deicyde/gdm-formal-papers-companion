@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "InformationTheory.IsRenyiDP.compProd_kernel",
+        "module": "PaperLib.InformationTheory.DifferentialPrivacy.RenyiPrivacy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InformationTheory.IsRenyiDP.compProd_kernel",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L429-L436"
+          },
+          "snippet": {
+            "line": 429,
+            "text": "theorem IsRenyiDP.compProd_kernel {Z Y₁ Y₂ : Type*} [MeasurableSpace Y₁] [MeasurableSpace Y₂]\n    {n : ℕ} {α : ℝ≥0∞} (hα : 1 ≤ α) {ε₁ ε₂ : ℝ} (hε₁ : 0 ≤ ε₁) (hε₂ : 0 ≤ ε₂)\n    {M₁ : (Fin n → Z) → Measure Y₁} [∀ S, IsProbabilityMeasure (M₁ S)]\n    {M₂ : (Fin n → Z) → Kernel Y₁ Y₂} [∀ S, IsMarkovKernel (M₂ S)]\n    (h₁ : IsRenyiDP α ε₁ M₁) (h₂ : ∀ y₁ : Y₁, IsRenyiDP α ε₂ (fun S ↦ M₂ S y₁)) :\n    IsRenyiDP α (ε₁ + ε₂) (fun S ↦ M₁ S ⊗ₘ M₂ S) :="
+          }
+        }
+      }
+    }
+  ]
+}

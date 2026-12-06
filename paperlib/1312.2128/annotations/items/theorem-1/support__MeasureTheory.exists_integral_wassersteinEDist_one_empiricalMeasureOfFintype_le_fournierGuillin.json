@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.exists_integral_wassersteinEDist_one_empiricalMeasureOfFintype_le_fournierGuillin",
+        "module": "PaperLib.MeasureTheory.OptimalTransport.FournierGuillinRateExt"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.exists_integral_wassersteinEDist_one_empiricalMeasureOfFintype_le_fournierGuillin"
+          },
+          "destination": {
+            "fragment": "L605-L618"
+          },
+          "snippet": {
+            "line": 605,
+            "text": "theorem exists_integral_wassersteinEDist_one_empiricalMeasureOfFintype_le_fournierGuillin\n    (d : ℕ) {q : ℝ} (hq : FournierGuillinExponentCond d q)\n    (μ : Measure (EuclideanSpace ℝ (Fin d))) [IsProbabilityMeasure μ]\n    (hμ : TauCeti.HasFiniteMoment (ENNReal.ofReal q) μ) :\n    ∃ C : ℝ, 0 < C ∧ ∀ (n : ℕ) [NeZero n],\n      ∫ x : Fin n → EuclideanSpace ℝ (Fin d),\n        (TauCeti.wassersteinEDist 1 μ\n          (TauCeti.Probability.empiricalMeasureOfFintype x :\n            Measure (EuclideanSpace ℝ (Fin d)))).toReal\n        ∂Measure.pi (fun _ : Fin n ↦ μ)\n      ≤ C * fournierGuillinRate d q n := by"
+          }
+        }
+      }
+    }
+  ]
+}

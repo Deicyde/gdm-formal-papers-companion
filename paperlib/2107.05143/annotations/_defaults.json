@@ -1,0 +1,73 @@
+{
+  "id": "theorem-1",
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2107.05143v2",
+    "version": "v2",
+    "title": "Theorem 1",
+    "sha256": "aa4cdf745e5bfb580e153535fadec0a6c59b63ac7c8b6cff60e82ef2f83a8688",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.48550/arxiv.2107.05143",
+      "URL": "https://arxiv.org/abs/2107.05143v2",
+      "author": [
+        {
+          "family": "Bellec",
+          "given": "Pierre C."
+        },
+        {
+          "family": "Shen",
+          "given": "Yiwei"
+        }
+      ],
+      "id": "arxiv-2107.05143v2",
+      "issued": {
+        "date-parts": [
+          [2021]
+        ]
+      },
+      "title": "Derivatives and residual distribution of regularized M-estimators with application to adaptive tuning"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2107.05143v2",
+      "openalex": "W3182955363"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 2242612,
+        "physical_page_count": 36,
+        "source_id": "arxiv-2107.05143v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Statistics/HighDimensional/MEstimator/SmoothedDerivatives.lean",
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5, 27]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.rankOneClusterStep_rankOneClusterStep",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Pentagon"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.rankOneClusterStep_rankOneClusterStep",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L198-L201"
+          },
+          "snippet": {
+            "line": 198,
+            "text": "theorem rankOneClusterStep_rankOneClusterStep {x : F} (h2 : (2 : F) ≠ 0) (hx : x ≠ 0) :\n    rankOneClusterStep (rankOneClusterStep x) = x := by"
+          }
+        }
+      }
+    }
+  ]
+}

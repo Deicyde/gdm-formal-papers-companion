@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.isCftType_zero_derivation_complex",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.isCftType_zero_derivation_complex",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1197-L1201"
+          },
+          "snippet": {
+            "line": 1197,
+            "text": "theorem isCftType_zero_derivation_complex : IsCftType ((0 : Derivation ℂ ℂ ℂ).formalVertexAxioms)\n    (fun n : ℤ ↦ if n = 0 then (⊤ : Submodule ℂ ℂ) else ⊥) := by"
+          }
+        }
+      }
+    }
+  ]
+}

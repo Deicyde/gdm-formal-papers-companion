@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 3” (annotations/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/LinearRate.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.iqn_step_error_identity",
+        "module": "PaperLib.Optimization.FirstOrder.IncrementalQuasiNewton.LinearRate"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.iqn_step_error_identity"
+          },
+          "destination": {
+            "fragment": "L535-L574"
+          },
+          "snippet": {
+            "line": 535,
+            "text": "theorem iqn_step_error_identity {m : ℕ} (hm : 0 < m)\n    {fGrad : Fin m → EuclideanSpace ℝ ι → EuclideanSpace ℝ ι}\n    {fHess : Fin m → EuclideanSpace ℝ ι → Matrix ι ι ℝ}\n    {ω_star : EuclideanSpace ℝ ι} (hstat : ∑ i : Fin m, fGrad i ω_star = 0)\n    (st : IQNState m ι) (hu : st.u = ∑ i : Fin m, st.B i *ᵥ st.z i)\n    (hg : st.g = ∑ i : Fin m, st.v i) (hB_pd : ∀ i : Fin m, (st.B i).PosDef)\n    (hinv : st.BsumInv = (∑ i : Fin m, st.B i)⁻¹)\n    (hv : ∀ i : Fin m, st.v i = (fGrad i (WithLp.toLp 2 (st.z i))).ofLp) :\n    let ω_next := WithLp.toLp 2 (st.BsumInv *ᵥ (st.u - st.g))\n    let zE := fun i : Fin m ↦ WithLp.toLp 2 (st.z i)\n    Matrix.toEuclideanCLM (𝕜 := ℝ) (∑ i : Fin m, st.B i) (ω_next - ω_star) =\n      ∑ i : Fin m, Matrix.toEuclideanCLM (𝕜 := ℝ) (st.B i - fHess i ω_star) (zE i - ω_star) +\n        ∑ i : Fin m, (Matrix.toEuclideanCLM (𝕜 := ℝ) (fHess i ω_star) (zE i - ω_star) -\n          (fGrad i (zE i) - fGrad i ω_star)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

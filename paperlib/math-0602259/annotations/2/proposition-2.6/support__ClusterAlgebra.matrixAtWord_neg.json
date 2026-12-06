@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.matrixAtWord_neg",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Duality"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.matrixAtWord_neg"
+          },
+          "destination": {
+            "fragment": "L135-L139"
+          },
+          "snippet": {
+            "line": 135,
+            "text": "theorem matrixAtWord_neg (B₀ : Matrix K K ℤ) (w : List K) :\n    matrixAtWord (-B₀) w = -matrixAtWord B₀ w := by"
+          }
+        }
+      }
+    }
+  ]
+}

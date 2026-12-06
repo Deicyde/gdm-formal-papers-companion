@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ReducedPowerMonoid.toReducedPowerMonoid_restrictFinMulEquiv_apply",
+        "module": "PaperLib.Algebra.Group.Pointwise.PowerMonoid.FinitaryRestriction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ReducedPowerMonoid.toReducedPowerMonoid_restrictFinMulEquiv_apply",
+            "kind": "lemma"
+          },
+          "destination": {
+            "fragment": "L291-L295"
+          },
+          "snippet": {
+            "line": 291,
+            "text": "lemma toReducedPowerMonoid_restrictFinMulEquiv_apply {H K : Type*} [Monoid H]\n    [Monoid K] (f : ReducedPowerMonoid H ≃* ReducedPowerMonoid K)\n    (X : ReducedFinPowerMonoid H) :\n    ReducedFinPowerMonoid.toReducedPowerMonoid (restrictFinMulEquiv f X) =\n      f (ReducedFinPowerMonoid.toReducedPowerMonoid X) := rfl"
+          }
+        }
+      }
+    }
+  ]
+}

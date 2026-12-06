@@ -1,0 +1,70 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1602.08854v2",
+    "version": "v2",
+    "sha256": "c9c201bec7f408a4195f4e01cf0e2f1e11c2cdd15704b7252c52f537f8cce37a",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.2140/apde.2017.10.1497",
+      "URL": "https://arxiv.org/abs/1602.08854v2",
+      "author": [
+        {
+          "family": "Greenfeld",
+          "given": "Rachel"
+        },
+        {
+          "family": "Lev",
+          "given": "Nir"
+        }
+      ],
+      "container-title": "Analysis & PDE",
+      "id": "arxiv-1602.08854v2",
+      "issued": {
+        "date-parts": [
+          [2017]
+        ]
+      },
+      "title": "Fuglede's spectral set conjecture for convex polytopes"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1602.08854v2",
+      "openalex": "W2291169780"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 508257,
+        "physical_page_count": 39,
+        "source_id": "arxiv-1602.08854v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Analysis/Fourier/SpectralMeasure/SpectralPolytopeSymmetry.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

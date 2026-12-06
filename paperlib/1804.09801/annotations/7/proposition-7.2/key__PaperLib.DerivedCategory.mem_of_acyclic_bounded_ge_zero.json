@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Rickard 2019, Proposition 7.2): if `C` is an acyclic cochain complex in `ModuleCat.{u} R` supported in `[0, b]` with `(C.X i)[0]` satisfying `P` for all `i > 0`, then `(…” (annotations/PaperLib/RingTheory/Homological/InjectiveGeneration/FiniteCosyzygy.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.DerivedCategory.mem_of_acyclic_bounded_ge_zero",
+        "module": "PaperLib.RingTheory.Homological.InjectiveGeneration.FiniteCosyzygy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.DerivedCategory.mem_of_acyclic_bounded_ge_zero"
+          },
+          "destination": {
+            "fragment": "L450-L513"
+          },
+          "snippet": {
+            "line": 450,
+            "text": "theorem mem_of_acyclic_bounded_ge_zero\n    (P : ObjectProperty (DerivedCategory (ModuleCat.{u} R)))\n    [P.IsTriangulated] [P.IsClosedUnderIsomorphisms]\n    (C : CochainComplex (ModuleCat.{u} R) ℤ) (hacyc : ∀ i : ℤ, C.ExactAt i)\n    (hbdd : ∃ b : ℤ, ∀ i : ℤ, (i < 0 ∨ b < i) → IsZero (C.X i))\n    (hpos : ∀ i : ℤ, 0 < i → P ((singleFunctor (ModuleCat.{u} R) 0).obj (C.X i))) :\n    P ((singleFunctor (ModuleCat.{u} R) 0).obj (C.X 0)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation note says: “…De Palma–Mari–Giovannetti–Holevo 2015, Lemma 3).” (annotations/PaperLib/InformationTheory/QuantumChannel/SymplecticInfimum.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "QuantumInformation.GaussianState.exists_quadForm_lt_add",
+        "module": "PaperLib.InformationTheory.QuantumChannel.SymplecticInfimum"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumInformation.GaussianState.exists_quadForm_lt_add",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L477-L727"
+          },
+          "snippet": {
+            "line": 477,
+            "text": "theorem GaussianState.exists_quadForm_lt_add (μ : Type*) [Fintype μ] [DecidableEq μ]\n    (w : μ × Fin 2 → ℂ) {ε : ℝ} (hε : 0 < ε) :\n    ∃ ρ : GaussianState μ,\n      (star w ⬝ᵥ ρ.cov.map Complex.ofReal *ᵥ w).re <\n        ‖star w ⬝ᵥ (sympForm μ).map Complex.ofReal *ᵥ w‖ + ε := by"
+          }
+        }
+      }
+    }
+  ]
+}

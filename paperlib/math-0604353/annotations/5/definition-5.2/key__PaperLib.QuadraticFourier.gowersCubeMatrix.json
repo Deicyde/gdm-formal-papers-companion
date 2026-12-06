@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Definition 5.2 (Cube matrix A_k)” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/MatrixAverage.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.gowersCubeMatrix",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.MatrixAverage"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.gowersCubeMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L478-L483"
+          },
+          "snippet": {
+            "line": 478,
+            "text": "@[expose] noncomputable def gowersCubeMatrix (k : ℕ) :\n    Matrix (Fin (k + 1)) (Fin (2 ^ k)) (ZMod 2) :=\n  let e : Fin (2 ^ k) ≃ (Fin k → Bool) :=\n    (Fintype.equivFinOfCardEq (by simp)).symm\n  fun i j ↦\n    Fin.lastCases 1 (fun a ↦ if e j a then 1 else 0) i"
+          }
+        }
+      }
+    }
+  ]
+}

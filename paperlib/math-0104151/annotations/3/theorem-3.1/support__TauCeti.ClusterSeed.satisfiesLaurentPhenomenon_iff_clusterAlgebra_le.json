@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 3, Theorem 3.1” (annotations/PaperLib/Algebra/ClusterAlgebra/Subalgebra.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.ClusterSeed.satisfiesLaurentPhenomenon_iff_clusterAlgebra_le",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Subalgebra"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.ClusterSeed.satisfiesLaurentPhenomenon_iff_clusterAlgebra_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L347-L349",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Subalgebra.lean"
+          },
+          "snippet": {
+            "line": 347,
+            "text": "theorem satisfiesLaurentPhenomenon_iff_clusterAlgebra_le (s₀ : ClusterSeed K F) :\n    s₀.SatisfiesLaurentPhenomenon R ↔ s₀.clusterAlgebra R ≤ seedLaurentSubalgebra R s₀.x :="
+          }
+        }
+      }
+    }
+  ]
+}

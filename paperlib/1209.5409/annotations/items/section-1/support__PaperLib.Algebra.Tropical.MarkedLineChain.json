@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Algebra.Tropical.MarkedLineChain",
+        "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Algebra.Tropical.MarkedLineChain",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L694-L700"
+          },
+          "snippet": {
+            "line": 694,
+            "text": "structure MarkedLineChain (F : Type*) (n k : ℕ) : Type _ where\n  /-- Component index $b_0 \\in \\{0, \\dots, k\\}$ carrying the marked point $1$. -/\n  b₀ : Fin (k + 1)\n  /-- Component index $b_j \\in \\{0, \\dots, k\\}$ carrying the $j$-th variable marking. -/\n  compIdx : Fin n → Fin (k + 1)\n  /-- Affine coordinate $c_j \\in F$ of the $j$-th variable marking on $C_{b_j}$. -/\n  coord : Fin n → F"
+          }
+        }
+      }
+    }
+  ]
+}

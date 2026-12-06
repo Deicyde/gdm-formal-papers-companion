@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.rightCompanion_generalizedMatrixMutation",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Generalized"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.rightCompanion_generalizedMatrixMutation",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L282-L295"
+          },
+          "snippet": {
+            "line": 282,
+            "text": "theorem rightCompanion_generalizedMatrixMutation [DecidableEq K] (r : K → ℕ) (B : Matrix K K ℤ)\n    (k : K) :\n    rightCompanion r (generalizedMatrixMutation r B k) =\n      matrixMutation (Function.Embedding.refl K) (rightCompanion r B) k := by"
+          }
+        }
+      }
+    }
+  ]
+}

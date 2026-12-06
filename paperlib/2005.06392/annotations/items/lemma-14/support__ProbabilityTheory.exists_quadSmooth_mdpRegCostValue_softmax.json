@@ -1,0 +1,48 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.49891, 0.58249, 0.39216, 0.03114]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-14@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 39,
+        "rect": [0.08715, 0.44192, 0.80065, 0.01768]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-14@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.exists_quadSmooth_mdpRegCostValue_softmax",
+        "module": "PaperLib.Probability.Decision.MarkovDecisionProcess.SoftmaxPolicyGradient"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.exists_quadSmooth_mdpRegCostValue_softmax"
+          },
+          "destination": {
+            "fragment": "L771-L784"
+          },
+          "snippet": {
+            "line": 771,
+            "text": "theorem exists_quadSmooth_mdpRegCostValue_softmax :\n    ∃ (L₁ : ℝ) (hL₁ : 0 < L₁),\n      LipschitzWith ⟨L₁, hL₁.le⟩ (softmaxRegGrad P c τ hγ₀ hγ₁ ρ) ∧\n      ∀ θ₁ θ₂ : EuclideanSpace ℝ (S × A),\n        |mdpRegCostValue P c τ hγ₀ hγ₁ (softmaxPolicy θ₂) ρ -\n            mdpRegCostValue P c τ hγ₀ hγ₁ (softmaxPolicy θ₁) ρ -\n            ⟪softmaxRegGrad P c τ hγ₀ hγ₁ ρ θ₁, θ₂ - θ₁⟫_ℝ| ≤\n          (L₁ / 2) * ‖θ₂ - θ₁‖ ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

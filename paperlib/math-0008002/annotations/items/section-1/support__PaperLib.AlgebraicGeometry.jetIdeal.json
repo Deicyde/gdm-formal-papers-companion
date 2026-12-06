@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.jetIdeal",
+        "module": "PaperLib.AlgebraicGeometry.Singularity.ArcSpace.JetIdeal"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.jetIdeal",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L348-L350"
+          },
+          "snippet": {
+            "line": 348,
+            "text": "@[expose] noncomputable def jetIdeal (s : ℕ) (I : Ideal (MvPolynomial V k)) :\n    Ideal (MvPolynomial (JetVar V s) k) :=\n  Ideal.span { g | ∃ f ∈ I, ∃ j ≤ s, g = jetCoeff s f j }"
+          }
+        }
+      }
+    }
+  ]
+}

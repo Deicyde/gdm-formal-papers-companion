@@ -1,0 +1,72 @@
+{
+  "id": "section-2",
+  "kind": "section",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0409402v3",
+    "version": "v3",
+    "location": {
+      "page": 2,
+      "rect": [0.2037, 0.52104, 0.59259, 0.01599]
+    },
+    "title": "Section 2",
+    "sha256": "eaadb22159a7af4a03a542e42f77836d75116cb5dbbdf869a8bab1136585d487",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.48550/arxiv.math/0409402",
+      "URL": "https://arxiv.org/abs/math/0409402v3",
+      "author": [
+        {
+          "family": "Etnyre",
+          "given": "John B."
+        }
+      ],
+      "container-title": "arXiv (Cornell University)",
+      "id": "arxiv-math-0409402v3",
+      "issued": {
+        "date-parts": [
+          [2004]
+        ]
+      },
+      "title": "Lectures on open book decompositions and contact structures"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0409402v3",
+      "openalex": "W1638772793"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 503303,
+        "physical_page_count": 38,
+        "region": "section-2@0",
+        "source_id": "arxiv-math-0409402v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Contact/BennequinGirouxOpenBook/OpenBookStabilization.lean",
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

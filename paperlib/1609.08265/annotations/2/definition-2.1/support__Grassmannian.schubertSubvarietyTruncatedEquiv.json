@@ -1,0 +1,32 @@
+{
+  "note": "GDM's annotation names the part as: “Definition 2.1” (annotations/PaperLib/LinearAlgebra/Grassmannian/SchubertDecomposable.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Grassmannian.schubertSubvarietyTruncatedEquiv",
+        "module": "PaperLib.LinearAlgebra.Grassmannian.SchubertDecomposable"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Grassmannian.schubertSubvarietyTruncatedEquiv"
+          },
+          "destination": {
+            "fragment": "L797-L831"
+          },
+          "snippet": {
+            "line": 797,
+            "text": "noncomputable def schubertSubvarietyTruncatedEquiv {ℓ m : ℕ} (b : Module.Basis (Fin m) K V)\n    (hℓ : 0 < ℓ) (α : Fin ℓ ↪o Fin m) :\n    schubertSubvariety (truncatedFlagBasis b hℓ α) (truncatedSchubertIndex hℓ α) ≃\n      schubertSubvariety b α where\n  toFun L' :=\n    ⟨L'.1.map _ (Submodule.injective_subtype _),\n      (map_schubertSubvariety_truncated b hℓ α L'.1).mpr L'.2⟩\n  invFun L :=\n    have : FiniteDimensional K V := Module.Finite.of_basis b\n    let U := b.flag (α ⟨ℓ - 1, Nat.sub_lt hℓ Nat.one_pos⟩).succ\n    have hLU : L.1.submodule ≤ U := submodule_le_flag_of_mem_schubertSubvariety hℓ L.2\n    let S' : Submodule K U := L.1.submodule.comap U.subtype\n    have hmapS' : S'.map U.subtype = L.1.submodule := by\n      rw [Submodule.map_comap_eq, Submodule.range_subtype, inf_eq_right.mpr hLU]\n    have hfinS' : Module.finrank K S' = ℓ := by\n      have hfin := LinearEquiv.finrank_eq\n        (S'.equivMapOfInjective U.subtype U.injective_subtype)\n      rw [hmapS', L.1.finrank_submodule] at hfin\n      exact hfin\n    let L' : Grassmannian K ℓ U := ⟨S', inferInstance, hfinS'⟩\n    have hEq : L'.map U.subtype U.injective_subtype = L.1 := Grassmannian.ext hmapS'\n    ⟨L', (map_schubertSubvariety_truncated b hℓ α L').mp (hEq ▸ L.2)⟩\n  left_inv L' := by\n    apply Subtype.ext\n    apply Grassmannian.ext\n    let U := b.flag (α ⟨ℓ - 1, Nat.sub_lt hℓ Nat.one_pos⟩).succ\n    change (L'.1.submodule.map U.subtype).comap U.subtype = L'.1.submodule\n    exact Submodule.comap_map_eq_of_injective U.injective_subtype _\n  right_inv L := by\n    apply Subtype.ext\n    apply Grassmannian.ext\n    let U := b.flag (α ⟨ℓ - 1, Nat.sub_lt hℓ Nat.one_pos⟩).succ\n    have hLU : L.1.submodule ≤ U := submodule_le_flag_of_mem_schubertSubvariety hℓ L.2\n    change (L.1.submodule.comap U.subtype).map U.subtype = L.1.submodule\n    rw [Submodule.map_comap_eq, Submodule.range_subtype, inf_eq_right.mpr hLU]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

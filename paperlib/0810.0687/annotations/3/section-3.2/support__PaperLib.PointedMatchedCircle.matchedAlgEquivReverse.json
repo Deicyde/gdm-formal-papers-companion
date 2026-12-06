@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 3, §3.2” (annotations/PaperLib/LowDimTopology/Bordered/PointedMatchedCircle.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.PointedMatchedCircle.matchedAlgEquivReverse",
+        "module": "PaperLib.LowDimTopology.Bordered.PointedMatchedCircle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.PointedMatchedCircle.matchedAlgEquivReverse",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L857-L863"
+          },
+          "snippet": {
+            "line": 857,
+            "text": "noncomputable def matchedAlgEquivReverse (R : Type*) [CommSemiring R]\n    (Z : TauCeti.PointedMatchedCircle n) :\n    TauCeti.StrandsAlgebra.matchedSubalgebra R Z.pair ≃ₐ[R]\n      (TauCeti.StrandsAlgebra.matchedSubalgebra R Z.reverse.pair)ᵐᵒᵖ :=\n  (TauCeti.StrandsAlgebra.matchedRevAlgEquiv R Z.pair).trans\n    (AlgEquiv.op (PaperLib.StrandsAlgebra.matchedKernelAlgEquiv\n      fun _ _ ↦ (reverse_pair_eq_iff Z).symm))"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Osin's Theorem 3.26 (word-metric slim triangles and Rips hyperbolicity of the relative Cayley graph).” (annotations/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/RelativeCayleySlim.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Group.fg_peripheral_of_conedOff_isRipsHyperbolic_isFine",
+        "module": "PaperLib.GroupTheory.HyperbolicProjectionHierarchy.RelativeCayleySlim"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Group.fg_peripheral_of_conedOff_isRipsHyperbolic_isFine"
+          },
+          "destination": {
+            "fragment": "L191-L270"
+          },
+          "snippet": {
+            "line": 191,
+            "text": "theorem fg_peripheral_of_conedOff_isRipsHyperbolic_isFine {G : Type*} [Group G]\n    {κ : Type*} {S : Set G} (hS_gen : Subgroup.closure S = ⊤)\n    {H : κ → Subgroup G} (hrips : (conedOffCayleyGraph S H).IsRipsHyperbolic)\n    (hfine : (conedOffCayleyGraph S H).IsFine) (k : κ) : Group.FG (H k) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

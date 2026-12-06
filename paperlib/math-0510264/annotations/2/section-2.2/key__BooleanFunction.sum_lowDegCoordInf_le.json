@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2.2 (Sum of degree-d influences and high-influence variable count)” (annotations/PaperLib/Computability/ProbabilisticProof/ProductInfluence.jsonl, line 15) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "BooleanFunction.sum_lowDegCoordInf_le",
+        "module": "PaperLib.Computability.ProbabilisticProof.ProductInfluence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "BooleanFunction.sum_lowDegCoordInf_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1171-L1183"
+          },
+          "snippet": {
+            "line": 1171,
+            "text": "theorem sum_lowDegCoordInf_le (d : ℕ) {f : (ι → Bool) → ℝ} (hf : ∀ x, |f x| ≤ 1) :\n    (∑ i : ι, lowDegCoordInf d i f) ≤ d := by"
+          }
+        }
+      }
+    }
+  ]
+}

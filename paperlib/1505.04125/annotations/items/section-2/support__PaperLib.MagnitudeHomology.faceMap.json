@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.faceMap",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.faceMap",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L937-L937"
+          },
+          "snippet": {
+            "line": 937,
+            "text": "def faceMap (i : Fin (n + 2)) (γ : RawChain X (n + 1)) : RawChain X n := Fin.removeNth i γ"
+          }
+        }
+      }
+    }
+  ]
+}

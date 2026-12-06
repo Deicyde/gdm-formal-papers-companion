@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Aragón Artacho–Fleming–Vuong 2018, Theorem 3): the objective sequence $k \\mapsto \\varphi(x_k)$ converges to a finite limit $L \\in \\mathbb{R}$.” (annotations/PaperLib/Optimization/Nonconvex/DCProgramming/BDCAConvergence.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Optimization.IsBDCASequence.tendsto_obj",
+        "module": "PaperLib.Optimization.Nonconvex.DCProgramming.BDCAConvergence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Optimization.IsBDCASequence.tendsto_obj"
+          },
+          "destination": {
+            "fragment": "L97-L101"
+          },
+          "snippet": {
+            "line": 97,
+            "text": "theorem IsBDCASequence.tendsto_obj :\n    ∃ L : ℝ, Tendsto (fun k ↦ (P.obj (x k)).toReal) atTop (𝓝 L) := by"
+          }
+        }
+      }
+    }
+  ]
+}

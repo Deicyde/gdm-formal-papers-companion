@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…Green–Tao Proposition 4.3)…” (annotations/PaperLib/Dynamics/NilfactorGowers/WeylDichotomy.jsonl, line 2) GDM's docstring says: “…Green–Tao Prop. 4.3): for every degree $s \\ge 1$, there exists $C \\ge 1$ such that for all $\\delta \\in (0, 1]$, $N \\ge 1$, and degree-$s$ binomial phase polyno…” (annotations/PaperLib/Dynamics/NilfactorGowers/WeylDichotomy.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AddCircle.weyl_one_dim_dichotomy",
+        "module": "PaperLib.Dynamics.NilfactorGowers.WeylDichotomy"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddCircle.weyl_one_dim_dichotomy"
+          },
+          "destination": {
+            "fragment": "L1197-L1344"
+          },
+          "snippet": {
+            "line": 1197,
+            "text": "theorem weyl_one_dim_dichotomy :\n    ∀ s : ℕ, 1 ≤ s → ∃ C : ℕ, 1 ≤ C ∧\n      ∀ (δ : ℝ), 0 < δ → δ ≤ 1 → ∀ (N : ℕ), 1 ≤ N →\n      ∀ (α : ℕ → AddCircle (1 : ℝ)),\n        δ ≤ ‖(N : ℂ)⁻¹ * ∑ n ∈ Finset.Icc 1 N, charExp (binomPoly s α (n : ℤ))‖ →\n        ∃ q : ℕ, 1 ≤ q ∧ (q : ℝ) ≤ (2 / δ) ^ C ∧\n          smoothnessNorm s N (fun n ↦ q • binomPoly s α n) ≤ (2 / δ) ^ C\n  | 0, hs => absurd hs (by omega)\n  | 1, _ => by\n    refine ⟨1, le_rfl, fun δ hδ0 hδ1 N hN α hsum ↦ ⟨1, le_rfl, ?_, ?_⟩⟩\n    · simp only [Nat.cast_one, pow_one]; rw [le_div_iff₀ hδ0]; linarith\n    · rw [pow_one, show (fun n : ℤ ↦ (1 : ℕ) • binomPoly 1 α n) = binomPoly 1 α by\n          ext n; simp, smoothnessNorm_binomPoly]\n      simp only [Finset.Icc_self, Finset.fold_singleton, pow_one]\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

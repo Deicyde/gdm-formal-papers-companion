@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation note says: “…Harper's unified critical multiplicative chaos moment bound (Forum Math. Pi 8 (2020), e1, Section 4, Key Propositions 1-4)…” (annotations/PaperLib/NumberTheory/Multiplicative/Random/CriticalChaosMoment.jsonl, line 1) GDM's docstring says: “…A. J. Harper, *Forum Math. Pi* **8** (2020), e1, Section 4, Key Propositions 1–4): there exists an absolute constant $C > 0$ such that for every Steinhaus or Rademacher random multiplicative functio…” (annotations/PaperLib/NumberTheory/Multiplicative/Random/CriticalChaosMoment.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.RandomMultiplicative.harper_puncturedLocalEulerEnergy_moment_proved",
+        "module": "PaperLib.NumberTheory.Multiplicative.Random.CriticalChaosMoment"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.RandomMultiplicative.harper_puncturedLocalEulerEnergy_moment_proved"
+          },
+          "destination": {
+            "fragment": "L731-L910",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumberTheory/Multiplicative/Random/CriticalChaosMoment.lean"
+          },
+          "snippet": {
+            "line": 731,
+            "text": "theorem harper_puncturedLocalEulerEnergy_moment_proved {Ω : Type*} [MeasurableSpace Ω] :\n    ∃ C : ℝ, 0 < C ∧ ∀ (μ : Measure Ω) (f : ℕ → Ω → ℂ), IsRandomMultiplicative μ f →\n      ∀ ⦃y q : ℝ⦄, 16 ≤ y → 0 ≤ q → q < 1 → ∀ N : ℤ,\n        |(N : ℝ)| ≤ (Real.log (Real.log y)) ^ 2 →\n        ∫ ω, (puncturedLocalEulerEnergy f y N ω) ^ q ∂μ ≤\n          C * (criticalChaosScale q y) ^ q * (1 + |(N : ℝ)|) ^ (q / 4) := by"
+          }
+        }
+      }
+    }
+  ]
+}

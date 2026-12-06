@@ -1,0 +1,62 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0510264v1",
+    "version": "v1",
+    "sha256": "9f7deaf7f0166b2925892477363f3eb1139cbd2a3703726ce2c71206869a2cf5",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.48550/arxiv.math/0510264",
+      "URL": "https://arxiv.org/abs/math/0510264v1",
+      "author": [
+        {
+          "family": "Samorodnitsky",
+          "given": "Alex"
+        },
+        {
+          "family": "Trevisan",
+          "given": "Luca"
+        }
+      ],
+      "container-title": "arXiv (Cornell University)",
+      "id": "arxiv-math-0510264v1",
+      "issued": {
+        "date-parts": [
+          [2005]
+        ]
+      },
+      "title": "Gowers Uniformity, Influence of Variables, and PCPs"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0510264v1",
+      "openalex": "W2399420525"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 418443,
+        "physical_page_count": 43,
+        "source_id": "arxiv-math-0510264v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

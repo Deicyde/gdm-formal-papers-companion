@@ -1,0 +1,72 @@
+{
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/0810.4062v2",
+    "version": "v2",
+    "sha256": "714e529203dac8e673c8237a3d08febd946e9731666611eb1258416d1e62d8eb",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/j.aim.2012.06.022",
+      "URL": "https://arxiv.org/abs/0810.4062v2",
+      "author": [
+        {
+          "family": "Elek",
+          "given": "Gábor"
+        },
+        {
+          "family": "Szegedy",
+          "given": "Balázs"
+        }
+      ],
+      "container-title": "Advances in Mathematics",
+      "id": "arxiv-0810.4062v2",
+      "issued": {
+        "date-parts": [
+          [2012]
+        ]
+      },
+      "title": "A measure-theoretic approach to the theory of dense hypergraphs"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:0810.4062v2",
+      "openalex": "W2061886541"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 452095,
+        "physical_page_count": 49,
+        "source_id": "arxiv-0810.4062v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

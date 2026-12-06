@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.IsCftType.nontrivial",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.IsCftType.nontrivial",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1048-L1050"
+          },
+          "snippet": {
+            "line": 1048,
+            "text": "theorem IsCftType.nontrivial {K V : Type*} [Field K] [AddCommGroup V] [Module K V]\n    {A : FormalVertexAxioms K V} {weight : ℤ → Submodule K V} (h : IsCftType A weight) :\n    Nontrivial V := ⟨⟨A.vacuum, 0, h.1⟩⟩"
+          }
+        }
+      }
+    }
+  ]
+}

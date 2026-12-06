@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "HochschildCohomology.hochschildBimoduleCohomologyOneEquivCocycles_mk",
+        "module": "PaperLib.RingTheory.HochschildCohomology.BimoduleComplex"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "HochschildCohomology.hochschildBimoduleCohomologyOneEquivCocycles_mk"
+          },
+          "destination": {
+            "fragment": "L454-L459"
+          },
+          "snippet": {
+            "line": 454,
+            "text": "theorem hochschildBimoduleCohomologyOneEquivCocycles_mk\n    (hcomm : ∀ (a : A) (m : M), a • m = op a • m)\n    (φ : hochschildBimoduleCocycles R A M 1) :\n    hochschildBimoduleCohomologyOneEquivCocycles R A M hcomm\n        (hochschildBimoduleCohomology.mk R A M 1 φ) = φ :="
+          }
+        }
+      }
+    }
+  ]
+}

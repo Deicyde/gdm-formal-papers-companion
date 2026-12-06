@@ -1,0 +1,53 @@
+{
+  "id": "theorem-3.1",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…Demonet–Iyama–Jasso Theorem 3.1 (2019)**: for any finite-dimensional `k`-algebra `Λ` and any finitely generated finite-dimensional torsion class `W = Fac(M)…” (annotations/PaperLib/RepresentationTheory/Tilting/TorsionPair/TauTiltingFinite.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.2037, 0.4899, 0.59259, 0.15488]
+      },
+      "title": "Theorem 3.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ModuleCat.exists_finset_lt_isFinDimTorsionClass_le",
+        "module": "PaperLib.RepresentationTheory.Tilting.TorsionPair.TauTiltingFinite"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ModuleCat.exists_finset_lt_isFinDimTorsionClass_le"
+          },
+          "destination": {
+            "fragment": "L681-L837",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RepresentationTheory/Tilting/TorsionPair/TauTiltingFinite.lean"
+          },
+          "snippet": {
+            "line": 681,
+            "text": "theorem exists_finset_lt_isFinDimTorsionClass_le {M : ModuleCat.{u} Λ} [FiniteDimensional k M]\n    {W : ObjectProperty (ModuleCat.{u} Λ)}\n    (hW : IsFinDimTorsionClass k Λ W)\n    (hWfac : W = ObjectProperty.isFinitelyGeneratedByObj M ⊓ finDimProp k Λ) :\n    ∃ S : Finset (ObjectProperty (ModuleCat.{u} Λ)),\n      (∀ W' ∈ S, W' < W ∧ IsFinDimTorsionClass k Λ W' ∧\n        ∃ M' : ModuleCat.{u} Λ, FiniteDimensional k M' ∧\n          W' = ObjectProperty.isFinitelyGeneratedByObj M' ⊓ finDimProp k Λ) ∧\n      (∀ V : ObjectProperty (ModuleCat.{u} Λ), IsFinDimTorsionClass k Λ V → V < W →\n        ∃ W' ∈ S, V ≤ W') := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

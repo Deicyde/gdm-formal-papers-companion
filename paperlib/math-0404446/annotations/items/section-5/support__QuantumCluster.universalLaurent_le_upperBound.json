@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "QuantumCluster.universalLaurent_le_upperBound",
+        "module": "PaperLib.Algebra.ClusterAlgebra.QuantumSeed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumCluster.universalLaurent_le_upperBound",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L978-L983"
+          },
+          "snippet": {
+            "line": 978,
+            "text": "theorem universalLaurent_le_upperBound {R F ι : Type*} [CommSemiring R] [Semiring F] [Algebra R F]\n    {T : ι → Type*} [∀ i, Semiring (T i)] [∀ i, Algebra R (T i)]\n    (chart : ∀ i : ι, T i →ₐ[R] F) {S : Set ι} {i₀ : ι} (hi₀ : i₀ ∈ S) {adj : Set ι}\n    (hadj : adj ≤ S) :\n    universalLaurentSubalgebra chart S ≤ upperBoundSubalgebra chart i₀ adj :="
+          }
+        }
+      }
+    }
+  ]
+}

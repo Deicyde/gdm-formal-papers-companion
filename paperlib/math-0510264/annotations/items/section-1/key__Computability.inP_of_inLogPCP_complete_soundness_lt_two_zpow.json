@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 1 (Soundness threshold 1/2^q unless P = NP)” (annotations/PaperLib/Computability/ProbabilisticProof/PCPVerifier.jsonl, line 10) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.inP_of_inLogPCP_complete_soundness_lt_two_zpow",
+        "module": "PaperLib.Computability.ProbabilisticProof.PCPVerifier"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.inP_of_inLogPCP_complete_soundness_lt_two_zpow",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L765-L903"
+          },
+          "snippet": {
+            "line": 765,
+            "text": "theorem inP_of_inLogPCP_complete_soundness_lt_two_zpow {α αΓ : Type} [Finite αΓ]\n    {ea : α → List αΓ} {q : ℕ} {s : ℝ} (hs : s < (2 : ℝ) ^ (-(q : ℤ)))\n    {L : Set α} (hL : InLogPCP ea q 1 s L) : InP ea L := by"
+          }
+        }
+      }
+    }
+  ]
+}

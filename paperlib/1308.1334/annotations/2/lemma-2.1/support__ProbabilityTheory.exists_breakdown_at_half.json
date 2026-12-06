@@ -1,0 +1,58 @@
+{
+  "note": "GDM's annotation note says: “…Minsker's deterministic outlier-resistance lemma (Lemma 2.1), and exponential subgaussian deviation bounds for the geometric median of independent blocks.” (annotations/PaperLib/Statistics/Robust/GeometricMedianExt.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.18301, 0.73316, 0.63181, 0.13721]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.18301, 0.1734, 0.63181, 0.01599]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.exists_breakdown_at_half",
+        "module": "PaperLib.Statistics.Robust.GeometricMedianExt"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.exists_breakdown_at_half"
+          },
+          "destination": {
+            "fragment": "L782-L800",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Statistics/Robust/GeometricMedianExt.lean"
+          },
+          "snippet": {
+            "line": 782,
+            "text": "theorem exists_breakdown_at_half {α r : ℝ} (hα : 1 / 2 ≤ α) (hr : 0 ≤ r) (B : ℝ) :\n    ∃ (y : Fin 2 → EuclideanSpace ℝ (Fin 2)) (z : EuclideanSpace ℝ (Fin 2)),\n      IsGeometricMedian y z ∧\n        ((Finset.univ.filter fun i : Fin 2 ↦ r < ‖y i - 0‖).card : ℝ) ≤\n          α * Fintype.card (Fin 2) ∧ B ≤ ‖z - 0‖ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "theorem-3.3",
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1407.1065v3",
+    "version": "v3",
+    "location": {
+      "page": 6,
+      "rect": [0.11438, 0.47054, 0.77124, 0.07997]
+    },
+    "title": "Theorem 3.3",
+    "sha256": "868bf209f6a66512374a327c765c43749bfc84cc0c732c195d15b463b9c74e91",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1109/tit.2015.2399924",
+      "URL": "https://arxiv.org/abs/1407.1065v3",
+      "author": [
+        {
+          "family": "Candès",
+          "given": "Emmanuel J."
+        },
+        {
+          "family": "Li",
+          "given": "Xiaodong"
+        },
+        {
+          "family": "Soltanolkotabi",
+          "given": "Mahdi"
+        }
+      ],
+      "container-title": "IEEE Transactions on Information Theory",
+      "id": "arxiv-1407.1065v3",
+      "issued": {
+        "date-parts": [
+          [2015]
+        ]
+      },
+      "title": "Phase Retrieval via Wirtinger Flow: Theory and Algorithms"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1407.1065v3",
+      "doi": "10.1109/tit.2015.2399924",
+      "openalex": "W2142949395"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 8087936,
+        "physical_page_count": 42,
+        "region": "theorem-3.3@0",
+        "source_id": "arxiv-1407.1065v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Statistics/HighDimensional/PhaseRetrievalRecovery.lean",
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

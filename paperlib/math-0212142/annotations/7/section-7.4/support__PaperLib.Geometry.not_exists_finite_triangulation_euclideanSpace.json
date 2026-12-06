@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Geometry.not_exists_finite_triangulation_euclideanSpace",
+        "module": "PaperLib.Geometry.Orbifold.Bundle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Geometry.not_exists_finite_triangulation_euclideanSpace"
+          },
+          "destination": {
+            "fragment": "L1477-L1491"
+          },
+          "snippet": {
+            "line": 1477,
+            "text": "theorem not_exists_finite_triangulation_euclideanSpace (dim : ℕ) [NeZero dim] :\n    ¬ ∃ (V : Type) (_ : Fintype V) (_ : DecidableEq V)\n      (K : AbstractSimplicialComplex V),\n      (∀ σ ∈ K, σ.card ≤ dim + 1) ∧ Nonempty (K.Realization ≃ₜ EuclideanSpace ℝ (Fin dim)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

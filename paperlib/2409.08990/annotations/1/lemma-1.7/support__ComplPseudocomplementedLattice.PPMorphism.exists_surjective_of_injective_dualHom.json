@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “Kowalski–Słomczyńska Lemma 1.7 dualizing p-algebra embeddings into finite products as surjective pp-morphisms from disjoint unions.” (annotations/PaperLib/Order/Pseudocomplemented/PriestleyDuality.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ComplPseudocomplementedLattice.PPMorphism.exists_surjective_of_injective_dualHom",
+        "module": "PaperLib.Order.Pseudocomplemented.PriestleyDuality"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ComplPseudocomplementedLattice.PPMorphism.exists_surjective_of_injective_dualHom"
+          },
+          "destination": {
+            "fragment": "L570-L580"
+          },
+          "snippet": {
+            "line": 570,
+            "text": "theorem exists_surjective_of_injective_dualHom {Z Y : Type*}\n    [PartialOrder Z] [Finite Z] [PartialOrder Y] [Finite Y]\n    (φ : PAlgHom (UpperSet Y)ᵒᵈ (UpperSet Z)ᵒᵈ) (hφ : Function.Injective φ) :\n    ∃ f : Z →ₚₚ Y, Function.Surjective f := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

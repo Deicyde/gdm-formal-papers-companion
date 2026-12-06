@@ -26,6 +26,18 @@ fetches it from arxiv.org and checks its sha256.
 
 They are read in the [formal-companions](https://deicyde.github.io/formal-companions/) library.
 
+## Papers PaperLib cites
+
+`paperlib/<arXiv id>/` holds arXiv papers that GDM's shared library, PaperLib, cites rather than formalizes.
+GDM's Literature Links annotations in formal-papers relate each one to PaperLib declarations, almost always as
+a whole work. `scripts/paperlib.py` keeps only the numbered parts that GDM's own text names: the part an
+annotation gives as its title or location, or a label that the annotation's note or a linked declaration's
+docstring puts beside the paper's authors, as in "Towers (1986), Lemma 1.2". Those authors must be the
+paper's, led by its first author, and a year, journal or arXiv id written with them must be the paper's too.
+The parts are read at formal-papers `642cfe616` and listed with their GDM quotes in
+`data/paperlib-items.json`: 691 parts of 328 papers. The 286 papers here are those whose latest arXiv
+version prints at least one of the parts under GDM's label.
+
 ## Rebuilding
 
 It needs Python 3.11+, git, poppler's `pdftohtml`, and a checkout of
@@ -39,6 +51,11 @@ It needs Python 3.11+, git, poppler's `pdftohtml`, and a checkout of
 3. `scripts/batch.py data/pilot.json --repos <clones> --pdfs <cache> --fc <formal-companion>
    --paperlib-git <formal-papers clone> --jobs 4` runs `produce.py`, `cf overlay sync`,
    `cf overlay check` and the overlay's `build_site.py` for each paper.
+4. For the papers PaperLib cites, with a sparse clone of formal-papers holding `annotations/` and
+   `PaperLib/`: `scripts/paperlib.py extract <formal-papers> <formal-companion> data/paperlib-items.json`,
+   fetch the arXiv ids it lists (without versions, so the latest is fetched), then
+   `scripts/paperlib.py batch data/paperlib-items.json --pdfs <cache> --fc <formal-companion>
+   --fp <formal-papers> --out paperlib --results data/paperlib-results.json`.
 
 ## Licence
 

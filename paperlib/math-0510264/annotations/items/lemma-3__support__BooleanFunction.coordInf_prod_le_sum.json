@@ -1,0 +1,55 @@
+{
+  "id": "lemma-3",
+  "kind": "lemma",
+  "note": "GDM's annotation names the part as: “Lemma 3 (Section 3, label lm:influence-shift)” (annotations/PaperLib/Computability/ProbabilisticProof/ProductInfluence.jsonl, line 12) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 14,
+        "rect": [0.11438, 0.08249, 0.77124, 0.0665]
+      },
+      "title": "Lemma 3",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "BooleanFunction.coordInf_prod_le_sum",
+        "module": "PaperLib.Computability.ProbabilisticProof.ProductInfluence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "BooleanFunction.coordInf_prod_le_sum",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1051-L1078",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/ProductInfluence.lean"
+          },
+          "snippet": {
+            "line": 1051,
+            "text": "theorem coordInf_prod_le_sum {ι α : Type*} [Fintype ι] (s : Finset α) (i : ι)\n    {F : α → (ι → Bool) → ℝ} (hF : ∀ j ∈ s, IsBoolValued (F j)) :\n    coordInf i (fun x ↦ ∏ j ∈ s, F j x) ≤ ∑ j ∈ s, coordInf i (F j) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [14]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.faceMap_faceMap_succ_of_le",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.faceMap_faceMap_succ_of_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L965-L969"
+          },
+          "snippet": {
+            "line": 965,
+            "text": "theorem faceMap_faceMap_succ_of_le {i j : Fin (n + 2)} (hij : i ≤ j) (γ : RawChain X (n + 2)) :\n    faceMap i (faceMap j.succ γ) = faceMap j (faceMap i.castSucc γ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

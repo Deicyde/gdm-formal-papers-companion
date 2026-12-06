@@ -1,0 +1,54 @@
+{
+  "id": "proposition-1.5",
+  "kind": "proposition",
+  "note": "GDM's annotation names the part as: “Theorem 1.4 and Proposition 1.5” (annotations/PaperLib/Algebra/ClusterAlgebra/FiniteTypeClassification.jsonl, line 1) GDM's docstring says: “…S. Fomin and A. Zelevinsky, *Cluster algebras. II. Finite type classification*, Invent. Math. 154 (2003), no. 1, 63–121, Theorem 1.4 and Proposition 1.5;…” (annotations/PaperLib/Algebra/ClusterAlgebra/FiniteTypeClassification.jsonl, line 1) GDM relates the paper to it by narrowMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.2037, 0.14394, 0.59259, 0.11785]
+      },
+      "title": "Proposition 1.5 (printed Theorem 1.5)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-1.5@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.fominZelevinsky_finiteType_iff",
+        "module": "PaperLib.Algebra.ClusterAlgebra.FiniteTypeClassification"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.fominZelevinsky_finiteType_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L434-L474",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/FiniteTypeClassification.lean"
+          },
+          "snippet": {
+            "line": 434,
+            "text": "theorem fominZelevinsky_finiteType_iff\n    {K F : Type*} [Nonempty K] [Fintype K] [DecidableEq K] [Field F] [CharZero F]\n    (s₀ : TauCeti.ClusterSeed K F)\n    (hAlg : AlgebraicIndependent ℚ s₀.x)\n    (hSkew : s₀.Bᵀ = -s₀.B)\n    (hConn : (TauCeti.diagramGraph s₀.B).Connected) :\n    s₀.clusterVariables.Finite ↔\n      ∃ t : TauCeti.DynkinType, t.Valid ∧ t.IsSimplyLaced ∧\n        ∃ B' : Matrix (Fin t.rank) (Fin t.rank) ℤ,\n          IsQuiverOrientationOfCartan t.cartanMatrix B' ∧ MatrixMutationEquiv s₀.B B' := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring/title; box by printed label (number)"
+      }
+    }
+  }
+}

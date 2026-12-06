@@ -1,0 +1,79 @@
+{
+  "id": "theorem-1.5",
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1005.1601v1",
+    "version": "v1",
+    "location": {
+      "page": 3,
+      "rect": [0.11329, 0.20455, 0.77451, 0.04882]
+    },
+    "title": "Theorem 1.5",
+    "sha256": "4ff75413f3adfac24093f5a12a58cf20184174b798de338d0b5b26249ac5b99b",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.48550/arxiv.1005.1601",
+      "URL": "https://arxiv.org/abs/1005.1601v1",
+      "author": [
+        {
+          "family": "Reichardt",
+          "given": "B. W."
+        }
+      ],
+      "container-title": "arXiv (Cornell University)",
+      "id": "arxiv-1005.1601v1",
+      "issued": {
+        "date-parts": [
+          [2010]
+        ]
+      },
+      "title": "Reflections for quantum query algorithms"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1005.1601v1",
+      "openalex": "W4299551764"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 358444,
+        "physical_page_count": 13,
+        "region": "theorem-1.5@0",
+        "source_id": "arxiv-1005.1601v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/QueryComplexity/QuantumComposition.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

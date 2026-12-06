@@ -1,0 +1,83 @@
+{
+  "id": "theorem-1.1",
+  "kind": "theorem",
+  "note": "GDM's annotation note says: “…Gouëzel-Karlsson 2020, Theorem 1.1)…” (annotations/PaperLib/Dynamics/Ergodic/GoodTimesSubadditive.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1509.07733v1",
+    "version": "v1",
+    "location": {
+      "page": 2,
+      "rect": [0.13229, 0.79652, 0.73879, 0.03088]
+    },
+    "title": "Theorem 1.1",
+    "sha256": "32bd27b2edb663e6d3438ded0ee6a4f931943bb813b73103c29254e49c21eb06",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.4171/jems/958",
+      "URL": "https://arxiv.org/abs/1509.07733v1",
+      "author": [
+        {
+          "family": "Gouëzel",
+          "given": "Sébastien"
+        },
+        {
+          "family": "Karlsson",
+          "given": "Anders"
+        }
+      ],
+      "container-title": "Journal of the European Mathematical Society",
+      "id": "arxiv-1509.07733v1",
+      "issued": {
+        "date-parts": [
+          [2020]
+        ]
+      },
+      "title": "Subadditive and multiplicative ergodic theorems"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1509.07733v1",
+      "openalex": "W2211873110"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 271687,
+        "physical_page_count": 20,
+        "region": "theorem-1.1@0",
+        "source_id": "arxiv-1509.07733v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Dynamics/Ergodic/GoodTimesSubadditive.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

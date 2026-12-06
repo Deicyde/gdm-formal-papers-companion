@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 3, Theorem 3.1” (annotations/PaperLib/Algebra/ClusterAlgebra/Subalgebra.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.seedLaurentSubalgebra",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Subalgebra"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.seedLaurentSubalgebra",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L94-L96",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Subalgebra.lean"
+          },
+          "snippet": {
+            "line": 94,
+            "text": "def seedLaurentSubalgebra (R : Type*) [CommSemiring R] {K F : Type*} [DivisionSemiring F]\n    [Algebra R F] (x : K → F) : Subalgebra R F :=\n  Algebra.adjoin R (Set.range x ∪ Set.range fun i ↦ (x i)⁻¹)"
+          }
+        }
+      }
+    }
+  ]
+}

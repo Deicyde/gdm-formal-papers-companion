@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 4.2” (annotations/PaperLib/RepresentationTheory/TauTilting/Correspondence.jsonl, line 3) GDM's annotation note says: “Demonet–Iyama–Jasso Theorem 4.2: equivalence of τ-tilting finiteness, finitely many bricks, finitely many left finite bricks, and finitely many torsion classes.” (annotations/PaperLib/RepresentationTheory/TauTilting/Correspondence.jsonl, line 3) GDM's docstring says: “…Demonet–Iyama–Jasso Theorem 4.2**: for any finite-dimensional `k`-algebra `Λ`, the following are equivalent: 1.…” (annotations/PaperLib/RepresentationTheory/TauTilting/Correspondence.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ModuleCat.isTauTiltingFinite_tfae",
+        "module": "PaperLib.RepresentationTheory.TauTilting.Correspondence"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ModuleCat.isTauTiltingFinite_tfae"
+          },
+          "destination": {
+            "fragment": "L900-L950"
+          },
+          "snippet": {
+            "line": 900,
+            "text": "theorem isTauTiltingFinite_tfae :\n    List.TFAE\n      [ IsTauTiltingFinite k Λ,\n        Finite (Skeleton (brickProp k Λ).FullSubcategory),\n        Finite (Skeleton (leftFiniteBrickProp k Λ).FullSubcategory),\n        Finite { U : ObjectProperty (ModuleCat.{u} Λ) // IsFinDimTorsionClass k Λ U } ] := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note/title; box by printed label (label)"
+      }
+    }
+  }
+}

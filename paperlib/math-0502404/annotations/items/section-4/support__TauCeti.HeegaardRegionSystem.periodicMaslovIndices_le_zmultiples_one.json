@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 4” (annotations/PaperLib/LowDimTopology/Heegaard/SpincGrading/MaslovIntegrality.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.HeegaardRegionSystem.periodicMaslovIndices_le_zmultiples_one",
+        "module": "PaperLib.LowDimTopology.Heegaard.SpincGrading.MaslovIntegrality"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.HeegaardRegionSystem.periodicMaslovIndices_le_zmultiples_one"
+          },
+          "destination": {
+            "fragment": "L167-L173",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Heegaard/SpincGrading/MaslovIntegrality.lean"
+          },
+          "snippet": {
+            "line": 167,
+            "text": "theorem periodicMaslovIndices_le_zmultiples_one [Fintype Point] [DecidableEq Region]\n    [Fintype Region] (H : HeegaardRegionSystem n Point Region Basepoint)\n    (χ : Region → ℤ) (x : H.Generator) :\n    H.periodicMaslovIndices χ x ≤ AddSubgroup.zmultiples (1 : ℚ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

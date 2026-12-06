@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Conjecture 1 (n = r boundary counterexample)” (annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/InducedStability.jsonl, line 9) GDM relates the paper to it by relatedMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.not_satisfiesBollobasNikiforovBound_completeEquipartiteGraph_one",
+        "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.InducedStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.not_satisfiesBollobasNikiforovBound_completeEquipartiteGraph_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1220-L1254",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/InducedStability.lean"
+          },
+          "snippet": {
+            "line": 1220,
+            "text": "theorem not_satisfiesBollobasNikiforovBound_completeEquipartiteGraph_one {r : ℕ} (hr : 2 ≤ r) :\n    let G := completeEquipartiteGraph r 1\n    G.CliqueFree (r + 1) ∧ ¬ SatisfiesBollobasNikiforovBound G r := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

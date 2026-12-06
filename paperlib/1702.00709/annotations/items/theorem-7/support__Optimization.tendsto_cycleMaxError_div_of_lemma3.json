@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 7” (annotations/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/Convergence.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.tendsto_cycleMaxError_div_of_lemma3",
+        "module": "PaperLib.Optimization.FirstOrder.IncrementalQuasiNewton.Convergence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.tendsto_cycleMaxError_div_of_lemma3"
+          },
+          "destination": {
+            "fragment": "L551-L874"
+          },
+          "snippet": {
+            "line": 551,
+            "text": "theorem tendsto_cycleMaxError_div_of_lemma3 {m : ℕ} (hm : 0 < m)\n    {ι : Type*} [Fintype ι] [DecidableEq ι]\n    {fGrad : Fin m → EuclideanSpace ℝ ι → EuclideanSpace ℝ ι}\n    {fHess : Fin m → EuclideanSpace ℝ ι → Matrix ι ι ℝ}\n    {ω_star : EuclideanSpace ℝ ι} {μ L₁ L₂ δ₀ : ℝ}\n    (hμ : 0 < μ) (hL₁ : 0 < L₁) (hL₂ : 0 < L₂)\n    (hstat : ∑ i : Fin m, fGrad i ω_star = 0)\n    (hderiv : ∀ i : Fin m, ∀ x : EuclideanSpace ℝ ι,\n      HasFDerivAt (fGrad i) (Matrix.toEuclideanCLM (𝕜 := ℝ) (fHess i x)) x)\n    (hH_pd : ∀ i : Fin m, (fHess i ω_star).PosDef)\n    (hH_lo : ∀ i : Fin m, ∀ v : ι → ℝ, μ * (v ⬝ᵥ v) ≤ v ⬝ᵥ ((fHess i ω_star) *ᵥ v))\n    (hH_up : ∀ i : Fin m, ∀ v : ι → ℝ, v ⬝ᵥ ((fHess i ω_star) *ᵥ v) ≤ L₁ * (v ⬝ᵥ v))\n    (hHess_lip : ∀ i : Fin m, ∀ x y : EuclideanSpace ℝ ι,\n      ‖Matrix.toEuclideanCLM (𝕜 := ℝ) (fHess i x - fHess i y)‖ ≤ L₂ * ‖x - y‖)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation note says: “…Yuan 2008, Section 2.2).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/NefDifferenceVolume.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.twistDualDivisorMetric",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.NefDifferenceVolume"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.twistDualDivisorMetric",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L103-L112",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/NefDifferenceVolume.lean"
+          },
+          "snippet": {
+            "line": 103,
+            "text": "@[expose] noncomputable def twistDualDivisorMetric {R K : Type u} [CommRing R] [NormedField K]\n    [Algebra R K] {X : Scheme.{u}} [Scheme.Over X (Spec (.of R))] (M B : InvertibleSheaf X)\n    (m_M : ArchContinuousMetric K (fiberLineBundle R K M))\n    (m_B : ArchContinuousMetric K (fiberLineBundle R K B)) (I : X.IdealSheafData)\n    [Scheme.Over I.subscheme (Spec (.of R))] [Scheme.Hom.IsOver I.subschemeι (Spec (.of R))]\n    (j : ℕ) :\n    ArchContinuousMetric K (fiberLineBundle R K\n      ((InvertibleSheaf.pullback I.subschemeι).obj (twistDualChain M B j))) :=\n  ((twistDualMetricChain M B m_M m_B j).pullback (fiberMap R K I.subschemeι)).ofIso\n    (fiberLineBundlePullbackIso R K I.subschemeι (twistDualChain M B j))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

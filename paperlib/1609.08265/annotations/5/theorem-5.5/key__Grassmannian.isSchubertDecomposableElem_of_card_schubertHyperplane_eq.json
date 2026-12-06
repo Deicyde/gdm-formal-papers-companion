@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Theorems 5.3 and 5.5” (annotations/PaperLib/LinearAlgebra/Grassmannian/SchubertSection.jsonl, line 3) GDM's docstring says: “…Ghorpade–Singh (2018, Theorem 5.5), element form for hyperplane sections**: if a Schubert hyperplane `P` cut out by a decomposable `(m - ℓ)`-vector `z` achieves the maximum…” (annotations/PaperLib/LinearAlgebra/Grassmannian/SchubertSection.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Grassmannian.isSchubertDecomposableElem_of_card_schubertHyperplane_eq",
+        "module": "PaperLib.LinearAlgebra.Grassmannian.SchubertSection"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Grassmannian.isSchubertDecomposableElem_of_card_schubertHyperplane_eq"
+          },
+          "destination": {
+            "fragment": "L1114-L1132"
+          },
+          "snippet": {
+            "line": 1114,
+            "text": "theorem isSchubertDecomposableElem_of_card_schubertHyperplane_eq [Fintype K] {ℓ m : ℕ}\n    (b : Module.Basis (Fin m) K V) (α : Fin ℓ ↪o Fin m)\n    {P : Projectivization.Subspace K (⋀[K]^ℓ V)} (hP : IsSchubertHyperplane b α P)\n    {z : ⋀[K]^(m - ℓ) V} (hz : exteriorPower.IsDecomposable z)\n    (hPz : P = (LinearMap.ker (exteriorPower.wedge K V (m - ℓ) ℓ z)).projectivization ⊓\n      (pluckerSchubertSubspace b α).projectivization)\n    (hcard : Nat.card {L : Grassmannian K ℓ V //\n      L ∈ schubertSubvariety b α ∧ pluckerEmbedding L ∈ P} =\n      Nat.card (schubertSubvariety b α) - Fintype.card K ^ schubertDim α) :\n    IsSchubertDecomposableElem b α z := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.evalTrunc_mul_rayWall_zero",
+        "module": "PaperLib.Algebra.ClusterAlgebra.TruncatedLaurent"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.evalTrunc_mul_rayWall_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1088-L1134"
+          },
+          "snippet": {
+            "line": 1088,
+            "text": "theorem evalTrunc_mul_rayWall_zero {I : Type*} [Fintype I] [DecidableEq I]\n    {B₀ : Matrix I I ℤ} (hSkew : B₀ᵀ = -B₀) (L : ℕ)\n    (g : ScatteringGroup (unimodularLiftMatrix B₀)\n      (unimodularLiftSymmetrizer (fun _ ↦ 1)) L)\n    {a : I → ℕ} (ha : a ≠ 0) (ε : ℤ) (m_x : I → ℤ)\n    (hdot0 : ε * weightedDot (fun _ ↦ 1) (toIntVec a) m_x = 0) :\n    evalTrunc L (g * expMap\n      (isSkewSymmetrizer_unimodularLiftMatrix (isSkewSymmetrizer_ones_of_skew hSkew))\n      (isUnit_det_unimodularLiftMatrix B₀) ((ε : ℚ) • rayWallLie 1 L (Sum.elim a 0))) m_x =\n      evalTrunc L g m_x := by"
+          }
+        }
+      }
+    }
+  ]
+}

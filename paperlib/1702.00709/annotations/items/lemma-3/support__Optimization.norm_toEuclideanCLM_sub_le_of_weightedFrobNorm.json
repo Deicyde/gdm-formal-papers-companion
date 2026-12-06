@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 3” (annotations/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/LinearRate.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.norm_toEuclideanCLM_sub_le_of_weightedFrobNorm",
+        "module": "PaperLib.Optimization.FirstOrder.IncrementalQuasiNewton.LinearRate"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.norm_toEuclideanCLM_sub_le_of_weightedFrobNorm"
+          },
+          "destination": {
+            "fragment": "L512-L531"
+          },
+          "snippet": {
+            "line": 512,
+            "text": "theorem norm_toEuclideanCLM_sub_le_of_weightedFrobNorm {H_star : Matrix ι ι ℝ} (hH : H_star.PosDef)\n    {L₁ : ℝ} (hL₁ : 0 ≤ L₁) (hup : ∀ v : ι → ℝ, v ⬝ᵥ (H_star *ᵥ v) ≤ L₁ * (v ⬝ᵥ v))\n    (B : Matrix ι ι ℝ) :\n    ‖Matrix.toEuclideanCLM (𝕜 := ℝ) (B - H_star)‖ ≤\n      L₁ * weightedFrobNorm (invSqrtMat H_star) (B - H_star) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

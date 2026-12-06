@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2.5 (Weak satisfaction of a d-ary Unique Game constraint)” (annotations/PaperLib/Computability/ProbabilisticProof/UniqueGames.jsonl, line 13) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.DAryUniqueGameConstraint.WeaklySatisfies",
+        "module": "PaperLib.Computability.ProbabilisticProof.UniqueGames"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.DAryUniqueGameConstraint.WeaklySatisfies",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L521-L523",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/UniqueGames.lean"
+          },
+          "snippet": {
+            "line": 521,
+            "text": "def WeaklySatisfies {d n σ : ℕ} (c : DAryUniqueGameConstraint d n σ)\n    (A : Fin n → Fin σ) : Prop :=\n  ∃ p q : Fin d, p ≠ q ∧ c.perms p (A (c.vars p)) = c.perms q (A (c.vars q))"
+          }
+        }
+      }
+    }
+  ]
+}

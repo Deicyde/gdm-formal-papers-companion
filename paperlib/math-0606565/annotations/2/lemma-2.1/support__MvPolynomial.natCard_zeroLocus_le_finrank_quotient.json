@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MvPolynomial.natCard_zeroLocus_le_finrank_quotient",
+        "module": "PaperLib.RingTheory.Nullstellensatz.ZeroDimensional"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MvPolynomial.natCard_zeroLocus_le_finrank_quotient"
+          },
+          "destination": {
+            "fragment": "L395-L399"
+          },
+          "snippet": {
+            "line": 395,
+            "text": "theorem natCard_zeroLocus_le_finrank_quotient {k K σ : Type*} [Field k] [Field K] [Algebra k K]\n    (I : Ideal (MvPolynomial σ k)) [Module.Finite k (MvPolynomial σ k ⧸ I)] :\n    Nat.card (zeroLocus K I) ≤ Module.finrank k (MvPolynomial σ k ⧸ I) := by"
+          }
+        }
+      }
+    }
+  ]
+}

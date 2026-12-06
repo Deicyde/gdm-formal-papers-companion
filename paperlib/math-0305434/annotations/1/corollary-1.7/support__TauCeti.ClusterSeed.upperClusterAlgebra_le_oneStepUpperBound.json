@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.ClusterSeed.upperClusterAlgebra_le_oneStepUpperBound",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Subalgebra"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.ClusterSeed.upperClusterAlgebra_le_oneStepUpperBound",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L331-L334"
+          },
+          "snippet": {
+            "line": 331,
+            "text": "theorem upperClusterAlgebra_le_oneStepUpperBound (s₀ : ClusterSeed K F) :\n    s₀.upperClusterAlgebra R ≤ s₀.oneStepUpperBound R :="
+          }
+        }
+      }
+    }
+  ]
+}

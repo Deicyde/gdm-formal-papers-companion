@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…David–Schul's two-sided comparability between ambient Hausdorff measure H^{n+m}(E) and mapping content H^{n,m}_∞(f, E) on Hard Sard sets (Lemma 3.5), and low-rank seminorm cube covering bounds.” (annotations/PaperLib/MeasureTheory/Geometric/MappingContent/HardSardMeasure.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.mappingContent_closedUnitCube_le_sum_level",
+        "module": "PaperLib.MeasureTheory.Geometric.MappingContent.HardSardMeasure"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.mappingContent_closedUnitCube_le_sum_level"
+          },
+          "destination": {
+            "fragment": "L251-L275",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/Geometric/MappingContent/HardSardMeasure.lean"
+          },
+          "snippet": {
+            "line": 251,
+            "text": "theorem mappingContent_closedUnitCube_le_sum_level (n m l : ℕ) {Y : Type*}\n    [EMetricSpace Y] (f : EuclideanSpace ℝ (Fin (n + m)) → Y) :\n    mappingContent n m f (closedUnitCube (n + m)) ≤\n      ∑ c : Fin (n + m) → Fin (2 ^ l),\n        hausdorffContent n (f '' UnitDyadicCube.closedSet (UnitDyadicCube.mk l c)) *\n          (ENNReal.ofReal (UnitDyadicCube.side (UnitDyadicCube.mk l c))) ^ m := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

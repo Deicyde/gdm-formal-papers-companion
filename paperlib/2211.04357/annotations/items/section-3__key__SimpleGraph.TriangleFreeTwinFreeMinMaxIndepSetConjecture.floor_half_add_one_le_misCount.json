@@ -1,0 +1,53 @@
+{
+  "id": "section-3",
+  "kind": "section",
+  "note": "GDM's docstring says: “…Cambie and Wagner 2024, Section 3): under `SimpleGraph.TriangleFreeTwinFreeMinMaxIndepSetConjecture`, every finite twin-free triangle-free graph `G` of order `n` (without as…” (annotations/PaperLib/Combinatorics/ExtremalGraphTheory/TwinFreeConjecture.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.11771, 0.78226, 0.7657, 0.01821]
+      },
+      "title": "Section 3",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.TriangleFreeTwinFreeMinMaxIndepSetConjecture.floor_half_add_one_le_misCount",
+        "module": "PaperLib.Combinatorics.ExtremalGraphTheory.TwinFreeConjecture"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.TriangleFreeTwinFreeMinMaxIndepSetConjecture.floor_half_add_one_le_misCount",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L235-L298"
+          },
+          "snippet": {
+            "line": 235,
+            "text": "theorem TriangleFreeTwinFreeMinMaxIndepSetConjecture.floor_half_add_one_le_misCount\n    {V : Type*} [Finite V] (hconj : TriangleFreeTwinFreeMinMaxIndepSetConjecture)\n    {G : SimpleGraph V} (htf : G.IsTwinFree) (hcf : G.CliqueFree 3) :\n    Nat.card V / 2 + 1 ≤ G.misCount := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (section heading)"
+      }
+    }
+  }
+}

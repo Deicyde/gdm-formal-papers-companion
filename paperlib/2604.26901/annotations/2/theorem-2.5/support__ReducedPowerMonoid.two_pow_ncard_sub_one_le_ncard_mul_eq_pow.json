@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ReducedPowerMonoid.two_pow_ncard_sub_one_le_ncard_mul_eq_pow",
+        "module": "PaperLib.Algebra.Group.Pointwise.PowerMonoid.FinitaryRestriction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ReducedPowerMonoid.two_pow_ncard_sub_one_le_ncard_mul_eq_pow",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L207-L224"
+          },
+          "snippet": {
+            "line": 207,
+            "text": "theorem two_pow_ncard_sub_one_le_ncard_mul_eq_pow {H : Type*} [Monoid H]\n    {A : ReducedPowerMonoid H} {n : ℕ} (hn : 2 < n)\n    (hfin : {X : ReducedPowerMonoid H | X * A = A ^ n}.Finite) :\n    2 ^ ((A : Set H).ncard - 1) ≤ {X : ReducedPowerMonoid H | X * A = A ^ n}.ncard := by"
+          }
+        }
+      }
+    }
+  ]
+}

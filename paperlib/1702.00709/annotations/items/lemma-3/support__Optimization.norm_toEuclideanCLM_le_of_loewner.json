@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 3” (annotations/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/LinearRate.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.norm_toEuclideanCLM_le_of_loewner",
+        "module": "PaperLib.Optimization.FirstOrder.IncrementalQuasiNewton.LinearRate"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.norm_toEuclideanCLM_le_of_loewner"
+          },
+          "destination": {
+            "fragment": "L432-L452"
+          },
+          "snippet": {
+            "line": 432,
+            "text": "theorem norm_toEuclideanCLM_le_of_loewner {H : Matrix ι ι ℝ} (hH : H.PosDef)\n    {L₁ : ℝ} (hL₁ : 0 ≤ L₁) (hup : ∀ v : ι → ℝ, v ⬝ᵥ (H *ᵥ v) ≤ L₁ * (v ⬝ᵥ v)) :\n    ‖Matrix.toEuclideanCLM (𝕜 := ℝ) H‖ ≤ L₁ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Paper 11, Conjecture 3.24” (annotations/PaperLib/Order/Extension/TreeBetweennessConjecture.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.OrderIso.dualForestBetweenness_iff",
+        "module": "PaperLib.Order.Extension.TreeBetweennessConjecture"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.OrderIso.dualForestBetweenness_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L672-L679"
+          },
+          "snippet": {
+            "line": 672,
+            "text": "theorem dualForestBetweenness_iff {P Q : Type*} [PartialOrder P] [PartialOrder Q]\n    (e : P ≃o Q) {x y z : P} :\n    PaperLib.Order.dualForestBetweenness Q (e x) (e y) (e z) ↔\n      PaperLib.Order.dualForestBetweenness P x y z :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

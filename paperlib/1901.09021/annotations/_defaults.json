@@ -1,0 +1,72 @@
+{
+  "kind": "lemma",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1901.09021v2",
+    "version": "v2",
+    "sha256": "3affe4649f3d980ef3ed2034fcce5ec4a05d2f2e3cbeacb33d82c1691594dce5",
+    "citation": {
+      "type": "article",
+      "DOI": "10.48550/arxiv.1901.09021",
+      "URL": "https://arxiv.org/abs/1901.09021v2",
+      "author": [
+        {
+          "family": "Hanin",
+          "given": "Boris"
+        },
+        {
+          "family": "Rolnick",
+          "given": "David"
+        }
+      ],
+      "id": "arxiv-1901.09021v2",
+      "issued": {
+        "date-parts": [
+          [2019]
+        ]
+      },
+      "title": "Complexity of Linear Regions in Deep Networks"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1901.09021v2",
+      "openalex": "W2913356329"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 2362723,
+        "physical_page_count": 16,
+        "source_id": "arxiv-1901.09021v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumericalAnalysis/NeuralNetwork/ActivationRegions.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “Kowalski–Słomczyńska Lemma 2.5 realizing all prescribed maximal-element subsets of size bounded by max m 1 in FreePAlgebraPoset m k.” (annotations/PaperLib/Order/Pseudocomplemented/FreePoset.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ComplPseudocomplementedLattice.FreePAlgebraPoset.card_freePAlgebraPoset_zero",
+        "module": "PaperLib.Order.Pseudocomplemented.FreePoset"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ComplPseudocomplementedLattice.FreePAlgebraPoset.card_freePAlgebraPoset_zero"
+          },
+          "destination": {
+            "fragment": "L295-L298"
+          },
+          "snippet": {
+            "line": 295,
+            "text": "theorem card_freePAlgebraPoset_zero (k : ℕ) :\n    Fintype.card (FreePAlgebraPoset 0 k) = 2 ^ k := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

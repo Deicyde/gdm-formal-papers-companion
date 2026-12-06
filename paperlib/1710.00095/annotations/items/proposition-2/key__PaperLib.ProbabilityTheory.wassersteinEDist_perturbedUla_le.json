@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Dalalyan–Karagulyan (2019) Proposition 2 (unsquared `W₂` one-step bound for perturbed ULA)**: for differentiable, `μ`-strongly convex `U` (`0 < μ`)…” (annotations/PaperLib/Probability/Diffusion/UnadjustedLangevin/Convergence.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ProbabilityTheory.wassersteinEDist_perturbedUla_le",
+        "module": "PaperLib.Probability.Diffusion.UnadjustedLangevin.Convergence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ProbabilityTheory.wassersteinEDist_perturbedUla_le"
+          },
+          "destination": {
+            "fragment": "L1389-L1431"
+          },
+          "snippet": {
+            "line": 1389,
+            "text": "theorem wassersteinEDist_perturbedUla_le {d : ℕ}\n    {U : Euc(d) → ℝ} {μ : ℝ} {L : ℝ≥0}\n    (hμ : 0 < μ) (hU_diff : Differentiable ℝ U) (hU_sc : StrongConvexOn univ μ U)\n    (hU_lip : LipschitzWith L (gradient U)) (hμL : μ ≤ L)\n    {h : ℝ} (hh_pos : 0 < h) (hh_le : h ≤ 2 / (L : ℝ))\n    {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]\n    {X ζ_det ζ_stoch R : Ω → Euc(d)}\n    (hX : MemLp X 2 P) (hζ_det : MemLp ζ_det 2 P) (hζ_stoch : MemLp ζ_stoch 2 P)\n    (hR : HasLaw R (stdGaussian (Euc(d))) P)\n    (hindep : IndepFun R (fun ω ↦ (X ω, ζ_det ω)) P)\n    (horth : ∀ v : Ω → Euc(d), MemLp v 2 P →\n      Measurable[MeasurableSpace.comap (fun ω ↦ (X ω, ζ_det ω, R ω)) inferInstance] v →\n      ∫ ω, ⟪v ω, ζ_stoch ω⟫_ℝ ∂P = 0) :\n    (TauCeti.wassersteinEDist 2\n  …"
+          }
+        }
+      }
+    }
+  ]
+}

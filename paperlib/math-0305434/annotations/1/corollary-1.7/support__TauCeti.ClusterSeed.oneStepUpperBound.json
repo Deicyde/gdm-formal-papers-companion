@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.ClusterSeed.oneStepUpperBound",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Subalgebra"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.ClusterSeed.oneStepUpperBound",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L218-L219"
+          },
+          "snippet": {
+            "line": 218,
+            "text": "def oneStepUpperBound (s₀ : ClusterSeed K F) : Subalgebra R F :=\n  seedLaurentSubalgebra R s₀.x ⊓ ⨅ k : K, seedLaurentSubalgebra R (s₀.mutate k).x"
+          }
+        }
+      }
+    }
+  ]
+}

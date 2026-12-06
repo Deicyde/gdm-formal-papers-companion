@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.filtrationSubmodule",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.FlagValuationFiltration"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.filtrationSubmodule",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L558-L560"
+          },
+          "snippet": {
+            "line": 558,
+            "text": "noncomputable def filtrationSubmodule (L : NormFilteredGradedAlgebra K A) (m : ℕ) (lam : ℝ) :\n    Submodule K A :=\n  (L.filtration m lam).map (L.series m).subtype"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Cummings 2023, Example 6.11): for associative rings `A, B : Type u` and an `(A, B)`-bimodule `M : Type u`, if injectives generate the right-module derived categories o…” (annotations/PaperLib/RingTheory/Homological/InjectiveGeneration/Triangular.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.DerivedCategory.injectivesGenerate_formalTriangular",
+        "module": "PaperLib.RingTheory.Homological.InjectiveGeneration.Triangular"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.DerivedCategory.injectivesGenerate_formalTriangular"
+          },
+          "destination": {
+            "fragment": "L614-L628"
+          },
+          "snippet": {
+            "line": 614,
+            "text": "theorem injectivesGenerate_formalTriangular\n    {A B M : Type u} [Ring A] [Ring B] [AddCommGroup M]\n    [Module A M] [Module Bᵐᵒᵖ M] [SMulCommClass A Bᵐᵒᵖ M]\n    [HasDerivedCategory.{w₁} (ModuleCat.{u} Aᵐᵒᵖ)]\n    [HasDerivedCategory.{w₂} (ModuleCat.{u} Bᵐᵒᵖ)]\n    [HasDerivedCategory.{w} (ModuleCat.{u} (FormalTriangular A B M)ᵐᵒᵖ)]\n    (hA : InjectivesGenerate A) (hB : InjectivesGenerate B) :\n    InjectivesGenerate (FormalTriangular A B M) := by"
+          }
+        }
+      }
+    }
+  ]
+}

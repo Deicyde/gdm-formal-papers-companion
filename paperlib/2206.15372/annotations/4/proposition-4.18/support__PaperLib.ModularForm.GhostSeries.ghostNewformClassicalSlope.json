@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…Proposition 4.18 of Liu-Truong-Xiao-Zhao: congruent newform slope formula, congruent Atkin-Lehner pairing, and general theta-shift slope identity.” (annotations/PaperLib/NumberTheory/ModularForms/GhostCongruentDuality.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ModularForm.GhostSeries.ghostNewformClassicalSlope",
+        "module": "PaperLib.NumberTheory.ModularForms.GhostCongruentDuality"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ModularForm.GhostSeries.ghostNewformClassicalSlope"
+          },
+          "destination": {
+            "fragment": "L539-L615",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumberTheory/ModularForms/GhostCongruentDuality.lean"
+          },
+          "snippet": {
+            "line": 539,
+            "text": "theorem ghostNewformClassicalSlope\n    (p : ℕ) [Fact p.Prime] {a s : ℕ} (hp : 7 ≤ p) (ha1 : 1 ≤ a) (ha2 : a ≤ p - 4)\n    (hs : s < p - 1) (k_bullet i : ℕ)\n    (hi1 : unramifiedClassicalRank p a s k_bullet ≤ (i : ℤ))\n    (hi2 : (i : ℤ) < 2 * (k_bullet : ℤ) + 2 - 2 * deltaShift p a s -\n      unramifiedClassicalRank p a s k_bullet) :\n    ghostClassicalSlope p a s (ghostWeight p a s k_bullet : ℤ) i =\n      ((ghostWeight p a s k_bullet : ℝ) - 2) / 2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

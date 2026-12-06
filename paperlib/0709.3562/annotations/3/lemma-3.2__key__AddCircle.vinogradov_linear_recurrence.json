@@ -1,0 +1,55 @@
+{
+  "id": "lemma-3.2",
+  "kind": "lemma",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Green–Tao Lemma 3.2): if $\\|h\\beta + c\\|_{\\mathbb{R}/\\mathbb{Z}} \\le \\varepsilon$ on a subset $S \\subseteq [1, N]$ of density $\\ge \\eta$, with $\\eta N \\ge 32$…” (annotations/PaperLib/Dynamics/NilfactorGowers/WeylEquidistribution.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 16,
+        "rect": [0.13341, 0.83848, 0.75336, 0.06809]
+      },
+      "title": "Lemma 3.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-3.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "AddCircle.vinogradov_linear_recurrence",
+        "module": "PaperLib.Dynamics.NilfactorGowers.WeylEquidistribution"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddCircle.vinogradov_linear_recurrence"
+          },
+          "destination": {
+            "fragment": "L873-L1052",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Dynamics/NilfactorGowers/WeylEquidistribution.lean"
+          },
+          "snippet": {
+            "line": 873,
+            "text": "theorem vinogradov_linear_recurrence {N : ℕ} {η ε : ℝ} {β c : ℝ} {S : Finset ℕ}\n    (hN : 1 ≤ N) (hη : 0 < η) (hε : 0 < ε) (hηN : 32 ≤ η * (N : ℝ)) (hεη : ε ≤ η / 64)\n    (hS_sub : S ⊆ Finset.Icc 1 N) (hS_card : η * (N : ℝ) ≤ (S.card : ℝ))\n    (hclose : ∀ h ∈ S, ‖(((h : ℝ) * β + c : ℝ) : AddCircle (1 : ℝ))‖ ≤ ε) :\n    ∃ q : ℕ, 1 ≤ q ∧ (q : ℝ) ≤ 4 / η ∧\n      ‖(((q : ℝ) * β : ℝ) : AddCircle (1 : ℝ))‖ ≤ 32 * ε / (η * (N : ℝ)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [16]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

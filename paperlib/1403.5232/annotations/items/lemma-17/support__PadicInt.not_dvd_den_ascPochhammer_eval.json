@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PadicInt.not_dvd_den_ascPochhammer_eval",
+        "module": "PaperLib.NumberTheory.Padics.MoritaPochhammer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PadicInt.not_dvd_den_ascPochhammer_eval"
+          },
+          "destination": {
+            "fragment": "L238-L243"
+          },
+          "snippet": {
+            "line": 238,
+            "text": "theorem not_dvd_den_ascPochhammer_eval {q : ℚ} (hq : ¬ p ∣ q.den) (n : ℕ) :\n    ¬ p ∣ ((ascPochhammer ℚ n).eval q).den := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Mohajerin Esfahani–Kuhn 2018, Theorem 6.3): if `f : E → ℝ` is `L`-Lipschitz and attains asymptotic slope `L` along an unbounded sequence `u : ℕ → E` relative to a basepoint `ξ₀ : E`…” (annotations/PaperLib/Optimization/WassersteinDRO/VariationRegularization.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.sSup_integral_wassersteinAmbiguityBall_one_eq_add_lipschitz",
+        "module": "PaperLib.Optimization.WassersteinDRO.VariationRegularization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.sSup_integral_wassersteinAmbiguityBall_one_eq_add_lipschitz"
+          },
+          "destination": {
+            "fragment": "L237-L324"
+          },
+          "snippet": {
+            "line": 237,
+            "text": "theorem sSup_integral_wassersteinAmbiguityBall_one_eq_add_lipschitz\n    {P : Measure E} [IsProbabilityMeasure P] (hP : TauCeti.HasFiniteMoment 1 P)\n    {ε : ℝ} (hε : 0 ≤ ε) {L : ℝ≥0} {f : E → ℝ} (hf : LipschitzWith L f)\n    {ξ₀ : E} {u : ℕ → E} (hu_pos : ∀ k, 0 < ‖u k - ξ₀‖)\n    (hu_norm : Filter.Tendsto (fun k ↦ ‖u k - ξ₀‖) Filter.atTop Filter.atTop)\n    (hu_slope : Filter.Tendsto (fun k ↦ (f (u k) - f ξ₀) / ‖u k - ξ₀‖)\n      Filter.atTop (nhds (L : ℝ))) :\n    sSup ((fun Q ↦ ∫ ξ, f ξ ∂Q) '' ChanceConstrained.wassersteinAmbiguityBall 1 Set.univ P ε) =\n      ∫ ξ, f ξ ∂P + ε * (L : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

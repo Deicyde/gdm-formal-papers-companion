@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.map_mutateSeedVec_of_preservesForm",
+        "module": "PaperLib.Algebra.ClusterAlgebra.QuasiCluster"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.map_mutateSeedVec_of_preservesForm"
+          },
+          "destination": {
+            "fragment": "L742-L748"
+          },
+          "snippet": {
+            "line": 742,
+            "text": "theorem map_mutateSeedVec_of_preservesForm {N' κ : Type*} [AddCommGroup N'] [DecidableEq κ]\n    (ω : LinearMap.BilinForm ℤ N) (ω' : LinearMap.BilinForm ℤ N')\n    (σ : N ≃ₗ[ℤ] N') (hσ : ∀ x y : N, ω' (σ x) (σ y) = ω x y) (e : κ → N) (k i : κ) :\n    σ (mutateSeedVec ω e k i) = mutateSeedVec ω' (σ ∘ e) k i := by"
+          }
+        }
+      }
+    }
+  ]
+}

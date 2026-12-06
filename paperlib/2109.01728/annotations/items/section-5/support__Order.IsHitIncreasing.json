@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5: Hit-increasing subsets, canonical Vietoris multirelation, and monotone Lower-Vietoris families” (annotations/PaperLib/Order/Lattice/MonotoneSemilatticeVietoris.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Order.IsHitIncreasing",
+        "module": "PaperLib.Order.Lattice.MonotoneSemilatticeVietoris"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Order.IsHitIncreasing",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L44-L45"
+          },
+          "snippet": {
+            "line": 44,
+            "text": "def IsHitIncreasing {X : Type*} (K F H : Set (Set X)) : Prop :=\n  hitIncreasing K F H = H ∩ K"
+          }
+        }
+      }
+    }
+  ]
+}

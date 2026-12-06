@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.TypeDHomotopyEquiv",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeD"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.TypeDHomotopyEquiv",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L363-L384"
+          },
+          "snippet": {
+            "line": 363,
+            "text": "structure TypeDHomotopyEquiv [DecidableEq X] [DecidableEq X']\n    (N : TypeDStructure d ι X) (N' : TypeDStructure d ι X') where\n  /-- The forward type `D` homomorphism matrix from `N` to `N'`. -/\n  toMatrix : Matrix X X' A\n  /-- The inverse type `D` homomorphism matrix from `N'` to `N`. -/\n  invMatrix : Matrix X' X A\n  /-- The morphism witnessing the chain homotopy `toMatrix * invMatrix ≃ N.idMorphism`. -/\n  homotopyLeft : Matrix X X A\n  /-- The morphism witnessing the chain homotopy `invMatrix * toMatrix ≃ N'.idMorphism`. -/\n  homotopyRight : Matrix X' X' A\n  /-- `toMatrix` is a homomorphism of type `D` structures. -/\n  isHomomorphism_toMatrix : IsHomomorphism N N' toMatrix\n  /-- `invMatrix` is a homomorphism of type `D` structures. -/\n  isHomomorphism_invMatrix : IsHomomorphism N' N invMatrix\n  /-- `homotopyLeft` is compatible with the idempotents of `N`. -/\n  homotopyLeft_mem : homotopyLeft ∈ morphisms N N\n  /-- `homotopyRight` is compatible with the idempotents of `N'`. -/\n  homotopyRight_mem : homotopyRight ∈ morphisms N' N'\n  /-- The composite `toMatrix * invMatrix` differs from `N.idMorphism` by `∂ homotopyLeft`. -/\n  mul_inv_add_id : toMatrix * invMatrix + N.idMorphism = morphismDifferential N N homotopyLeft\n  /-- The composite `invMatrix * toMatrix` differs from `N'.idMorphism` by `∂ homotopyRight`. -/\n  inv_mul_add_id : invMatrix * toMatrix + N'.idMorphism = morphismDifferential N' N' homotopyRight"
+          }
+        }
+      }
+    }
+  ]
+}

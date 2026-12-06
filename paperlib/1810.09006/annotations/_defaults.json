@@ -1,0 +1,84 @@
+{
+  "id": "theorem-9",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Zhang–Zhou (2020, Theorem 9)…” (annotations/PaperLib/Probability/Distributions/BinomialTail/LowerTail.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1810.09006v3",
+    "version": "v3",
+    "location": {
+      "page": 11,
+      "rect": [0.13181, 0.42508, 0.74837, 0.17003]
+    },
+    "title": "Theorem 9",
+    "sha256": "39dd163090bf37108ebedb763f16f776cc7b8c5dee8d6e3d68a3482f8f35e8f2",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1002/sta4.314",
+      "URL": "https://arxiv.org/abs/1810.09006v3",
+      "author": [
+        {
+          "family": "Zhang",
+          "given": "Anru R."
+        },
+        {
+          "family": "Zhou",
+          "given": "Yuchen"
+        }
+      ],
+      "container-title": "Stat",
+      "id": "arxiv-1810.09006v3",
+      "issued": {
+        "date-parts": [
+          [2020]
+        ]
+      },
+      "title": "On the non-asymptotic and sharp lower tail bounds of random variables"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1810.09006v3",
+      "openalex": "W3087747475"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 537250,
+        "physical_page_count": 59,
+        "region": "theorem-9@0",
+        "source_id": "arxiv-1810.09006v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Probability/Distributions/BinomialTail/LowerTail.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [11]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

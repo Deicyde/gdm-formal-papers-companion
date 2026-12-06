@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Rickard 2019, Proposition 2.1(h)).” (annotations/PaperLib/RingTheory/Homological/InjectiveGeneration/FiniteCosyzygy.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.DerivedCategory.mem_left_of_shortExact_iso",
+        "module": "PaperLib.RingTheory.Homological.InjectiveGeneration.FiniteCosyzygy"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.DerivedCategory.mem_left_of_shortExact_iso"
+          },
+          "destination": {
+            "fragment": "L516-L524",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/Homological/InjectiveGeneration/FiniteCosyzygy.lean"
+          },
+          "snippet": {
+            "line": 516,
+            "text": "theorem mem_left_of_shortExact_iso (P : ObjectProperty (DerivedCategory (ModuleCat.{u} R)))\n    [P.IsTriangulated] [P.IsClosedUnderIsomorphisms] [P.IsClosedUnderColimitsOfShape (Discrete ℕ)]\n    {S₁ E S₂ : ModuleCat.{u} R} {j : S₁ ⟶ E} {p : E ⟶ S₂} {hjp : j ≫ p = 0}\n    (hSES : (ShortComplex.mk j p hjp).ShortExact) (e : S₁ ≅ S₂)\n    (hE : P ((singleFunctor (ModuleCat.{u} R) 0).obj E)) :\n    P ((singleFunctor (ModuleCat.{u} R) 0).obj S₁) :="
+          }
+        }
+      }
+    }
+  ]
+}

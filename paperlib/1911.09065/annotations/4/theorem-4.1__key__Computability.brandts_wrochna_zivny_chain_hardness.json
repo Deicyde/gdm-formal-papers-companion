@@ -1,0 +1,100 @@
+{
+  "id": "theorem-4.1",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Brandts–Wrochna–Živný (2021, Theorem 4.1)…” (annotations/PaperLib/Computability/Complexity/PromiseCSP/ChainHardness.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1911.09065v3",
+      "version": "v3",
+      "location": {
+        "page": 7,
+        "rect": [0.11659, 0.75832, 0.76682, 0.04754]
+      },
+      "title": "Theorem 4.1",
+      "sha256": "d459cc8b032979913a3a6c8600fd5ea112d6281d2bbf19f99807e049f1a84366",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1145/3470867",
+        "URL": "https://arxiv.org/abs/1911.09065v3",
+        "author": [
+          {
+            "family": "Brandts",
+            "given": "Alex"
+          },
+          {
+            "family": "Wrochna",
+            "given": "Marcin"
+          },
+          {
+            "family": "Živný",
+            "given": "Stanislav"
+          }
+        ],
+        "container-title": "ACM Transactions on Computation Theory",
+        "id": "arxiv-1911.09065v3",
+        "issued": {
+          "date-parts": [
+            [2021]
+          ]
+        },
+        "title": "The Complexity of Promise SAT on Non-Boolean Domains"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1911.09065v3",
+        "openalex": "W2989790471"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 563340,
+          "physical_page_count": 20,
+          "region": "theorem-4.1@0",
+          "source_id": "arxiv-1911.09065v3"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "Computability.brandts_wrochna_zivny_chain_hardness",
+        "module": "PaperLib.Computability.Complexity.PromiseCSP.ChainHardness"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.brandts_wrochna_zivny_chain_hardness",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L424-L504",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/Complexity/PromiseCSP/ChainHardness.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 424,
+            "text": "theorem brandts_wrochna_zivny_chain_hardness {a b r k l : ℕ} (hr : 1 ≤ r)\n    (𝒜 : RelStruct (Fin a) r) (ℬ : RelStruct (Fin b) r)\n    (hAB : HasRelHom 𝒜 ℬ) (hsel : HasChainMinorSelector 𝒜 ℬ k l) :\n    IsPromiseNPHard (encodeFinRelInstance r) (pcspYes 𝒜) (pcspNo ℬ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

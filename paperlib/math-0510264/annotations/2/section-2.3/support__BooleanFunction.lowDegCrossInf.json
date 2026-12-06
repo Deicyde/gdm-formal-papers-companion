@@ -1,0 +1,25 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2.3 (Equation 7, degree-d cross-influence)” (annotations/PaperLib/Computability/ProbabilisticProof/ProductInfluence.jsonl, line 19) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "BooleanFunction.lowDegCrossInf",
+        "module": "PaperLib.Computability.ProbabilisticProof.ProductInfluence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "BooleanFunction.lowDegCrossInf"
+          },
+          "destination": {
+            "fragment": "L1264-L1271"
+          },
+          "snippet": {
+            "line": 1264,
+            "text": "def lowDegCrossInf {J : Type*} [Fintype J] (d : ℕ) (i : ι)\n    (F : J → (ι → Bool) → ℝ) : ℝ :=\n  let subs := (univ : Finset J).powersetCard 2\n  if hne : subs.Nonempty then\n    subs.attach.sup' hne.attach fun S ↦\n      S.1.inf' (card_pos.mp (by rw [(mem_powersetCard.mp S.2).2]; decide))\n        fun r ↦ lowDegCoordInf d i (F r)\n  else 0"
+          }
+        }
+      }
+    }
+  ]
+}

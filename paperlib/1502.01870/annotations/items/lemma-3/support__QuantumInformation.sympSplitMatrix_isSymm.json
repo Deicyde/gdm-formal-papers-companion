@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation note says: “…De Palma–Mari–Giovannetti–Holevo 2015, Lemma 3).” (annotations/PaperLib/InformationTheory/QuantumChannel/SymplecticInfimum.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "QuantumInformation.sympSplitMatrix_isSymm",
+        "module": "PaperLib.InformationTheory.QuantumChannel.SymplecticInfimum"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumInformation.sympSplitMatrix_isSymm",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L364-L373"
+          },
+          "snippet": {
+            "line": 364,
+            "text": "theorem sympSplitMatrix_isSymm {μ : Type*} [Fintype μ] [DecidableEq μ]\n    (x y : μ × Fin 2 → ℝ) (c1 c2 c3 : ℝ) :\n    (sympSplitMatrix x y c1 c2 c3).IsSymm := by"
+          }
+        }
+      }
+    }
+  ]
+}

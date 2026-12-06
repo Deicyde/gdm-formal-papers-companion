@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation note says: “…Yuan 2008, Section 2.2).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/SmallSectionSequence.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.resToDivisorTop",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.SmallSectionSequence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.resToDivisorTop",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L239-L245",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/SmallSectionSequence.lean"
+          },
+          "snippet": {
+            "line": 239,
+            "text": "@[expose] noncomputable def resToDivisorTop (M : InvertibleSheaf X) (I : X.IdealSheafData) :\n    Γ(M.obj, ⊤) →ₛₗ[(I.subschemeι.appLE ⊤ ⊤ I.subschemeι.preimage_top.ge).hom]\n      Γ(((InvertibleSheaf.pullback I.subschemeι).obj M).obj, ⊤) where\n  toFun u := invertiblePullbackSectionLE I.subschemeι M ⊤ ⊤ I.subschemeι.preimage_top.ge u\n  map_add' := invertiblePullbackSectionLE_add I.subschemeι M ⊤ ⊤ _\n  map_smul' r u := by\n    rw [invertiblePullbackSectionLE_smul]",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

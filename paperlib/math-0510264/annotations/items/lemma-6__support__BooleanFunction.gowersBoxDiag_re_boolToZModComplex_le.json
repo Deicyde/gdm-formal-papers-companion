@@ -1,0 +1,55 @@
+{
+  "id": "lemma-6",
+  "kind": "lemma",
+  "note": "GDM's annotation names the part as: “Lemma 6 (Section 4, label lm:boolean-influence-two)” (annotations/PaperLib/Computability/ProbabilisticProof/GowersInfluence.jsonl, line 9) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 16,
+        "rect": [0.11438, 0.4436, 0.77124, 0.02189]
+      },
+      "title": "Lemma 6",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-6@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "BooleanFunction.gowersBoxDiag_re_boolToZModComplex_le",
+        "module": "PaperLib.Computability.ProbabilisticProof.GowersInfluence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "BooleanFunction.gowersBoxDiag_re_boolToZModComplex_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L502-L579",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/GowersInfluence.lean"
+          },
+          "snippet": {
+            "line": 502,
+            "text": "theorem gowersBoxDiag_re_boolToZModComplex_le {d : ℕ} (hd : 1 ≤ d)\n    {f : (ι → Bool) → ℝ} (hf : ∀ x, |f x| ≤ 1) :\n    (gowersBoxDiag d (boolToZModComplex f)).re ≤\n      cubeExpect f ^ 2 + ((4 : ℝ) ^ (d - 1) - 1) / 3 * maxCoordInf f := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [16]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

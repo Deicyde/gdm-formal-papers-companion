@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, Definition 2.3” (annotations/PaperLib/Algebra/ClusterAlgebra/Subalgebra.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.ClusterSeed.clusterVariables",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Subalgebra"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.ClusterSeed.clusterVariables",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L196-L197",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Subalgebra.lean"
+          },
+          "snippet": {
+            "line": 196,
+            "text": "def clusterVariables (s₀ : ClusterSeed K F) : Set F :=\n  { z | ∃ (w : List K) (i : K), (s₀.mutateWord w).x i = z }"
+          }
+        }
+      }
+    }
+  ]
+}

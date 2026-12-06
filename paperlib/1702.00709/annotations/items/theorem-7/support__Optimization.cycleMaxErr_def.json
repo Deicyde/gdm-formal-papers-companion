@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 7” (annotations/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/Convergence.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.cycleMaxErr_def",
+        "module": "PaperLib.Optimization.FirstOrder.IncrementalQuasiNewton.Convergence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.cycleMaxErr_def"
+          },
+          "destination": {
+            "fragment": "L60-L64"
+          },
+          "snippet": {
+            "line": 60,
+            "text": "theorem cycleMaxErr_def {m : ℕ} {ι : Type*} [Fintype ι]\n    (seq : ℕ → IQNState m ι) (ω_star : EuclideanSpace ℝ ι) (hm : 0 < m) (c : ℕ) :\n    cycleMaxErr seq ω_star hm c =\n      Finset.univ.sup' ⟨⟨0, hm⟩, Finset.mem_univ _⟩\n        fun j : Fin m ↦ ‖WithLp.toLp 2 (seq (c * m + j.val)).ω - ω_star‖ := rfl",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

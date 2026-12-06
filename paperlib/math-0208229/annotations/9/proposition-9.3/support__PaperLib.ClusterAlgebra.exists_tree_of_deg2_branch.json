@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Proposition 9.3, full degree-2 interior-branch tree-extension reduction)” (annotations/PaperLib/Algebra/ClusterAlgebra/Deg2BranchFull.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.exists_tree_of_deg2_branch",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Deg2BranchFull"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.exists_tree_of_deg2_branch"
+          },
+          "destination": {
+            "fragment": "L1000-L1178",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Deg2BranchFull.lean"
+          },
+          "snippet": {
+            "line": 1000,
+            "text": "theorem exists_tree_of_deg2_branch {K : Type*} [Fintype K] [DecidableEq K]\n    {B : Matrix K K ℤ} (hSkew : Bᵀ = -B) (h1b : IsMutationOneBounded B)\n    (hConn : (TauCeti.diagramGraph B).Connected)\n    (v₀ : K)\n    (hTree : ((TauCeti.diagramGraph B).induce {x : K | x ≠ v₀}).IsTree)\n    {m : ℕ} (hm : 2 ≤ m) (p : Fin (m + 1) → K) (hp_inj : Function.Injective p)\n    (hp_ne : ∀ i : Fin (m + 1), p i ≠ v₀)\n    (hp_step : ∀ i : Fin m, B (p i.castSucc) (p i.succ) ≠ 0)\n    (hv0_adj : ∀ z : K, B v₀ z ≠ 0 ↔ z = p ⟨0, by omega⟩ ∨ z = p ⟨m, by omega⟩)\n    (hdeg_le : ∀ x : {x : K // x ≠ v₀},\n      ((TauCeti.diagramGraph B).induce {x : K | x ≠ v₀}).degree x ≤ 3)\n    (hdeg_uniq : ∀ x y : {x : K // x ≠ v₀},\n      ((TauCeti.diagramGraph B).induce {x : K | x ≠ v₀}).degree x = 3 →\n      ((TauCeti.diagramGraph B).induce {x : K | x ≠ v₀}).degree y = 3 → x = y)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

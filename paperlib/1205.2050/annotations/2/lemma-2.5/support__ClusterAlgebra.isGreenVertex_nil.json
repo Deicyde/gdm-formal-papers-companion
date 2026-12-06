@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.isGreenVertex_nil",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Reddening"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.isGreenVertex_nil"
+          },
+          "destination": {
+            "fragment": "L149-L152"
+          },
+          "snippet": {
+            "line": 149,
+            "text": "theorem isGreenVertex_nil [DecidableEq I] (B₀ : Matrix I I ℤ) (k : I) :\n    IsGreenVertex B₀ [] k := by"
+          }
+        }
+      }
+    }
+  ]
+}

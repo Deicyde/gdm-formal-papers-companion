@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 1 (Amortized query complexity q / log_2(s^{-1}))” (annotations/PaperLib/Computability/ProbabilisticProof/PCPVerifier.jsonl, line 7) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.amortizedQueryComplexity",
+        "module": "PaperLib.Computability.ProbabilisticProof.PCPVerifier"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.amortizedQueryComplexity",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L454-L455"
+          },
+          "snippet": {
+            "line": 454,
+            "text": "noncomputable def amortizedQueryComplexity (q : ℕ) (s : ℝ) : ℝ :=\n  (q : ℝ) / Real.logb 2 s⁻¹"
+          }
+        }
+      }
+    }
+  ]
+}

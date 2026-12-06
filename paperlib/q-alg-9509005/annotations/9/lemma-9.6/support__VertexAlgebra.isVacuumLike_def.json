@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.isVacuumLike_def",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.isVacuumLike_def",
+            "kind": "lemma"
+          },
+          "destination": {
+            "fragment": "L423-L424"
+          },
+          "snippet": {
+            "line": 423,
+            "text": "lemma isVacuumLike_def (W : FormalVertexModule A M) (ω : V) (ρ : M) :\n    IsVacuumLike W ω ρ = (((W.field ω)[[0]]) ρ = 0) := by rfl"
+          }
+        }
+      }
+    }
+  ]
+}

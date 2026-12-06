@@ -1,0 +1,58 @@
+{
+  "note": "GDM's annotation note says: “…Minsker's deterministic outlier-resistance lemma (Lemma 2.1), and exponential subgaussian deviation bounds for the geometric median of independent blocks.” (annotations/PaperLib/Statistics/Robust/GeometricMedianExt.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.18301, 0.73316, 0.63181, 0.13721]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.18301, 0.1734, 0.63181, 0.01599]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.measureReal_ge_four_mul_of_second_moment_le",
+        "module": "PaperLib.Statistics.Robust.GeometricMedianExt"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.measureReal_ge_four_mul_of_second_moment_le"
+          },
+          "destination": {
+            "fragment": "L694-L721",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Statistics/Robust/GeometricMedianExt.lean"
+          },
+          "snippet": {
+            "line": 694,
+            "text": "theorem measureReal_ge_four_mul_of_second_moment_le {X : ι → Ω → E} {zHat : Ω → E} {θ : E} {R : ℝ}\n    (hR : 0 < R) (hIndep : iIndepFun X P) (hMeas : ∀ i, AEMeasurable (X i) P)\n    (hInt : ∀ i, Integrable (fun ω ↦ ‖X i ω - θ‖ ^ 2) P)\n    (hMom : ∀ i, (∫ ω, ‖X i ω - θ‖ ^ 2 ∂P) ≤ R ^ 2)\n    (hzHat : ∀ ω, IsGeometricMedian (fun i ↦ X i ω) (zHat ω)) :\n    P.real {ω | 4 * R ≤ ‖zHat ω - θ‖} ≤ Real.exp (-0.1070 * (Fintype.card ι : ℝ)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

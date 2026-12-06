@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 1.24 and Section 5 (Disjointness of cluster chambers via unimodular principal-coefficient lift)” (annotations/PaperLib/Algebra/ClusterAlgebra/ClusterConeDisjoint.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.exists_lift_mem_clusterCone",
+        "module": "PaperLib.Algebra.ClusterAlgebra.ClusterConeDisjoint"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.exists_lift_mem_clusterCone",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L169-L179",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/ClusterConeDisjoint.lean"
+          },
+          "snippet": {
+            "line": 169,
+            "text": "theorem exists_lift_mem_clusterCone {I : Type*} [Fintype I] [DecidableEq I]\n    {B₀ : Matrix I I ℤ} {d : I → ℤ} (hd : ∀ i, 0 < d i) {w : List I} {q : I → ℚ}\n    (hq : q ∈ clusterCone d B₀ w) :\n    ∃ M : ℚ, Sum.elim q (fun _ ↦ M) ∈\n      clusterCone (unimodularLiftSymmetrizer d) (unimodularLiftMatrix B₀) (w.map Sum.inl) := by"
+          }
+        }
+      }
+    }
+  ]
+}

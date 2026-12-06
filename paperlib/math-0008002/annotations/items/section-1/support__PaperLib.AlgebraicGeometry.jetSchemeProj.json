@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.jetSchemeProj",
+        "module": "PaperLib.AlgebraicGeometry.Singularity.ArcSpace.JetIdeal"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.jetSchemeProj",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L875-L877"
+          },
+          "snippet": {
+            "line": 875,
+            "text": "@[expose] noncomputable def jetSchemeProj (k : Type u) [CommRing k] {V : Type u} {s₁ s₂ : ℕ}\n    (h : s₁ ≤ s₂) (I : Ideal (MvPolynomial V k)) : jetScheme k V s₂ I ⟶ jetScheme k V s₁ I :=\n  Spec.map (CommRingCat.ofHom (jetQuotAlgCastLE k h I).toRingHom)"
+          }
+        }
+      }
+    }
+  ]
+}

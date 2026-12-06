@@ -1,0 +1,32 @@
+{
+  "note": "GDM's annotation names the part as: “Definition 2.1” (annotations/PaperLib/LinearAlgebra/Grassmannian/SchubertDecomposable.jsonl, line 1) GDM's docstring says: “…Ghorpade–Singh Definition 2.1)…” (annotations/PaperLib/LinearAlgebra/Grassmannian/SchubertDecomposable.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Grassmannian.IsSchubertDecomposableElem",
+        "module": "PaperLib.LinearAlgebra.Grassmannian.SchubertDecomposable"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Grassmannian.IsSchubertDecomposableElem"
+          },
+          "destination": {
+            "fragment": "L555-L560"
+          },
+          "snippet": {
+            "line": 555,
+            "text": "def IsSchubertDecomposableElem {ℓ m : ℕ} (b : Module.Basis (Fin m) K V) (α : Fin ℓ ↪o Fin m)\n    (z : ⋀[K]^(m - ℓ) V) : Prop :=\n  exteriorPower.IsDecomposable z ∧\n    ∀ i ∈ schubertBlockEnds α,\n      Module.finrank K ↥(exteriorPower.annihilatorSubspace z ⊓ b.flag (α i).succ) =\n        (α i : ℕ) - (i : ℕ)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/title; box by printed label (label)"
+      }
+    }
+  }
+}

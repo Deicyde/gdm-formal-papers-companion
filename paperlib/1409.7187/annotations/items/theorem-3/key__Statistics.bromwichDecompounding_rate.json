@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Boer & Mandjes (2017) Theorem 3 for an arbitrary i.i.d.…” (annotations/PaperLib/Statistics/Nonparametric/BromwichDecompounding/ConvergenceRate.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Statistics.bromwichDecompounding_rate",
+        "module": "PaperLib.Statistics.Nonparametric.BromwichDecompounding.ConvergenceRate"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Statistics.bromwichDecompounding_rate"
+          },
+          "destination": {
+            "fragment": "L849-L865"
+          },
+          "snippet": {
+            "line": 849,
+            "text": "theorem bromwichDecompounding_rate {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}\n    {X : ℕ → Ω → ℝ} {lam c w : ℝ} {ν : Measure ℝ} [IsProbabilityMeasure ν]\n    (hlam : 0 < lam) (hν0 : ν (Set.Iic 0) = 0)\n    (hc : 0 < c) (hc_branch : lam * ∫ t : ℝ, Real.exp (-c * t) ∂ν < Real.pi)\n    (hw : 0 < w)\n    (hF_contDiff : ContDiffOn ℝ 1 (ProbabilityTheory.cdf ν) (Set.Ici 0))\n    (hF_twice : DifferentiableAt ℝ (deriv (ProbabilityTheory.cdf ν)) w)\n    (hX_indep : ProbabilityTheory.iIndepFun X P)\n    (hX_law : ∀ j : ℕ, ProbabilityTheory.HasLaw (X j)\n      (TauCeti.Probability.compoundPoissonMeasure lam.toNNReal ν) P) :\n    ∃ C > 0, ∀ m : ℕ, 1 ≤ m →\n      ∫ ω : Ω, |bromwichDecompoundEst lam c (fun j ↦ X j ω) m w - ProbabilityTheory.cdf ν w| ∂P ≤\n        C * Real.log ((m : ℝ) + 1) / Real.sqrt (m : ℝ) :="
+          }
+        }
+      }
+    }
+  ]
+}

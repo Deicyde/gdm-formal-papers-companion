@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Dynamics.cantorITMReturnStep",
+        "module": "PaperLib.Dynamics.IntervalMap.LorenzMap.IntervalTranslation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Dynamics.cantorITMReturnStep",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L459-L460"
+          },
+          "snippet": {
+            "line": 459,
+            "text": "noncomputable def cantorITMReturnStep (u : ℝ) : ℕ :=\n  if u < cantorITMB then 2 else 1"
+          }
+        }
+      }
+    }
+  ]
+}

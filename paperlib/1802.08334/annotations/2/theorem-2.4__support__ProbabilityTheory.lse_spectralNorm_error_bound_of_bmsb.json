@@ -1,0 +1,49 @@
+{
+  "id": "theorem-2.4",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…Simchowitz, Mania, Tu, Jordan, and Recht, 2018, Theorem 2.4): for the linear model $y_t = \\Theta_\\star x_t + w_t$ on $[t_0, t_0 + T)$ with conditionally $\\kappa_w$-sub-Gaussian disturbances $w$, $(k,…” (annotations/PaperLib/Statistics/TimeSeries/MartingaleLeastSquares.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.13834, 0.7803, 0.7244, 0.06987]
+      },
+      "title": "Theorem 2.4",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.4@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.lse_spectralNorm_error_bound_of_bmsb",
+        "module": "PaperLib.Statistics.TimeSeries.MartingaleLeastSquares"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.lse_spectralNorm_error_bound_of_bmsb"
+          },
+          "destination": {
+            "fragment": "L231-L406",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Statistics/TimeSeries/MartingaleLeastSquares.lean"
+          },
+          "snippet": {
+            "line": 231,
+            "text": "theorem lse_spectralNorm_error_bound_of_bmsb\n    {Ω : Type*} {m₀ : MeasurableSpace Ω} {dx dy : ℕ} [NeZero dx]\n    {x : ℕ → Ω → EuclideanSpace ℝ (Fin dx)} {y w : ℕ → Ω → EuclideanSpace ℝ (Fin dy)}\n    {ℱ : Filtration ℕ m₀} {μ : Measure Ω} [IsProbabilityMeasure μ]\n    {Θ_star : Matrix (Fin dy) (Fin dx) ℝ} {κ_w p δ : ℝ} {k t₀ T : ℕ}\n    {Γsb Γbar : Matrix (Fin dx) (Fin dx) ℝ}\n    (hmodel : ∀ ω, ∀ t ∈ Finset.Ico t₀ (t₀ + T), y t ω = Θ_star.toEuclideanLin (x t ω) + w t ω)\n    (hw : IsCondSubgaussianVec w ℱ μ κ_w) (hx : IsBlockMartingaleSmallBall x ℱ μ k Γsb p)\n    (hLe : (Γbar - Γsb).PosSemidef) (hub : μ.real {ω | ¬ (∑ t ∈ Finset.Ico t₀ (t₀ + T),\n      Matrix.vecMulVec (x t ω).ofLp (x t ω).ofLp ≤ (T : ℝ) • Γbar)} ≤ δ)\n    (hδ0 : 0 < δ) (hδ3 : δ < 1 / 3) (hT : (10 * (k : ℝ) / p ^ 2) * (Real.log (1 / δ) +\n      Real.log (Γbar * Γsb⁻¹).det + 2 * (dx : ℝ) * Real.log (10 / p)) ≤ (T : ℝ))\n    {Θ_hat : Ω → Matrix (Fin dy) (Fin dx) ℝ}\n    (hlse : ∀ ω, Matrix.IsMatrixLeastSquaresSol\n  …"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      }
+    }
+  }
+}

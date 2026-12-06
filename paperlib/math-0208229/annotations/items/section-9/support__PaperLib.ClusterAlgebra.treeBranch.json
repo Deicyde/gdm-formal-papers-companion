@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Simply-laced Dynkin tree structure and branch decomposition)” (annotations/PaperLib/Algebra/ClusterAlgebra/DynkinTreeStructure.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.treeBranch",
+        "module": "PaperLib.Algebra.ClusterAlgebra.DynkinTreeStructure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.treeBranch",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L221-L222",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/DynkinTreeStructure.lean"
+          },
+          "snippet": {
+            "line": 221,
+            "text": "def treeBranch {V : Type*} (T : SimpleGraph V) (b u : V) : Set V :=\n  {x : V | ∃ hx : x ≠ b, ∃ hu : u ≠ b, (T.induce {v : V | v ≠ b}).Reachable ⟨u, hu⟩ ⟨x, hx⟩}",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

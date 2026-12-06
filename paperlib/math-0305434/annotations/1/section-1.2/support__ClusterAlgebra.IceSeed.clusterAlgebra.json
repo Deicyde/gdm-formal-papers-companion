@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 1.2” (annotations/PaperLib/Algebra/ClusterAlgebra/IceCluster.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.IceSeed.clusterAlgebra",
+        "module": "PaperLib.Algebra.ClusterAlgebra.IceCluster"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.IceSeed.clusterAlgebra",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L225-L227",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/IceCluster.lean"
+          },
+          "snippet": {
+            "line": 225,
+            "text": "def clusterAlgebra (R : Type*) [CommSemiring R] [Algebra R F]\n    (s : IceSeed I K F row) : Subalgebra R F :=\n  Algebra.adjoin R (s.clusterVariables ∪ { z | ∃ i : I, i ∉ Set.range row ∧ (s.x i)⁻¹ = z })"
+          }
+        }
+      }
+    }
+  ]
+}

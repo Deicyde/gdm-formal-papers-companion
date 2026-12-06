@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Paper 11, Conjecture 3.24” (annotations/PaperLib/Order/Extension/TreeBetweennessConjecture.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Order.not_isInducedDualForestTreeBetweenness_fin_four_single_pair",
+        "module": "PaperLib.Order.Extension.TreeBetweennessConjecture"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Order.not_isInducedDualForestTreeBetweenness_fin_four_single_pair",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L874-L881"
+          },
+          "snippet": {
+            "line": 874,
+            "text": "theorem not_isInducedDualForestTreeBetweenness_fin_four_single_pair :\n    ¬ IsInducedDualForestTreeBetweenness\n        (fun x y z : Fin 4 ↦ (x = 0 ∧ y = 1 ∧ z = 2) ∨ (x = 2 ∧ y = 1 ∧ z = 0)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

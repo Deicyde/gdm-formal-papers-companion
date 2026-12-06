@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Geometry.EffectiveOrbifoldStructure.ofSmoothManifold_subsingleton_isotropy",
+        "module": "PaperLib.Geometry.Orbifold.Bundle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Geometry.EffectiveOrbifoldStructure.ofSmoothManifold_subsingleton_isotropy"
+          },
+          "destination": {
+            "fragment": "L609-L615"
+          },
+          "snippet": {
+            "line": 609,
+            "text": "theorem ofSmoothManifold_subsingleton_isotropy (M : Type u) [TopologicalSpace M] (dim : ℕ)\n    [ChartedSpace (EuclideanSpace ℝ (Fin dim)) M]\n    [IsManifold 𝓘(ℝ, EuclideanSpace ℝ (Fin dim)) ∞ M]\n    (i : (ofSmoothManifold M dim).Index) :\n    Subsingleton ((ofSmoothManifold M dim).charts i).IsotropyGroup := by"
+          }
+        }
+      }
+    }
+  ]
+}

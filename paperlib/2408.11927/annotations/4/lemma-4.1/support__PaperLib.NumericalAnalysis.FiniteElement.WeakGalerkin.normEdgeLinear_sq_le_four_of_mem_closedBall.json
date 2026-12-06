@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Wang 2025, Lemma 4.1), and separation of the dart quadrilateral.” (annotations/PaperLib/NumericalAnalysis/FiniteElement/WeakGalerkin/BubbleStability.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NumericalAnalysis.FiniteElement.WeakGalerkin.normEdgeLinear_sq_le_four_of_mem_closedBall",
+        "module": "PaperLib.NumericalAnalysis.FiniteElement.WeakGalerkin.BubbleStability"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NumericalAnalysis.FiniteElement.WeakGalerkin.normEdgeLinear_sq_le_four_of_mem_closedBall"
+          },
+          "destination": {
+            "fragment": "L615-L638"
+          },
+          "snippet": {
+            "line": 615,
+            "text": "theorem normEdgeLinear_sq_le_four_of_mem_closedBall {T : PolygonalElement N} {x₀ : Vec2}\n    {hT ρ : ℝ} (hreg : IsStarBallRegular T x₀ hT ρ) (j : Fin N)\n    {x : Vec2} (hx : x ∈ Metric.closedBall x₀ hT) :\n    (T.normEdgeLinear hT j x) ^ 2 ≤ 4 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

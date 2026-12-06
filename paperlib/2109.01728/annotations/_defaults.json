@@ -1,0 +1,83 @@
+{
+  "id": "section-5",
+  "kind": "section",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2109.01728v1",
+    "version": "v1",
+    "location": {
+      "page": 18,
+      "rect": [0.11771, 0.10847, 0.58857, 0.01346]
+    },
+    "title": "Section 5",
+    "sha256": "a5c5b04a12a89b47852cb2e8c37ce75d0660bd8c67d11031eecd5a456feb3351",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1007/s10485-022-09690-0",
+      "URL": "https://arxiv.org/abs/2109.01728v1",
+      "author": [
+        {
+          "family": "Calomino",
+          "given": "Ismael"
+        },
+        {
+          "family": "Menchón",
+          "given": "Paula"
+        },
+        {
+          "family": "Zuluaga Botero",
+          "given": "William J."
+        }
+      ],
+      "container-title": "Applied Categorical Structures",
+      "id": "arxiv-2109.01728v1",
+      "issued": {
+        "date-parts": [
+          [2022]
+        ]
+      },
+      "title": "A Topological Duality for Monotone Expansions of Semilattices"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2109.01728v1",
+      "openalex": "W3196309982"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 335567,
+        "physical_page_count": 27,
+        "region": "section-5@0",
+        "source_id": "arxiv-2109.01728v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Order/Lattice/MonotoneSemilatticeVietoris.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [18]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

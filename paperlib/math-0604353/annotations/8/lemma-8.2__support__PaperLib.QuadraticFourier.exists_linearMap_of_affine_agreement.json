@@ -1,0 +1,67 @@
+{
+  "id": "lemma-8.2",
+  "kind": "lemma",
+  "note": "GDM's annotation names the part as: “Appendix C.3, Lemma 8.2 (Affine shift elimination)” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/BoundedTorsionFreiman.jsonl, line 6) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 24,
+        "rect": [0.11438, 0.80471, 0.74183, 0.10185]
+      },
+      "title": "Lemma 8.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-8.2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 25,
+        "rect": [0.11438, 0.09007, 0.74183, 0.11532]
+      },
+      "title": "Lemma 8.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-8.2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.exists_linearMap_of_affine_agreement",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.BoundedTorsionFreiman"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.exists_linearMap_of_affine_agreement",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L777-L902",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Additive/QuadraticFourier/BoundedTorsionFreiman.lean"
+          },
+          "snippet": {
+            "line": 777,
+            "text": "theorem exists_linearMap_of_affine_agreement {p : ℕ} [Fact p.Prime]\n    {V W : Type*} [AddCommGroup V] [Module (ZMod p) V] [Fintype V] [Nontrivial V]\n    [AddCommGroup W] [Module (ZMod p) W] [DecidableEq W]\n    (φ : V → W) (D : V →ₗ[ZMod p] W) (z : W) {δ : ℝ}\n    (hagree : δ * (Fintype.card V : ℝ) ≤\n      (#(Finset.univ.filter fun x : V ↦ φ x = D x + z) : ℝ)) :\n    ∃ D' : V →ₗ[ZMod p] W,\n      δ / (2 * p) * (Fintype.card V : ℝ) ≤\n        (#(Finset.univ.filter fun x : V ↦ φ x = D' x) : ℝ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [24, 25]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

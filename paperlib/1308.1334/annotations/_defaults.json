@@ -1,0 +1,71 @@
+{
+  "id": "lemma-2.1",
+  "kind": "lemma",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1308.1334v6",
+    "version": "v6",
+    "title": "Lemma 2.1",
+    "sha256": "d7e9f3063ef096a6b5a23be38499b997f8a5270153fec8929da4a640aeda9197",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.3150/14-bej645",
+      "URL": "https://arxiv.org/abs/1308.1334v6",
+      "author": [
+        {
+          "family": "Minsker",
+          "given": "Stanislav"
+        }
+      ],
+      "container-title": "Bernoulli",
+      "id": "arxiv-1308.1334v6",
+      "issued": {
+        "date-parts": [
+          [2015]
+        ]
+      },
+      "title": "Geometric median and robust estimation in Banach spaces"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1308.1334v6",
+      "openalex": "W1753414968"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 452933,
+        "physical_page_count": 29,
+        "source_id": "arxiv-1308.1334v6"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3, 4]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

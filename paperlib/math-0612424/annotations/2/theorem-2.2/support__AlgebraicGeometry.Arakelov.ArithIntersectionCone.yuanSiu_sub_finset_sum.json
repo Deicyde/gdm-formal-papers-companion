@@ -1,0 +1,51 @@
+{
+  "note": "GDM's annotation note says: “…Yuan 2008, Theorem 2.2).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/YuanSiuInequality.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.11438, 0.7702, 0.77124, 0.14478]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.11438, 0.61953, 0.77124, 0.12121]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.Arakelov.ArithIntersectionCone.yuanSiu_sub_finset_sum",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.YuanSiuInequality"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.Arakelov.ArithIntersectionCone.yuanSiu_sub_finset_sum"
+          },
+          "destination": {
+            "fragment": "L949-L962",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/YuanSiuInequality.lean"
+          },
+          "snippet": {
+            "line": 949,
+            "text": "theorem yuanSiu_sub_finset_sum (hSiu : S.HasYuanSiu) {A : E} (hA : A ∈ S.nefCone)\n    {ι : Type*} (s : Finset ι) (B : ι → E) (hB : ∀ i ∈ s, B i ∈ S.nefCone) :\n    S.selfInter A - (d : ℝ) * ∑ i ∈ s, S.mixedPair A (B i) ≤\n        S.arakelovVol (A - ∑ i ∈ s, B i) ∧\n      (0 < S.selfInter A - (d : ℝ) * ∑ i ∈ s, S.mixedPair A (B i) →\n        S.IsBig (A - ∑ i ∈ s, B i)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

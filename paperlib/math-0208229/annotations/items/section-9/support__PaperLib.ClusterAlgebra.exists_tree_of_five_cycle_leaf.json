@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (cycle leaf collapses and minimal cycle-plus-tail / fan obstructions)” (annotations/PaperLib/Algebra/ClusterAlgebra/CycleObstructions.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.exists_tree_of_five_cycle_leaf",
+        "module": "PaperLib.Algebra.ClusterAlgebra.CycleObstructions"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.exists_tree_of_five_cycle_leaf",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L52-L154",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/CycleObstructions.lean"
+          },
+          "snippet": {
+            "line": 52,
+            "text": "theorem exists_tree_of_five_cycle_leaf {K : Type*} [Fintype K] [DecidableEq K]\n    {B : Matrix K K ℤ} (hSkew : Bᵀ = -B) (h1b : IsMutationOneBounded B)\n    (hConn : (TauCeti.diagramGraph B).Connected)\n    (hcard : (TauCeti.diagramGraph B).edgeFinset.card = Fintype.card K)\n    (c₀ c₁ c₂ c₃ c₄ l₁ : K)\n    (hinj : Function.Injective ![c₀, c₁, c₂, c₃, c₄, l₁])\n    (h01 : B c₀ c₁ = 1) (h12 : B c₁ c₂ = 1) (h23 : B c₂ c₃ = 1)\n    (h34 : B c₃ c₄ = 1) (h40 : B c₄ c₀ = 1)\n    (hc₀_adj : ∀ x : K, B c₀ x ≠ 0 ↔ x = c₁ ∨ x = c₄)\n    (hc₁_adj : ∀ x : K, B c₁ x ≠ 0 ↔ x = c₀ ∨ x = c₂ ∨ x = l₁)\n    (hc₂_adj : ∀ x : K, B c₂ x ≠ 0 ↔ x = c₁ ∨ x = c₃)\n    (hl₁_adj : ∀ x : K, B l₁ x ≠ 0 ↔ x = c₁) :\n    ∃ word : List K, (TauCeti.diagramGraph (matMutWord B word)).IsTree := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

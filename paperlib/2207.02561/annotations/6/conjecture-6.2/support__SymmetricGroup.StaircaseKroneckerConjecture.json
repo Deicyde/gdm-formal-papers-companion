@@ -1,0 +1,25 @@
+{
+  "note": "GDM's annotation names the part as: “Conjecture 6.2” (annotations/PaperLib/RepresentationTheory/SymmetricGroup/SelfConjugateKronecker.jsonl, line 7) GDM's annotation note says: “Pak–Panova staircase and square self-Kronecker asymptotic conjectures (J. Algebra 629, 2023, Conjecture 6.2).” (annotations/PaperLib/RepresentationTheory/SymmetricGroup/SelfConjugateKronecker.jsonl, line 7) GDM's docstring says: “…Pak and Panova, *J. Algebra* **629** (2023), 358–380, Conjecture 6.2, first claim): there exists $C > 0$ such that for all $k \\ge 1$ with $n = \\binom{k}{2}$, $g(\\rho_k, \\rho_k, \\rho_k)…” (annotations/PaperLib/RepresentationTheory/SymmetricGroup/SelfConjugateKronecker.jsonl, line 7) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SymmetricGroup.StaircaseKroneckerConjecture",
+        "module": "PaperLib.RepresentationTheory.SymmetricGroup.SelfConjugateKronecker"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SymmetricGroup.StaircaseKroneckerConjecture"
+          },
+          "destination": {
+            "fragment": "L1188-L1192"
+          },
+          "snippet": {
+            "line": 1188,
+            "text": "def StaircaseKroneckerConjecture : Prop :=\n  ∃ C : ℝ, 0 < C ∧ ∀ k : ℕ, 1 ≤ k →\n    Real.sqrt ((k.choose 2).factorial : ℝ) * Real.exp (-C * (k.choose 2 : ℝ)) ≤\n      (spechtKroneckerCoeff (Nat.Partition.staircase k)\n        (Nat.Partition.staircase k) (Nat.Partition.staircase k) : ℝ)"
+          }
+        }
+      }
+    }
+  ]
+}

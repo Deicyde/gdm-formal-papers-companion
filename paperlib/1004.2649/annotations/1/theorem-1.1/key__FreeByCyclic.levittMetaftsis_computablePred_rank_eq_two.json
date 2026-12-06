@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…Levitt–Metaftsis 2012, Theorem 1.1): it is decidable (ComputablePred)…” (annotations/PaperLib/GroupTheory/SemidirectProduct/LevittMetaftsisPillar.jsonl, line 2) GDM's docstring says: “…G. Levitt and V. Metaftsis, *Rank of mapping tori and companion matrices*, Enseign. Math. 58 (2012), 189–203, Theorem 1.1): given a list-encoded integer matrix `L : List (List ℤ)`, it is decidable (`ComputablePred`)…” (annotations/PaperLib/GroupTheory/SemidirectProduct/LevittMetaftsisPillar.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "FreeByCyclic.levittMetaftsis_computablePred_rank_eq_two",
+        "module": "PaperLib.GroupTheory.SemidirectProduct.LevittMetaftsisPillar"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FreeByCyclic.levittMetaftsis_computablePred_rank_eq_two"
+          },
+          "destination": {
+            "fragment": "L36-L41",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/GroupTheory/SemidirectProduct/LevittMetaftsisPillar.lean"
+          },
+          "snippet": {
+            "line": 36,
+            "text": "theorem levittMetaftsis_computablePred_rank_eq_two :\n    ComputablePred fun L : List (List ℤ) ↦\n      ∃ (n : ℕ) (g : GL (Fin n) ℤ),\n        PaperLib.Matrix.toListList (g : Matrix (Fin n) (Fin n) ℤ) = L ∧\n        Group.rank (PaperLib.FreeByCyclic.freeAbelianMappingTorus g) = 2 :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

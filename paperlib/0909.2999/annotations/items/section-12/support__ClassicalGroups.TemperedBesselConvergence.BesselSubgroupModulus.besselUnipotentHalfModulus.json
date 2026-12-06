@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClassicalGroups.TemperedBesselConvergence.BesselSubgroupModulus.besselUnipotentHalfModulus",
+        "module": "PaperLib.RepresentationTheory.ClassicalGroups.TemperedBesselConvergence.BesselSubgroupModulus"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClassicalGroups.TemperedBesselConvergence.BesselSubgroupModulus.besselUnipotentHalfModulus",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L622-L623"
+          },
+          "snippet": {
+            "line": 622,
+            "text": "def besselUnipotentHalfModulus (k : ℕ) {r : ℕ} (lam : Fin r → ℤ) : ℝ :=\n  ∑ i : Fin r, (k : ℝ) * (lam i : ℝ)"
+          }
+        }
+      }
+    }
+  ]
+}

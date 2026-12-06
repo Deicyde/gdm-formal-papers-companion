@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 2, §2.4” (annotations/PaperLib/LowDimTopology/Bordered/TypeD.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.TypeDStructure.boxTensorMap",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeD"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.TypeDStructure.boxTensorMap",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L605-L607",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/TypeD.lean"
+          },
+          "snippet": {
+            "line": 605,
+            "text": "noncomputable def boxTensorMap {F : Matrix X X' A} (hF : F ∈ morphisms N N') :\n    N.boxTensor M →ₗ[R] N'.boxTensor M :=\n  (continuationMap R M F).restrict fun φ _ ↦ continuationMap_mem_boxTensor hF φ"
+          }
+        }
+      }
+    }
+  ]
+}

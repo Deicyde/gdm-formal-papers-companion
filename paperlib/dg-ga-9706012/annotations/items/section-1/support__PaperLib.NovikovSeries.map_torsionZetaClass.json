@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.map_torsionZetaClass",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.map_torsionZetaClass",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L688-L692"
+          },
+          "snippet": {
+            "line": 688,
+            "text": "theorem map_torsionZetaClass {G S T : Type*} [Group G] [CommRing S] [CommRing T]\n    {m : G →* Sˣ} {n : G →* Tˣ} (f : S →+* T) (hf : ∀ g, Units.map f (m g) = n g) (τ ζ : S) :\n    TauCeti.TorsionClass.map f hf (torsionZetaClass m τ ζ) = torsionZetaClass n (f τ) (f ζ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

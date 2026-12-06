@@ -1,0 +1,33 @@
+{
+  "note": "GDM's docstring says: “…S. Sierra and C. Walton, *Adv. Math.* 262 (2014), Conjecture 0.1).” (annotations/PaperLib/Algebra/Lie/EnvelopingNoetherian.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "LieAlgebra.EnvelopingNoetherianConjecture",
+        "module": "PaperLib.Algebra.Lie.EnvelopingNoetherian"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "LieAlgebra.EnvelopingNoetherianConjecture"
+          },
+          "destination": {
+            "fragment": "L457-L459",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/Lie/EnvelopingNoetherian.lean"
+          },
+          "snippet": {
+            "line": 457,
+            "text": "def EnvelopingNoetherianConjecture (K : Type u) [Field K] : Prop :=\n  ∀ (L : Type u) [LieRing L] [LieAlgebra K L],\n    ¬ FiniteDimensional K L → ¬ IsNoetherianRing (UniversalEnvelopingAlgebra K L)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

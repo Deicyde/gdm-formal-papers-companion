@@ -1,0 +1,65 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0404040v2",
+    "version": "v2",
+    "sha256": "8dc9362f7773eb038a9e4b1a9539987210cf570f95eae54e4fa311624963414a",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1090/memo/0843",
+      "URL": "https://arxiv.org/abs/math/0404040v2",
+      "author": [
+        {
+          "family": "Osin",
+          "given": "Denis V."
+        }
+      ],
+      "container-title": "Memoirs of the American Mathematical Society",
+      "id": "arxiv-math-0404040v2",
+      "issued": {
+        "date-parts": [
+          [2006]
+        ]
+      },
+      "title": "Relatively hyperbolic groups: intrinsic geometry, algebraic properties, and algorithmic problems"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0404040v2",
+      "openalex": "W2963196760"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 1195212,
+        "physical_page_count": 113,
+        "source_id": "arxiv-math-0404040v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/RelativeCayleySlim.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

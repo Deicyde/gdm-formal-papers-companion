@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.isSubmodule_generatedSubmodule",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.isSubmodule_generatedSubmodule",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L541-L543"
+          },
+          "snippet": {
+            "line": 541,
+            "text": "theorem isSubmodule_generatedSubmodule (W : FormalVertexModule A M) (S : Set M) :\n    W.IsSubmodule (generatedSubmodule W S) :="
+          }
+        }
+      }
+    }
+  ]
+}

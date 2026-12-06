@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 1.24 and Section 5 (Cluster chamber structure of the canonical scattering diagram)” (annotations/PaperLib/Algebra/ClusterAlgebra/ScatteringChamber.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.rayWallLie",
+        "module": "PaperLib.Algebra.ClusterAlgebra.ScatteringChamber"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.rayWallLie",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L55-L63",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/ScatteringChamber.lean"
+          },
+          "snippet": {
+            "line": 55,
+            "text": "noncomputable def rayWallLie {I : Type*} [Fintype I] (c : ℚ) (L : ℕ) (a : I → ℕ) :\n    ScatteringLie I L where\n  coeff n := rayWallCoeff c L a n\n  coeff_zero := by\n    unfold rayWallCoeff\n    exact dite_eq_right (fun h ↦ h.1 rfl)\n  zero_of_gt n h := by\n    unfold rayWallCoeff\n    exact dite_eq_right (fun h' ↦ by obtain ⟨_, _, _, _, hle⟩ := h'; omega)"
+          }
+        }
+      }
+    }
+  ]
+}

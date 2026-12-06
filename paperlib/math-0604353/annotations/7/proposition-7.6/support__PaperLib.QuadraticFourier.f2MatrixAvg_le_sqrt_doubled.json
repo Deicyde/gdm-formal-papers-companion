@@ -1,0 +1,57 @@
+{
+  "note": "GDM's annotation names the part as: “Appendix B, Proposition 7.6 (Signed minimal-vector form)” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/MatrixAverage.jsonl, line 3) GDM relates the paper to it by broadMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 20,
+        "rect": [0.11438, 0.83418, 0.74183, 0.07239]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-7.6@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 21,
+        "rect": [0.11438, 0.09259, 0.74183, 0.12963]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-7.6@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.f2MatrixAvg_le_sqrt_doubled",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.MatrixAverage"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.f2MatrixAvg_le_sqrt_doubled",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L441-L445"
+          },
+          "snippet": {
+            "line": 441,
+            "text": "theorem f2MatrixAvg_le_sqrt_doubled {t T n : ℕ} (A : Matrix (Fin t) (Fin T) (ZMod 2))\n    {v : Fin T → ZMod 2} (hmin : IsMinimalRowVec A v)\n    {f : (Fin n → ZMod 2) → ℝ} (hf : IsF2BoolFun f) :\n    f2MatrixAvg A f ≤ Real.sqrt (f2MatrixAvg (doubledMatrix A v) f) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Paper 11, Conjecture 3.24” (annotations/PaperLib/Order/Extension/TreeBetweennessConjecture.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Order.dualForestBetweenness.four_point",
+        "module": "PaperLib.Order.Extension.TreeBetweennessConjecture"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Order.dualForestBetweenness.four_point",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L563-L642"
+          },
+          "snippet": {
+            "line": 563,
+            "text": "theorem dualForestBetweenness.four_point {P : Type*} [PartialOrder P]\n    (hF : _root_.Order.IsDualForestPoset P)\n    (hJ : ∀ a b : P, ∃ m : P, IsLUB ({a, b} : Set P) m)\n    {x y z : P} (h : dualForestBetweenness P x y z) (w : P) (hwy : w ≠ y) :\n    dualForestBetweenness P x y w ∨ dualForestBetweenness P w y z := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Siegel 2023, Definition 5.1, arXiv:2312.16259).” (annotations/PaperLib/SetTheory/Game/MisereForm.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SetTheory.AugGame.IsRightEndLike",
+        "module": "PaperLib.SetTheory.Game.MisereForm"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SetTheory.AugGame.IsRightEndLike"
+          },
+          "destination": {
+            "fragment": "L562-L562"
+          },
+          "snippet": {
+            "line": 562,
+            "text": "def IsRightEndLike (G : AugGame) : Prop := G.rightOpts = ∅ ∨ G.hasRightTomb = true"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

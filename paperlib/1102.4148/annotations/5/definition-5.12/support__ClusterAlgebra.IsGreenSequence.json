@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.IsGreenSequence",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Reddening"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.IsGreenSequence"
+          },
+          "destination": {
+            "fragment": "L278-L279"
+          },
+          "snippet": {
+            "line": 278,
+            "text": "def IsGreenSequence (B₀ : Matrix I I ℤ) (w : List I) : Prop :=\n  IsGreenSequenceFrom (initialYSeed B₀) w"
+          }
+        }
+      }
+    }
+  ]
+}

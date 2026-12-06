@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Proposition 9.3, degree-2 interior-branch tree-extension reduction with leaf endpoint)” (annotations/PaperLib/Algebra/ClusterAlgebra/Deg2BranchZero.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.deg_le_two_adj_iff",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Deg2BranchZero"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.deg_le_two_adj_iff"
+          },
+          "destination": {
+            "fragment": "L57-L76",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Deg2BranchZero.lean"
+          },
+          "snippet": {
+            "line": 57,
+            "text": "theorem deg_le_two_adj_iff {V : Type*} [Fintype V] {T : SimpleGraph V} [DecidableRel T.Adj]\n    {x a b : V} (hdeg : T.degree x ≤ 2) (ha : T.Adj x a) (hb : T.Adj x b) (hab : a ≠ b) :\n    ∀ y : V, T.Adj x y ↔ y = a ∨ y = b := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "section-3",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “Section 3 & Appendix A (Degree-d sign polynomials satisfy ‖g‖_{U^{d+1}} = 1)” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/SymplecticSignPoly.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.11438, 0.47727, 0.74183, 0.01936]
+      },
+      "title": "Section 3",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.HasSignPolyDegreeLE.realGowersNorm_succ_eq_one",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.SymplecticSignPoly"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.HasSignPolyDegreeLE.realGowersNorm_succ_eq_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L534-L552",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Additive/QuadraticFourier/SymplecticSignPoly.lean"
+          },
+          "snippet": {
+            "line": 534,
+            "text": "theorem HasSignPolyDegreeLE.realGowersNorm_succ_eq_one {n : ℕ} :\n    ∀ {d : ℕ} {g : (Fin n → ZMod 2) → ℝ},\n      HasSignPolyDegreeLE d g → realGowersNorm (d + 1) g = 1\n  | 0, _, hg => hg.realGowersNorm_one_eq_one\n  | d + 1, g, hg => by\n    have hpow : realGowersNorm (d + 2) g ^ (2 ^ (d + 2)) = 1 := by\n      rw [realGowersNorm_succ_pow_eq_expect_deriv (by omega : 1 ≤ d + 1)]\n      have hy : ∀ y : Fin n → ZMod 2,\n          realGowersNorm (d + 1) (fun x ↦ g x * g (x + y)) ^ (2 ^ (d + 1)) = 1 := by\n        intro y\n        have hd := (hg.f2Deriv y).realGowersNorm_succ_eq_one\n        change realGowersNorm (d + 1) (PaperLib.QuadraticFourier.f2Deriv y g) ^ (2 ^ (d + 1)) = 1\n        rw [hd, one_pow]\n      simp_rw [hy]\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

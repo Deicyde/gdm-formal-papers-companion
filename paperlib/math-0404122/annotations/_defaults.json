@@ -1,0 +1,84 @@
+{
+  "id": "section-7.1",
+  "kind": "section",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0404122v2",
+    "version": "v2",
+    "location": {
+      "page": 159,
+      "rect": [0.16449, 0.16498, 0.64161, 0.02189]
+    },
+    "title": "Section 7.1",
+    "sha256": "7890a57813f9520a14fe7a2cd177bbac26c35bfb888c5963555f3de370f19079",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1017/s1474748007000011",
+      "URL": "https://arxiv.org/abs/math/0404122v2",
+      "author": [
+        {
+          "family": "Burgos Gil",
+          "given": "José Ignacio"
+        },
+        {
+          "family": "Kramer",
+          "given": "Jürg"
+        },
+        {
+          "family": "Kühn",
+          "given": "Ulf"
+        }
+      ],
+      "container-title": "Journal of the Institute of Mathematics of Jussieu",
+      "id": "arxiv-math-0404122v2",
+      "issued": {
+        "date-parts": [
+          [2006]
+        ]
+      },
+      "title": "Cohomological arithmetic Chow rings"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0404122v2",
+      "openalex": "W2033103943"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 1472107,
+        "physical_page_count": 201,
+        "region": "section-7.1@0",
+        "source_id": "arxiv-math-0404122v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "def"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [159]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (section heading)"
+      }
+    }
+  }
+}

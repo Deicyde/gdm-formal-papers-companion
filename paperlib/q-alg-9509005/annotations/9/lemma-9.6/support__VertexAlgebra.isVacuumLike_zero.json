@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.isVacuumLike_zero",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.isVacuumLike_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L431-L431"
+          },
+          "snippet": {
+            "line": 431,
+            "text": "theorem isVacuumLike_zero (W : FormalVertexModule A M) (ω : V) : IsVacuumLike W ω 0 := by simp"
+          }
+        }
+      }
+    }
+  ]
+}

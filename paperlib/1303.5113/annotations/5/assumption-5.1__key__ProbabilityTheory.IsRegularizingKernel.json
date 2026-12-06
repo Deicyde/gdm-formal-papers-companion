@@ -1,0 +1,55 @@
+{
+  "id": "assumption-5.1",
+  "kind": "assumption",
+  "status": "formalized",
+  "note": "GDM's docstring says: “Hairer Assumption 5.1 **$\\beta$-regularizing non-anticipative dyadic kernel** $K = \\sum_{n \\ge 0} K_n$ annihilating polynomials up to scaled degree $\\le r_K$, wi…” (annotations/PaperLib/Probability/SingularSPDE/SingularModelled.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 63,
+        "rect": [0.20628, 0.66667, 0.5852, 0.17023]
+      },
+      "title": "Assumption 5.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "assumption-5.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.IsRegularizingKernel",
+        "module": "PaperLib.Probability.SingularSPDE.SingularModelled"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.IsRegularizingKernel",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L283-L293",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Probability/SingularSPDE/SingularModelled.lean"
+          },
+          "snippet": {
+            "line": 283,
+            "text": "def IsRegularizingKernel (s : Fin (d + 1) → ℕ) (β : ℝ) (rK : ℕ)\n    (K : ℕ → 𝓓((⊤ : Opens (Fin (d + 1) → ℝ)), ℝ)) : Prop :=\n  0 < β ∧ (∀ (n : ℕ) z, (2 : ℝ) ^ (-(n : ℤ)) < scaledDist s z 0 → K n z = 0) ∧\n  (∀ (n : ℕ) z, z 0 ≤ 0 → K n z = 0) ∧\n  (∀ (n : ℕ) (k : Fin (d + 1) → ℕ), polyDeg s k ≤ rK →\n    ∫ y, polyMonomial k 0 y * (K n : (Fin (d + 1) → ℝ) → ℝ) y = 0) ∧\n  (∀ (m : ℕ) (dir : Fin m → Fin (d + 1)), ∃ C ≥ (0 : ℝ), ∀ (n : ℕ) z,\n    |iteratedFDeriv ℝ m (K n : (Fin (d + 1) → ℝ) → ℝ) z\n        (fun j ↦ Pi.single (dir j) (1 : ℝ))| ≤\n      C * (2 : ℝ) ^ ((n : ℝ) * ((scalingDim s : ℝ) - β +\n        ((∑ j : Fin m, s (dir j) : ℕ) : ℝ))))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [63]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

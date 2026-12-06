@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Geometry.OrbifoldBundle.chart_def",
+        "module": "PaperLib.Geometry.Orbifold.Bundle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Geometry.OrbifoldBundle.chart_def"
+          },
+          "destination": {
+            "fragment": "L730-L735"
+          },
+          "snippet": {
+            "line": 730,
+            "text": "theorem chart_def {F : Type uF} [TopologicalSpace F] {M : Type uM} [TopologicalSpace M]\n    {B : Type u} [TopologicalSpace B] {f : C(M, B)} {dim : ℕ}\n    (B_orb : OrbifoldBundle.{uF, uM, u, v, w} F M B f dim)\n    (i : B_orb.orbifold.Index) :\n    B_orb.chart i = B_orb.orbifold.charts i :="
+          }
+        }
+      }
+    }
+  ]
+}

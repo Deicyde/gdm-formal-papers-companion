@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.sum_min_two_mul_sqrt_div_le",
+        "module": "PaperLib.MeasureTheory.OptimalTransport.FournierGuillinHaar"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.sum_min_two_mul_sqrt_div_le"
+          },
+          "destination": {
+            "fragment": "L387-L411"
+          },
+          "snippet": {
+            "line": 387,
+            "text": "theorem sum_min_two_mul_sqrt_div_le {κ : Type*} [Fintype κ] {p : κ → ℝ}\n    (hp : ∀ i, 0 ≤ p i) (n : ℝ) :\n    ∑ i : κ, min (2 * p i) (Real.sqrt (p i / n)) ≤\n      min (2 * ∑ i : κ, p i) (Real.sqrt (Fintype.card κ) * Real.sqrt ((∑ i : κ, p i) / n)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

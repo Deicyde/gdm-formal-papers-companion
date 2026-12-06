@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Sierra and Walton (2014, Conjecture 0.1)…” (annotations/PaperLib/Algebra/Lie/WittAlgebra.jsonl, line 3) GDM's docstring says: “…S. Sierra and C. Walton, \"The universal enveloping algebra of the Witt algebra is not noetherian\", *Advances in Mathematics* **262** (2014), 239--260, Conjecture 0.1): for every infinite-dimensional Lie subalgebra `g` of the one-sided Witt algebra `Derivation k k[X] k[X]` over a field `k`, the universal…” (annotations/PaperLib/Algebra/Lie/WittAlgebra.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Polynomial.WittSubalgebraNoetherianConjecture",
+        "module": "PaperLib.Algebra.Lie.WittAlgebra"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Polynomial.WittSubalgebraNoetherianConjecture"
+          },
+          "destination": {
+            "fragment": "L922-L924",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/Lie/WittAlgebra.lean"
+          },
+          "snippet": {
+            "line": 922,
+            "text": "def WittSubalgebraNoetherianConjecture (k : Type u) [Field k] : Prop :=\n  ∀ g : LieSubalgebra k (Derivation k k[X] k[X]),\n    ¬ FiniteDimensional k g → ¬ IsNoetherianRing (UniversalEnvelopingAlgebra k g)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

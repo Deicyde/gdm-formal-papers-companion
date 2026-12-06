@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.rawChainLength",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.rawChainLength",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L471-L471"
+          },
+          "snippet": {
+            "line": 471,
+            "text": "def rawChainLength (γ : RawChain X n) : ℝ := ∑ i : Fin n, dist (γ i.castSucc) (γ i.succ)"
+          }
+        }
+      }
+    }
+  ]
+}

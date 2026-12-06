@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 2.4” (annotations/PaperLib/RingTheory/SimpleRing/WhiteheadKernel.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Ring.IsPurelyInfiniteSimple.bijective_lift_ofUnits",
+        "module": "PaperLib.RingTheory.SimpleRing.WhiteheadKernel"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Ring.IsPurelyInfiniteSimple.bijective_lift_ofUnits",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1151-L1167",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/SimpleRing/WhiteheadKernel.lean"
+          },
+          "snippet": {
+            "line": 1151,
+            "text": "theorem IsPurelyInfiniteSimple.bijective_lift_ofUnits {R : Type u} [Ring R]\n    (h : IsPurelyInfiniteSimple R) :\n    Function.Bijective (Group.Abelianization.lift (TauCeti.AlgebraicK1.ofUnits R)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

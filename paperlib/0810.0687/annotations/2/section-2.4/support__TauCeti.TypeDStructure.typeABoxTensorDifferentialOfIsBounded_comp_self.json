@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 2, §2.4” (annotations/PaperLib/LowDimTopology/Bordered/TypeA/Basic.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.TypeDStructure.typeABoxTensorDifferentialOfIsBounded_comp_self",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeA.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.TypeDStructure.typeABoxTensorDifferentialOfIsBounded_comp_self",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L360-L363",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/TypeA/Basic.lean"
+          },
+          "snippet": {
+            "line": 360,
+            "text": "theorem typeABoxTensorDifferentialOfIsBounded_comp_self (hN : N.IsBounded) :\n    N.typeABoxTensorDifferentialOfIsBounded Mm hι hM hN ∘ₗ\n      N.typeABoxTensorDifferentialOfIsBounded Mm hι hM hN = 0 :="
+          }
+        }
+      }
+    }
+  ]
+}

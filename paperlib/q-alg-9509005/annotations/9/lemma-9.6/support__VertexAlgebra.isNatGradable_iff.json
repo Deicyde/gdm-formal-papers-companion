@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.isNatGradable_iff",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.isNatGradable_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L653-L659"
+          },
+          "snippet": {
+            "line": 653,
+            "text": "theorem isNatGradable_iff {W : FormalVertexModule A M} {weight : ℤ → Submodule K V}\n    {grad : ℕ → Submodule K M} :\n    IsNatGradable W weight grad ↔ DirectSum.IsInternal grad ∧\n      (∀ {k : ℤ} {a : V}, a ∈ weight k → ∀ {n : ℕ} {u : M}, u ∈ grad n → ∀ m : ℤ,\n        (k + (n : ℤ) - m - 1 < 0 → ((W.field a)[[m]]) u = 0) ∧\n        (∀ r : ℕ, (r : ℤ) = k + (n : ℤ) - m - 1 → ((W.field a)[[m]]) u ∈ grad r)) :="
+          }
+        }
+      }
+    }
+  ]
+}

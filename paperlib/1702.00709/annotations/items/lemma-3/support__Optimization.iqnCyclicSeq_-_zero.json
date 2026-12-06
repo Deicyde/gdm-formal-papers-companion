@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 3” (annotations/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/LinearRate.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.iqnCyclicSeq_ω_zero",
+        "module": "PaperLib.Optimization.FirstOrder.IncrementalQuasiNewton.LinearRate"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.iqnCyclicSeq_ω_zero"
+          },
+          "destination": {
+            "fragment": "L208-L210"
+          },
+          "snippet": {
+            "line": 208,
+            "text": "theorem iqnCyclicSeq_ω_zero (gradF : Fin m → EuclideanSpace ℝ ι → EuclideanSpace ℝ ι)\n    (ω₀ : EuclideanSpace ℝ ι) (B₀ : Fin m → Matrix ι ι ℝ) :\n    (iqnCyclicSeq hm gradF ω₀ B₀ 0).ω = ω₀.ofLp := rfl",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

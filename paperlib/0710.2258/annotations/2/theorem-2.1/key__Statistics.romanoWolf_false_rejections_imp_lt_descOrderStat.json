@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Romano–Wolf Theorem 2.1 key implication**: suppose `1 ≤ k ≤ #I` and the critical-value map `c` satisfies monotonicity at `I` (`I ⊆ K → k ≤ #K → c I ≤ c K`).…” (annotations/PaperLib/Statistics/MultipleTesting/RomanoWolf.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Statistics.romanoWolf_false_rejections_imp_lt_descOrderStat",
+        "module": "PaperLib.Statistics.MultipleTesting.RomanoWolf"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Statistics.romanoWolf_false_rejections_imp_lt_descOrderStat"
+          },
+          "destination": {
+            "fragment": "L593-L617"
+          },
+          "snippet": {
+            "line": 593,
+            "text": "theorem romanoWolf_false_rejections_imp_lt_descOrderStat (k : ℕ) (T : ι → ℝ) (c : Finset ι → ℝ)\n    (I : Finset ι) (hk₁ : 1 ≤ k) (hkI : k ≤ #I)\n    (hmono : ∀ K : Finset ι, I ⊆ K → k ≤ #K → c I ≤ c K)\n    (hrej : k ≤ #(romanoWolfRejectionSet k T c ∩ I)) :\n    c I < descOrderStat (fun i : I ↦ T i.1) k := by"
+          }
+        }
+      }
+    }
+  ]
+}

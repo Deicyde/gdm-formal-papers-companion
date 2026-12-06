@@ -1,0 +1,55 @@
+{
+  "id": "section-8.2",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “Section 8.2 (Noise-attenuated influence bound in proof of Lemma 28)” (annotations/PaperLib/Computability/ProbabilisticProof/ProductInfluence.jsonl, line 18) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 37,
+        "rect": [0.11438, 0.76263, 0.77124, 0.01684]
+      },
+      "title": "Section 8.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-8.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "BooleanFunction.coordInf_noiseOp_le_pow_add_lowDegCoordInf",
+        "module": "PaperLib.Computability.ProbabilisticProof.ProductInfluence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "BooleanFunction.coordInf_noiseOp_le_pow_add_lowDegCoordInf",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1203-L1259",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/ProductInfluence.lean"
+          },
+          "snippet": {
+            "line": 1203,
+            "text": "theorem coordInf_noiseOp_le_pow_add_lowDegCoordInf (d : ℕ) (i : ι) {ρ : ℝ} (hρ : |ρ| ≤ 1)\n    {f : (ι → Bool) → ℝ} (hf : ∀ x, |f x| ≤ 1) :\n    coordInf i (noiseOp ρ f) ≤ ρ ^ (2 * (d + 1)) + lowDegCoordInf d i f := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [37]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

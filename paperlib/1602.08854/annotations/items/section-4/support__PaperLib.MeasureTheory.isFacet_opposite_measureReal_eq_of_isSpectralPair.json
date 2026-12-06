@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.isFacet_opposite_measureReal_eq_of_isSpectralPair",
+        "module": "PaperLib.Analysis.Fourier.SpectralMeasure.SpectralPolytopeSymmetry"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.isFacet_opposite_measureReal_eq_of_isSpectralPair"
+          },
+          "destination": {
+            "fragment": "L378-L518"
+          },
+          "snippet": {
+            "line": 378,
+            "text": "theorem isFacet_opposite_measureReal_eq_of_isSpectralPair\n    {d : ℕ} (hdim : 2 ≤ d) {P Λ : Set (EuclideanSpace ℝ (Fin d))}\n    (hP : _root_.Convex.IsPolytope P) (hPint : (interior P).Nonempty)\n    (hpair : _root_.MeasureTheory.IsSpectralPair ((volume P)⁻¹ • volume.restrict P) Λ)\n    {F : Set (EuclideanSpace ℝ (Fin d))} (hF : _root_.Convex.IsFacet P F) :\n    (μHE[d - 1]).real\n        (_root_.Convex.supportFaceSet P (-PaperLib.Convex.facetUnitNormal hP hPint hF)) =\n      (μHE[d - 1]).real F := by"
+          }
+        }
+      }
+    }
+  ]
+}

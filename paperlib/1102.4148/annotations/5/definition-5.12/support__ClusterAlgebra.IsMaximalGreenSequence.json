@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.IsMaximalGreenSequence",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Reddening"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.IsMaximalGreenSequence"
+          },
+          "destination": {
+            "fragment": "L340-L341"
+          },
+          "snippet": {
+            "line": 340,
+            "text": "def IsMaximalGreenSequence (B₀ : Matrix I I ℤ) (w : List I) : Prop :=\n  IsGreenSequence B₀ w ∧ IsReddeningSequence B₀ w"
+          }
+        }
+      }
+    }
+  ]
+}

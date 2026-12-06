@@ -1,0 +1,58 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0604353v1",
+    "version": "v1",
+    "sha256": "9957ec702763093e121e84f590d266c01043c297f9a90471378cc0c9f230abc3",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1145/1250790.1250864",
+      "URL": "https://arxiv.org/abs/math/0604353v1",
+      "author": [
+        {
+          "family": "Samorodnitsky",
+          "given": "Alex"
+        }
+      ],
+      "container-title": "ACM Symposium on Theory of Computing (STOC)",
+      "id": "arxiv-math-0604353v1",
+      "issued": {
+        "date-parts": [
+          [2007]
+        ]
+      },
+      "title": "Low-degree tests at large distances"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0604353v1",
+      "openalex": "W2064334110"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 281218,
+        "physical_page_count": 26,
+        "source_id": "arxiv-math-0604353v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

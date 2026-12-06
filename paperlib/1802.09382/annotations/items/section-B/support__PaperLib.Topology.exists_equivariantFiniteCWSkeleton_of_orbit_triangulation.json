@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Topology.exists_equivariantFiniteCWSkeleton_of_orbit_triangulation",
+        "module": "PaperLib.Topology.CWComplex.EquivariantTriangulationLift"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Topology.exists_equivariantFiniteCWSkeleton_of_orbit_triangulation",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1241-L1289"
+          },
+          "snippet": {
+            "line": 1241,
+            "text": "theorem exists_equivariantFiniteCWSkeleton_of_orbit_triangulation\n    {G : Type u} [Group G] [TopologicalSpace G] [T2Space G] [CompactSpace G]\n    {dG dM : ℕ} [ChartedSpace (EuclideanSpace ℝ (Fin dG)) G] [LieGroup (𝓡 dG) ∞ G]\n    {M : Type u} [TopologicalSpace M] [T2Space M] [CompactSpace M]\n    [ChartedSpace (EuclideanSpace ℝ (Fin dM)) M] [IsManifold (𝓡 dM) ∞ M]\n    [MulAction G M] [ContMDiffSMul (𝓡 dG) (𝓡 dM) ∞ G M]\n    {m : ℕ} (K : AbstractSimplicialComplex (Fin m))\n    (Φ : K.Realization ≃ₜ MulAction.orbitRel.Quotient G M)\n    {r : ℕ} (K_rep : Fin r → Subgroup G)\n    (hK_closed : ∀ j : Fin r, IsClosed (K_rep j : Set G))\n    (hK_cov : ∀ x : M, ∃ j : Fin r, Subgroup.IsConjugate (MulAction.stabilizer G x) (K_rep j))\n    (P : Fin r → PreAbstractSimplicialComplex (Fin m))\n    (hP_le : ∀ j : Fin r, P j ≤ K.toPreAbstractSimplicialComplex)\n    (hP_iff : ∀ (j : Fin r) (x : K.Realization),\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

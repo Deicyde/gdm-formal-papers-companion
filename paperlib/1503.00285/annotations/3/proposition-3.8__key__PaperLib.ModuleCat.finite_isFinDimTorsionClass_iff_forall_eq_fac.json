@@ -1,0 +1,53 @@
+{
+  "id": "proposition-3.8",
+  "kind": "proposition",
+  "note": "GDM's docstring says: “…Demonet–Iyama–Jasso Proposition 3.8 (2019)**: over any finite-dimensional `k`-algebra `Λ`, there are only finitely many finite-dimensional torsion classes in `mod(Λ)` if and only if…” (annotations/PaperLib/RepresentationTheory/Tilting/TorsionPair/TauTiltingFinite.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 11,
+        "rect": [0.2037, 0.54882, 0.59259, 0.09764]
+      },
+      "title": "Proposition 3.8 (printed Theorem 3.8)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-3.8@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ModuleCat.finite_isFinDimTorsionClass_iff_forall_eq_fac",
+        "module": "PaperLib.RepresentationTheory.Tilting.TorsionPair.TauTiltingFinite"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ModuleCat.finite_isFinDimTorsionClass_iff_forall_eq_fac"
+          },
+          "destination": {
+            "fragment": "L1093-L1232",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RepresentationTheory/Tilting/TorsionPair/TauTiltingFinite.lean"
+          },
+          "snippet": {
+            "line": 1093,
+            "text": "theorem finite_isFinDimTorsionClass_iff_forall_eq_fac :\n    Finite {U : ObjectProperty (ModuleCat.{u} Λ) // IsFinDimTorsionClass k Λ U} ↔\n      ∀ U : ObjectProperty (ModuleCat.{u} Λ), IsFinDimTorsionClass k Λ U →\n        ∃ M : ModuleCat.{u} Λ, FiniteDimensional k M ∧\n          U = ObjectProperty.isFinitelyGeneratedByObj M ⊓ finDimProp k Λ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [11]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (number)"
+      }
+    }
+  }
+}

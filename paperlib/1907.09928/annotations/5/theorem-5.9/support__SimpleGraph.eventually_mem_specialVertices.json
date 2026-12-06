@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Marquis–Sabok Theorem 5.9), and graph-isomorphism equivariance.” (annotations/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/CombGeodesicRay.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.eventually_mem_specialVertices",
+        "module": "PaperLib.GroupTheory.HyperbolicProjectionHierarchy.CombGeodesicRay"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.eventually_mem_specialVertices"
+          },
+          "destination": {
+            "fragment": "L465-L543"
+          },
+          "snippet": {
+            "line": 465,
+            "text": "theorem eventually_mem_specialVertices {ν : ℕ} (hrips : Γ.IsRipsHyperbolicWith ν) (o x : V)\n    {η : @Metric.GromovBoundary V hrips.connected.metricSpace.toPseudoMetricSpace o\n      hrips.isGromovHyperbolic}\n    (hΞ_fin : (horoLimitSet hrips o η).Finite)\n    {γ : ℕ → V} (hγ : Γ.IsCombGeodesicRay γ) (hγ0 : γ 0 = x) (hlim : hγ.limit hrips o = η) :\n    ∃ N : ℕ, ∀ m ≥ N, ∃ hm : γ m ∈ specialVertices hrips o η,\n      specialHoroLimit hrips o hm = cgrHoroLimit hrips.connected o hγ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

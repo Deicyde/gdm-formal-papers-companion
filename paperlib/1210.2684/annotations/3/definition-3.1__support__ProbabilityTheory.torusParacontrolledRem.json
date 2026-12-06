@@ -1,0 +1,55 @@
+{
+  "id": "definition-3.1",
+  "kind": "definition",
+  "note": "GDM's docstring says: “…Gubinelli–Imkeller–Perkowski 2015, Definition 3.1).” (annotations/PaperLib/Probability/SingularSPDE/PamEquation.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 15,
+        "rect": [0.1065, 0.10055, 0.78812, 0.21615]
+      },
+      "title": "Definition 3.1 (printed Lemma 3.1)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "definition-3.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.torusParacontrolledRem",
+        "module": "PaperLib.Probability.SingularSPDE.PamEquation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.torusParacontrolledRem",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L63-L64",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Probability/SingularSPDE/PamEquation.lean"
+          },
+          "snippet": {
+            "line": 63,
+            "text": "noncomputable def torusParacontrolledRem (χ ϱ : EuclideanSpace ℝ (Fin d) → ℝ)\n    (u u' g : TorusDistribution d) : TorusDistribution d := u - torusParaproduct χ ϱ u' g",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [15]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (number)"
+      }
+    }
+  }
+}

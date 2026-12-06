@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation note says: “Fournier–Guillin (2015, Theorem 2)…” (annotations/PaperLib/MeasureTheory/OptimalTransport/FournierGuillinRate.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.exists_probabilityMeasure_rpow_half_not_fournierGuillin_one_tail",
+        "module": "PaperLib.MeasureTheory.OptimalTransport.FournierGuillinRate"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.exists_probabilityMeasure_rpow_half_not_fournierGuillin_one_tail",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L354-L561",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/OptimalTransport/FournierGuillinRate.lean"
+          },
+          "snippet": {
+            "line": 354,
+            "text": "theorem exists_probabilityMeasure_rpow_half_not_fournierGuillin_one_tail :\n    ∃ (P : Measure (EuclideanSpace ℝ (Fin 1))) (_ : IsProbabilityMeasure P),\n      ∫⁻ u, ENNReal.ofReal (Real.exp ((1 / 2 : ℝ) * ‖u‖ ^ (1 / 2 : ℝ))) ∂P ≤\n          ENNReal.ofReal 7 ∧\n        ¬ ∃ C₁ > (0 : ℝ), ∃ C₂ > (0 : ℝ), ∀ (N : ℕ), 1 ≤ N →\n          (Measure.pi fun _ : Fin N ↦ P)\n            {ξ : Fin N → EuclideanSpace ℝ (Fin 1) |\n              ENNReal.ofReal 1 ≤\n                TauCeti.wassersteinEDist 1 P (uniformProbMeasure ξ)} ≤\n            ENNReal.ofReal (C₁ * Real.exp\n              (-C₂ * (N : ℝ) * min (fournierGuillinOneRate 1 1) ((1 : ℝ) ^ (1 / 2 : ℝ)))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

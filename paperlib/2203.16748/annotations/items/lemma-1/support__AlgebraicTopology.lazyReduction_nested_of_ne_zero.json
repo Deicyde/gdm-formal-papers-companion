@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicTopology.lazyReduction_nested_of_ne_zero",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.LazyReduction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicTopology.lazyReduction_nested_of_ne_zero"
+          },
+          "destination": {
+            "fragment": "L748-L755"
+          },
+          "snippet": {
+            "line": 748,
+            "text": "theorem lazyReduction_nested_of_ne_zero {N : ℕ} {K : Type*} [Field K]\n    (D : Matrix (Fin N) (Fin N) K) (hup : ∀ i j : Fin N, D i j ≠ 0 → i < j)\n    {j₁ j₂ i₂ : Fin N} (hj : j₁ < j₂) (hV : (reduceMatrixV D) j₁ j₂ ≠ 0)\n    (hp₂ : lowPivot? ((reduceMatrix D).col j₂) = some i₂) :\n    ∃ i₁ : Fin N, lowPivot? ((reduceMatrix D).col j₁) = some i₁ ∧\n      i₂ < i₁ ∧ i₁ < j₁ ∧ j₁ < j₂ := by"
+          }
+        }
+      }
+    }
+  ]
+}

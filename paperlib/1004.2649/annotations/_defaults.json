@@ -1,0 +1,80 @@
+{
+  "id": "theorem-1.1",
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1004.2649v1",
+    "version": "v1",
+    "location": {
+      "page": 1,
+      "rect": [0.20261, 0.80556, 0.59259, 0.08165]
+    },
+    "title": "Theorem 1.1",
+    "sha256": "20b4a233d77045783556a5fa1a466bb8ceac38cbafda4e0ff47b6d677bc8bcb3",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.4171/lem/58-1-9",
+      "URL": "https://arxiv.org/abs/1004.2649v1",
+      "author": [
+        {
+          "family": "Levitt",
+          "given": "Gilbert"
+        },
+        {
+          "family": "Metaftsis",
+          "given": "Vassilis"
+        }
+      ],
+      "container-title": "L’Enseignement Mathématique",
+      "id": "arxiv-1004.2649v1",
+      "issued": {
+        "date-parts": [
+          [2012]
+        ]
+      },
+      "title": "Rank of mapping tori and companion matrices"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1004.2649v1",
+      "openalex": "W2043837113"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 144780,
+        "physical_page_count": 13,
+        "region": "theorem-1.1@0",
+        "source_id": "arxiv-1004.2649v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

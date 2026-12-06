@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.StrandsAlgebra.finrank_matchedSummand_zero",
+        "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.StrandsAlgebra.finrank_matchedSummand_zero",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L292-L295"
+          },
+          "snippet": {
+            "line": 292,
+            "text": "theorem finrank_matchedSummand_zero [StrongRankCondition R] :\n    Module.finrank R (matchedSummand R M 0) = 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

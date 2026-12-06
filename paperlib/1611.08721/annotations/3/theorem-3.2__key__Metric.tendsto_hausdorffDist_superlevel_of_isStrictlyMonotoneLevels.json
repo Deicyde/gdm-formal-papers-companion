@@ -1,0 +1,49 @@
+{
+  "id": "theorem-3.2",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Dyckerhoff (2016), Theorem 3.2**: on a nonempty compact metric space $K$, if $D : K \\to \\mathbb{R}$ is upper semicontinuous, satisfies `Topology.IsStrictlyMonotoneLevels…” (annotations/PaperLib/Topology/Semicontinuity/LevelSetHausdorff.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.20261, 0.4596, 0.59259, 0.10943]
+      },
+      "title": "Theorem 3.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Metric.tendsto_hausdorffDist_superlevel_of_isStrictlyMonotoneLevels",
+        "module": "PaperLib.Topology.Semicontinuity.LevelSetHausdorff"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Metric.tendsto_hausdorffDist_superlevel_of_isStrictlyMonotoneLevels"
+          },
+          "destination": {
+            "fragment": "L309-L356"
+          },
+          "snippet": {
+            "line": 309,
+            "text": "theorem tendsto_hausdorffDist_superlevel_of_isStrictlyMonotoneLevels\n    {K : Type*} [MetricSpace K] [CompactSpace K] [Nonempty K]\n    {D : K → ℝ} {m M : ℝ}\n    (hD : UpperSemicontinuous D) (hMono : Topology.IsStrictlyMonotoneLevels D m M)\n    (hM : M ≤ ⨆ x, D x) :\n    ∀ α ∈ Set.Ioo m M,\n      Tendsto (fun β ↦ Metric.hausdorffDist {x | β ≤ D x} {x | α ≤ D x}) (𝓝 α) (𝓝 0) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      }
+    }
+  }
+}

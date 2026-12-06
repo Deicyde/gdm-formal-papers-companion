@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.isVacuumLike_iff",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.isVacuumLike_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L427-L428"
+          },
+          "snippet": {
+            "line": 427,
+            "text": "@[simp, grind =] theorem isVacuumLike_iff {W : FormalVertexModule A M} {ω : V} {ρ : M} :\n    IsVacuumLike W ω ρ ↔ ((W.field ω)[[0]]) ρ = 0 := Iff.rfl"
+          }
+        }
+      }
+    }
+  ]
+}

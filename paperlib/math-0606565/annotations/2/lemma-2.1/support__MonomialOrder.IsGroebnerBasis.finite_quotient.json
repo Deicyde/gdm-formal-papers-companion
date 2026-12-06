@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MonomialOrder.IsGroebnerBasis.finite_quotient",
+        "module": "PaperLib.RingTheory.Nullstellensatz.ZeroDimensional"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MonomialOrder.IsGroebnerBasis.finite_quotient"
+          },
+          "destination": {
+            "fragment": "L485-L491"
+          },
+          "snippet": {
+            "line": 485,
+            "text": "theorem IsGroebnerBasis.finite_quotient {σ R : Type*} [CommRing R] {m : MonomialOrder σ}\n    {G : Set (MvPolynomial σ R)} {I : Ideal (MvPolynomial σ R)}\n    (h : m.IsGroebnerBasis G I) (hG : ∀ g ∈ G, g ≠ 0 → IsUnit (m.leadingCoeff g))\n    (hfin : (m.standardMonomials I).Finite) :\n    Module.Finite R (MvPolynomial σ R ⧸ I) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation note says: “…Kowalski–Słomczyńska Lemma 2.3 relating splitting quasi-identities qb_n to surjective pp-morphisms onto LeePoset n.” (annotations/PaperLib/Order/Pseudocomplemented/LeePoset.jsonl, line 3) GDM's docstring says: “…Kowalski–Słomczyńska Lemma 2.3**: for any finite partial order `X` and `n ≥ 1`, the dual $p$-algebra `(UpperSet X)ᵒᵈ` models `splittingQuasiIdentity n` if and only if the…” (annotations/PaperLib/Order/Pseudocomplemented/LeePoset.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "FirstOrder.Language.holds_splittingQuasiIdentity_iff_not_exists_surjective_ppMorphism",
+        "module": "PaperLib.Order.Pseudocomplemented.LeePoset"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FirstOrder.Language.holds_splittingQuasiIdentity_iff_not_exists_surjective_ppMorphism",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L375-L395"
+          },
+          "snippet": {
+            "line": 375,
+            "text": "theorem holds_splittingQuasiIdentity_iff_not_exists_surjective_ppMorphism\n    {X : Type*} [PartialOrder X] [Finite X] {n : ℕ} (hn : 1 ≤ n) :\n    (splittingQuasiIdentity n).Holds (UpperSet X)ᵒᵈ ↔\n      ¬ ∃ f : X →ₚₚ LeePoset n, Function.Surjective f := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

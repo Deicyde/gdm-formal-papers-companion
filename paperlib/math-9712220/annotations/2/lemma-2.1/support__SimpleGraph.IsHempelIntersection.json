@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.IsHempelIntersection",
+        "module": "PaperLib.LowDimTopology.Hyperbolic.CurveGraph"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.IsHempelIntersection",
+            "kind": "class"
+          },
+          "destination": {
+            "fragment": "L230-L238"
+          },
+          "snippet": {
+            "line": 230,
+            "text": "class IsHempelIntersection {V : Type*} (inter : V → V → ℕ) : Prop where\n  /-- Symmetry of geometric intersection numbers. -/\n  symm : ∀ α β : V, inter α β = inter β α\n  /-- Two vertices with `inter α β = 1` admit a third vertex disjoint from both. -/\n  step_one : ∀ α β : V, inter α β = 1 → ∃ γ : V, α ≠ γ ∧ γ ≠ β ∧ inter α γ = 0 ∧ inter γ β = 0\n  /-- Surgery halving: when `2 ≤ inter α β`, there exists `γ` at extended graph distance `≤ 2`\n  from `α` with `inter γ β ≤ inter α β / 2`. -/\n  step_halve : ∀ α β : V, 2 ≤ inter α β →\n    ∃ γ : V, (disjointnessGraph inter symm).edist α γ ≤ 2 ∧ inter γ β ≤ inter α β / 2"
+          }
+        }
+      }
+    }
+  ]
+}

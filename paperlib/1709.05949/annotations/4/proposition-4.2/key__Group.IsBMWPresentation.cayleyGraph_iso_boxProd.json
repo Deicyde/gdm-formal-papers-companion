@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Caprace (2019), Prop. 4.2 (converse)**: If `R` is a BMW presentation on finite alphabets `A` and `X`, then the Cayley graph of `PresentedGroup R` with respect to `A…” (annotations/PaperLib/GroupTheory/Presentation/BMWCayleyTree.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Group.IsBMWPresentation.cayleyGraph_iso_boxProd",
+        "module": "PaperLib.GroupTheory.Presentation.BMWCayleyTree"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Group.IsBMWPresentation.cayleyGraph_iso_boxProd"
+          },
+          "destination": {
+            "fragment": "L981-L1039",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/GroupTheory/Presentation/BMWCayleyTree.lean"
+          },
+          "snippet": {
+            "line": 981,
+            "text": "theorem IsBMWPresentation.cayleyGraph_iso_boxProd {A X : Type*}\n    {R : Set (FreeGroup (A ⊕ X))} (hR : IsBMWPresentation R) :\n    ∃ (V₁ V₂ : Type) (T₁ : SimpleGraph V₁) (T₂ : SimpleGraph V₂)\n      (_ : T₁.LocallyFinite) (_ : T₂.LocallyFinite)\n      (act₁ : MulAction (PresentedGroup R) V₁) (act₂ : MulAction (PresentedGroup R) V₂)\n      (φ : SimpleGraph.mulCayley (Set.range (PresentedGroup.of (rels := R))) ≃g T₁.boxProd T₂),\n      T₁.IsTree ∧ T₂.IsTree ∧\n      (∀ v : V₁, Nat.card (T₁.neighborSet v) =\n        2 * Nat.card {a : A // a ∉ bmwOrderTwoGensA R} + Nat.card (bmwOrderTwoGensA R)) ∧\n      (∀ v : V₂, Nat.card (T₂.neighborSet v) =\n        2 * Nat.card {x : X // x ∉ bmwOrderTwoGensX R} + Nat.card (bmwOrderTwoGensX R)) ∧\n      (∀ (g : PresentedGroup R) {u v : V₁},\n        T₁.Adj u v → T₁.Adj (act₁.smul g u) (act₁.smul g v)) ∧\n      (∀ (g : PresentedGroup R) {u v : V₂},\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

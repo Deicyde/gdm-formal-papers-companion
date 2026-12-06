@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Subgroup.closure_eq_pow_three_mul_of_ncard_lt",
+        "module": "PaperLib.GroupTheory.SubsetProduct.Eberhard"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Subgroup.closure_eq_pow_three_mul_of_ncard_lt"
+          },
+          "destination": {
+            "fragment": "L263-L266"
+          },
+          "snippet": {
+            "line": 263,
+            "text": "theorem closure_eq_pow_three_mul_of_ncard_lt [Finite G] {X : Set G} (h1 : (1 : G) ∈ X)\n    (hsym : X⁻¹ = X) {r : ℕ} (hr : Nat.card G < (r + 1) * X.ncard) :\n    (closure X : Set G) = X ^ (3 * r) :="
+          }
+        }
+      }
+    }
+  ]
+}

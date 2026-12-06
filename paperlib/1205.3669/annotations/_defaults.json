@@ -1,0 +1,81 @@
+{
+  "id": "theorem-4.6",
+  "kind": "theorem",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1205.3669v3",
+    "version": "v3",
+    "location": {
+      "page": 15,
+      "rect": [0.11438, 0.68013, 0.77124, 0.02104]
+    },
+    "title": "Theorem 4.6",
+    "sha256": "7a5815c25695770f24c5d00ba1abf61816c91878a017b87a8a65367665f75215",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1007/s00454-014-9573-x",
+      "URL": "https://arxiv.org/abs/1205.3669v3",
+      "author": [
+        {
+          "family": "Bubenik",
+          "given": "Peter"
+        },
+        {
+          "family": "Scott",
+          "given": "Jonathan A."
+        }
+      ],
+      "container-title": "Discrete & Computational Geometry",
+      "id": "arxiv-1205.3669v3",
+      "issued": {
+        "date-parts": [
+          [2014]
+        ]
+      },
+      "title": "Categorification of Persistent Homology"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1205.3669v3",
+      "openalex": "W2133227973"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 323163,
+        "physical_page_count": 27,
+        "region": "theorem-4.6@0",
+        "source_id": "arxiv-1205.3669v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicTopology/PersistentHomology/TameModuleExt.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [15]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

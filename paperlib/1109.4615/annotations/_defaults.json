@@ -1,0 +1,80 @@
+{
+  "id": "proposition-A.5",
+  "kind": "proposition",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1109.4615v1",
+    "version": "v1",
+    "location": {
+      "page": 25,
+      "rect": [0.2037, 0.31734, 0.59259, 0.06229]
+    },
+    "title": "Proposition A.5",
+    "sha256": "a419195fb0f988aa195bd60015026b384be426ecf529b62c5c01a572458e02c5",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1112/plms/pds080",
+      "URL": "https://arxiv.org/abs/1109.4615v1",
+      "author": [
+        {
+          "family": "Morris",
+          "given": "Ian D."
+        }
+      ],
+      "container-title": "Proceedings of the London Mathematical Society",
+      "id": "arxiv-1109.4615v1",
+      "issued": {
+        "date-parts": [
+          [2013]
+        ]
+      },
+      "title": "Mather sets for sequences of matrices and applications to the study of joint spectral radii"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1109.4615v1",
+      "doi": "10.1112/plms/pds080",
+      "openalex": "W2051040085"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 432947,
+        "physical_page_count": 31,
+        "region": "proposition-A.5@0",
+        "source_id": "arxiv-1109.4615v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Dynamics/Ergodic/SubadditiveOptimization/Minimax.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [25]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

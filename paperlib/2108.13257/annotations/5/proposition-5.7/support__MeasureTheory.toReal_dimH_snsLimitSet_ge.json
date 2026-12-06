@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.toReal_dimH_snsLimitSet_ge",
+        "module": "PaperLib.MeasureTheory.Geometric.SeparatedNested.Dimension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.toReal_dimH_snsLimitSet_ge"
+          },
+          "destination": {
+            "fragment": "L201-L214"
+          },
+          "snippet": {
+            "line": 201,
+            "text": "theorem toReal_dimH_snsLimitSet_ge {ℐ : ℕ → Set (Set ℝ)} (hℐ : IsSeparatedNestedStructure ℐ)\n    {w C C' : ℝ} (hw : w ∈ Set.Ioo (0 : ℝ) 1) (hC : 0 < C)\n    (hlen : ∀ n : ℕ, 1 ≤ n → ∀ I ∈ ℐ n, C * w ^ n ≤ (volume I).toReal)\n    (hC' : 1 ≤ C')\n    (hbal : ∀ n k : ℕ, 1 ≤ n → 1 ≤ k → ∀ I ∈ ℐ n, ∀ I' ∈ ℐ n,\n      ((ℐ (n + k) ∩ Set.powerset I).ncard : ℝ) ≤\n        C' * ((ℐ (n + k) ∩ Set.powerset I').ncard : ℝ)) :\n    Filter.liminf (fun n : ℕ ↦\n      Real.log ((ℐ n).ncard : ℝ) / (-(n : ℝ) * Real.log w)) Filter.atTop ≤\n      (dimH (snsLimitSet ℐ)).toReal := by"
+          }
+        }
+      }
+    }
+  ]
+}

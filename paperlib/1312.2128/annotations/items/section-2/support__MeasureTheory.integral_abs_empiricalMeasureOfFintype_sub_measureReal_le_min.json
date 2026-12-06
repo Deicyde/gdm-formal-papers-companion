@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.integral_abs_empiricalMeasureOfFintype_sub_measureReal_le_min",
+        "module": "PaperLib.MeasureTheory.OptimalTransport.FournierGuillinHaar"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.integral_abs_empiricalMeasureOfFintype_sub_measureReal_le_min"
+          },
+          "destination": {
+            "fragment": "L223-L346"
+          },
+          "snippet": {
+            "line": 223,
+            "text": "theorem integral_abs_empiricalMeasureOfFintype_sub_measureReal_le_min\n    {X : Type*} [MeasurableSpace X] (μ : Measure X) [IsProbabilityMeasure μ]\n    {ι : Type*} [Fintype ι] [Nonempty ι] {S : Set X} (hS : MeasurableSet S) :\n    ∫ x : ι → X,\n      |(TauCeti.Probability.empiricalMeasureOfFintype x : Measure X).real S - μ.real S|\n      ∂(Measure.pi fun _ : ι ↦ μ) ≤\n      min (2 * μ.real S) (Real.sqrt (μ.real S / Fintype.card ι)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

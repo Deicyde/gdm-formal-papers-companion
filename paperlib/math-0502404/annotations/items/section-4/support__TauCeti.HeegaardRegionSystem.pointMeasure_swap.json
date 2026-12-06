@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 4” (annotations/PaperLib/LowDimTopology/Heegaard/Symmetry/Swap.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.HeegaardRegionSystem.pointMeasure_swap",
+        "module": "PaperLib.LowDimTopology.Heegaard.Symmetry.Swap"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.HeegaardRegionSystem.pointMeasure_swap"
+          },
+          "destination": {
+            "fragment": "L322-L323",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Heegaard/Symmetry/Swap.lean"
+          },
+          "snippet": {
+            "line": 322,
+            "text": "theorem pointMeasure_swap : H.swap.pointMeasure = H.pointMeasure := by"
+          }
+        }
+      }
+    }
+  ]
+}

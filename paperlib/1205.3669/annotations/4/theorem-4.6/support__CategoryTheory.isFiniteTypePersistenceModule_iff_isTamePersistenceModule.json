@@ -1,0 +1,32 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 4.6: Critical Value Lemma, equivalence of tameness with finite type, and isomorphism invariance of tameBarcode” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/TameModuleExt.jsonl, line 4) GDM's annotation note says: “…Bubenik–Scott Theorem 4.6 characterizing finite-type modules as tame modules, off-critical equality with persistentBetti, isomorphism invariance, and biproduct addit…” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/TameModuleExt.jsonl, line 4) GDM's docstring says: “…Bubenik & Scott 2014, Theorem 4.6): a one-parameter persistence module `M : ℝ ⥤ ModuleCat.{u} K` over a field `K` is of finite type if and only if it is tame (pointwise fini…” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/TameModuleExt.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "CategoryTheory.isFiniteTypePersistenceModule_iff_isTamePersistenceModule",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.TameModuleExt"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "CategoryTheory.isFiniteTypePersistenceModule_iff_isTamePersistenceModule"
+          },
+          "destination": {
+            "fragment": "L1083-L1087"
+          },
+          "snippet": {
+            "line": 1083,
+            "text": "theorem isFiniteTypePersistenceModule_iff_isTamePersistenceModule\n    (M : ℝ ⥤ ModuleCat.{u} K) :\n    IsFiniteTypePersistenceModule M ↔ IsTamePersistenceModule M :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note/title; box by printed label (label)"
+      }
+    }
+  }
+}

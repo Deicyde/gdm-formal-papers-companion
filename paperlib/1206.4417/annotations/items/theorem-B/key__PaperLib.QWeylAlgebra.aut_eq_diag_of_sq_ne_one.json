@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Suárez-Alvarez–Vivas Theorem B**: over a field `K` with `q ≠ 0` and `q ^ 2 ≠ 1`, every `K`-algebra automorphism of `QWeylAlgebra K q 1 0` is diagonal.” (annotations/PaperLib/RingTheory/WeylAlgebra/QWeylAlgebra/Automorphism.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QWeylAlgebra.aut_eq_diag_of_sq_ne_one",
+        "module": "PaperLib.RingTheory.WeylAlgebra.QWeylAlgebra.Automorphism"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QWeylAlgebra.aut_eq_diag_of_sq_ne_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L823-L1001"
+          },
+          "snippet": {
+            "line": 823,
+            "text": "theorem aut_eq_diag_of_sq_ne_one {q : K} (hq0 : q ≠ 0) (hq2 : q ^ 2 ≠ 1)\n    (ρ : QWeylAlgebra K q 1 0 ≃ₐ[K] QWeylAlgebra K q 1 0) :\n    ∃ μ : Kˣ, ρ = diagAlgEquiv K q μ := by"
+          }
+        }
+      }
+    }
+  ]
+}

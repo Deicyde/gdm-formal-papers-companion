@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 7” (annotations/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/Convergence.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.iqnWitnessGrad_one_zero",
+        "module": "PaperLib.Optimization.FirstOrder.IncrementalQuasiNewton.Convergence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.iqnWitnessGrad_one_zero"
+          },
+          "destination": {
+            "fragment": "L1059-L1060"
+          },
+          "snippet": {
+            "line": 1059,
+            "text": "theorem iqnWitnessGrad_one_zero : iqnWitnessGrad 1 0 = WithLp.toLp 2 ![-1, 0] := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ReducedPowerMonoid.finite_of_finite_setOf_mul_eq_pow",
+        "module": "PaperLib.Algebra.Group.Pointwise.PowerMonoid.FinitaryRestriction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ReducedPowerMonoid.finite_of_finite_setOf_mul_eq_pow",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L191-L200"
+          },
+          "snippet": {
+            "line": 191,
+            "text": "theorem finite_of_finite_setOf_mul_eq_pow {H : Type*} [Monoid H]\n    {A : ReducedPowerMonoid H} {n : ℕ} (hn : 2 < n)\n    (hfin : {X : ReducedPowerMonoid H | X * A = A ^ n}.Finite) :\n    (A : Set H).Finite := by"
+          }
+        }
+      }
+    }
+  ]
+}

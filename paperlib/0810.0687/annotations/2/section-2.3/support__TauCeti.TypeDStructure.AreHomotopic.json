@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.TypeDStructure.AreHomotopic",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeD"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.TypeDStructure.AreHomotopic",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L284-L286"
+          },
+          "snippet": {
+            "line": 284,
+            "text": "def AreHomotopic (N : TypeDStructure d ι X) (N' : TypeDStructure d ι X')\n    (F G : Matrix X X' A) : Prop :=\n  ∃ H ∈ morphisms N N', morphismDifferential N N' H = F + G"
+          }
+        }
+      }
+    }
+  ]
+}

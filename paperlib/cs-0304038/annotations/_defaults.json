@@ -1,0 +1,78 @@
+{
+  "id": "section-2",
+  "kind": "section",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/cs/0304038v1",
+    "version": "v1",
+    "location": {
+      "page": 4,
+      "rect": [0.12854, 0.37879, 0.59477, 0.01936]
+    },
+    "title": "Section 2",
+    "sha256": "112953e7ec711aed46b54bdd93b5ac30fc11c4d7a0621c78dcec85767949b965",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.48550/arxiv.cs/0304038",
+      "URL": "https://arxiv.org/abs/cs/0304038v1",
+      "author": [
+        {
+          "family": "Arora",
+          "given": "Sanjeev"
+        }
+      ],
+      "container-title": "arXiv (Cornell University)",
+      "id": "arxiv-cs-0304038v1",
+      "issued": {
+        "date-parts": [
+          [2003]
+        ]
+      },
+      "title": "How NP got a new definition: a survey of probabilistically checkable proofs"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:cs/0304038v1",
+      "openalex": "W2168605444"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 181344,
+        "physical_page_count": 11,
+        "region": "section-2@0",
+        "source_id": "arxiv-cs-0304038v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/PCPVerifier.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

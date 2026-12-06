@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "QuantumCluster.CompatiblePair.mutatedClusterVar",
+        "module": "PaperLib.Algebra.ClusterAlgebra.QuantumSeed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumCluster.CompatiblePair.mutatedClusterVar",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L876-L884"
+          },
+          "snippet": {
+            "line": 876,
+            "text": "noncomputable def mutatedClusterVar (P : CompatiblePair I K L) (v : Rˣ) (k : K) :\n    let _ : Module.Free ℤ L := Module.Free.of_basis P.basisA\n    let _ : Module.Finite ℤ L := Module.Finite.of_basis P.basisA\n    LatticeTorus.SkewFrac P.hωA v :=\n  let _ : Module.Free ℤ L := Module.Free.of_basis P.basisA\n  let _ : Module.Finite ℤ L := Module.Finite.of_basis P.basisA\n  P.dilogAMutateAlgEquiv v k\n    (LatticeTorus.ofTorus P.hωA v\n      (LatticeTorus.monomial (-P.basisA (P.row k) + P.negExchangeVec k)))"
+          }
+        }
+      }
+    }
+  ]
+}

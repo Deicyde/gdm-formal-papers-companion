@@ -1,0 +1,35 @@
+{
+  "schema": "formal-companion/overlay-config",
+  "schema_version": 1,
+  "source_id": "arxiv-1611.08721v2",
+  "title": "Convergence of depths and depth-trimmed regions (arXiv:1611.08721v2), linked to Google DeepMind's PaperLib",
+  "lede": "Each numbered part of this paper that Google DeepMind's PaperLib names, boxed where the page prints its label and linked to the PaperLib declarations GDM ties to it. The part comes from GDM's Literature Links annotation itself or from a note or docstring that cites it beside the authors' names. A key declaration is one GDM gives for that part alone. The links are GDM's own claims, unreviewed; the boxes are placed automatically.",
+  "back_link": {
+    "href": "../../index.html",
+    "text": "Back to the library"
+  },
+  "display": {
+    "minimal": true,
+    "strip_prefix": "PaperLib."
+  },
+  "storage_key": "gdm-paperlib-arxiv-1611.08721v2",
+  "pdf": {
+    "file_name": "arxiv-1611.08721v2.pdf",
+    "cache_dir": ".lake/overlay-pdf",
+    "route": "/__overlay_pdf__/arxiv-1611.08721v2.pdf",
+    "remote": true
+  },
+  "site": {
+    "output_root": "site",
+    "index": "index.html",
+    "mount": "pdf-overlay",
+    "link_text": "Source overlay"
+  },
+  "build": {
+    "commands": []
+  },
+  "serve": {
+    "host": "127.0.0.1",
+    "port": 8000
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Metric.isStrictMetricBetween_normedSpace_iff",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Metric.isStrictMetricBetween_normedSpace_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L238-L241"
+          },
+          "snippet": {
+            "line": 238,
+            "text": "theorem isStrictMetricBetween_normedSpace_iff {x y z : P} :\n    IsStrictMetricBetween x y z ↔ Sbtw ℝ x y z := by"
+          }
+        }
+      }
+    }
+  ]
+}

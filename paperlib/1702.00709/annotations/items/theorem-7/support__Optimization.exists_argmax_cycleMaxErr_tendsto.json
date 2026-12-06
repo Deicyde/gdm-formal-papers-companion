@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 7” (annotations/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/Convergence.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.exists_argmax_cycleMaxErr_tendsto",
+        "module": "PaperLib.Optimization.FirstOrder.IncrementalQuasiNewton.Convergence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.exists_argmax_cycleMaxErr_tendsto"
+          },
+          "destination": {
+            "fragment": "L523-L548"
+          },
+          "snippet": {
+            "line": 523,
+            "text": "theorem exists_argmax_cycleMaxErr_tendsto {m : ℕ} (hm : 0 < m) {ι : Type*} [Fintype ι]\n    {seq : ℕ → IQNState m ι} {ω_star : EuclideanSpace ℝ ι}\n    (hE : Filter.Tendsto\n      (fun c : ℕ ↦ cycleMaxErr seq ω_star hm (c + 1) / cycleMaxErr seq ω_star hm c)\n      Filter.atTop (nhds 0)) :\n    ∃ tilde_ω : ℕ → EuclideanSpace ℝ ι,\n      (∀ c : ℕ, ∃ j : Fin m, tilde_ω c = WithLp.toLp 2 (seq (c * m + j.val)).ω ∧\n        ‖tilde_ω c - ω_star‖ = cycleMaxErr seq ω_star hm c) ∧\n      Filter.Tendsto (fun c : ℕ ↦ ‖tilde_ω (c + 1) - ω_star‖ / ‖tilde_ω c - ω_star‖)\n        Filter.atTop (nhds 0) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

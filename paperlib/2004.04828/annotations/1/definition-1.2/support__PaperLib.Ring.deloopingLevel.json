@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Gélinas, Adv. Math. **394** (2022), 108052, Definition 1.2): the supremum of `PaperLib.FGModuleCat.deloopingLevel A S` over all finitely generated simple right `A`-modules `S`.” (annotations/PaperLib/RepresentationTheory/ArtinAlgebra/DeloopingLevel/Defs.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Ring.deloopingLevel",
+        "module": "PaperLib.RepresentationTheory.ArtinAlgebra.DeloopingLevel.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Ring.deloopingLevel"
+          },
+          "destination": {
+            "fragment": "L314-L315"
+          },
+          "snippet": {
+            "line": 314,
+            "text": "noncomputable def deloopingLevel (A : Type u) [Ring A] [IsNoetherianRing Aᵐᵒᵖ] : ℕ∞ :=\n  ⨆ (S : FGModuleCat.{u} Aᵐᵒᵖ) (_ : IsSimpleModule Aᵐᵒᵖ S), FGModuleCat.deloopingLevel A S"
+          }
+        }
+      }
+    }
+  ]
+}

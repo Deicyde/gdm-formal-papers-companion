@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Baláži–Masáková–Pelantová (2007), Theorem 1.2(b)** (difference form): if `w : ℕ → α` over a finite alphabet is closed under reversal, then for every `n : ℕ`, `oneSidedPalindromeComplexity…” (annotations/PaperLib/Combinatorics/Words/PalindromeComplexity.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "InfiniteWord.oneSidedPalindromeComplexity_add_succ_le_of_closedUnderReversal",
+        "module": "PaperLib.Combinatorics.Words.PalindromeComplexity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InfiniteWord.oneSidedPalindromeComplexity_add_succ_le_of_closedUnderReversal"
+          },
+          "destination": {
+            "fragment": "L994-L1000"
+          },
+          "snippet": {
+            "line": 994,
+            "text": "theorem oneSidedPalindromeComplexity_add_succ_le_of_closedUnderReversal [Finite α]\n    (w : ℕ → α) (hw : IsClosedUnderReversalOneSided w) (n : ℕ) :\n    oneSidedPalindromeComplexity w n + oneSidedPalindromeComplexity w (n + 1) ≤\n      oneSidedComplexity w (n + 1) - oneSidedComplexity w n + 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

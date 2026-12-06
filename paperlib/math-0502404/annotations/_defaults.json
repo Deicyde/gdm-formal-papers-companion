@@ -1,0 +1,77 @@
+{
+  "id": "section-4",
+  "kind": "section",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0502404v2",
+    "version": "v2",
+    "location": {
+      "page": 18,
+      "rect": [0.18301, 0.40572, 0.62092, 0.01936]
+    },
+    "title": "Section 4",
+    "sha256": "6974e810e4821ba63a8552d1c467d92ce9534f68ab534928d144dfdd1eca136b",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.2140/gt.2006.10.955",
+      "URL": "https://arxiv.org/abs/math/0502404v2",
+      "author": [
+        {
+          "family": "Lipshitz",
+          "given": "Robert"
+        }
+      ],
+      "container-title": "Geometry & Topology",
+      "id": "arxiv-math-0502404v2",
+      "issued": {
+        "date-parts": [
+          [2006]
+        ]
+      },
+      "title": "A cylindrical reformulation of Heegaard Floer homology"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0502404v2",
+      "openalex": "W2095451271"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 1125676,
+        "physical_page_count": 142,
+        "region": "section-4@0",
+        "source_id": "arxiv-math-0502404v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [18]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

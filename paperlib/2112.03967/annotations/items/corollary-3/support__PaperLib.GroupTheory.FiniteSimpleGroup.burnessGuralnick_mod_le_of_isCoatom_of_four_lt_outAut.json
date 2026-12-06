@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…Burness-Guralnick (Adv. Math. 411, 2022, Corollary 3 and Table 1).” (annotations/PaperLib/GroupTheory/FiniteSimpleGroup/FixedPointRatio/MinimalIndexBounds.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.GroupTheory.FiniteSimpleGroup.burnessGuralnick_mod_le_of_isCoatom_of_four_lt_outAut",
+        "module": "PaperLib.GroupTheory.FiniteSimpleGroup.FixedPointRatio.MinimalIndexBounds"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.GroupTheory.FiniteSimpleGroup.burnessGuralnick_mod_le_of_isCoatom_of_four_lt_outAut",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L378-L387",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/GroupTheory/FiniteSimpleGroup/FixedPointRatio/MinimalIndexBounds.lean"
+          },
+          "snippet": {
+            "line": 378,
+            "text": "theorem burnessGuralnick_mod_le_of_isCoatom_of_four_lt_outAut {S : Type*} [Group S] [Finite S]\n    [Group.IsNonabelianSimple S]\n    (hout : 4 < Nat.card (MulAut.OutAut S))\n    {H : Subgroup S} (hH : IsCoatom H)\n    {p : ℕ} (hp : p.Prime) (hp5 : 5 ≤ p) (hdvd : p ∣ Nat.card S)\n    (hne : H.index ≠ p + 2 ∨ ¬ ∃ f, 3 ≤ f ∧ p = 2 ^ f - 1) :\n    p * (H.index % p) ≤ H.index :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

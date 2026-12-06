@@ -1,0 +1,25 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2.3 (Equation 6, t-cross influence)” (annotations/PaperLib/Computability/ProbabilisticProof/ProductInfluence.jsonl, line 10) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AddCommGroup.prodCrossInf",
+        "module": "PaperLib.Computability.ProbabilisticProof.ProductInfluence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddCommGroup.prodCrossInf"
+          },
+          "destination": {
+            "fragment": "L744-L752"
+          },
+          "snippet": {
+            "line": 744,
+            "text": "def prodCrossInf {J : Type*} [Fintype J] (t : ℕ) (i : ι) (F : J → (∀ j, α j) → ℂ) : ℝ :=\n  if ht : 1 ≤ t then\n    let subs := (univ : Finset J).powersetCard t\n    if hne : subs.Nonempty then\n      subs.attach.sup' hne.attach fun S ↦\n        S.1.inf' (card_pos.mp (by rw [(mem_powersetCard.mp S.2).2]; exact ht))\n          fun r ↦ prodCoordInf i (F r)\n    else 0\n  else 0"
+          }
+        }
+      }
+    }
+  ]
+}

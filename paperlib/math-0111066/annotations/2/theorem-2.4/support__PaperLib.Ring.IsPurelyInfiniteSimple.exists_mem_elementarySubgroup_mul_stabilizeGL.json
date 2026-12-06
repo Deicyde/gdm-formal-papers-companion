@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 2.4” (annotations/PaperLib/RingTheory/SimpleRing/ElementaryGeneration.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Ring.IsPurelyInfiniteSimple.exists_mem_elementarySubgroup_mul_stabilizeGL",
+        "module": "PaperLib.RingTheory.SimpleRing.ElementaryGeneration"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Ring.IsPurelyInfiniteSimple.exists_mem_elementarySubgroup_mul_stabilizeGL",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L550-L556",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/SimpleRing/ElementaryGeneration.lean"
+          },
+          "snippet": {
+            "line": 550,
+            "text": "theorem IsPurelyInfiniteSimple.exists_mem_elementarySubgroup_mul_stabilizeGL {R : Type u} [Ring R]\n    (h : IsPurelyInfiniteSimple R) {n : ℕ} (hn : 2 ≤ n) (A : GL (Fin n) R) :\n    ∃ E ∈ TauCeti.elementarySubgroup (Fin n) R, ∃ u : Rˣ,\n      A = E * TauCeti.stabilizeGL R (by omega : 1 ≤ n)\n        (Matrix.GeneralLinearGroup.scalar (Fin 1) u) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

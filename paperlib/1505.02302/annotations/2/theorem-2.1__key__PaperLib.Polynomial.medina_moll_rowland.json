@@ -1,0 +1,100 @@
+{
+  "id": "theorem-2.1",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's annotation names the part as: “Theorem 2.1” (annotations/PaperLib/NumberTheory/Padics/PadicPolynomial/Periodicity.jsonl, line 2) GDM's docstring says: “…Medina–Moll–Rowland theorem** (2017, Theorem 2.1): for an irreducible polynomial $P \\in \\mathbb{Z}[X]$, the $p$-adic valuation sequence $n \\mapsto v_p(P(n))$ is either periodic or unbounde…” (annotations/PaperLib/NumberTheory/Padics/PadicPolynomial/Periodicity.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1505.02302v2",
+      "version": "v2",
+      "location": {
+        "page": 3,
+        "rect": [0.2037, 0.24663, 0.59259, 0.05135]
+      },
+      "title": "Theorem 2.1",
+      "sha256": "fe89d4148f3898f5dacda6f8177f68df14560bcae8345b0590ac89920552855b",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1016/j.jnt.2017.03.006",
+        "URL": "https://arxiv.org/abs/1505.02302v2",
+        "author": [
+          {
+            "family": "Medina",
+            "given": "Luis A."
+          },
+          {
+            "family": "Moll",
+            "given": "Victor H."
+          },
+          {
+            "family": "Rowland",
+            "given": "Eric"
+          }
+        ],
+        "container-title": "Journal of Number Theory",
+        "id": "arxiv-1505.02302v2",
+        "issued": {
+          "date-parts": [
+            [2017]
+          ]
+        },
+        "title": "Periodicity in the p-adic valuation of a polynomial"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1505.02302v2",
+        "openalex": "W2613145244"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 169488,
+          "physical_page_count": 13,
+          "region": "theorem-2.1@0",
+          "source_id": "arxiv-1505.02302v2"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "PaperLib.Polynomial.medina_moll_rowland",
+        "module": "PaperLib.NumberTheory.Padics.PadicPolynomial.Periodicity"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Polynomial.medina_moll_rowland",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L363-L377",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumberTheory/Padics/PadicPolynomial/Periodicity.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 363,
+            "text": "theorem medina_moll_rowland {P : ℤ[X]} (hP : Irreducible P) :\n    ((∃ T ≥ 1, Function.Periodic (padicValSeq p P) T) ∨\n        (∀ M : ℕ, ∃ n : ℕ, (M : ℕ∞) ≤ padicValSeq p P n)) ∧\n      ((∃ T ≥ 1, Function.Periodic (padicValSeq p P) T) ↔ ∀ x : ℤ_[p], P.aeval x ≠ 0) ∧\n      ((∀ x : ℤ_[p], P.aeval x ≠ 0) →\n        ∃ T₀ : ℕ, Function.IsMinimalPeriod (padicValSeq p P) T₀ ∧ ∃ k : ℕ, T₀ = p ^ k) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring/title; box by printed label (label)"
+      }
+    }
+  }
+}

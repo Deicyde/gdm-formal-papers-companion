@@ -1,0 +1,100 @@
+{
+  "id": "condition-3.3",
+  "kind": "condition",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Condition 3.3 of Chandramoorthy, Sanz-Alonso, and Waniorek, 2026)…” (annotations/PaperLib/NumericalAnalysis/NeuralNetwork/SpectralOperatorLearning.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/2607.00320v1",
+      "version": "v1",
+      "location": {
+        "page": 10,
+        "rect": [0.09695, 0.70286, 0.8061, 0.17508]
+      },
+      "title": "Condition 3.3",
+      "sha256": "340eab21f1fec365c0e271bcf2eb8d76facf018a8ea063310153756fbc39bfe7",
+      "citation": {
+        "type": "article",
+        "DOI": "10.48550/arxiv.2607.00320",
+        "URL": "https://arxiv.org/abs/2607.00320v1",
+        "author": [
+          {
+            "family": "Chandramoorthy",
+            "given": "Nisha"
+          },
+          {
+            "family": "Sanz-Alonso",
+            "given": "Daniel"
+          },
+          {
+            "family": "Waniorek",
+            "given": "Nathan"
+          }
+        ],
+        "id": "arxiv-2607.00320v1",
+        "issued": {
+          "date-parts": [
+            [2026]
+          ]
+        },
+        "title": "From Spectral Methods to Sample Complexity Bounds for Fourier Neural Operators"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:2607.00320v1",
+        "doi": "10.48550/arxiv.2607.00320",
+        "openalex": "W7167099751"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 1015218,
+          "physical_page_count": 66,
+          "region": "condition-3.3@0",
+          "source_id": "arxiv-2607.00320v1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "PaperLib.NeuralNetwork.InClassSPoly",
+        "module": "PaperLib.NumericalAnalysis.NeuralNetwork.SpectralOperatorLearning"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NeuralNetwork.InClassSPoly",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L245-L261",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumericalAnalysis/NeuralNetwork/SpectralOperatorLearning.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 245,
+            "text": "def InClassSPoly (d_x d_out : ℕ) (a c_a : ℝ)\n    (Φ : TorusEuclideanL2 d_x d_out → TorusEuclideanL2 d_x d_out) : Prop :=\n  ∃ (d_poly : ℕ) (C_approx C_coeff C_stab α : ℝ),\n    0 < C_approx ∧ 0 < C_coeff ∧ 0 < C_stab ∧ 0 < α ∧\n    ∃ schemes : ℕ → SemiImplicitSpectralScheme d_x d_out,\n      (∀ K : ℕ, (schemes K).modeCutoff = K ∧\n        (∀ j : Fin d_out, ((schemes K).step.nonlin j).totalDegree ≤ d_poly) ∧\n        (∀ (j : Fin d_out) (m : Fin d_out →₀ ℕ),\n          |((schemes K).step.nonlin j).coeff m| ≤ C_coeff) ∧\n        ((schemes K).numSteps : ℝ) ≤ C_coeff * ((K : ℝ) + 1) ^ α ∧\n        |(schemes K).step.dt| ≤ C_coeff ∧\n        (∀ k ∈ torusModeBox d_x (K + 1), ∀ i j : Fin d_out,\n          ‖(schemes K).step.symbol k i j‖ ≤ C_coeff) ∧\n        (∀ u ∈ euclideanSobolevBall d_x d_out a c_a, ∀ m ≤ (schemes K).numSteps,\n          ‖Nat.iterate (schemes K).step.apply m (torusBoxFourierProjL2 (K + 1) u)‖ ≤ C_stab)) ∧\n      (∀ u ∈ euclideanSobolevBall d_x d_out a c_a, ∀ K : ℕ,\n        ‖(schemes K).eval u - Φ u‖ ≤ C_approx * ((K : ℝ) + 1) ^ (-a))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

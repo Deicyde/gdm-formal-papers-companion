@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.jetScheme",
+        "module": "PaperLib.AlgebraicGeometry.Singularity.ArcSpace.JetIdeal"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.jetScheme",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L805-L806"
+          },
+          "snippet": {
+            "line": 805,
+            "text": "@[expose] noncomputable def jetScheme (k : Type u) [CommRing k] (V : Type u) (s : ℕ)\n    (I : Ideal (MvPolynomial V k)) : Scheme.{u} := Spec (.of (JetQuotAlg k V s I))"
+          }
+        }
+      }
+    }
+  ]
+}

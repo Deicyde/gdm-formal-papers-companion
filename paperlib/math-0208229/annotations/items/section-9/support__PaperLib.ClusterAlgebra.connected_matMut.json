@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Theorem 1.4 / Proposition 9.3, forward direction of finite-type classification via tree-extension induction)” (annotations/PaperLib/Algebra/ClusterAlgebra/FiniteTypeReduction.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.connected_matMut",
+        "module": "PaperLib.Algebra.ClusterAlgebra.FiniteTypeReduction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.connected_matMut",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L377-L430",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/FiniteTypeReduction.lean"
+          },
+          "snippet": {
+            "line": 377,
+            "text": "theorem connected_matMut {K : Type*} [DecidableEq K] {B : Matrix K K ℤ} (hSkew : Bᵀ = -B)\n    (hConn : (TauCeti.diagramGraph B).Connected) (k : K) :\n    (TauCeti.diagramGraph (TauCeti.matrixMutation (Function.Embedding.refl K) B k)).Connected := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

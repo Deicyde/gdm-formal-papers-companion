@@ -1,0 +1,25 @@
+{
+  "note": "GDM's annotation names the part as: “Appendix A, proof of Theorem 2.3 (⟨x, Sx⟩ = ⟨x, diag(S)⟩)” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/SymplecticSignPoly.jsonl, line 7) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.dotProduct_mulVec_self_eq_diag",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.SymplecticSignPoly"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.dotProduct_mulVec_self_eq_diag"
+          },
+          "destination": {
+            "fragment": "L200-L218"
+          },
+          "snippet": {
+            "line": 200,
+            "text": "theorem dotProduct_mulVec_self_eq_diag {n : ℕ} {S : Matrix (Fin n) (Fin n) (ZMod 2)}\n    (hS : S.IsSymm) (x : Fin n → ZMod 2) :\n    dotProduct x (S.mulVec x) = dotProduct x (Matrix.diag S) := by"
+          }
+        }
+      }
+    }
+  ]
+}

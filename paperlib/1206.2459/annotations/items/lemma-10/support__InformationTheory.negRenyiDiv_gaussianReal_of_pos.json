@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 10: Skew symmetry and negative-order properties of Rényi divergence” (annotations/PaperLib/InformationTheory/Renyi/NegativeDivergence.jsonl, line 4) GDM's annotation note says: “…Erven–Harremoës Lemma 10 skew symmetry relating α and 1 - α, nonpositivity for α < 0, univariate Gaussian negative-order formulas, and a non-concavity witness.” (annotations/PaperLib/InformationTheory/Renyi/NegativeDivergence.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "InformationTheory.negRenyiDiv_gaussianReal_of_pos",
+        "module": "PaperLib.InformationTheory.Renyi.NegativeDivergence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InformationTheory.negRenyiDiv_gaussianReal_of_pos"
+          },
+          "destination": {
+            "fragment": "L1217-L1241"
+          },
+          "snippet": {
+            "line": 1217,
+            "text": "theorem negRenyiDiv_gaussianReal_of_pos (m₁ m₂ : ℝ) {v₁ v₂ : ℝ≥0}\n    (hv₁ : v₁ ≠ 0) (hv₂ : v₂ ≠ 0) {α : ℝ} (hα : α < 0)\n    (hσ : 0 < (1 - α) * (v₁ : ℝ) + α * (v₂ : ℝ)) :\n    negRenyiDiv α (gaussianReal m₁ v₁) (gaussianReal m₂ v₂) =\n      (((α * (m₁ - m₂) ^ 2 / (2 * ((1 - α) * (v₁ : ℝ) + α * (v₂ : ℝ))) +\n        (1 - α)⁻¹ * (2⁻¹ * Real.log ((1 - α) * (v₁ : ℝ) + α * (v₂ : ℝ)) -\n          (1 - α) / 2 * Real.log (v₁ : ℝ) - α / 2 * Real.log (v₂ : ℝ)) : ℝ) : EReal)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note/title; box by printed label (label)"
+      }
+    }
+  }
+}

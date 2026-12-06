@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation note says: “…De Palma–Mari–Giovannetti–Holevo 2015, Lemma 3).” (annotations/PaperLib/InformationTheory/QuantumChannel/SymplecticInfimum.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "QuantumInformation.two_mul_abs_dotProduct_sympForm_le",
+        "module": "PaperLib.InformationTheory.QuantumChannel.SymplecticInfimum"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumInformation.two_mul_abs_dotProduct_sympForm_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L92-L111"
+          },
+          "snippet": {
+            "line": 92,
+            "text": "theorem two_mul_abs_dotProduct_sympForm_le {μ : Type*} [Fintype μ] [DecidableEq μ]\n    (u v : μ × Fin 2 → ℝ) :\n    2 * |u ⬝ᵥ sympForm μ *ᵥ v| ≤ u ⬝ᵥ u + v ⬝ᵥ v := by"
+          }
+        }
+      }
+    }
+  ]
+}

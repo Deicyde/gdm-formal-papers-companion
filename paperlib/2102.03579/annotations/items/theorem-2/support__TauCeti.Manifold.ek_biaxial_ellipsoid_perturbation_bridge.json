@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Eswarathasan–Kolokolnikov Theorem 2 (biaxial ellipsoid perturbation).” (annotations/PaperLib/Geometry/Riemannian/EllipsoidBridge.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.Manifold.ek_biaxial_ellipsoid_perturbation_bridge",
+        "module": "PaperLib.Geometry.Riemannian.EllipsoidBridge"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.Manifold.ek_biaxial_ellipsoid_perturbation_bridge"
+          },
+          "destination": {
+            "fragment": "L738-L1261",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Geometry/Riemannian/EllipsoidBridge.lean"
+          },
+          "snippet": {
+            "line": 738,
+            "text": "theorem ek_biaxial_ellipsoid_perturbation_bridge (L : ℕ) (α β : ℝ) :\n    ∃ ε₀ > 0, ∃ C > 0, ∀ ε : ℝ, 0 < ε → ε < ε₀ →\n      (0 < 1 + α * ε ∧ 0 < 1 + β * ε) ∧\n      ∀ (hA : 0 < 1 + α * ε) (hB : 0 < 1 + β * ε),\n        ∃ σ : (l : ℕ) → Equiv.Perm (Fin (2 * l + 1)),\n          (∀ l ≤ L, ∀ j : Fin (2 * l + 1),\n            let m : ℤ := ((σ l j : ℕ) : ℤ) - (l : ℤ)\n            |laplaceEigenvalue (𝓡 2) (Ellipsoid hA hA hB) (l ^ 2 + j.1) -\n              ((l : ℝ) * ((l : ℝ) + 1) +\n                quadModeShift (biaxialBaseConst α β l) (biaxialQuadCoeff α β l) m * ε)| ≤\n              C * ε ^ 2) ∧\n          (α ≠ β →\n            (∀ i : ℕ, (L + 1) ^ 2 ≤ i →\n              (L : ℝ) * ((L : ℝ) + 1) + C * ε + C * ε ^ 2 <\n  …"
+          }
+        }
+      }
+    }
+  ]
+}

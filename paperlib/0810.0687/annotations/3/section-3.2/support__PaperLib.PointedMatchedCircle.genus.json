@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 3, §3.2” (annotations/PaperLib/LowDimTopology/Bordered/PointedMatchedCircle.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.PointedMatchedCircle.genus",
+        "module": "PaperLib.LowDimTopology.Bordered.PointedMatchedCircle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.PointedMatchedCircle.genus",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L107-L108"
+          },
+          "snippet": {
+            "line": 107,
+            "text": "def genus : TauCeti.PointedMatchedCircle n → ℕ :=\n  fun _ ↦ n / 4"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "conjecture-4",
+  "note": "GDM's annotation names the part as: “Conjecture 4” (annotations/PaperLib/Combinatorics/SpectralGraph/WalkEntropy.jsonl, line 1) GDM's docstring says: “…Kloster, Král', and Sullivan, *Linear Algebra Appl.* 546 (2018), 115–121 / arXiv:1708.09700v1, Conjecture 4): every nonempty finite simple graph `G` is walk-regular if and only if `G.walkEntropy 1 = Real.log (Fintype.card V)`.” (annotations/PaperLib/Combinatorics/SpectralGraph/WalkEntropy.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.13834, 0.87205, 0.67756, 0.03788]
+      },
+      "title": "Conjecture 4",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "conjecture-4@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.EstradaWalkEntropyAtOneConjecture",
+        "module": "PaperLib.Combinatorics.SpectralGraph.WalkEntropy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.EstradaWalkEntropyAtOneConjecture"
+          },
+          "destination": {
+            "fragment": "L746-L748"
+          },
+          "snippet": {
+            "line": 746,
+            "text": "def EstradaWalkEntropyAtOneConjecture : Prop :=\n  ∀ ⦃V : Type⦄ [Fintype V] [Nonempty V] (G : SimpleGraph V),\n    G.IsWalkRegular ↔ G.walkEntropy 1 = Real.log (Fintype.card V)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6]
+      }
+    }
+  }
+}

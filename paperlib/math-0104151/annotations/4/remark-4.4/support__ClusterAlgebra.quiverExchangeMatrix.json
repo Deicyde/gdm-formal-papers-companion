@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.quiverExchangeMatrix",
+        "module": "PaperLib.Algebra.ClusterAlgebra.FiniteTypeClassification"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.quiverExchangeMatrix"
+          },
+          "destination": {
+            "fragment": "L61-L63"
+          },
+          "snippet": {
+            "line": 61,
+            "text": "def quiverExchangeMatrix (K : Type*) [Quiver K] [∀ a b : K, Fintype (a ⟶ b)] :\n    Matrix K K ℤ :=\n  Matrix.of fun i j ↦ (Fintype.card (i ⟶ j) : ℤ) - (Fintype.card (j ⟶ i) : ℤ)"
+          }
+        }
+      }
+    }
+  ]
+}

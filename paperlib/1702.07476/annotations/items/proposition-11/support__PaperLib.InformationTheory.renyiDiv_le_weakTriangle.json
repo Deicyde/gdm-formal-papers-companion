@@ -1,0 +1,32 @@
+{
+  "note": "GDM's annotation names the part as: “Proposition 11: Weak triangle inequality for supercritical Hellinger integrals and Rényi divergences” (annotations/PaperLib/InformationTheory/Renyi/WeakTriangle.jsonl, line 3) GDM's annotation note says: “…Mironov (2017) Proposition 11 weak triangle inequality for supercritical Rényi divergences, together with concrete Bool witnesses demonstrating failure of the ordinary t…” (annotations/PaperLib/InformationTheory/Renyi/WeakTriangle.jsonl, line 3) GDM's docstring says: “…Mironov 2017, Proposition 11): for probability measures $P, Q, R$, real order $\\alpha > 1$, and Hölder conjugates $p, q > 1$ with $p^{-1} + q^{-1} = 1$, $$D_\\alpha(P \\V…” (annotations/PaperLib/InformationTheory/Renyi/WeakTriangle.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.InformationTheory.renyiDiv_le_weakTriangle",
+        "module": "PaperLib.InformationTheory.Renyi.WeakTriangle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.InformationTheory.renyiDiv_le_weakTriangle"
+          },
+          "destination": {
+            "fragment": "L180-L230"
+          },
+          "snippet": {
+            "line": 180,
+            "text": "theorem renyiDiv_le_weakTriangle {X : Type*} [MeasurableSpace X]\n    (P Q R : Measure X) [IsProbabilityMeasure P] [IsProbabilityMeasure Q]\n    [IsProbabilityMeasure R] {α p q : ℝ} (hα : 1 < α) (hp : 1 < p) (hq : 1 < q)\n    (hpq : p⁻¹ + q⁻¹ = 1) :\n    renyiDiv (ENNReal.ofReal α) P Q ≤\n      ENNReal.ofReal ((α - p⁻¹) / (α - 1)) * renyiDiv (ENNReal.ofReal (p * α)) P R +\n        renyiDiv (ENNReal.ofReal (q * (α - p⁻¹))) R Q := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note/title; box by printed label (label)"
+      }
+    }
+  }
+}

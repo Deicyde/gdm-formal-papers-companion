@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.smul_okounkovSlice_add_smul_okounkovSlice_subset",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.FlagValuationFiltration"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.smul_okounkovSlice_add_smul_okounkovSlice_subset"
+          },
+          "destination": {
+            "fragment": "L899-L948"
+          },
+          "snippet": {
+            "line": 899,
+            "text": "theorem smul_okounkovSlice_add_smul_okounkovSlice_subset (L : NormFilteredGradedAlgebra K A)\n    {d : ℕ} (v : AdmissibleFlagValuation K A d) {t₁ t₂ θ : ℝ} (hθ₀ : 0 ≤ θ) (hθ₁ : θ ≤ 1) :\n    (1 - θ) • L.okounkovSlice v t₁ + θ • L.okounkovSlice v t₂ ⊆\n      L.okounkovSlice v ((1 - θ) * t₁ + θ * t₂) := by"
+          }
+        }
+      }
+    }
+  ]
+}

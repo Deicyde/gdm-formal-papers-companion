@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Proposition 9.3, degree-2 interior-branch tree-extension reduction with leaf endpoint)” (annotations/PaperLib/Algebra/ClusterAlgebra/Deg2BranchZero.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.armCard_path_left",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Deg2BranchZero"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.armCard_path_left",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L343-L370",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Deg2BranchZero.lean"
+          },
+          "snippet": {
+            "line": 343,
+            "text": "theorem armCard_path_left {V : Type*} [Fintype V] {T : SimpleGraph V} [DecidableRel T.Adj]\n    (hTree : T.IsTree) {m : ℕ} (p : Fin (m + 1) → V) (hp_inj : Function.Injective p)\n    (hstep : ∀ i : Fin m, T.Adj (p i.castSucc) (p i.succ)) :\n    ∀ (j : ℕ) (hj : j ≤ m) (hpos : 0 < j),\n      (∀ k : Fin (m + 1), 0 < k.val → k.val < j → T.degree (p k) ≤ 2) →\n      armCard T (p ⟨j, by omega⟩) (p ⟨j - 1, by omega⟩) =\n        (j - 1) + armCard T (p ⟨1, by omega⟩) (p ⟨0, by omega⟩) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Reed–Wood Lemma 3.2).” (annotations/PaperLib/Combinatorics/GraphMinor/TreewidthPartition.jsonl, line 4) GDM relates the paper to it by relatedMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.le_pumpkinVertexPack_of_disjoint_of_le_treewidth",
+        "module": "PaperLib.Combinatorics.GraphMinor.TreewidthPartition"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.le_pumpkinVertexPack_of_disjoint_of_le_treewidth"
+          },
+          "destination": {
+            "fragment": "L295-L301",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/GraphMinor/TreewidthPartition.lean"
+          },
+          "snippet": {
+            "line": 295,
+            "text": "theorem le_pumpkinVertexPack_of_disjoint_of_le_treewidth [Finite V] {G : SimpleGraph V}\n    {r k : ℕ} (hr : 1 ≤ r) {U : Fin k → Set V}\n    (hD : Pairwise fun i j ↦ Disjoint (U i) (U j))\n    (htw : ∀ i, r ≤ (G.induce (U i)).treewidth) :\n    k ≤ G.pumpkinVertexPack r :="
+          }
+        }
+      }
+    }
+  ]
+}

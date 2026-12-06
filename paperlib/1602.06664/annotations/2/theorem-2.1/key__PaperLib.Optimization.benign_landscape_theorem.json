@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Sun–Qu–Wright (2018, Theorem 2.1)…” (annotations/PaperLib/Statistics/HighDimensional/BenignPhaseLandscape.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Optimization.benign_landscape_theorem",
+        "module": "PaperLib.Statistics.HighDimensional.BenignPhaseLandscape"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Optimization.benign_landscape_theorem"
+          },
+          "destination": {
+            "fragment": "L67-L236",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Statistics/HighDimensional/BenignPhaseLandscape.lean"
+          },
+          "snippet": {
+            "line": 67,
+            "text": "theorem benign_landscape_theorem :\n    ∃ C > 0, ∃ C_prob > 0,\n      ∀ {n m : ℕ}, 1 ≤ n → 1 ≤ m → C * (n : ℝ) * (Real.log n) ^ 3 ≤ (m : ℝ) →\n        ∀ x_s : EuclideanSpace ℂ (Fin n),\n          1 - C_prob / (m : ℝ) ≤\n            (Measure.pi fun _ : Fin m ↦ properComplexGaussianMeasure (0 : Fin n → ℂ) 1).real\n              {w : Fin m → Fin n → ℂ |\n                let v : Fin m → EuclideanSpace ℂ (Fin n) := fun k ↦ WithLp.toLp 2 (w k)\n                let b : Fin m → ℝ := fun k ↦ ‖⟪v k, x_s⟫_ℂ‖\n                Submodule.span ℂ (Set.range v) = ⊤ ∧\n                  ∀ x : EuclideanSpace ℂ (Fin n),\n                    fderiv ℝ (phaseQuarticLoss v b) x = 0 →\n                    (∀ h : EuclideanSpace ℂ (Fin n),\n                      0 ≤ secondDeriv (phaseQuarticLoss v b) x h) →\n  …"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.IsSmoothAt",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.IsSmoothAt",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L718-L721"
+          },
+          "snippet": {
+            "line": 718,
+            "text": "def IsSmoothAt (γ : RawChain X n) (i : Fin (n + 1)) : Prop :=\n  ∃ prev next : Fin (n + 1),\n    (prev : ℕ) + 1 = (i : ℕ) ∧ (i : ℕ) + 1 = (next : ℕ) ∧\n      IsStrictMetricBetween (γ prev) (γ i) (γ next)"
+          }
+        }
+      }
+    }
+  ]
+}

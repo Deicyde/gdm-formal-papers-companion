@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Reed–Wood Lemma 3.2: if `¬ G.HasPumpkinMinor r` (`1 ≤ r`), then `G.treewidth ≤ 2 * r - 2`.” (annotations/PaperLib/Combinatorics/GraphMinor/PumpkinTreewidth.jsonl, line 2) GDM relates the paper to it by relatedMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.treewidth_le_two_mul_sub_two_of_not_hasPumpkinMinor",
+        "module": "PaperLib.Combinatorics.GraphMinor.PumpkinTreewidth"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.treewidth_le_two_mul_sub_two_of_not_hasPumpkinMinor"
+          },
+          "destination": {
+            "fragment": "L440-L443",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/GraphMinor/PumpkinTreewidth.lean"
+          },
+          "snippet": {
+            "line": 440,
+            "text": "theorem treewidth_le_two_mul_sub_two_of_not_hasPumpkinMinor [Finite V] (G : SimpleGraph V)\n    {r : ℕ} (hr : 1 ≤ r) (hno : ¬ G.HasPumpkinMinor r) : G.treewidth ≤ 2 * r - 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

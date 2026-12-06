@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Orr 2023, Thm. 5.1): multiplication by `e^λ` commutes with every shift-and-twist operator `twistShift P b ξ ν`.” (annotations/PaperLib/AlgebraicGeometry/FlagVariety/SemiInfiniteFlag/WeightModule.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.RootPairing.SemiInfiniteFlag.semiInfWeightAction_twistShift",
+        "module": "PaperLib.AlgebraicGeometry.FlagVariety.SemiInfiniteFlag.WeightModule"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.RootPairing.SemiInfiniteFlag.semiInfWeightAction_twistShift"
+          },
+          "destination": {
+            "fragment": "L151-L157"
+          },
+          "snippet": {
+            "line": 151,
+            "text": "theorem semiInfWeightAction_twistShift\n    (hsl : (TauCeti.classifiedDynkinType b).IsSimplyLaced)\n    (lam : P.weightLattice) (ξ : P.corootSpan ℤ)\n    (ν : P.weightLattice) (x : SemiInfKGroup P) :\n    semiInfWeightAction P b hsl lam (twistShift P b ξ ν x) =\n      twistShift P b ξ ν (semiInfWeightAction P b hsl lam x) :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.JetTruncAlg",
+        "module": "PaperLib.AlgebraicGeometry.Singularity.ArcSpace.JetIdeal"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.JetTruncAlg",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L568-L569"
+          },
+          "snippet": {
+            "line": 568,
+            "text": "abbrev JetTruncAlg (A : Type*) [CommRing A] (s : ℕ) : Type _ :=\n  Polynomial A ⧸ Ideal.span {(Polynomial.X : Polynomial A) ^ (s + 1)}"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.IsNatGradable.isGradedSubmodule_ker",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.IsNatGradable.isGradedSubmodule_ker",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L867-L894"
+          },
+          "snippet": {
+            "line": 867,
+            "text": "theorem isGradedSubmodule_ker (hW : IsNatGradable W weight grad)\n    (hW₂ : IsNatGradable W₂ weight grad₂) (f : FormalVertexModuleHom W W₂)\n    (hf : ∀ (n : ℕ) {x : M}, x ∈ grad n → f x ∈ grad₂ n) :\n    Submodule.IsGradedSubmodule grad (LinearMap.ker f.toLinearMap) := by"
+          }
+        }
+      }
+    }
+  ]
+}

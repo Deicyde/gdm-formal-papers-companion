@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “Kowalski–Słomczyńska Lemma 2.5 realizing all prescribed maximal-element subsets of size bounded by max m 1 in FreePAlgebraPoset m k.” (annotations/PaperLib/Order/Pseudocomplemented/FreePoset.jsonl, line 3) GDM's docstring says: “…Kowalski–Słomczyńska Lemma 2.5(2)** for all `m ≥ 0`: every nonempty subset `T` of maximal elements of `FreePAlgebraPoset m k` with `T.card ≤ max m 1` occurs as `Order.maxAbo…” (annotations/PaperLib/Order/Pseudocomplemented/FreePoset.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ComplPseudocomplementedLattice.FreePAlgebraPoset.exists_maxAboveFinset_eq_of_le_max",
+        "module": "PaperLib.Order.Pseudocomplemented.FreePoset"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ComplPseudocomplementedLattice.FreePAlgebraPoset.exists_maxAboveFinset_eq_of_le_max"
+          },
+          "destination": {
+            "fragment": "L487-L500"
+          },
+          "snippet": {
+            "line": 487,
+            "text": "theorem exists_maxAboveFinset_eq_of_le_max {m k : ℕ} (T : Finset (FreePAlgebraPoset m k))\n    (hne : T.Nonempty) (hmax : T ⊆ Order.maxFinset (FreePAlgebraPoset m k))\n    (hcard : T.card ≤ max m 1) :\n    ∃ z : FreePAlgebraPoset m k, Order.maxAboveFinset z = T := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

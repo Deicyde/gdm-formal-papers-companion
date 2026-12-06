@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MvPolynomial.isRadical_of_natCard_standardMonomials_le_card",
+        "module": "PaperLib.RingTheory.Nullstellensatz.ZeroDimensional"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MvPolynomial.isRadical_of_natCard_standardMonomials_le_card"
+          },
+          "destination": {
+            "fragment": "L528-L536"
+          },
+          "snippet": {
+            "line": 528,
+            "text": "theorem isRadical_of_natCard_standardMonomials_le_card {K σ : Type*} [Field K]\n    (m : MonomialOrder σ) (I : Ideal (MvPolynomial σ K))\n    (hfin : (m.standardMonomials I).Finite)\n    {S : Finset (σ → K)} (hS : (S : Set (σ → K)) ⊆ zeroLocus K I)\n    (hle : Nat.card (m.standardMonomials I) ≤ S.card) :\n    I.IsRadical := by"
+          }
+        }
+      }
+    }
+  ]
+}

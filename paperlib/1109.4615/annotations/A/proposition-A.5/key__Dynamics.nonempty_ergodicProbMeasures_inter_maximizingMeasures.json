@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Morris Proposition A.5 (Existence of Ergodic Maximizers)**: for nonempty compact `X`, every continuous transformation `T` and subadditive usc sequence `f` admits…” (annotations/PaperLib/Dynamics/Ergodic/SubadditiveOptimization/Minimax.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Dynamics.nonempty_ergodicProbMeasures_inter_maximizingMeasures",
+        "module": "PaperLib.Dynamics.Ergodic.SubadditiveOptimization.Minimax"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Dynamics.nonempty_ergodicProbMeasures_inter_maximizingMeasures"
+          },
+          "destination": {
+            "fragment": "L946-L958"
+          },
+          "snippet": {
+            "line": 946,
+            "text": "theorem nonempty_ergodicProbMeasures_inter_maximizingMeasures [Nonempty X] {T : X → X}\n    (hT : Continuous T) {f : ℕ → X → EReal} (hf_sub : IsSubadditiveSeq T f)\n    (hf_usc : ∀ n, 1 ≤ n → UpperSemicontinuous (f n) ∧ ∀ x, f n x ≠ ⊤) :\n    (maximizingMeasures T f ∩ ergodicProbMeasures T).Nonempty := by"
+          }
+        }
+      }
+    }
+  ]
+}

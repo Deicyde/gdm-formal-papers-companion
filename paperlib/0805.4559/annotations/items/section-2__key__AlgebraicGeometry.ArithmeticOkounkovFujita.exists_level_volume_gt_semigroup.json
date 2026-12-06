@@ -1,0 +1,54 @@
+{
+  "id": "section-2",
+  "kind": "section",
+  "note": "GDM's annotation note says: “…Lazarsfeld and Mustață 2009, Section 2;…” (annotations/PaperLib/AlgebraicGeometry/ArithmeticOkounkovFujita/OkounkovLatticeAsymptotics.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 16,
+        "rect": [0.11438, 0.18266, 0.77124, 0.01852]
+      },
+      "title": "Section 2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.exists_level_volume_gt_semigroup",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.OkounkovLatticeAsymptotics"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.exists_level_volume_gt_semigroup",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L66-L114",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticOkounkovFujita/OkounkovLatticeAsymptotics.lean"
+          },
+          "snippet": {
+            "line": 66,
+            "text": "theorem exists_level_volume_gt_semigroup {d : ℕ} {S : AddSubmonoid ((Fin d → ℤ) × ℕ)}\n    (hbdd : Bornology.IsBounded (S.rescaledPoints (intPiCastAddHom d))) {b : ℝ} (hb0 : 0 ≤ b)\n    (hb : b < volume.real (S.newtonOkounkovBody (intPiCastAddHom d))) :\n    ∃ q : ℕ, 1 ≤ q ∧\n      b < volume.real (convexHull ℝ (S.scaledLevel (intPiCastAddHom d) q)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [16]
+      },
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (section heading)"
+      }
+    }
+  }
+}

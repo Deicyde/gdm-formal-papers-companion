@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.Arakelov.ArithSurfaceCone.arakelovSurfaceVol_smul",
+        "module": "PaperLib.AlgebraicGeometry.Arithmetic.Arakelov.ArithmeticSurfaceZariski"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.Arakelov.ArithSurfaceCone.arakelovSurfaceVol_smul"
+          },
+          "destination": {
+            "fragment": "L445-L452"
+          },
+          "snippet": {
+            "line": 445,
+            "text": "theorem ArithSurfaceCone.arakelovSurfaceVol_smul\n    {S : ArithSurfaceCone pairing} (hSymm : pairing.IsSymm)\n    {L P N : E} (hD : S.IsArithZariskiDecomp L P N) {c : ℝ} (hc : 0 ≤ c) :\n    S.arakelovSurfaceVol (c • L) = c ^ 2 * S.arakelovSurfaceVol L := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

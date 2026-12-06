@@ -1,0 +1,55 @@
+{
+  "id": "lemma-11",
+  "kind": "lemma",
+  "note": "GDM's annotation names the part as: “Lemma 11 (Section 6.4)” (annotations/PaperLib/Computability/ProbabilisticProof/ProductInfluence.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 23,
+        "rect": [0.11438, 0.34933, 0.77124, 0.03872]
+      },
+      "title": "Lemma 11",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-11@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "AddCommGroup.finVar_mul_le",
+        "module": "PaperLib.Computability.ProbabilisticProof.ProductInfluence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddCommGroup.finVar_mul_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L224-L230",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/ProductInfluence.lean"
+          },
+          "snippet": {
+            "line": 224,
+            "text": "theorem finVar_mul_le {f g : Ω → ℂ} (hf : ∀ x, ‖f x‖ ≤ 1) (hg : ∀ x, ‖g x‖ ≤ 1) :\n    finVar (fun x ↦ f x * g x) ≤ 3 * (finVar f + finVar g) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [23]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

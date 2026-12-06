@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.isVacuumLike_zero_derivation_complex",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.isVacuumLike_zero_derivation_complex",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1335-L1342"
+          },
+          "snippet": {
+            "line": 1335,
+            "text": "theorem isVacuumLike_zero_derivation_complex :\n    ((0 : Derivation ℂ ℂ ℂ).formalVertexAxioms).IsConformalVector 0 0 ∧\n      IsVacuumLike\n        (PaperLib.Algebra.Vertex.FormalVertexAxioms.selfModule\n          (0 : Derivation ℂ ℂ ℂ).formalVertexAxioms) 0 (1 : ℂ) ∧\n      (1 : ℂ) ≠ 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

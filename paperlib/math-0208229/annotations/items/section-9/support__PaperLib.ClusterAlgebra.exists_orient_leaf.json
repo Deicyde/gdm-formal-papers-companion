@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (mutation equivalence to trees via local collapse moves)” (annotations/PaperLib/Algebra/ClusterAlgebra/TreeCollapseMoves.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.exists_orient_leaf",
+        "module": "PaperLib.Algebra.ClusterAlgebra.TreeCollapseMoves"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.exists_orient_leaf",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L506-L521",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/TreeCollapseMoves.lean"
+          },
+          "snippet": {
+            "line": 506,
+            "text": "theorem exists_orient_leaf {K : Type*} [DecidableEq K] {B : Matrix K K ℤ}\n    (hSkew : Bᵀ = -B) (h1 : ∀ i j, |B i j| ≤ 1) (l c : K) (hlc : l ≠ c)\n    (hl_adj : ∀ x : K, B l x ≠ 0 ↔ x = c) (ε : ℤ) (hε : ε = 1 ∨ ε = -1) :\n    ∃ w : List K, matMutWord B w l c = ε ∧\n      (∀ u v : K, ¬((u = l ∧ v = c) ∨ (u = c ∧ v = l)) → matMutWord B w u v = B u v) ∧\n      TauCeti.diagramGraph (matMutWord B w) = TauCeti.diagramGraph B := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…Azzam-Schul (2014, Theorem 1.1).” (annotations/PaperLib/MeasureTheory/Geometric/MappingContent/MetricDifferentiationCore.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.exists_shifted_dyadic_cover",
+        "module": "PaperLib.MeasureTheory.Geometric.MappingContent.MetricDifferentiationCore"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.exists_shifted_dyadic_cover"
+          },
+          "destination": {
+            "fragment": "L780-L849",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/Geometric/MappingContent/MetricDifferentiationCore.lean"
+          },
+          "snippet": {
+            "line": 780,
+            "text": "theorem exists_shifted_dyadic_cover (k : ℕ) {a b : ℝ}\n    (hlen : b - a ≤ (1 / 6 : ℝ) * (2 : ℝ) ^ (-(k : ℤ))) :\n    ∃ (α : Bool) (j : ℤ),\n      let shift : ℝ := if α then (1 / 3 : ℝ) else 0\n      (j : ℝ) * (2 : ℝ) ^ (-(k : ℤ)) + shift ≤ a ∧\n      b ≤ ((j + 1 : ℤ) : ℝ) * (2 : ℝ) ^ (-(k : ℤ)) + shift := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

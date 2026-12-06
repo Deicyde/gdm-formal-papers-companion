@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2.5 (d-ary Unique Games, strong value, and weak value)” (annotations/PaperLib/Computability/ProbabilisticProof/UniqueGames.jsonl, line 14) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.DAryUniqueGame",
+        "module": "PaperLib.Computability.ProbabilisticProof.UniqueGames"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.DAryUniqueGame",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L545-L549",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/UniqueGames.lean"
+          },
+          "snippet": {
+            "line": 545,
+            "text": "structure DAryUniqueGame (d σ : ℕ) where\n  /-- Number of variables $|V|$. -/\n  numVars : ℕ\n  /-- List of $d$-ary permutation constraints. -/\n  constraints : List (DAryUniqueGameConstraint d numVars σ)"
+          }
+        }
+      }
+    }
+  ]
+}

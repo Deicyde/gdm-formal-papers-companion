@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Conjecture 1” (annotations/PaperLib/Combinatorics/SpectralGraph/TriangleCounting.jsonl, line 1) GDM's annotation note says: “…Bollobas-Nikiforov Conjecture 1 bounding lambda_1^2 + lambda_2^2 in terms of clique number and edges.” (annotations/PaperLib/Combinatorics/SpectralGraph/TriangleCounting.jsonl, line 1) GDM's docstring says: “…Bollobás & Nikiforov, *J. Combin. Theory Ser. B* 97 (2007), 859–865, Conjecture 1): for every `K_{r+1}`-free simple graph `G` on `n ≥ r + 1` vertices (`r ≥ 1`), the sum of squares of its two largest adjacency eigenvalues…” (annotations/PaperLib/Combinatorics/SpectralGraph/TriangleCounting.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.BollobasNikiforovCliqueFreeConjecture",
+        "module": "PaperLib.Combinatorics.SpectralGraph.TriangleCounting"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.BollobasNikiforovCliqueFreeConjecture",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L540-L545",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/SpectralGraph/TriangleCounting.lean"
+          },
+          "snippet": {
+            "line": 540,
+            "text": "def BollobasNikiforovCliqueFreeConjecture : Prop :=\n  ∀ (n : ℕ) (G : SimpleGraph (Fin n)) [DecidableRel G.Adj] (r : ℕ) (hr : 1 ≤ r) (hn : r + 1 ≤ n),\n    G.CliqueFree (r + 1) →\n      G.adjEigenvalues ⟨0, by rw [Fintype.card_fin]; omega⟩ ^ 2 +\n          G.adjEigenvalues ⟨1, by rw [Fintype.card_fin]; omega⟩ ^ 2 ≤\n        2 * (1 - 1 / (r : ℝ)) * (G.edgeFinset.card : ℝ)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note/title; box by printed label (label)"
+      }
+    }
+  }
+}

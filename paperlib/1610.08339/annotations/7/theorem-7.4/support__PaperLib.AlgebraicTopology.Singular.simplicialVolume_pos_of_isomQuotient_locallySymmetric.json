@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicTopology.Singular.simplicialVolume_pos_of_isomQuotient_locallySymmetric",
+        "module": "PaperLib.AlgebraicTopology.Singular.LocallySymmetricVolume"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicTopology.Singular.simplicialVolume_pos_of_isomQuotient_locallySymmetric"
+          },
+          "destination": {
+            "fragment": "L571-L608"
+          },
+          "snippet": {
+            "line": 571,
+            "text": "theorem simplicialVolume_pos_of_isomQuotient_locallySymmetric\n    {E F X M : Type}\n    [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]\n    [NormedAddCommGroup F] [NormedSpace ℝ F] [FiniteDimensional ℝ F]\n    [TopologicalSpace X] [T2Space X] [ChartedSpace F X] [IsManifold 𝓘(ℝ, F) ∞ X]\n    [RiemannianBundle (fun x : X ↦ TangentSpace 𝓘(ℝ, F) x)]\n    [IsContMDiffRiemannianBundle 𝓘(ℝ, F) ∞ F (fun x : X ↦ TangentSpace 𝓘(ℝ, F) x)]\n    [TopologicalSpace M] [T2Space M] [CompactSpace M] [ConnectedSpace M] [ChartedSpace E M]\n    {n : ℕ} (hn : 2 ≤ n) (hE : Module.finrank ℝ E = n) (hF : Module.finrank ℝ F = n)\n    (oM : TauCeti.HomologicalOrientation M E n)\n    (hpar : (leviCivitaConnection 𝓘(ℝ, F) X).HasParallelCurvature)\n    (hsec : ∀ (x : X) (u v : TangentSpace 𝓘(ℝ, F) x), LinearIndependent ℝ ![u, v] →\n      (leviCivitaConnection 𝓘(ℝ, F) X).sectionalCurvature\n        (isMetricCompatible_leviCivitaConnection 𝓘(ℝ, F)) x u v ≤ 0)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

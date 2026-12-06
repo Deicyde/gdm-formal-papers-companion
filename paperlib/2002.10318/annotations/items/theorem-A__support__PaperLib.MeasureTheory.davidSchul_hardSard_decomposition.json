@@ -1,0 +1,53 @@
+{
+  "id": "theorem-A",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…G. C. David and R. Schul, *Quantitative decompositions of Lipschitz mappings into metric spaces*, *Trans. Amer. Math. Soc.* **376** (2023), `doi:10.1090/tran/8930`, Theorem A): for $n \\ge 1$, $m \\in \\mathbb{N}$, and $\\gamma > 0$, there exist $M \\in \\mathbb{N}$ and $C_{\\mathrm{Lip}} \\ge 1$ such that every $1$-Lips…” (annotations/PaperLib/MeasureTheory/Geometric/MappingContent/Pillars.jsonl, line 5) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.10131, 0.83081, 0.79847, 0.0564]
+      },
+      "title": "Theorem A",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-A@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.davidSchul_hardSard_decomposition",
+        "module": "PaperLib.MeasureTheory.Geometric.MappingContent.Pillars"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.davidSchul_hardSard_decomposition"
+          },
+          "destination": {
+            "fragment": "L202-L219",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/Geometric/MappingContent/Pillars.lean"
+          },
+          "snippet": {
+            "line": 202,
+            "text": "theorem davidSchul_hardSard_decomposition {n : ℕ} (hn : 1 ≤ n) (m : ℕ) {γ : ℝ}\n    (hγ : 0 < γ) :\n    ∃ (M : ℕ) (CLip : ℝ≥0), 1 ≤ CLip ∧\n      ∀ (Y : Type u) [MetricSpace Y] [MeasurableSpace Y] [BorelSpace Y]\n        (f : EuclideanSpace ℝ (Fin (n + m)) → Y),\n        LipschitzOnWith 1 f (closedUnitCube (n + m)) →\n        μH[(n : ℝ)] (f '' closedUnitCube (n + m)) ≤ 1 →\n        ∃ (E : Fin M → Set (EuclideanSpace ℝ (Fin (n + m))))\n          (G : Set (EuclideanSpace ℝ (Fin (n + m)))),\n          G ⊆ closedUnitCube (n + m) ∧\n          (∀ i, IsHardSardSetWith n m f CLip (E i)) ∧\n          closedUnitCube (n + m) = (⋃ i, E i) ∪ G ∧\n          mappingContent n m f G < ENNReal.ofReal γ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.IceSeed.mutate",
+        "module": "PaperLib.Algebra.ClusterAlgebra.IceCluster"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.IceSeed.mutate",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L148-L149"
+          },
+          "snippet": {
+            "line": 148,
+            "text": "def mutate (s : IceSeed I K F row) (k : K) : IceSeed I K F row where\n  x := iceTupleMutation row s.x s.B k; B := TauCeti.matrixMutation row s.B k"
+          }
+        }
+      }
+    }
+  ]
+}

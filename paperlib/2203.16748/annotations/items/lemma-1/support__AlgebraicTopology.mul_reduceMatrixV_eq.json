@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicTopology.mul_reduceMatrixV_eq",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.LazyReduction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicTopology.mul_reduceMatrixV_eq"
+          },
+          "destination": {
+            "fragment": "L365-L368"
+          },
+          "snippet": {
+            "line": 365,
+            "text": "theorem mul_reduceMatrixV_eq {N : ℕ} {K : Type*} [Field K]\n    (D : Matrix (Fin N) (Fin N) K) :\n    D * reduceMatrixV D = reduceMatrix D := by"
+          }
+        }
+      }
+    }
+  ]
+}

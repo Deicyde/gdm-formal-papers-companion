@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.TropicalIntVec",
+        "module": "PaperLib.Algebra.ClusterAlgebra.YSeed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.TropicalIntVec",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L334-L334"
+          },
+          "snippet": {
+            "line": 334,
+            "text": "abbrev TropicalIntVec (J : Type*) : Type _ := J → TropicalInt"
+          }
+        }
+      }
+    }
+  ]
+}

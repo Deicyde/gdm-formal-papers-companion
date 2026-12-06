@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.PowerSeries.coe_interiorContactFinset",
+        "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.PowerSeries.coe_interiorContactFinset",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L242-L245"
+          },
+          "snippet": {
+            "line": 242,
+            "text": "theorem coe_interiorContactFinset (J : Finset I) (N : I → ℕ) (m : ℕ) :\n    (interiorContactFinset J N m : Set (I → ℕ)) = interiorContactTuples J N m := by"
+          }
+        }
+      }
+    }
+  ]
+}

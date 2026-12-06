@@ -1,0 +1,94 @@
+{
+  "id": "theorem-4.7",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…Gutiérrez–White 2018, Theorem 4.7;…” (annotations/PaperLib/AlgebraicTopology/EquivariantOperad/HomotopyEquivalence.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1707.02130v3",
+      "version": "v3",
+      "location": {
+        "page": 13,
+        "rect": [0.2037, 0.56397, 0.59259, 0.0303]
+      },
+      "title": "Theorem 4.7",
+      "sha256": "6142b913346cb4ce83f72c9abf64664430e3b755d1c4dfdb999b77b1488c1207",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.2140/agt.2018.18.2919",
+        "URL": "https://arxiv.org/abs/1707.02130v3",
+        "author": [
+          {
+            "family": "Gutiérrez",
+            "given": "Javier J"
+          },
+          {
+            "family": "White",
+            "given": "David"
+          }
+        ],
+        "id": "arxiv-1707.02130v3",
+        "issued": {
+          "date-parts": [
+            [2018]
+          ]
+        },
+        "title": "Encoding equivariant commutativity via operads"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1707.02130v3",
+        "openalex": "W2727310864"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 394556,
+          "physical_page_count": 30,
+          "region": "theorem-4.7@0",
+          "source_id": "arxiv-1707.02130v3"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "CategoryTheory.hoNInftyToTransferOrder_isEquivalence",
+        "module": "PaperLib.AlgebraicTopology.EquivariantOperad.HomotopyEquivalence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "CategoryTheory.hoNInftyToTransferOrder_isEquivalence",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L460-L464",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicTopology/EquivariantOperad/HomotopyEquivalence.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 460,
+            "text": "theorem hoNInftyToTransferOrder_isEquivalence (G : Type u) [Group G] [Finite G] :\n    (hoNInftyToTransferOrder G).IsEquivalence :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [13]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

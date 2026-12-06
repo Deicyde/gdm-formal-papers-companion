@@ -1,0 +1,80 @@
+{
+  "id": "proposition-8.1",
+  "kind": "proposition",
+  "note": "GDM's annotation names the part as: “Proposition 8.1” (annotations/PaperLib/CategoryTheory/Localization/Szymczak.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/9910171v1",
+    "version": "v1",
+    "location": {
+      "page": 21,
+      "rect": [0.2037, 0.63131, 0.60349, 0.05387]
+    },
+    "title": "Proposition 8.1",
+    "sha256": "781149fe0300f213f2ce4bfba753e48abbdb462603db049b5ebb0120e5479a12",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1090/s0002-9947-00-02488-0",
+      "URL": "https://arxiv.org/abs/math/9910171v1",
+      "author": [
+        {
+          "family": "Franks",
+          "given": "John"
+        },
+        {
+          "family": "Richeson",
+          "given": "David"
+        }
+      ],
+      "container-title": "Transactions of the American Mathematical Society",
+      "id": "arxiv-math-9910171v1",
+      "issued": {
+        "date-parts": [
+          [2000]
+        ]
+      },
+      "title": "Shift equivalence and the Conley index"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/9910171v1",
+      "openalex": "W1930538198"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 226769,
+        "physical_page_count": 23,
+        "region": "proposition-8.1@0",
+        "source_id": "arxiv-math-9910171v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/CategoryTheory/Localization/Szymczak.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [21]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

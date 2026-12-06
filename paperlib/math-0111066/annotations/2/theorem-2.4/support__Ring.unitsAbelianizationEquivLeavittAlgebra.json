@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 2.4” (annotations/PaperLib/RingTheory/SimpleRing/PurelyInfiniteK1.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Ring.unitsAbelianizationEquivLeavittAlgebra",
+        "module": "PaperLib.RingTheory.SimpleRing.PurelyInfiniteK1"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Ring.unitsAbelianizationEquivLeavittAlgebra",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L162-L166",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/SimpleRing/PurelyInfiniteK1.lean"
+          },
+          "snippet": {
+            "line": 162,
+            "text": "noncomputable def unitsAbelianizationEquivLeavittAlgebra (K : Type u) [Field K] {d : ℕ}\n    (hd : 2 ≤ d) :\n    Group.Abelianization (TauCeti.leavittAlgebra K d)ˣ ≃*\n      TauCeti.AlgebraicK1 (TauCeti.leavittAlgebra K d) :=\n  (isPurelyInfiniteSimple_leavittAlgebra K hd).unitsAbelianizationEquiv"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Matrix.quiverNorm",
+        "module": "PaperLib.Algebra.ClusterAlgebra.WeightedQuiver"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Matrix.quiverNorm",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L473-L474"
+          },
+          "snippet": {
+            "line": 473,
+            "text": "def quiverNorm (B : Matrix K K ℝ) : ℝ :=\n  (((Finset.univ : Finset (K × K)).sup fun p ↦ ‖B p.1 p.2‖₊ : ℝ≥0) : ℝ)"
+          }
+        }
+      }
+    }
+  ]
+}

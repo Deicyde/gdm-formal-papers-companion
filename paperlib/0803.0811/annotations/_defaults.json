@@ -1,0 +1,83 @@
+{
+  "id": "lemma-2",
+  "kind": "lemma",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/0803.0811v3",
+    "version": "v3",
+    "location": {
+      "page": 4,
+      "rect": [0.07625, 0.63047, 0.4183, 0.03367]
+    },
+    "title": "Lemma 2",
+    "sha256": "41bc8e1020c12d96da657e4f3b5773209e284c8bf4e440e37452b568252ccc7f",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1109/tit.2009.2016006",
+      "URL": "https://arxiv.org/abs/0803.0811v3",
+      "author": [
+        {
+          "family": "Dai",
+          "given": "Wei"
+        },
+        {
+          "family": "Milenkovic",
+          "given": "Olgica"
+        }
+      ],
+      "container-title": "IEEE Transactions on Information Theory",
+      "id": "arxiv-0803.0811v3",
+      "issued": {
+        "date-parts": [
+          [2009]
+        ]
+      },
+      "title": "Subspace Pursuit for Compressive Sensing Signal Reconstruction"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:0803.0811v3",
+      "openalex": "W2160979406"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 490677,
+        "physical_page_count": 19,
+        "region": "lemma-2@0",
+        "source_id": "arxiv-0803.0811v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Statistics/HighDimensional/SubspaceProjectionRIP.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "HochschildCohomology.normalizedTwoCocycleSub_mem_cocycles",
+        "module": "PaperLib.RingTheory.HochschildCohomology.BimoduleComplex"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "HochschildCohomology.normalizedTwoCocycleSub_mem_cocycles"
+          },
+          "destination": {
+            "fragment": "L1001-L1008"
+          },
+          "snippet": {
+            "line": 1001,
+            "text": "theorem normalizedTwoCocycleSub_mem_cocycles\n    {c : MultilinearMap (RingHom.id R) (fun _ : Fin 2 ↦ A) (CharacterBimodule ε R)}\n    (hc : c ∈ hochschildBimoduleCocycles R A (CharacterBimodule ε R) 2) :\n    normalizedTwoCocycleSub ε c ∈\n      hochschildBimoduleCocycles R A (CharacterBimodule ε R) 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

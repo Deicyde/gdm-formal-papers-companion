@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Submodule.isGradedSubmodule_top",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Submodule.isGradedSubmodule_top",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L734-L736"
+          },
+          "snippet": {
+            "line": 734,
+            "text": "theorem isGradedSubmodule_top {grad : ℕ → Submodule K M} (hgrad : DirectSum.IsInternal grad) :\n    IsGradedSubmodule grad (⊤ : Submodule K M) := by"
+          }
+        }
+      }
+    }
+  ]
+}

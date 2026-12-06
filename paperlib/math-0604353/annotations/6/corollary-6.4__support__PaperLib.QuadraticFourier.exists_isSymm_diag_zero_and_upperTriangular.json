@@ -1,0 +1,55 @@
+{
+  "id": "corollary-6.4",
+  "kind": "corollary",
+  "note": "GDM's annotation names the part as: “Appendix A, Corollary 6.4 & proof of Theorem 2.3 (Zero-diagonal alternating extension)” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/SymplecticSignPoly.jsonl, line 8) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 16,
+        "rect": [0.11438, 0.09259, 0.74183, 0.12205]
+      },
+      "title": "Corollary 6.4",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-6.4@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.exists_isSymm_diag_zero_and_upperTriangular",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.SymplecticSignPoly"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.exists_isSymm_diag_zero_and_upperTriangular",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L224-L320",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Additive/QuadraticFourier/SymplecticSignPoly.lean"
+          },
+          "snippet": {
+            "line": 224,
+            "text": "theorem exists_isSymm_diag_zero_and_upperTriangular {n : ℕ}\n    {S : Matrix (Fin n) (Fin n) (ZMod 2)} (hS : S.IsSymm) :\n    ∃ B A : Matrix (Fin n) (Fin n) (ZMod 2),\n      B.IsSymm ∧ (∀ i, B i i = 0) ∧ B = A + A.transpose ∧\n        ∀ x : Fin n → ZMod 2, dotProduct x (Matrix.diag S) = 0 → B.mulVec x = S.mulVec x := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [16]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

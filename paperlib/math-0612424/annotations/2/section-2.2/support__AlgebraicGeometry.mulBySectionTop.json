@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation note says: “…Yuan 2008, Section 2.2).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/SmallSectionSequence.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.mulBySectionTop",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.SmallSectionSequence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.mulBySectionTop",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L234-L236",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/SmallSectionSequence.lean"
+          },
+          "snippet": {
+            "line": 234,
+            "text": "@[expose] noncomputable def mulBySectionTop (M B : InvertibleSheaf X) (s : Γ(B.obj, ⊤)) :\n    Γ((M.tensorProduct B.dual).obj, ⊤) →ₗ[Γ(X, ⊤)] Γ(M.obj, ⊤) :=\n  ((Scheme.Modules.sectionsFunctor ⊤).map (mulBySectionHom M B s)).hom",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

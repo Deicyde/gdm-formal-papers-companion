@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.IsLinearlyBounded",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.FlagValuationFiltration"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.IsLinearlyBounded",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L492-L494"
+          },
+          "snippet": {
+            "line": 492,
+            "text": "def IsLinearlyBounded (L : NormFilteredGradedAlgebra K A) : Prop :=\n  ∃ C : ℝ, 0 ≤ C ∧ ∀ m : ℕ, 1 ≤ m →\n    ∀ x ∈ L.integralSections m, x ≠ 0 → Real.exp (-m * C) ≤ L.sectionNorm m x"
+          }
+        }
+      }
+    }
+  ]
+}

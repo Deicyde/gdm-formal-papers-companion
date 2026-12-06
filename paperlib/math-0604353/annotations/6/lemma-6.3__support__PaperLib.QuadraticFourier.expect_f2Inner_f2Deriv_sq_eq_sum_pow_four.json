@@ -1,0 +1,55 @@
+{
+  "id": "lemma-6.3",
+  "kind": "lemma",
+  "note": "GDM's annotation names the part as: “Appendix A, Lemma 6.3” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/DerivativeFourier.jsonl, line 6) GDM relates the paper to it by broadMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 15,
+        "rect": [0.11438, 0.61111, 0.74183, 0.0665]
+      },
+      "title": "Lemma 6.3",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-6.3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.expect_f2Inner_f2Deriv_sq_eq_sum_pow_four",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.DerivativeFourier"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.expect_f2Inner_f2Deriv_sq_eq_sum_pow_four",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L531-L541",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Additive/QuadraticFourier/DerivativeFourier.lean"
+          },
+          "snippet": {
+            "line": 531,
+            "text": "theorem expect_f2Inner_f2Deriv_sq_eq_sum_pow_four {n : ℕ}\n    (f g : (Fin n → ZMod 2) → ℝ) :\n    (𝔼 x : Fin n → ZMod 2, f2Inner (f2Deriv x f) (f2Deriv x g) ^ 2) =\n      ∑ α : Fin n → ZMod 2, f2Fourier (f * g) α ^ 4 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [15]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Romano–Wolf (2007) Algorithm 2.1 step-down rejection set for `k`-FWER control given test statistics `T : ι → ℝ` and critical-value function `c : Finset ι → ℝ`.” (annotations/PaperLib/Statistics/MultipleTesting/RomanoWolf.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Statistics.romanoWolfRejectionSet",
+        "module": "PaperLib.Statistics.MultipleTesting.RomanoWolf"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Statistics.romanoWolfRejectionSet"
+          },
+          "destination": {
+            "fragment": "L360-L362"
+          },
+          "snippet": {
+            "line": 360,
+            "text": "noncomputable def romanoWolfRejectionSet (k : ℕ) (T : ι → ℝ) (c : Finset ι → ℝ) : Finset ι :=\n  let R₁ := Finset.univ.filter fun i ↦ c Finset.univ < T i\n  if #R₁ < k then R₁ else romanoWolfLoop k T c R₁"
+          }
+        }
+      }
+    }
+  ]
+}

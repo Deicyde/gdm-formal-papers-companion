@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, Definition 2.2” (annotations/PaperLib/Algebra/ClusterAlgebra/Generalized.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.GeneralizedClusterSeed.mutate",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Generalized"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.GeneralizedClusterSeed.mutate",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L607-L611"
+          },
+          "snippet": {
+            "line": 607,
+            "text": "def mutate (s : GeneralizedClusterSeed K F) (k : K) : GeneralizedClusterSeed K F where\n  x := generalizedTupleMutation s.r s.z s.x s.B k\n  B := generalizedMatrixMutation s.r s.B k\n  r := s.r\n  z := s.z"
+          }
+        }
+      }
+    }
+  ]
+}

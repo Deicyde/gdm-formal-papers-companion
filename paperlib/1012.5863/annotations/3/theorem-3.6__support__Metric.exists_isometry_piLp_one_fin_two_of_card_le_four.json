@@ -1,0 +1,91 @@
+{
+  "id": "theorem-3.6",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…Meckes 2013, Theorem 3.6(4)).” (annotations/PaperLib/Geometry/MetricMagnitude/EuclideanL1.jsonl, line 6) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1012.5863v5",
+      "version": "v5",
+      "location": {
+        "page": 14,
+        "rect": [0.14379, 0.69613, 0.71242, 0.17088]
+      },
+      "title": "Theorem 3.6",
+      "sha256": "c3009355fa5b46cc678639d0e776ff515e47659bef6c2435b3a3a28f2f1c4638",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1007/s11117-012-0202-8",
+        "URL": "https://arxiv.org/abs/1012.5863v5",
+        "author": [
+          {
+            "family": "Meckes",
+            "given": "Mark W."
+          }
+        ],
+        "container-title": "Positivity",
+        "id": "arxiv-1012.5863v5",
+        "issued": {
+          "date-parts": [
+            [2012]
+          ]
+        },
+        "title": "Positive definite metric spaces"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1012.5863v5",
+        "openalex": "W2029012087"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 298339,
+          "physical_page_count": 22,
+          "region": "theorem-3.6@0",
+          "source_id": "arxiv-1012.5863v5"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "Metric.exists_isometry_piLp_one_fin_two_of_card_le_four",
+        "module": "PaperLib.Geometry.MetricMagnitude.EuclideanL1"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Metric.exists_isometry_piLp_one_fin_two_of_card_le_four",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L649-L660",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Geometry/MetricMagnitude/EuclideanL1.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 649,
+            "text": "theorem exists_isometry_piLp_one_fin_two_of_card_le_four (X : Type*) [MetricSpace X] [Fintype X]\n    (hcard : Fintype.card X ≤ 4) :\n    ∃ f : X → PiLp 1 (fun _ : Fin 2 ↦ ℝ), Isometry f := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [14]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

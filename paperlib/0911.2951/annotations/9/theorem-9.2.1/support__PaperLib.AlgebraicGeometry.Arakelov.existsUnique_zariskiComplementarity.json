@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.Arakelov.existsUnique_zariskiComplementarity",
+        "module": "PaperLib.AlgebraicGeometry.Arithmetic.Arakelov.ArithmeticSurfaceZariski"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.Arakelov.existsUnique_zariskiComplementarity"
+          },
+          "destination": {
+            "fragment": "L703-L777"
+          },
+          "snippet": {
+            "line": 703,
+            "text": "theorem existsUnique_zariskiComplementarity {m : ℕ} {M : Matrix (Fin m) (Fin m) ℝ}\n    (hSymm : M.IsSymm)\n    (hNegDef : ∀ x : Fin m → ℝ, x ≠ 0 → x ⬝ᵥ (M *ᵥ x) < 0)\n    (d : Fin m → ℝ) :\n    ∃! c : Fin m → ℝ,\n      (∀ i, 0 ≤ c i) ∧\n      (∀ i, 0 ≤ d i - (M *ᵥ c) i) ∧\n      (∀ i, c i * (d i - (M *ᵥ c) i) = 0) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

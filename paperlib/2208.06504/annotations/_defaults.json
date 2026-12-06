@@ -1,0 +1,77 @@
+{
+  "id": "theorem-6.16",
+  "kind": "theorem",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2208.06504v2",
+    "version": "v2",
+    "location": {
+      "page": 29,
+      "rect": [0.11438, 0.4798, 0.77124, 0.15825]
+    },
+    "title": "Theorem 6.16",
+    "sha256": "bd6c1a0081aa924534eab7a42d703d6e03b5c77c9cc1193b119e7d3642a0ada2",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1142/s1793042124500945",
+      "URL": "https://arxiv.org/abs/2208.06504v2",
+      "author": [
+        {
+          "family": "Groen",
+          "given": "Steven R."
+        }
+      ],
+      "container-title": "International Journal of Number Theory",
+      "id": "arxiv-2208.06504v2",
+      "issued": {
+        "date-parts": [
+          [2024]
+        ]
+      },
+      "title": "Powers of the Cartier operator on Artin–Schreier covers"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2208.06504v2",
+      "openalex": "W4395674970"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 388850,
+        "physical_page_count": 36,
+        "region": "theorem-6.16@0",
+        "source_id": "arxiv-2208.06504v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/FieldTheory/FunctionField/GroenBound.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [29]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.smallIntegralSections",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.ConcaveTransform"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.smallIntegralSections"
+          },
+          "destination": {
+            "fragment": "L662-L664"
+          },
+          "snippet": {
+            "line": 662,
+            "text": "@[expose] def smallIntegralSections (L : NormFilteredGradedAlgebra K A) (m : ℕ) :\n    Set (L.series m) :=\n  L.thresholdIntegral m 0"
+          }
+        }
+      }
+    }
+  ]
+}

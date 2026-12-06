@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Mahmoudi et al. (2011) Lemma 3.1 (`Fintype.card V = 2 * h`).” (annotations/PaperLib/RingTheory/StanleyReisner/VeryWellCovered.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.isCohenMacaulayGraph_iff_exists_isVeryWellCoveredPartition_of_card",
+        "module": "PaperLib.RingTheory.StanleyReisner.VeryWellCovered"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.isCohenMacaulayGraph_iff_exists_isVeryWellCoveredPartition_of_card",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1083-L1091"
+          },
+          "snippet": {
+            "line": 1083,
+            "text": "theorem isCohenMacaulayGraph_iff_exists_isVeryWellCoveredPartition_of_card [Fintype V]\n    (k : Type v) [Field k] {G : SimpleGraph V} {h : ℕ} (hvwc : G.IsVeryWellCovered)\n    (hcard : Fintype.card V = 2 * h) :\n    G.IsCohenMacaulayGraph k ↔ ∃ e : Fin h ⊕ Fin h ≃ V, G.IsVeryWellCoveredPartition e := by"
+          }
+        }
+      }
+    }
+  ]
+}

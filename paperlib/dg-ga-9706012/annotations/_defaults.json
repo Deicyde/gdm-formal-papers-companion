@@ -1,0 +1,77 @@
+{
+  "id": "section-1",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “Sections 1--2” (annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/dg-ga/9706012v4",
+    "version": "v4",
+    "location": {
+      "page": 2,
+      "rect": [0.1841, 0.20539, 0.61874, 0.01936]
+    },
+    "title": "Section 1",
+    "sha256": "82cbb79d0ef9910784bb876e0ef42040e3fc060f7aa0ff0ad27b405c68607d0d",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.2140/gt.1999.3.369",
+      "URL": "https://arxiv.org/abs/dg-ga/9706012v4",
+      "author": [
+        {
+          "family": "Hutchings",
+          "given": "Michael"
+        },
+        {
+          "family": "Lee",
+          "given": "Yi-Jen"
+        }
+      ],
+      "container-title": "Geometry & Topology",
+      "id": "arxiv-dg-ga-9706012v4",
+      "issued": {
+        "date-parts": [
+          [1999]
+        ]
+      },
+      "title": "Circle-valued Morse theory and Reidemeister torsion"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:dg-ga/9706012v4",
+      "openalex": "W2136769398"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 247103,
+        "physical_page_count": 28,
+        "region": "section-1@0",
+        "source_id": "arxiv-dg-ga-9706012v4"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

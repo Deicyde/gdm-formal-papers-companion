@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2.2 (Degree-d influence of variables)” (annotations/PaperLib/Computability/ProbabilisticProof/ProductInfluence.jsonl, line 14) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "BooleanFunction.lowDegCoordInf",
+        "module": "PaperLib.Computability.ProbabilisticProof.ProductInfluence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "BooleanFunction.lowDegCoordInf",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1110-L1112"
+          },
+          "snippet": {
+            "line": 1110,
+            "text": "def lowDegCoordInf (d : ℕ) (i : ι) (f : (ι → Bool) → ℝ) : ℝ := by\n  classical\n  exact ∑ S ∈ univ.filter (fun S : Finset ι ↦ i ∈ S ∧ S.card ≤ d), fourierCoeff f S ^ 2"
+          }
+        }
+      }
+    }
+  ]
+}

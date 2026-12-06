@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…Green–Tao Proposition 4.3)…” (annotations/PaperLib/Dynamics/NilfactorGowers/WeylDichotomy.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AddCircle.avg_progression_pigeonhole",
+        "module": "PaperLib.Dynamics.NilfactorGowers.WeylDichotomy"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddCircle.avg_progression_pigeonhole"
+          },
+          "destination": {
+            "fragment": "L488-L640"
+          },
+          "snippet": {
+            "line": 488,
+            "text": "theorem avg_progression_pigeonhole {N P N' : ℕ} {δ : ℝ} (hP1 : 1 ≤ P) (hN'1 : 1 ≤ N')\n    (hδ0 : 0 < δ) (hδ1 : δ ≤ 1) (hPN'_le : ((P * N' : ℕ) : ℝ) ≤ δ * (N : ℝ) / 8)\n    {f : ℤ → ℂ} (hf : ∀ n : ℤ, ‖f n‖ ≤ 1)\n    (hsum : δ ≤ ‖(N : ℂ)⁻¹ * ∑ n ∈ Finset.Icc 1 N, f (n : ℤ)‖) :\n    ∃ n₀ : ℤ, n₀.natAbs ≤ N ∧\n      (7 / 8) * δ ≤ ‖(N' : ℂ)⁻¹ * ∑ m ∈ Finset.Icc 1 N', f (n₀ + (m : ℤ) * (P : ℤ))‖ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

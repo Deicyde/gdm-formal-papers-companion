@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PadicInt.ascPochhammer_eval_mul_moritaGamma",
+        "module": "PaperLib.NumberTheory.Padics.MoritaPochhammer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PadicInt.ascPochhammer_eval_mul_moritaGamma"
+          },
+          "destination": {
+            "fragment": "L332-L349"
+          },
+          "snippet": {
+            "line": 332,
+            "text": "theorem ascPochhammer_eval_mul_moritaGamma {a : ℤ_[p]} {n : ℕ}\n    (ha : ∀ k < n, ¬ (p : ℤ_[p]) ∣ a + (k : ℤ_[p])) :\n    (ascPochhammer ℤ_[p] n).eval a * moritaGamma (p := p) a =\n      (-1 : ℤ_[p]) ^ n * moritaGamma (p := p) (a + (n : ℤ_[p])) := by"
+          }
+        }
+      }
+    }
+  ]
+}

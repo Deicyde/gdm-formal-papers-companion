@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Sections 2--4” (annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl, line 1) GDM relates the paper to it by relatedMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.outputPolyTimeEnumerable_of_computableInPolyTime",
+        "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.outputPolyTimeEnumerable_of_computableInPolyTime",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L499-L506",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean"
+          },
+          "snippet": {
+            "line": 499,
+            "text": "theorem outputPolyTimeEnumerable_of_computableInPolyTime {α αΓ : Type}\n    {ea : α → List αΓ} {f : α → List (List Bool)}\n    (hf : ComputableInPolyTime ea encodeBitChunks f) :\n    OutputPolyTimeEnumerable ea (fun x ↦ (f x).toFinset) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

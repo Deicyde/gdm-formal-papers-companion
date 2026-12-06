@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Topology.stdClosedBallHomeomorphStdSimplex_mem_boundary_iff",
+        "module": "PaperLib.Topology.CWComplex.EquivariantTriangulationLift"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Topology.stdClosedBallHomeomorphStdSimplex_mem_boundary_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L167-L188"
+          },
+          "snippet": {
+            "line": 167,
+            "text": "theorem stdClosedBallHomeomorphStdSimplex_mem_boundary_iff (k : ℕ)\n    (u : EquivariantCW.StdClosedBall k) :\n    ‖(u : EuclideanSpace ℝ (Fin (k + 1)))‖ = 1 ↔\n      ∃ i : Fin (k + 2), (stdClosedBallHomeomorphStdSimplex k u).weights i = 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

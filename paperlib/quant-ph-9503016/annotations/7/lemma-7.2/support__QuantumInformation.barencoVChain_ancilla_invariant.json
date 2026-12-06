@@ -1,0 +1,57 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 7.2 and Lemma 7.3 unitary correctness, ancilla invariance, gate-count bounds, and controlled-lifting semantics” (annotations/PaperLib/LinearAlgebra/QuantumInformation/BarencoDecomposition.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 18,
+        "rect": [0.14924, 0.59007, 0.71351, 0.04966]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7.2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 19,
+        "rect": [0.14924, 0.1069, 0.71242, 0.04798]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7.2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "QuantumInformation.barencoVChain_ancilla_invariant",
+        "module": "PaperLib.LinearAlgebra.QuantumInformation.BarencoDecomposition"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumInformation.barencoVChain_ancilla_invariant",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L385-L393"
+          },
+          "snippet": {
+            "line": 385,
+            "text": "theorem barencoVChain_ancilla_invariant {n : ℕ} {cs : List (Fin n)} {t : Fin n}\n    {ancs : List (Fin n)} (hcs_len : 3 ≤ cs.length) (hancs_len : ancs.length = cs.length - 2)\n    (hancs_nodup : ancs.Nodup) (ht_cs : t ∉ cs) (ht_ancs : t ∉ ancs)\n    (hdisj : ∀ c ∈ cs, c ∉ ancs) (x : Fin n → Bool) {a : Fin n} (ha : a ∈ ancs) :\n    elemCircuitEquiv (barencoVChain cs t ancs) x a = x a := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

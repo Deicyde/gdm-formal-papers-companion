@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Romano–Wolf (2007) Theorem 2.1 with quantile critical values**: when critical values are calibrated as `(1 - α)`-quantiles `c K = (ν.map fun y ↦ descOrderStat (fun i : K…” (annotations/PaperLib/Statistics/MultipleTesting/RomanoWolf.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Statistics.kFWER_romanoWolfRejectionSet_quantile_le",
+        "module": "PaperLib.Statistics.MultipleTesting.RomanoWolf"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Statistics.kFWER_romanoWolfRejectionSet_quantile_le"
+          },
+          "destination": {
+            "fragment": "L674-L702"
+          },
+          "snippet": {
+            "line": 674,
+            "text": "theorem kFWER_romanoWolfRejectionSet_quantile_le {𝒳 Ω : Type*} [MeasurableSpace 𝒳]\n    [MeasurableSpace Ω] (H : ι → Set (Measure 𝒳)) (μ : Measure 𝒳) [IsProbabilityMeasure μ]\n    (ν : Measure Ω) [IsProbabilityMeasure ν] {k : ℕ} (hk₁ : 1 ≤ k)\n    (T : 𝒳 → ι → ℝ) (hT : Measurable T) (S : Ω → ι → ℝ) (hS : Measurable S)\n    {α : ℝ} (hα₀ : 0 < α) (hα₁ : α < 1)\n    (hcdf :\n      cdf (ν.map fun y ↦ descOrderStat (fun i : trueNulls H μ ↦ S y i.1) k)\n          ((ν.map fun y ↦ descOrderStat (fun i : trueNulls H μ ↦ S y i.1) k).quantile (1 - α)) ≤\n        cdf (μ.map fun x ↦ descOrderStat (fun i : trueNulls H μ ↦ T x i.1) k)\n          ((ν.map fun y ↦ descOrderStat (fun i : trueNulls H μ ↦ S y i.1) k).quantile\n            (1 - α))) :\n    kFWER H μ k (fun x ↦ romanoWolfRejectionSet k (T x)\n      fun K ↦ (ν.map fun y ↦ descOrderStat (fun i : K ↦ S y i.1) k).quantile (1 - α)) ≤ α := by"
+          }
+        }
+      }
+    }
+  ]
+}

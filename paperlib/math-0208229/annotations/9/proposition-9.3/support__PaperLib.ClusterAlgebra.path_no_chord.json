@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Proposition 9.3, degree-2 interior-branch tree-extension reduction with leaf endpoint)” (annotations/PaperLib/Algebra/ClusterAlgebra/Deg2BranchZero.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.path_no_chord",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Deg2BranchZero"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.path_no_chord"
+          },
+          "destination": {
+            "fragment": "L146-L171",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Deg2BranchZero.lean"
+          },
+          "snippet": {
+            "line": 146,
+            "text": "theorem path_no_chord {V : Type*} {T : SimpleGraph V} (hTree : T.IsTree) {m : ℕ}\n    (p : Fin (m + 1) → V) (hp_inj : Function.Injective p)\n    (hstep : ∀ i : Fin m, T.Adj (p i.castSucc) (p i.succ))\n    {i j : Fin (m + 1)} (hadj : T.Adj (p i) (p j)) :\n    i.val + 1 = j.val ∨ j.val + 1 = i.val := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

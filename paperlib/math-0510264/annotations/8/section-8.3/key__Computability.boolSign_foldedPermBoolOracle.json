@@ -1,0 +1,29 @@
+{
+  "note": "GDM's annotation names the part as: “Section 8.3 (Sign identity for folded and permuted Boolean oracles)” (annotations/PaperLib/Computability/ProbabilisticProof/LongCodeComposition.jsonl, line 5) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.boolSign_foldedPermBoolOracle",
+        "module": "PaperLib.Computability.ProbabilisticProof.LongCodeComposition"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.boolSign_foldedPermBoolOracle",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L87-L98",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/LongCodeComposition.lean"
+          },
+          "snippet": {
+            "line": 87,
+            "text": "theorem boolSign_foldedPermBoolOracle {σ : ℕ} (hσ : 1 ≤ σ) (F : (Fin σ → Bool) → Bool)\n    (π : Equiv.Perm (Fin σ)) (z : Fin σ → Bool) :\n    CommunicationComplexity.boolSign (foldedPermBoolOracle hσ F π z) =\n      BooleanFunction.permBoolFun π\n        (BooleanFunction.foldBoolFun ⟨0, hσ⟩ (fun x ↦ CommunicationComplexity.boolSign (F x)))\n        z := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

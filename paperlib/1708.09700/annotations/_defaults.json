@@ -1,0 +1,76 @@
+{
+  "kind": "conjecture",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1708.09700v4",
+    "version": "v4",
+    "sha256": "1f8ea69da1e26d3e84665acf6b102914bf710176471d34eadaaa456588347f8d",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/j.laa.2018.02.009",
+      "URL": "https://arxiv.org/abs/1708.09700v4",
+      "author": [
+        {
+          "family": "Kloster",
+          "given": "Kyle"
+        },
+        {
+          "family": "Král'",
+          "given": "Daniel"
+        },
+        {
+          "family": "Sullivan",
+          "given": "Blair D."
+        }
+      ],
+      "container-title": "Linear Algebra and its Applications",
+      "id": "arxiv-1708.09700v4",
+      "issued": {
+        "date-parts": [
+          [2018]
+        ]
+      },
+      "title": "Walk entropy and walk-regularity"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1708.09700v4",
+      "openalex": "W2753055716"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 126166,
+        "physical_page_count": 7,
+        "source_id": "arxiv-1708.09700v4"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "def"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/SpectralGraph/WalkEntropy.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring/title; box by printed label (label)"
+      }
+    }
+  }
+}

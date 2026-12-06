@@ -1,0 +1,51 @@
+{
+  "note": "GDM's docstring says: “…Bellec–Shen (2022), Theorem 1 (Rademacher differentiability)**: for `0 < n`, `0 < μ`, and convex differentiable `ρ` with bounded `1`-Lipschitz `deriv ρ`, `(ε, G)…” (annotations/PaperLib/Statistics/HighDimensional/MEstimator/SmoothedDerivatives.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.14379, 0.40657, 0.75708, 0.14646]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 27,
+        "rect": [0.14379, 0.13889, 0.75708, 0.13636]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ProbabilityTheory.ae_differentiableAt_ridgeMEstimator",
+        "module": "PaperLib.Statistics.HighDimensional.MEstimator.SmoothedDerivatives"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ProbabilityTheory.ae_differentiableAt_ridgeMEstimator"
+          },
+          "destination": {
+            "fragment": "L230-L238"
+          },
+          "snippet": {
+            "line": 230,
+            "text": "theorem ae_differentiableAt_ridgeMEstimator {n p : ℕ} (hn : 0 < n) {ρ : ℝ → ℝ} {μ M : ℝ}\n    (hμ : 0 < μ) (hconv : ConvexOn ℝ Set.univ ρ) (hdiff : Differentiable ℝ ρ)\n    (hlip : LipschitzWith 1 (deriv ρ)) (hM : ∀ x, |deriv ρ x| ≤ M) :\n    open scoped Matrix.Norms.Frobenius in\n    ∀ᵐ z : EuclideanSpace ℝ (Fin n) × Matrix (Fin n) (Fin p) ℝ ∂volume,\n      DifferentiableAt ℝ (fun z' : EuclideanSpace ℝ (Fin n) × Matrix (Fin n) (Fin p) ℝ ↦\n        ridgeMEstimator ρ μ z'.2 z'.1) z :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

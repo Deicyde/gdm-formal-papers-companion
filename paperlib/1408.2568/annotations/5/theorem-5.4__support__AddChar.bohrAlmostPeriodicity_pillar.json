@@ -1,0 +1,48 @@
+{
+  "id": "theorem-5.4",
+  "note": "GDM's docstring says: “…Schoen–Sisask 2016, *Forum Math. Sigma* 4, e5, Theorem 5.4;…” (annotations/PaperLib/Combinatorics/Additive/AlmostPeriodicity.jsonl, line 2) GDM relates the paper to it by relatedMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 14,
+        "rect": [0.13341, 0.14173, 0.75336, 0.08551]
+      },
+      "title": "Theorem 5.4",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-5.4@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "AddChar.bohrAlmostPeriodicity_pillar",
+        "module": "PaperLib.Combinatorics.Additive.AlmostPeriodicity"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddChar.bohrAlmostPeriodicity_pillar"
+          },
+          "destination": {
+            "fragment": "L952-L1020"
+          },
+          "snippet": {
+            "line": 952,
+            "text": "theorem bohrAlmostPeriodicity_pillar {ε : ℝ} (hε : 0 < ε) :\n    ∃ C : ℝ, 1 ≤ C ∧ ∀ {G : Type*} [AddCommGroup G] [Fintype G]\n      {B B' : BohrSpec G}, B.IsRegular → B'.IsRegular → B' ≤ B →\n      (∀ ψ ∈ B.freq, B.width ψ ≤ 2) →\n      ∀ {d₁ d₂ : ℝ}, 0 ≤ d₁ → 0 ≤ d₂ →\n      ∀ {M₁ M₂ : Finset G}, M₁ ⊆ B.toFinset → M₂ ⊆ B'.toFinset →\n      (2 : ℝ) ^ (-d₁) ≤ (#M₁ : ℝ) / (#B.toFinset : ℝ) →\n      (2 : ℝ) ^ (-d₂) ≤ (#M₂ : ℝ) / (#B'.toFinset : ℝ) →\n      ∀ (S : Finset G), #S ≤ 2 * #B.toFinset →\n      ∃ B'' : BohrSpec G, B''.IsRegular ∧ B'' ≤ B' ∧\n        B''.rank ≤ B'.rank + ⌈C * d₁ ^ 3 * d₂⌉₊ ∧\n        Real.exp (-C * (d₁ ^ 3 * d₂ + (B'.rank : ℝ)) *\n          (1 + d₁ + d₂ + Real.log (B'.rank : ℝ))) * (#B'.toFinset : ℝ) ≤\n          (#B''.toFinset : ℝ) ∧\n  …"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [14]
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Geometry.SmoothOrbifoldChartEmbedding.isOpen_range",
+        "module": "PaperLib.Geometry.Orbifold.Bundle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Geometry.SmoothOrbifoldChartEmbedding.isOpen_range"
+          },
+          "destination": {
+            "fragment": "L276-L279"
+          },
+          "snippet": {
+            "line": 276,
+            "text": "theorem isOpen_range {C₁' : OrbifoldChart.{u, v₁} X dim₁}\n    {C₂' : OrbifoldChart.{u, v₂} X dim₁} (f : SmoothOrbifoldChartEmbedding C₁' C₂') :\n    IsOpen (Set.range f) :="
+          }
+        }
+      }
+    }
+  ]
+}

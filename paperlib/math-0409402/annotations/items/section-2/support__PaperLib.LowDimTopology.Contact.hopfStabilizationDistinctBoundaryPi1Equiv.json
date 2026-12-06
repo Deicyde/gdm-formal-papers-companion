@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2 (stabilization does not change the manifold)” (annotations/PaperLib/LowDimTopology/Contact/BennequinGirouxOpenBook/OpenBookStabilization.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.LowDimTopology.Contact.hopfStabilizationDistinctBoundaryPi1Equiv",
+        "module": "PaperLib.LowDimTopology.Contact.BennequinGirouxOpenBook.OpenBookStabilization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.LowDimTopology.Contact.hopfStabilizationDistinctBoundaryPi1Equiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L873-L1032"
+          },
+          "snippet": {
+            "line": 873,
+            "text": "def hopfStabilizationDistinctBoundaryPi1Equiv {g k : ℕ} (OB : AbstractOpenBook g (k + 1))\n    (s : HopfStabilizationSign) (j₀ : Fin (k + 1)) (a : Fin (2 * g + (k + 1)) → ℤ)\n    (ha_pair :\n      Multiplicative.toAdd (freeGroupAb (2 * g + (k + 1)) (OB.boundaryLoops j₀)) ⬝ᵥ a = 1)\n    (w₀ : AnchoredWord (2 * g + (k + 1)))\n    (haw₀ : a ⬝ᵥ Multiplicative.toAdd (freeGroupAb (2 * g + (k + 1)) w₀.toWord) = 1)\n    (hw₀_fix : OB.monodromy w₀.toWord = w₀.toWord)\n    (hτ_compat : TauCeti.KnotTheory.IsUnimodularSeifertMatrix OB.seifertMatrix →\n      Multiplicative.toAdd (freeGroupAb (2 * g + (k + 1)) (OB.boundaryTwists j₀)) =\n        OB.seifertMatrixᵀ⁻¹ *ᵥ a)\n    (h_disj : ∀ j : Fin k,\n      dehnTwistShear s a w₀ 1\n          (FreeGroup.map Fin.castSucc (OB.boundaryLoops (j₀.succAbove j))) =\n        FreeGroup.map Fin.castSucc (OB.boundaryLoops (j₀.succAbove j))) :\n    abstractOpenBookPi1\n        (hopfStabilizationDistinctBoundary OB s j₀ a ha_pair w₀ haw₀ hτ_compat h_disj) ≃*\n      abstractOpenBookPi1 OB := by\n  let r := 2 * g + (k + 1)\n  let e₂ : Fin (r + 1) ≃ Fin (2 * (g + 1) + k) := finCongr (by omega)\n  let OB' := hopfStabilizationDistinctBoundary OB s j₀ a ha_pair w₀ haw₀ hτ_compat h_disj\n  let M := murasugiExtMonodromy OB.monodromy (OB.boundaryTwists j₀)\n  let T := dehnTwistShear s a w₀ 1\n  let cong := FreeGroup.freeGroupCongr e₂\n  let t : FreeGroup (Fin (r + 1)) := FreeGroup.of (Fin.last r)\n  let ι : FreeGroup (Fin r) →* FreeGroup (Fin (2 * (g + 1) + k)) :=\n    cong.toMonoidHom.comp (FreeGroup.map Fin.castSucc)\n  let p : FreeGroup (Fin (2 * (g + 1) + k)) →* FreeGroup (Fin r) :=\n    (dropLastHom r).comp cong.symm.toMonoidHom\n  let q : FreeGroup (Fin r) →* abstractOpenBookPi1 OB :=\n    QuotientGroup.mk' (abstractOpenBookRelSubgroup OB)\n  let q' : FreeGroup (Fin (2 * (g + 1) + k)) →* abstractOpenBookPi1 OB' :=\n    QuotientGroup.mk' (abstractOpenBookRelSubgroup OB')\n  have ht_ker : cong t ∈ abstractOpenBookRelSubgroup OB' := by\n    let xw := cong (FreeGroup.map Fin.castSucc w₀.toWord)\n    have hrel : OB'.monodromy xw * xw⁻¹ ∈ abstractOpenBookRelSubgroup OB' :=\n      Subgroup.subset_normalClosure (Or.inl ⟨xw, rfl⟩)\n    have hmon_xw : OB'.monodromy xw = xw * cong t ^ (-s.selfLinking) := by\n      have hsymm : cong.symm xw = FreeGroup.map Fin.castSucc w₀.toWord :=\n        MulEquiv.symm_apply_apply cong _\n      change cong (T (M (cong.symm xw))) = _\n      rw [hsymm, murasugiExtMonodromy_castSucc, hw₀_fix,\n        dehnTwistShear_castSucc_toWord s a w₀ (fun hc ↦ by\n          rw [hc, AnchoredWord.toWord_one, map_one, toAdd_one, dotProduct_zero] at haw₀\n          exact absurd haw₀ (by decide))]\n      simp only [map_mul, map_zpow, mul_one, xw, t]\n      rfl\n    rw [hmon_xw, mul_assoc] at hrel\n    have hconj := (abstractOpenBookRelSubgroup_normal OB').conj_mem _ hrel xw⁻¹\n    have hpow' : cong t ^ (-s.selfLinking) ∈ abstractOpenBookRelSubgroup OB' := by\n      simpa [mul_assoc] using hconj\n    cases s with\n    | pos => simpa using hpow'\n    | neg =>\n      have hneg : (cong t)⁻¹ ∈ abstractOpenBookRelSubgroup OB' := by simpa using hpow'\n      simpa using (abstractOpenBookRelSubgroup OB').inv_mem hneg\n  have hqt : q' (cong t) = 1 := (QuotientGroup.eq_one_iff _).mpr ht_ker\n  have hq'_T : ∀ z : FreeGroup (Fin (r + 1)), q' (cong (T z)) = q' (cong z) :=\n    hom_dehnTwistShear_eq_of_last_eq_one (q'.comp cong.toMonoidHom) hqt s a w₀ 1\n  have hι_le : abstractOpenBookRelSubgroup OB ≤ (abstractOpenBookRelSubgroup OB').comap ι := by\n    have : ((abstractOpenBookRelSubgroup OB').comap ι).Normal :=\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

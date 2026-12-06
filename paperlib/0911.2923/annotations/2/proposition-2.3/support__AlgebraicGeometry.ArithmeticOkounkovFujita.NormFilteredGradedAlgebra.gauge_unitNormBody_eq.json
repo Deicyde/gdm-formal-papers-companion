@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.gauge_unitNormBody_eq",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.MinkowskiSandwich"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.gauge_unitNormBody_eq"
+          },
+          "destination": {
+            "fragment": "L225-L246"
+          },
+          "snippet": {
+            "line": 225,
+            "text": "theorem gauge_unitNormBody_eq (L : NormFilteredGradedAlgebra K A) (m : ℕ)\n    (v : EuclideanSpace ℝ (Fin (Module.finrank ℚ K * Module.finrank K (L.series m)))) :\n    gauge (L.unitNormBody m : Set _) v = L.euclideanNorm m v := by"
+          }
+        }
+      }
+    }
+  ]
+}

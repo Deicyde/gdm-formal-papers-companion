@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Gélinas's Theorem 1.10** (Adv.…” (annotations/PaperLib/RepresentationTheory/ArtinAlgebra/DeloopingLevel/Adjunction.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.FGModuleCat.deloopingLevel_le_natCast_iff_retract_loop_suspension",
+        "module": "PaperLib.RepresentationTheory.ArtinAlgebra.DeloopingLevel.Adjunction"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.FGModuleCat.deloopingLevel_le_natCast_iff_retract_loop_suspension"
+          },
+          "destination": {
+            "fragment": "L712-L731"
+          },
+          "snippet": {
+            "line": 712,
+            "text": "theorem deloopingLevel_le_natCast_iff_retract_loop_suspension\n    (M : _root_.FGModuleCat.{u} Aᵐᵒᵖ) (n : ℕ) :\n    deloopingLevel A M ≤ (n : ℕ∞) ↔\n      Nonempty (Retract\n        ((PaperLib.CategoryTheory.Functor.iter (stableModuleLoop A) n).obj\n          ((stableModuleFunctor A).obj M))\n        ((PaperLib.CategoryTheory.Functor.iter (stableModuleLoop A) (n + 1)).obj\n          ((PaperLib.CategoryTheory.Functor.iter (stableModuleSuspension A) (n + 1)).obj\n            ((PaperLib.CategoryTheory.Functor.iter (stableModuleLoop A) n).obj\n              ((stableModuleFunctor A).obj M))))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

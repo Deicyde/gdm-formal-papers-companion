@@ -1,0 +1,66 @@
+{
+  "id": "definition-14",
+  "kind": "definition",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Jin–Netrapalli–Jordan 2020, Definition 14): `(x₀, y₀)` is a local minimax point of `f : X → Y → ℝ` if `y₀` is a local maximizer of `f x₀` and there exist `δ₀ > 0` and a radius sched…” (annotations/PaperLib/Optimization/Minimax/LocalMinimax/Optimality.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.11438, 0.76599, 0.77124, 0.05303]
+      },
+      "title": "Definition 14",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "definition-14@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 19,
+        "rect": [0.11438, 0.41414, 0.77233, 0.05303]
+      },
+      "title": "Definition 14",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "definition-14@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Optimization.IsLocalMinimax",
+        "module": "PaperLib.Optimization.Minimax.LocalMinimax.Optimality"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Optimization.IsLocalMinimax",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L92-L96"
+          },
+          "snippet": {
+            "line": 92,
+            "text": "def IsLocalMinimax (f : X → Y → ℝ) (x₀ : X) (y₀ : Y) : Prop :=\n  IsLocalMax (f x₀) y₀ ∧\n    ∃ δ₀ > 0, ∃ h : ℝ → ℝ, Tendsto h (𝓝[>] 0) (𝓝 0) ∧\n      ∀ δ ∈ Set.Ioc 0 δ₀, ∀ x ∈ Metric.closedBall x₀ δ,\n        ∀ ε > 0, ∃ y ∈ Metric.closedBall y₀ (h δ), f x₀ y₀ - ε < f x y"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7, 19]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

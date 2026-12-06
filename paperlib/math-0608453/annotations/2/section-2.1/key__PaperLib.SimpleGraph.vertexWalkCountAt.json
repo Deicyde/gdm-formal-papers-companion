@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2.1, vertex-rooted k-walk count w_k(u)” (annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/WalkRadius.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.vertexWalkCountAt",
+        "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.WalkRadius"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.vertexWalkCountAt",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L83-L86",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/WalkRadius.lean"
+          },
+          "snippet": {
+            "line": 83,
+            "text": "@[expose] def vertexWalkCountAt (G : SimpleGraph V) [DecidableRel G.Adj] : ℕ → V → ℕ\n  | 0, _ => 0\n  | 1, _ => 1\n  | k + 2, u => ∑ v ∈ G.neighborFinset u, vertexWalkCountAt G (k + 1) v"
+          }
+        }
+      }
+    }
+  ]
+}

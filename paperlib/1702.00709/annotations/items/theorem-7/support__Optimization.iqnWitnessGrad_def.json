@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 7” (annotations/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/Convergence.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.iqnWitnessGrad_def",
+        "module": "PaperLib.Optimization.FirstOrder.IncrementalQuasiNewton.Convergence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.iqnWitnessGrad_def"
+          },
+          "destination": {
+            "fragment": "L1049-L1052"
+          },
+          "snippet": {
+            "line": 1049,
+            "text": "theorem iqnWitnessGrad_def (i : Fin 2) (x : EuclideanSpace ℝ (Fin 2)) :\n    iqnWitnessGrad i x =\n      if i = 0 then WithLp.toLp 2 ![4 * x 0 + Real.sin (x 0) + 1, 3 * x 1]\n      else WithLp.toLp 2 ![3 * x 0 - 1, 4 * x 1 + Real.sin (x 1)] := rfl",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

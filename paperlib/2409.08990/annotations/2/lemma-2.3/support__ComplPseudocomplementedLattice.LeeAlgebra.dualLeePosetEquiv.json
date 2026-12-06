@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation note says: “…Kowalski–Słomczyńska Lemma 2.3 relating splitting quasi-identities qb_n to surjective pp-morphisms onto LeePoset n.” (annotations/PaperLib/Order/Pseudocomplemented/LeePoset.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ComplPseudocomplementedLattice.LeeAlgebra.dualLeePosetEquiv",
+        "module": "PaperLib.Order.Pseudocomplemented.LeePoset"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ComplPseudocomplementedLattice.LeeAlgebra.dualLeePosetEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L360-L362"
+          },
+          "snippet": {
+            "line": 360,
+            "text": "noncomputable def dualLeePosetEquiv (n : ℕ) : LeeAlgebra n ≃ₚ (UpperSet (LeePoset n))ᵒᵈ :=\n  (PrimeFilterSpectrum.evalEquiv (LeeAlgebra n)).trans\n    (PAlgEquiv.ofOrderIso (OrderIso.dual (UpperSet.map (spectrumOrderIso n))))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

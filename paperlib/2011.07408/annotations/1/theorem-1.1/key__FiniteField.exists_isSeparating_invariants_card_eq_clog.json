@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Kemper–Lopatin–Reimers constructive upper bound (2022, Theorem 1.1)**: over any finite field `F`, there exists a finite separating set `T ⊆ FixedPoints.subalgebra F (MvPolynomial ι F)…” (annotations/PaperLib/RingTheory/Invariant/SeparatingSet.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "FiniteField.exists_isSeparating_invariants_card_eq_clog",
+        "module": "PaperLib.RingTheory.Invariant.SeparatingSet"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FiniteField.exists_isSeparating_invariants_card_eq_clog"
+          },
+          "destination": {
+            "fragment": "L766-L820"
+          },
+          "snippet": {
+            "line": 766,
+            "text": "theorem exists_isSeparating_invariants_card_eq_clog {F ι G : Type*} [Field F] [Finite F]\n    [Finite ι] [Group G] [Finite G] [MulAction G (ι → F)]\n    [MulSemiringAction G (MvPolynomial ι F)] [SMulCommClass G F (MvPolynomial ι F)]\n    (hcompat : ∀ (g : G) (v : ι → F) (f : MvPolynomial ι F),\n      MvPolynomial.aeval v (g • f) = MvPolynomial.aeval (g⁻¹ • v) f) :\n    ∃ T : Set (MvPolynomial ι F), T.Finite ∧\n      T ⊆ (FixedPoints.subalgebra F (MvPolynomial ι F) G : Set (MvPolynomial ι F)) ∧\n      MulAction.IsSeparating G\n        (fun (v : ι → F) (f : MvPolynomial ι F) ↦ MvPolynomial.aeval v f) T ∧\n      T.ncard = Nat.clog (Nat.card F) (Nat.card (Quotient (MulAction.orbitRel G (ι → F)))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

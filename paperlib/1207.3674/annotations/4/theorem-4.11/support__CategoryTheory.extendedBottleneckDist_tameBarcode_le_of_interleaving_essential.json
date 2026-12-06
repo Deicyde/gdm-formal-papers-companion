@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 4.11: Algebraic Stability Theorem for bounded-below tame persistence modules” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/AlgebraicStability.jsonl, line 5) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "CategoryTheory.extendedBottleneckDist_tameBarcode_le_of_interleaving_essential",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.AlgebraicStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "CategoryTheory.extendedBottleneckDist_tameBarcode_le_of_interleaving_essential"
+          },
+          "destination": {
+            "fragment": "L531-L675",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicTopology/PersistentHomology/AlgebraicStability.lean"
+          },
+          "snippet": {
+            "line": 531,
+            "text": "theorem extendedBottleneckDist_tameBarcode_le_of_interleaving_essential\n    {F G : ℝ ⥤ ModuleCat.{u} K}\n    (hF : IsFiniteTypePersistenceModule F) (hbF : IsBoundedBelowPersistenceModule F)\n    (hG : IsFiniteTypePersistenceModule G) (hbG : IsBoundedBelowPersistenceModule G)\n    {ε : ℝ≥0} (I : Interleaving F G (monotone_shift_nonneg Preorder.monotone_realShiftRay ε)) :\n    ∃ h : (tameBarcode F hF hbF).essentialCard = (tameBarcode G hG hbG).essentialCard,\n      ∀ i : Fin (tameBarcode F hF hbF).essentialCard,\n        ‖(tameBarcode F hF hbF).toEssentialFamily i -\n          (tameBarcode G hG hbG).toEssentialFamily (finCongr h i)‖ ≤ (ε : ℝ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

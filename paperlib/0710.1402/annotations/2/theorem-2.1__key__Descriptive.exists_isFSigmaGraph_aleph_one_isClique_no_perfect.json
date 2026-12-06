@@ -1,0 +1,96 @@
+{
+  "id": "theorem-2.1",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Kubiś–Vejnar Theorem (2012, Theorem 2.1)** under standard Lean axioms: there exists an $F_\\sigma$ simple graph `G` on Cantor space `ℕ → Bool` admitting a clique `Y` of cardinality…” (annotations/PaperLib/SetTheory/Descriptive/BorelHypergraph.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/0710.1402v3",
+      "version": "v3",
+      "location": {
+        "page": 3,
+        "rect": [0.08606, 0.47391, 0.72985, 0.03704]
+      },
+      "title": "Theorem 2.1",
+      "sha256": "2be9b7a61411da83d871874dbdbb9f8788040b718c920aacc551f7649f70d263",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1090/s0002-9939-2012-11292-4",
+        "URL": "https://arxiv.org/abs/0710.1402v3",
+        "author": [
+          {
+            "family": "Kubiś",
+            "given": "Wiesław"
+          },
+          {
+            "family": "Vejnar",
+            "given": "Benjamin"
+          }
+        ],
+        "container-title": "Proceedings of the American Mathematical Society",
+        "id": "arxiv-0710.1402v3",
+        "issued": {
+          "date-parts": [
+            [2012]
+          ]
+        },
+        "title": "Covering an uncountable square by countably many continuous functions"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:0710.1402v3",
+        "openalex": "W2114146823"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 146752,
+          "physical_page_count": 9,
+          "region": "theorem-2.1@0",
+          "source_id": "arxiv-0710.1402v3"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "Descriptive.exists_isFSigmaGraph_aleph_one_isClique_no_perfect",
+        "module": "PaperLib.SetTheory.Descriptive.BorelHypergraph"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Descriptive.exists_isFSigmaGraph_aleph_one_isClique_no_perfect",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L489-L518",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/SetTheory/Descriptive/BorelHypergraph.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 489,
+            "text": "theorem exists_isFSigmaGraph_aleph_one_isClique_no_perfect :\n    ∃ (G : SimpleGraph (ℕ → Bool)) (Y : Set (ℕ → Bool)),\n      G.IsFSigmaGraph ∧\n      #Y = Cardinal.aleph 1 ∧\n      ¬ Y.Countable ∧\n      G.IsClique Y ∧\n      ¬ ∃ P : Set (ℕ → Bool), P.Nonempty ∧ Perfect P ∧ G.IsClique P := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

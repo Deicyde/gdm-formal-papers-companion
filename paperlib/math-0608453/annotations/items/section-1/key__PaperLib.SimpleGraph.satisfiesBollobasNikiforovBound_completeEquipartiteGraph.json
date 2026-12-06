@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 1, Turán graph equality remark” (annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/InducedStability.jsonl, line 8) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.satisfiesBollobasNikiforovBound_completeEquipartiteGraph",
+        "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.InducedStability"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.satisfiesBollobasNikiforovBound_completeEquipartiteGraph",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1175-L1214",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/InducedStability.lean"
+          },
+          "snippet": {
+            "line": 1175,
+            "text": "theorem satisfiesBollobasNikiforovBound_completeEquipartiteGraph {r q : ℕ}\n    (hr : 2 ≤ r) (hq : 2 ≤ q) :\n    let G := completeEquipartiteGraph r q\n    have hV : 2 ≤ Fintype.card (Fin r × Fin q) := by\n      rw [Fintype.card_prod, Fintype.card_fin, Fintype.card_fin]; nlinarith\n    G.adjEigenvalues ⟨0, by omega⟩ = ((r - 1 : ℕ) : ℝ) * q ∧\n      G.adjEigenvalues ⟨1, by omega⟩ = 0 ∧\n      G.adjEigenvalues ⟨0, by omega⟩ ^ 2 + G.adjEigenvalues ⟨1, by omega⟩ ^ 2 =\n        (((r : ℝ) - 1) / (r : ℝ)) * (2 * (#G.edgeFinset : ℝ)) ∧\n      SatisfiesBollobasNikiforovBound G r := by"
+          }
+        }
+      }
+    }
+  ]
+}

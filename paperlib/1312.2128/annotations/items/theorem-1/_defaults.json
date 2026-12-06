@@ -1,0 +1,40 @@
+{
+  "id": "theorem-1",
+  "kind": "theorem",
+  "note": "GDM's annotation note says: “Fournier–Guillin (2015, Theorem 1)…” (annotations/PaperLib/MeasureTheory/OptimalTransport/FournierGuillinRateExt.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": {
+    "location": {
+      "page": 2,
+      "rect": [0.13725, 0.33923, 0.70153, 0.09596]
+    },
+    "title": "Theorem 1",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "theorem-1@0"
+      }
+    }
+  },
+  "object": {
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/OptimalTransport/FournierGuillinRateExt.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

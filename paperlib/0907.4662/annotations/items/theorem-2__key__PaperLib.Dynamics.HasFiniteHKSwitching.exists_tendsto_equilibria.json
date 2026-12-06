@@ -1,0 +1,100 @@
+{
+  "id": "theorem-2",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Blondel, Hendrickx, and Tsitsiklis, *SIAM J. Control Optim.* 48(8), 2010, Theorem 2;…” (annotations/PaperLib/Dynamics/Flow/HegselmannKrause/BlondelConvergence.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/0907.4662v1",
+      "version": "v1",
+      "location": {
+        "page": 5,
+        "rect": [0.1732, 0.73906, 0.61002, 0.03451]
+      },
+      "title": "Theorem 2",
+      "sha256": "b427aef3a5e76cfaa15ee5783e16c64547554c76be554237ea7127d29aaa21b8",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1137/090766188",
+        "URL": "https://arxiv.org/abs/0907.4662v1",
+        "author": [
+          {
+            "family": "Blondel",
+            "given": "Vincent D."
+          },
+          {
+            "family": "Hendrickx",
+            "given": "Julien M."
+          },
+          {
+            "family": "Tsitsiklis",
+            "given": "John N."
+          }
+        ],
+        "container-title": "SIAM Journal on Control and Optimization",
+        "id": "arxiv-0907.4662v1",
+        "issued": {
+          "date-parts": [
+            [2010]
+          ]
+        },
+        "title": "Continuous-Time Average-Preserving Opinion Dynamics with Opinion-Dependent Communications"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:0907.4662v1",
+        "openalex": "W2022149728"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 505706,
+          "physical_page_count": 25,
+          "region": "theorem-2@0",
+          "source_id": "arxiv-0907.4662v1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "PaperLib.Dynamics.HasFiniteHKSwitching.exists_tendsto_equilibria",
+        "module": "PaperLib.Dynamics.Flow.HegselmannKrause.BlondelConvergence"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Dynamics.HasFiniteHKSwitching.exists_tendsto_equilibria",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L320-L546",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Dynamics/Flow/HegselmannKrause/BlondelConvergence.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 320,
+            "text": "theorem HasFiniteHKSwitching.exists_tendsto_equilibria {n : ℕ} {r t₀ : ℝ}\n    {x : ℝ → Fin n → ℝ} (hx : HasFiniteHKSwitching r x t₀) :\n    ∃ x_star ∈ hegselmannKrauseEquilibria r n,\n      Filter.Tendsto x Filter.atTop (nhds x_star) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

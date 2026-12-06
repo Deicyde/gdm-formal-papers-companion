@@ -1,0 +1,28 @@
+{
+  "note": "GDM's docstring says: “…Eswarathasan–Kolokolnikov Theorem 4 (triaxial ellipsoid perturbation).” (annotations/PaperLib/Geometry/Riemannian/EllipsoidTriax.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.Manifold.ek_triaxial_ellipsoid_perturbation_bridge",
+        "module": "PaperLib.Geometry.Riemannian.EllipsoidTriax"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.Manifold.ek_triaxial_ellipsoid_perturbation_bridge"
+          },
+          "destination": {
+            "fragment": "L706-L875",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Geometry/Riemannian/EllipsoidTriax.lean"
+          },
+          "snippet": {
+            "line": 706,
+            "text": "theorem ek_triaxial_ellipsoid_perturbation_bridge (L : ℕ) (α β γ : ℝ) :\n    ∃ ε₀ > 0, ∃ K > 0, ∀ ε : ℝ, 0 < ε → ε < ε₀ →\n      (0 < 1 + α * ε ∧ 0 < 1 + β * ε ∧ 0 < 1 + γ * ε) ∧\n      ∀ (hA : 0 < 1 + α * ε) (hB : 0 < 1 + β * ε) (hC : 0 < 1 + γ * ε),\n        ∀ l : ℕ, 1 ≤ l → l ≤ L →\n          ∃ μ : Fin (2 * l + 1) → ℝ,\n            Multiset.ofList (List.ofFn μ) =\n              (Finset.univ : Finset (Fin (l / 2 + 1))).val.map\n                  (Matrix.isHermitian_symTridiag (l / 2 + 1) (fun p ↦ triCosEvenDiagFn α β γ l p.1)\n                    (fun p ↦ triEvenOffFn α β l p.1)).eigenvalues +\n                (Finset.univ : Finset (Fin (l / 2))).val.map\n                  (Matrix.isHermitian_symTridiag (l / 2)\n                    (fun p ↦ triCosEvenDiagFn α β γ l (p.1 + 1))\n                    (fun p ↦ triEvenOffFn α β l (p.1 + 1))).eigenvalues +\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

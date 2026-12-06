@@ -1,0 +1,81 @@
+{
+  "id": "lemma-3.2",
+  "kind": "lemma",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/0809.0724v4",
+    "version": "v4",
+    "location": {
+      "page": 4,
+      "rect": [0.18192, 0.1229, 0.63617, 0.06061]
+    },
+    "title": "Lemma 3.2",
+    "sha256": "5d0092c6c6680cae9e3076d70e39b3325f2f82e99dc80e0762ebe93eb505155a",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/j.ejc.2011.09.004",
+      "URL": "https://arxiv.org/abs/0809.0724v4",
+      "author": [
+        {
+          "family": "Reed",
+          "given": "Bruce A."
+        },
+        {
+          "family": "Wood",
+          "given": "David R."
+        }
+      ],
+      "container-title": "European Journal of Combinatorics",
+      "id": "arxiv-0809.0724v4",
+      "issued": {
+        "date-parts": [
+          [2011]
+        ]
+      },
+      "title": "Polynomial treewidth forces a large grid-like-minor"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:0809.0724v4",
+      "openalex": "W2066666508"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 164088,
+        "physical_page_count": 10,
+        "region": "lemma-3.2@0",
+        "source_id": "arxiv-0809.0724v4"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 4, Proposition 4.5” (annotations/PaperLib/Algebra/ClusterAlgebra/Seed.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.ClusterSeed.isSkewSymmetrizer_mutate",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Seed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.ClusterSeed.isSkewSymmetrizer_mutate"
+          },
+          "destination": {
+            "fragment": "L753-L756",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Seed.lean"
+          },
+          "snippet": {
+            "line": 753,
+            "text": "theorem isSkewSymmetrizer_mutate {s : ClusterSeed K F} {d : K → ℤ}\n    (hd : s.B.IsSkewSymmetrizer d) (k : K) :\n    (s.mutate k).B.IsSkewSymmetrizer d :="
+          }
+        }
+      }
+    }
+  ]
+}

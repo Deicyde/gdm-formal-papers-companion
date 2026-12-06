@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PowerSemigroup.exists_injective_option_to_pow_two_mul_eq",
+        "module": "PaperLib.Algebra.Group.Pointwise.PowerMonoid.FinitaryRestriction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PowerSemigroup.exists_injective_option_to_pow_two_mul_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L449-L456"
+          },
+          "snippet": {
+            "line": 449,
+            "text": "theorem exists_injective_option_to_pow_two_mul_eq {H : Type*} [CommSemigroup H] [IsCancelMul H]\n    (A : PowerSemigroup H) {n : ℕ+} (hn : 1 < n) :\n    ∃ x₁ ∈ A,\n      ∃ f : Option ↥((A : Set H) \\ {x₁}) → {X : PowerSemigroup H // A ^ (2 * n) = A ^ n * X},\n        Function.Injective f := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (mutation equivalence to trees via local collapse moves)” (annotations/PaperLib/Algebra/ClusterAlgebra/TreeCollapseMoves.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.diagramGraph_matMutWord_connected",
+        "module": "PaperLib.Algebra.ClusterAlgebra.TreeCollapseMoves"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.diagramGraph_matMutWord_connected",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L123-L130",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/TreeCollapseMoves.lean"
+          },
+          "snippet": {
+            "line": 123,
+            "text": "theorem diagramGraph_matMutWord_connected {K : Type*} [DecidableEq K] {B : Matrix K K ℤ}\n    (hSkew : Bᵀ = -B) (hConn : (TauCeti.diagramGraph B).Connected) (w : List K) :\n    (TauCeti.diagramGraph (matMutWord B w)).Connected := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

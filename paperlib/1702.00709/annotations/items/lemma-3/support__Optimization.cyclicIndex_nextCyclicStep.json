@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 3” (annotations/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/LinearRate.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.cyclicIndex_nextCyclicStep",
+        "module": "PaperLib.Optimization.FirstOrder.IncrementalQuasiNewton.LinearRate"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.cyclicIndex_nextCyclicStep"
+          },
+          "destination": {
+            "fragment": "L107-L112"
+          },
+          "snippet": {
+            "line": 107,
+            "text": "theorem cyclicIndex_nextCyclicStep (m : ℕ) (hm : 0 < m) (t : ℕ) (i : Fin m) :\n    cyclicIndex m hm (nextCyclicStep m t i) = i := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

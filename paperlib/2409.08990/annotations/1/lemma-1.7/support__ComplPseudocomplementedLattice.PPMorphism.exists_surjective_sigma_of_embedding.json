@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “Kowalski–Słomczyńska Lemma 1.7 dualizing p-algebra embeddings into finite products as surjective pp-morphisms from disjoint unions.” (annotations/PaperLib/Order/Pseudocomplemented/PriestleyDuality.jsonl, line 3) GDM's docstring says: “…Kowalski–Słomczyńska Lemma 1.7** under `piStructure`.” (annotations/PaperLib/Order/Pseudocomplemented/PriestleyDuality.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ComplPseudocomplementedLattice.PPMorphism.exists_surjective_sigma_of_embedding",
+        "module": "PaperLib.Order.Pseudocomplemented.PriestleyDuality"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ComplPseudocomplementedLattice.PPMorphism.exists_surjective_sigma_of_embedding"
+          },
+          "destination": {
+            "fragment": "L597-L611"
+          },
+          "snippet": {
+            "line": 597,
+            "text": "theorem exists_surjective_sigma_of_embedding {I : Type*} [Finite I]\n    (X : I → Type*) [∀ i, PartialOrder (X i)] [∀ i, Finite (X i)]\n    (Y : Type*) [PartialOrder Y] [Finite Y]\n    (emb : @FirstOrder.Language.Embedding pAlgLanguage (UpperSet Y)ᵒᵈ\n      (∀ i, (UpperSet (X i))ᵒᵈ) (UpperSet.instPAlgStructure Y)\n      (@FirstOrder.Language.piStructure pAlgLanguage I (fun i ↦ (UpperSet (X i))ᵒᵈ)\n        (fun i ↦ UpperSet.instPAlgStructure (X i)))) :\n    ∃ f : (Σ i, X i) →ₚₚ Y, Function.Surjective f := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

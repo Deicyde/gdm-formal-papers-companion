@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 4, Proposition 4.5” (annotations/PaperLib/Algebra/ClusterAlgebra/Seed.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.ClusterSeed.mutate_mutate",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Seed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.ClusterSeed.mutate_mutate"
+          },
+          "destination": {
+            "fragment": "L739-L743",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Seed.lean"
+          },
+          "snippet": {
+            "line": 739,
+            "text": "theorem mutate_mutate {s : ClusterSeed K F} {k : K} (hB : s.B k k = 0) (hx : s.x k ≠ 0)\n    (hE : clusterExchangeBinomial s.x s.B k ≠ 0) :\n    (s.mutate k).mutate k = s :="
+          }
+        }
+      }
+    }
+  ]
+}

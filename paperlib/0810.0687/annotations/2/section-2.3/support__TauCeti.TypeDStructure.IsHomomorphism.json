@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.TypeDStructure.IsHomomorphism",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeD"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.TypeDStructure.IsHomomorphism",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L215-L217"
+          },
+          "snippet": {
+            "line": 215,
+            "text": "def IsHomomorphism (N : TypeDStructure d ι X) (N' : TypeDStructure d ι X')\n    (F : Matrix X X' A) : Prop :=\n  F ∈ morphisms N N' ∧ morphismDifferential N N' F = 0"
+          }
+        }
+      }
+    }
+  ]
+}

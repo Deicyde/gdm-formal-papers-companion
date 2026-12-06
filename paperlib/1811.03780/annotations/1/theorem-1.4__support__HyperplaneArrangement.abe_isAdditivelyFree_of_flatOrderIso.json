@@ -1,0 +1,92 @@
+{
+  "id": "theorem-1.4",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…T. Abe, *Addition-deletion theorem for free hyperplane arrangements and combinatorics*, Math. Ann. 373 (2019), no. 1–2, 581–595, Theorem 1.4): if `A` and `B` are central hyperplane arrangements in finite-dimensional vector spaces (over possibly different fields)…” (annotations/PaperLib/Geometry/HyperplaneArrangement/AbeAdditiveFreeness.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1811.03780v1",
+      "version": "v1",
+      "location": {
+        "page": 4,
+        "rect": [0.16928, 0.26524, 0.66031, 0.06888]
+      },
+      "title": "Theorem 1.4",
+      "sha256": "1eedfd1d226b4e8c9aa5b1c9a59c021f6b03f8c8751b3bcff14a91b4924f7575",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1016/j.jalgebra.2022.06.028",
+        "URL": "https://arxiv.org/abs/1811.03780v1",
+        "author": [
+          {
+            "family": "Abe",
+            "given": "Takuro"
+          }
+        ],
+        "container-title": "Journal of Algebra",
+        "id": "arxiv-1811.03780v1",
+        "issued": {
+          "date-parts": [
+            [2022]
+          ]
+        },
+        "title": "Addition-deletion theorem for free hyperplane arrangements and combinatorics"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1811.03780v1",
+        "doi": "10.1016/j.jalgebra.2022.06.028",
+        "openalex": "W2900020535"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 190063,
+          "physical_page_count": 17,
+          "region": "theorem-1.4@0",
+          "source_id": "arxiv-1811.03780v1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "HyperplaneArrangement.abe_isAdditivelyFree_of_flatOrderIso",
+        "module": "PaperLib.Geometry.HyperplaneArrangement.AbeAdditiveFreeness"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "HyperplaneArrangement.abe_isAdditivelyFree_of_flatOrderIso",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L891-L897",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Geometry/HyperplaneArrangement/AbeAdditiveFreeness.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 891,
+            "text": "theorem abe_isAdditivelyFree_of_flatOrderIso\n    {K₁ V₁ K₂ V₂ : Type*} [Field K₁] [AddCommGroup V₁] [Module K₁ V₁] [Module.Finite K₁ V₁]\n    [Field K₂] [AddCommGroup V₂] [Module K₂ V₂] [Module.Finite K₂ V₂]\n    {A : Finset (ℙ K₁ (Dual K₁ V₁))} {B : Finset (ℙ K₂ (Dual K₂ V₂))}\n    (φ : Flat A ≃o Flat B) (hA : IsAdditivelyFree A) :\n    IsAdditivelyFree B :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

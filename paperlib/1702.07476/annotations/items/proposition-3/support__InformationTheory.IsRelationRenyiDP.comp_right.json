@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…Mironov's (2017) Rényi differential privacy calculus: order monotonicity, Markov-kernel post-processing, Proposition 2 adaptive composition, Proposition 3 RDP-to-(ε, δ)-DP conversion, and tight Gaussian RDP mechanisms.” (annotations/PaperLib/InformationTheory/DifferentialPrivacy/RenyiPrivacy.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "InformationTheory.IsRelationRenyiDP.comp_right",
+        "module": "PaperLib.InformationTheory.DifferentialPrivacy.RenyiPrivacy"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InformationTheory.IsRelationRenyiDP.comp_right",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L96-L100"
+          },
+          "snippet": {
+            "line": 96,
+            "text": "theorem IsRelationRenyiDP.comp_right {Y' : Type*} [MeasurableSpace Y'] {R : D → D → Prop}\n    {α : ℝ≥0∞} {ε : ℝ} {M : D → Measure Y} [∀ d, IsProbabilityMeasure (M d)]\n    (h : IsRelationRenyiDP R α ε M) (κ : Kernel Y Y') [IsMarkovKernel κ] :\n    IsRelationRenyiDP R α ε (fun d ↦ κ ∘ₘ M d) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

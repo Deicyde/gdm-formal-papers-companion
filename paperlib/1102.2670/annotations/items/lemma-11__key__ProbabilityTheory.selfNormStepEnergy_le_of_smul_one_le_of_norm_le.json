@@ -1,0 +1,52 @@
+{
+  "id": "lemma-11",
+  "kind": "lemma",
+  "note": "GDM's annotation places it at: “Lemma 11” (annotations/PaperLib/Probability/SelfNormalized/EllipticalPotential.jsonl, line 3) GDM's docstring says: “…Abbasi-Yadkori et al. 2011, Lemma 11)**.” (annotations/PaperLib/Probability/SelfNormalized/EllipticalPotential.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.14379, 0.35269, 0.71242, 0.07155]
+      },
+      "title": "Lemma 11 (printed Remark 11)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-11@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.selfNormStepEnergy_le_of_smul_one_le_of_norm_le",
+        "module": "PaperLib.Probability.SelfNormalized.EllipticalPotential"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.selfNormStepEnergy_le_of_smul_one_le_of_norm_le"
+          },
+          "destination": {
+            "fragment": "L210-L248",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Probability/SelfNormalized/EllipticalPotential.lean"
+          },
+          "snippet": {
+            "line": 210,
+            "text": "theorem selfNormStepEnergy_le_of_smul_one_le_of_norm_le {V : Matrix ι ι ℝ}\n    (X : ℕ → Ω → EuclideanSpace ℝ ι) (n : ℕ) (ω : Ω) {lam L : ℝ}\n    (hlam : 0 < lam) (hVlam : lam • (1 : Matrix ι ι ℝ) ≤ V) (hX : ∀ i < n, ‖X i ω‖ ≤ L) :\n    selfNormStepEnergy V X n ω ≤\n      2 * max (L ^ 2 / lam) 1 * Real.log ((selfNormDesignMatrix V X n ω).det / V.det) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring/location; box by printed label (number)"
+      }
+    }
+  }
+}

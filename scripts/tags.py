@@ -106,15 +106,16 @@ def _cited_before(text: str, start: int) -> bool:
     return _CITATION.search(clause) is not None
 
 
-def find(text: str, sections: bool = False) -> list[tuple[str, str, int, int]]:
+def find(text: str, sections: bool = False, external: bool = False) -> list[tuple[str, str, int, int]]:
     """Every item a text names: `(kind, number, start, end)`, in order.
 
     A TeX key is a name, not a number: `\\label{thm 3.8}` may be Theorem 3.7, so keys are blanked first.
+    With `external`, labels of other works (`Theorem 1.1 of [EL75]`, `Smith 2001, Lemma 2`) are kept too.
     """
     text = _TEX_KEY.sub(lambda m: " " * len(m.group(0)), text)
     hits: list[tuple[str, str, int, int]] = []
     for m in TAG_RE.finditer(text):
-        if _EXTERNAL.match(text, m.end()) or _cited_before(text, m.start()):
+        if not external and (_EXTERNAL.match(text, m.end()) or _cited_before(text, m.start())):
             continue
         word = m.group("kind").lower()
         kind = KINDS.get(word)

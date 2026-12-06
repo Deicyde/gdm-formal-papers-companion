@@ -1,0 +1,64 @@
+{
+  "kind": "lemma",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2409.08990v1",
+    "version": "v1",
+    "sha256": "3546eb6f125f2fd1077c9cf684c5f7964401ffab233edd03f373cb7a0d342e7d",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1007/s11225-025-10187-9",
+      "URL": "https://arxiv.org/abs/2409.08990v1",
+      "author": [
+        {
+          "family": "Kowalski",
+          "given": "Tomasz"
+        },
+        {
+          "family": "Słomczyńska",
+          "given": "Katarzyna"
+        }
+      ],
+      "container-title": "Studia Logica",
+      "id": "arxiv-2409.08990v1",
+      "issued": {
+        "date-parts": [
+          [2025]
+        ]
+      },
+      "title": "Quasivarieties of p-Algebras: Some New Results"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2409.08990v1",
+      "openalex": "W4411576105"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 223087,
+        "physical_page_count": 13,
+        "source_id": "arxiv-2409.08990v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

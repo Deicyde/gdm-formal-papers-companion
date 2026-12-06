@@ -1,0 +1,54 @@
+{
+  "id": "section-1",
+  "kind": "section",
+  "note": "GDM's docstring says: “…Gélinas, Adv. Math. **394** (2022), 108052, Section 1).” (annotations/PaperLib/RepresentationTheory/ArtinAlgebra/DeloopingLevel/Adjunction.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.2037, 0.14815, 0.59259, 0.01599]
+      },
+      "title": "Section 1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.FGModuleCat.stableModuleSuspension",
+        "module": "PaperLib.RepresentationTheory.ArtinAlgebra.DeloopingLevel.Adjunction"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.FGModuleCat.stableModuleSuspension",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L595-L598",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RepresentationTheory/ArtinAlgebra/DeloopingLevel/Adjunction.lean"
+          },
+          "snippet": {
+            "line": 595,
+            "text": "noncomputable def stableModuleSuspension : stableModuleCategory A ⥤ stableModuleCategory A :=\n  _root_.CategoryTheory.Adjunction.leftAdjointOfEquiv (G := stableModuleLoop A)\n    (F_obj := fun W ↦ (stableModuleFunctor A).obj (chosenApproxCoker A W.as))\n    (suspensionHomEquiv A) (suspensionHomEquiv_naturality A)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (section heading)"
+      }
+    }
+  }
+}

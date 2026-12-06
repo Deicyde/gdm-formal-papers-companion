@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, Definition 2.2” (annotations/PaperLib/Algebra/ClusterAlgebra/Generalized.jsonl, line 5) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.GeneralizedClusterSeed.clusterVariables",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Generalized"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.GeneralizedClusterSeed.clusterVariables",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L715-L716"
+          },
+          "snippet": {
+            "line": 715,
+            "text": "def clusterVariables (s₀ : GeneralizedClusterSeed K F) : Set F :=\n  { y | ∃ (w : List K) (i : K), (s₀.mutateWord w).x i = y }"
+          }
+        }
+      }
+    }
+  ]
+}

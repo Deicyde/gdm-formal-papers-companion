@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.IsCftType.selfModule_isNatGradable",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.IsCftType.selfModule_isNatGradable",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1054-L1080"
+          },
+          "snippet": {
+            "line": 1054,
+            "text": "theorem IsCftType.selfModule_isNatGradable {K V : Type*} [Field K] [CharZero K]\n    [AddCommGroup V] [Module K V] {A : FormalVertexAxioms K V} {L0 : V →ₗ[K] V}\n    {weight : ℤ → Submodule K V} (hcft : IsCftType A weight)\n    (hgr : A.IsGradingRestricted L0 weight) :\n    IsNatGradable (PaperLib.Algebra.Vertex.FormalVertexAxioms.selfModule A) weight\n      (fun n : ℕ ↦ weight (n : ℤ)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

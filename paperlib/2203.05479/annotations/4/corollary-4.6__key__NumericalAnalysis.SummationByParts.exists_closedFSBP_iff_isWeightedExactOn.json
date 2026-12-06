@@ -1,0 +1,100 @@
+{
+  "id": "corollary-4.6",
+  "kind": "corollary",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Glaubitz et al. 2023, Corollary 4.6).” (annotations/PaperLib/NumericalAnalysis/SummationByParts/QuadratureEquivalence.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/2203.05479v2",
+      "version": "v2",
+      "location": {
+        "page": 8,
+        "rect": [0.11656, 0.11869, 0.80719, 0.07155]
+      },
+      "title": "Corollary 4.6",
+      "sha256": "bdae18759064334922669292b9394be0c6fe82e35a4fadecf60dfbfcde437054",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1137/22m1470141",
+        "URL": "https://arxiv.org/abs/2203.05479v2",
+        "author": [
+          {
+            "family": "Glaubitz",
+            "given": "Jan"
+          },
+          {
+            "family": "Nordström",
+            "given": "Jan"
+          },
+          {
+            "family": "Öffner",
+            "given": "Philipp"
+          }
+        ],
+        "container-title": "SIAM Journal on Numerical Analysis",
+        "id": "arxiv-2203.05479v2",
+        "issued": {
+          "date-parts": [
+            [2023]
+          ]
+        },
+        "title": "Summation-by-Parts Operators for General Function Spaces"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:2203.05479v2",
+        "openalex": "W4362701266"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 741335,
+          "physical_page_count": 22,
+          "region": "corollary-4.6@0",
+          "source_id": "arxiv-2203.05479v2"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "NumericalAnalysis.SummationByParts.exists_closedFSBP_iff_isWeightedExactOn",
+        "module": "PaperLib.NumericalAnalysis.SummationByParts.QuadratureEquivalence"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "NumericalAnalysis.SummationByParts.exists_closedFSBP_iff_isWeightedExactOn",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L733-L743",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumericalAnalysis/SummationByParts/QuadratureEquivalence.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 733,
+            "text": "theorem exists_closedFSBP_iff_isWeightedExactOn {a b : ℝ}\n    {F : Submodule ℝ (ℝ → ℝ)} [FiniteDimensional ℝ F]\n    (hdiff : ∀ u ∈ F, ∀ t ∈ Set.Icc a b, DifferentiableAt ℝ u t)\n    (hcont : ∀ u ∈ F, ContinuousOn (deriv u) (Set.Icc a b))\n    {N : ℕ} {x p : Fin N → ℝ} (hx : IsClosedGrid a b x)\n    (hinj : Function.Injective (nodalEvalLinearMap F x)) :\n    (∃ D : Matrix (Fin N) (Fin N) ℝ, IsFSBPOperator F x p D) ↔\n      (∀ i, 0 < p i) ∧ IsWeightedExactOn a b (fun _ ↦ 1) (prodDerivSubspace F) x p := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

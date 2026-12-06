@@ -1,0 +1,79 @@
+{
+  "id": "lemma-2.1",
+  "kind": "lemma",
+  "note": "GDM's annotation note says: “Eberhard's symmetric product-set generation lemma (2015, Lemma 2.1): if 1 in X = X^(-1)…” (annotations/PaperLib/GroupTheory/SubsetProduct/Eberhard.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1411.0848v3",
+    "version": "v3",
+    "location": {
+      "page": 3,
+      "rect": [0.13235, 0.25871, 0.75735, 0.03223]
+    },
+    "title": "Lemma 2.1",
+    "sha256": "893d12ca975239eea51f8143ee88fe6cf7f7e892231d05f9ae2b4c96762e3cd0",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1112/blms/bdv050",
+      "URL": "https://arxiv.org/abs/1411.0848v3",
+      "author": [
+        {
+          "family": "Eberhard",
+          "given": "Sean"
+        }
+      ],
+      "container-title": "Bulletin of the London Mathematical Society",
+      "id": "arxiv-1411.0848v3",
+      "issued": {
+        "date-parts": [
+          [2015]
+        ]
+      },
+      "title": "Commuting probabilities of finite groups"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1411.0848v3",
+      "openalex": "W1840280882"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 187112,
+        "physical_page_count": 13,
+        "region": "lemma-2.1@0",
+        "source_id": "arxiv-1411.0848v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/GroupTheory/SubsetProduct/Eberhard.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

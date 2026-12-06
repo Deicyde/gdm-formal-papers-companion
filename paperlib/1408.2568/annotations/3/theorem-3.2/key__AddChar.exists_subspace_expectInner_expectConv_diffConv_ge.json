@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Schoen–Sisask 2016, Theorem 3.2, difference-convolution form): if $\\varepsilon \\in (0, 1)$, $d \\ge 0$, $|M_1| / |E| \\ge 2^{-d}$, $|M_2| / |E| \\ge 2^{-d}$, and $\\langle \\mu…” (annotations/PaperLib/Combinatorics/Additive/AlmostPeriodicity.jsonl, line 2) GDM relates the paper to it by relatedMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AddChar.exists_subspace_expectInner_expectConv_diffConv_ge",
+        "module": "PaperLib.Combinatorics.Additive.AlmostPeriodicity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddChar.exists_subspace_expectInner_expectConv_diffConv_ge"
+          },
+          "destination": {
+            "fragment": "L1031-L1057"
+          },
+          "snippet": {
+            "line": 1031,
+            "text": "theorem exists_subspace_expectInner_expectConv_diffConv_ge {ε : ℝ} (hε0 : 0 < ε) (hε1 : ε < 1) :\n    ∃ C : ℝ, 1 ≤ C ∧ ∀ {F : Type*} [Field F] [Fintype F]\n      {E : Type*} [AddCommGroup E] [Module F E] [Fintype E]\n      {d : ℝ}, 0 ≤ d →\n      ∀ (M₁ M₂ S : Finset E),\n      (2 : ℝ) ^ (-d) ≤ (#M₁ : ℝ) / Fintype.card E →\n      (2 : ℝ) ^ (-d) ≤ (#M₂ : ℝ) / Fintype.card E →\n      1 - ε / 2 ≤ expectInner (diffConv (normalizedIndicator M₁) (normalizedIndicator M₂))\n        (indicatorFun S) →\n      ∃ V : Submodule F E,\n        Module.finrank F (E ⧸ V) ≤ ⌈C * (d + 1) ^ 4⌉₊ ∧\n        1 - ε ≤ expectInner\n          (expectConv (normalizedIndicator (Set.toFinite (V : Set E)).toFinset)\n            (diffConv (normalizedIndicator M₁) (normalizedIndicator M₂)))\n  …"
+          }
+        }
+      }
+    }
+  ]
+}

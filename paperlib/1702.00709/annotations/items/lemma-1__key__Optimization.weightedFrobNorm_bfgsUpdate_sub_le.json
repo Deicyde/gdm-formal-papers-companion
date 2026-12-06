@@ -1,0 +1,54 @@
+{
+  "id": "lemma-1",
+  "kind": "lemma",
+  "note": "GDM's docstring says: “…Mokhtari–Eisen–Ribeiro Lemma 1**: under `μ I ⪯ H_*`, `lam₀ H_* ⪯ B` (`0 < lam₀ ≤ 1`), secant approximation `‖y - H_* s‖ ≤ L₂ σ ‖s‖` (`s = z' - z ≠ 0`, `σ = max ‖z' - ω_*‖…” (annotations/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/Contraction.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.11438, 0.31229, 0.61002, 0.06229]
+      },
+      "title": "Lemma 1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.weightedFrobNorm_bfgsUpdate_sub_le",
+        "module": "PaperLib.Optimization.FirstOrder.IncrementalQuasiNewton.Contraction"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.weightedFrobNorm_bfgsUpdate_sub_le"
+          },
+          "destination": {
+            "fragment": "L1094-L1245",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/Contraction.lean"
+          },
+          "snippet": {
+            "line": 1094,
+            "text": "theorem weightedFrobNorm_bfgsUpdate_sub_le {ι : Type*} [Fintype ι] [DecidableEq ι]\n    {H_star B : Matrix ι ι ℝ} (hH : H_star.PosDef)\n    {μ : ℝ} (hμ : 0 < μ) (hH_lo : ∀ v : ι → ℝ, μ * (v ⬝ᵥ v) ≤ v ⬝ᵥ (H_star *ᵥ v))\n    (hB : B.PosDef)\n    {lam₀ : ℝ} (hlam₀_pos : 0 < lam₀) (hlam₀_le : lam₀ ≤ 1)\n    (hB_lo : ∀ v : ι → ℝ, lam₀ * (v ⬝ᵥ (H_star *ᵥ v)) ≤ v ⬝ᵥ (B *ᵥ v))\n    {z z' ω_star y : EuclideanSpace ℝ ι}\n    (hs : z' - z ≠ 0) {L₂ : ℝ} (hL₂ : 0 < L₂)\n    (hy : ‖y - Matrix.toEuclideanCLM (𝕜 := ℝ) H_star (z' - z)‖ ≤\n      L₂ * max ‖z' - ω_star‖ ‖z - ω_star‖ * ‖z' - z‖)\n    (hσ : max ‖z' - ω_star‖ ‖z - ω_star‖ < μ / (3 * L₂)) :\n    let s : EuclideanSpace ℝ ι := z' - z\n    let σ : ℝ := max ‖z' - ω_star‖ ‖z - ω_star‖\n    let θ : ℝ :=\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

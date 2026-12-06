@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 2, §2.4” (annotations/PaperLib/LowDimTopology/Bordered/TypeD.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.TypeDHomotopyEquiv.boxTensorHomologyEquiv",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeD"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.TypeDHomotopyEquiv.boxTensorHomologyEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L791-L810",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/TypeD.lean"
+          },
+          "snippet": {
+            "line": 791,
+            "text": "noncomputable def TypeDHomotopyEquiv.boxTensorHomologyEquiv [CharP R 2] [DecidableEq X]\n    [DecidableEq X'] (e : TypeDHomotopyEquiv N N') (hι : ∀ s, d (ι s) = 0) {dM : M →ₗ[R] M}\n    (hM : IsUngradedDGRightModule d dM) :\n    (N.boxTensorDifferential hι hM).homology (N.boxTensorDifferential_comp_self hι hM) ≃ₗ[R]\n      (N'.boxTensorDifferential hι hM).homology (N'.boxTensorDifferential_comp_self hι hM) :=\n  LinearMap.homologyEquivOfChainHomotopyCharTwo\n    (boxTensorMap M e.isHomomorphism_toMatrix.1)\n    (boxTensorMap M e.isHomomorphism_invMatrix.1)\n    (N.boxTensorDifferential_comp_self hι hM)\n    (N'.boxTensorDifferential_comp_self hι hM)\n    (boxTensorMap_comp_boxTensorDifferential hι hM e.isHomomorphism_toMatrix)\n    (boxTensorMap_comp_boxTensorDifferential hι hM e.isHomomorphism_invMatrix)\n    (boxTensorMap M e.homotopyLeft_mem)\n    (boxTensorMap M e.homotopyRight_mem)\n    (by\n      exact boxTensor_homotopy_step hι hM e.isHomomorphism_toMatrix.1\n        e.isHomomorphism_invMatrix.1 e.homotopyLeft_mem e.mul_inv_add_id)\n    (by\n      exact boxTensor_homotopy_step hι hM e.isHomomorphism_invMatrix.1\n        e.isHomomorphism_toMatrix.1 e.homotopyRight_mem e.inv_mul_add_id)"
+          }
+        }
+      }
+    }
+  ]
+}

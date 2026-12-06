@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…Azzam-Schul (2014, Theorem 1.1).” (annotations/PaperLib/MeasureTheory/Geometric/MappingContent/MetricDifferentiationCore.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.exists_seminorm_approx_of_homogeneous",
+        "module": "PaperLib.MeasureTheory.Geometric.MappingContent.MetricDifferentiationCore"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.exists_seminorm_approx_of_homogeneous"
+          },
+          "destination": {
+            "fragment": "L859-L1101",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/Geometric/MappingContent/MetricDifferentiationCore.lean"
+          },
+          "snippet": {
+            "line": 859,
+            "text": "theorem exists_seminorm_approx_of_homogeneous {d : ℕ} {Y : Type*} [PseudoMetricSpace Y]\n    {f : EuclideanSpace ℝ (Fin d) → Y} {Q : UnitDyadicCube d}\n    {ψ : EuclideanSpace ℝ (Fin d) → ℝ}\n    (hψ_nn : ∀ w, 0 ≤ ψ w)\n    (hψ_le : ∀ w, ψ w ≤ ‖w‖)\n    (hψ_smul : ∀ (r : ℝ) (w : EuclideanSpace ℝ (Fin d)), ψ (r • w) = |r| * ψ w)\n    {τ α : ℝ} (hτ : 0 ≤ τ) (hα : 0 < α)\n    (happrox : ∀ x ∈ UnitDyadicCube.closedSet Q, ∀ y ∈ UnitDyadicCube.closedSet Q,\n      |dist (f x) (f y) - ψ (x - y)| ≤ τ * UnitDyadicCube.side Q) :\n    ∃ N : Seminorm ℝ (EuclideanSpace ℝ (Fin d)),\n      ∀ w : EuclideanSpace ℝ (Fin d),\n        |N w - ψ w| ≤ max α (2 * ((d + 2 : ℕ) : ℝ) * (1 + α) * τ / α) * ‖w‖ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

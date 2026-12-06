@@ -1,0 +1,83 @@
+{
+  "id": "proposition-5.1",
+  "kind": "proposition",
+  "note": "GDM's annotation names the part as: “Section 5.1, Proposition 5.1” (annotations/PaperLib/Algebra/ClusterAlgebra/IceCluster.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1604.06843v2",
+    "version": "v2",
+    "location": {
+      "page": 15,
+      "rect": [0.11438, 0.65404, 0.77124, 0.05892]
+    },
+    "title": "Proposition 5.1",
+    "sha256": "55705486d01dd0a8e9b2e62f0789cd8b71f93c99486d1a283af1fe00fddb374e",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.2140/ant.2022.16.179",
+      "URL": "https://arxiv.org/abs/1604.06843v2",
+      "author": [
+        {
+          "family": "Lam",
+          "given": "Thomas"
+        },
+        {
+          "family": "Speyer",
+          "given": "David E"
+        }
+      ],
+      "container-title": "Algebra & Number Theory",
+      "id": "arxiv-1604.06843v2",
+      "issued": {
+        "date-parts": [
+          [2022]
+        ]
+      },
+      "title": "Cohomology of cluster varieties, I: Locally acyclic case"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1604.06843v2",
+      "openalex": "W2465506658"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 593617,
+        "physical_page_count": 46,
+        "region": "proposition-5.1@0",
+        "source_id": "arxiv-1604.06843v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "def"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/IceCluster.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [15]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

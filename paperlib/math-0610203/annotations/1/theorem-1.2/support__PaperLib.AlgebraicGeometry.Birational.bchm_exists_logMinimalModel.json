@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Birkar–Cascini–Hacon–McKernan 2010, *J. Amer. Math. Soc.* 23(2), 405–468, Theorem 1.2(1) and Theorem 3.9.1): let $X$ be a normal projective variety over a field $k$ of characteristic zero, and let $(X, \\Delta)$ be a klt pair wit…” (annotations/PaperLib/AlgebraicGeometry/Birational/BCHM.jsonl, line 5) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.Birational.bchm_exists_logMinimalModel",
+        "module": "PaperLib.AlgebraicGeometry.Birational.BCHM"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.Birational.bchm_exists_logMinimalModel"
+          },
+          "destination": {
+            "fragment": "L375-L413"
+          },
+          "snippet": {
+            "line": 375,
+            "text": "theorem bchm_exists_logMinimalModel (k : Type u) [Field k] [CharZero k]\n    (X : Scheme.{u}) [X.Over (Spec (.of k))] [IsIntegral X] [IsNormalScheme X] [IsNoetherian X]\n    [X.IsProjectiveOver k] (K_X : SchemeWeilDivisor X) (Δ : SchemeRealWeilDivisor X)\n    (hklt : SchemeWeilDivisor.IsKlt k K_X Δ)\n    (hpseff : SchemeRealWeilDivisor.IsRPseudoEffective\n      (WeilDivisor.toRealWeilDivisor K_X + Δ))\n    (hbig : SchemeRealWeilDivisor.IsBigWeilDivisor Δ ∨\n      SchemeRealWeilDivisor.IsRBig (WeilDivisor.toRealWeilDivisor K_X + Δ)) :\n    ∃ (Y : Scheme.{u}) (_ : Y.Over (Spec (.of k))) (_ : IsIntegral Y) (_ : IsNormalScheme Y)\n      (_ : IsNoetherian Y) (_ : Y.IsSeparated) (_ : Y.IsProjectiveOver k) (φ : X ⤏ Y)\n      (_ : φ.IsBirational) (_ : φ.IsOver (X ↘ Spec (.of k)) (Y ↘ Spec (.of k)))\n      (hφ : Scheme.RationalMap.IsBirationalContraction φ) (K_Y : SchemeWeilDivisor Y),\n      SchemeWeilDivisor.IsLogMinimalModel k K_X Δ φ K_Y ∧\n      SchemeWeilDivisor.IsKlt k K_Y (SchemeRealWeilDivisor.birationalPushforward φ hφ Δ) ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

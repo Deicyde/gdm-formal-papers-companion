@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 2.9 (Uniform Soundness Theorem for the U-interpretation)” (annotations/PaperLib/Logic/ProofTheory/FunctionalInterpretation/UniformSoundness.jsonl, line 3) GDM's annotation note says: “…Ferreira–Oliva's Uniform Soundness Theorem (Theorem 2.9): every derivable sequent Γ ⊢_Ax A over a sound base interpretation is uniformly witnessed by closed star-calculus term tuples in the admis…” (annotations/PaperLib/Logic/ProofTheory/FunctionalInterpretation/UniformSoundness.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "FunctionalInterpretation.BaseInterp.isUInterpretable_of_seqDeriv",
+        "module": "PaperLib.Logic.ProofTheory.FunctionalInterpretation.UniformSoundness"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FunctionalInterpretation.BaseInterp.isUInterpretable_of_seqDeriv"
+          },
+          "destination": {
+            "fragment": "L432-L439"
+          },
+          "snippet": {
+            "line": 432,
+            "text": "theorem isUInterpretable_of_seqDeriv (B : BaseInterp L M W G) {C : StarType W → Type c}\n    {I : StarTargetInterp G C} {D : WitDomain I}\n    {Ax : ∀ {Δ : List (FiniteType L.Ground)}, SrcFormula L Δ → Prop}\n    (hB : B.IsSoundBaseInterp I D Ax)\n    {Δ : List (FiniteType L.Ground)} {A : SrcFormula L Δ}\n    (hderiv : SeqDeriv Ax [] A) :\n    B.IsUInterpretable I D A :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note/title; box by printed label (label)"
+      }
+    }
+  }
+}

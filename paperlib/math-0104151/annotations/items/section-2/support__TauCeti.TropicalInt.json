@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, Definitions 2.1-2.2” (annotations/PaperLib/Algebra/ClusterAlgebra/YSeed.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.TropicalInt",
+        "module": "PaperLib.Algebra.ClusterAlgebra.YSeed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.TropicalInt",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L90-L93",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/YSeed.lean"
+          },
+          "snippet": {
+            "line": 90,
+            "text": "structure TropicalInt where\n  /-- The underlying integer exponent of an element of `Trop(ℤ)`. -/\n  val : ℤ\n  deriving DecidableEq"
+          }
+        }
+      }
+    }
+  ]
+}

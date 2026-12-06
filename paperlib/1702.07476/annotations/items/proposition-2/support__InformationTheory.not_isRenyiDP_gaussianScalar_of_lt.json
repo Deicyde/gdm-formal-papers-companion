@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "InformationTheory.not_isRenyiDP_gaussianScalar_of_lt",
+        "module": "PaperLib.InformationTheory.DifferentialPrivacy.RenyiPrivacy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InformationTheory.not_isRenyiDP_gaussianScalar_of_lt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L752-L766"
+          },
+          "snippet": {
+            "line": 752,
+            "text": "theorem not_isRenyiDP_gaussianScalar_of_lt {σ α ε' : ℝ} (hσ : 0 < σ) (hα : 0 < α)\n    (hε' : ε' < α / (2 * σ ^ 2)) :\n    let q : (Fin 2 → Bool) → ℝ := fun S ↦ if S 0 then 1 else 0\n    ¬ IsRenyiDP (ENNReal.ofReal α) ε' (fun S ↦ gaussianReal (q S) ⟨σ ^ 2, sq_nonneg σ⟩) := by"
+          }
+        }
+      }
+    }
+  ]
+}

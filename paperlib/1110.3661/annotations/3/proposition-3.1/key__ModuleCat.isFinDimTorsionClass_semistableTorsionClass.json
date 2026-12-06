@@ -1,0 +1,25 @@
+{
+  "note": "GDM's annotation names the part as: “Proposition 3.1” (annotations/PaperLib/RepresentationTheory/TauTilting/Stability.jsonl, line 3) GDM's annotation note says: “Baumann–Kamnitzer–Tingley Proposition 3.1: θ-semistable classes form torsion classes in mod(Λ).” (annotations/PaperLib/RepresentationTheory/TauTilting/Stability.jsonl, line 3) GDM's docstring says: “…Baumann–Kamnitzer–Tingley Proposition 3.1 (Unweighted Form)** (`\\label{thm:tt-asai}`): for every `δ : Fin n → ℝ`, `semistableTorsionClass k S δ` is a finite-dimensional torsion clas…” (annotations/PaperLib/RepresentationTheory/TauTilting/Stability.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ModuleCat.isFinDimTorsionClass_semistableTorsionClass",
+        "module": "PaperLib.RepresentationTheory.TauTilting.Stability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ModuleCat.isFinDimTorsionClass_semistableTorsionClass"
+          },
+          "destination": {
+            "fragment": "L227-L230"
+          },
+          "snippet": {
+            "line": 227,
+            "text": "theorem isFinDimTorsionClass_semistableTorsionClass {n : ℕ}\n    (S : Fin n → ModuleCat.{u} Λ) (δ : Fin n → ℝ) :\n    IsFinDimTorsionClass k Λ (semistableTorsionClass k S δ) :="
+          }
+        }
+      }
+    }
+  ]
+}

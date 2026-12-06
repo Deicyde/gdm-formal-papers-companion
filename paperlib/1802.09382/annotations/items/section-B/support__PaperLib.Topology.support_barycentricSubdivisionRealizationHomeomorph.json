@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Topology.support_barycentricSubdivisionRealizationHomeomorph",
+        "module": "PaperLib.Topology.CWComplex.EquivariantTriangulationLift"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Topology.support_barycentricSubdivisionRealizationHomeomorph",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L73-L119"
+          },
+          "snippet": {
+            "line": 73,
+            "text": "theorem support_barycentricSubdivisionRealizationHomeomorph\n    {ι : Type*} (K : AbstractSimplicialComplex ι)\n    (x : (TauCeti.PreAbstractSimplicialComplex.barycentricSubdivision\n      K.toPreAbstractSimplicialComplex).Realization) :\n    ∃ σ ∈ x.1.support,\n      σ.1 = (K.barycentricSubdivisionRealizationHomeomorph x).1.support ∧\n      ∀ τ ∈ x.1.support, τ.1 ⊆ σ.1 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

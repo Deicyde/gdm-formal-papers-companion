@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Fradelizi–Madiman–Wang, 2016, Theorem 2.3).” (annotations/PaperLib/InformationTheory/Entropy/DifferentialVarentropy.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "InformationTheory.concaveOn_log_mul_integral_rpow_of_isLogConcaveDensity",
+        "module": "PaperLib.InformationTheory.Entropy.DifferentialVarentropy"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InformationTheory.concaveOn_log_mul_integral_rpow_of_isLogConcaveDensity"
+          },
+          "destination": {
+            "fragment": "L629-L737"
+          },
+          "snippet": {
+            "line": 629,
+            "text": "theorem concaveOn_log_mul_integral_rpow_of_isLogConcaveDensity {f : ℝ → ℝ}\n    (hf : MeasureTheory.IsLogConcaveDensity f) :\n    ConcaveOn ℝ (Set.Ioi (0 : ℝ)) (fun s ↦ Real.log (s * ∫ x : ℝ, (f x) ^ s)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

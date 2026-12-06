@@ -1,0 +1,53 @@
+{
+  "id": "theorem-4.11",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…Ketelsen–Ramello–Szewczyk 2024, Theorem 4.11`).” (annotations/PaperLib/ModelTheory/Algebra/DefectDefinability.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 12,
+        "rect": [0.1491, 0.17274, 0.70291, 0.06101]
+      },
+      "title": "Theorem 4.11",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-4.11@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ValuationSubring.isRingDefinable_coarsening_of_isIndependentDefect",
+        "module": "PaperLib.ModelTheory.Algebra.DefectDefinability"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ValuationSubring.isRingDefinable_coarsening_of_isIndependentDefect"
+          },
+          "destination": {
+            "fragment": "L991-L1001",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/ModelTheory/Algebra/DefectDefinability.lean"
+          },
+          "snippet": {
+            "line": 991,
+            "text": "theorem isRingDefinable_coarsening_of_isIndependentDefect\n    {p : ℕ} [Fact p.Prime] {K L : Type u} [_root_.Field K] [_root_.Field L] [Algebra K L]\n    [FiniteDimensional K L] [IsGalois K L] (A : ValuationSubring K) [HenselianLocalRing A]\n    (hIndep : A.IsIndependentDefect (A.algebraicExtension L)\n      (A.comap_algebraicExtension (L := L)) p) :\n    ∃ W : ValuationSubring K, A ≤ W ∧ W ≠ ⊤ ∧ HenselianLocalRing W ∧ W.IsRingDefinable := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [12]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

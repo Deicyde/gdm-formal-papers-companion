@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.IsNatGradable.submodule",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.IsNatGradable.submodule",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L748-L755"
+          },
+          "snippet": {
+            "line": 748,
+            "text": "theorem submodule (hW : IsNatGradable W weight grad) {U : Submodule K M}\n    (hUsub : W.IsSubmodule U) (hUgr : Submodule.IsGradedSubmodule grad U) :\n    IsNatGradable hUsub.submodule weight (fun n ↦ (U ⊓ grad n).comap U.subtype) := by"
+          }
+        }
+      }
+    }
+  ]
+}

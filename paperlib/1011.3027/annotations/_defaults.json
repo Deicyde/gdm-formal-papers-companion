@@ -1,0 +1,77 @@
+{
+  "id": "corollary-5.35",
+  "kind": "corollary",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1011.3027v7",
+    "version": "v7",
+    "location": {
+      "page": 21,
+      "rect": [0.15686, 0.68771, 0.62963, 0.04882]
+    },
+    "title": "Corollary 5.35",
+    "sha256": "4e8c5b3684f9d0ae41f749ec773166624ed1c847e8c1a74d6959f423e584d8ca",
+    "citation": {
+      "type": "chapter",
+      "DOI": "10.1017/cbo9780511794308.006",
+      "URL": "https://arxiv.org/abs/1011.3027v7",
+      "author": [
+        {
+          "family": "Vershynin",
+          "given": "Roman"
+        }
+      ],
+      "container-title": "Compressed Sensing",
+      "id": "arxiv-1011.3027v7",
+      "issued": {
+        "date-parts": [
+          [2012]
+        ]
+      },
+      "title": "Introduction to the non-asymptotic analysis of random matrices"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1011.3027v7",
+      "openalex": "W2131172946"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 685849,
+        "physical_page_count": 61,
+        "region": "corollary-5.35@0",
+        "source_id": "arxiv-1011.3027v7"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Statistics/HighDimensional/GaussianSingularValues.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [21]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

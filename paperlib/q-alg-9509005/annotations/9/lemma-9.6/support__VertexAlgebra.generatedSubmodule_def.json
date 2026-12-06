@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.generatedSubmodule_def",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.generatedSubmodule_def",
+            "kind": "lemma"
+          },
+          "destination": {
+            "fragment": "L537-L538"
+          },
+          "snippet": {
+            "line": 537,
+            "text": "lemma generatedSubmodule_def (W : FormalVertexModule A M) (S : Set M) :\n    generatedSubmodule W S = sInf {U : Submodule R M | W.IsSubmodule U ∧ S ⊆ (U : Set M)} := by rfl"
+          }
+        }
+      }
+    }
+  ]
+}

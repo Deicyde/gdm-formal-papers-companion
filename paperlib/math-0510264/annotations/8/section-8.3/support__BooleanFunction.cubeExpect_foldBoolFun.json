@@ -1,0 +1,29 @@
+{
+  "note": "GDM's annotation names the part as: “Section 8.3 (Properties (i) and (ii) of folded functions)” (annotations/PaperLib/Computability/ProbabilisticProof/GowersInfluence.jsonl, line 13) GDM relates the paper to it by hasPart.",
+  "object": [
+    {
+      "location": {
+        "declaration": "BooleanFunction.cubeExpect_foldBoolFun",
+        "module": "PaperLib.Computability.ProbabilisticProof.GowersInfluence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "BooleanFunction.cubeExpect_foldBoolFun",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L673-L678",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/GowersInfluence.lean"
+          },
+          "snippet": {
+            "line": 673,
+            "text": "theorem cubeExpect_foldBoolFun {ι : Type*} [Fintype ι] (i₀ : ι) (f : (ι → Bool) → ℝ) :\n    cubeExpect (foldBoolFun i₀ f) = 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

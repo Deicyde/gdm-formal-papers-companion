@@ -1,0 +1,96 @@
+{
+  "id": "theorem-2",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's annotation names the part as: “Theorem 2 (Induced multipartite stability)” (annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/InducedStability.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/math/0405140v1",
+      "version": "v1",
+      "location": {
+        "page": 2,
+        "rect": [0.09695, 0.68434, 0.77124, 0.22222]
+      },
+      "title": "Theorem 2",
+      "sha256": "5ca702306b1ef1fcb2ffa65b06cb6d1c2aa75972185b5e032518547bdf1527d0",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1016/j.jctb.2004.03.009",
+        "URL": "https://arxiv.org/abs/math/0405140v1",
+        "author": [
+          {
+            "family": "Nikiforov",
+            "given": "Vladimir"
+          },
+          {
+            "family": "Rousseau",
+            "given": "Cecil C."
+          }
+        ],
+        "container-title": "Journal of Combinatorial Theory Series B",
+        "id": "arxiv-math-0405140v1",
+        "issued": {
+          "date-parts": [
+            [2004]
+          ]
+        },
+        "title": "Large generalized books are p-good"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:math/0405140v1",
+        "openalex": "W2123478438"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 155271,
+          "physical_page_count": 16,
+          "region": "theorem-2@0",
+          "source_id": "arxiv-math-0405140v1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.exists_induced_colorable_of_card_edgeFinset_ge",
+        "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.InducedStability"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.exists_induced_colorable_of_card_edgeFinset_ge",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L710-L850",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/InducedStability.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 710,
+            "text": "theorem exists_induced_colorable_of_card_edgeFinset_ge {V : Type*} [Fintype V] [Nonempty V]\n    (G : SimpleGraph V) [DecidableRel G.Adj] {r : ℕ} (hr : 2 ≤ r) {β : ℝ} (hβ_pos : 0 < β)\n    (hβ_le : β ≤ (2 : ℝ) ^ (-9 : ℝ) * (r : ℝ) ^ (-6 : ℝ)) (hcf : G.CliqueFree (r + 1))\n    (hedges : (((r : ℝ) - 1) / (2 * r) - β) * (Fintype.card V : ℝ) ^ 2 ≤ #G.edgeFinset) :\n    ∃ U : Finset V,\n      U.Nonempty ∧\n      (G.induce (U : Set V)).Colorable r ∧\n      (1 - 2 * β ^ (1 / 3 : ℝ)) * (Fintype.card V : ℝ) < #U ∧\n      (1 - 1 / (r : ℝ) - 4 * β ^ (1 / 3 : ℝ)) * (Fintype.card V : ℝ) ≤\n        ((G.induce (U : Set V)).minDegree : ℝ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

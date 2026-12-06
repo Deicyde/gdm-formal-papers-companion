@@ -1,0 +1,99 @@
+{
+  "id": "theorem-9",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Bustamante–Mellon–Velasco, Theorem 9): over an infinite field `K`, a finite family `M : ι → Matrix (Fin n)…” (annotations/PaperLib/LinearAlgebra/Matrix/Diagonalizable/SimultaneousCongruence.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1908.04228v2",
+      "version": "v2",
+      "location": {
+        "page": 8,
+        "rect": [0.2037, 0.5303, 0.60893, 0.16246]
+      },
+      "title": "Theorem 9",
+      "sha256": "799222504cb795263aa7e1e469903d0da913cf095fb7b8ace9f10d36c99b8333",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1137/19m1280430",
+        "URL": "https://arxiv.org/abs/1908.04228v2",
+        "author": [
+          {
+            "family": "Bustamante",
+            "given": "Miguel D."
+          },
+          {
+            "family": "Mellon",
+            "given": "P."
+          },
+          {
+            "family": "Velasco",
+            "given": "Maria Victoria"
+          }
+        ],
+        "id": "arxiv-1908.04228v2",
+        "issued": {
+          "date-parts": [
+            [2020]
+          ]
+        },
+        "title": "Solving the Problem of Simultaneous Diagonalization of Complex Symmetric Matrices via Congruence"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1908.04228v2",
+        "openalex": "W3093760098"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 220699,
+          "physical_page_count": 14,
+          "region": "theorem-9@0",
+          "source_id": "arxiv-1908.04228v2"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "PaperLib.Matrix.isSimultaneouslyDiagonalizableByCongruence_iff_ker_and_padZeroBlock",
+        "module": "PaperLib.LinearAlgebra.Matrix.Diagonalizable.SimultaneousCongruence"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Matrix.isSimultaneouslyDiagonalizableByCongruence_iff_ker_and_padZeroBlock",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1077-L1199",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LinearAlgebra/Matrix/Diagonalizable/SimultaneousCongruence.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 1077,
+            "text": "theorem isSimultaneouslyDiagonalizableByCongruence_iff_ker_and_padZeroBlock\n    {ι K : Type*} [Fintype ι] [Field K] [Infinite K] {n : ℕ}\n    (M : ι → Matrix (Fin n) (Fin n) K) :\n    IsSimultaneouslyDiagonalizableByCongruence M ↔\n      Module.finrank K ↥(⨅ j : ι, LinearMap.ker (M j).mulVecLin) = n - maxPencilRank M ∧\n      ∃ (P : (Matrix (Fin n) (Fin n) K)ˣ)\n        (D : ι → Matrix (Fin (maxPencilRank M)) (Fin (maxPencilRank M)) K),\n        (∀ j, (D j).IsDiag) ∧\n        ∀ j, (P : Matrix (Fin n) (Fin n) K)ᵀ * M j * (P : Matrix (Fin n) (Fin n) K) =\n          padZeroBlock (maxPencilRank_le_card_fin M) (D j) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

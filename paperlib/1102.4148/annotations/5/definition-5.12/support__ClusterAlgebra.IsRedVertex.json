@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.IsRedVertex",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Reddening"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.IsRedVertex"
+          },
+          "destination": {
+            "fragment": "L102-L103"
+          },
+          "snippet": {
+            "line": 102,
+            "text": "def IsRedVertex [DecidableEq I] (B₀ : Matrix I I ℤ) (w : List I) (k : I) : Prop :=\n  cVectorSign ((ySeedAtWord B₀ w).cMatrix k) = -1"
+          }
+        }
+      }
+    }
+  ]
+}

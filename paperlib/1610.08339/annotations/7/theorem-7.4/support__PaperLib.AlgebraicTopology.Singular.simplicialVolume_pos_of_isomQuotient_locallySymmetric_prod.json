@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicTopology.Singular.simplicialVolume_pos_of_isomQuotient_locallySymmetric_prod",
+        "module": "PaperLib.AlgebraicTopology.Singular.LocallySymmetricVolume"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicTopology.Singular.simplicialVolume_pos_of_isomQuotient_locallySymmetric_prod"
+          },
+          "destination": {
+            "fragment": "L641-L683"
+          },
+          "snippet": {
+            "line": 641,
+            "text": "theorem simplicialVolume_pos_of_isomQuotient_locallySymmetric_prod\n    {E F₁ F₂ X₁ X₂ M : Type}\n    [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]\n    [NormedAddCommGroup F₁] [NormedSpace ℝ F₁] [FiniteDimensional ℝ F₁]\n    [NormedAddCommGroup F₂] [NormedSpace ℝ F₂] [FiniteDimensional ℝ F₂]\n    [TopologicalSpace X₁] [T2Space X₁] [ChartedSpace F₁ X₁] [IsManifold 𝓘(ℝ, F₁) ∞ X₁]\n    [RiemannianBundle (fun x : X₁ ↦ TangentSpace 𝓘(ℝ, F₁) x)]\n    [IsContMDiffRiemannianBundle 𝓘(ℝ, F₁) ∞ F₁ (fun x : X₁ ↦ TangentSpace 𝓘(ℝ, F₁) x)]\n    [TopologicalSpace X₂] [T2Space X₂] [ChartedSpace F₂ X₂] [IsManifold 𝓘(ℝ, F₂) ∞ X₂]\n    [RiemannianBundle (fun y : X₂ ↦ TangentSpace 𝓘(ℝ, F₂) y)]\n    [IsContMDiffRiemannianBundle 𝓘(ℝ, F₂) ∞ F₂ (fun y : X₂ ↦ TangentSpace 𝓘(ℝ, F₂) y)]\n    [TopologicalSpace M] [T2Space M] [CompactSpace M] [ConnectedSpace M] [ChartedSpace E M]\n    {n : ℕ} (hn : 2 ≤ n) (hE : Module.finrank ℝ E = n)\n    (hF : Module.finrank ℝ (F₁ × F₂) = n)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

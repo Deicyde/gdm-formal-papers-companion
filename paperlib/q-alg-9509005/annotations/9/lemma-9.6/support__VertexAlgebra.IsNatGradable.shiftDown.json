@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.IsNatGradable.shiftDown",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.IsNatGradable.shiftDown",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L825-L845"
+          },
+          "snippet": {
+            "line": 825,
+            "text": "theorem shiftDown (hW : IsNatGradable W weight grad) (d : ℕ)\n    (hbot : ∀ n : ℕ, n < d → grad n = ⊥) : IsNatGradable W weight (fun n ↦ grad (n + d)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

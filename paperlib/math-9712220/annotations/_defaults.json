@@ -1,0 +1,76 @@
+{
+  "id": "lemma-2.1",
+  "kind": "lemma",
+  "note": "GDM's annotation names the part as: “Lemma 2.1” (annotations/PaperLib/LowDimTopology/Hyperbolic/CurveGraph.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/9712220v1",
+    "version": "v1",
+    "location": {
+      "page": 8,
+      "rect": [0.14924, 0.20202, 0.71024, 0.0564]
+    },
+    "title": "Lemma 2.1",
+    "sha256": "e39022ca627b733947dc135c7aff14a275776fbd45e8f3c7b28f6965547d1159",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/s0040-9383(00)00033-1",
+      "URL": "https://arxiv.org/abs/math/9712220v1",
+      "author": [
+        {
+          "family": "Hempel",
+          "given": "John"
+        }
+      ],
+      "container-title": "Topology",
+      "id": "arxiv-math-9712220v1",
+      "issued": {
+        "date-parts": [
+          [2001]
+        ]
+      },
+      "title": "3-Manifolds as viewed from the curve complex"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/9712220v1",
+      "openalex": "W1984133736"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 295346,
+        "physical_page_count": 29,
+        "region": "lemma-2.1@0",
+        "source_id": "arxiv-math-9712220v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Hyperbolic/CurveGraph.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, eq. (2.2)” (annotations/PaperLib/Algebra/ClusterAlgebra/Seed.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.mul_clusterTupleMutation_same",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Seed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.mul_clusterTupleMutation_same",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L615-L617"
+          },
+          "snippet": {
+            "line": 615,
+            "text": "theorem mul_clusterTupleMutation_same {x : K → F} (B : Matrix K K ℤ) {k : K} (hx : x k ≠ 0) :\n    x k * clusterTupleMutation x B k k = clusterExchangeBinomial x B k := by"
+          }
+        }
+      }
+    }
+  ]
+}

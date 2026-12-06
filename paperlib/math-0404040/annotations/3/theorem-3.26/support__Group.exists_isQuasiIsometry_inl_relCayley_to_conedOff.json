@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Osin's Theorem 3.26 (word-metric slim triangles and Rips hyperbolicity of the relative Cayley graph).” (annotations/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/RelativeCayleySlim.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Group.exists_isQuasiIsometry_inl_relCayley_to_conedOff",
+        "module": "PaperLib.GroupTheory.HyperbolicProjectionHierarchy.RelativeCayleySlim"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Group.exists_isQuasiIsometry_inl_relCayley_to_conedOff"
+          },
+          "destination": {
+            "fragment": "L432-L467"
+          },
+          "snippet": {
+            "line": 432,
+            "text": "theorem exists_isQuasiIsometry_inl_relCayley_to_conedOff {X S : Set G}\n    (hX_fin : X.Finite) (hX_gen : Subgroup.closure X = ⊤)\n    (hS_fin : S.Finite) (hS_gen : Subgroup.closure S = ⊤) {κ : Type*} (H : κ → Subgroup G) :\n    ∃ (L C : ℝ), @Metric.IsQuasiIsometry G (G ⊕ Σ k : κ, G ⧸ H k)\n        (connected_relCayleyGraph hX_gen H).metricSpace.toPseudoMetricSpace\n        (connected_conedOffCayleyGraph hS_gen H).metricSpace.toPseudoMetricSpace L C Sum.inl ∧\n      ∀ z g : G, (Sum.inl (z * g) : G ⊕ Σ k : κ, G ⧸ H k) =\n        conedOffLeftMulIso S H z (Sum.inl g) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "lemma-5.10",
+  "kind": "lemma",
+  "note": "GDM's docstring says: “…Marquis–Sabok, Lemma 5.10): every graph automorphism `φ : Γ ≃g Γ` satisfies `φ '' Geo₁(x, η)…” (annotations/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/CombGeodesicRay.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 15,
+        "rect": [0.1491, 0.68463, 0.70291, 0.03407]
+      },
+      "title": "Lemma 5.10",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-5.10@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.iso_image_modifiedGeodesicRayBundle",
+        "module": "PaperLib.GroupTheory.HyperbolicProjectionHierarchy.CombGeodesicRay"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.iso_image_modifiedGeodesicRayBundle"
+          },
+          "destination": {
+            "fragment": "L1025-L1090",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/CombGeodesicRay.lean"
+          },
+          "snippet": {
+            "line": 1025,
+            "text": "theorem iso_image_modifiedGeodesicRayBundle {ν : ℕ} (hrips : Γ.IsRipsHyperbolicWith ν) (o x : V)\n    (φ : Γ ≃g Γ)\n    (η : @Metric.GromovBoundary V hrips.connected.metricSpace.toPseudoMetricSpace o\n      hrips.isGromovHyperbolic) :\n    let _ := hrips.connected.metricSpace; let _ := hrips.isGromovHyperbolic\n    let _ := hrips.connected.isRoughlyGeodesic\n    φ '' modifiedGeodesicRayBundle hrips o x η =\n      modifiedGeodesicRayBundle hrips o (φ x) (Metric.gromovBoundaryHomeomorph\n        (φ.isometryEquiv hrips.connected hrips.connected).isQuasiIsometry o o η) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [15]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

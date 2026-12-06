@@ -1,0 +1,54 @@
+{
+  "id": "proposition-6.9",
+  "kind": "proposition",
+  "note": "GDM's docstring says: “…Hairer's Proposition 6.9 boundary scaling bound $\\lambda^{\\min(\\bar{\\eta}, \\alpha)}$ on $\\{z_0 = 0\\}$.” (annotations/PaperLib/Probability/SingularSPDE/SubcriticalFixedPoint.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 89,
+        "rect": [0.20628, 0.14806, 0.58857, 0.14252]
+      },
+      "title": "Proposition 6.9",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-6.9@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.IsMildSolutionOn",
+        "module": "PaperLib.Probability.SingularSPDE.SubcriticalFixedPoint"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.IsMildSolutionOn",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L58-L81",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Probability/SingularSPDE/SubcriticalFixedPoint.lean"
+          },
+          "snippet": {
+            "line": 58,
+            "text": "def IsMildSolutionOn (s : Fin (d + 1) → ℕ) (deg : I → ℝ) (r : ℕ)\n    (P : (Fin (d + 1) → ℝ) → ((∀ a, T a) →ₗ[ℝ] 𝓓'((⊤ : Opens (Fin (d + 1) → ℝ)), ℝ)))\n    (Γ : (Fin (d + 1) → ℝ) → (Fin (d + 1) → ℝ) → ((∀ a, T a) →L[ℝ] (∀ a, T a)))\n    (α γ η γBar ηBar Tmax : ℝ) (K : ℕ → 𝓓((⊤ : Opens (Fin (d + 1) → ℝ)), ℝ))\n    (Iop : (∀ a, T a) →L[ℝ] (∀ a, T a)) (poly : (Fin (d + 1) → ℕ) → ∀ a, T a)\n    (F : ((Fin (d + 1) → ℝ) → ∀ a, T a) → ((Fin (d + 1) → ℝ) → ∀ a, T a))\n    (v₀ u : (Fin (d + 1) → ℝ) → ∀ a, T a) : Prop :=\n  IsSingularModelledOn s deg Γ γ η Tmax u ∧ IsTruncatedAtOn deg (timeSlab Tmax) γ u ∧\n  (∀ z ∈ timeSlab Tmax, ∃ c : (Fin (d + 1) → ℕ) → ℝ, ∀ b : I, deg b < γ →\n    u z b - v₀ z b - Iop (F u z) b = (∑ k ∈ polyIndexFinset s γ, c k • poly k) b) ∧\n  ∃ Ru Rsrc Rv₀ : 𝓓'((⊤ : Opens (Fin (d + 1) → ℝ)), ℝ),\n    HasReconstructionBoundOn s r P (openTimeSlab Tmax) γ u Ru ∧\n    HasReconstructionBoundOn s r P (openTimeSlab Tmax) γBar (F u) Rsrc ∧\n    (∀ φ : 𝓓((⊤ : Opens (Fin (d + 1) → ℝ)), ℝ),\n      tsupport (φ : (Fin (d + 1) → ℝ) → ℝ) ⊆ { z | z 0 < 0 } → Rsrc φ = 0) ∧\n    (∀ Kset : Set (Fin (d + 1) → ℝ), IsCompact Kset → Kset ⊆ { z | z 0 = 0 } →\n      ∃ C ≥ (0 : ℝ), ∀ x ∈ Kset, ∀ (lam : ℝ) (hlam : 0 < lam), lam ≤ 1 →\n        ∀ φ, IsUnitBallTestFunction r φ →\n          |Rsrc (scaledTestFunction s x hlam φ)| ≤ C * lam ^ (min ηBar α)) ∧\n    HasReconstructionBoundOn s r P (openTimeSlab Tmax) γ v₀ Rv₀ ∧\n    ∀ φ : 𝓓((⊤ : Opens (Fin (d + 1) → ℝ)), ℝ),\n      tsupport (φ : (Fin (d + 1) → ℝ) → ℝ) ⊆ openTimeSlab Tmax →\n      Summable (fun n ↦ Rsrc (adjointKernelTestFunction (K n) φ)) ∧\n      Ru φ = Rv₀ φ + ∑' n : ℕ, Rsrc (adjointKernelTestFunction (K n) φ)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [89]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "construction-1",
+  "kind": "construction",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Roth–Raviv–Tamo Construction 1**: over finite fields $F \\subseteq E$, if $k \\ge 1$, $k \\mid [E : F]$, and $2k < [E : F]$ (so $[E : F] \\ge 3k$), then $E$ contains a $k$-di…” (annotations/PaperLib/InformationTheory/Coding/SidonSpace.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1705.04560v2",
+      "version": "v2",
+      "location": {
+        "page": 1,
+        "rect": [0.06502, 0.56928, 0.87108, 0.03088]
+      },
+      "title": "Construction 1 (printed Definition 1)",
+      "sha256": "0fa64c38d92e2b1f418efb3db7f6f34211eb34d3ce09711bc15f7f91aa1d70f6",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1109/tit.2017.2766178",
+        "URL": "https://arxiv.org/abs/1705.04560v2",
+        "author": [
+          {
+            "family": "Roth",
+            "given": "Ron M."
+          },
+          {
+            "family": "Raviv",
+            "given": "Netanel"
+          },
+          {
+            "family": "Tamo",
+            "given": "Itzhak"
+          }
+        ],
+        "container-title": "IEEE Transactions on Information Theory",
+        "id": "arxiv-1705.04560v2",
+        "issued": {
+          "date-parts": [
+            [2017]
+          ]
+        },
+        "title": "Construction of Sidon Spaces With Applications to Coding"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1705.04560v2",
+        "openalex": "W2615954084"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 281179,
+          "physical_page_count": 14,
+          "region": "construction-1@0",
+          "source_id": "arxiv-1705.04560v2"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "SubspaceCode.exists_isSidonSpace_of_dvd",
+        "module": "PaperLib.InformationTheory.Coding.SidonSpace"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SubspaceCode.exists_isSidonSpace_of_dvd",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L880-L909",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/InformationTheory/Coding/SidonSpace.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 880,
+            "text": "theorem exists_isSidonSpace_of_dvd (F E : Type*) [Field F] [Finite F] [Field E] [Finite E]\n    [Algebra F E] {k : ℕ} (hk1 : 1 ≤ k) (hk2 : 2 * k < Module.finrank F E)\n    (hdvd : k ∣ Module.finrank F E) :\n    ∃ L : Submodule F E, Module.finrank F L = k ∧ IsSidonSpace F L := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (number)"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Eswarathasan–Kolokolnikov 2021, *IMA J. Appl. Math.*, DOI `10.1093/imamat/hxab045`, Theorem 2): For `L : ℕ` and real perturbation rates `α, β`, there exist `ε₀ > 0` and `C > 0` such that for every `0 < ε < ε₀`, `1 + α ε > 0`, `1 + β…” (annotations/PaperLib/Geometry/Riemannian/EllipsoidPerturbation.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.Manifold.ek_biaxial_ellipsoid_perturbation",
+        "module": "PaperLib.Geometry.Riemannian.EllipsoidPerturbation"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.Manifold.ek_biaxial_ellipsoid_perturbation"
+          },
+          "destination": {
+            "fragment": "L698-L731",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Geometry/Riemannian/EllipsoidPerturbation.lean"
+          },
+          "snippet": {
+            "line": 698,
+            "text": "theorem ek_biaxial_ellipsoid_perturbation (L : ℕ) (α β : ℝ) :\n    ∃ ε₀ > 0, ∃ C > 0, ∀ ε : ℝ, 0 < ε → ε < ε₀ →\n      (0 < 1 + α * ε ∧ 0 < 1 + β * ε) ∧\n      ∀ (hA : 0 < 1 + α * ε) (hB : 0 < 1 + β * ε),\n        ∃ σ : (l : ℕ) → Equiv.Perm (Fin (2 * l + 1)),\n          (∀ l ≤ L, ∀ j : Fin (2 * l + 1),\n            let m : ℤ := ((σ l j : ℕ) : ℤ) - (l : ℤ)\n            |laplaceEigenvalue (𝓡 2) (Ellipsoid hA hA hB) (l ^ 2 + j.1) -\n              ((l : ℝ) * ((l : ℝ) + 1) + biaxialShift α β l m * ε)| ≤ C * ε ^ 2) ∧\n          (α ≠ β →\n            (∀ i : ℕ, (L + 1) ^ 2 ≤ i →\n              (L : ℝ) * ((L : ℝ) + 1) + C * ε + C * ε ^ 2 <\n                laplaceEigenvalue (𝓡 2) (Ellipsoid hA hA hB) i) ∧\n            (∀ l ≤ L, ∀ j : Fin (2 * l + 1),\n  …"
+          }
+        }
+      }
+    }
+  ]
+}

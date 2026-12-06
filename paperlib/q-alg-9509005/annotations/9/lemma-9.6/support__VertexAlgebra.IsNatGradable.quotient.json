@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.IsNatGradable.quotient",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.IsNatGradable.quotient",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L758-L791"
+          },
+          "snippet": {
+            "line": 758,
+            "text": "theorem quotient (hW : IsNatGradable W weight grad) {U : Submodule K M}\n    (hUsub : W.IsSubmodule U) (hUgr : Submodule.IsGradedSubmodule grad U) :\n    IsNatGradable hUsub.quotient weight (fun n ↦ (grad n).map U.mkQ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

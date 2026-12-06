@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.torsionZetaClass_zero_right",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.torsionZetaClass_zero_right",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L656-L657"
+          },
+          "snippet": {
+            "line": 656,
+            "text": "@[simp, grind =] theorem torsionZetaClass_zero_right (τ : S) : torsionZetaClass m τ 0 = 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

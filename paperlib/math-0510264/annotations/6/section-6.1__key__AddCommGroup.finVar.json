@@ -1,0 +1,55 @@
+{
+  "id": "section-6.1",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “Section 6.1 (Variance of complex random variables)” (annotations/PaperLib/Computability/ProbabilisticProof/ProductInfluence.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 21,
+        "rect": [0.11438, 0.47306, 0.77124, 0.01684]
+      },
+      "title": "Section 6.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-6.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "AddCommGroup.finVar",
+        "module": "PaperLib.Computability.ProbabilisticProof.ProductInfluence"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddCommGroup.finVar",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L76-L77",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/ProductInfluence.lean"
+          },
+          "snippet": {
+            "line": 76,
+            "text": "def finVar (f : Ω → ℂ) : ℝ :=\n  𝔼 x : Ω, ‖f x - 𝔼 y : Ω, f y‖ ^ 2",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [21]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

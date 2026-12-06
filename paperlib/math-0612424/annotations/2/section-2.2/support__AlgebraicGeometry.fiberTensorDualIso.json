@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation note says: “…Yuan 2008, Section 2.2).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/SmallSectionSequence.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.fiberTensorDualIso",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.SmallSectionSequence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.fiberTensorDualIso",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L188-L196",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/SmallSectionSequence.lean"
+          },
+          "snippet": {
+            "line": 188,
+            "text": "noncomputable def fiberTensorDualIso (R K : Type u) [CommRing R] [CommRing K] [Algebra R K]\n    {X : Scheme.{u}} [Scheme.Over X (Spec (.of R))] (M B : InvertibleSheaf X) :\n    fiberLineBundle R K (M.tensorProduct B.dual) ≅\n      (fiberLineBundle R K M).tensorProduct (fiberLineBundle R K B).dual :=\n  ArchContinuousMetric.pullbackTensorProductIso (fiberProjection X R K) M B.dual ≪≫\n    tensorProductCongrRightViaObjIso (fiberLineBundle R K M)\n      ((InvertibleSheaf.pullback (fiberProjection X R K)).obj B.dual)\n      (fiberLineBundle R K B).dual\n      (ArchContinuousMetric.pullbackDualIso (fiberProjection X R K) B)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Chatterjee–Diaconis variational upper bound** (`[CD13, Thm 4.1]`): for `θ ≥ 0`, `p ∈ (0, 1)`, and any finite simple graph `F` with at least one edge, `θ * homDensityOnSpace F x - graphonRateOnSpace p x`…” (annotations/PaperLib/Combinatorics/DenseGraphLimits/GeneralizedHolder.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "DenseGraphLimits.chatterjeeDiaconis_le_sSup",
+        "module": "PaperLib.Combinatorics.DenseGraphLimits.GeneralizedHolder"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "DenseGraphLimits.chatterjeeDiaconis_le_sSup"
+          },
+          "destination": {
+            "fragment": "L779-L788"
+          },
+          "snippet": {
+            "line": 779,
+            "text": "theorem chatterjeeDiaconis_le_sSup {V : Type*} [Fintype V] (F : SimpleGraph V)\n    [DecidableRel F.Adj] {θ p : ℝ} (hθ : 0 ≤ θ) (hp : p ∈ Set.Ioo (0 : ℝ) 1)\n    (hk : 1 ≤ F.edgeFinset.card) (x : GraphonSpace Ω μ) :\n    θ * homDensityOnSpace F x - graphonRateOnSpace p x ≤\n      ⨆ u : I, (θ * (u : ℝ) ^ F.edgeFinset.card - bernoulliRate p (u : ℝ)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

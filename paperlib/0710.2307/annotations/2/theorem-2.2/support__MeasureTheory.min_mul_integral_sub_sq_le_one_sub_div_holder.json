@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.min_mul_integral_sub_sq_le_one_sub_div_holder",
+        "module": "PaperLib.MeasureTheory.Integral.HolderStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.min_mul_integral_sub_sq_le_one_sub_div_holder"
+          },
+          "destination": {
+            "fragment": "L457-L474"
+          },
+          "snippet": {
+            "line": 457,
+            "text": "theorem min_mul_integral_sub_sq_le_one_sub_div_holder (hpq : p.HolderConjugate q)\n    (hf : AEStronglyMeasurable f μ) (hg : AEStronglyMeasurable g μ)\n    (hfp : Integrable (fun x ↦ |f x| ^ p) μ) (hgq : Integrable (fun x ↦ |g x| ^ q) μ)\n    (hf_pos : 0 < (∫ x, |f x| ^ p ∂μ) ^ (1 / p))\n    (hg_pos : 0 < (∫ x, |g x| ^ q ∂μ) ^ (1 / q)) :\n    let u : Ω → ℝ := fun x ↦ |f x| ^ (p / 2) / ((∫ y, |f y| ^ p ∂μ) ^ (1 / p)) ^ (p / 2)\n    let v : Ω → ℝ := fun x ↦ |g x| ^ (q / 2) / ((∫ y, |g y| ^ q ∂μ) ^ (1 / q)) ^ (q / 2)\n    min p⁻¹ q⁻¹ * ∫ x, (u x - v x) ^ 2 ∂μ ≤\n      1 - (∫ x, |f x * g x| ∂μ) /\n        ((∫ x, |f x| ^ p ∂μ) ^ (1 / p) * (∫ x, |g x| ^ q ∂μ) ^ (1 / q)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

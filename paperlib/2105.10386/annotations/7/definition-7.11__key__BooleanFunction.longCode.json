@@ -1,0 +1,55 @@
+{
+  "id": "definition-7.11",
+  "kind": "definition",
+  "status": "formalized",
+  "note": "GDM's annotation names the part as: “Definition 7.11 (Dictator / Long Code)” (annotations/PaperLib/Computability/ProbabilisticProof/GowersInfluence.jsonl, line 11) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 178,
+        "rect": [0.2037, 0.83586, 0.59368, 0.05135]
+      },
+      "title": "Definition 7.11",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "definition-7.11@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "BooleanFunction.longCode",
+        "module": "PaperLib.Computability.ProbabilisticProof.GowersInfluence"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "BooleanFunction.longCode",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L591-L591",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/GowersInfluence.lean"
+          },
+          "snippet": {
+            "line": 591,
+            "text": "noncomputable def longCode {ι : Type*} (a : ι) : (ι → Bool) → ℝ := walshChar {a}"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [178]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

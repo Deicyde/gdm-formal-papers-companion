@@ -1,0 +1,85 @@
+{
+  "id": "theorem-2.1",
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1602.06664v3",
+    "version": "v3",
+    "location": {
+      "page": 9,
+      "rect": [0.11329, 0.31481, 0.79521, 0.06229]
+    },
+    "title": "Theorem 2.1",
+    "sha256": "d7e1e6e12ce9b04eb1655f1991a81d714b4eeefdb2a0947bebc2aad64a53b6fb",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1007/s10208-017-9365-9",
+      "URL": "https://arxiv.org/abs/1602.06664v3",
+      "author": [
+        {
+          "family": "Sun",
+          "given": "Ju"
+        },
+        {
+          "family": "Qu",
+          "given": "Qing"
+        },
+        {
+          "family": "Wright",
+          "given": "John"
+        }
+      ],
+      "container-title": "Foundations of Computational Mathematics",
+      "id": "arxiv-1602.06664v3",
+      "issued": {
+        "date-parts": [
+          [2017]
+        ]
+      },
+      "title": "A Geometric Analysis of Phase Retrieval"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1602.06664v3",
+      "openalex": "W2283023501"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 1128498,
+        "physical_page_count": 61,
+        "region": "theorem-2.1@0",
+        "source_id": "arxiv-1602.06664v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": true
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

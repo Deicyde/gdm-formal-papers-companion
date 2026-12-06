@@ -1,0 +1,55 @@
+{
+  "id": "proposition-3.2",
+  "kind": "proposition",
+  "note": "GDM's annotation names the part as: “Appendix C.1, proof of Proposition 3.2 (‖fg‖_{U^3} = ‖f‖_{U^3})” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/SymplecticSignPoly.jsonl, line 5) GDM relates the paper to it by broadMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.11438, 0.09007, 0.74183, 0.12879]
+      },
+      "title": "Proposition 3.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-3.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.realGowersNorm_three_mul_of_hasSignPolyDegreeLE_two",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.SymplecticSignPoly"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.realGowersNorm_three_mul_of_hasSignPolyDegreeLE_two",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L556-L605",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Additive/QuadraticFourier/SymplecticSignPoly.lean"
+          },
+          "snippet": {
+            "line": 556,
+            "text": "theorem realGowersNorm_three_mul_of_hasSignPolyDegreeLE_two {n : ℕ}\n    (f : (Fin n → ZMod 2) → ℝ) {g : (Fin n → ZMod 2) → ℝ}\n    (hg : HasSignPolyDegreeLE 2 g) :\n    realGowersNorm 3 (f * g) = realGowersNorm 3 f := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

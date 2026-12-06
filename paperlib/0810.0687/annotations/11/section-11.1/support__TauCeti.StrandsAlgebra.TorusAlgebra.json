@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 11, §11.1” (annotations/PaperLib/LowDimTopology/Bordered/Torus.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.StrandsAlgebra.TorusAlgebra",
+        "module": "PaperLib.LowDimTopology.Bordered.Torus"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.StrandsAlgebra.TorusAlgebra",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L97-L98"
+          },
+          "snippet": {
+            "line": 97,
+            "text": "abbrev TorusAlgebra (R : Type*) [CommSemiring R] : Type _ :=\n  matchedSummand R genusOne.pair 1"
+          }
+        }
+      }
+    }
+  ]
+}

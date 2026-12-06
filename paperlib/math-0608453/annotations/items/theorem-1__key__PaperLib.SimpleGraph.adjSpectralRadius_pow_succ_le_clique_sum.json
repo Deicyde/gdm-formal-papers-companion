@@ -1,0 +1,55 @@
+{
+  "id": "theorem-1",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's annotation names the part as: “Theorem 1” (annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/CliquePolynomial.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.11438, 0.28283, 0.74728, 0.07828]
+      },
+      "title": "Theorem 1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.adjSpectralRadius_pow_succ_le_clique_sum",
+        "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.CliquePolynomial"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.adjSpectralRadius_pow_succ_le_clique_sum",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L407-L444",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/CliquePolynomial.lean"
+          },
+          "snippet": {
+            "line": 407,
+            "text": "theorem adjSpectralRadius_pow_succ_le_clique_sum (G : SimpleGraph V) [DecidableRel G.Adj]\n    {r : ℕ} (hr : 2 ≤ r) :\n    G.adjSpectralRadius ^ (r + 1) ≤\n      ((r + 1 : ℕ) : ℝ) * (#(G.cliqueFinset (r + 1)) : ℝ) +\n        ∑ s ∈ Finset.Icc 2 r,\n          ((s - 1 : ℕ) : ℝ) * (#(G.cliqueFinset s) : ℝ) *\n            G.adjSpectralRadius ^ (r + 1 - s) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

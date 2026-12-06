@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 15 (Section 7.1, label lm:lingowers)” (annotations/PaperLib/Computability/ProbabilisticProof/GowersCrossInfluence.jsonl, line 8) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AddCommGroup.norm_linearGowersInner_sq_le_gowersBoxInner_re",
+        "module": "PaperLib.Computability.ProbabilisticProof.GowersCrossInfluence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddCommGroup.norm_linearGowersInner_sq_le_gowersBoxInner_re",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L964-L1048"
+          },
+          "snippet": {
+            "line": 964,
+            "text": "theorem norm_linearGowersInner_sq_le_gowersBoxInner_re {d : ℕ} {H : Type*}\n    [AddCommGroup H] [Fintype H] {F : (Fin (d + 1) → Bool) → H → ℂ}\n    (hF : ∀ ω x, ‖F ω x‖ ≤ 1) :\n    ‖linearGowersInner F‖ ^ 2 ≤\n      (gowersBoxInner (fun ω ↦ F (Function.update ω (Fin.last d) true))).re := by"
+          }
+        }
+      }
+    }
+  ]
+}

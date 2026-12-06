@@ -1,0 +1,92 @@
+{
+  "id": "corollary-3",
+  "kind": "corollary",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Clerico 2026, Corollary 3): on standard Borel spaces `𝒜` and `ℬ`, if `f : 𝒜 × ℬ → ℝ` is upper semi-analytic, `φ : ℬ → Fin m → ℝ` is measurable, and for every `a : 𝒜`…” (annotations/PaperLib/MeasureTheory/Selection/HyperplaneSelection.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/2603.19973v2",
+      "version": "v2",
+      "location": {
+        "page": 9,
+        "rect": [0.20628, 0.27258, 0.5852, 0.05864]
+      },
+      "title": "Corollary 3",
+      "sha256": "55ddb3291a49ef12137e7c9593f8b908e9e7afe198f16f4e99bb2830e7a2ddd2",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.48550/arxiv.2603.19973",
+        "URL": "https://arxiv.org/abs/2603.19973v2",
+        "author": [
+          {
+            "family": "Clerico",
+            "given": "Eugenio"
+          }
+        ],
+        "container-title": "arXiv (Cornell University)",
+        "id": "arxiv-2603.19973v2",
+        "issued": {
+          "date-parts": [
+            [2026]
+          ]
+        },
+        "title": "Borel selection of dominating hyperplanes"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:2603.19973v2",
+        "openalex": "W7140119987"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 377790,
+          "physical_page_count": 13,
+          "region": "corollary-3@0",
+          "source_id": "arxiv-2603.19973v2"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.exists_measurable_dotProduct_hyperplane_selection",
+        "module": "PaperLib.MeasureTheory.Selection.HyperplaneSelection"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.exists_measurable_dotProduct_hyperplane_selection",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L502-L675",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/Selection/HyperplaneSelection.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 502,
+            "text": "theorem exists_measurable_dotProduct_hyperplane_selection\n    {𝒜 ℬ : Type*} {m : ℕ}\n    [MeasurableSpace 𝒜] [StandardBorelSpace 𝒜]\n    [MeasurableSpace ℬ] [StandardBorelSpace ℬ]\n    {f : 𝒜 × ℬ → ℝ} (hf : UpperSemianalytic f)\n    {φ : ℬ → Fin m → ℝ} (hφ : Measurable φ)\n    (hγ : ∃ γ : 𝒜 → Fin m → ℝ, ∀ (a : 𝒜) (b : ℬ), f (a, b) ≤ γ a ⬝ᵥ φ b) :\n    ∃ Γ : 𝒜 → Fin m → ℝ, Measurable Γ ∧ ∀ (a : 𝒜) (b : ℬ), f (a, b) ≤ Γ a ⬝ᵥ φ b := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

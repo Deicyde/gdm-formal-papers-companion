@@ -1,0 +1,97 @@
+{
+  "id": "proposition-2.3",
+  "kind": "proposition",
+  "note": "GDM's docstring says: “…Beiglböck–Nutz–Touzi 2017, Prop. 2.3): for every active open-interval component `I_k := openIntervalComponent (potentialStrictSet μ ν)…” (annotations/PaperLib/Probability/ConvexOrder/IrreducibleCompactness.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1507.00671v3",
+      "version": "v3",
+      "location": {
+        "page": 8,
+        "rect": [0.20261, 0.16582, 0.59259, 0.15236]
+      },
+      "title": "Proposition 2.3",
+      "sha256": "5fb8dc11180d4bff245ac7dae86bfa52a9956556f00aa87492feb829eb29cc4f",
+      "citation": {
+        "type": "article",
+        "URL": "https://arxiv.org/abs/1507.00671v3",
+        "author": [
+          {
+            "family": "Beiglböck",
+            "given": "Mathias"
+          },
+          {
+            "family": "Nutz",
+            "given": "Marcel"
+          },
+          {
+            "family": "Touzi",
+            "given": "Nizar"
+          }
+        ],
+        "id": "arxiv-1507.00671v3",
+        "issued": {
+          "date-parts": [
+            [2015]
+          ]
+        },
+        "title": "Complete Duality for Martingale Optimal Transport on the Line"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1507.00671v3",
+        "openalex": "W2964158247"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 817106,
+          "physical_page_count": 42,
+          "region": "proposition-2.3@0",
+          "source_id": "arxiv-1507.00671v3"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "ProbabilityTheory.IsMartingaleCouplingMeasure.isIrreducibleConvexOrder_normalized_component",
+        "module": "PaperLib.Probability.ConvexOrder.IrreducibleCompactness"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.IsMartingaleCouplingMeasure.isIrreducibleConvexOrder_normalized_component",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L138-L285",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Probability/ConvexOrder/IrreducibleCompactness.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 138,
+            "text": "theorem IsMartingaleCouplingMeasure.isIrreducibleConvexOrder_normalized_component\n    {π : Measure (ℝ × ℝ)} {μ ν : Measure ℝ} (hπ : IsMartingaleCouplingMeasure π μ ν)\n    {k : ℕ} (hμk : μ (openIntervalComponent (potentialStrictSet μ ν) k) ≠ 0) :\n    IsIrreducibleConvexOrder\n      ((μ (openIntervalComponent (potentialStrictSet μ ν) k))⁻¹ •\n        μ.restrict (openIntervalComponent (potentialStrictSet μ ν) k))\n      ((μ (openIntervalComponent (potentialStrictSet μ ν) k))⁻¹ •\n        (π.restrict (openIntervalComponent (potentialStrictSet μ ν) k ×ˢ Set.univ)).snd) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

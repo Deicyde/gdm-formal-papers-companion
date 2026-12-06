@@ -1,0 +1,52 @@
+{
+  "id": "equation-1",
+  "kind": "equation",
+  "note": "GDM's annotation note says: “…Nikiforov's walk–spectral-radius inequality μ(G)^s ≤ ((ω(G)-1)/ω(G)) w_s(G) for all s ≥ 1 on nonempty finite simple graphs (Equation (1) in Bollobás–Nikiforov 2007).” (annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/WalkRadius.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 1,
+        "rect": [0.11438, 0.76599, 0.74728, 0.0404]
+      },
+      "title": "(1)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.adjSpectralRadius_pow_le_cliqueNum_vertexWalkCount",
+        "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.WalkRadius"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.adjSpectralRadius_pow_le_cliqueNum_vertexWalkCount"
+          },
+          "destination": {
+            "fragment": "L980-L985"
+          },
+          "snippet": {
+            "line": 980,
+            "text": "theorem adjSpectralRadius_pow_le_cliqueNum_vertexWalkCount {V : Type*} [Fintype V] [Nonempty V]\n    (G : SimpleGraph V) [DecidableRel G.Adj] {s : ℕ} (hs : 1 ≤ s) :\n    G.adjSpectralRadius ^ s ≤\n      (((G.cliqueNum : ℝ) - 1) / (G.cliqueNum : ℝ)) * (vertexWalkCount G s : ℝ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1]
+      },
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (equation number)"
+      }
+    }
+  }
+}

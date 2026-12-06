@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 10 (Section 6.4, label lm:influence-complex)” (annotations/PaperLib/Computability/ProbabilisticProof/ProductInfluence.jsonl, line 6) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AddCommGroup.prodCoordInf_mul_le",
+        "module": "PaperLib.Computability.ProbabilisticProof.ProductInfluence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddCommGroup.prodCoordInf_mul_le"
+          },
+          "destination": {
+            "fragment": "L382-L387"
+          },
+          "snippet": {
+            "line": 382,
+            "text": "theorem prodCoordInf_mul_le (i : ι) {f g : (∀ j, α j) → ℂ}\n    (hf : ∀ x, ‖f x‖ ≤ 1) (hg : ∀ x, ‖g x‖ ≤ 1) :\n    prodCoordInf i (fun x ↦ f x * g x) ≤ 3 * (prodCoordInf i f + prodCoordInf i g) := by"
+          }
+        }
+      }
+    }
+  ]
+}

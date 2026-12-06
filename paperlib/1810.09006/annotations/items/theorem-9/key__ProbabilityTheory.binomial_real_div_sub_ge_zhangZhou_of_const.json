@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.binomial_real_div_sub_ge_zhangZhou_of_const",
+        "module": "PaperLib.Probability.Distributions.BinomialTail.LowerTail"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.binomial_real_div_sub_ge_zhangZhou_of_const"
+          },
+          "destination": {
+            "fragment": "L1038-L1051"
+          },
+          "snippet": {
+            "line": 1038,
+            "text": "theorem binomial_real_div_sub_ge_zhangZhou_of_const (n : ℕ) (p : unitInterval) {β ε : ℝ}\n    (hn : 1 ≤ n) (hp0 : 0 < (p : ℝ)) (hp1 : (p : ℝ) < 1) (hβ : 1 < β)\n    (hε0 : 0 ≤ ε) (hεβ : ε ≤ (1 - (p : ℝ)) / β) (hεn : 1 / (n : ℝ) ≤ ε + (p : ℝ)) :\n    zhangZhouLowerFactor β *\n        Real.exp (-zhangZhouRateFactor β * (n : ℝ) *\n          InformationTheory.binaryKLDiv (ε + (p : ℝ)) (p : ℝ)) ≤\n      Bin(n, p).real {k : ℕ | ε ≤ (k : ℝ) / (n : ℝ) - (p : ℝ)} := by"
+          }
+        }
+      }
+    }
+  ]
+}

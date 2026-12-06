@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5 (Characteristic equivalence, type-informativeness of combinators/conditionals, and canonical joining of bounds)” (annotations/PaperLib/Logic/ProofTheory/FunctionalInterpretation/CanonicalFunctionTypes.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "FunctionalInterpretation.BaseInterp.canonicalTypeBase_isTypeInformative_of_consts",
+        "module": "PaperLib.Logic.ProofTheory.FunctionalInterpretation.CanonicalFunctionTypes"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FunctionalInterpretation.BaseInterp.canonicalTypeBase_isTypeInformative_of_consts",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1133-L1150"
+          },
+          "snippet": {
+            "line": 1133,
+            "text": "theorem canonicalTypeBase_isTypeInformative_of_consts (B₀ : BaseInterp L M W G)\n    (tPosG tNegG : L.Ground → List (StarType W))\n    (tRelG : ∀ X : L.Ground, M.carrier (.ground X) →\n      TupleVal G (tPosG X) → TupleVal G (tNegG X) → Prop)\n    {C : StarType W → Type c} (I : StarTargetInterp G C) (D : WitDomain I)\n    (hConst : ∀ {σ : FiniteType L.Ground} (k : L.Const σ),\n      (canonicalTypeBase B₀ tPosG tNegG tRelG).IsUInterpretable I D\n        (SrcFormula.typePred σ (SrcTerm.const (Γ := []) k)))\n    (hDefault : ∀ X : L.Ground,\n      (canonicalTypeBase B₀ tPosG tNegG tRelG).IsUInterpretable I D\n        (SrcFormula.typePred (.ground X)\n          (SrcTerm.defaultGround (L := L.withTypePreds) (Γ := []) X))) :\n    (canonicalTypeBase B₀ tPosG tNegG tRelG).IsTypeInformativeBaseInterp I D where",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

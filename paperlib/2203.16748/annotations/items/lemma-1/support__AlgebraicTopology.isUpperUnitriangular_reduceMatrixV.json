@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicTopology.isUpperUnitriangular_reduceMatrixV",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.LazyReduction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicTopology.isUpperUnitriangular_reduceMatrixV"
+          },
+          "destination": {
+            "fragment": "L429-L433"
+          },
+          "snippet": {
+            "line": 429,
+            "text": "theorem isUpperUnitriangular_reduceMatrixV {N : ℕ} {K : Type*} [Field K]\n    (D : Matrix (Fin N) (Fin N) K) :\n    (reduceMatrixV D).IsUpperUnitriangular := by"
+          }
+        }
+      }
+    }
+  ]
+}

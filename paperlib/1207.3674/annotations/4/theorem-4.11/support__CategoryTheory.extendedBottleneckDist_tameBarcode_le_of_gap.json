@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 4.11: Algebraic Stability Theorem for bounded-below tame persistence modules” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/AlgebraicStability.jsonl, line 5) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "CategoryTheory.extendedBottleneckDist_tameBarcode_le_of_gap",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.AlgebraicStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "CategoryTheory.extendedBottleneckDist_tameBarcode_le_of_gap"
+          },
+          "destination": {
+            "fragment": "L895-L1033",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicTopology/PersistentHomology/AlgebraicStability.lean"
+          },
+          "snippet": {
+            "line": 895,
+            "text": "theorem extendedBottleneckDist_tameBarcode_le_of_gap\n    {F G : ℝ ⥤ ModuleCat.{u} K}\n    (hF : IsFiniteTypePersistenceModule F) (hbF : IsBoundedBelowPersistenceModule F)\n    (hG : IsFiniteTypePersistenceModule G) (hbG : IsBoundedBelowPersistenceModule G)\n    {ε : ℝ≥0} (hε : 0 < (ε : ℝ))\n    (I : Interleaving F G (monotone_shift_nonneg Preorder.monotone_realShiftRay ε))\n    (hspan : ∀ p ∈ (tameBarcode F hF hbF).toPersistenceDiagram.points, 4 * (ε : ℝ) < p.2 - p.1)\n    (hsep : ∀ p ∈ (tameBarcode F hF hbF).toPersistenceDiagram.points,\n      ∀ q ∈ (tameBarcode F hF hbF).toPersistenceDiagram.points, p ≠ q →\n        4 * (ε : ℝ) < dist p q) :\n    AlgebraicTopology.extendedBottleneckDist\n        (tameBarcode F hF hbF) (tameBarcode G hG hbG) ≤ ENNReal.ofReal (ε : ℝ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

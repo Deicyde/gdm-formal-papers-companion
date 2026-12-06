@@ -1,0 +1,68 @@
+{
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2102.03579v1",
+    "version": "v1",
+    "sha256": "67d7b151cc51f32a45704126f6c2aee0c0c89a2c1d2dd859a66f1a68a80a6d40",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1093/imamat/hxab045",
+      "URL": "https://arxiv.org/abs/2102.03579v1",
+      "author": [
+        {
+          "family": "Eswarathasan",
+          "given": "Suresh"
+        },
+        {
+          "family": "Kolokolnikov",
+          "given": "Theodore"
+        }
+      ],
+      "container-title": "IMA Journal of Applied Mathematics",
+      "id": "arxiv-2102.03579v1",
+      "issued": {
+        "date-parts": [
+          [2021]
+        ]
+      },
+      "title": "Laplace–Beltrami spectrum of ellipsoids that are close to spheres and analytic perturbation theory"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2102.03579v1",
+      "openalex": "W3128480064"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 2116892,
+        "physical_page_count": 24,
+        "source_id": "arxiv-2102.03579v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

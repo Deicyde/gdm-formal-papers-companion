@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.chen_arithmetic_fujita_approximation",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.ChenOkounkovFujita"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.chen_arithmetic_fujita_approximation"
+          },
+          "destination": {
+            "fragment": "L213-L252"
+          },
+          "snippet": {
+            "line": 213,
+            "text": "theorem chen_arithmetic_fujita_approximation {K A : Type*} [Field K] [NumberField K]\n    [CommRing A] [Algebra K A] (L : NormFilteredGradedAlgebra K A) {d : ℕ}\n    (v : AdmissibleFlagValuation K A d) (hlin : L.IsLinearlyBounded)\n    (hbdd : L.HasBoundedBody v)\n    (hgen : AddSubgroup.closure (Prod.map id (Nat.cast : ℕ → ℤ) ''\n      (v.toAlgebraValuation.seriesSemigroup L.series : Set (Lex (Fin d → ℤ) × ℕ))) = ⊤)\n    (hbig : 0 < L.arakelovVol d) {ε : ℝ} (hε : 0 < ε) :\n    ∃ (p : ℕ) (hp : 1 ≤ p) (t₁ : ℝ), 0 < t₁ ∧\n      ∃ (F : Finset (L.series p)) (hF : ∀ x ∈ F, x ∈ L.smallIntegralSections p),\n        (∀ x ∈ F, x ∈ L.thresholdIntegral p ((p : ℝ) * t₁)) ∧\n        (L.subalgebraGeneratedBy p hp F hF).IsLinearlyBounded ∧\n        (L.subalgebraGeneratedBy p hp F hF).HasBoundedBody v ∧\n        AddSubgroup.closure (Prod.map id (Nat.cast : ℕ → ℤ) ''\n          (v.toAlgebraValuation.seriesSemigroup\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

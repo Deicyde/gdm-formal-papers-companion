@@ -1,0 +1,55 @@
+{
+  "id": "definition-7.3",
+  "kind": "definition",
+  "note": "GDM's annotation names the part as: “Appendix B, Definition 7.3 (Hyperplane of A)” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/BinaryMatroid.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 20,
+        "rect": [0.11438, 0.65657, 0.74183, 0.03451]
+      },
+      "title": "Definition 7.3",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "definition-7.3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.IsColHyperplane",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.BinaryMatroid"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.IsColHyperplane",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L260-L262",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Additive/QuadraticFourier/BinaryMatroid.lean"
+          },
+          "snippet": {
+            "line": 260,
+            "text": "@[expose] def IsColHyperplane {t T : ℕ} (A : Matrix (Fin t) (Fin T) (ZMod 2)) (H : Finset (Fin T)) :\n    Prop :=\n  ¬ IsColSpanning A H ∧ ∀ S : Finset (Fin T), H ⊂ S → IsColSpanning A S",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [20]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

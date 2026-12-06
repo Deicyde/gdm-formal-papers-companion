@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.Arakelov.ArithSurfaceCone.IsArithZariskiDecomp.pairing_self_eq_add",
+        "module": "PaperLib.AlgebraicGeometry.Arithmetic.Arakelov.ArithmeticSurfaceZariski"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.Arakelov.ArithSurfaceCone.IsArithZariskiDecomp.pairing_self_eq_add"
+          },
+          "destination": {
+            "fragment": "L298-L306"
+          },
+          "snippet": {
+            "line": 298,
+            "text": "theorem ArithSurfaceCone.IsArithZariskiDecomp.pairing_self_eq_add\n    {S : ArithSurfaceCone pairing} (hSymm : pairing.IsSymm)\n    {L P N : E} (hD : S.IsArithZariskiDecomp L P N) :\n    pairing L L = pairing P P + pairing N N := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

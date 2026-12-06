@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 3” (annotations/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/LinearRate.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.iqnCyclicSeq_invariants",
+        "module": "PaperLib.Optimization.FirstOrder.IncrementalQuasiNewton.LinearRate"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.iqnCyclicSeq_invariants"
+          },
+          "destination": {
+            "fragment": "L285-L306"
+          },
+          "snippet": {
+            "line": 285,
+            "text": "theorem iqnCyclicSeq_invariants (gradF : Fin m → EuclideanSpace ℝ ι → EuclideanSpace ℝ ι)\n    (ω₀ : EuclideanSpace ℝ ι) {B₀ : Fin m → Matrix ι ι ℝ}\n    (hB₀ : ∀ i : Fin m, (B₀ i).PosDef)\n    (hcurv : ∀ k : ℕ,\n      let st := iqnCyclicSeq hm gradF ω₀ B₀ k; let i_k := cyclicIndex m hm k\n      let ω_next := WithLp.toLp 2 (st.BsumInv *ᵥ (st.u - st.g))\n      let s := st.BsumInv *ᵥ (st.u - st.g) - st.z i_k\n      s ≠ 0 → 0 < (gradF i_k ω_next - gradF i_k (WithLp.toLp 2 (st.z i_k))).ofLp ⬝ᵥ s)\n    (k : ℕ) :\n    let st := iqnCyclicSeq hm gradF ω₀ B₀ k\n    st.u = ∑ i : Fin m, st.B i *ᵥ st.z i ∧ st.g = ∑ i : Fin m, st.v i ∧\n      (∀ i : Fin m, (st.B i).PosDef) ∧ st.BsumInv = (∑ i : Fin m, st.B i)⁻¹ ∧\n      (∑ i : Fin m, st.B i)⁻¹ *ᵥ (st.u - st.g) = iqnStepVector st.z st.v st.B := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

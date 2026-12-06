@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 2.9 (Uniform Soundness Theorem for the U-interpretation)” (annotations/PaperLib/Logic/ProofTheory/FunctionalInterpretation/UniformSoundness.jsonl, line 3) GDM's annotation note says: “…Ferreira–Oliva's Uniform Soundness Theorem (Theorem 2.9): every derivable sequent Γ ⊢_Ax A over a sound base interpretation is uniformly witnessed by closed star-calculus term tuples in the admis…” (annotations/PaperLib/Logic/ProofTheory/FunctionalInterpretation/UniformSoundness.jsonl, line 3) GDM's docstring says: “…Ferreira–Oliva, Theorem 2.9): if `B` is a sound base interpretation for the non-logical axioms `Ax` in `(I, D)`, then every intuitionistic Gentzen sequent derivation `…” (annotations/PaperLib/Logic/ProofTheory/FunctionalInterpretation/UniformSoundness.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "FunctionalInterpretation.BaseInterp.uniform_soundness",
+        "module": "PaperLib.Logic.ProofTheory.FunctionalInterpretation.UniformSoundness"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FunctionalInterpretation.BaseInterp.uniform_soundness"
+          },
+          "destination": {
+            "fragment": "L401-L428"
+          },
+          "snippet": {
+            "line": 401,
+            "text": "theorem uniform_soundness (B : BaseInterp L M W G) {C : StarType W → Type c}\n    {I : StarTargetInterp G C} {D : WitDomain I}\n    {Ax : ∀ {Δ : List (FiniteType L.Ground)}, SrcFormula L Δ → Prop}\n    (hB : B.IsSoundBaseInterp I D Ax)\n    {Δ : List (FiniteType L.Ground)} {Γ : List (SrcFormula L Δ)} {A : SrcFormula L Δ}\n    (hderiv : SeqDeriv Ax Γ A) :\n    B.IsUSequentWitnessed I D Γ A := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note/title; box by printed label (label)"
+      }
+    }
+  }
+}

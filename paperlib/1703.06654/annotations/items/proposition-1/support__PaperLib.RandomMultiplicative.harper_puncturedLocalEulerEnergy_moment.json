@@ -1,0 +1,57 @@
+{
+  "note": "GDM's annotation note says: “…Harper's unified critical multiplicative chaos moment bound (Forum Math. Pi 8 (2020), e1, Section 4, Key Propositions 1-4)…” (annotations/PaperLib/NumberTheory/Multiplicative/Random/CriticalChaosPillars.jsonl, line 2) GDM's docstring says: “…A. J. Harper, *Moments of random multiplicative functions, I: Low moments, better than squareroot cancellation, and critical multiplicative chaos*, *Forum of Mathematics, Pi* **8** (2020), e1, Section 4, Key Propositions 1–4, DOI: `10.1017/fmp.2019.7`): there exists an absolute constant $C > 0$ such that for every Steinhaus or Rademacher random multiplicat…” (annotations/PaperLib/NumberTheory/Multiplicative/Random/CriticalChaosPillars.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 15,
+        "rect": [0.13341, 0.26366, 0.75336, 0.07601]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 35,
+        "rect": [0.13341, 0.11876, 0.75336, 0.05463]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.RandomMultiplicative.harper_puncturedLocalEulerEnergy_moment",
+        "module": "PaperLib.NumberTheory.Multiplicative.Random.CriticalChaosPillars"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.RandomMultiplicative.harper_puncturedLocalEulerEnergy_moment"
+          },
+          "destination": {
+            "fragment": "L337-L343",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumberTheory/Multiplicative/Random/CriticalChaosPillars.lean"
+          },
+          "snippet": {
+            "line": 337,
+            "text": "theorem harper_puncturedLocalEulerEnergy_moment {Ω : Type*} [MeasurableSpace Ω] :\n    ∃ C : ℝ, 0 < C ∧ ∀ (μ : Measure Ω) (f : ℕ → Ω → ℂ), IsRandomMultiplicative μ f →\n      ∀ ⦃y q : ℝ⦄, 16 ≤ y → 0 ≤ q → q < 1 → ∀ N : ℤ,\n        |(N : ℝ)| ≤ (Real.log (Real.log y)) ^ 2 →\n        ∫ ω, (puncturedLocalEulerEnergy f y N ω) ^ q ∂μ ≤\n          C * (criticalChaosScale q y) ^ q * (1 + |(N : ℝ)|) ^ (q / 4) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 5.5: persistence intervals, barcode order, strict nesting, interval decompositions, associated matrices, and block functions” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/PersistenceBarcode.jsonl, line 3) GDM's docstring says: “…Gonzalez-Diaz et al. Theorem 5.5: $a_1 < a_2$ and $I_2.\\mathrm{right} \\le I_1.\\mathrm{right}$.” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/PersistenceBarcode.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicTopology.PersistenceInterval.IsStrictlyNested",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.PersistenceBarcode"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicTopology.PersistenceInterval.IsStrictlyNested",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L412-L413"
+          },
+          "snippet": {
+            "line": 412,
+            "text": "def IsStrictlyNested (I₁ I₂ : PersistenceInterval) : Prop :=\n  I₁.birth < I₂.birth ∧ I₂.right ≤ I₁.right"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/title; box by printed label (label)"
+      }
+    }
+  }
+}

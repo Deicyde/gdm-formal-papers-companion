@@ -1,0 +1,55 @@
+{
+  "id": "lemma-7.4",
+  "kind": "lemma",
+  "note": "GDM's annotation names the part as: “Appendix B, Lemma 7.4” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/BinaryMatroid.jsonl, line 5) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 20,
+        "rect": [0.11438, 0.71128, 0.74183, 0.03367]
+      },
+      "title": "Lemma 7.4",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7.4@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.isMinimalRowVec_iff_compl_isColHyperplane",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.BinaryMatroid"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.isMinimalRowVec_iff_compl_isColHyperplane",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L349-L381",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Additive/QuadraticFourier/BinaryMatroid.lean"
+          },
+          "snippet": {
+            "line": 349,
+            "text": "theorem isMinimalRowVec_iff_compl_isColHyperplane {t T : ℕ}\n    {A : Matrix (Fin t) (Fin T) (ZMod 2)} (hfull : HasFullRowRank A) (v : Fin T → ZMod 2) :\n    IsMinimalRowVec A v ↔ IsColHyperplane A (vecSupport v)ᶜ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [20]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

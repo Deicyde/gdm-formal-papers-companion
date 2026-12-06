@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation note says: “…Yuan 2008, Section 2.2).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/NefDifferenceVolume.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.twistDualChain",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.NefDifferenceVolume"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.twistDualChain",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L60-L63",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/NefDifferenceVolume.lean"
+          },
+          "snippet": {
+            "line": 60,
+            "text": "@[expose] noncomputable def twistDualChain {X : Scheme.{u}} (M B : InvertibleSheaf X) :\n    ℕ → InvertibleSheaf X\n  | 0 => M\n  | j + 1 => (twistDualChain M B j).tensorProduct B.dual",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

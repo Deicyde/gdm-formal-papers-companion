@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Marquis–Sabok Theorem 5.9), and graph-isomorphism equivariance.” (annotations/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/CombGeodesicRay.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.existsUnique_combSector_eq_biInter",
+        "module": "PaperLib.GroupTheory.HyperbolicProjectionHierarchy.CombGeodesicRay"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.existsUnique_combSector_eq_biInter"
+          },
+          "destination": {
+            "fragment": "L127-L173"
+          },
+          "snippet": {
+            "line": 127,
+            "text": "theorem existsUnique_combSector_eq_biInter {ν : ℕ} (hrips : Γ.IsRipsHyperbolicWith ν) (o : V)\n    {η : @Metric.GromovBoundary V hrips.connected.metricSpace.toPseudoMetricSpace o\n      hrips.isGromovHyperbolic}\n    {x : V} (hx : x ∈ specialVertices hrips o η) :\n    ∃! ξ' : @Metric.HorofunctionCompactification V\n      hrips.connected.metricSpace.toPseudoMetricSpace o,\n      ξ' ∈ horoLimitSet hrips o η ∧\n        (⋂ ξ ∈ horoLimitSet hrips o η, combSector hrips o x η ξ) = combSector hrips o x η ξ' := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

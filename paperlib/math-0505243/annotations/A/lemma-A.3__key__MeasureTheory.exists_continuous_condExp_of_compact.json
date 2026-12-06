@@ -1,0 +1,96 @@
+{
+  "id": "lemma-A.3",
+  "kind": "lemma",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Rásonyi–Stettner Lemma A.3 (compact metrizable parameter space)**: given a measure space `(Ω, m₀, P)`, a sub-σ-algebra `m`, a compact metrizable Borel space `𝒦`, and…” (annotations/PaperLib/MeasureTheory/Function/ContinuousCondExp.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/math/0505243v1",
+      "version": "v1",
+      "location": {
+        "page": 29,
+        "rect": [0.20261, 0.21801, 0.59259, 0.12037]
+      },
+      "title": "Lemma A.3",
+      "sha256": "695c462ad6e9891610e964a119f11bde0ba07801c191b165d6df4b8af04e85d1",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1214/105051605000000089",
+        "URL": "https://arxiv.org/abs/math/0505243v1",
+        "author": [
+          {
+            "family": "Rásonyi",
+            "given": "Miklós"
+          },
+          {
+            "family": "Stettner",
+            "given": "Łukasz"
+          }
+        ],
+        "container-title": "The Annals of Applied Probability",
+        "id": "arxiv-math-0505243v1",
+        "issued": {
+          "date-parts": [
+            [2005]
+          ]
+        },
+        "title": "On utility maximization in discrete-time financial market models"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:math/0505243v1",
+        "openalex": "W2131407826"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 340598,
+          "physical_page_count": 31,
+          "region": "lemma-A.3@0",
+          "source_id": "arxiv-math-0505243v1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "MeasureTheory.exists_continuous_condExp_of_compact",
+        "module": "PaperLib.MeasureTheory.Function.ContinuousCondExp"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.exists_continuous_condExp_of_compact",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L211-L246",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/Function/ContinuousCondExp.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 211,
+            "text": "theorem exists_continuous_condExp_of_compact\n    {Ω 𝒦 : Type*} {m m₀ : MeasurableSpace Ω} {P : Measure[m₀] Ω}\n    [TopologicalSpace 𝒦] [CompactSpace 𝒦] [T2Space 𝒦] [SecondCountableTopology 𝒦]\n    [MeasurableSpace 𝒦] [BorelSpace 𝒦]\n    {L : Ω → 𝒦 → ℝ} (hcont : ∀ᵐ ω ∂P, Continuous (L ω))\n    (hmeas : ∀ k : 𝒦, AEMeasurable[m₀] (fun ω ↦ L ω k) P)\n    {M : Ω → ℝ} (hM : Integrable M P)\n    (hbound : ∀ᵐ ω ∂P, ∀ k : 𝒦, |L ω k| ≤ M ω) :\n    ∃ l : Ω → 𝒦 → ℝ,\n      (∀ ω : Ω, Continuous (l ω)) ∧\n      Measurable[m.prod inferInstance] (Function.uncurry l) ∧\n      (∀ k : 𝒦, P[fun ω ↦ L ω k | m] =ᵐ[P] fun ω ↦ l ω k) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [29]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.PowerSeries.mem_interiorContactTuples",
+        "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.PowerSeries.mem_interiorContactTuples",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L173-L175"
+          },
+          "snippet": {
+            "line": 173,
+            "text": "theorem mem_interiorContactTuples {J : Finset I} {N : I → ℕ} {m : ℕ} {k : I → ℕ} :\n    k ∈ interiorContactTuples J N m ↔ (∀ i ∉ J, k i = 0) ∧ (∀ i ∈ J, 1 ≤ k i ∧ k i ≤ m) ∧\n      ∑ i ∈ J, k i * N i = m := Iff.rfl"
+          }
+        }
+      }
+    }
+  ]
+}

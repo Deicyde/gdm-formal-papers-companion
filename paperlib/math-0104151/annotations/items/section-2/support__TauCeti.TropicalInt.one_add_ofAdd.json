@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, Definitions 2.1-2.2” (annotations/PaperLib/Algebra/ClusterAlgebra/YSeed.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.TropicalInt.one_add_ofAdd",
+        "module": "PaperLib.Algebra.ClusterAlgebra.YSeed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.TropicalInt.one_add_ofAdd",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L221-L227",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/YSeed.lean"
+          },
+          "snippet": {
+            "line": 221,
+            "text": "theorem one_add_ofAdd (m : ℤ) : (1 : TropicalInt) + ofAdd m = ofAdd (- (-m)⁺) := by"
+          }
+        }
+      }
+    }
+  ]
+}

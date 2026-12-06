@@ -1,0 +1,36 @@
+{
+  "id": "example-2.2",
+  "kind": "example",
+  "note": "GDM's annotation names the part as: “Section 2, Example 2.2” (annotations/PaperLib/Algebra/ClusterAlgebra/Pentagon.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": {
+    "location": {
+      "page": 5,
+      "rect": [0.2037, 0.72222, 0.59368, 0.08249]
+    },
+    "title": "Example 2.2 (printed Remark 2.2)",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "example-2.2@0"
+      }
+    }
+  },
+  "object": {
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Pentagon.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (number)"
+      }
+    }
+  }
+}

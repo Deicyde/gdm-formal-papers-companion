@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.jetCoeff",
+        "module": "PaperLib.AlgebraicGeometry.Singularity.ArcSpace.JetIdeal"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.jetCoeff",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L217-L218"
+          },
+          "snippet": {
+            "line": 217,
+            "text": "noncomputable def jetCoeff (s : ℕ) (f : MvPolynomial V k) (j : ℕ) : MvPolynomial (JetVar V s) k :=\n  (jetPolyHom k s f).coeff j"
+          }
+        }
+      }
+    }
+  ]
+}

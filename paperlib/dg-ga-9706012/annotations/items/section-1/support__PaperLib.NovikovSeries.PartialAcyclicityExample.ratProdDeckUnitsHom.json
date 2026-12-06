@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.PartialAcyclicityExample.ratProdDeckUnitsHom",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.PartialAcyclicityExample.ratProdDeckUnitsHom",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L846-L850"
+          },
+          "snippet": {
+            "line": 846,
+            "text": "def ratProdDeckUnitsHom : Multiplicative (ZMod 2) →* (ℚ × ℚ)ˣ :=\n  AddMonoidAlgebra.deckUnitsHom ℤ\n    ((fractionRingEquiv.toRingHom.comp\n      (algebraMap (NovikovSeries ℤ (ZMod 2) 0)\n        (FractionRing (NovikovSeries ℤ (ZMod 2) 0)))).comp ofAddMonoidAlgebra)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

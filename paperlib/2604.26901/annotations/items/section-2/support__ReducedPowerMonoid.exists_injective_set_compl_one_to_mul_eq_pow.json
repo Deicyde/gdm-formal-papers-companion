@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ReducedPowerMonoid.exists_injective_set_compl_one_to_mul_eq_pow",
+        "module": "PaperLib.Algebra.Group.Pointwise.PowerMonoid.FinitaryRestriction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ReducedPowerMonoid.exists_injective_set_compl_one_to_mul_eq_pow",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L179-L184"
+          },
+          "snippet": {
+            "line": 179,
+            "text": "theorem exists_injective_set_compl_one_to_mul_eq_pow {H : Type*} [Monoid H]\n    (A : ReducedPowerMonoid H) {n : ℕ} (hn : 2 < n) :\n    ∃ f : Set ↥((A : Set H) \\ {1}) → {X : ReducedPowerMonoid H // X * A = A ^ n},\n      Function.Injective f :="
+          }
+        }
+      }
+    }
+  ]
+}

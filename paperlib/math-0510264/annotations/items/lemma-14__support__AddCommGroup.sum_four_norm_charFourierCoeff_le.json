@@ -1,0 +1,55 @@
+{
+  "id": "lemma-14",
+  "kind": "lemma",
+  "note": "GDM's annotation names the part as: “Lemma 9 and Lemma 14 (labels lm:fourfunctions, lm:fourfunctions-c)” (annotations/PaperLib/Computability/ProbabilisticProof/GowersInfluence.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 26,
+        "rect": [0.11438, 0.51178, 0.77124, 0.03451]
+      },
+      "title": "Lemma 14",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-14@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "AddCommGroup.sum_four_norm_charFourierCoeff_le",
+        "module": "PaperLib.Computability.ProbabilisticProof.GowersInfluence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddCommGroup.sum_four_norm_charFourierCoeff_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L162-L200",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/GowersInfluence.lean"
+          },
+          "snippet": {
+            "line": 162,
+            "text": "theorem sum_four_norm_charFourierCoeff_le {H : Type*} [AddCommGroup H] [Fintype H]\n    (s : Finset (AddChar H ℂ)) {F : Fin 4 → H → ℂ} (hF : ∀ r x, ‖F r x‖ ≤ 1)\n    {η : ℝ} (hη : 0 ≤ η)\n    (hmin : ∀ χ ∈ s, ∃ r : Fin 4, ‖AddChar.charFourierCoeff (F r) χ‖ ≤ η) :\n    (∑ χ ∈ s, ∏ r : Fin 4, ‖AddChar.charFourierCoeff (F r) χ‖) ≤ 2 * η := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [26]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

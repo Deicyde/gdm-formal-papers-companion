@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5 (Characteristic equivalence, type-informativeness of combinators/conditionals, and canonical joining of bounds)” (annotations/PaperLib/Logic/ProofTheory/FunctionalInterpretation/CanonicalFunctionTypes.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "FunctionalInterpretation.BaseInterp.canonicalTypeBase_isTypeInformative_of_bool_consts",
+        "module": "PaperLib.Logic.ProofTheory.FunctionalInterpretation.CanonicalFunctionTypes"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FunctionalInterpretation.BaseInterp.canonicalTypeBase_isTypeInformative_of_bool_consts",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1155-L1207"
+          },
+          "snippet": {
+            "line": 1155,
+            "text": "theorem canonicalTypeBase_isTypeInformative_of_bool_consts (B₀ : BaseInterp L M W G)\n    (tPosG tNegG : L.Ground → List (StarType W))\n    (tRelG : ∀ X : L.Ground, M.carrier (.ground X) →\n      TupleVal G (tPosG X) → TupleVal G (tNegG X) → Prop)\n    {C : StarType W → Type c} (I : StarTargetInterp G C) (D : WitDomain I)\n    (spec : BoolSortSpec L)\n    (hBool : ∀ i : M.carrier (.ground spec.boolSort),\n      i = M.constVal spec.boolZero ∨ i = M.constVal spec.boolOne)\n    (hCond₀ : ∀ (σ : FiniteType L.Ground) (x y : M.carrier σ),\n      M.app (M.app (M.app (M.constVal (spec.condConst σ)) (M.constVal spec.boolZero)) x) y = x)\n    (hCond₁ : ∀ (σ : FiniteType L.Ground) (x y : M.carrier σ),\n      M.app (M.app (M.app (M.constVal (spec.condConst σ)) (M.constVal spec.boolOne)) x) y = y)\n    (hCondBranch : ∀ σ : FiniteType L.Ground,\n      (∃ joinσ : ClosedStarTermTuple C\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

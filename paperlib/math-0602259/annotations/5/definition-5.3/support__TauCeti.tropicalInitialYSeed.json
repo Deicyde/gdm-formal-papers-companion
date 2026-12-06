@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.tropicalInitialYSeed",
+        "module": "PaperLib.Algebra.ClusterAlgebra.YSeed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.tropicalInitialYSeed",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L760-L763"
+          },
+          "snippet": {
+            "line": 760,
+            "text": "def tropicalInitialYSeed {K : Type*} [DecidableEq K] (B₀ : Matrix K K ℤ) :\n    YSeed K (TropicalIntVec K) where\n  y i j := TropicalInt.ofAdd ((1 : Matrix K K ℤ) i j)\n  B := B₀"
+          }
+        }
+      }
+    }
+  ]
+}

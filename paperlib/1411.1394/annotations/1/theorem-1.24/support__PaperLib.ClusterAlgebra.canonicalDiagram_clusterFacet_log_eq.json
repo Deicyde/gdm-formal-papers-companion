@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 1.24 and Section 5 (Cluster chamber structure of the canonical scattering diagram)” (annotations/PaperLib/Algebra/ClusterAlgebra/ScatteringChamber.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.canonicalDiagram_clusterFacet_log_eq",
+        "module": "PaperLib.Algebra.ClusterAlgebra.ScatteringChamber"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.canonicalDiagram_clusterFacet_log_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L797-L811",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/ScatteringChamber.lean"
+          },
+          "snippet": {
+            "line": 797,
+            "text": "theorem canonicalDiagram_clusterFacet_log_eq {I : Type*} [Fintype I] [DecidableEq I]\n    {B₀ : Matrix I I ℤ} {d : I → ℤ}\n    (hB₀ : B₀.IsSkewSymmetrizer d) (hU : IsUnit B₀.det) (w : List I) (i : I) {L : ℕ}\n    (hdeg : expDeg (absVec ((ySeedAtWord B₀ w).cMatrix i)) ≤ L)\n    {q₀ : I → ℚ} (hq₀ : q₀ ∈ clusterFacet d B₀ w i)\n    (hq₀_av : ∀ a ∈ primVecs I L,\n      a ≠ absVec ((ySeedAtWord B₀ w).cMatrix i) → dotQ d a q₀ ≠ 0)\n    {σ₁ σ₂ : Chamber (primVecs I L) d}\n    (hadj : Adjacent (primVecs I L) d (absVec ((ySeedAtWord B₀ w).cMatrix i)) σ₁ σ₂)\n    (hsigns : ∀ a ∈ primVecs I L, a ≠ absVec ((ySeedAtWord B₀ w).cMatrix i) →\n      σ₁.sign a = decide (0 < dotQ d a q₀)) :\n    logMap (((canonicalDiagram hB₀ hU L).eval σ₁)⁻¹ *\n      (canonicalDiagram hB₀ hU L).eval σ₂) =\n        rayWallLie ((d i : ℚ)⁻¹) L (absVec ((ySeedAtWord B₀ w).cMatrix i)) :="
+          }
+        }
+      }
+    }
+  ]
+}

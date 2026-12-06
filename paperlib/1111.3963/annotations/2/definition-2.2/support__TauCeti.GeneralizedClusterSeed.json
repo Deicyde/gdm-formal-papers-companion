@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, Definition 2.2” (annotations/PaperLib/Algebra/ClusterAlgebra/Generalized.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.GeneralizedClusterSeed",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Generalized"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.GeneralizedClusterSeed",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L547-L555"
+          },
+          "snippet": {
+            "line": 547,
+            "text": "structure GeneralizedClusterSeed (K F : Type*) where\n  /-- The tuple of cluster variables indexed by `K`. -/\n  x : K → F\n  /-- The square integer exchange matrix indexed by `K`. -/\n  B : Matrix K K ℤ\n  /-- The multiplicity degree $r_k \\in \\mathbb{N}$ of the exchange polynomial at each index `k`. -/\n  r : K → ℕ\n  /-- The exchange polynomial coefficients $z_{k, s} \\in F$ for $0 \\le s \\le r_k$. -/\n  z : (k : K) → Fin (r k + 1) → F"
+          }
+        }
+      }
+    }
+  ]
+}

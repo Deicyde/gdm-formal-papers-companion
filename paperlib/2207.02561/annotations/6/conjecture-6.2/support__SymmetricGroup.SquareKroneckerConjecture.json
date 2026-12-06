@@ -1,0 +1,25 @@
+{
+  "note": "GDM's annotation names the part as: “Conjecture 6.2” (annotations/PaperLib/RepresentationTheory/SymmetricGroup/SelfConjugateKronecker.jsonl, line 7) GDM's annotation note says: “Pak–Panova staircase and square self-Kronecker asymptotic conjectures (J. Algebra 629, 2023, Conjecture 6.2).” (annotations/PaperLib/RepresentationTheory/SymmetricGroup/SelfConjugateKronecker.jsonl, line 7) GDM's docstring says: “…Pak and Panova, *J. Algebra* **629** (2023), 358–380, Conjecture 6.2, second claim): there exists $C > 0$ such that for all $\\ell \\ge 1$ with $n = \\ell^2$, $g(\\delta_\\ell, \\delta_\\ell, \\delta_\\ell)…” (annotations/PaperLib/RepresentationTheory/SymmetricGroup/SelfConjugateKronecker.jsonl, line 7) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SymmetricGroup.SquareKroneckerConjecture",
+        "module": "PaperLib.RepresentationTheory.SymmetricGroup.SelfConjugateKronecker"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SymmetricGroup.SquareKroneckerConjecture"
+          },
+          "destination": {
+            "fragment": "L1207-L1211"
+          },
+          "snippet": {
+            "line": 1207,
+            "text": "def SquareKroneckerConjecture : Prop :=\n  ∃ C : ℝ, 0 < C ∧ ∀ ℓ : ℕ, 1 ≤ ℓ →\n    Real.sqrt ((ℓ ^ 2).factorial : ℝ) * Real.exp (-C * (ℓ ^ 2 : ℝ)) ≤\n      (diagramKroneckerCoeff (YoungDiagram.rectangle ℓ ℓ)\n        (YoungDiagram.rectangle ℓ ℓ) (YoungDiagram.rectangle ℓ ℓ) : ℝ)"
+          }
+        }
+      }
+    }
+  ]
+}

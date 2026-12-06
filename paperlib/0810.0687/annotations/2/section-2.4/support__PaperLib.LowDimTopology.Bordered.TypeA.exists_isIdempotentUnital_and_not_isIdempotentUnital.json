@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 2, §2.4” (annotations/PaperLib/LowDimTopology/Bordered/TypeA/Homotopy.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.LowDimTopology.Bordered.TypeA.exists_isIdempotentUnital_and_not_isIdempotentUnital",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeA.Homotopy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.LowDimTopology.Bordered.TypeA.exists_isIdempotentUnital_and_not_isIdempotentUnital",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L886-L903",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/TypeA/Homotopy.lean"
+          },
+          "snippet": {
+            "line": 886,
+            "text": "theorem exists_isIdempotentUnital_and_not_isIdempotentUnital : (∃ Mm : UngradedAInfinityRightModule\n        (0 : DualNumber (ZMod 2) →ₗ[ZMod 2] DualNumber (ZMod 2)) (ZMod 2 × ZMod 2),\n      Mm.act 2 ≠ 0 ∧ Mm.IsIdempotentUnital (fun _ : Unit ↦ (1 : DualNumber (ZMod 2)))) ∧\n    (∃ Mm : UngradedAInfinityRightModule\n        (0 : DualNumber (ZMod 2) →ₗ[ZMod 2] DualNumber (ZMod 2)) (ZMod 2 × ZMod 2),\n      ¬ Mm.IsIdempotentUnital (fun _ : Unit ↦ (1 : DualNumber (ZMod 2)))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

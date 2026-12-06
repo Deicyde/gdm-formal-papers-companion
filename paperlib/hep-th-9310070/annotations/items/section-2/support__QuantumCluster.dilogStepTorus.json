@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "QuantumCluster.dilogStepTorus",
+        "module": "PaperLib.Algebra.ClusterAlgebra.QuantumSeed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumCluster.dilogStepTorus",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L71-L73"
+          },
+          "snippet": {
+            "line": 71,
+            "text": "noncomputable def dilogStepTorus (ω : Λ →ₗ[ℤ] Λ →ₗ[ℤ] ℤ) (v : Rˣ) (u₀ : Λ) (s k : ℤ) :\n    LatticeTorus ω v :=\n  1 + ((v ^ ((2 * k + 1) * s) : Rˣ) : R) • LatticeTorus.monomial u₀"
+          }
+        }
+      }
+    }
+  ]
+}

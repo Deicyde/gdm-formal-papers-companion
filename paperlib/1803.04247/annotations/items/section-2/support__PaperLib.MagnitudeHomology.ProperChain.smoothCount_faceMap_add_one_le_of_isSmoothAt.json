@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.ProperChain.smoothCount_faceMap_add_one_le_of_isSmoothAt",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.ProperChain.smoothCount_faceMap_add_one_le_of_isSmoothAt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1269-L1291"
+          },
+          "snippet": {
+            "line": 1269,
+            "text": "theorem ProperChain.smoothCount_faceMap_add_one_le_of_isSmoothAt (γ : ProperChain X (n + 1))\n    {j : Fin (n + 2)} (hj : IsSmoothAt (γ : RawChain X (n + 1)) j) :\n    smoothCount (faceMap j (γ : RawChain X (n + 1))) + 1 ≤\n      smoothCount (γ : RawChain X (n + 1)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

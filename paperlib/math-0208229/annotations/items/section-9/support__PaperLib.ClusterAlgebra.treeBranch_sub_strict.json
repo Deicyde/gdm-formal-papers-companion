@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Simply-laced Dynkin tree structure and branch decomposition)” (annotations/PaperLib/Algebra/ClusterAlgebra/DynkinTreeStructure.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.treeBranch_sub_strict",
+        "module": "PaperLib.Algebra.ClusterAlgebra.DynkinTreeStructure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.treeBranch_sub_strict",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L332-L358",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/DynkinTreeStructure.lean"
+          },
+          "snippet": {
+            "line": 332,
+            "text": "theorem treeBranch_sub_strict {V : Type*} {T : SimpleGraph V} (hTree : T.IsTree)\n    {prev curr nxt : V} (h1 : T.Adj prev curr) (h2 : T.Adj curr nxt) (hne : nxt ≠ prev) :\n    ∀ x : V, x ∈ treeBranch T curr nxt → x ∈ treeBranch T prev curr ∧ x ≠ curr := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

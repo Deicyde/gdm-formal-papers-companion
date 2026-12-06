@@ -1,0 +1,51 @@
+{
+  "note": "GDM's docstring says: “…Bellec–Shen 2022, Theorem 1): for `volume`-almost every `(ε, G)`, `(ε, G)…” (annotations/PaperLib/Statistics/HighDimensional/MEstimator/SmoothedDerivatives.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.14379, 0.40657, 0.75708, 0.14646]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 27,
+        "rect": [0.14379, 0.13889, 0.75708, 0.13636]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ProbabilityTheory.ae_differentiableAt_ridgeMEstimator_and_residual",
+        "module": "PaperLib.Statistics.HighDimensional.MEstimator.SmoothedDerivatives"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ProbabilityTheory.ae_differentiableAt_ridgeMEstimator_and_residual"
+          },
+          "destination": {
+            "fragment": "L243-L285"
+          },
+          "snippet": {
+            "line": 243,
+            "text": "theorem ae_differentiableAt_ridgeMEstimator_and_residual {n p : ℕ} (hn : 0 < n) {ρ : ℝ → ℝ}\n    {μ M : ℝ} (hμ : 0 < μ) (hconv : ConvexOn ℝ Set.univ ρ) (hdiff : Differentiable ℝ ρ)\n    (hlip : LipschitzWith 1 (deriv ρ)) (hM : ∀ x, |deriv ρ x| ≤ M) :\n    open scoped Matrix.Norms.Frobenius in\n    ∀ᵐ z : EuclideanSpace ℝ (Fin n) × Matrix (Fin n) (Fin p) ℝ ∂volume,\n      DifferentiableAt ℝ (fun z' : EuclideanSpace ℝ (Fin n) × Matrix (Fin n) (Fin p) ℝ ↦\n        ridgeMEstimator ρ μ z'.2 z'.1) z ∧\n      ∀ i : Fin n, DifferentiableAt ℝ (deriv ρ)\n        (z.1 i - (z.2.toEuclideanLin (ridgeMEstimator ρ μ z.2 z.1)) i) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 6.5 and Section 6.8 (Four-function Fourier identity)” (annotations/PaperLib/Computability/ProbabilisticProof/GowersInfluence.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AddCommGroup.expect_four_shift_eq_sum_charFourierCoeff",
+        "module": "PaperLib.Computability.ProbabilisticProof.GowersInfluence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddCommGroup.expect_four_shift_eq_sum_charFourierCoeff"
+          },
+          "destination": {
+            "fragment": "L71-L122",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/GowersInfluence.lean"
+          },
+          "snippet": {
+            "line": 71,
+            "text": "theorem expect_four_shift_eq_sum_charFourierCoeff {H : Type*} [AddCommGroup H] [Fintype H]\n    (f₀ f₁ f₂ f₃ : H → ℂ) :\n    (𝔼 x : H, 𝔼 y : H, 𝔼 z : H,\n        f₀ x * starRingEnd ℂ (f₁ (x + y)) * starRingEnd ℂ (f₂ (x + z)) * f₃ (x + y + z)) =\n      ∑ χ : AddChar H ℂ, AddChar.charFourierCoeff f₀ χ *\n        starRingEnd ℂ (AddChar.charFourierCoeff f₁ χ) *\n        starRingEnd ℂ (AddChar.charFourierCoeff f₂ χ) *\n        AddChar.charFourierCoeff f₃ χ := by"
+          }
+        }
+      }
+    }
+  ]
+}

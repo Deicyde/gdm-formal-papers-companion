@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "HochschildCohomology.mk_two_eq_zero_iff_exists_characterExtension",
+        "module": "PaperLib.RingTheory.HochschildCohomology.BimoduleComplex"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "HochschildCohomology.mk_two_eq_zero_iff_exists_characterExtension"
+          },
+          "destination": {
+            "fragment": "L1290-L1315"
+          },
+          "snippet": {
+            "line": 1290,
+            "text": "theorem mk_two_eq_zero_iff_exists_characterExtension\n    {c : hochschildBimoduleCocycles R A (CharacterBimodule ε R) 2}\n    (h11 : c.1 ![1, 1] = 0) :\n    hochschildBimoduleCohomology.mk R A (CharacterBimodule ε R) 2 c = 0 ↔\n      ∃ s : A →ₗ[R] R, characterExtensionLinearMap ε c.1 s 1 = 1 ∧\n        ∀ a b : A, characterExtensionLinearMap ε c.1 s (a * b) =\n          characterExtensionLinearMap ε c.1 s a * characterExtensionLinearMap ε c.1 s b := by"
+          }
+        }
+      }
+    }
+  ]
+}

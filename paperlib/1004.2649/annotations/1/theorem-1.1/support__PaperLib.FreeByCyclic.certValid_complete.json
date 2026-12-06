@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…Levitt–Metaftsis 2012, Theorem 1.1).” (annotations/PaperLib/GroupTheory/SemidirectProduct/CompanionDecidability.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.FreeByCyclic.certValid_complete",
+        "module": "PaperLib.GroupTheory.SemidirectProduct.CompanionDecidability"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.FreeByCyclic.certValid_complete"
+          },
+          "destination": {
+            "fragment": "L373-L639",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/GroupTheory/SemidirectProduct/CompanionDecidability.lean"
+          },
+          "snippet": {
+            "line": 373,
+            "text": "theorem certValid_complete {n : ℕ} (hn : 1 ≤ n) (g : GL (Fin n) ℤ)\n    {v₀ : Fin n → ℤ}\n    (hv₀ : (PaperLib.Matrix.krylovMatrix (g : _root_.Matrix (Fin n) (Fin n) ℤ) v₀).det ≠ 0)\n    (hno : ∀ v : Fin n → ℤ,\n      ¬ IsUnit (PaperLib.Matrix.krylovMatrix (g : _root_.Matrix (Fin n) (Fin n) ℤ) v).det) :\n    ∃ cert : CompanionCert,\n      CertValid (PaperLib.Matrix.toListList (g : _root_.Matrix (Fin n) (Fin n) ℤ)) cert := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

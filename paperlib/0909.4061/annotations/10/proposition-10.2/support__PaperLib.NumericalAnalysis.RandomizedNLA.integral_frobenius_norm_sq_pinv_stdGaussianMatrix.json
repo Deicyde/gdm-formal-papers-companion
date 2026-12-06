@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NumericalAnalysis.RandomizedNLA.integral_frobenius_norm_sq_pinv_stdGaussianMatrix",
+        "module": "PaperLib.NumericalAnalysis.RandomizedNLA.RandomizedSVDSketch.GaussianRangeFinder"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NumericalAnalysis.RandomizedNLA.integral_frobenius_norm_sq_pinv_stdGaussianMatrix"
+          },
+          "destination": {
+            "fragment": "L847-L859"
+          },
+          "snippet": {
+            "line": 847,
+            "text": "theorem integral_frobenius_norm_sq_pinv_stdGaussianMatrix (k p : ℕ) (hp : 2 ≤ p) :\n    Integrable (fun G : Matrix (Fin k) (Fin (k + p)) ℝ ↦ ‖G.pinv‖ ^ 2)\n      (TauCeti.Probability.stdGaussianMatrix k (k + p)) ∧\n    ∫ G : Matrix (Fin k) (Fin (k + p)) ℝ, ‖G.pinv‖ ^ 2\n      ∂TauCeti.Probability.stdGaussianMatrix k (k + p) = (k : ℝ) / ((p : ℝ) - 1) := by"
+          }
+        }
+      }
+    }
+  ]
+}

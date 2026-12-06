@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Proposition 10.2 and Theorem 10.5” (annotations/PaperLib/NumericalAnalysis/RandomizedNLA/RandomizedSVDSketch/GaussianRangeFinder.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NumericalAnalysis.RandomizedNLA.integral_frobenius_norm_sq_pinv_stdGaussianMatrix",
+        "module": "PaperLib.NumericalAnalysis.RandomizedNLA.RandomizedSVDSketch.GaussianRangeFinder"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NumericalAnalysis.RandomizedNLA.integral_frobenius_norm_sq_pinv_stdGaussianMatrix"
+          },
+          "destination": {
+            "fragment": "L847-L859",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumericalAnalysis/RandomizedNLA/RandomizedSVDSketch/GaussianRangeFinder.lean"
+          },
+          "snippet": {
+            "line": 847,
+            "text": "theorem integral_frobenius_norm_sq_pinv_stdGaussianMatrix (k p : ℕ) (hp : 2 ≤ p) :\n    Integrable (fun G : Matrix (Fin k) (Fin (k + p)) ℝ ↦ ‖G.pinv‖ ^ 2)\n      (TauCeti.Probability.stdGaussianMatrix k (k + p)) ∧\n    ∫ G : Matrix (Fin k) (Fin (k + p)) ℝ, ‖G.pinv‖ ^ 2\n      ∂TauCeti.Probability.stdGaussianMatrix k (k + p) = (k : ℝ) / ((p : ℝ) - 1) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

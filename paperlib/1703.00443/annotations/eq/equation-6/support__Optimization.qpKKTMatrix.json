@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.qpKKTMatrix",
+        "module": "PaperLib.Optimization.NonlinearProgramming.QuadraticSensitivity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.qpKKTMatrix"
+          },
+          "destination": {
+            "fragment": "L351-L353"
+          },
+          "snippet": {
+            "line": 351,
+            "text": "def qpKKTMatrix (H : Matrix ι ι ℝ) (A : Matrix κ ι ℝ) (b : κ → ℝ) (p : ι → ℝ)\n    (lam : κ → ℝ) : Matrix (ι ⊕ κ) (ι ⊕ κ) ℝ :=\n  Matrix.fromBlocks H Aᵀ (Matrix.diagonal lam * A) (Matrix.diagonal (A *ᵥ p - b))"
+          }
+        }
+      }
+    }
+  ]
+}

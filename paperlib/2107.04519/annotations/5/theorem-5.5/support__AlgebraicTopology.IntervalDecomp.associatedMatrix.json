@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 5.5: persistence intervals, barcode order, strict nesting, interval decompositions, associated matrices, and block functions” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/PersistenceBarcode.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicTopology.IntervalDecomp.associatedMatrix",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.PersistenceBarcode"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicTopology.IntervalDecomp.associatedMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L742-L745"
+          },
+          "snippet": {
+            "line": 742,
+            "text": "noncomputable def associatedMatrix {V U : ℝ ⥤ ModuleCat K} (dV : IntervalDecomp V)\n    (dU : IntervalDecomp U) (f : V ⟶ U) :\n    Matrix (Fin dU.barcode.card) (Fin dV.barcode.card) K :=\n  Matrix.of fun r c ↦ matrixEntry dV dU f (dU.orderIsoFin r) (dV.orderIsoFin c)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

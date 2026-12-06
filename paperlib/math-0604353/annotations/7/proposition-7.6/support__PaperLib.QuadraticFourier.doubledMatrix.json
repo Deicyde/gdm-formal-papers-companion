@@ -1,0 +1,57 @@
+{
+  "note": "GDM's annotation names the part as: “Appendix B, Proposition 7.6 (Doubled matrix A')” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/MatrixAverage.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 20,
+        "rect": [0.11438, 0.83418, 0.74183, 0.07239]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-7.6@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 21,
+        "rect": [0.11438, 0.09259, 0.74183, 0.12963]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-7.6@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.doubledMatrix",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.MatrixAverage"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.doubledMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L92-L101"
+          },
+          "snippet": {
+            "line": 92,
+            "text": "@[expose] noncomputable def doubledMatrix {t T : ℕ} (A : Matrix (Fin t) (Fin T) (ZMod 2))\n    (v : Fin T → ZMod 2) :\n    Matrix (Fin (t + 1)) (Fin (2 * #(vecSupport v))) (ZMod 2) :=\n  let s := #(vecSupport v)\n  let eS : Fin s ≃ vecSupport v := (vecSupport v).equivFin.symm\n  fun i j ↦\n    Fin.lastCases\n      (if j.1 < s then 1 else 0)\n      (fun i₀ ↦ A i₀ (eS ⟨j.1 % s, Nat.mod_lt j.1 (by have hj := j.2; omega)⟩).1)\n      i"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexOperator.nonnegResidueProduct_normalOrder_eq",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexOperator.nonnegResidueProduct_normalOrder_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L242-L409"
+          },
+          "snippet": {
+            "line": 242,
+            "text": "theorem nonnegResidueProduct_normalOrder_eq {C A B : VertexOperator R M} {N : ℕ}\n    (hCA : C.IsLocalOfOrder A N) (j : ℕ) :\n    nonnegResidueProduct j C (normalOrder A B) =\n      normalOrder A (nonnegResidueProduct j C B) +\n        ∑ i ∈ range (j + 1), j.choose i •\n          PaperLib.Algebra.Vertex.VertexOperator.nthProduct\n            (-1 + (j : ℤ) - i) (nonnegResidueProduct i C A) B := by"
+          }
+        }
+      }
+    }
+  ]
+}

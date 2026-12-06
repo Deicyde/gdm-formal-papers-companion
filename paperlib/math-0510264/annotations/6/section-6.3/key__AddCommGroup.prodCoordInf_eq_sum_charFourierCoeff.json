@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 6.3 (Character Fourier formula for coordinate influence)” (annotations/PaperLib/Computability/ProbabilisticProof/ProductInfluence.jsonl, line 9) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AddCommGroup.prodCoordInf_eq_sum_charFourierCoeff",
+        "module": "PaperLib.Computability.ProbabilisticProof.ProductInfluence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddCommGroup.prodCoordInf_eq_sum_charFourierCoeff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L676-L713"
+          },
+          "snippet": {
+            "line": 676,
+            "text": "theorem prodCoordInf_eq_sum_charFourierCoeff (i : ι) (f : (∀ j, G j) → ℂ)\n    [DecidablePred (AddChar.DependsOnCoord (G := G) i)] :\n    prodCoordInf i f =\n      ∑ χ ∈ univ.filter (AddChar.DependsOnCoord i), ‖AddChar.charFourierCoeff f χ‖ ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

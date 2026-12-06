@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2.5 (Weak value is at least strong value)” (annotations/PaperLib/Computability/ProbabilisticProof/UniqueGames.jsonl, line 15) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.DAryUniqueGame.strongValue_le_weakValue",
+        "module": "PaperLib.Computability.ProbabilisticProof.UniqueGames"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.DAryUniqueGame.strongValue_le_weakValue",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L629-L643",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/UniqueGames.lean"
+          },
+          "snippet": {
+            "line": 629,
+            "text": "theorem strongValue_le_weakValue {d σ : ℕ} (hd : 2 ≤ d) (H : DAryUniqueGame d σ) :\n    H.strongValue ≤ H.weakValue := by"
+          }
+        }
+      }
+    }
+  ]
+}

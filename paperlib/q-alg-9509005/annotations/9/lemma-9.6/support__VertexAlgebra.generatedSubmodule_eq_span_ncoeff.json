@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.generatedSubmodule_eq_span_ncoeff",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.generatedSubmodule_eq_span_ncoeff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L577-L636"
+          },
+          "snippet": {
+            "line": 577,
+            "text": "theorem generatedSubmodule_eq_span_ncoeff (W : FormalVertexModule A M) (S : Set M) :\n    generatedSubmodule W S =\n      Submodule.span R {x : M | ∃ (v : V) (n : ℤ) (s : M), s ∈ S ∧ x = ((W.field v)[[n]]) s} := by"
+          }
+        }
+      }
+    }
+  ]
+}

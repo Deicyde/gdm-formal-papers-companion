@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation note says: “…Yuan 2008, Section 2.2).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/NefDifferenceVolume.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.cohomologyFinrank_zero_sub_iterated_le",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.NefDifferenceVolume"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.cohomologyFinrank_zero_sub_iterated_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L269-L320",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/NefDifferenceVolume.lean"
+          },
+          "snippet": {
+            "line": 269,
+            "text": "theorem cohomologyFinrank_zero_sub_iterated_le {k : Type u} [Field k] {X : Scheme.{u}}\n    [Scheme.Over X (Spec (.of k))] {I : X.IdealSheafData} (hI : I.IsEffectiveCartier)\n    (a : TauCeti.AlgebraicGeometry.LineBundleClass X) (n : ℕ)\n    (ha : FiniteCohomology k 0 a)\n    (hD : ∀ j ∈ Finset.range n,\n      FiniteCohomology k 0 (TauCeti.AlgebraicGeometry.LineBundleClass.pullback I.subschemeι\n        (a * (TauCeti.AlgebraicGeometry.LineBundleClass.mk\n          hI.toInvertibleSheaf) ^ j))) :\n    FiniteCohomology k 0\n        (a * (TauCeti.AlgebraicGeometry.LineBundleClass.mk hI.toInvertibleSheaf) ^ n) ∧\n      (cohomologyFinrank k 0 a : ℤ) -\n          ∑ j ∈ Finset.range n,\n            (cohomologyFinrank k 0\n              (TauCeti.AlgebraicGeometry.LineBundleClass.pullback I.subschemeι\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Grassmannian.DoublyInfinite.chordalPremetric_eq_zero_iff",
+        "module": "PaperLib.Topology.Grassmannian.DoublyInfinite"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Grassmannian.DoublyInfinite.chordalPremetric_eq_zero_iff"
+          },
+          "destination": {
+            "fragment": "L560-L573"
+          },
+          "snippet": {
+            "line": 560,
+            "text": "theorem chordalPremetric_eq_zero_iff {X Y : DoublyInfinite 𝕜} :\n    chordalPremetric X Y = 0 ↔ X.toSubmodule ≤ Y.toSubmodule ∨ Y.toSubmodule ≤ X.toSubmodule := by"
+          }
+        }
+      }
+    }
+  ]
+}

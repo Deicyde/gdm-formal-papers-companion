@@ -1,0 +1,51 @@
+{
+  "note": "GDM's annotation note says: “…Yuan 2008, Theorem 2.2).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/YuanSiuInequality.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.11438, 0.7702, 0.77124, 0.14478]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.11438, 0.61953, 0.77124, 0.12121]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.AdelicSectionVolume.arakelovVol_sub_ge_yuanSiu_of_divisor_bound",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.YuanSiuInequality"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.AdelicSectionVolume.arakelovVol_sub_ge_yuanSiu_of_divisor_bound"
+          },
+          "destination": {
+            "fragment": "L57-L108",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/YuanSiuInequality.lean"
+          },
+          "snippet": {
+            "line": 57,
+            "text": "theorem arakelovVol_sub_ge_yuanSiu_of_divisor_bound\n    {A B : Type*} [CommRing A] [CommRing B] (d : ℕ)\n    (R_A : AdelicGradedSectionRing A) (R_diff : AdelicGradedSectionRing B)\n    (hdist : HasControlledDistortion d R_A)\n    (hrank : ∀ᶠ m in atTop, 1 ≤ R_A.rank m)\n    (hchi_bot : erealArakelovChiVol d R_A ≠ ⊥)\n    (hfin_diff : ennrealArakelovVol d R_diff ≠ ⊤)\n    (divStep : ℕ → ℝ) (V_D : ℝ)\n    (hle : ∀ᶠ m in atTop,\n      R_A.arakelovEulerChar m - ((R_A.rank m : ℝ) / 2) * Real.log (R_A.rank m : ℝ) -\n          (R_A.rank m : ℝ) * Real.log (Nat.ceil (2 * R_A.distortion m) : ℝ) ≤\n        R_diff.smallSectionLogCount m + (m : ℝ) * divStep m)\n    (hdiv_lim : Filter.limsup\n      (fun m : ℕ ↦ ((divStep m * (d.factorial : ℝ) / ((m : ℝ) ^ d) : ℝ) : EReal))\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

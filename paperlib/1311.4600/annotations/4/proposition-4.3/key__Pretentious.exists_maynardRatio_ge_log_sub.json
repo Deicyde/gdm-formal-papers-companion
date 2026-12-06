@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Pretentious.exists_maynardRatio_ge_log_sub",
+        "module": "PaperLib.NumberTheory.Pretentious.MaynardTaoCore.MaynardVariationalSieve"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Pretentious.exists_maynardRatio_ge_log_sub"
+          },
+          "destination": {
+            "fragment": "L912-L924"
+          },
+          "snippet": {
+            "line": 912,
+            "text": "theorem exists_maynardRatio_ge_log_sub :\n    ∃ k₀ : ℕ, ∀ d : ℕ, k₀ ≤ d →\n      ∃ F : (Fin (d + 1) → ℝ) → ℝ,\n        Measurable F ∧ (∀ u, 0 ≤ F u ∧ F u ≤ 1) ∧\n        0 < maynardIntegralI (d + 1) F ∧\n        Real.log (d + 1 : ℝ) - 2 * Real.log (Real.log (d + 1 : ℝ)) - 2 ≤ maynardRatio F := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1710.01572v2",
+    "version": "v2",
+    "sha256": "d909ae00da3beb418ec45418a5f4e47528b93407bf98b08e4396c3c26ded4933",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1090/tran/7549",
+      "URL": "https://arxiv.org/abs/1710.01572v2",
+      "author": [
+        {
+          "family": "Bergdall",
+          "given": "John"
+        },
+        {
+          "family": "Pollack",
+          "given": "Robert"
+        }
+      ],
+      "container-title": "Transactions of the American Mathematical Society",
+      "id": "arxiv-1710.01572v2",
+      "issued": {
+        "date-parts": [
+          [2018]
+        ]
+      },
+      "title": "Slopes of modular forms and the ghost conjecture, II"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1710.01572v2",
+      "doi": "10.1090/tran/7549",
+      "openalex": "W2495674383"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 456546,
+        "physical_page_count": 31,
+        "source_id": "arxiv-1710.01572v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

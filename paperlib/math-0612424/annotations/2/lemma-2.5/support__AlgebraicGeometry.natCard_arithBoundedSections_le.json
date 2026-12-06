@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.natCard_arithBoundedSections_le",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.SmallSectionSequence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.natCard_arithBoundedSections_le"
+          },
+          "destination": {
+            "fragment": "L858-L906"
+          },
+          "snippet": {
+            "line": 858,
+            "text": "theorem natCard_arithBoundedSections_le (M B : InvertibleSheaf X)\n    {s : Γ(B.obj, ⊤)} (hs : B.IsRegularSection s)\n    [Scheme.Over (B.zeroLocusIdealSheaf s).subscheme (Spec (.of R))]\n    (m_M : ArchContinuousMetric K (fiberLineBundle R K M))\n    (m_tw : ArchContinuousMetric K (fiberLineBundle R K (M.tensorProduct B.dual)))\n    (m_D : ArchContinuousMetric K\n      (fiberLineBundle R K ((InvertibleSheaf.pullback (B.zeroLocusIdealSheaf s).subschemeι).obj M)))\n    {C C' C_D : ℝ}\n    (hdiv : ∀ a, mulBySectionTop M B s a ∈ arithBoundedSections m_M (2 * C) →\n      a ∈ arithBoundedSections m_tw C')\n    (hres : ∀ u, u ∈ arithBoundedSections m_M C →\n      resToDivisorTop M (B.zeroLocusIdealSheaf s) u ∈ arithBoundedSections m_D C_D)\n    [Finite (arithBoundedSections m_tw C')] [Finite (arithBoundedSections m_D C_D)] :\n    Finite (arithBoundedSections m_M C) ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

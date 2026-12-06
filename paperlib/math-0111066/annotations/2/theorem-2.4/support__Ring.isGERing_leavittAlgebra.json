@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 2.4” (annotations/PaperLib/RingTheory/SimpleRing/PurelyInfiniteK1.jsonl, line 3) GDM relates the paper to it by narrowMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Ring.isGERing_leavittAlgebra",
+        "module": "PaperLib.RingTheory.SimpleRing.PurelyInfiniteK1"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Ring.isGERing_leavittAlgebra",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L156-L158",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/SimpleRing/PurelyInfiniteK1.lean"
+          },
+          "snippet": {
+            "line": 156,
+            "text": "theorem isGERing_leavittAlgebra (K : Type u) [Field K] {d : ℕ} (hd : 2 ≤ d) :\n    IsGERing (TauCeti.leavittAlgebra K d) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

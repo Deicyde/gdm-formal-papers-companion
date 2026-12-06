@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Reed–Wood Lemma 3.2.” (annotations/PaperLib/Combinatorics/GraphMinor/PumpkinVertexPacking.jsonl, line 4) GDM relates the paper to it by relatedMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.one_le_pumpkinVertexPack_of_two_mul_sub_one_le_treewidth",
+        "module": "PaperLib.Combinatorics.GraphMinor.PumpkinVertexPacking"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.one_le_pumpkinVertexPack_of_two_mul_sub_one_le_treewidth"
+          },
+          "destination": {
+            "fragment": "L224-L226",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/GraphMinor/PumpkinVertexPacking.lean"
+          },
+          "snippet": {
+            "line": 224,
+            "text": "theorem one_le_pumpkinVertexPack_of_two_mul_sub_one_le_treewidth [Finite V] (G : SimpleGraph V)\n    {r : ℕ} (hr : 1 ≤ r) (htw : 2 * r - 1 ≤ G.treewidth) : 1 ≤ G.pumpkinVertexPack r :="
+          }
+        }
+      }
+    }
+  ]
+}

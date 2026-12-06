@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5 (Cluster fan coverage and inductive finiteness on the source-positive half-space)” (annotations/PaperLib/Algebra/ClusterAlgebra/FiniteFanCoverage.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.exists_perm_cMatrix_of_clusterCone_eq",
+        "module": "PaperLib.Algebra.ClusterAlgebra.FiniteFanCoverage"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.exists_perm_cMatrix_of_clusterCone_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L125-L312",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/FiniteFanCoverage.lean"
+          },
+          "snippet": {
+            "line": 125,
+            "text": "theorem exists_perm_cMatrix_of_clusterCone_eq {I : Type*} [Fintype I] [DecidableEq I]\n    {B₀ : Matrix I I ℤ} {w₁ w₂ : List I}\n    (hEq : clusterCone (fun _ ↦ 1) B₀ w₁ = clusterCone (fun _ ↦ 1) B₀ w₂) :\n    ∃ σ : Equiv.Perm I, ∀ i : I,\n      (ySeedAtWord B₀ w₁).cMatrix i = (ySeedAtWord B₀ w₂).cMatrix (σ i) := by"
+          }
+        }
+      }
+    }
+  ]
+}

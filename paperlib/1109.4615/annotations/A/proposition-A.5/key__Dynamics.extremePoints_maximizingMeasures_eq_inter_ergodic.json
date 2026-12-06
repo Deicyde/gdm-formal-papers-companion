@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Morris Proposition A.5 (Extreme-Point Identification)**: the extreme points of the weak-$*$ image of `maximizingMeasures T f` are precisely the weak-$*$ images of…” (annotations/PaperLib/Dynamics/Ergodic/SubadditiveOptimization/Minimax.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Dynamics.extremePoints_maximizingMeasures_eq_inter_ergodic",
+        "module": "PaperLib.Dynamics.Ergodic.SubadditiveOptimization.Minimax"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Dynamics.extremePoints_maximizingMeasures_eq_inter_ergodic"
+          },
+          "destination": {
+            "fragment": "L901-L941"
+          },
+          "snippet": {
+            "line": 901,
+            "text": "theorem extremePoints_maximizingMeasures_eq_inter_ergodic {T : X → X} {f : ℕ → X → EReal}\n    (hf_sub : IsSubadditiveSeq T f)\n    (hf_usc : ∀ n, 1 ≤ n → UpperSemicontinuous (f n) ∧ ∀ x, f n x ≠ ⊤) :\n    Set.extremePoints ℝ (ProbabilityMeasure.toWeakDualBCF '' maximizingMeasures T f) =\n      ProbabilityMeasure.toWeakDualBCF '' (maximizingMeasures T f ∩ ergodicProbMeasures T) := by"
+          }
+        }
+      }
+    }
+  ]
+}

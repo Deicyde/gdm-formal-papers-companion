@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.ProperChain.rawChainLength_faceMap_eq_iff_isSmoothAt",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.ProperChain.rawChainLength_faceMap_eq_iff_isSmoothAt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1100-L1118"
+          },
+          "snippet": {
+            "line": 1100,
+            "text": "theorem ProperChain.rawChainLength_faceMap_eq_iff_isSmoothAt (γ : ProperChain X (n + 1))\n    (i : Fin (n + 2)) :\n    rawChainLength (faceMap i (γ : RawChain X (n + 1))) = γ.length ↔\n      IsSmoothAt (γ : RawChain X (n + 1)) i := by"
+          }
+        }
+      }
+    }
+  ]
+}

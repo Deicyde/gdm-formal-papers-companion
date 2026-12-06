@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “Kowalski–Słomczyńska Lemma 2.5 realizing all prescribed maximal-element subsets of size bounded by max m 1 in FreePAlgebraPoset m k.” (annotations/PaperLib/Order/Pseudocomplemented/FreePoset.jsonl, line 3) GDM's docstring says: “…Kowalski–Słomczyńska Lemma 2.5(1) (upper bound by `max m 1`)**: every element of `FreePAlgebraPoset m k` has at most `max m 1` maximal majorants.” (annotations/PaperLib/Order/Pseudocomplemented/FreePoset.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ComplPseudocomplementedLattice.FreePAlgebraPoset.card_maxAboveFinset_le_max",
+        "module": "PaperLib.Order.Pseudocomplemented.FreePoset"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ComplPseudocomplementedLattice.FreePAlgebraPoset.card_maxAboveFinset_le_max"
+          },
+          "destination": {
+            "fragment": "L383-L386"
+          },
+          "snippet": {
+            "line": 383,
+            "text": "theorem card_maxAboveFinset_le_max {m k : ℕ} (p : FreePAlgebraPoset m k) :\n    (Order.maxAboveFinset p).card ≤ max m 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

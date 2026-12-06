@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.principalWideMatrix",
+        "module": "PaperLib.Algebra.ClusterAlgebra.ChamberUniqueness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.principalWideMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L54-L56"
+          },
+          "snippet": {
+            "line": 54,
+            "text": "@[expose] def principalWideMatrix {I : Type*} [DecidableEq I] (B₀ : Matrix I I ℤ) :\n    Matrix I (I ⊕ I) ℤ :=\n  Matrix.of fun i ↦ Sum.elim (B₀ i) ((-1 : Matrix I I ℤ) i)"
+          }
+        }
+      }
+    }
+  ]
+}

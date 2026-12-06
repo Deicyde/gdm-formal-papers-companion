@@ -1,0 +1,48 @@
+{
+  "id": "theorem-1",
+  "note": "GDM's docstring says: “…S. Chewi and A.-A. Pooladian, *An entropic generalization of Caffarelli's contraction theorem via covariance inequalities*, C. R. Math. Acad. Sci. Paris **361** (2023), 1471–1482, Theorem 1, and M.…” (annotations/PaperLib/MeasureTheory/OptimalTransport/CaffarelliContraction.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 1,
+        "rect": [0.14379, 0.53114, 0.71351, 0.04714]
+      },
+      "title": "Theorem 1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.caffarelli_contraction",
+        "module": "PaperLib.MeasureTheory.OptimalTransport.CaffarelliContraction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.caffarelli_contraction"
+          },
+          "destination": {
+            "fragment": "L369-L510",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/OptimalTransport/CaffarelliContraction.lean"
+          },
+          "snippet": {
+            "line": 369,
+            "text": "theorem caffarelli_contraction {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]\n    [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E]\n    {V W : E → ℝ} {μ ν : Measure E} {α β : ℝ}\n    [IsProbabilityMeasure μ] [IsProbabilityMeasure ν]\n    (hμ : μ = volume.withDensity fun x ↦ ENNReal.ofReal (Real.exp (-V x)))\n    (hν : ν = volume.withDensity fun y ↦ ENNReal.ofReal (Real.exp (-W y)))\n    (hV_cd : ContDiff ℝ ∞ V) (hW_cd : ContDiff ℝ ∞ W)\n    (hα : 0 < α) (hβ : 0 < β)\n    (hV_hess : ∀ x v : E, ⟪fderiv ℝ (∇ V) x v, v⟫ ≤ α * ‖v‖ ^ 2)\n    (hW_hess : ∀ y v : E, β * ‖v‖ ^ 2 ≤ ⟪fderiv ℝ (∇ W) y v, v⟫)\n    (hμ2 : TauCeti.HasFiniteMoment 2 μ) :\n    ∃ φ₀ : E → ℝ, ContDiff ℝ ∞ φ₀ ∧\n      TauCeti.IsKantorovichOptimalTransportMap\n        (fun z : E × E ↦ ENNReal.ofReal (‖z.1 - z.2‖ ^ 2 / 2)) μ ν (∇ φ₀) ∧\n  …"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1]
+      }
+    }
+  }
+}

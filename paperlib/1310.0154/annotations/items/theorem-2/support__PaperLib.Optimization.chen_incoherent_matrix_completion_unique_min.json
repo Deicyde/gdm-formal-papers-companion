@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “Chen (2015, Theorem 2)…” (annotations/PaperLib/Statistics/HighDimensional/MatrixCompletionRecovery.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Optimization.chen_incoherent_matrix_completion_unique_min",
+        "module": "PaperLib.Statistics.HighDimensional.MatrixCompletionRecovery"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Optimization.chen_incoherent_matrix_completion_unique_min"
+          },
+          "destination": {
+            "fragment": "L605-L633"
+          },
+          "snippet": {
+            "line": 605,
+            "text": "theorem chen_incoherent_matrix_completion_unique_min :\n    ∃ C > 0, ∃ c > (0 : ℝ),\n      ∀ {n₁ n₂ : ℕ}, 1 ≤ n₁ → 1 ≤ n₂ →\n        ∀ {p : ℝ} (hp₀ : 0 < p) (hp₁ : p ≤ 1)\n          (X_s : Matrix (Fin n₁) (Fin n₂) ℝ),\n          C * X_s.incoherence * (X_s.rank : ℝ) * ((n₁ + n₂ : ℕ) : ℝ) *\n              (Real.log (max n₁ n₂ : ℕ)) ^ 2 ≤\n            ((n₁ * n₂ : ℕ) : ℝ) * p →\n          1 - 1 / ((max n₁ n₂ : ℕ) : ℝ) ^ c ≤\n            (bernoulliMaskMeasure n₁ n₂ p hp₀.le hp₁).real\n              {mask | IsNuclearNormCompletionSolution mask X_s X_s ∧\n                ∀ Y : Matrix (Fin n₁) (Fin n₂) ℝ,\n                  (∀ i j, mask (i, j) = true → Y i j = X_s i j) →\n                    Y ≠ X_s → Matrix.matrixNuclearNorm X_s < Matrix.matrixNuclearNorm Y} := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

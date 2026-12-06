@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Algebra.Tropical.MarkedLineChain.compCurvePoly_eq",
+        "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Algebra.Tropical.MarkedLineChain.compCurvePoly_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L783-L817"
+          },
+          "snippet": {
+            "line": 783,
+            "text": "theorem compCurvePoly_eq (C : MarkedLineChain F n k) (i : Fin (k + 1)) :\n    C.compCurvePoly i =\n      Polynomial.X ^ #{j : Fin n | C.compIdx j < i} *\n        ∏ j ∈ Finset.univ.filter (fun j ↦ C.compIdx j = i),\n          (Polynomial.X + Polynomial.C (C.coord j)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

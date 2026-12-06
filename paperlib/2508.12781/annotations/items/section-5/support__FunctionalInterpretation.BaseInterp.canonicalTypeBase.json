@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5 (Canonical extension of ground type-informative interpretations to all finite types)” (annotations/PaperLib/Logic/ProofTheory/FunctionalInterpretation/CanonicalFunctionTypes.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "FunctionalInterpretation.BaseInterp.canonicalTypeBase",
+        "module": "PaperLib.Logic.ProofTheory.FunctionalInterpretation.CanonicalFunctionTypes"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FunctionalInterpretation.BaseInterp.canonicalTypeBase",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L114-L123"
+          },
+          "snippet": {
+            "line": 114,
+            "text": "def canonicalTypeBase (B₀ : BaseInterp L M W G)\n    (tPosG tNegG : L.Ground → List (StarType W))\n    (tRelG : ∀ X : L.Ground, M.carrier (.ground X) →\n      TupleVal G (tPosG X) → TupleVal G (tNegG X) → Prop) :\n    BaseInterp L.withTypePreds M.toWithTypePreds W G where\n  posTypes := Sum.elim B₀.posTypes (canonicalTypePos tPosG tNegG)\n  negTypes := Sum.elim B₀.negTypes (canonicalTypeNeg tPosG tNegG)\n  relInterp\n    | .inl r, args, p, q => B₀.relInterp r args p q\n    | .inr σ, args, p, q => canonicalTypeRel tPosG tNegG tRelG σ args.1 p q",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

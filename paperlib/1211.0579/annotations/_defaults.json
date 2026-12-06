@@ -1,0 +1,82 @@
+{
+  "id": "theorem-9",
+  "kind": "theorem",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1211.0579v1",
+    "version": "v1",
+    "location": {
+      "page": 16,
+      "rect": [0.17865, 0.43266, 0.70153, 0.06061]
+    },
+    "title": "Theorem 9 (printed Proposition 9)",
+    "sha256": "ececbb9bfe66c73b31f7a2a7bd3d83267b028c26df9fba65cce643d7c7bc5524",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1007/s00031-015-9353-6",
+      "URL": "https://arxiv.org/abs/1211.0579v1",
+      "author": [
+        {
+          "family": "Bolsinov",
+          "given": "Alexey V."
+        },
+        {
+          "family": "Zhang",
+          "given": "P."
+        }
+      ],
+      "container-title": "Transformation Groups",
+      "id": "arxiv-1211.0579v1",
+      "issued": {
+        "date-parts": [
+          [2015]
+        ]
+      },
+      "title": "Jordan–Kronecker invariants of finite-dimensional Lie algebras"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1211.0579v1",
+      "openalex": "W2130527130"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 368538,
+        "physical_page_count": 30,
+        "region": "theorem-9@0",
+        "source_id": "arxiv-1211.0579v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/Lie/JordanKronecker.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [16]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (number)"
+      }
+    }
+  }
+}

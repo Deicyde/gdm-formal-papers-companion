@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 1 and Section 5 (Truncated Laurent action of scattering wall-crossing automorphisms)” (annotations/PaperLib/Algebra/ClusterAlgebra/TruncatedLaurent.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.TruncLaurent",
+        "module": "PaperLib.Algebra.ClusterAlgebra.TruncatedLaurent"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.TruncLaurent",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L375-L379",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/TruncatedLaurent.lean"
+          },
+          "snippet": {
+            "line": 375,
+            "text": "structure TruncLaurent (I : Type*) [Fintype I] (L : ℕ) where\n  /-- Laurent polynomial coefficient of `f^n`. -/\n  coeff : (I → ℕ) → AddMonoidAlgebra ℚ (I → ℤ)\n  /-- Truncation vanishing condition above total degree `L`. -/\n  zero_of_gt : ∀ n, L < expDeg n → coeff n = 0"
+          }
+        }
+      }
+    }
+  ]
+}

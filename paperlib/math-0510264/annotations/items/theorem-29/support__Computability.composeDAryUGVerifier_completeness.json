@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 8.3 (Completeness paragraph in proof of Theorem 29)” (annotations/PaperLib/Computability/ProbabilisticProof/LongCodeComposition.jsonl, line 7) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.composeDAryUGVerifier_completeness",
+        "module": "PaperLib.Computability.ProbabilisticProof.LongCodeComposition"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.composeDAryUGVerifier_completeness",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1023-L1113"
+          },
+          "snippet": {
+            "line": 1023,
+            "text": "theorem composeDAryUGVerifier_completeness {q σ : ℕ} (hq : 1 ≤ q) (hσ : 1 ≤ σ) (B : ℕ)\n    {c_in γ : ℝ} (hc_in_nn : 0 ≤ c_in) (T : InnerLongCodeTest q σ)\n    (hComplete : ∀ a : Fin σ, c_in ≤ T.evalBoolOracle (fun _ ↦ fun z ↦ z a))\n    (H : DAryUniqueGame q σ) (hdist : H.HasDistinctConstraints) (hne : H.constraints ≠ [])\n    (hstrong : 1 - γ ≤ H.strongValue) :\n    (1 - γ) * c_in - (1 : ℝ) / (2 : ℝ) ^ B ≤\n      (composeDAryUGVerifier hq hσ B T).maxAcceptProb H := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

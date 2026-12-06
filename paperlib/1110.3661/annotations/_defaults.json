@@ -1,0 +1,87 @@
+{
+  "id": "proposition-3.1",
+  "kind": "proposition",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1110.3661v2",
+    "version": "v2",
+    "location": {
+      "page": 26,
+      "rect": [0.1329, 0.50337, 0.73203, 0.03367]
+    },
+    "title": "Proposition 3.1",
+    "sha256": "282321154d29947e99963cf3a71aaecafdd0de56ec213595c296bd663e4a8a19",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1007/s10240-013-0057-y",
+      "URL": "https://arxiv.org/abs/1110.3661v2",
+      "author": [
+        {
+          "family": "Baumann",
+          "given": "Pierre"
+        },
+        {
+          "family": "Kamnitzer",
+          "given": "Joel"
+        },
+        {
+          "family": "Tingley",
+          "given": "Peter"
+        }
+      ],
+      "container-title": "Publications Mathématiques de l'IHÉS",
+      "id": "arxiv-1110.3661v2",
+      "issued": {
+        "date-parts": [
+          [2014]
+        ]
+      },
+      "title": "Affine Mirković–Vilonen polytopes"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1110.3661v2",
+      "openalex": "W2038833404"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 1007908,
+        "physical_page_count": 104,
+        "region": "proposition-3.1@0",
+        "source_id": "arxiv-1110.3661v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RepresentationTheory/TauTilting/Stability.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [26]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring/note/title; box by printed label (label)"
+      }
+    }
+  }
+}

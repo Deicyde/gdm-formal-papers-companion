@@ -1,0 +1,54 @@
+{
+  "id": "corollary-6.21",
+  "kind": "corollary",
+  "status": "formalized",
+  "note": "GDM's annotation names the part as: “Corollary 6.21” (annotations/PaperLib/ModelTheory/Algebra/AnscombeFehm.jsonl, line 6) GDM's docstring says: “…S. Anscombe and A. Fehm, Proc. Lond. Math. Soc. (3) **115** (2017), no. 2, 293–322, Corollary 6.21;…” (annotations/PaperLib/ModelTheory/Algebra/AnscombeFehm.jsonl, line 6) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 27,
+        "rect": [0.11771, 0.08472, 0.7657, 0.03721]
+      },
+      "title": "Corollary 6.21",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-6.21@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Field.isZLarge_of_infinite_isAlgebraic_zmod",
+        "module": "PaperLib.ModelTheory.Algebra.AnscombeFehm"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Field.isZLarge_of_infinite_isAlgebraic_zmod"
+          },
+          "destination": {
+            "fragment": "L229-L234",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/ModelTheory/Algebra/AnscombeFehm.lean"
+          },
+          "snippet": {
+            "line": 229,
+            "text": "theorem isZLarge_of_infinite_isAlgebraic_zmod {p : ℕ} [Fact p.Prime] (F : Type u)\n    [_root_.Field F] [CharP F p] [Infinite F] [Algebra (ZMod p) F]\n    [Algebra.IsAlgebraic (ZMod p) F] :\n    PaperLib.Field.IsZLarge F := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [27]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring/title; box by printed label (label)"
+      }
+    }
+  }
+}

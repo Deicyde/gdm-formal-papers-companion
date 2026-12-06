@@ -1,0 +1,80 @@
+{
+  "id": "conjecture-0.1",
+  "kind": "conjecture",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1304.0114v3",
+    "version": "v3",
+    "location": {
+      "page": 1,
+      "rect": [0.11438, 0.5564, 0.77124, 0.03283]
+    },
+    "title": "Conjecture 0.1",
+    "sha256": "1b187667323379f530a5b71fbf7f450f6fdb469f17e36f485810d61f028a0535",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/j.aim.2014.05.007",
+      "URL": "https://arxiv.org/abs/1304.0114v3",
+      "author": [
+        {
+          "family": "Sierra",
+          "given": "Susan J."
+        },
+        {
+          "family": "Walton",
+          "given": "Chelsea"
+        }
+      ],
+      "container-title": "Advances in Mathematics",
+      "id": "arxiv-1304.0114v3",
+      "issued": {
+        "date-parts": [
+          [2014]
+        ]
+      },
+      "title": "The universal enveloping algebra of the Witt algebra is not noetherian"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1304.0114v3",
+      "openalex": "W2051744569"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 276168,
+        "physical_page_count": 15,
+        "region": "conjecture-0.1@0",
+        "source_id": "arxiv-1304.0114v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "def"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

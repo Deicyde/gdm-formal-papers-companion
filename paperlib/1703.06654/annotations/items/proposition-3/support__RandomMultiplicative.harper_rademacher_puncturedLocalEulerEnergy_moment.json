@@ -1,0 +1,57 @@
+{
+  "note": "GDM's docstring says: “…A. J. Harper, *Forum Math. Pi* 8 (2020), e1, Section 4.4, Key Propositions 3 and 4;…” (annotations/PaperLib/NumberTheory/Multiplicative/Random/CriticalChaosPillars.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 15,
+        "rect": [0.13341, 0.86778, 0.75336, 0.038]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-3@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 40,
+        "rect": [0.13341, 0.40697, 0.78475, 0.05463]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-3@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "RandomMultiplicative.harper_rademacher_puncturedLocalEulerEnergy_moment",
+        "module": "PaperLib.NumberTheory.Multiplicative.Random.CriticalChaosPillars"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "RandomMultiplicative.harper_rademacher_puncturedLocalEulerEnergy_moment"
+          },
+          "destination": {
+            "fragment": "L529-L538",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumberTheory/Multiplicative/Random/CriticalChaosPillars.lean"
+          },
+          "snippet": {
+            "line": 529,
+            "text": "theorem harper_rademacher_puncturedLocalEulerEnergy_moment {Ω : Type*} [MeasurableSpace Ω] :\n    ∃ C : ℝ, 0 < C ∧ ∀ (μ : Measure Ω) (f : ℕ → Ω → ℂ), IsRademacherRandomMult μ f →\n      ∀ ⦃y q : ℝ⦄, 16 ≤ y → 2 / 3 ≤ q → q < 1 → ∀ N : ℤ,\n        |(N : ℝ)| ≤ (Real.log (Real.log y)) ^ 2 →\n        ∫ ω, (puncturedLocalEulerEnergy f y N ω) ^ q ∂μ ≤\n          C * (criticalChaosScale q y) ^ q * (1 + |(N : ℝ)|) ^ (q / 4) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

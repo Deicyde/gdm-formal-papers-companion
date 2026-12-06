@@ -1,0 +1,56 @@
+{
+  "id": "theorem-4.1",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's annotation names the part as: “Theorem 4.1 (Abelian homomorphism testing)” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/BoundedTorsionFreiman.jsonl, line 7) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.11438, 0.49832, 0.74183, 0.15825]
+      },
+      "title": "Theorem 4.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-4.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.exists_linearMap_of_near_add",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.BoundedTorsionFreiman"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.exists_linearMap_of_near_add",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L911-L973",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Additive/QuadraticFourier/BoundedTorsionFreiman.lean"
+          },
+          "snippet": {
+            "line": 911,
+            "text": "theorem exists_linearMap_of_near_add {p : ℕ} [Fact p.Prime]\n    {V W : Type*} [AddCommGroup V] [Module (ZMod p) V] [Fintype V]\n    [AddCommGroup W] [Module (ZMod p) W] [DecidableEq W]\n    (φ : V → W) {β : ℝ} (hβ_pos : 0 < β) (hβ_le : β ≤ 1)\n    (hadd : β * (Fintype.card V : ℝ) ^ 2 ≤\n      (#((Finset.univ : Finset (V × V)).filter fun q ↦ φ q.1 + φ q.2 = φ (q.1 + q.2)) : ℝ)) :\n    ∃ D' : V →ₗ[ZMod p] W,\n      β ^ 3 / (8 * p * ((4096 / β ^ 8) ^ 2) ^ 2 * (p : ℝ) ^ ⌊((4096 / β ^ 8) ^ 2) ^ 4⌋₊) *\n          (Fintype.card V : ℝ) ≤\n        (#(Finset.univ.filter fun x : V ↦ φ x = D' x) : ℝ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

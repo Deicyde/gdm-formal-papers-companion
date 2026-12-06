@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, Subtraction-free rational expressions” (annotations/PaperLib/Algebra/ClusterAlgebra/Seed.jsonl, line 5) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.ClusterSeed.mutate_mutate_of_pos",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Seed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.ClusterSeed.mutate_mutate_of_pos",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L861-L864",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Seed.lean"
+          },
+          "snippet": {
+            "line": 861,
+            "text": "theorem mutate_mutate_of_pos {s : ClusterSeed K F} {k : K} (hB : s.B k k = 0)\n    (hx : ∀ i, 0 < s.x i) :\n    (s.mutate k).mutate k = s :="
+          }
+        }
+      }
+    }
+  ]
+}

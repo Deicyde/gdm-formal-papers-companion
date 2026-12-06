@@ -1,0 +1,55 @@
+{
+  "id": "lemma-8",
+  "kind": "lemma",
+  "note": "GDM's annotation names the part as: “Lemma 8 (Section 5, label lm:main)” (annotations/PaperLib/Computability/ProbabilisticProof/GowersCrossInfluence.jsonl, line 6) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 17,
+        "rect": [0.11438, 0.17172, 0.77124, 0.13384]
+      },
+      "title": "Lemma 8",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-8@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "BooleanFunction.norm_gowersBoxInner_boolToZModComplex_le",
+        "module": "PaperLib.Computability.ProbabilisticProof.GowersCrossInfluence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "BooleanFunction.norm_gowersBoxInner_boolToZModComplex_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L779-L932",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/GowersCrossInfluence.lean"
+          },
+          "snippet": {
+            "line": 779,
+            "text": "theorem norm_gowersBoxInner_boolToZModComplex_le {d : ℕ} (hd : 1 ≤ d)\n    {f : (Fin d → Bool) → (ι → Bool) → ℝ} (hf : ∀ ω x, |f ω x| ≤ 1)\n    (hbal : cubeExpect (f (fun _ ↦ true)) = 0)\n    {ε : ℝ} (hε : 0 ≤ ε)\n    (hcross : ∀ i : ι, prodCrossInf 4 i (fun ω ↦ boolToZModComplex (f ω)) ≤ ε) :\n    ‖gowersBoxInner (fun ω ↦ boolToZModComplex (f ω))‖ ≤\n      2 * ((3 : ℝ) ^ (d - 1) - (2 : ℝ) ^ (d - 1)) * Real.sqrt ε := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [17]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

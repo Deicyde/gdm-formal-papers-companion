@@ -1,0 +1,66 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/hep-th/9612026v1",
+    "version": "v1",
+    "sha256": "c26a7eb5c48b073247a9ffef6004e339ceff74a2b7fb3e8bcd2f0b66b4f5bb8e",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1007/s002200050277",
+      "URL": "https://arxiv.org/abs/hep-th/9612026v1",
+      "author": [
+        {
+          "family": "Di Francesco",
+          "given": "Philippe"
+        }
+      ],
+      "container-title": "Communications in Mathematical Physics",
+      "id": "arxiv-hep-th-9612026v1",
+      "issued": {
+        "date-parts": [
+          [1998]
+        ]
+      },
+      "title": "Meander Determinants"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:hep-th/9612026v1",
+      "openalex": "W3037595739"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 433875,
+        "physical_page_count": 56,
+        "source_id": "arxiv-hep-th-9612026v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Order/Partition/MeanderDeterminant.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

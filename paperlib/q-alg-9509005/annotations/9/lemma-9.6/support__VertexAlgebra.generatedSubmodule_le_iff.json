@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.generatedSubmodule_le_iff",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.generatedSubmodule_le_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L553-L555"
+          },
+          "snippet": {
+            "line": 553,
+            "text": "theorem generatedSubmodule_le_iff {W : FormalVertexModule A M} {S : Set M} {U : Submodule R M}\n    (hU : W.IsSubmodule U) : generatedSubmodule W S ≤ U ↔ S ⊆ (U : Set M) :="
+          }
+        }
+      }
+    }
+  ]
+}

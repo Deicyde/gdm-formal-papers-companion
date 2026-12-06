@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Grigoriev–Faulkner 2025, Section 3.3): for every `n : ℕ`, the `(1 / 2)`-chromatic number of the continuous complete graph `toMetricGraph (completeGraph (Fin n))` equals `⌈(n :…” (annotations/PaperLib/Combinatorics/SimpleGraph/ContinuousGraph/Invariants.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.ContinuousCompleteChromaticConjecture",
+        "module": "PaperLib.Combinatorics.SimpleGraph.ContinuousGraph.Invariants"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.ContinuousCompleteChromaticConjecture"
+          },
+          "destination": {
+            "fragment": "L782-L784"
+          },
+          "snippet": {
+            "line": 782,
+            "text": "def ContinuousCompleteChromaticConjecture : Prop :=\n  ∀ n : ℕ, MetricGraph.rChromaticNum (toMetricGraph (_root_.SimpleGraph.completeGraph (Fin n)))\n    (1 / 2) = ⌈(n : ℝ) / 2⌉₊"
+          }
+        }
+      }
+    }
+  ]
+}

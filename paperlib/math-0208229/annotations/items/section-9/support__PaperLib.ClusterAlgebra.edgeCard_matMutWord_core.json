@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (mutation equivalence to trees via local collapse moves)” (annotations/PaperLib/Algebra/ClusterAlgebra/TreeCollapseMoves.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.edgeCard_matMutWord_core",
+        "module": "PaperLib.Algebra.ClusterAlgebra.TreeCollapseMoves"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.edgeCard_matMutWord_core",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L181-L252",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/TreeCollapseMoves.lean"
+          },
+          "snippet": {
+            "line": 181,
+            "text": "theorem edgeCard_matMutWord_core {K : Type*} [Fintype K] [DecidableEq K] {m : ℕ}\n    (emb : Fin m ↪ K) {B : Matrix K K ℤ} (hSkew : Bᵀ = -B) (w : List (Fin m))\n    (hclosed : ∀ k ∈ w, ∀ x : K, x ∉ Set.range emb → B (emb k) x = 0) :\n    let B' := matMutWord B (w.map emb)\n    let C := B.submatrix emb emb\n    let C' := matMutWord C w\n    (TauCeti.diagramGraph B').edgeFinset.card + (TauCeti.diagramGraph C).edgeFinset.card =\n      (TauCeti.diagramGraph B).edgeFinset.card + (TauCeti.diagramGraph C').edgeFinset.card := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

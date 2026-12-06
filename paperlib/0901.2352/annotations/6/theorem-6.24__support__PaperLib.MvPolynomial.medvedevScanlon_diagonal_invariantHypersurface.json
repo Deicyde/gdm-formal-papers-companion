@@ -1,0 +1,48 @@
+{
+  "id": "theorem-6.24",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…A. Medvedev and T. Scanlon, *Invariant varieties for polynomial dynamical systems*, Ann. of Math. (2) **179** (2014), no. 1, 81–177, Theorem 2.30 & Theorem 6.24, `doi:10.4007/annals.2014.179.1.2`): over an algebraically closed field $K$ of characteristic zero, if $d \\ge 2$, $g \\in K[X…” (annotations/PaperLib/Dynamics/Polynomial/MedvedevScanlon.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 87,
+        "rect": [0.19063, 0.33502, 0.6122, 0.08923]
+      },
+      "title": "Theorem 6.24",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-6.24@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MvPolynomial.medvedevScanlon_diagonal_invariantHypersurface",
+        "module": "PaperLib.Dynamics.Polynomial.MedvedevScanlon"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MvPolynomial.medvedevScanlon_diagonal_invariantHypersurface"
+          },
+          "destination": {
+            "fragment": "L777-L828"
+          },
+          "snippet": {
+            "line": 777,
+            "text": "theorem medvedevScanlon_diagonal_invariantHypersurface\n    {K : Type*} [Field K] [CharZero K] [IsAlgClosed K]\n    {n d : ℕ} {g : Polynomial K} {P : MvPolynomial (Fin (n + 1)) K}\n    (hd : 2 ≤ d) (hg_deg : g.natDegree = d) (hg : IsIterateOfDisintegrated g)\n    (hP : IsInvariantHypersurface (Polynomial.X ^ d) (fun _ : Fin n ↦ g) P)\n    (hvars : 2 ≤ P.vars.card) :\n    ∃ i j : Fin n, i ≠ j ∧\n      ∃ Q : Polynomial K, 1 ≤ Q.natDegree ∧ g.comp Q = Q.comp g ∧\n        ∃ c : K, c ≠ 0 ∧ P = C c * (X i.succ - Polynomial.aeval (X j.succ) Q) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [87]
+      }
+    }
+  }
+}

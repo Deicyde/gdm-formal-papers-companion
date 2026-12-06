@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Coven–Meyerowitz Lemma 2.1**: if $A \\subset \\mathbb{Z}_{\\ge 0}$ tiles $\\mathbb{Z}$ with an $N$-periodic complement $T \\subseteq \\mathbb{Z}$, then every prime power $s…” (annotations/PaperLib/Combinatorics/IntegerTiling/Periodicity.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Int.cyclotomic_dvd_isPeriod_of_isPrimePow",
+        "module": "PaperLib.Combinatorics.IntegerTiling.Periodicity"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Int.cyclotomic_dvd_isPeriod_of_isPrimePow"
+          },
+          "destination": {
+            "fragment": "L694-L728"
+          },
+          "snippet": {
+            "line": 694,
+            "text": "theorem cyclotomic_dvd_isPeriod_of_isPrimePow {A : Finset ℤ} {T : Set ℤ} {N s : ℕ}\n    (hA : ∀ a ∈ A, 0 ≤ a) (hcomp : AddSubgroup.IsComplement (A : Set ℤ) T)\n    (hper : IsPeriod T N) (hs : IsPrimePow s) (hdvd : Polynomial.cyclotomic s ℤ ∣ maskPoly A) :\n    s ∣ N := by"
+          }
+        }
+      }
+    }
+  ]
+}

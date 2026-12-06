@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Rickard 2019, Proposition 2.1(e)): if `P` is a triangulated, isomorphism-closed property on `DerivedCategory (ModuleCat.{u} R)` closed under countable coproducts and `P (M[…” (annotations/PaperLib/RingTheory/Homological/InjectiveGeneration/Defs.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.DerivedCategory.forall_of_forall_single",
+        "module": "PaperLib.RingTheory.Homological.InjectiveGeneration.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.DerivedCategory.forall_of_forall_single"
+          },
+          "destination": {
+            "fragment": "L1118-L1169",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/Homological/InjectiveGeneration/Defs.lean"
+          },
+          "snippet": {
+            "line": 1118,
+            "text": "theorem forall_of_forall_single (P : ObjectProperty (DerivedCategory (ModuleCat.{u} R)))\n    [P.IsTriangulated] [P.IsClosedUnderIsomorphisms]\n    [P.IsClosedUnderColimitsOfShape (Discrete ℕ)]\n    (hsingle : ∀ M : ModuleCat.{u} R, P ((singleFunctor (ModuleCat.{u} R) 0).obj M))\n    (Y : DerivedCategory (ModuleCat.{u} R)) :\n    P Y := by"
+          }
+        }
+      }
+    }
+  ]
+}

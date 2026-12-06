@@ -1,0 +1,25 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2 (PCP characterization of NP via 3-SAT completeness)” (annotations/PaperLib/Computability/ProbabilisticProof/PCPVerifier.jsonl, line 9) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.inNP_iff_inLogPCP_of_threeSAT",
+        "module": "PaperLib.Computability.ProbabilisticProof.PCPVerifier"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.inNP_iff_inLogPCP_of_threeSAT"
+          },
+          "destination": {
+            "fragment": "L671-L675"
+          },
+          "snippet": {
+            "line": 671,
+            "text": "theorem inNP_iff_inLogPCP_of_threeSAT {α αΓ : Type} [Finite αΓ] {ea : α → List αΓ}\n    {q : ℕ} {c s : ℝ} (hsc : s < c)\n    (hSAT : InLogPCP encodeThreeSAT q c s threeSATLanguage) (L : Set α) :\n    InNP ea L ↔ InLogPCP ea q c s L :="
+          }
+        }
+      }
+    }
+  ]
+}

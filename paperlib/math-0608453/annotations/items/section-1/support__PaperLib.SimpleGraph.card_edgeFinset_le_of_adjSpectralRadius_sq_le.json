@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 1, Inequality (1) ⇒ Inequality (2)” (annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/WalkRadius.jsonl, line 8) GDM relates the paper to it by broadMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.card_edgeFinset_le_of_adjSpectralRadius_sq_le",
+        "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.WalkRadius"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.card_edgeFinset_le_of_adjSpectralRadius_sq_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L990-L1010",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/WalkRadius.lean"
+          },
+          "snippet": {
+            "line": 990,
+            "text": "theorem card_edgeFinset_le_of_adjSpectralRadius_sq_le {V : Type*} [Fintype V] [Nonempty V]\n    (G : SimpleGraph V) [DecidableRel G.Adj] {γ : ℝ} (hγ : 0 ≤ γ)\n    (hwalk2 : G.adjSpectralRadius ^ 2 ≤ γ * (vertexWalkCount G 2 : ℝ)) :\n    (#G.edgeFinset : ℝ) ≤ (γ / 2) * (Fintype.card V : ℝ) ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

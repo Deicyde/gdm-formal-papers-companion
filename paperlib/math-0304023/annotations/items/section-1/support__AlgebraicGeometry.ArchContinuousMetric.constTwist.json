@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation note says: “…Chambert-Loir 2006, Section 1).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArchContinuousMetric.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArchContinuousMetric.constTwist",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.ArchContinuousMetric"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArchContinuousMetric.constTwist",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L333-L335",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArchContinuousMetric.lean"
+          },
+          "snippet": {
+            "line": 333,
+            "text": "@[expose] noncomputable def constTwist (m : ArchContinuousMetric K L) (c : ℝ) :\n    ArchContinuousMetric K L :=\n  m.twist (ContinuousMap.const _ c)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

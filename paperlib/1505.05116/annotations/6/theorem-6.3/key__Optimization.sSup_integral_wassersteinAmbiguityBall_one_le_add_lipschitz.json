@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Mohajerin Esfahani–Kuhn 2018, Theorem 6.3(i)): for any `L`-Lipschitz function `f : E → ℝ`, radius `0 ≤ ε`, and probability measure `P` with finite first moment, `sSup ((fun Q ↦ ∫ ξ, f…” (annotations/PaperLib/Optimization/WassersteinDRO/VariationRegularization.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.sSup_integral_wassersteinAmbiguityBall_one_le_add_lipschitz",
+        "module": "PaperLib.Optimization.WassersteinDRO.VariationRegularization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.sSup_integral_wassersteinAmbiguityBall_one_le_add_lipschitz"
+          },
+          "destination": {
+            "fragment": "L164-L173"
+          },
+          "snippet": {
+            "line": 164,
+            "text": "theorem sSup_integral_wassersteinAmbiguityBall_one_le_add_lipschitz\n    {P : Measure E} [IsProbabilityMeasure P] (hP : TauCeti.HasFiniteMoment 1 P)\n    {ε : ℝ} (hε : 0 ≤ ε) {L : ℝ≥0} {f : E → ℝ} (hf : LipschitzWith L f) :\n    sSup ((fun Q ↦ ∫ ξ, f ξ ∂Q) '' ChanceConstrained.wassersteinAmbiguityBall 1 Set.univ P ε) ≤\n      ∫ ξ, f ξ ∂P + ε * (L : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

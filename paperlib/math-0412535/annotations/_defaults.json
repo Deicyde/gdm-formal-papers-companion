@@ -1,0 +1,77 @@
+{
+  "id": "corollary-2.5",
+  "kind": "corollary",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0412535v1",
+    "version": "v1",
+    "location": {
+      "page": 4,
+      "rect": [0.11438, 0.63721, 0.74837, 0.05556]
+    },
+    "title": "Corollary 2.5",
+    "sha256": "cfff1284142e73427b99b3ef41e819c79330ca12385f438e2441fd60519f4802",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.2748/tmj/1163775139",
+      "URL": "https://arxiv.org/abs/math/0412535v1",
+      "author": [
+        {
+          "family": "Sullivant",
+          "given": "Seth"
+        }
+      ],
+      "container-title": "Tohoku Mathematical Journal",
+      "id": "arxiv-math-0412535v1",
+      "issued": {
+        "date-parts": [
+          [2006]
+        ]
+      },
+      "title": "Compressed polytopes and statistical disclosure limitation"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0412535v1",
+      "openalex": "W1989517190"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 180955,
+        "physical_page_count": 14,
+        "region": "corollary-2.5@0",
+        "source_id": "arxiv-math-0412535v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

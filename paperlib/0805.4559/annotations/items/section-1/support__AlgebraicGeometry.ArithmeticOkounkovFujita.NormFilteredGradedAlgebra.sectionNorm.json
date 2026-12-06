@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.sectionNorm",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.FlagValuationFiltration"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.sectionNorm",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L394-L395"
+          },
+          "snippet": {
+            "line": 394,
+            "text": "noncomputable def sectionNorm (L : NormFilteredGradedAlgebra K A) (m : ℕ) (x : L.series m) : ℝ :=\n  L.realExtensionNorm m ((1 : ℝ) ⊗ₜ[ℤ] x)"
+          }
+        }
+      }
+    }
+  ]
+}

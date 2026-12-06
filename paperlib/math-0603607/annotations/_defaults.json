@@ -1,0 +1,87 @@
+{
+  "id": "theorem-1.2",
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0603607v1",
+    "version": "v1",
+    "location": {
+      "page": 4,
+      "rect": [0.12963, 0.17508, 0.66885, 0.10185]
+    },
+    "title": "Theorem 1.2",
+    "sha256": "d7a2a11a8d146fd53445e9b8cef6655474d37247b1f3e79e16813987ed225a76",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/j.tcs.2007.03.019",
+      "URL": "https://arxiv.org/abs/math/0603607v1",
+      "author": [
+        {
+          "family": "Baláži",
+          "given": "Peter"
+        },
+        {
+          "family": "Masáková",
+          "given": "Zuzana"
+        },
+        {
+          "family": "Pelantová",
+          "given": "Edita"
+        }
+      ],
+      "container-title": "Theoretical Computer Science",
+      "id": "arxiv-math-0603607v1",
+      "issued": {
+        "date-parts": [
+          [2007]
+        ]
+      },
+      "title": "Factor versus palindromic complexity of uniformly recurrent infinite words"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0603607v1",
+      "openalex": "W2012761039"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 173919,
+        "physical_page_count": 16,
+        "region": "theorem-1.2@0",
+        "source_id": "arxiv-math-0603607v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Words/PalindromeComplexity.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

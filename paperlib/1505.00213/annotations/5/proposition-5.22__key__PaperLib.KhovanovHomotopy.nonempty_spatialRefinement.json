@@ -1,0 +1,55 @@
+{
+  "id": "proposition-5.22",
+  "kind": "proposition",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Lawson–Lipshitz–Sarkar 2020, Prop. 5.22): every `3`-cube coherent Burnside cube functor `F : BurnsideCubeFunctor n` admits a `k`-dimensional homotopy-coherent spatial refinement `…” (annotations/PaperLib/KnotTheory/Khovanov/SpatialRefinement.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 45,
+        "rect": [0.11438, 0.34175, 0.77124, 0.11532]
+      },
+      "title": "Proposition 5.22",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-5.22@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.KhovanovHomotopy.nonempty_spatialRefinement",
+        "module": "PaperLib.KnotTheory.Khovanov.SpatialRefinement"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.KhovanovHomotopy.nonempty_spatialRefinement",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1138-L1199",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/KnotTheory/Khovanov/SpatialRefinement.lean"
+          },
+          "snippet": {
+            "line": 1138,
+            "text": "theorem nonempty_spatialRefinement {n : ℕ} (F : BurnsideCubeFunctor n)\n    (hF : F.IsThreeCubeCoherent) {k : ℕ} (hk : max 1 n ≤ k) :\n    Nonempty (SpatialRefinement F k) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [45]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

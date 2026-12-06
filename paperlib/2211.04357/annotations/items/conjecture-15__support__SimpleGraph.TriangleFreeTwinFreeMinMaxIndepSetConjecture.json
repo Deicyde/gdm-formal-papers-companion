@@ -1,0 +1,53 @@
+{
+  "id": "conjecture-15",
+  "kind": "conjecture",
+  "note": "GDM's docstring says: “…Cambie and Wagner, *The Electronic Journal of Combinatorics* 31(4), 2024, DOI `10.37236/12789`, Conjecture 15): Every connected, twin-free, triangle-free finite graph `G` of order `n ≥ 2` satisfies `(n + 1)…” (annotations/PaperLib/Combinatorics/ExtremalGraphTheory/TwinFreeConjecture.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.11771, 0.48377, 0.7657, 0.03642]
+      },
+      "title": "Conjecture 15",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "conjecture-15@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.TriangleFreeTwinFreeMinMaxIndepSetConjecture",
+        "module": "PaperLib.Combinatorics.ExtremalGraphTheory.TwinFreeConjecture"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.TriangleFreeTwinFreeMinMaxIndepSetConjecture",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L65-L69"
+          },
+          "snippet": {
+            "line": 65,
+            "text": "def TriangleFreeTwinFreeMinMaxIndepSetConjecture : Prop :=\n  ∀ {n : ℕ} (G : SimpleGraph (Fin n)),\n    2 ≤ n → G.Connected → G.IsTwinFree → G.CliqueFree 3 →\n      (n + 1) / 2 + 1 ≤ G.misCount ∧\n        (Even n → G.misCount = (n + 1) / 2 + 1 → G.IsBipartite)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

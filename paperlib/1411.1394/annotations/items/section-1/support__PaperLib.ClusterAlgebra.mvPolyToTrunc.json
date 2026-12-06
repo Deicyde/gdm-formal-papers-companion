@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.mvPolyToTrunc",
+        "module": "PaperLib.Algebra.ClusterAlgebra.TruncatedLaurent"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.mvPolyToTrunc",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L767-L770"
+          },
+          "snippet": {
+            "line": 767,
+            "text": "noncomputable def mvPolyToTrunc {I : Type*} [Fintype I] [DecidableEq I] (L : ℕ) :\n    MvPolynomial (I ⊕ I) ℤ →+* TruncLaurent I L :=\n  MvPolynomial.eval₂Hom (Int.castRingHom (TruncLaurent I L))\n    (Sum.elim (fun i ↦ xMonomial L (Pi.single i 1)) (fun i ↦ fMonomial L (Pi.single i 1)))"
+          }
+        }
+      }
+    }
+  ]
+}

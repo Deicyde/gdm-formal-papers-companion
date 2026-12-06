@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Birkar–Cascini–Hacon–McKernan 2010, *J. Amer. Math. Soc.* 23(2), 405–468, Theorem 1.2(2)): let $X$ be a normal projective variety over a field $k$ of characteristic zero, and let $(X, \\Delta)$ be a klt pair of log general type (…” (annotations/PaperLib/AlgebraicGeometry/Birational/BCHM.jsonl, line 6) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.Birational.bchm_exists_logCanonicalModel",
+        "module": "PaperLib.AlgebraicGeometry.Birational.BCHM"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.Birational.bchm_exists_logCanonicalModel"
+          },
+          "destination": {
+            "fragment": "L421-L496"
+          },
+          "snippet": {
+            "line": 421,
+            "text": "theorem bchm_exists_logCanonicalModel (k : Type u) [Field k] [CharZero k]\n    (X : Scheme.{u}) [X.Over (Spec (.of k))] [IsIntegral X] [IsNormalScheme X] [IsNoetherian X]\n    [X.IsProjectiveOver k] (K_X : SchemeWeilDivisor X) (Δ : SchemeRealWeilDivisor X)\n    (hklt : SchemeWeilDivisor.IsKlt k K_X Δ)\n    (hbig : SchemeRealWeilDivisor.IsRBig (WeilDivisor.toRealWeilDivisor K_X + Δ)) :\n    ∃ (Z : Scheme.{u}) (_ : Z.Over (Spec (.of k))) (_ : IsIntegral Z) (_ : IsNormalScheme Z)\n      (_ : IsNoetherian Z) (_ : Z.IsSeparated) (_ : Z.IsProjectiveOver k) (ψ : X ⤏ Z)\n      (_ : ψ.IsBirational) (_ : ψ.IsOver (X ↘ Spec (.of k)) (Z ↘ Spec (.of k)))\n      (hψ : Scheme.RationalMap.IsBirationalContraction ψ) (K_Z : SchemeWeilDivisor Z),\n      SchemeWeilDivisor.IsLogCanonicalModel k K_X Δ ψ K_Z ∧\n      SchemeWeilDivisor.IsKlt k K_Z (SchemeRealWeilDivisor.birationalPushforward ψ hψ Δ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

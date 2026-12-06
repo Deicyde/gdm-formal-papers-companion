@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Caprace (2019), Prop. 4.2**: A group is a BMW group if and only if it is isomorphic to the group presented by a BMW presentation on finite alphabets `A, X : Type`.” (annotations/PaperLib/GroupTheory/Presentation/BMWCayleyTree.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Group.isBMWGroup_iff_exists_bmwPresentation",
+        "module": "PaperLib.GroupTheory.Presentation.BMWCayleyTree"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Group.isBMWGroup_iff_exists_bmwPresentation"
+          },
+          "destination": {
+            "fragment": "L1407-L1411",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/GroupTheory/Presentation/BMWCayleyTree.lean"
+          },
+          "snippet": {
+            "line": 1407,
+            "text": "theorem isBMWGroup_iff_exists_bmwPresentation (G : Type*) [Group G] :\n    IsBMWGroup G ↔\n      ∃ (A X : Type) (R : Set (FreeGroup (A ⊕ X))),\n        IsBMWPresentation R ∧ Nonempty (G ≃* PresentedGroup R) :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0404446v2",
+    "version": "v2",
+    "sha256": "d932ff897e997e20bd301a33e2e96a7315b5c3333794ee9b8e2e60083a5c4643",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/j.aim.2004.08.003",
+      "URL": "https://arxiv.org/abs/math/0404446v2",
+      "author": [
+        {
+          "family": "Berenstein",
+          "given": "Arkady"
+        },
+        {
+          "family": "Zelevinsky",
+          "given": "Andrei"
+        }
+      ],
+      "container-title": "Advances in Mathematics",
+      "id": "arxiv-math-0404446v2",
+      "issued": {
+        "date-parts": [
+          [2004]
+        ]
+      },
+      "title": "Quantum cluster algebras"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0404446v2",
+      "openalex": "W2145621742"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 490643,
+        "physical_page_count": 42,
+        "source_id": "arxiv-math-0404446v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/QuantumSeed.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

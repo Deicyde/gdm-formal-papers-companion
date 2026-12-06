@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Vershynin 2012, Corollary 5.35).” (annotations/PaperLib/Statistics/HighDimensional/GaussianSingularValues.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.variance_norm_pi_gaussianReal_le_one",
+        "module": "PaperLib.Statistics.HighDimensional.GaussianSingularValues"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.variance_norm_pi_gaussianReal_le_one"
+          },
+          "destination": {
+            "fragment": "L228-L241"
+          },
+          "snippet": {
+            "line": 228,
+            "text": "theorem variance_norm_pi_gaussianReal_le_one (k : ℕ) :\n    Var[fun g : Fin k → ℝ ↦ ‖WithLp.toLp 2 g‖;\n      Measure.pi fun _ : Fin k ↦ gaussianReal 0 1] ≤ 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…Mironov's (2017) Rényi differential privacy calculus: order monotonicity, Markov-kernel post-processing, Proposition 2 adaptive composition, Proposition 3 RDP-to-(ε, δ)-DP conversion, and tight Gaussian RDP mechanisms.” (annotations/PaperLib/InformationTheory/DifferentialPrivacy/RenyiPrivacy.jsonl, line 2) GDM's docstring says: “…Mironov (2017), Proposition 3**: every $(\\alpha, \\varepsilon)$-RDP mechanism ($\\alpha > 1$, $\\varepsilon \\ge 0$)…” (annotations/PaperLib/InformationTheory/DifferentialPrivacy/RenyiPrivacy.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "InformationTheory.IsRenyiDP.isDifferentiallyPrivate",
+        "module": "PaperLib.InformationTheory.DifferentialPrivacy.RenyiPrivacy"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InformationTheory.IsRenyiDP.isDifferentiallyPrivate",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L644-L650"
+          },
+          "snippet": {
+            "line": 644,
+            "text": "theorem IsRenyiDP.isDifferentiallyPrivate {Z Y : Type*} {n : ℕ} [MeasurableSpace Y]\n    {α ε : ℝ} {M : (Fin n → Z) → Measure Y} [∀ S, IsProbabilityMeasure (M S)]\n    (hM : IsRenyiDP (ENNReal.ofReal α) ε M) (hα : 1 < α) (hε : 0 ≤ ε) {δ : ℝ} (hδ : 0 < δ) :\n    IsDifferentiallyPrivate M (ε + Real.log (1 / δ) / (α - 1)) δ :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

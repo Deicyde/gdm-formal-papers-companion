@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.PowerSeries.pow_sub_one_projective_mul_contact",
+        "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.PowerSeries.pow_sub_one_projective_mul_contact",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L496-L506"
+          },
+          "snippet": {
+            "line": 496,
+            "text": "theorem pow_sub_one_projective_mul_contact [DecidableEq I] (L : R) {S : Finset I}\n    (hS : S.Nonempty) :\n    (L - 1) ^ (S.card - 1) * (L - 1) ^ (1 + (Finset.univ \\ S).card) =\n      (L - 1) ^ Fintype.card I := by"
+          }
+        }
+      }
+    }
+  ]
+}

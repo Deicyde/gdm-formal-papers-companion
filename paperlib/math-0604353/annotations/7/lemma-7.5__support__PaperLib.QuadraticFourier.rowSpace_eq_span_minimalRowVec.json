@@ -1,0 +1,55 @@
+{
+  "id": "lemma-7.5",
+  "kind": "lemma",
+  "note": "GDM's annotation names the part as: “Appendix B, Lemma 7.5” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/BinaryMatroid.jsonl, line 7) GDM relates the paper to it by broadMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 20,
+        "rect": [0.11438, 0.76431, 0.74183, 0.01684]
+      },
+      "title": "Lemma 7.5",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7.5@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.rowSpace_eq_span_minimalRowVec",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.BinaryMatroid"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.rowSpace_eq_span_minimalRowVec",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L385-L427",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Additive/QuadraticFourier/BinaryMatroid.lean"
+          },
+          "snippet": {
+            "line": 385,
+            "text": "theorem rowSpace_eq_span_minimalRowVec {t T : ℕ} (A : Matrix (Fin t) (Fin T) (ZMod 2)) :\n    Submodule.span (ZMod 2) {v : Fin T → ZMod 2 | IsMinimalRowVec A v} = rowSpace A := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [20]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

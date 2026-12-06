@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Submodule.isGradedSubmodule_iff_isInternal",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Submodule.isGradedSubmodule_iff_isInternal",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L705-L727"
+          },
+          "snippet": {
+            "line": 705,
+            "text": "theorem isGradedSubmodule_iff_isInternal {grad : ℕ → Submodule K M}\n    (hgrad : DirectSum.IsInternal grad) {U : Submodule K M} :\n    IsGradedSubmodule grad U ↔\n      DirectSum.IsInternal (fun n : ℕ ↦ (U ⊓ grad n).comap U.subtype) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.ProperChain",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.ProperChain",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L300-L300"
+          },
+          "snippet": {
+            "line": 300,
+            "text": "def ProperChain (X : Type*) (n : ℕ) := {γ : RawChain X n // IsProperChain γ}"
+          }
+        }
+      }
+    }
+  ]
+}

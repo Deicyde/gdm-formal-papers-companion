@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Wang 2025, Lemma 4.1), and separation of the dart quadrilateral.” (annotations/PaperLib/NumericalAnalysis/FiniteElement/WeakGalerkin/BubbleStability.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NumericalAnalysis.FiniteElement.WeakGalerkin.mul_mem_polyFunSubmodule",
+        "module": "PaperLib.NumericalAnalysis.FiniteElement.WeakGalerkin.BubbleStability"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NumericalAnalysis.FiniteElement.WeakGalerkin.mul_mem_polyFunSubmodule"
+          },
+          "destination": {
+            "fragment": "L123-L132"
+          },
+          "snippet": {
+            "line": 123,
+            "text": "theorem mul_mem_polyFunSubmodule {k₁ k₂ : ℕ} {f g : Vec2 → ℝ}\n    (hf : f ∈ Module.polyFunSubmodule Vec2 k₁) (hg : g ∈ Module.polyFunSubmodule Vec2 k₂) :\n    (fun x ↦ f x * g x) ∈ Module.polyFunSubmodule Vec2 (k₁ + k₂) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

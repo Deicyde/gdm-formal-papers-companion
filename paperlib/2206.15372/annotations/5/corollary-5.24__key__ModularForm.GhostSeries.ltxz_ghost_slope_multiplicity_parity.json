@@ -1,0 +1,55 @@
+{
+  "id": "corollary-5.24",
+  "kind": "corollary",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Liu–Truong–Xiao–Zhao classical ghost slope multiplicity parity** (`[LTXZ24]`, Corollary 5.24): for `p ≥ 7`, `1 ≤ a ≤ p - 4`, and `s < p - 1`: 1.…” (annotations/PaperLib/NumberTheory/ModularForms/GhostPolygonVertices.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 72,
+        "rect": [0.11438, 0.84175, 0.77124, 0.06987]
+      },
+      "title": "Corollary 5.24",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-5.24@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ModularForm.GhostSeries.ltxz_ghost_slope_multiplicity_parity",
+        "module": "PaperLib.NumberTheory.ModularForms.GhostPolygonVertices"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ModularForm.GhostSeries.ltxz_ghost_slope_multiplicity_parity"
+          },
+          "destination": {
+            "fragment": "L976-L995",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumberTheory/ModularForms/GhostPolygonVertices.lean"
+          },
+          "snippet": {
+            "line": 976,
+            "text": "theorem ltxz_ghost_slope_multiplicity_parity\n    (p : ℕ) [Fact p.Prime] {a s : ℕ} (hp : 7 ≤ p) (ha1 : 1 ≤ a) (ha2 : a ≤ p - 4)\n    (hs : s < p - 1) :\n    (∀ (k : ℤ) (μ : ℝ) (S_mult : Finset ℕ),\n      (∀ i : ℕ, i ∈ S_mult ↔ ghostClassicalSlope p a s k i = μ) →\n      1 ≤ S_mult.card →\n      (S_mult.card = 1 → ∃ m : ℤ, μ = (m : ℝ)) ∧\n      (2 ≤ S_mult.card → Even S_mult.card ∧ ∃ m : ℤ, μ = (a : ℝ) / 2 + (m : ℝ))) ∧\n    (∀ (k₀ : ℕ) (μ : ℝ),\n      let L_max := (newClassicalRank p a s k₀ / 2).toNat\n      let S_mult := (Finset.range (2 * L_max)).filter fun m ↦\n        TauCeti.unitSlope (ghostDeltaSeq p a s k₀) m = μ\n      1 ≤ S_mult.card →\n      (S_mult.card = 1 →\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [72]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

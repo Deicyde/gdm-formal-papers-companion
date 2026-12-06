@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.smoothIndices",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.smoothIndices",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L821-L822"
+          },
+          "snippet": {
+            "line": 821,
+            "text": "noncomputable def smoothIndices (γ : RawChain X n) : Finset (Fin (n + 1)) := by\n  classical exact Finset.univ.filter (IsSmoothAt γ)"
+          }
+        }
+      }
+    }
+  ]
+}

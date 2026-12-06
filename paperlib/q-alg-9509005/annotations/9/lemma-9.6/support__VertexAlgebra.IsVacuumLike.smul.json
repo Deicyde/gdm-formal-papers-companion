@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.IsVacuumLike.smul",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.IsVacuumLike.smul",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L447-L448"
+          },
+          "snippet": {
+            "line": 447,
+            "text": "theorem smul (h : IsVacuumLike W ω ρ) (r : R) : IsVacuumLike W ω (r • ρ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

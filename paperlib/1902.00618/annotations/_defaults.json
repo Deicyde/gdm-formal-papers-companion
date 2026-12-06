@@ -1,0 +1,68 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1902.00618v3",
+    "version": "v3",
+    "sha256": "54d31465639d7f3c0f9a26e6ab9f5749f5e47ddb5a4e3ad6a70c9949cd8c7832",
+    "citation": {
+      "type": "article",
+      "URL": "https://arxiv.org/abs/1902.00618v3",
+      "author": [
+        {
+          "family": "Jin",
+          "given": "Chi"
+        },
+        {
+          "family": "Netrapalli",
+          "given": "Praneeth"
+        },
+        {
+          "family": "Jordan",
+          "given": "Michael I."
+        }
+      ],
+      "id": "arxiv-1902.00618v3",
+      "issued": {
+        "date-parts": [
+          [2019]
+        ]
+      },
+      "title": "What is Local Optimality in Nonconvex-Nonconcave Minimax Optimization"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1902.00618v3",
+      "openalex": "W2947761153"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 962188,
+        "physical_page_count": 27,
+        "source_id": "arxiv-1902.00618v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Optimization/Minimax/LocalMinimax/Optimality.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

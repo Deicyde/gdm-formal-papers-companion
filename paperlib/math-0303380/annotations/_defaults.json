@@ -1,0 +1,78 @@
+{
+  "id": "theorem-4.6",
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0303380v4",
+    "version": "v4",
+    "location": {
+      "page": 18,
+      "rect": [0.1841, 0.7037, 0.61874, 0.11616]
+    },
+    "title": "Theorem 4.6",
+    "sha256": "117ad4265b2cb681810a075c30336ca3ab9a7692e83a5fa0fcd3b9decf26ef98",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.2140/gt.2005.9.1147",
+      "URL": "https://arxiv.org/abs/math/0303380v4",
+      "author": [
+        {
+          "family": "Manning",
+          "given": "Jason Fox"
+        }
+      ],
+      "container-title": "Geometry & Topology",
+      "id": "arxiv-math-0303380v4",
+      "issued": {
+        "date-parts": [
+          [2005]
+        ]
+      },
+      "title": "Geometry of pseudocharacters"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0303380v4",
+      "openalex": "W2101267919"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 401973,
+        "physical_page_count": 39,
+        "region": "theorem-4.6@0",
+        "source_id": "arxiv-math-0303380v4"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Geometry/Metric/QuasiTree.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [18]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

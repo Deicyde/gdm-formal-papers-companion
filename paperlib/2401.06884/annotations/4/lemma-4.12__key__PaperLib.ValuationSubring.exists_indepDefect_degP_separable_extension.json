@@ -1,0 +1,54 @@
+{
+  "id": "lemma-4.12",
+  "kind": "lemma",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Ketelsen–Ramello–Szewczyk Lemma 4.12.** Let `(K, A)` be a rank-one Henselian valued field of residue characteristic `p > 0` that is not defectless and satisfies either: - `Char…” (annotations/PaperLib/RingTheory/Valuation/IndependentDefectCoarsening.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 13,
+        "rect": [0.1491, 0.39778, 0.70291, 0.04596]
+      },
+      "title": "Lemma 4.12",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-4.12@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ValuationSubring.exists_indepDefect_degP_separable_extension",
+        "module": "PaperLib.RingTheory.Valuation.IndependentDefectCoarsening"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ValuationSubring.exists_indepDefect_degP_separable_extension"
+          },
+          "destination": {
+            "fragment": "L1219-L1489",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/Valuation/IndependentDefectCoarsening.lean"
+          },
+          "snippet": {
+            "line": 1219,
+            "text": "theorem exists_indepDefect_degP_separable_extension {p : ℕ} [Fact p.Prime] {K : Type u}\n    [_root_.Field K] (A : ValuationSubring K) [HenselianLocalRing A]\n    [CharP (ResidueField A) p] (hRank : A.HasRankOne) (hNotDef : ¬ A.IsDefectless)\n    (hChar : (CharP K p ∧ PerfectField K) ∨\n      (CharZero K ∧ ∀ a : A, ∃ b : A, (p : A) ∣ a - b ^ p)) :\n    ∃ (K' L : Type u) (_ : _root_.Field K') (_ : _root_.Field L)\n      (_ : Algebra K K') (_ : FiniteDimensional K K') (_ : Algebra.IsSeparable K K')\n      (_ : Algebra K' L) (_ : FiniteDimensional K' L) (_ : IsGalois K' L),\n      (A.algebraicExtension K').IsIndependentDefect\n        ((A.algebraicExtension K').algebraicExtension L)\n        ((A.algebraicExtension K').comap_algebraicExtension (L := L)) p ∧\n      (CharZero K' → (∃ ζ : K', IsPrimitiveRoot ζ p) ∧ (p = 2 → ∃ i : K', i ^ 2 = -1)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [13]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

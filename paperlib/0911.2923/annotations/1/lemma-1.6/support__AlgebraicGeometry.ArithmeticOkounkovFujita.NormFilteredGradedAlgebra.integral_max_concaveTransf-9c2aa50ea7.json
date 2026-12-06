@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.integral_max_concaveTransformReal_zero_eq_integral_Ioi",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.ConcaveTransform"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.integral_max_concaveTransformReal_zero_eq_integral_Ioi"
+          },
+          "destination": {
+            "fragment": "L1148-L1179"
+          },
+          "snippet": {
+            "line": 1148,
+            "text": "theorem integral_max_concaveTransformReal_zero_eq_integral_Ioi\n    (L : NormFilteredGradedAlgebra K A) {d : ℕ} (v : AdmissibleFlagValuation K A d)\n    (hlin : L.IsLinearlyBounded) (hbdd : L.HasBoundedBody v) :\n    ∫ x in L.okounkovBody v, max (L.concaveTransformReal v x) 0 =\n      ∫ t in Set.Ioi (0 : ℝ), volume.real (L.okounkovSlice v t) := by"
+          }
+        }
+      }
+    }
+  ]
+}

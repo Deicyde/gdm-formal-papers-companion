@@ -1,0 +1,51 @@
+{
+  "id": "section-4",
+  "kind": "section",
+  "note": "GDM's docstring says: “…Francesco, *Comm. Math. Phys.* 191 (1998), 543–583, Section 4;…” (annotations/PaperLib/Order/Partition/MeanderDeterminant.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 28,
+        "rect": [0.11438, 0.37626, 0.77124, 0.01852]
+      },
+      "title": "Section 4",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-4@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Finpartition.diFrancesco_det_gramPoly_ncEven",
+        "module": "PaperLib.Order.Partition.MeanderDeterminant"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Finpartition.diFrancesco_det_gramPoly_ncEven"
+          },
+          "destination": {
+            "fragment": "L939-L981"
+          },
+          "snippet": {
+            "line": 939,
+            "text": "theorem diFrancesco_det_gramPoly_ncEven (s : ℕ) :\n    X ^ (-blockExcessSum (2 * s) (ncEvenFinset (2 * s))).toNat *\n        ((gramPolyMatrix ℤ (ncEvenFinset (2 * s))).det.comp (X ^ 2)) *\n        ∏ r ∈ Icc 1 s, (chebyshevP ℤ r) ^ (2 * (-hyperMeanderD s r).toNat) =\n      X ^ (blockExcessSum (2 * s) (ncEvenFinset (2 * s))).toNat *\n        ∏ r ∈ Icc 1 s, (chebyshevP ℤ r) ^ (2 * (hyperMeanderD s r).toNat) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [28]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (section heading)"
+      }
+    }
+  }
+}

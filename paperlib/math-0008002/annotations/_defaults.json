@@ -1,0 +1,75 @@
+{
+  "id": "section-1",
+  "kind": "section",
+  "note": "GDM's annotation note says: “…Mustață 2001, Section 1).” (annotations/PaperLib/AlgebraicGeometry/Singularity/ArcSpace/JetIdeal.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0008002v5",
+    "version": "v5",
+    "location": {
+      "page": 4,
+      "rect": [0.2037, 0.52104, 0.59259, 0.01852]
+    },
+    "title": "Section 1",
+    "sha256": "9ede4371838d42fc83df1778e4535909295758debffd258670a8411f7181c316",
+    "citation": {
+      "type": "article-journal",
+      "URL": "https://arxiv.org/abs/math/0008002v5",
+      "author": [
+        {
+          "family": "Mustață",
+          "given": "Mircea"
+        }
+      ],
+      "container-title": "Inventiones mathematicae",
+      "id": "arxiv-math-0008002v5",
+      "issued": {
+        "date-parts": [
+          [2001]
+        ]
+      },
+      "title": "Jet schemes of locally complete intersection canonical singularities"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0008002v5",
+      "openalex": "W2136066521"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 327024,
+        "physical_page_count": 31,
+        "region": "section-1@0",
+        "source_id": "arxiv-math-0008002v5"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/Singularity/ArcSpace/JetIdeal.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib note; box by printed label (section heading)"
+      }
+    }
+  }
+}

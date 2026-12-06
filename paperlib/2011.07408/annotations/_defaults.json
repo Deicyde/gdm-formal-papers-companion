@@ -1,0 +1,87 @@
+{
+  "id": "theorem-1.1",
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2011.07408v1",
+    "version": "v1",
+    "location": {
+      "page": 3,
+      "rect": [0.2037, 0.66498, 0.59259, 0.0968]
+    },
+    "title": "Theorem 1.1",
+    "sha256": "3f25886e8f56fcbcf7b6d3fa86ef78410309417103182049c2ea9f5ef8f37cbf",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/j.jpaa.2021.106904",
+      "URL": "https://arxiv.org/abs/2011.07408v1",
+      "author": [
+        {
+          "family": "Kemper",
+          "given": "Gregor"
+        },
+        {
+          "family": "Lopatin",
+          "given": "Artem"
+        },
+        {
+          "family": "Reimers",
+          "given": "Fabian"
+        }
+      ],
+      "container-title": "Journal of Pure and Applied Algebra",
+      "id": "arxiv-2011.07408v1",
+      "issued": {
+        "date-parts": [
+          [2021]
+        ]
+      },
+      "title": "Separating invariants over finite fields"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2011.07408v1",
+      "openalex": "W3101533503"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 251734,
+        "physical_page_count": 18,
+        "region": "theorem-1.1@0",
+        "source_id": "arxiv-2011.07408v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/Invariant/SeparatingSet.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

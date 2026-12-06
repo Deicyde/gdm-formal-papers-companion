@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Proposition 9.3, cycle-arc and triangle-tail zipping)” (annotations/PaperLib/Algebra/ClusterAlgebra/CycleArcZip.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.matMut_apply_1b",
+        "module": "PaperLib.Algebra.ClusterAlgebra.CycleArcZip"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.matMut_apply_1b",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L78-L91",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/CycleArcZip.lean"
+          },
+          "snippet": {
+            "line": 78,
+            "text": "theorem matMut_apply_1b {K : Type*} [DecidableEq K] {B : Matrix K K ℤ}\n    (h1 : ∀ i j, |B i j| ≤ 1) (k i j : K) (hik : i ≠ k) (hjk : j ≠ k) :\n    TauCeti.matrixMutation (Function.Embedding.refl K) B k i j = B i j +\n      (if B i k = 1 ∧ B k j = 1 then 1\n       else if B i k = -1 ∧ B k j = -1 then -1\n       else 0) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "section-7.4",
+  "kind": "section",
+  "note": "GDM's annotation note says: “…Hillman 2002, §7.4), and amenable Lusternik-Schnirelmann category bounds.” (annotations/PaperLib/Geometry/Orbifold/Bundle.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0212142v3",
+    "version": "v3",
+    "location": {
+      "page": 152,
+      "rect": [0.1841, 0.40488, 0.61874, 0.01852]
+    },
+    "title": "Section 7.4",
+    "sha256": "f6f8b4306fd16704e3c1ff7cb051ea8f2196748afd479e202f95f8301ec157a3",
+    "citation": {
+      "type": "book",
+      "DOI": "10.48550/arxiv.math/0212142",
+      "URL": "https://arxiv.org/abs/math/0212142v3",
+      "author": [
+        {
+          "family": "Hillman",
+          "given": "Jonathan A."
+        }
+      ],
+      "id": "arxiv-math-0212142v3",
+      "issued": {
+        "date-parts": [
+          [2002]
+        ]
+      },
+      "title": "Four-manifolds, geometries and knots"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0212142v3",
+      "openalex": "W2964233319"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 3081959,
+        "physical_page_count": 411,
+        "region": "section-7.4@0",
+        "source_id": "arxiv-math-0212142v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Geometry/Orbifold/Bundle.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [152]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib note; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.PowerSeries.coeff_logMotivicZeta_of_pos",
+        "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.PowerSeries.coeff_logMotivicZeta_of_pos",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L390-L398"
+          },
+          "snippet": {
+            "line": 390,
+            "text": "theorem coeff_logMotivicZeta_of_pos (L : Rˣ) (c : Finset I → R) {N : I → ℕ}\n    (hN : ∀ i : I, 0 < N i) (ν : I → ℕ) (m : ℕ) :\n    PowerSeries.coeff m (logMotivicZeta L c N ν) =\n      ∑ J : Finset I,\n        c J * ((L : R) - 1) ^ J.card *\n          ∑ k ∈ interiorContactFinset J N m, ∏ i ∈ J, ((↑L⁻¹ : R) ^ (ν i)) ^ (k i) := by"
+          }
+        }
+      }
+    }
+  ]
+}

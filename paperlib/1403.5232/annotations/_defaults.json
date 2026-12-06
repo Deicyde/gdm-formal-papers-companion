@@ -1,0 +1,83 @@
+{
+  "id": "lemma-17",
+  "kind": "lemma",
+  "note": "GDM's annotation names the part as: “Lemma 17(4)” (annotations/PaperLib/NumberTheory/Padics/MoritaPochhammer.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1403.5232v2",
+    "version": "v2",
+    "location": {
+      "page": 7,
+      "rect": [0.11438, 0.17677, 0.77124, 0.2963]
+    },
+    "title": "Lemma 17",
+    "sha256": "f71654740a6ded1ec6dabb3cb5e3ee97e135d80247d39ebe2bf1620095136f22",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/j.aim.2015.11.043",
+      "URL": "https://arxiv.org/abs/1403.5232v2",
+      "author": [
+        {
+          "family": "Long",
+          "given": "Ling"
+        },
+        {
+          "family": "Ramakrishna",
+          "given": "Ravi"
+        }
+      ],
+      "container-title": "Advances in Mathematics",
+      "id": "arxiv-1403.5232v2",
+      "issued": {
+        "date-parts": [
+          [2016]
+        ]
+      },
+      "title": "Some supercongruences occurring in truncated hypergeometric series"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1403.5232v2",
+      "openalex": "W2963681127"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 349448,
+        "physical_page_count": 27,
+        "region": "lemma-17@0",
+        "source_id": "arxiv-1403.5232v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumberTheory/Padics/MoritaPochhammer.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

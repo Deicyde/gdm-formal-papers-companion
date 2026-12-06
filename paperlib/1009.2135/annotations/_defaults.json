@@ -1,0 +1,81 @@
+{
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…M. Mulase and M. Penkava, *Adv. Math.* **230** (2012), 1322--1339, Theorems 3.3 and 5.1;…” (annotations/PaperLib/Combinatorics/SimpleGraph/RibbonGraph/CellGraph/LaurentPolynomiality.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1009.2135v2",
+    "version": "v2",
+    "sha256": "4e99f459378728edc9fb4743ed97b08676dc621b8a2133ef690a5849cca11f12",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/j.aim.2012.03.027",
+      "URL": "https://arxiv.org/abs/1009.2135v2",
+      "author": [
+        {
+          "family": "Mulase",
+          "given": "Motohico"
+        },
+        {
+          "family": "Penkava",
+          "given": "Michael"
+        }
+      ],
+      "container-title": "Advances in Mathematics",
+      "id": "arxiv-1009.2135v2",
+      "issued": {
+        "date-parts": [
+          [2012]
+        ]
+      },
+      "title": "Topological recursion for the Poincaré polynomial of the combinatorial moduli space of curves"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1009.2135v2",
+      "openalex": "W2092830831"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 389154,
+        "physical_page_count": 16,
+        "source_id": "arxiv-1009.2135v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "location": {
+      "declaration": "PaperLib.CellGraph.exists_catalanLaurentPoly",
+      "module": "PaperLib.Combinatorics.SimpleGraph.RibbonGraph.CellGraph.LaurentPolynomiality"
+    },
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "id": "PaperLib.CellGraph.exists_catalanLaurentPoly",
+          "kind": "theorem"
+        },
+        "destination": {
+          "fragment": "L310-L331",
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/SimpleGraph/RibbonGraph/CellGraph/LaurentPolynomiality.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "line": 310,
+          "text": "theorem exists_catalanLaurentPoly {g n : ℕ} (hn : 0 < n) (hstab : 2 < 2 * g + n) :\n    ∃ F : LaurentPoly n,\n      evalLaurentInSeries F = cellGraphGenSeries g n ∧\n        HasLaurentDegLE (6 * g + 3 * n - 6) F ∧\n        invVarsLaurent n F = F ∧\n        evalLaurentAtOne F = (-1 : ℚ) ^ n * moduliCurveEulerChar g n ∧\n        topPositivePart (6 * g + 3 * n - 6) F = wkTopLaurentPoly g n := by",
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

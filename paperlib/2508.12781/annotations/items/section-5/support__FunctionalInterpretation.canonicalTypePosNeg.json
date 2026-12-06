@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5 (Canonical extension of ground type-informative interpretations to all finite types)” (annotations/PaperLib/Logic/ProofTheory/FunctionalInterpretation/CanonicalFunctionTypes.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "FunctionalInterpretation.canonicalTypePosNeg",
+        "module": "PaperLib.Logic.ProofTheory.FunctionalInterpretation.CanonicalFunctionTypes"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FunctionalInterpretation.canonicalTypePosNeg",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L30-L37"
+          },
+          "snippet": {
+            "line": 30,
+            "text": "def canonicalTypePosNeg (tPosG tNegG : L.Ground → List (StarType W)) :\n    FiniteType L.Ground → List (StarType W) × List (StarType W)\n  | .ground X => (tPosG X, tNegG X)\n  | .arrow ρ σ =>\n      let pnρ := canonicalTypePosNeg tPosG tNegG ρ\n      let pnσ := canonicalTypePosNeg tPosG tNegG σ\n      (funTuple pnρ.1 pnσ.1 ++ funTuple (pnρ.1 ++ pnσ.2) (starTuple pnρ.2),\n        pnρ.1 ++ pnσ.2)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

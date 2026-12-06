@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Dalalyan–Karagulyan (2019) Proposition 2 (exact ULA specialization)**: for differentiable, `μ`-strongly convex `U` (`0 < μ`)…” (annotations/PaperLib/Probability/Diffusion/UnadjustedLangevin/Convergence.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ProbabilityTheory.wassersteinEDist_ula_le",
+        "module": "PaperLib.Probability.Diffusion.UnadjustedLangevin.Convergence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ProbabilityTheory.wassersteinEDist_ula_le"
+          },
+          "destination": {
+            "fragment": "L1439-L1461"
+          },
+          "snippet": {
+            "line": 1439,
+            "text": "theorem wassersteinEDist_ula_le {d : ℕ}\n    {U : Euc(d) → ℝ} {μ : ℝ} {L : ℝ≥0}\n    (hμ : 0 < μ) (hU_diff : Differentiable ℝ U) (hU_sc : StrongConvexOn univ μ U)\n    (hU_lip : LipschitzWith L (gradient U)) (hμL : μ ≤ L)\n    {h : ℝ} (hh_pos : 0 < h) (hh_le : h ≤ 2 / (L : ℝ))\n    {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]\n    {X R : Ω → Euc(d)} (hX : MemLp X 2 P)\n    (hR : HasLaw R (stdGaussian (Euc(d))) P) (hindep : IndepFun R X P) :\n    (TauCeti.wassersteinEDist 2\n      (Measure.map (fun ω ↦ X ω - h • gradient U (X ω) + √(2 * h) • R ω) P)\n      (MeasureTheory.gibbsMeasure (volume : Measure (Euc(d))) 1 U)).toReal ≤\n      max (1 - μ * h) ((L : ℝ) * h - 1) *\n        (TauCeti.wassersteinEDist 2 (Measure.map X P)\n          (MeasureTheory.gibbsMeasure (volume : Measure (Euc(d))) 1 U)).toReal +\n  …"
+          }
+        }
+      }
+    }
+  ]
+}

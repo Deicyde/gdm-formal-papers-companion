@@ -1,0 +1,93 @@
+{
+  "id": "section-3",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “Section 3” (annotations/PaperLib/AlgebraicTopology/Quasicategory/Truncated.jsonl, line 3) GDM relates the paper to it by relatedMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1506.04887v2",
+      "version": "v2",
+      "location": {
+        "page": 9,
+        "rect": [0.11438, 0.36953, 0.74837, 0.02189]
+      },
+      "title": "Section 3",
+      "sha256": "044ead1f853d6d59f4e8be4cbf535ba3fe8039328150a604b028c98ac09e6881",
+      "citation": {
+        "type": "chapter",
+        "DOI": "10.1007/s40062-019-00247-y",
+        "URL": "https://arxiv.org/abs/1506.04887v2",
+        "author": [
+          {
+            "family": "Moss",
+            "given": "Sean"
+          }
+        ],
+        "container-title": "Journal of Homotopy and Related Structures",
+        "id": "arxiv-1506.04887v2",
+        "issued": {
+          "date-parts": [
+            [2020]
+          ]
+        },
+        "title": "Another approach to the Kan-Quillen model structure"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1506.04887v2",
+        "mathlib_bib": "moss-2020",
+        "mr": "MR4062882",
+        "openalex": "W3100870492"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 292583,
+          "physical_page_count": 24,
+          "region": "section-3@0",
+          "source_id": "arxiv-1506.04887v2"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "PaperLib.SSet.instIsTruncatedQuasicategoryIhom",
+        "module": "PaperLib.AlgebraicTopology.Quasicategory.Truncated"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SSet.instIsTruncatedQuasicategoryIhom",
+            "kind": "instance"
+          },
+          "destination": {
+            "fragment": "L719-L744",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicTopology/Quasicategory/Truncated.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 719,
+            "text": "instance instIsTruncatedQuasicategoryIhom (K X : _root_.SSet.{u}) (n : ℕ)\n    [IsTruncatedQuasicategory X n] : IsTruncatedQuasicategory ((ihom K).obj X) n where\n  existsUnique_hornFilling m hnm i h0 hl σ₀ := by\n    obtain _ | _ | m' := m\n    · exact absurd h0 (not_lt_of_ge (Fin.le_last i))\n    · fin_cases i; exacts [absurd h0 (lt_irrefl _), absurd hl (lt_irrefl _)]\n    · obtain ⟨σ, hσ⟩ := Quasicategory.hornFilling h0 hl σ₀\n      refine ⟨σ, hσ.symm, fun τ hτ ↦ ?_⟩\n      obtain ⟨i₁, rfl⟩ := Fin.eq_castSucc_of_ne_last (Fin.ne_last_of_lt hl)\n      obtain ⟨k, rfl⟩ := Fin.eq_succ_of_ne_zero\n        (Fin.ne_zero_of_lt (show 0 < i₁ from Fin.val_pos_iff.mp h0))\n      have hcomm : Λ[m' + 2, k.succ.castSucc].ι ≫ τ = Λ[m' + 2, k.succ.castSucc].ι ≫ σ :=\n        hτ.trans hσ\n      apply uncurry_injective\n      apply (cancel_epi (β_ (Δ[m' + 2] : _root_.SSet.{u}) K).hom).mp\n      let W₁ : (Δ[m' + 2] : _root_.SSet.{u}) ⊗ K ⟶ X := (β_ _ K).hom ≫ uncurry τ\n      let W₂ : (Δ[m' + 2] : _root_.SSet.{u}) ⊗ K ⟶ X := (β_ _ K).hom ≫ uncurry σ\n      change W₁ = W₂\n      let jh : (Λ[m' + 2, k.succ.castSucc] : _root_.SSet.{u}) ⟶ Δ[m' + 2] :=\n        Λ[m' + 2, k.succ.castSucc].ι\n      have hw_horn : (jh ▷ K) ≫ W₁ = (jh ▷ K) ≫ W₂ := by\n        dsimp [W₁, W₂]\n        rw [← Category.assoc, ← Category.assoc, BraidedCategory.braiding_naturality_left,\n          Category.assoc, Category.assoc, ← uncurry_natural_left, ← uncurry_natural_left, hcomm]\n      exact tensor_hom_ext_of_stdSimplex\n        (whiskerLeft_stdSimplex_comp_eq_of_whiskerRight_horn hnm k hw_horn)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

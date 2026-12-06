@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Tamo 2023, Lemma 3.1): over an arbitrary field `F` and a nonempty coordinate set `ι` with `0 < ε`, `ε / 2 < δ ≤ 1`, `∀ i, (S i).card ≤ ℓ`, and `Module.finrank F…” (annotations/PaperLib/InformationTheory/Coding/ListRecovery.jsonl, line 5) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "InformationTheory.ncard_affineCoset_inter_listRecoveryBall_le",
+        "module": "PaperLib.InformationTheory.Coding.ListRecovery"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InformationTheory.ncard_affineCoset_inter_listRecoveryBall_le"
+          },
+          "destination": {
+            "fragment": "L642-L658"
+          },
+          "snippet": {
+            "line": 642,
+            "text": "theorem ncard_affineCoset_inter_listRecoveryBall_le [Nonempty ι]\n    {δ ε : ℝ} {ℓ r : ℕ} (hε : 0 < ε) (hεδ : ε / 2 < δ) (hδ1 : δ ≤ 1)\n    {S : ι → Finset F} (hS : ∀ i, (S i).card ≤ ℓ)\n    (W : Submodule F (ι → F)) (hr : Module.finrank F W ≤ r)\n    (hW : ∀ w ∈ W, w ≠ 0 → δ * (Fintype.card ι : ℝ) ≤ (hammingNorm w : ℝ))\n    (x₀ : ι → F) :\n    (({x : ι → F | x - x₀ ∈ W} ∩ listRecoveryBall (δ - ε / 2) S).ncard : ℝ) ≤\n      (2 * (ℓ : ℝ) / ε) ^ r := by"
+          }
+        }
+      }
+    }
+  ]
+}

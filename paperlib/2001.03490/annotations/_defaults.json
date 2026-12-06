@@ -1,0 +1,75 @@
+{
+  "id": "theorem-5.1",
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2001.03490v2",
+    "version": "v2",
+    "location": {
+      "page": 20,
+      "rect": [0.2037, 0.76936, 0.59259, 0.08923]
+    },
+    "title": "Theorem 5.1",
+    "sha256": "5751aadd7461c50f01676e0fa686463629d5818198d8de1740453b7ccc1cd2ac",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1007/s00029-023-00848-9",
+      "URL": "https://arxiv.org/abs/2001.03490v2",
+      "author": [
+        {
+          "family": "Orr",
+          "given": "Daniel"
+        }
+      ],
+      "container-title": "Selecta Mathematica",
+      "id": "arxiv-2001.03490v2",
+      "issued": {
+        "date-parts": [
+          [2023]
+        ]
+      },
+      "title": "Equivariant K-theory of the semi-infinite flag manifold as a nil-DAHA module"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2001.03490v2",
+      "openalex": "W2999568849"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 288916,
+        "physical_page_count": 23,
+        "region": "theorem-5.1@0",
+        "source_id": "arxiv-2001.03490v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/FlagVariety/SemiInfiniteFlag/WeightModule.lean",
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [20]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

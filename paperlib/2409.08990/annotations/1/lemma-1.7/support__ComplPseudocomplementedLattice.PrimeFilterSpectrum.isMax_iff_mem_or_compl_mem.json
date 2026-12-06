@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “Kowalski–Słomczyńska Lemma 1.7 dualizing p-algebra embeddings into finite products as surjective pp-morphisms from disjoint unions.” (annotations/PaperLib/Order/Pseudocomplemented/PriestleyDuality.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ComplPseudocomplementedLattice.PrimeFilterSpectrum.isMax_iff_mem_or_compl_mem",
+        "module": "PaperLib.Order.Pseudocomplemented.PriestleyDuality"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ComplPseudocomplementedLattice.PrimeFilterSpectrum.isMax_iff_mem_or_compl_mem"
+          },
+          "destination": {
+            "fragment": "L198-L219"
+          },
+          "snippet": {
+            "line": 198,
+            "text": "theorem isMax_iff_mem_or_compl_mem {A : Type*} [PaperLib.ComplPseudocomplementedLattice A]\n    [IsDistribLattice A] (U : PrimeFilterSpectrum A) :\n    IsMax U ↔ ∀ a : A, a ∈ U ∨ aᶜ ∈ U := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

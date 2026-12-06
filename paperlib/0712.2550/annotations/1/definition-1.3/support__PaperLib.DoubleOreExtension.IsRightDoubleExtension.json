@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Zhang–Zhang 2008, Def. 1.3(a);…” (annotations/PaperLib/Algebra/OreExtension/DoubleOreExtension/Basic.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.DoubleOreExtension.IsRightDoubleExtension",
+        "module": "PaperLib.Algebra.OreExtension.DoubleOreExtension.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.DoubleOreExtension.IsRightDoubleExtension"
+          },
+          "destination": {
+            "fragment": "L195-L199"
+          },
+          "snippet": {
+            "line": 195,
+            "text": "def IsRightDoubleExtension (R : Subalgebra k B) (y₁ y₂ : B) (p₁₂ p₁₁ : k) (τ₀ τ₁ τ₂ : R) : Prop :=\n  Algebra.adjoin k ((R : Set B) ∪ {y₁, y₂}) = ⊤ ∧\n    y₂ * y₁ = p₁₂ • (y₁ * y₂) + p₁₁ • y₁ ^ 2 + (τ₁ : B) * y₁ + (τ₂ : B) * y₂ + (τ₀ : B) ∧\n    Function.Bijective (leftCoeffMap R y₁ y₂) ∧\n    rightGenSpan R y₁ y₂ ≤ leftGenSpan R y₁ y₂"
+          }
+        }
+      }
+    }
+  ]
+}

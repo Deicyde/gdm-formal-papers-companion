@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.AdmissibleFlagValuation",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.FlagValuationFiltration"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.AdmissibleFlagValuation",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L111-L114"
+          },
+          "snippet": {
+            "line": 111,
+            "text": "structure AdmissibleFlagValuation (K A : Type*) [Field K] [CommRing A] [Algebra K A] (d : ℕ)\n    extends AlgebraValuation K A (Lex (Fin d → ℤ)) where\n  /-- Every leaf of the valuation has dimension at most `1` over `K`. -/\n  hasOneDimLeaves' : toAlgebraValuation.HasOneDimLeaves"
+          }
+        }
+      }
+    }
+  ]
+}

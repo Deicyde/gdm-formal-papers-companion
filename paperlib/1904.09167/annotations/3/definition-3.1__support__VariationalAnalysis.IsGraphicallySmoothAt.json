@@ -1,0 +1,50 @@
+{
+  "id": "definition-3.1",
+  "note": "GDM's docstring says: “…Gfrerer–Outrata 2022, Definition 3.1)…” (annotations/PaperLib/Optimization/VariationalAnalysis/SubspaceContainingDeriv.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.13229, 0.65083, 0.74888, 0.12906]
+      },
+      "title": "Definition 3.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "definition-3.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "VariationalAnalysis.IsGraphicallySmoothAt",
+        "module": "PaperLib.Optimization.VariationalAnalysis.SubspaceContainingDeriv"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VariationalAnalysis.IsGraphicallySmoothAt"
+          },
+          "destination": {
+            "fragment": "L235-L239"
+          },
+          "snippet": {
+            "line": 235,
+            "text": "def IsGraphicallySmoothAt (F : H → Set H) (x y : H)\n    (S : Submodule ℝ (WithLp 2 (H × H))) : Prop :=\n  (x, y) ∈ SetValuedMap.graph F ∧\n    Module.finrank ℝ S = Module.finrank ℝ H ∧\n    (S : Set (WithLp 2 (H × H))) = WithLp.ofLp ⁻¹' posTangentConeAt (SetValuedMap.graph F) (x, y)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

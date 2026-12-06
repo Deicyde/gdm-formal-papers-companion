@@ -1,0 +1,54 @@
+{
+  "id": "section-3",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “Theorem 1.4 and Section 3 (Finiteness of reachable c-matrices for acyclic positive-definite orientations)” (annotations/PaperLib/Algebra/ClusterAlgebra/FiniteTypeBackward.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 11,
+        "rect": [0.2037, 0.62879, 0.59259, 0.01599]
+      },
+      "title": "Section 3",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.finite_cMatrix_of_acyclic_posDef",
+        "module": "PaperLib.Algebra.ClusterAlgebra.FiniteTypeBackward"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.finite_cMatrix_of_acyclic_posDef",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L548-L996",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/FiniteTypeBackward.lean"
+          },
+          "snippet": {
+            "line": 548,
+            "text": "theorem finite_cMatrix_of_acyclic_posDef {I : Type u} [Fintype I] [DecidableEq I]\n    {B : Matrix I I ℤ} (hSkew : Bᵀ = -B)\n    (hAcyc : (diagramGraph B).IsAcyclic)\n    (hPos : ((cartanCounterpart B).map (Int.cast : ℤ → ℚ)).PosDef) :\n    (Set.range fun w : List I ↦ (ySeedAtWord B w).cMatrix).Finite := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [11]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

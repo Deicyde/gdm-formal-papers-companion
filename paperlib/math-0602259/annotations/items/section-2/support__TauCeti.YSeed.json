@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, Definition 2.1 and eq. (2.3)” (annotations/PaperLib/Algebra/ClusterAlgebra/YSeed.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.YSeed",
+        "module": "PaperLib.Algebra.ClusterAlgebra.YSeed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.YSeed",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L586-L590",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/YSeed.lean"
+          },
+          "snippet": {
+            "line": 586,
+            "text": "structure YSeed (K P : Type*) where\n  /-- The `K`-indexed tuple of semifield coefficients. -/\n  y : K → P\n  /-- The `K × K` integer exchange matrix. -/\n  B : Matrix K K ℤ"
+          }
+        }
+      }
+    }
+  ]
+}

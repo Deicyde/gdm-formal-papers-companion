@@ -1,0 +1,83 @@
+{
+  "id": "proposition-3.4",
+  "kind": "proposition",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1102.0222v1",
+    "version": "v1",
+    "location": {
+      "page": 10,
+      "rect": [0.10784, 0.57155, 0.74837, 0.01852]
+    },
+    "title": "Proposition 3.4",
+    "sha256": "67b2433668c9d9c3d6a5da5a2aeb86febbdfa88e371cb5a2659282e521265305",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1017/s030500411100048x",
+      "URL": "https://arxiv.org/abs/1102.0222v1",
+      "author": [
+        {
+          "family": "Falconer",
+          "given": "K. J."
+        },
+        {
+          "family": "Fraser",
+          "given": "J. M."
+        }
+      ],
+      "container-title": "Mathematical Proceedings of the Cambridge Philosophical Society",
+      "id": "arxiv-1102.0222v1",
+      "issued": {
+        "date-parts": [
+          [2011]
+        ]
+      },
+      "title": "The horizon problem for prevalent surfaces"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1102.0222v1",
+      "openalex": "W2089668757"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 210513,
+        "physical_page_count": 20,
+        "region": "proposition-3.4@0",
+        "source_id": "arxiv-1102.0222v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/Geometric/GraphDimension/FalconerFraser.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

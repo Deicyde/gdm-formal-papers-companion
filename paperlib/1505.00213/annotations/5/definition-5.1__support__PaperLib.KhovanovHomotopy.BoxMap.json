@@ -1,0 +1,54 @@
+{
+  "id": "definition-5.1",
+  "kind": "definition",
+  "note": "GDM's docstring says: “…Lawson–Lipshitz–Sarkar 2020, Def. 5.1).” (annotations/PaperLib/KnotTheory/Khovanov/BoxRealization.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 41,
+        "rect": [0.11438, 0.56902, 0.77124, 0.05556]
+      },
+      "title": "Definition 5.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "definition-5.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.KhovanovHomotopy.BoxMap",
+        "module": "PaperLib.KnotTheory.Khovanov.BoxRealization"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.KhovanovHomotopy.BoxMap",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L245-L249",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/KnotTheory/Khovanov/BoxRealization.lean"
+          },
+          "snippet": {
+            "line": 245,
+            "text": "structure BoxMap (k : ℕ) {X Y : BurnsideTwoCat} (P : X ⟶ Y) : Type where\n  /-- Sub-box assigned to each span apex element. -/\n  box : P.apex → SubBox k\n  /-- Sub-boxes sharing the same source point are pairwise interior-disjoint. -/\n  disjoint : ∀ a₁ a₂ : P.apex, a₁ ≠ a₂ → P.src a₁ = P.src a₂ → (box a₁).Disjoint (box a₂)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [41]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2.5 (4-variable alphabet-3 Unique Game example)” (annotations/PaperLib/Computability/ProbabilisticProof/UniqueGames.jsonl, line 6) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.samorodnitskyTrevisanExampleUG",
+        "module": "PaperLib.Computability.ProbabilisticProof.UniqueGames"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.samorodnitskyTrevisanExampleUG",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L307-L313",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/UniqueGames.lean"
+          },
+          "snippet": {
+            "line": 307,
+            "text": "def samorodnitskyTrevisanExampleUG : UniqueGame 3 where\n  numVars := 4\n  constraints :=\n    [ ⟨⟨0, by decide⟩, ⟨2, by decide⟩, Equiv.swap ⟨0, by decide⟩ ⟨2, by decide⟩⟩,\n      ⟨⟨1, by decide⟩, ⟨2, by decide⟩, Equiv.swap ⟨1, by decide⟩ ⟨2, by decide⟩⟩,\n      ⟨⟨1, by decide⟩, ⟨0, by decide⟩, 1⟩,\n      ⟨⟨1, by decide⟩, ⟨3, by decide⟩, cycleThreePerm⟩ ]"
+          }
+        }
+      }
+    }
+  ]
+}

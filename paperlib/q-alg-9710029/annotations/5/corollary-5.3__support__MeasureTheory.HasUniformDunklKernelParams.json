@@ -1,0 +1,91 @@
+{
+  "id": "corollary-5.3",
+  "kind": "corollary",
+  "note": "GDM's docstring says: “…Rösler 1999, Corollary 5.3;…” (annotations/PaperLib/Analysis/Fourier/DunklTransform/Core.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/q-alg/9710029v2",
+      "version": "v2",
+      "location": {
+        "page": 15,
+        "rect": [0.11002, 0.15488, 0.76144, 0.09175]
+      },
+      "title": "Corollary 5.3",
+      "sha256": "31877243e4472887b6cc93508bccd885b43a2572f9d4cc38c441a3b95b1e1cb2",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1215/s0012-7094-99-09813-7",
+        "URL": "https://arxiv.org/abs/q-alg/9710029v2",
+        "author": [
+          {
+            "family": "Rösler",
+            "given": "Margit"
+          }
+        ],
+        "container-title": "Duke Mathematical Journal",
+        "id": "arxiv-q-alg-9710029v2",
+        "issued": {
+          "date-parts": [
+            [1999]
+          ]
+        },
+        "title": "Positivity of Dunkl’s intertwining operator"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:q-alg/9710029v2",
+        "openalex": "W2054171050"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 204023,
+          "physical_page_count": 18,
+          "region": "corollary-5.3@0",
+          "source_id": "arxiv-q-alg-9710029v2"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "MeasureTheory.HasUniformDunklKernelParams",
+        "module": "PaperLib.Analysis.Fourier.DunklTransform.Core"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.HasUniformDunklKernelParams",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L281-L286",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Analysis/Fourier/DunklTransform/Core.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 281,
+            "text": "def HasUniformDunklKernelParams (R : RootSystem E) (k : E → ℝ) (a : ℝ) : Prop :=\n  IsAdmissibleDunklParam R k a ∧\n    ((Module.finrank ℝ E = 1 ∧ 0 ≤ a + 4 * R.multiplicityIndex k - 2) ∨\n      (a = 1 ∧ 0 ≤ 2 * R.multiplicityIndex k + (Module.finrank ℝ E : ℝ) - 2) ∨\n      a = 2 ∨\n      ((∀ α ∈ R.roots, k α = 0) ∧ ∃ m : ℕ, 0 < m ∧ a = 2 / (m : ℝ)))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [15]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "section-1",
+  "kind": "section",
+  "note": "GDM's annotation note says: “…Kaveh and Khovanskii 2012, Section 1).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticOkounkovFujita/OkounkovLatticeAsymptotics.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/0904.3350v3",
+      "version": "v3",
+      "location": {
+        "page": 7,
+        "rect": [0.16122, 0.74832, 0.67756, 0.01599]
+      },
+      "title": "Section 1",
+      "sha256": "f58b4669b4fd4caf82d1728d51cffe1f11df05be61dc11feb08323fda203ab24",
+      "citation": {
+        "type": "article-journal",
+        "URL": "https://arxiv.org/abs/0904.3350v3",
+        "author": [
+          {
+            "family": "Kaveh",
+            "given": "Kiumars"
+          },
+          {
+            "family": "Khovanskii",
+            "given": "Askold G."
+          }
+        ],
+        "container-title": "Annals of Mathematics",
+        "id": "arxiv-0904.3350v3",
+        "issued": {
+          "date-parts": [
+            [2012]
+          ]
+        },
+        "title": "Newton-Okounkov bodies, semigroups of integral points, graded algebras and intersection theory"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:0904.3350v3",
+        "openalex": "W2964023259"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 519977,
+          "physical_page_count": 39,
+          "region": "section-1@0",
+          "source_id": "arxiv-0904.3350v3"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.exists_level_volume_gt_semigroup",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.OkounkovLatticeAsymptotics"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.exists_level_volume_gt_semigroup",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L66-L114",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticOkounkovFujita/OkounkovLatticeAsymptotics.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 66,
+            "text": "theorem exists_level_volume_gt_semigroup {d : ℕ} {S : AddSubmonoid ((Fin d → ℤ) × ℕ)}\n    (hbdd : Bornology.IsBounded (S.rescaledPoints (intPiCastAddHom d))) {b : ℝ} (hb0 : 0 ≤ b)\n    (hb : b < volume.real (S.newtonOkounkovBody (intPiCastAddHom d))) :\n    ∃ q : ℕ, 1 ≤ q ∧\n      b < volume.real (convexHull ℝ (S.scaledLevel (intPiCastAddHom d) q)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib note; box by printed label (section heading)"
+      }
+    }
+  }
+}

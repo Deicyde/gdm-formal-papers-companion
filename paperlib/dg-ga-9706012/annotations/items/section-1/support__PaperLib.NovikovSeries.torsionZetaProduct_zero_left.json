@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.torsionZetaProduct_zero_left",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.torsionZetaProduct_zero_left",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L598-L599"
+          },
+          "snippet": {
+            "line": 598,
+            "text": "@[simp, grind =] theorem torsionZetaProduct_zero_left {S : Type*} [MulZeroClass S] (ζ : S) :\n    torsionZetaProduct 0 ζ = 0 := zero_mul ζ",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

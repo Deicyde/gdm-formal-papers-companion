@@ -1,0 +1,51 @@
+{
+  "note": "GDM's annotation note says: “…Yuan 2008, Theorem 2.2).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/YuanSiuInequality.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.11438, 0.7702, 0.77124, 0.14478]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.11438, 0.61953, 0.77124, 0.12121]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.Arakelov.ArithIntersectionCone.arakelovVol_sub_smul_ge_of_hasYuanSiu",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.YuanSiuInequality"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.Arakelov.ArithIntersectionCone.arakelovVol_sub_smul_ge_of_hasYuanSiu"
+          },
+          "destination": {
+            "fragment": "L965-L970",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/YuanSiuInequality.lean"
+          },
+          "snippet": {
+            "line": 965,
+            "text": "theorem arakelovVol_sub_smul_ge_of_hasYuanSiu (hSiu : S.HasYuanSiu) {A B : E}\n    (hA : A ∈ S.nefCone) (hB : B ∈ S.nefCone) {t : ℝ} (ht : 0 ≤ t) :\n    S.selfInter A - (d : ℝ) * t * S.mixedPair A B ≤ S.arakelovVol (A - t • B) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

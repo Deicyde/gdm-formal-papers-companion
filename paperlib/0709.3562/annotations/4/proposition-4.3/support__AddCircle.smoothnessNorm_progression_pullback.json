@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…Green–Tao Proposition 4.3)…” (annotations/PaperLib/Dynamics/NilfactorGowers/WeylDichotomy.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AddCircle.smoothnessNorm_progression_pullback",
+        "module": "PaperLib.Dynamics.NilfactorGowers.WeylDichotomy"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddCircle.smoothnessNorm_progression_pullback"
+          },
+          "destination": {
+            "fragment": "L332-L388"
+          },
+          "snippet": {
+            "line": 332,
+            "text": "theorem smoothnessNorm_progression_pullback {s P N N' : ℕ} (hs : 1 ≤ s) (hP : 1 ≤ P)\n    (hN' : 1 ≤ N') (hN'N : N' ≤ N) {n₀ : ℤ} (hn₀ : n₀.natAbs ≤ N)\n    (α : ℕ → AddCircle (1 : ℝ)) (c : AddCircle (1 : ℝ)) {M : ℝ} (hM : 0 ≤ M)\n    (hQ : smoothnessNorm s N' (fun m ↦ binomPoly s α (n₀ + m * (P : ℤ)) + c) ≤ M) :\n    smoothnessNorm s N (fun n ↦ (P ^ (s * s)) • binomPoly s α n) ≤\n      ((s + 1 : ℝ) * ((s + 2 : ℝ) ^ s)) * ((N : ℝ) / (N' : ℝ)) ^ s *\n        (((4 * (s + 1) * P : ℕ) : ℝ) ^ (2 * s + 1)) ^ s * M := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

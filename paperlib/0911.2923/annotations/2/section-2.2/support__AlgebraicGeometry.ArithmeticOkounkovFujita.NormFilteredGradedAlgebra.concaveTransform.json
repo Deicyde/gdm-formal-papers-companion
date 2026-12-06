@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.concaveTransform",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.ConcaveTransform"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.concaveTransform"
+          },
+          "destination": {
+            "fragment": "L817-L819"
+          },
+          "snippet": {
+            "line": 817,
+            "text": "@[expose] noncomputable def concaveTransform (L : NormFilteredGradedAlgebra K A) {d : ℕ}\n    (v : AdmissibleFlagValuation K A d) (x : Fin d → ℝ) : EReal :=\n  sSup ((fun t : ℝ ↦ (t : EReal)) '' {t : ℝ | x ∈ L.okounkovSlice v t})"
+          }
+        }
+      }
+    }
+  ]
+}

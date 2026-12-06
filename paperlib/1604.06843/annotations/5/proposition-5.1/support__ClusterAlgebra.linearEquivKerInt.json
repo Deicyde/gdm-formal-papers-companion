@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.linearEquivKerInt",
+        "module": "PaperLib.Algebra.ClusterAlgebra.IceCluster"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.linearEquivKerInt"
+          },
+          "destination": {
+            "fragment": "L818-L862"
+          },
+          "snippet": {
+            "line": 818,
+            "text": "noncomputable def linearEquivKerInt {I K : Type*} [Fintype I] [DecidableEq I]\n    {row : K ↪ I} (B : Matrix I K ℤ) (Bhat Ahat : Matrix I I ℤ)\n    (hBA : Bhat * Ahat = 1) (hAB : Ahat * Bhat = 1) (hrow : ∀ j i, Bhat (row j) i = -B i j) :\n    ({i : I // i ∉ Set.range row} → ℤ) ≃ₗ[ℤ] LinearMap.ker (Matrix.mulVecLin Bᵀ) :=\n  let instD : DecidablePred (fun x : I ↦ x ∉ Set.range row) := Classical.decPred _\n  let extF (c : {i : I // i ∉ Set.range row} → ℤ) (i : I) : ℤ :=\n    if h : i ∉ Set.range row then c ⟨i, h⟩ else 0\n  let sumF (c : {i : I // i ∉ Set.range row} → ℤ) (i : I) : ℤ :=\n    ∑ j : {i : I // i ∉ Set.range row}, Ahat i j.1 * c j\n  have hsum_eq c : sumF c = Ahat *ᵥ extF c := by\n    ext i; rw [Matrix.mulVec_apply, dotProduct]; simp only [Matrix.row_apply]\n    exact (Finset.sum_congr rfl fun j _ ↦ by simp only [extF, eq_true j.2, ↓reduceDIte]).trans\n      (subtype_ext_sum _ _ fun x hx ↦ by simp only [extF, eq_false hx, ↓reduceDIte, mul_zero])\n  { toFun := fun c ↦ ⟨sumF c, by\n      rw [LinearMap.mem_ker]; ext j\n      have hB : Matrix.mulVecLin Bᵀ (sumF c) j = -(Bhat *ᵥ (Ahat *ᵥ extF c)) (row j) := by\n        simp only [Matrix.mulVecLin_apply, Matrix.mulVec_apply, dotProduct, Matrix.row_apply,\n          Matrix.transpose_apply, hsum_eq, hrow j, neg_mul, Finset.sum_neg_distrib, neg_neg]\n      rw [hB, Matrix.mulVec_mulVec, hBA, Matrix.one_mulVec]\n      have hnot : ¬ row j ∉ Set.range row := fun h ↦ h ⟨j, rfl⟩\n      simp only [extF, eq_false hnot, ↓reduceDIte, neg_zero, Pi.zero_apply]⟩\n    map_add' := fun _ _ ↦ Subtype.ext (funext fun _ ↦ by\n      simp [sumF, mul_add, Finset.sum_add_distrib])\n    map_smul' := fun r c ↦ Subtype.ext (funext fun i ↦ by\n      simp only [sumF, zsmul_eq_mul, eq_intCast, Int.cast_eq, SetLike.mk_smul_mk,\n        Pi.mul_apply, Pi.intCast_apply, Finset.mul_sum]\n      exact Finset.sum_congr rfl fun _ _ ↦ by ring)\n    invFun := fun v j ↦ (Bhat *ᵥ v.1) j.1\n    left_inv := fun c ↦ funext fun j ↦ by\n      change (Bhat *ᵥ sumF c) j.1 = c j; rw [hsum_eq, Matrix.mulVec_mulVec, hBA, Matrix.one_mulVec]\n      simp only [extF, eq_true j.2, ↓reduceDIte]\n    right_inv := fun v ↦ Subtype.ext (by\n      let u : I → ℤ := Bhat *ᵥ v.1\n      have hu_ext : extF (fun j ↦ u j.1) = u := by\n        ext x; by_cases hx : x ∉ Set.range row\n        · simp only [extF, eq_true hx, ↓reduceDIte, u]\n        · obtain ⟨j, rfl⟩ := not_not.mp hx\n          have hsum : u (row j) = -(Bᵀ *ᵥ v.1) j := by\n            simp [u, Matrix.mulVec_apply, dotProduct, hrow j, Finset.sum_neg_distrib]\n          have hv0 : (Bᵀ *ᵥ v.1) j = 0 := by\n            simpa only [Matrix.mulVecLin_apply, Pi.zero_apply] using\n              congr_fun (LinearMap.mem_ker.mp v.2) j\n          simp only [extF, eq_false hx, ↓reduceDIte, hsum, hv0, neg_zero]\n      change sumF (fun j ↦ u j.1) = v.1; rw [hsum_eq, hu_ext]\n      simp [u, Matrix.mulVec_mulVec, hAB]) }"
+          }
+        }
+      }
+    }
+  ]
+}

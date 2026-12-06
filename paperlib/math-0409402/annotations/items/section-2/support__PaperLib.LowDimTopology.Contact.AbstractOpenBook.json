@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2” (annotations/PaperLib/LowDimTopology/Contact/BennequinGirouxOpenBook/OpenBookStabilization.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.LowDimTopology.Contact.AbstractOpenBook",
+        "module": "PaperLib.LowDimTopology.Contact.BennequinGirouxOpenBook.OpenBookStabilization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.LowDimTopology.Contact.AbstractOpenBook",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L103-L131"
+          },
+          "snippet": {
+            "line": 103,
+            "text": "structure AbstractOpenBook (g k : ℕ) : Type where\n  /-- Algebraic monodromy automorphism `φ_* : π₁(Σ) ≃* π₁(Σ)`. -/\n  monodromy : FreeGroup (Fin (2 * g + k)) ≃* FreeGroup (Fin (2 * g + k))\n  /-- Boundary-arc twist relators `τ_j = φ(δ_j) δ_j⁻¹` for `0 ≤ j < k`. -/\n  boundaryTwists : Fin k → FreeGroup (Fin (2 * g + k))\n  /-- Loops `c_j` around the `k` non-basepoint boundary components `∂_{j+1} Σ`. -/\n  boundaryLoops : Fin k → FreeGroup (Fin (2 * g + k))\n  /-- Integral Seifert linking matrix `V` on `H₁(Σ; ℤ) ≅ ℤ^{2g + k}`. -/\n  seifertMatrix : Matrix (Fin (2 * g + k)) (Fin (2 * g + k)) ℤ\n  /-- The skew-symmetric form `V - Vᵀ` realizes the rank-`2g` intersection form of `Σ_{g, k+1}`\n  up to unimodular integral congruence. -/\n  intersection_congr :\n    ∃ P : Matrix (Fin (2 * g + k)) (Fin (2 * g + k)) ℤ,\n      IsUnit P.det ∧\n        P * TauCeti.KnotTheory.seifertIntersection seifertMatrix * Pᵀ = sympRadIntersection g k\n  /-- Whenever `V` is unimodular, the homology action of `monodromy` equals `Vᵀ⁻¹ * V`. -/\n  monodromy_seifert_compat :\n    TauCeti.KnotTheory.IsUnimodularSeifertMatrix seifertMatrix →\n      freeGroupAbMatrix monodromy.toMonoidHom = seifertMatrixᵀ⁻¹ * seifertMatrix\n  /-- Boundary loops lie in the radical of the intersection form `V - Vᵀ`. -/\n  boundaryLoop_rad :\n    ∀ j : Fin k,\n      TauCeti.KnotTheory.seifertIntersection seifertMatrix *ᵥ\n        Multiplicative.toAdd (freeGroupAb (2 * g + k) (boundaryLoops j)) = 0\n  /-- Monodromy conjugation relation `φ(c_j) = τ_j c_j τ_j⁻¹` on each boundary loop. -/\n  boundaryLoop_monodromy :\n    ∀ j : Fin k,\n      monodromy (boundaryLoops j) =\n        boundaryTwists j * boundaryLoops j * (boundaryTwists j)⁻¹",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

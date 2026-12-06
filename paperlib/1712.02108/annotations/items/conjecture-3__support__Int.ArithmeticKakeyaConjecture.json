@@ -1,0 +1,95 @@
+{
+  "id": "conjecture-3",
+  "kind": "conjecture",
+  "note": "GDM's docstring says: “…Green–Ruzsa 2019, Conjecture 3): for every `ε > 0`, there exist `ℓ ≥ 1` and slopes `r₁, ..., r_ℓ ∈ (ℚ ∪ {∞})…” (annotations/PaperLib/Combinatorics/Additive/ArithmeticKakeya.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1712.02108v1",
+      "version": "v1",
+      "location": {
+        "page": 3,
+        "rect": [0.2037, 0.14646, 0.59259, 0.05303]
+      },
+      "title": "Conjecture 3",
+      "sha256": "06b68eca50af717a9de8beeb6f79e561e5faea6656343fdbd2c8f7475ce4f53d",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1007/s10998-018-0270-z",
+        "URL": "https://arxiv.org/abs/1712.02108v1",
+        "author": [
+          {
+            "family": "Green",
+            "given": "Ben"
+          },
+          {
+            "family": "Ruzsa",
+            "given": "Imre Z."
+          }
+        ],
+        "container-title": "Periodica Mathematica Hungarica",
+        "id": "arxiv-1712.02108v1",
+        "issued": {
+          "date-parts": [
+            [2018]
+          ]
+        },
+        "title": "On the arithmetic Kakeya conjecture of Katz and Tao"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1712.02108v1",
+        "openalex": "W2963302741"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 264994,
+          "physical_page_count": 22,
+          "region": "conjecture-3@0",
+          "source_id": "arxiv-1712.02108v1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "Int.ArithmeticKakeyaConjecture",
+        "module": "PaperLib.Combinatorics.Additive.ArithmeticKakeya"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Int.ArithmeticKakeyaConjecture",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L123-L129",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Additive/ArithmeticKakeya.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 123,
+            "text": "@[expose] def ArithmeticKakeyaConjecture : Prop :=\n  ∀ ε : ℝ, 0 < ε →\n    ∃ (ℓ : ℕ) (r : Fin ℓ → WithTop ℚ),\n      0 < ℓ ∧ (∀ i, r i ≠ ((-1 : ℚ) : WithTop ℚ)) ∧\n        ∀ B : Finset (ℤ × ℤ),\n          ((kakeyaProj ((-1 : ℚ) : WithTop ℚ) B).card : ℝ) ≤\n            ((Finset.univ.sup (fun i ↦ (kakeyaProj (r i) B).card) : ℕ) : ℝ) ^ (1 + ε)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

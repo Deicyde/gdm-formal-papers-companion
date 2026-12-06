@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Tamo 2023, Lemma 3.1): over an arbitrary field `F`, if a linear code `C : TauCeti.LinearCode F ι` on a nonempty coordinate set has relative minimum distance at…” (annotations/PaperLib/InformationTheory/Coding/ListRecovery.jsonl, line 5) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "InformationTheory.isListRecoverable_of_subspace_dim_le",
+        "module": "PaperLib.InformationTheory.Coding.ListRecovery"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InformationTheory.isListRecoverable_of_subspace_dim_le"
+          },
+          "destination": {
+            "fragment": "L722-L739"
+          },
+          "snippet": {
+            "line": 722,
+            "text": "theorem isListRecoverable_of_subspace_dim_le [Nonempty ι]\n    {C : TauCeti.LinearCode F ι} {δ ε : ℝ} {ℓ r : ℕ}\n    (hε : 0 < ε) (hεδ : ε / 2 < δ) (hδ1 : δ ≤ 1)\n    (hdist : ∀ c ∈ C, c ≠ 0 → δ * (Fintype.card ι : ℝ) ≤ (hammingNorm c : ℝ))\n    (hsub : ∀ S : ι → Finset F, (∀ i, (S i).card = ℓ) →\n      ∃ V : Submodule F (ι → F), V ≤ C ∧ Module.finrank F V ≤ r ∧\n        (C : Set (ι → F)) ∩ listRecoveryBall (δ - ε / 2) S ⊆ (V : Set (ι → F))) :\n    IsListRecoverable (C : Set (ι → F)) (δ - ε / 2) ℓ ⌊(2 * (ℓ : ℝ) / ε) ^ r⌋₊ := by"
+          }
+        }
+      }
+    }
+  ]
+}

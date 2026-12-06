@@ -1,0 +1,99 @@
+{
+  "id": "corollary-10",
+  "kind": "corollary",
+  "note": "GDM's docstring says: “…Wang, Balle, and Kasiviswanathan, 2019, Corollary 10): for probability measures $P, Q$, orders $a, b > 1$, and $\\theta \\in [0, 1]$ with $\\alpha = (1 - \\theta)…” (annotations/PaperLib/InformationTheory/DifferentialPrivacy/Renyi.jsonl, line 2) GDM relates the paper to it by narrowMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1808.00087v2",
+      "version": "v2",
+      "location": {
+        "page": 7,
+        "rect": [0.1122, 0.69781, 0.77669, 0.03114]
+      },
+      "title": "Corollary 10",
+      "sha256": "a54071260e7f5702d3c457a689086c83c811daea6042c91717084f4869133e9b",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.29012/jpc.723",
+        "URL": "https://arxiv.org/abs/1808.00087v2",
+        "author": [
+          {
+            "family": "Wang",
+            "given": "Yu-Xiang"
+          },
+          {
+            "family": "Balle",
+            "given": "Borja"
+          },
+          {
+            "family": "Kasiviswanathan",
+            "given": "Shiva Prasad"
+          }
+        ],
+        "container-title": "Journal of Privacy and Confidentiality",
+        "id": "arxiv-1808.00087v2",
+        "issued": {
+          "date-parts": [
+            [2020]
+          ]
+        },
+        "title": "Subsampled Rényi Differential Privacy and Analytical Moments Accountant"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1808.00087v2",
+        "openalex": "W2887654530"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 1140041,
+          "physical_page_count": 29,
+          "region": "corollary-10@0",
+          "source_id": "arxiv-1808.00087v2"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "InformationTheory.renyiDiv_ofReal_convex_combo_le",
+        "module": "PaperLib.InformationTheory.DifferentialPrivacy.Renyi"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InformationTheory.renyiDiv_ofReal_convex_combo_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1274-L1300",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/InformationTheory/DifferentialPrivacy/Renyi.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 1274,
+            "text": "theorem renyiDiv_ofReal_convex_combo_le {Y : Type*} [MeasurableSpace Y]\n    {P Q : Measure Y} [IsProbabilityMeasure P] [IsProbabilityMeasure Q]\n    {a b θ τa τb : ℝ} (ha : 1 < a) (hb : 1 < b) (hθ : θ ∈ Set.Icc (0 : ℝ) 1)\n    (hτa : 0 ≤ τa) (hτb : 0 ≤ τb)\n    (hda : renyiDiv (ENNReal.ofReal a) P Q ≤ ENNReal.ofReal τa)\n    (hdb : renyiDiv (ENNReal.ofReal b) P Q ≤ ENNReal.ofReal τb) :\n    renyiDiv (ENNReal.ofReal ((1 - θ) * a + θ * b)) P Q ≤\n      ENNReal.ofReal\n        (((1 - θ) * (a - 1) * τa + θ * (b - 1) * τb) / (((1 - θ) * a + θ * b) - 1)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

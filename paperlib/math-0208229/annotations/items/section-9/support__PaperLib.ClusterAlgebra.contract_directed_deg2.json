@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Lemmas 9.6-9.8 and Proposition 9.3)” (annotations/PaperLib/Algebra/ClusterAlgebra/DirectedContraction.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.contract_directed_deg2",
+        "module": "PaperLib.Algebra.ClusterAlgebra.DirectedContraction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.contract_directed_deg2",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L85-L125",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/DirectedContraction.lean"
+          },
+          "snippet": {
+            "line": 85,
+            "text": "theorem contract_directed_deg2 {K : Type*} [DecidableEq K] {B : Matrix K K ℤ}\n    (hSkew : Bᵀ = -B) (h1b : IsMutationOneBounded B)\n    {x w y : K} (hxw : x ≠ w) (hwy : w ≠ y)\n    {σ : ℤ} (hσ : σ = 1 ∨ σ = -1)\n    (hB_xw : B x w = σ) (hB_wy : B w y = σ) (hB_xy : B x y = 0)\n    (hw_adj : ∀ z : K, B w z ≠ 0 → z = x ∨ z = y) :\n    let B' : Matrix {z : K // z ≠ w} {z : K // z ≠ w} ℤ :=\n      (TauCeti.matrixMutation (Function.Embedding.refl K) B w).submatrix Subtype.val Subtype.val\n    B'ᵀ = -B' ∧ IsMutationOneBounded B' ∧\n      B' ⟨x, hxw⟩ ⟨y, hwy.symm⟩ = σ ∧\n      ∀ a b : {z : K // z ≠ w},\n        ¬((a.val = x ∧ b.val = y) ∨ (a.val = y ∧ b.val = x)) → B' a b = B a.val b.val := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

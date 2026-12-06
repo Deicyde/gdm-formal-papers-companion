@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.torsionZetaProduct",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.torsionZetaProduct",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L583-L583"
+          },
+          "snippet": {
+            "line": 583,
+            "text": "def torsionZetaProduct {S : Type*} [Mul S] (τ ζ : S) : S := τ * ζ",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

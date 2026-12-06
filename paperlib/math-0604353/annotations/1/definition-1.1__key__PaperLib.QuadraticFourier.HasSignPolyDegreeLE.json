@@ -1,0 +1,56 @@
+{
+  "id": "definition-1.1",
+  "kind": "definition",
+  "status": "formalized",
+  "note": "GDM's annotation names the part as: “Definition 1.1 (Degree-d polynomial representation)” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/SymplecticSignPoly.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.11438, 0.68687, 0.74183, 0.03872]
+      },
+      "title": "Definition 1.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "definition-1.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.HasSignPolyDegreeLE",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.SymplecticSignPoly"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.HasSignPolyDegreeLE",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L324-L326",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Additive/QuadraticFourier/SymplecticSignPoly.lean"
+          },
+          "snippet": {
+            "line": 324,
+            "text": "@[expose] def HasSignPolyDegreeLE {n : ℕ} (d : ℕ) (f : (Fin n → ZMod 2) → ℝ) : Prop :=\n  ∃ P : MvPolynomial (Fin n) (ZMod 2), P.totalDegree ≤ d ∧\n    ∀ x : Fin n → ZMod 2, f x = f2Sign (MvPolynomial.eval x P)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

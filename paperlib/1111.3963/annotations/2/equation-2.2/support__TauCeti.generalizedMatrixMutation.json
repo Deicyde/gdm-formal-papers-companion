@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.generalizedMatrixMutation",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Generalized"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.generalizedMatrixMutation",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L127-L131"
+          },
+          "snippet": {
+            "line": 127,
+            "text": "def generalizedMatrixMutation [DecidableEq K] (r : K → ℕ) (B : Matrix K K ℤ) (k : K) :\n    Matrix K K ℤ :=\n  Matrix.of fun i j ↦\n    if i = k ∨ j = k then -B i j\n    else B i j + (r k : ℤ) * ((B i k)⁺ * (B k j)⁺ - (B i k)⁻ * (B k j)⁻)"
+          }
+        }
+      }
+    }
+  ]
+}

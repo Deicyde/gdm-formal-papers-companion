@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.PowerSeries.finite_interiorContactTuples",
+        "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.PowerSeries.finite_interiorContactTuples",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L193-L199"
+          },
+          "snippet": {
+            "line": 193,
+            "text": "theorem finite_interiorContactTuples (J : Finset I) (N : I → ℕ) (m : ℕ) :\n    (interiorContactTuples J N m).Finite := by"
+          }
+        }
+      }
+    }
+  ]
+}

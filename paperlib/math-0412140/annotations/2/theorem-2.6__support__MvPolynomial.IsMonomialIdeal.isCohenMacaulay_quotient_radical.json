@@ -1,0 +1,99 @@
+{
+  "id": "theorem-2.6",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…Herzog–Takayama–Terai 2005, Theorem 2.6).” (annotations/PaperLib/RingTheory/MvPolynomial/CohenMacaulayRadical.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/math/0412140v1",
+      "version": "v1",
+      "location": {
+        "page": 4,
+        "rect": [0.13725, 0.40825, 0.70261, 0.09091]
+      },
+      "title": "Theorem 2.6",
+      "sha256": "9e5bc39dd77ba7544640af92943bd250a2b043939900bcfca9c97d49f1825b0d",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1007/s00013-005-1385-z",
+        "URL": "https://arxiv.org/abs/math/0412140v1",
+        "author": [
+          {
+            "family": "Herzog",
+            "given": "Jürgen"
+          },
+          {
+            "family": "Takayama",
+            "given": "Yukihide"
+          },
+          {
+            "family": "Terai",
+            "given": "Naoki"
+          }
+        ],
+        "container-title": "Archiv der Mathematik",
+        "id": "arxiv-math-0412140v1",
+        "issued": {
+          "date-parts": [
+            [2005]
+          ]
+        },
+        "title": "On the radical of a monomial ideal"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:math/0412140v1",
+        "openalex": "W2090937322"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 163772,
+          "physical_page_count": 11,
+          "region": "theorem-2.6@0",
+          "source_id": "arxiv-math-0412140v1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "MvPolynomial.IsMonomialIdeal.isCohenMacaulay_quotient_radical",
+        "module": "PaperLib.RingTheory.MvPolynomial.CohenMacaulayRadical"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MvPolynomial.IsMonomialIdeal.isCohenMacaulay_quotient_radical",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L982-L1004",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/MvPolynomial/CohenMacaulayRadical.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 982,
+            "text": "theorem IsMonomialIdeal.isCohenMacaulay_quotient_radical {K : Type u} {V : Type v}\n    [Field K] [Finite V] {I : Ideal (MvPolynomial V K)} (hI : IsMonomialIdeal I)\n    [hCM : TauCeti.Ring.IsCohenMacaulay (MvPolynomial V K ⧸ I)] :\n    TauCeti.Ring.IsCohenMacaulay (MvPolynomial V K ⧸ I.radical) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

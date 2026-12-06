@@ -1,0 +1,53 @@
+{
+  "id": "remark-2",
+  "kind": "remark",
+  "note": "GDM's docstring says: “…T. C. Burness and R. M. Guralnick, *Fixed point ratios for finite primitive groups and applications*, Adv. Math. **411** (2022), Paper No. 108778, Corollary 2 and Remark 2, p.…” (annotations/PaperLib/GroupTheory/FiniteSimpleGroup/FixedPointRatio/BurnessGuralnick.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.13004, 0.39272, 0.74103, 0.11006]
+      },
+      "title": "Remark 2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "remark-2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MulAction.burnessGuralnick_productAction",
+        "module": "PaperLib.GroupTheory.FiniteSimpleGroup.FixedPointRatio.BurnessGuralnick"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MulAction.burnessGuralnick_productAction",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L414-L462",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/GroupTheory/FiniteSimpleGroup/FixedPointRatio/BurnessGuralnick.lean"
+          },
+          "snippet": {
+            "line": 414,
+            "text": "theorem burnessGuralnick_productAction\n    {G : Type u} {Ω : Type v} [Group G] [Finite G] [_root_.MulAction G Ω] [FaithfulSMul G Ω]\n    [Finite Ω] (hprim : IsPreprimitive G Ω) {p : ℕ} (hp : p.Prime) {x : G} (hx : orderOf x = p) :\n    fixedPointRatio G Ω x ≤ 1 / Real.sqrt ((p : ℝ) + 1) ∨ IsAltProductAction G Ω := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

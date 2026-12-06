@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Geometry.SmoothOrbifoldChartEmbedding.id_apply",
+        "module": "PaperLib.Geometry.Orbifold.Bundle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Geometry.SmoothOrbifoldChartEmbedding.id_apply"
+          },
+          "destination": {
+            "fragment": "L212-L214"
+          },
+          "snippet": {
+            "line": 212,
+            "text": "theorem id_apply (C₁ : OrbifoldChart.{u, v₁} X dim₁) (x : C₁.chartSet) :\n    SmoothOrbifoldChartEmbedding.id C₁ x = x :="
+          }
+        }
+      }
+    }
+  ]
+}

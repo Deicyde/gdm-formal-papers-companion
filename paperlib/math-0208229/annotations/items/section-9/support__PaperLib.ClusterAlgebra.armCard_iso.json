@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Simply-laced Dynkin tree structure and branch decomposition)” (annotations/PaperLib/Algebra/ClusterAlgebra/DynkinTreeStructure.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.armCard_iso",
+        "module": "PaperLib.Algebra.ClusterAlgebra.DynkinTreeStructure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.armCard_iso",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L383-L396",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/DynkinTreeStructure.lean"
+          },
+          "snippet": {
+            "line": 383,
+            "text": "theorem armCard_iso {V W : Type*} [Fintype V] [Fintype W] {T : SimpleGraph V} {G : SimpleGraph W}\n    (φ : T ≃g G) (b u : V) :\n    armCard T b u = armCard G (φ b) (φ u) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

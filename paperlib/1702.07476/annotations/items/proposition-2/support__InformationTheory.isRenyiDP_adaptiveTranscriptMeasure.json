@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "InformationTheory.isRenyiDP_adaptiveTranscriptMeasure",
+        "module": "PaperLib.InformationTheory.DifferentialPrivacy.RenyiPrivacy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InformationTheory.isRenyiDP_adaptiveTranscriptMeasure",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L510-L518"
+          },
+          "snippet": {
+            "line": 510,
+            "text": "theorem isRenyiDP_adaptiveTranscriptMeasure {Z Y : Type*} [MeasurableSpace Y] {n : ℕ}\n    (T : ℕ) {step : ∀ t : ℕ, (Fin n → Z) → Kernel (Fin t → Y) Y}\n    {α : ℝ≥0∞} (hα : 1 ≤ α) {ε : ℕ → ℝ} (hε : ∀ t < T, 0 ≤ ε t)\n    (hMarkov : ∀ t < T, ∀ S : Fin n → Z, IsMarkovKernel (step t S))\n    (hDP : ∀ t < T, ∀ hist : Fin t → Y, IsRenyiDP α (ε t) (fun S ↦ step t S hist)) :\n    IsRenyiDP α (∑ t ∈ Finset.range T, ε t) (adaptiveTranscriptMeasure T step) :="
+          }
+        }
+      }
+    }
+  ]
+}

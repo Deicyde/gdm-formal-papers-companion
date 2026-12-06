@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Grigoriev–Faulkner 2025, Section 3.3): every finite topologically planar simple graph `G` admits a `(1 / 2, 3)`-colouring of its continuous realization `toMetricGraph G`, i.e.,…” (annotations/PaperLib/Combinatorics/SimpleGraph/ContinuousGraph/Invariants.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.ContinuousPlanarThreeColorConjecture",
+        "module": "PaperLib.Combinatorics.SimpleGraph.ContinuousGraph.Invariants"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.ContinuousPlanarThreeColorConjecture"
+          },
+          "destination": {
+            "fragment": "L800-L803"
+          },
+          "snippet": {
+            "line": 800,
+            "text": "def ContinuousPlanarThreeColorConjecture : Prop :=\n  ∀ {V : Type u} [Finite V] (G : _root_.SimpleGraph V),\n    _root_.SimpleGraph.IsTopologicallyPlanar G →\n      MetricGraph.rChromaticNum (toMetricGraph G) (1 / 2) ≤ 3"
+          }
+        }
+      }
+    }
+  ]
+}

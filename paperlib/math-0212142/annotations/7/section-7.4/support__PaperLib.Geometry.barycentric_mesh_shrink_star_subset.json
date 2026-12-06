@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Geometry.barycentric_mesh_shrink_star_subset",
+        "module": "PaperLib.Geometry.Orbifold.Bundle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Geometry.barycentric_mesh_shrink_star_subset"
+          },
+          "destination": {
+            "fragment": "L1180-L1282"
+          },
+          "snippet": {
+            "line": 1180,
+            "text": "theorem barycentric_mesh_shrink_star_subset\n    {V : Type u} [Finite V]\n    (K : AbstractSimplicialComplex V) {k : ℕ} (hdim : ∀ σ ∈ K, σ.card ≤ k + 1)\n    {B : Type u} [TopologicalSpace B] (t : K.Realization ≃ₜ B)\n    {ι : Type*} (V_cov : ι → Set B) (hopen : ∀ i, IsOpen (V_cov i))\n    (hcover : ⋃ i, V_cov i = Set.univ) :\n    ∃ (W : Type u) (K_m : AbstractSimplicialComplex W),\n      (∀ σ ∈ K_m, σ.card ≤ k + 1) ∧\n      ∃ p : C(B, (TauCeti.PreAbstractSimplicialComplex.barycentricSubdivision\n        K_m.toPreAbstractSimplicialComplex).Realization),\n        ∀ σ : TauCeti.SetLike.Face K_m.toPreAbstractSimplicialComplex,\n          ∃ i : ι, p ⁻¹' (TauCeti.PreAbstractSimplicialComplex.barycentricSubdivision\n            K_m.toPreAbstractSimplicialComplex).openStarRealization σ ⊆ V_cov i := by"
+          }
+        }
+      }
+    }
+  ]
+}

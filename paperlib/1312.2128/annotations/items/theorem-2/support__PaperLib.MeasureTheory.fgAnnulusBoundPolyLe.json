@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation note says: “…Fournier–Guillin (2015, Theorem 2).” (annotations/PaperLib/MeasureTheory/OptimalTransport/FournierGuillinConcentration.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.fgAnnulusBoundPolyLe",
+        "module": "PaperLib.MeasureTheory.OptimalTransport.FournierGuillinConcentration"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.fgAnnulusBoundPolyLe",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L774-L809",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/OptimalTransport/FournierGuillinConcentration.lean"
+          },
+          "snippet": {
+            "line": 774,
+            "text": "theorem fgAnnulusBoundPolyLe {γ A a : ℝ} (ha : 0 < a) (hγ : 0 < γ) (hA : 0 < A)\n    (M : ℝ) (hM : 0 ≤ M) {s : ℝ} (hs : 0 < s) :\n    ∃ C : ℝ, 0 < C ∧ ∀ k : ℕ,\n      (2 : ℝ) ^ (M * (k : ℝ)) * (fgAnnulusBound γ A a k) ^ s ≤ C := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

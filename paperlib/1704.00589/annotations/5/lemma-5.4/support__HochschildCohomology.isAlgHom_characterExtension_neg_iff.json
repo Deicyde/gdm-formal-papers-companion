@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "HochschildCohomology.isAlgHom_characterExtension_neg_iff",
+        "module": "PaperLib.RingTheory.HochschildCohomology.BimoduleComplex"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "HochschildCohomology.isAlgHom_characterExtension_neg_iff"
+          },
+          "destination": {
+            "fragment": "L1182-L1258"
+          },
+          "snippet": {
+            "line": 1182,
+            "text": "theorem isAlgHom_characterExtension_neg_iff\n    {c : MultilinearMap (RingHom.id R) (fun _ : Fin 2 ↦ A) (CharacterBimodule ε R)}\n    (hc : c ∈ hochschildBimoduleCocycles R A (CharacterBimodule ε R) 2)\n    (h11 : c ![1, 1] = 0) (s : A →ₗ[R] R) :\n    (characterExtensionLinearMap ε c s 1 = 1 ∧\n      ∀ a b : A, characterExtensionLinearMap ε c s (a * b) =\n        characterExtensionLinearMap ε c s a * characterExtensionLinearMap ε c s b) ↔\n      c = -hochschildBimoduleCoboundary R A (CharacterBimodule ε R) 1\n        (MultilinearMap.ofSubsingleton (RingHom.id R) A (CharacterBimodule ε R) (0 : Fin 1)\n          ((CharacterBimodule.equiv ε R).symm.toLinearMap ∘ₗ s)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Proposition 9.3, cycle-arc and triangle-tail zipping)” (annotations/PaperLib/Algebra/ClusterAlgebra/CycleArcZip.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.triangle_tail_zip",
+        "module": "PaperLib.Algebra.ClusterAlgebra.CycleArcZip"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.triangle_tail_zip",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L106-L430",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/CycleArcZip.lean"
+          },
+          "snippet": {
+            "line": 106,
+            "text": "theorem triangle_tail_zip {K : Type*} [DecidableEq K] :\n    ∀ (s : ℕ) {B : Matrix K K ℤ}, Bᵀ = -B → IsMutationOneBounded B →\n      ∀ (a b : K), a ≠ b → ∀ (t : Fin (s + 1) → K),\n        Function.Injective t →\n        (∀ i, t i ≠ a) → (∀ i, t i ≠ b) →\n        B a b = 1 → B b (t 0) = 1 → B (t 0) a = 1 →\n        (∀ i : Fin s, B (t i.castSucc) (t i.succ) = 1) →\n        (∀ i : Fin (s + 1), ∀ x : K, B (t i) x ≠ 0 ↔\n          (if i.val = 0 then x = a ∨ x = b else x = t ⟨i.val - 1, by omega⟩) ∨\n          (∃ h : i.val + 1 < s + 1, x = t ⟨i.val + 1, h⟩)) →\n      let w := (List.finRange (s + 1)).map t\n      let B' := matMutWord B w\n      (∀ x y, x ∉ Set.range t → y ∉ Set.range t →\n          ¬(x = a ∧ y = b) → ¬(x = b ∧ y = a) → B' x y = B x y) ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

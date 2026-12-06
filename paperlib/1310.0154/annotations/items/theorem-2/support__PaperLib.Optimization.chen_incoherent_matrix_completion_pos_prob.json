@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “Chen (2015, Theorem 2)…” (annotations/PaperLib/Statistics/HighDimensional/MatrixCompletionRecovery.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Optimization.chen_incoherent_matrix_completion_pos_prob",
+        "module": "PaperLib.Statistics.HighDimensional.MatrixCompletionRecovery"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Optimization.chen_incoherent_matrix_completion_pos_prob"
+          },
+          "destination": {
+            "fragment": "L637-L666"
+          },
+          "snippet": {
+            "line": 637,
+            "text": "theorem chen_incoherent_matrix_completion_pos_prob :\n    ∃ C > 0, ∃ N₀ : ℕ,\n      ∀ {n₁ n₂ : ℕ}, 1 ≤ n₁ → 1 ≤ n₂ → N₀ ≤ max n₁ n₂ →\n        ∀ {p : ℝ} (hp₀ : 0 < p) (hp₁ : p ≤ 1)\n          (X_s : Matrix (Fin n₁) (Fin n₂) ℝ),\n          C * X_s.incoherence * (X_s.rank : ℝ) * ((n₁ + n₂ : ℕ) : ℝ) *\n              (Real.log (max n₁ n₂ : ℕ)) ^ 2 ≤\n            ((n₁ * n₂ : ℕ) : ℝ) * p →\n          1 / 2 <\n            (bernoulliMaskMeasure n₁ n₂ p hp₀.le hp₁).real\n              {mask | ∀ X : Matrix (Fin n₁) (Fin n₂) ℝ,\n                IsNuclearNormCompletionSolution mask X_s X ↔ X = X_s} := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

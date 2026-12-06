@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Liu–Truong–Xiao–Zhao, Proposition 4.28, proved unconditionally under standard Lean axioms): for `7 ≤ p`, `1 ≤ a ≤ p - 4`, `s < p - 1`, and `i < unramifiedClassicalRank p a s k_bu…” (annotations/PaperLib/NumberTheory/ModularForms/GhostGouveaBound.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ModularForm.GhostSeries.ghostGouveaSharpBound",
+        "module": "PaperLib.NumberTheory.ModularForms.GhostGouveaBound"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ModularForm.GhostSeries.ghostGouveaSharpBound"
+          },
+          "destination": {
+            "fragment": "L1052-L1137",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumberTheory/ModularForms/GhostGouveaBound.lean"
+          },
+          "snippet": {
+            "line": 1052,
+            "text": "theorem ghostGouveaSharpBound\n    (p : ℕ) [Fact p.Prime] {a s : ℕ} (hp : 7 ≤ p) (ha1 : 1 ≤ a) (ha2 : a ≤ p - 4)\n    (hs : s < p - 1) (k_bullet i : ℕ) (hi : (i : ℤ) < unramifiedClassicalRank p a s k_bullet) :\n    ghostClassicalSlope p a s (ghostWeight p a s k_bullet : ℤ) i ≤\n        ((p : ℝ) - 1) / 2 * ((unramifiedClassicalRank p a s k_bullet : ℝ) - 1) -\n          (deltaShift p a s : ℝ) +\n          gouveaBetaShift p a s (unramifiedClassicalRank p a s k_bullet - 1).toNat ∧\n      ((p : ℝ) - 1) / 2 * ((unramifiedClassicalRank p a s k_bullet : ℝ) - 1) -\n          (deltaShift p a s : ℝ) +\n          gouveaBetaShift p a s (unramifiedClassicalRank p a s k_bullet - 1).toNat ≤\n        ((((ghostWeight p a s k_bullet : ℤ) - 1 -\n          min ((a : ℤ) + 1) ((p : ℤ) - 2 - (a : ℤ))) / ((p : ℤ) + 1) : ℤ) : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

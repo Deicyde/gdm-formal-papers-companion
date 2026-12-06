@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.dimH_snsLimitSet_ge_of_sSup_sub_sInf",
+        "module": "PaperLib.MeasureTheory.Geometric.SeparatedNested.Dimension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.dimH_snsLimitSet_ge_of_sSup_sub_sInf"
+          },
+          "destination": {
+            "fragment": "L233-L246"
+          },
+          "snippet": {
+            "line": 233,
+            "text": "theorem dimH_snsLimitSet_ge_of_sSup_sub_sInf {ℐ : ℕ → Set (Set ℝ)}\n    (hℐ : IsSeparatedNestedStructure ℐ)\n    {w C C' : ℝ} (hw : w ∈ Set.Ioo (0 : ℝ) 1) (hC : 0 < C)\n    (hlen : ∀ n : ℕ, 1 ≤ n → ∀ I ∈ ℐ n, C * w ^ n ≤ sSup I - sInf I)\n    (hC' : 1 ≤ C')\n    (hbal : ∀ n k : ℕ, 1 ≤ n → 1 ≤ k → ∀ I ∈ ℐ n, ∀ I' ∈ ℐ n,\n      ((ℐ (n + k) ∩ Set.powerset I).ncard : ℝ) ≤\n        C' * ((ℐ (n + k) ∩ Set.powerset I').ncard : ℝ)) :\n    ENNReal.ofReal (Filter.liminf (fun n : ℕ ↦\n      Real.log ((ℐ n).ncard : ℝ) / (-(n : ℝ) * Real.log w)) Filter.atTop) ≤\n      dimH (snsLimitSet ℐ) :="
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, Subtraction-free rational expressions” (annotations/PaperLib/Algebra/ClusterAlgebra/Seed.jsonl, line 5) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.ClusterSeed.mutateWord_x_pos",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Seed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.ClusterSeed.mutateWord_x_pos",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L853-L857",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Seed.lean"
+          },
+          "snippet": {
+            "line": 853,
+            "text": "theorem mutateWord_x_pos {s : ClusterSeed K F} (w : List K) (hx : ∀ i, 0 < s.x i) (i : K) :\n    0 < (s.mutateWord w).x i := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "section-3.3",
+  "kind": "section",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2501.14554v2",
+    "version": "v2",
+    "location": {
+      "page": 8,
+      "rect": [0.11438, 0.22559, 0.74837, 0.01936]
+    },
+    "title": "Section 3.3",
+    "sha256": "cd6018484bc2c977e9a24c0f32b74cda329ecde3f6f1a5c71383ba8776e79391",
+    "citation": {
+      "type": "article",
+      "DOI": "10.48550/arxiv.2501.14554",
+      "URL": "https://arxiv.org/abs/2501.14554v2",
+      "author": [
+        {
+          "family": "Grigoriev",
+          "given": "Alexander"
+        },
+        {
+          "family": "Faulkner",
+          "given": "Katherine"
+        }
+      ],
+      "id": "arxiv-2501.14554v2",
+      "issued": {
+        "date-parts": [
+          [2025]
+        ]
+      },
+      "title": "Combinatorial properties of continuous graphs: A survey of challenges, solutions and open problems"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2501.14554v2",
+      "doi": "10.48550/arxiv.2501.14554",
+      "openalex": "W4406841236"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 352872,
+        "physical_page_count": 13,
+        "region": "section-3.3@0",
+        "source_id": "arxiv-2501.14554v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "def"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/SimpleGraph/ContinuousGraph/Invariants.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (section heading)"
+      }
+    }
+  }
+}

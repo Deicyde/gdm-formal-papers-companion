@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 2.4” (annotations/PaperLib/RingTheory/SimpleRing/PurelyInfiniteK1.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Ring.unitsAbelianizationToK1",
+        "module": "PaperLib.RingTheory.SimpleRing.PurelyInfiniteK1"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Ring.unitsAbelianizationToK1",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L73-L75",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/SimpleRing/PurelyInfiniteK1.lean"
+          },
+          "snippet": {
+            "line": 73,
+            "text": "noncomputable def unitsAbelianizationToK1 (R : Type u) [Ring R] :\n    Group.Abelianization Rˣ →* TauCeti.AlgebraicK1 R :=\n  Group.Abelianization.lift (TauCeti.AlgebraicK1.ofUnits R)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

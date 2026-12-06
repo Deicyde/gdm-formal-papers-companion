@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation note says: “…Chambert-Loir 2006, Section 1).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArchMetricOps.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArchContinuousMetric.dual",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.ArchMetricOps"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArchContinuousMetric.dual",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L279-L335",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArchMetricOps.lean"
+          },
+          "snippet": {
+            "line": 279,
+            "text": "noncomputable def dual (m : ArchContinuousMetric K L) : ArchContinuousMetric K L.dual :=\n  ofLocalBasis L.dual (ι := LocalFrame L × LocalFrame L.dual) (fun i ↦ i.1.1 ⊓ i.2.1)\n    (fun x ↦ by\n      obtain ⟨V₁, e, hx₁, he⟩ := exists_local_nonvanishing_section L x\n      obtain ⟨V₂, f, hx₂, hf⟩ := exists_local_nonvanishing_section L.dual x\n      exact ⟨(⟨V₁, e, he⟩, ⟨V₂, f, hf⟩), hx₁, hx₂⟩)\n    (fun i ↦ L.dual.obj.presheaf.map (homOfLE inf_le_right).op i.2.2.1)\n    (fun i _ hx ↦ le_nonvanishingLocus_res L.dual inf_le_right i.2.2.2 hx)\n    (fun i p ↦\n      p.evalNorm (i.1.1 ⊓ i.2.1)\n        (dualPairScalar L (i.1.1 ⊓ i.2.1)\n          (L.obj.presheaf.map (homOfLE inf_le_left).op i.1.2.1)\n          (L.dual.obj.presheaf.map (homOfLE inf_le_right).op i.2.2.1)) /\n      m.norm i.1.1 i.1.2.1 p)\n    (fun i p hp ↦ div_pos\n      (Scheme.Analytification.evalNorm_pos_of_mem_basicOpen _\n        (mem_basicOpen_dualPairScalar L\n          (le_nonvanishingLocus_res L inf_le_left i.1.2.2 hp)\n          (le_nonvanishingLocus_res L.dual inf_le_right i.2.2.2 hp)))\n      (m.norm_pos_of_mem_nonvanishingLocus _ _ p (i.1.2.2 hp.1)))\n    (fun i ↦\n      ((Scheme.Analytification.continuousOn_evalNorm (i.1.1 ⊓ i.2.1) _).div\n        ((m.continuousOn_norm i.1.1 i.1.2.1).mono\n          (fun _ (hq : _ ∈ {p : X.Analytification K | p.toScheme ∈ i.1.1 ⊓ i.2.1}) ↦ hq.1))\n        fun _ hq ↦ (m.norm_pos_of_mem_nonvanishingLocus _ _ _ (i.1.2.2 hq.1)).ne'))\n    (fun i j W hi hj u p hpW hu ↦ by\n      have hi₁ : W ≤ i.1.1 := hi.trans inf_le_left; have hi₂ : W ≤ i.2.1 := hi.trans inf_le_right\n      have hj₁ : W ≤ j.1.1 := hj.trans inf_le_left; have hj₂ : W ≤ j.2.1 := hj.trans inf_le_right\n      obtain ⟨a, ha⟩ := Scheme.Modules.surjective_smul_of_le_nonvanishingLocus\n        (le_nonvanishingLocus_res L hi₁ i.1.2.2) (L.obj.presheaf.map (homOfLE hj₁).op j.1.2.1)\n      dsimp only at ha\n      have hu' : u • L.dual.obj.presheaf.map (homOfLE hi₂).op i.2.2.1 =\n          L.dual.obj.presheaf.map (homOfLE hj₂).op j.2.2.1 := by\n        simpa only [← ConcreteCategory.comp_apply, ← Functor.map_comp, ← op_comp, homOfLE_comp]\n          using hu\n      have hpair : X.presheaf.map (homOfLE hj).op (dualPairScalar L (j.1.1 ⊓ j.2.1)\n            (L.obj.presheaf.map (homOfLE inf_le_left).op j.1.2.1)\n            (L.dual.obj.presheaf.map (homOfLE inf_le_right).op j.2.2.1)) =\n          (a * u) * X.presheaf.map (homOfLE hi).op (dualPairScalar L (i.1.1 ⊓ i.2.1)\n            (L.obj.presheaf.map (homOfLE inf_le_left).op i.1.2.1)\n            (L.dual.obj.presheaf.map (homOfLE inf_le_right).op i.2.2.1)) := by\n        rw [dualPairScalar_res, dualPairScalar_res]\n        simp only [← ConcreteCategory.comp_apply, ← Functor.map_comp, ← op_comp, homOfLE_comp]\n        rw [← ha, ← hu', dualPairScalar_smul_left, dualPairScalar_smul_right]; ring\n      have ha_pos : 0 < p.evalNorm W a := by\n        have hm : p.toScheme ∈ L.obj.nonvanishingLocus\n            (L.obj.presheaf.map (homOfLE hj₁).op j.1.2.1) :=\n          le_nonvanishingLocus_res L hj₁ j.1.2.2 hpW\n        rw [← ha, Scheme.Modules.nonvanishingLocus_smul] at hm\n        exact Scheme.Analytification.evalNorm_pos_of_mem_basicOpen _ hm.1\n      have hmi_pos : 0 < m.norm i.1.1 i.1.2.1 p :=\n        m.norm_pos_of_mem_nonvanishingLocus _ _ p (i.1.2.2 (hi₁ hpW))\n      rw [← Scheme.Analytification.evalNorm_res hj _ hpW, hpair,\n        Scheme.Analytification.evalNorm_mul, Scheme.Analytification.evalNorm_mul,\n        Scheme.Analytification.evalNorm_res hi _ hpW,\n        ← m.norm_res hj₁ _ p hpW, ← ha, m.norm_smul, m.norm_res hi₁ _ p hpW]\n      field_simp [ha_pos.ne', hmi_pos.ne'])",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

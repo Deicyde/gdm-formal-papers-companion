@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…Ghorpade–Singh (2018, Theorem 5.3), codeword form**: every Schubert decomposable hyperplane produces a minimum-weight codeword of `schubertCode b α`.” (annotations/PaperLib/InformationTheory/Coding/SchubertCode.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Grassmannian.hammingNorm_schubertCodeEval_eq_minDist_of_isSchubertDecomposableHyperplane",
+        "module": "PaperLib.InformationTheory.Coding.SchubertCode"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Grassmannian.hammingNorm_schubertCodeEval_eq_minDist_of_isSchubertDecomposableHyperplane"
+          },
+          "destination": {
+            "fragment": "L392-L409",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/InformationTheory/Coding/SchubertCode.lean"
+          },
+          "snippet": {
+            "line": 392,
+            "text": "theorem hammingNorm_schubertCodeEval_eq_minDist_of_isSchubertDecomposableHyperplane\n    [Finite K] [DecidableEq K] {ℓ m : ℕ} (b : Module.Basis (Fin m) K V)\n    (α : Fin ℓ ↪o Fin m) [Fintype (schubertSubvariety b α)]\n    {φ : Module.Dual K (pluckerSchubertSubspace b α)}\n    (hdec : IsSchubertDecomposableHyperplane b α (schubertHyperplaneOfDual b α φ)) :\n    hammingNorm (schubertCodeEval b α φ) =\n      Set.hammingMinDist (schubertCode b α : Set (schubertSubvariety b α → K)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.generalizedExchangePoly",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Generalized"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.generalizedExchangePoly"
+          },
+          "destination": {
+            "fragment": "L337-L340"
+          },
+          "snippet": {
+            "line": 337,
+            "text": "def generalizedExchangePoly (r : K → ℕ) (z : (k : K) → Fin (r k + 1) → F)\n    (x : K → F) (B : Matrix K K ℤ) (k : K) : F :=\n  ∑ s : Fin (r k + 1),\n    z k s * clusterNegMonomial x B k ^ (r k - s.1) * clusterPosMonomial x B k ^ s.1"
+          }
+        }
+      }
+    }
+  ]
+}

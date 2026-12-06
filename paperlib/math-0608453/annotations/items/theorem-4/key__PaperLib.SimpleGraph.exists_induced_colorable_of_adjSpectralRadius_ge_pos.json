@@ -1,0 +1,25 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 4 (α > 0 strict regime)” (annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/InducedStability.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.exists_induced_colorable_of_adjSpectralRadius_ge_pos",
+        "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.InducedStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.exists_induced_colorable_of_adjSpectralRadius_ge_pos"
+          },
+          "destination": {
+            "fragment": "L899-L959"
+          },
+          "snippet": {
+            "line": 899,
+            "text": "theorem exists_induced_colorable_of_adjSpectralRadius_ge_pos {V : Type*} [Fintype V] [Nonempty V]\n    (G : SimpleGraph V) [DecidableRel G.Adj] {r : ℕ} (hr : 2 ≤ r) {α : ℝ} (hα_pos : 0 < α)\n    (hα_le : α ≤ (2 : ℝ) ^ (-10 : ℝ) * (r : ℝ) ^ (-6 : ℝ)) (hcf : G.CliqueFree (r + 1))\n    (hμ : (1 - 1 / (r : ℝ) - α) * (Fintype.card V : ℝ) ≤ G.adjSpectralRadius) :\n    ∃ U : Finset V,\n      U.Nonempty ∧\n      (G.induce (U : Set V)).Colorable r ∧\n      (1 - 3 * α ^ (1 / 3 : ℝ)) * (Fintype.card V : ℝ) < #U ∧\n      (1 - 1 / (r : ℝ) - 6 * α ^ (1 / 3 : ℝ)) * (Fintype.card V : ℝ) <\n        ((G.induce (U : Set V)).minDegree : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

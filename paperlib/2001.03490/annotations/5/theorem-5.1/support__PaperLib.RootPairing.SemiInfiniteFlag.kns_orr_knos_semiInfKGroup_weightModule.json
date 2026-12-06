@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Orr, *Selecta Math. (N.S.)* **29** (2023), no. 3, Paper No. 45, Thm. 5.1;…” (annotations/PaperLib/AlgebraicGeometry/FlagVariety/SemiInfiniteFlag/WeightModule.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.RootPairing.SemiInfiniteFlag.kns_orr_knos_semiInfKGroup_weightModule",
+        "module": "PaperLib.AlgebraicGeometry.FlagVariety.SemiInfiniteFlag.WeightModule"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.RootPairing.SemiInfiniteFlag.kns_orr_knos_semiInfKGroup_weightModule"
+          },
+          "destination": {
+            "fragment": "L210-L237"
+          },
+          "snippet": {
+            "line": 210,
+            "text": "theorem kns_orr_knos_semiInfKGroup_weightModule\n    (hsl : (TauCeti.classifiedDynkinType b).IsSimplyLaced) :\n    ∃ (m : Module (WeightGroupAlgebra P) (SemiInfKGroup P)),\n      let _ : Module (WeightGroupAlgebra P) (SemiInfKGroup P) := m\n      IsScalarTower (LaurentPolynomial ℤ) (WeightGroupAlgebra P) (SemiInfKGroup P) ∧\n      (∀ (lam ν : P.weightLattice) (ξ : P.corootSpan ℤ) (x : SemiInfKGroup P),\n        weightChar P lam • twistShift P b ξ ν x =\n          twistShift P b ξ ν (weightChar P lam • x)) ∧\n      (∀ {lam : M} (hmin : P.IsMinusculeWeight lam) {k : b.support} {x y : P.weylGroup},\n        x • b.fundamentalWeightBasis k = lam →\n        b.IsMinimalRightCosetRep {i : b.support | i ≠ k} x⁻¹ →\n        y * x = b.intertwiningWeyl {i : b.support | i ≠ k} →\n        ∀ {ωx ωy : List b.support},\n          (TauCeti.weylCoxeterSystem P b).IsReduced ωx →\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2.1, vertex-incident clique count k_r(u)” (annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/MoonMoser.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.incidentCliqueCount",
+        "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.MoonMoser"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.incidentCliqueCount",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L84-L85",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/MoonMoser.lean"
+          },
+          "snippet": {
+            "line": 84,
+            "text": "@[expose] def incidentCliqueCount (G : SimpleGraph V) [DecidableRel G.Adj] (s : ℕ) (u : V) : ℕ :=\n  #(incidentCliqueFinset G s u)"
+          }
+        }
+      }
+    }
+  ]
+}

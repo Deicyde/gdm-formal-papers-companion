@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5 (Canonical extension of ground type-informative interpretations to all finite types)” (annotations/PaperLib/Logic/ProofTheory/FunctionalInterpretation/CanonicalFunctionTypes.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "FunctionalInterpretation.canonicalTypeRel",
+        "module": "PaperLib.Logic.ProofTheory.FunctionalInterpretation.CanonicalFunctionTypes"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FunctionalInterpretation.canonicalTypeRel",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L72-L86"
+          },
+          "snippet": {
+            "line": 72,
+            "text": "def canonicalTypeRel (tPosG tNegG : L.Ground → List (StarType W))\n    (tRelG : ∀ X : L.Ground, M.carrier (.ground X) →\n      TupleVal G (tPosG X) → TupleVal G (tNegG X) → Prop) :\n    (σ : FiniteType L.Ground) → M.carrier σ →\n    TupleVal G (canonicalTypePos tPosG tNegG σ) →\n    TupleVal G (canonicalTypeNeg tPosG tNegG σ) → Prop\n  | .ground X, x, p, q => tRelG X x p q\n  | .arrow ρ σ, h, fg, ad =>\n      ∀ x : M.carrier ρ,\n        (∀ pb : TupleVal G (canonicalTypeNeg tPosG tNegG ρ),\n          TupleVal.mem pb (TupleVal.applyTuple (TupleVal.splitRight fg) ad) →\n            canonicalTypeRel tPosG tNegG tRelG ρ x (TupleVal.splitLeft ad) pb) →\n        canonicalTypeRel tPosG tNegG tRelG σ (M.app h x)\n          (TupleVal.applyTuple (TupleVal.splitLeft fg) (TupleVal.splitLeft ad))\n          (TupleVal.splitRight ad)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

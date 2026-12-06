@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Proposition 9.3 and Section 7 (rank-2 criterion and tree classification)” (annotations/PaperLib/Algebra/ClusterAlgebra/FiniteTypeForward.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.exists_dynkin_of_isTree_of_isMutationOneBounded",
+        "module": "PaperLib.Algebra.ClusterAlgebra.FiniteTypeForward"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.exists_dynkin_of_isTree_of_isMutationOneBounded"
+          },
+          "destination": {
+            "fragment": "L1464-L1493",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/FiniteTypeForward.lean"
+          },
+          "snippet": {
+            "line": 1464,
+            "text": "theorem exists_dynkin_of_isTree_of_isMutationOneBounded {K : Type*} [Finite K] [DecidableEq K]\n    {B : Matrix K K ℤ} (hSkew : Bᵀ = -B)\n    (hTree : (TauCeti.diagramGraph B).IsTree) (h1b : IsMutationOneBounded B) :\n    ∃ t : TauCeti.DynkinType, t.Valid ∧ t.IsSimplyLaced ∧\n      Nonempty (TauCeti.diagramGraph B ≃g TauCeti.diagramGraph t.cartanMatrix) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

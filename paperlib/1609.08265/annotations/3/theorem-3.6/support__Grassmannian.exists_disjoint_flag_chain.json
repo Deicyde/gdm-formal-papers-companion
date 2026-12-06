@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 3.6” (annotations/PaperLib/LinearAlgebra/Grassmannian/SchubertLowerBound.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Grassmannian.exists_disjoint_flag_chain",
+        "module": "PaperLib.LinearAlgebra.Grassmannian.SchubertLowerBound"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Grassmannian.exists_disjoint_flag_chain",
+            "kind": "lemma"
+          },
+          "destination": {
+            "fragment": "L321-L366",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LinearAlgebra/Grassmannian/SchubertLowerBound.lean"
+          },
+          "snippet": {
+            "line": 321,
+            "text": "lemma exists_disjoint_flag_chain {H : Type*} [AddCommGroup H] [Module K H]\n    [FiniteDimensional K H] (W' : Submodule K H) {n : ℕ} (E : Fin n → Submodule K H)\n    (hE_mono : Monotone E)\n    (hdim : ∀ j : Fin n, j.1 + Module.finrank K ↥(W' ⊓ E j) < Module.finrank K (E j)) :\n    ∀ (r : ℕ) (hr : r ≤ n), ∃ U : Submodule K H,\n      U ⊓ W' = ⊥ ∧ Module.finrank K U = r ∧\n      (∀ _ : 0 < r, U ≤ E ⟨r - 1, by omega⟩) ∧\n      (∀ j : Fin n, j.1 < r → j.1 + 1 ≤ Module.finrank K ↥(U ⊓ E j)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

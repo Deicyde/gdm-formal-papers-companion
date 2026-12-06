@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Siegel [2024, Theorem 5.23] referring to arXiv:2312.16259).” (annotations/PaperLib/SetTheory/Game/MisereExpansion.jsonl, line 5) GDM's docstring says: “…Siegel [2024, Theorem 5.23]): if `G, H, J` have `U`-expansions and `G ≡[U] H`, then `G + J ≡[U] H + J`.” (annotations/PaperLib/SetTheory/Game/MisereExpansion.jsonl, line 5) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SetTheory.AugGame.hasExpansion_add_congr",
+        "module": "PaperLib.SetTheory.Game.MisereExpansion"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SetTheory.AugGame.hasExpansion_add_congr"
+          },
+          "destination": {
+            "fragment": "L568-L571"
+          },
+          "snippet": {
+            "line": 568,
+            "text": "theorem hasExpansion_add_congr {U : MisereUniverse} {G H J : AugGame}\n    (hG : HasExpansion U G) (hH : HasExpansion U H) (hJ : HasExpansion U J)\n    (heq : MisereEquiv U G H) : MisereEquiv U (G + J) (H + J) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "note": "GDM's annotation note says: “…Yuan 2008, Theorem 2.2;…” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArithmeticBignessCriterion.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.11438, 0.7702, 0.77124, 0.14478]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.11438, 0.61953, 0.77124, 0.12121]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.AdelicSectionVolume.isArithmeticallyBig_of_eulerChar_sub_div_pos",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.ArithmeticBignessCriterion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.AdelicSectionVolume.isArithmeticallyBig_of_eulerChar_sub_div_pos"
+          },
+          "destination": {
+            "fragment": "L607-L627",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArithmeticBignessCriterion.lean"
+          },
+          "snippet": {
+            "line": 607,
+            "text": "theorem isArithmeticallyBig_of_eulerChar_sub_div_pos\n    {A B : Type*} [CommRing A] [CommRing B] (d : ℕ)\n    (R_A : AdelicGradedSectionRing A) (R_diff : AdelicGradedSectionRing B)\n    (hdist : HasControlledDistortion d R_A)\n    (hrank : ∀ᶠ m in atTop, 1 ≤ R_A.rank m)\n    (hchi_bot : erealArakelovChiVol d R_A ≠ ⊥)\n    (hfin_diff : ennrealArakelovVol d R_diff ≠ ⊤)\n    (divErr : ℕ → ℝ) (V_err : ℝ)\n    (hle : ∀ᶠ m in atTop,\n      R_A.arakelovEulerChar m - ((R_A.rank m : ℝ) / 2) * Real.log (R_A.rank m : ℝ) -\n          (R_A.rank m : ℝ) * Real.log (Nat.ceil (2 * R_A.distortion m) : ℝ) ≤\n        R_diff.smallSectionLogCount m + divErr m)\n    (herr : Filter.limsup\n      (fun m : ℕ ↦ ((divErr m * ((d + 1).factorial : ℝ) / ((m : ℝ) ^ (d + 1)) : ℝ) : EReal))\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

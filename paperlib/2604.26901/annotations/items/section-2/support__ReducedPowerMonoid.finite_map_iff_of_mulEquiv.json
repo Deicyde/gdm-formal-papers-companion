@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ReducedPowerMonoid.finite_map_iff_of_mulEquiv",
+        "module": "PaperLib.Algebra.Group.Pointwise.PowerMonoid.FinitaryRestriction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ReducedPowerMonoid.finite_map_iff_of_mulEquiv",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L254-L261"
+          },
+          "snippet": {
+            "line": 254,
+            "text": "theorem finite_map_iff_of_mulEquiv {H K : Type*} [Monoid H]\n    [Monoid K] (f : ReducedPowerMonoid H ≃* ReducedPowerMonoid K)\n    (X : ReducedPowerMonoid H) :\n    (f X : Set K).Finite ↔ (X : Set H).Finite :="
+          }
+        }
+      }
+    }
+  ]
+}

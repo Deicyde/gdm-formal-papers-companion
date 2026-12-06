@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.Arakelov.zariskiFujita_negativity",
+        "module": "PaperLib.AlgebraicGeometry.Arithmetic.Arakelov.ArithmeticSurfaceZariski"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.Arakelov.zariskiFujita_negativity"
+          },
+          "destination": {
+            "fragment": "L556-L575"
+          },
+          "snippet": {
+            "line": 556,
+            "text": "theorem zariskiFujita_negativity {m : ℕ} {M : Matrix (Fin m) (Fin m) ℝ}\n    (hNegDef : ∀ x : Fin m → ℝ, x ≠ 0 → x ⬝ᵥ (M *ᵥ x) < 0)\n    (hOffNonneg : ∀ i j : Fin m, i ≠ j → 0 ≤ M i j)\n    {b : Fin m → ℝ} (hb : ∀ i, 0 ≤ (M *ᵥ b) i) :\n    ∀ i, b i ≤ 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 7.2 and Lemma 7.3 unitary correctness, ancilla invariance, gate-count bounds, and controlled-lifting semantics” (annotations/PaperLib/LinearAlgebra/QuantumInformation/BarencoDecomposition.jsonl, line 4) GDM's docstring says: “…Barenco et al. (1995) Lemma 7.3 on `QubitSpace n` using a single borrowable ancilla `b` (no ancilla needed when $|C| \\le 2$).” (annotations/PaperLib/LinearAlgebra/QuantumInformation/BarencoDecomposition.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 19,
+        "rect": [0.14924, 0.7862, 0.71351, 0.07576]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7.3@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 20,
+        "rect": [0.14924, 0.10943, 0.71242, 0.30219]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7.3@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "QuantumInformation.barencoSingleAncilla_elemCircuitUnitary",
+        "module": "PaperLib.LinearAlgebra.QuantumInformation.BarencoDecomposition"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumInformation.barencoSingleAncilla_elemCircuitUnitary",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L596-L680"
+          },
+          "snippet": {
+            "line": 596,
+            "text": "theorem barencoSingleAncilla_elemCircuitUnitary {n : ℕ} {C : Finset (Fin n)} {t b : Fin n}\n    (ht : t ∉ C) (hb : 3 ≤ C.card → b ∉ insert t C) :\n    elemCircuitUnitary (barencoSingleAncilla C t b) =\n      multiControlledX (pos := C) (neg := ∅) ht (Finset.notMem_empty t) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/title; box by printed label (label)"
+      }
+    }
+  }
+}

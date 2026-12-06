@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.tendsto_finrank_series_div_pow_div_factorial",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.FlagValuationFiltration"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.tendsto_finrank_series_div_pow_div_factorial"
+          },
+          "destination": {
+            "fragment": "L1422-L1431"
+          },
+          "snippet": {
+            "line": 1422,
+            "text": "theorem tendsto_finrank_series_div_pow_div_factorial (L : NormFilteredGradedAlgebra K A) {d : ℕ}\n    (v : AdmissibleFlagValuation K A d) (hbdd : L.HasBoundedBody v)\n    (hgen : AddSubgroup.closure (Prod.map id (Nat.cast : ℕ → ℤ) ''\n      (v.toAlgebraValuation.seriesSemigroup L.series : Set (Lex (Fin d → ℤ) × ℕ))) = ⊤) :\n    Tendsto (fun m : ℕ ↦ (Module.finrank K (L.series m) : ℝ) /\n        ((m : ℝ) ^ d / (Nat.factorial d : ℝ)))\n      atTop (𝓝 ((Nat.factorial d : ℝ) * volume.real (L.okounkovBody v))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "APCP.LazyStep.evalCtx_dot",
+        "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "APCP.LazyStep.evalCtx_dot",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1052-L1055"
+          },
+          "snippet": {
+            "line": 1052,
+            "text": "theorem LazyStep.evalCtx_dot {E : EvalCtx Name Label RecVar} (hE : E.NoRecDef)\n    {P Q : Proc Name Label RecVar} (h : LazyStepAnn .dot P Q) :\n    LazyStep (E.fill P) (E.fill Q) :="
+          }
+        }
+      }
+    }
+  ]
+}

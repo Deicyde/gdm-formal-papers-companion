@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.Arakelov.ArithSurfaceCone.IsArithZariskiDecomp.pairing_neg_self_nonpos",
+        "module": "PaperLib.AlgebraicGeometry.Arithmetic.Arakelov.ArithmeticSurfaceZariski"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.Arakelov.ArithSurfaceCone.IsArithZariskiDecomp.pairing_neg_self_nonpos"
+          },
+          "destination": {
+            "fragment": "L310-L320"
+          },
+          "snippet": {
+            "line": 310,
+            "text": "theorem ArithSurfaceCone.IsArithZariskiDecomp.pairing_neg_self_nonpos\n    {K : Type*} [Field K] [NumberField K]\n    {deg : E →ₗ[ℝ] ℝ} {basePullback : NumberField.ArakelovDivisor K →+ E}\n    (hAr : NumberField.IsArakelovSurfacePairing pairing deg basePullback)\n    {S : ArithSurfaceCone pairing} {L P N : E}\n    (hD : S.IsArithZariskiDecomp L P N) (hP_pos : 0 < pairing P P) :\n    pairing N N ≤ 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

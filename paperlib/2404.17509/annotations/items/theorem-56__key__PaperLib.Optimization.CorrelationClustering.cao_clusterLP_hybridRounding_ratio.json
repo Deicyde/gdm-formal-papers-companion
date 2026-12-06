@@ -1,0 +1,111 @@
+{
+  "id": "theorem-56",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's annotation note says: “…Theorem 56 of Cao, Cohen-Addad, Lee, Li, Newman, and Vogl (STOC 2024): hybrid rounding combining cluster-based rounding and correlated pivot rounding on the Cluster LP achieves expected cost at mos…” (annotations/PaperLib/Optimization/Combinatorial/CorrelationClustering/Pillars.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/2404.17509v3",
+      "version": "v3",
+      "location": {
+        "page": 39,
+        "rect": [0.11438, 0.80976, 0.77124, 0.10354]
+      },
+      "title": "Theorem 56 (printed Claim 56)",
+      "sha256": "b6d8ede5eae484b3ac8ee128d3b5c6c59ac1624b6f2004fc851d13047dfbdabf",
+      "citation": {
+        "type": "paper-conference",
+        "URL": "https://arxiv.org/abs/2404.17509v3",
+        "author": [
+          {
+            "family": "Cao",
+            "given": "Nairen"
+          },
+          {
+            "family": "Cohen-Addad",
+            "given": "Vincent"
+          },
+          {
+            "family": "Lee",
+            "given": "Euiwoong"
+          },
+          {
+            "family": "Li",
+            "given": "Shi"
+          },
+          {
+            "family": "Newman",
+            "given": "Alantha"
+          },
+          {
+            "family": "Vogl",
+            "given": "Lukas"
+          }
+        ],
+        "container-title": "Proceedings of the 56th Annual ACM Symposium on Theory of Computing",
+        "id": "arxiv-2404.17509v3",
+        "issued": {
+          "date-parts": [
+            [2024]
+          ]
+        },
+        "title": "Understanding the Cluster Linear Program for Correlation Clustering"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:2404.17509v3",
+        "openalex": "W4396823872"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 864740,
+          "physical_page_count": 45,
+          "region": "theorem-56@0",
+          "source_id": "arxiv-2404.17509v3"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "PaperLib.Optimization.CorrelationClustering.cao_clusterLP_hybridRounding_ratio",
+        "module": "PaperLib.Optimization.Combinatorial.CorrelationClustering.Pillars"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Optimization.CorrelationClustering.cao_clusterLP_hybridRounding_ratio",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L803-L841",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Optimization/Combinatorial/CorrelationClustering/Pillars.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 803,
+            "text": "theorem cao_clusterLP_hybridRounding_ratio\n    {V : Type u} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]\n    {z : Finset V → ℝ} (hz : IsClusterLPFeasible z) :\n    hybridRoundingExpectedCost G z clusterLPRoundingMixProb ≤\n      clusterLPRoundingRatio * lpCost G z := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [39]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib note; box by printed label (number)"
+      }
+    }
+  }
+}

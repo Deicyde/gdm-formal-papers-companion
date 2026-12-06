@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Corollary 5.3” (annotations/PaperLib/ModelTheory/Algebra/AnscombeFehm.jsonl, line 4) GDM's docstring says: “…S. Anscombe and A. Fehm, Proc. Lond. Math. Soc. (3) **115** (2017), no. 2, 293–322, Corollary 5.3): if a field `F` does not have embedded residue, there exists a parameter-free existential $\\mathcal{L}_{\\mathrm{ring}}$-formula `ψ : Langu…” (annotations/PaperLib/ModelTheory/Algebra/AnscombeFehm.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Field.exists_existentialFormula_of_not_hasEmbeddedResidue",
+        "module": "PaperLib.ModelTheory.Algebra.AnscombeFehm"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Field.exists_existentialFormula_of_not_hasEmbeddedResidue"
+          },
+          "destination": {
+            "fragment": "L198-L206",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/ModelTheory/Algebra/AnscombeFehm.lean"
+          },
+          "snippet": {
+            "line": 198,
+            "text": "theorem exists_existentialFormula_of_not_hasEmbeddedResidue {F : Type u} [_root_.Field F]\n    (hF : ¬ PaperLib.Field.HasEmbeddedResidue F) :\n    ∃ psi : {phi : Language.ring.Formula (Fin 1) // BoundedFormula.IsExistential phi},\n      ∀ {L : Type v} [_root_.Field L] (B : ValuationSubring L) [HenselianLocalRing B],\n        RingElemEquiv (ResidueField B) F →\n          ∀ x : L, x ∈ B ↔\n            @Language.Formula.Realize Language.ring L\n              (FirstOrder.Ring.compatibleRingOfRing L).toStructure _ psi.1 ![x] :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/title; box by printed label (label)"
+      }
+    }
+  }
+}

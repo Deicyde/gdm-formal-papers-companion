@@ -1,0 +1,55 @@
+{
+  "id": "lemma-6.11",
+  "kind": "lemma",
+  "note": "GDM's annotation names the part as: “Appendix A, Lemma 6.11” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/DerivativeFourier.jsonl, line 11) GDM relates the paper to it by broadMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 19,
+        "rect": [0.11438, 0.09343, 0.74183, 0.05976]
+      },
+      "title": "Lemma 6.11",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-6.11@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.f2Fourier_f2Deriv_eq_zero_of_dotProduct_eq_one",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.DerivativeFourier"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.f2Fourier_f2Deriv_eq_zero_of_dotProduct_eq_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L775-L793",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Additive/QuadraticFourier/DerivativeFourier.lean"
+          },
+          "snippet": {
+            "line": 775,
+            "text": "theorem f2Fourier_f2Deriv_eq_zero_of_dotProduct_eq_one {n : ℕ} (f : (Fin n → ZMod 2) → ℝ)\n    {x y : Fin n → ZMod 2} (hxy : dotProduct x y = 1) :\n    f2Fourier (f2Deriv y f) x = 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [19]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "note": "GDM's annotation names the part as: “Proposition 11: Weak triangle inequality for supercritical Hellinger integrals and Rényi divergences” (annotations/PaperLib/InformationTheory/Renyi/WeakTriangle.jsonl, line 3) GDM's annotation note says: “…Mironov (2017) Proposition 11 weak triangle inequality for supercritical Rényi divergences, together with concrete Bool witnesses demonstrating failure of the ordinary t…” (annotations/PaperLib/InformationTheory/Renyi/WeakTriangle.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.InformationTheory.renyiDiv_le_weakTriangle_of_lt",
+        "module": "PaperLib.InformationTheory.Renyi.WeakTriangle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.InformationTheory.renyiDiv_le_weakTriangle_of_lt"
+          },
+          "destination": {
+            "fragment": "L236-L254"
+          },
+          "snippet": {
+            "line": 236,
+            "text": "theorem renyiDiv_le_weakTriangle_of_lt {X : Type*} [MeasurableSpace X]\n    (P Q R : Measure X) [IsProbabilityMeasure P] [IsProbabilityMeasure Q]\n    [IsProbabilityMeasure R] {α p : ℝ} (hα : 1 < α) (hp : 1 < p) :\n    renyiDiv (ENNReal.ofReal α) P Q ≤\n      ENNReal.ofReal ((α - p⁻¹) / (α - 1)) * renyiDiv (ENNReal.ofReal (p * α)) P R +\n        renyiDiv (ENNReal.ofReal ((p * α - 1) / (p - 1))) R Q := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note/title; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 8.4 (Inapproximability of Max k-CSP from q-query PCPs)” (annotations/PaperLib/Computability/ProbabilisticProof/PCPVerifier.jsonl, line 14) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.isPromiseNPHard_maxKCSP_of_inLogPCP_threeSAT",
+        "module": "PaperLib.Computability.ProbabilisticProof.PCPVerifier"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.isPromiseNPHard_maxKCSP_of_inLogPCP_threeSAT",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1065-L1075"
+          },
+          "snippet": {
+            "line": 1065,
+            "text": "theorem isPromiseNPHard_maxKCSP_of_inLogPCP_threeSAT {k : ℕ} {c s : ℝ}\n    (hSAT : InLogPCP encodeThreeSAT k c s threeSATLanguage) :\n    IsPromiseNPHard (encodeMaxKCSP k)\n      {I : MaxKCSP k | c ≤ I.optValue}\n      {I : MaxKCSP k | I.optValue ≤ s} := by"
+          }
+        }
+      }
+    }
+  ]
+}

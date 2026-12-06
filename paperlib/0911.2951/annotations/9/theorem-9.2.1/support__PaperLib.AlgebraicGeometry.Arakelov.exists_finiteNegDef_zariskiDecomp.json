@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.Arakelov.exists_finiteNegDef_zariskiDecomp",
+        "module": "PaperLib.AlgebraicGeometry.Arithmetic.Arakelov.ArithmeticSurfaceZariski"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.Arakelov.exists_finiteNegDef_zariskiDecomp"
+          },
+          "destination": {
+            "fragment": "L834-L904"
+          },
+          "snippet": {
+            "line": 834,
+            "text": "theorem exists_finiteNegDef_zariskiDecomp {E : Type*} [AddCommGroup E] [Module ℝ E]\n    {pairing : LinearMap.BilinForm ℝ E} (hSymm : pairing.IsSymm)\n    {m : ℕ} (comp : Fin m → E)\n    (hNegDef : ∀ x : Fin m → ℝ, x ≠ 0 →\n      x ⬝ᵥ ((Matrix.of fun i j ↦ pairing (comp i) (comp j)) *ᵥ x) < 0)\n    (hOffNonneg : ∀ i j : Fin m, i ≠ j → 0 ≤ pairing (comp i) (comp j))\n    (L : E) :\n    ∃ c : Fin m → ℝ,\n      let N := ∑ i, c i • comp i\n      let P := L - N\n      L = P + N ∧\n      (∀ i, 0 ≤ c i) ∧\n      (∀ i, 0 ≤ pairing P (comp i)) ∧\n      (∀ i, 0 < c i → pairing P (comp i) = 0) ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

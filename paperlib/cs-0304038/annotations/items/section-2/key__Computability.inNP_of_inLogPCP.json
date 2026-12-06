@@ -1,0 +1,25 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2 (Containment PCP_{c,s}[O(log n), q] ⊆ NP and NP equivalence)” (annotations/PaperLib/Computability/ProbabilisticProof/PCPVerifier.jsonl, line 8) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.inNP_of_inLogPCP",
+        "module": "PaperLib.Computability.ProbabilisticProof.PCPVerifier"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.inNP_of_inLogPCP"
+          },
+          "destination": {
+            "fragment": "L557-L666"
+          },
+          "snippet": {
+            "line": 557,
+            "text": "theorem inNP_of_inLogPCP {α αΓ : Type} [Finite αΓ] {ea : α → List αΓ} {q : ℕ} {c s : ℝ}\n    (hsc : s < c) {L : Set α} (hL : InLogPCP ea q c s L) : InNP ea L := by"
+          }
+        }
+      }
+    }
+  ]
+}

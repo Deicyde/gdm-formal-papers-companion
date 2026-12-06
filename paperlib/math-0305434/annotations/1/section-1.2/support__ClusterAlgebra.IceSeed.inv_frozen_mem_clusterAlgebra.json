@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 1.2” (annotations/PaperLib/Algebra/ClusterAlgebra/IceCluster.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.IceSeed.inv_frozen_mem_clusterAlgebra",
+        "module": "PaperLib.Algebra.ClusterAlgebra.IceCluster"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.IceSeed.inv_frozen_mem_clusterAlgebra",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L243-L244",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/IceCluster.lean"
+          },
+          "snippet": {
+            "line": 243,
+            "text": "theorem inv_frozen_mem_clusterAlgebra {i : I} (hi : i ∉ Set.range row) :\n    (s.x i)⁻¹ ∈ s.clusterAlgebra R := Algebra.subset_adjoin (Or.inr ⟨i, hi, rfl⟩)"
+          }
+        }
+      }
+    }
+  ]
+}

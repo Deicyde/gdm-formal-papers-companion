@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.ProperChainOfLength",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.ProperChainOfLength",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L580-L581"
+          },
+          "snippet": {
+            "line": 580,
+            "text": "def ProperChainOfLength (X : Type*) [PseudoMetricSpace X] (n : ℕ) (ℓ : ℝ) :=\n  {γ : ProperChain X n // γ.length = ℓ}"
+          }
+        }
+      }
+    }
+  ]
+}

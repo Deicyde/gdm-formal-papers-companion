@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Aragón Artacho–Fleming–Vuong 2018, Theorem 3): when `P.U = Set.univ` in finite dimension and $z \\mapsto (P.\\mathrm{obj}(z)).\\mathrm{toReal}$ is coercive along `cocompact H`, closedness…” (annotations/PaperLib/Optimization/Nonconvex/DCProgramming/BDCAConvergence.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Optimization.IsBDCASequence.exists_subseq_tendsto_isDCCritical_of_univ",
+        "module": "PaperLib.Optimization.Nonconvex.DCProgramming.BDCAConvergence"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Optimization.IsBDCASequence.exists_subseq_tendsto_isDCCritical_of_univ"
+          },
+          "destination": {
+            "fragment": "L306-L336"
+          },
+          "snippet": {
+            "line": 306,
+            "text": "theorem IsBDCASequence.exists_subseq_tendsto_isDCCritical_of_univ [FiniteDimensional ℝ H]\n    (hU : P.U = Set.univ) (hcoer : Tendsto (fun z ↦ (P.obj z).toReal) (cocompact H) atTop) :\n    ∃ xstar ∈ P.U, ∃ φ : ℕ → ℕ, StrictMono φ ∧\n      Tendsto (x ∘ φ) atTop (𝓝 xstar) ∧ IsDCCritical P.g P.h xstar ∧\n      Tendsto (fun k ↦ (P.obj (x k)).toReal) atTop (𝓝 (P.obj xstar).toReal) := by"
+          }
+        }
+      }
+    }
+  ]
+}

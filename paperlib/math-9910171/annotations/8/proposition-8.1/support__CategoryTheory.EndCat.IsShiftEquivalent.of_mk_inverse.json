@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "CategoryTheory.EndCat.IsShiftEquivalent.of_mk_inverse",
+        "module": "PaperLib.CategoryTheory.Localization.Szymczak"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "CategoryTheory.EndCat.IsShiftEquivalent.of_mk_inverse",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L410-L430"
+          },
+          "snippet": {
+            "line": 410,
+            "text": "theorem of_mk_inverse {X Y : EndCat C} (A₀ : X ⟶ Y) (B₀ : Y ⟶ X) (m n : ℕ)\n    (hAB : SzymCat.mk A₀ m ≫ SzymCat.mk B₀ n = 𝟙 (SzymCat.of X))\n    (hBA : SzymCat.mk B₀ n ≫ SzymCat.mk A₀ m = 𝟙 (SzymCat.of Y)) :\n    IsShiftEquivalent X Y := by"
+          }
+        }
+      }
+    }
+  ]
+}

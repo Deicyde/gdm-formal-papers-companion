@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClassicalGroups.TemperedBesselConvergence.BesselSubgroupModulus.besselChar",
+        "module": "PaperLib.RepresentationTheory.ClassicalGroups.TemperedBesselConvergence.BesselSubgroupModulus"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClassicalGroups.TemperedBesselConvergence.BesselSubgroupModulus.besselChar",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L438-L441"
+          },
+          "snippet": {
+            "line": 438,
+            "text": "def besselChar (ψ : GenericUnipotentChar act) : BesselSemidirect H N act →* Circle where\n  toFun r := ψ r.unip\n  map_one' := by simp\n  map_mul' _ _ := by simp only [BesselSemidirect.mul_unip, map_mul, GenericUnipotentChar.map_act]"
+          }
+        }
+      }
+    }
+  ]
+}

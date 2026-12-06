@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MvPolynomial.finite_zeroLocus_of_finite",
+        "module": "PaperLib.RingTheory.Nullstellensatz.ZeroDimensional"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MvPolynomial.finite_zeroLocus_of_finite"
+          },
+          "destination": {
+            "fragment": "L387-L391"
+          },
+          "snippet": {
+            "line": 387,
+            "text": "theorem finite_zeroLocus_of_finite {k K σ : Type*} [Field k] [Field K] [Algebra k K]\n    (I : Ideal (MvPolynomial σ k)) [Module.Finite k (MvPolynomial σ k ⧸ I)] :\n    (zeroLocus K I).Finite := by"
+          }
+        }
+      }
+    }
+  ]
+}

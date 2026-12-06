@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Vershynin 2012, Corollary 5.35).” (annotations/PaperLib/Statistics/HighDimensional/GaussianSingularValues.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.sqrt_sub_one_sub_sqrt_le_integral_minSingularValue_gaussianMatrix",
+        "module": "PaperLib.Statistics.HighDimensional.GaussianSingularValues"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.sqrt_sub_one_sub_sqrt_le_integral_minSingularValue_gaussianMatrix"
+          },
+          "destination": {
+            "fragment": "L914-L922"
+          },
+          "snippet": {
+            "line": 914,
+            "text": "theorem sqrt_sub_one_sub_sqrt_le_integral_minSingularValue_gaussianMatrix\n    {N n : ℕ} (hN : 1 ≤ N) (hn : 1 ≤ n) :\n    Real.sqrt ((N : ℝ) - 1) - Real.sqrt n ≤\n      ∫ ω, (gaussianMatrix N n ω).singularValue (n - 1)\n        ∂(Measure.pi fun _ : Fin N × Fin n ↦ gaussianReal 0 1) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

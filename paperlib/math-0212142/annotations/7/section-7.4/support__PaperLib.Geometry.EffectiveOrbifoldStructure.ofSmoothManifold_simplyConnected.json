@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Geometry.EffectiveOrbifoldStructure.ofSmoothManifold_simplyConnected",
+        "module": "PaperLib.Geometry.Orbifold.Bundle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Geometry.EffectiveOrbifoldStructure.ofSmoothManifold_simplyConnected"
+          },
+          "destination": {
+            "fragment": "L598-L606"
+          },
+          "snippet": {
+            "line": 598,
+            "text": "theorem ofSmoothManifold_simplyConnected (M : Type u) [TopologicalSpace M] (dim : ℕ)\n    [ChartedSpace (EuclideanSpace ℝ (Fin dim)) M]\n    [IsManifold 𝓘(ℝ, EuclideanSpace ℝ (Fin dim)) ∞ M]\n    (i : (ofSmoothManifold M dim).Index) :\n    SimplyConnectedSpace ((ofSmoothManifold M dim).charts i).chartSet := by"
+          }
+        }
+      }
+    }
+  ]
+}

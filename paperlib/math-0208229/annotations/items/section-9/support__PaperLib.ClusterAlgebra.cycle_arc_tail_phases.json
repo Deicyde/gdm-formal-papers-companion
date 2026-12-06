@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Proposition 9.3, orientation and zipping phases of cycle-arc reduction)” (annotations/PaperLib/Algebra/ClusterAlgebra/CycleArcPhases.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.cycle_arc_tail_phases",
+        "module": "PaperLib.Algebra.ClusterAlgebra.CycleArcPhases"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.cycle_arc_tail_phases",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L32-L1099",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/CycleArcPhases.lean"
+          },
+          "snippet": {
+            "line": 32,
+            "text": "theorem cycle_arc_tail_phases {K : Type*} [DecidableEq K]\n    {B : Matrix K K ℤ} (hSkew : Bᵀ = -B) (h1b : IsMutationOneBounded B)\n    {L s : ℕ} (hL : 3 ≤ L)\n    (c : Fin L → K) (hc_inj : Function.Injective c)\n    (t : Fin s → K) (ht_inj : Function.Injective t)\n    (hdisj : ∀ i : Fin L, ∀ j : Fin s, c i ≠ t j)\n    (hcyc : ∀ i : Fin L, B (c i) (c ⟨(i.val + 1) % L, Nat.mod_lt _ (by omega)⟩) = 1)\n    (ht0 : ∀ hs : 0 < s, B (c ⟨0, by omega⟩) (t ⟨0, hs⟩) ≠ 0)\n    (htstep : ∀ i : Fin s, ∀ hi : i.val + 1 < s, B (t i) (t ⟨i.val + 1, hi⟩) ≠ 0)\n    (hc0_adj : ∀ x : K, B (c ⟨0, by omega⟩) x ≠ 0 ↔\n      x = c ⟨1, by omega⟩ ∨ x = c ⟨L - 1, by omega⟩ ∨ ∃ hs : 0 < s, x = t ⟨0, hs⟩)\n    (hcarc_adj : ∀ i : Fin L, 3 ≤ i.val → ∀ x : K, B (c i) x ≠ 0 ↔\n      x = c ⟨i.val - 1, by omega⟩ ∨ x = c ⟨(i.val + 1) % L, Nat.mod_lt _ (by omega)⟩)\n    (ht_adj : ∀ i : Fin s, ∀ x : K, B (t i) x ≠ 0 ↔\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

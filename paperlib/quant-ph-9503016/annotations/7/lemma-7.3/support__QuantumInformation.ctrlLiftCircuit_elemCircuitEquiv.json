@@ -1,0 +1,57 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 7.2 and Lemma 7.3 unitary correctness, ancilla invariance, gate-count bounds, and controlled-lifting semantics” (annotations/PaperLib/LinearAlgebra/QuantumInformation/BarencoDecomposition.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 19,
+        "rect": [0.14924, 0.7862, 0.71351, 0.07576]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7.3@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 20,
+        "rect": [0.14924, 0.10943, 0.71242, 0.30219]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7.3@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "QuantumInformation.ctrlLiftCircuit_elemCircuitEquiv",
+        "module": "PaperLib.LinearAlgebra.QuantumInformation.BarencoDecomposition"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumInformation.ctrlLiftCircuit_elemCircuitEquiv",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L899-L904"
+          },
+          "snippet": {
+            "line": 899,
+            "text": "theorem ctrlLiftCircuit_elemCircuitEquiv {n : ℕ} {ctrl b : Fin n} {gs : List (ElementaryGate n)}\n    (hgs : elemCircuitIsClassical gs) (hbc : b ≠ ctrl)\n    (hsupp : ∀ g ∈ gs, ctrl ∉ elemGateSupport g ∧ b ∉ elemGateSupport g) (x : Fin n → Bool) :\n    elemCircuitEquiv (ctrlLiftCircuit ctrl b gs) x =\n      if x ctrl then elemCircuitEquiv gs x else x :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

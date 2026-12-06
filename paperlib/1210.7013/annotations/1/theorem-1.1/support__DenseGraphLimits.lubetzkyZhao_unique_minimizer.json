@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Lubetzky–Zhao minimizer uniqueness** (`[LZ15, Lemma 3.3 / Thm 1.1]`): if a positive-slope supporting line through `(T ^ (d / k), bernoulliRate p (T ^ (1 / k)))` lies below `y ↦ bernoulliRate p (y ^ (1 / d)…” (annotations/PaperLib/Combinatorics/DenseGraphLimits/GeneralizedHolder.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "DenseGraphLimits.lubetzkyZhao_unique_minimizer",
+        "module": "PaperLib.Combinatorics.DenseGraphLimits.GeneralizedHolder"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "DenseGraphLimits.lubetzkyZhao_unique_minimizer"
+          },
+          "destination": {
+            "fragment": "L1082-L1146"
+          },
+          "snippet": {
+            "line": 1082,
+            "text": "theorem lubetzkyZhao_unique_minimizer {V : Type*} [Fintype V] (F : SimpleGraph V)\n    [DecidableRel F.Adj] {p T s x₁ : ℝ} (hp : p ∈ Set.Ioo (0 : ℝ) 1)\n    (hk : 1 ≤ F.edgeFinset.card) (hd : 1 ≤ F.maxDegree)\n    (hT : T ∈ Set.Icc (p ^ F.edgeFinset.card) 1) (hs : 0 < s)\n    (hsupp : ∀ y ∈ Set.Icc (0 : ℝ) 1,\n      bernoulliRate p (T ^ (1 / (F.edgeFinset.card : ℝ))) +\n        s * (y - T ^ ((F.maxDegree : ℝ) / (F.edgeFinset.card : ℝ))) ≤\n          bernoulliRate p (y ^ (1 / (F.maxDegree : ℝ))))\n    (huniq : ∀ y ∈ Set.Icc (0 : ℝ) 1,\n      bernoulliRate p (T ^ (1 / (F.edgeFinset.card : ℝ))) +\n        s * (y - T ^ ((F.maxDegree : ℝ) / (F.edgeFinset.card : ℝ))) =\n          bernoulliRate p (y ^ (1 / (F.maxDegree : ℝ))) →\n        y = T ^ ((F.maxDegree : ℝ) / (F.edgeFinset.card : ℝ)) ∨ y = x₁)\n    {x : GraphonSpace Ω μ} (hxT : T ≤ homDensityOnSpace F x)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

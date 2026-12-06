@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5 (Canonical extension of ground type-informative interpretations to all finite types)” (annotations/PaperLib/Logic/ProofTheory/FunctionalInterpretation/CanonicalFunctionTypes.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "FunctionalInterpretation.canonicalEquivSentence",
+        "module": "PaperLib.Logic.ProofTheory.FunctionalInterpretation.CanonicalFunctionTypes"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FunctionalInterpretation.canonicalEquivSentence",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L217-L223"
+          },
+          "snippet": {
+            "line": 217,
+            "text": "def canonicalEquivSentence (L : FiniteTypeLang.{u, v, w}) (σ τ : FiniteType L.Ground) :\n    SrcFormula L.withTypePreds [] :=\n  .all (.arrow σ τ)\n    (SrcFormula.iff\n      (.typePred (.arrow σ τ) (.var .here))\n      (.all σ (.imp (.typePred σ (.var .here))\n        (.typePred τ (.app (.var (.there .here)) (.var .here))))))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

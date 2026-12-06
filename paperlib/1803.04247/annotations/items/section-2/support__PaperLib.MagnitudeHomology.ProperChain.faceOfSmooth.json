@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.ProperChain.faceOfSmooth",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.ProperChain.faceOfSmooth",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1158-L1161"
+          },
+          "snippet": {
+            "line": 1158,
+            "text": "def ProperChain.faceOfSmooth (γ : ProperChain X (n + 1)) {i : Fin (n + 2)}\n    (hsmooth : IsSmoothAt (γ : RawChain X (n + 1)) i) : ProperChain X n :=\n  ProperChain.mk (faceMap i (γ : RawChain X (n + 1)))\n    (γ.isProperChain_faceMap_of_isSmoothAt hsmooth)"
+          }
+        }
+      }
+    }
+  ]
+}

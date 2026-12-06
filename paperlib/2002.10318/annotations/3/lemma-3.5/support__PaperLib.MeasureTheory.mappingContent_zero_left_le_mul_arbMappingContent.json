@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…David–Schul's two-sided comparability between ambient Hausdorff measure H^{n+m}(E) and mapping content H^{n,m}_∞(f, E) on Hard Sard sets (Lemma 3.5), and low-rank seminorm cube covering bounds.” (annotations/PaperLib/MeasureTheory/Geometric/MappingContent/HardSardMeasure.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.mappingContent_zero_left_le_mul_arbMappingContent",
+        "module": "PaperLib.MeasureTheory.Geometric.MappingContent.HardSardMeasure"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.mappingContent_zero_left_le_mul_arbMappingContent"
+          },
+          "destination": {
+            "fragment": "L1196-L1363",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/Geometric/MappingContent/HardSardMeasure.lean"
+          },
+          "snippet": {
+            "line": 1196,
+            "text": "theorem mappingContent_zero_left_le_mul_arbMappingContent (m : ℕ) {Y : Type*}\n    [EMetricSpace Y] (f : EuclideanSpace ℝ (Fin (0 + m)) → Y)\n    {A : Set (EuclideanSpace ℝ (Fin (0 + m)))} (hA : A ⊆ closedUnitCube (0 + m)) :\n    mappingContent 0 m f A ≤ (6 : ℝ≥0∞) ^ m * arbMappingContent 0 m f A := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

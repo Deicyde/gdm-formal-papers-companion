@@ -1,0 +1,91 @@
+{
+  "id": "theorem-2.20",
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2307.08520v2",
+    "version": "v2",
+    "location": {
+      "page": 7,
+      "rect": [0.11438, 0.84175, 0.77124, 0.01599]
+    },
+    "title": "Theorem 2.20",
+    "sha256": "6a642dc37fa0c4654ac828fdcd8ec6d0a71ee34cf04899d9e92a6444003e6ace",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.4310/joc.240906223550",
+      "URL": "https://arxiv.org/abs/2307.08520v2",
+      "author": [
+        {
+          "family": "Elder",
+          "given": "Jennifer"
+        },
+        {
+          "family": "Lafrenière",
+          "given": "Nadia"
+        },
+        {
+          "family": "McNicholas",
+          "given": "Erin"
+        },
+        {
+          "family": "Striker",
+          "given": "Jessica"
+        },
+        {
+          "family": "Welch",
+          "given": "Amanda"
+        }
+      ],
+      "container-title": "Journal of Combinatorics",
+      "id": "arxiv-2307.08520v2",
+      "issued": {
+        "date-parts": [
+          [2024]
+        ]
+      },
+      "title": "Toggling, rowmotion, and homomesy on interval-closed sets"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2307.08520v2",
+      "openalex": "W4402305041"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 479847,
+        "physical_page_count": 30,
+        "region": "theorem-2.20@0",
+        "source_id": "arxiv-2307.08520v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Order/Interval/IntervalClosedSet.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

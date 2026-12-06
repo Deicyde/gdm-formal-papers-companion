@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicTopology.reduceMatrixPair_fst_eq_reduceMatrix",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.LazyReduction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicTopology.reduceMatrixPair_fst_eq_reduceMatrix"
+          },
+          "destination": {
+            "fragment": "L285-L288"
+          },
+          "snippet": {
+            "line": 285,
+            "text": "theorem reduceMatrixPair_fst_eq_reduceMatrix {N : ℕ} {K : Type*} [Field K]\n    (D : Matrix (Fin N) (Fin N) K) :\n    (reduceMatrixPair D).1 = reduceMatrix D := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 1.2, Corollary 1.9” (annotations/PaperLib/Algebra/ClusterAlgebra/Subalgebra.jsonl, line 5) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.ClusterSeed.satisfiesStrongLaurentPhenomenon_iff_clusterAlgebra_le",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Subalgebra"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.ClusterSeed.satisfiesStrongLaurentPhenomenon_iff_clusterAlgebra_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L353-L355",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Subalgebra.lean"
+          },
+          "snippet": {
+            "line": 353,
+            "text": "theorem satisfiesStrongLaurentPhenomenon_iff_clusterAlgebra_le (s₀ : ClusterSeed K F) :\n    s₀.SatisfiesStrongLaurentPhenomenon R ↔ s₀.clusterAlgebra R ≤ s₀.upperClusterAlgebra R :="
+          }
+        }
+      }
+    }
+  ]
+}

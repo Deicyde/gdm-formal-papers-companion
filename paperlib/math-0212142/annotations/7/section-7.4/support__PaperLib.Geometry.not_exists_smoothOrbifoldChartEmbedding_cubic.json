@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Geometry.not_exists_smoothOrbifoldChartEmbedding_cubic",
+        "module": "PaperLib.Geometry.Orbifold.Bundle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Geometry.not_exists_smoothOrbifoldChartEmbedding_cubic"
+          },
+          "destination": {
+            "fragment": "L1420-L1472"
+          },
+          "snippet": {
+            "line": 1420,
+            "text": "theorem not_exists_smoothOrbifoldChartEmbedding_cubic :\n    ¬ Nonempty (SmoothOrbifoldChartEmbedding OrbifoldChart.cubicRealChart\n      (OrbifoldChart.ofOpenEuclidean.{0}\n        (Set.univ : Set (EuclideanSpace ℝ (Fin 1))) isOpen_univ)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

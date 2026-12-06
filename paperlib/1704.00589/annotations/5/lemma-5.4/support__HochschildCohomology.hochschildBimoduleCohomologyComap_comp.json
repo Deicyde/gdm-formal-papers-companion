@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "HochschildCohomology.hochschildBimoduleCohomologyComap_comp",
+        "module": "PaperLib.RingTheory.HochschildCohomology.BimoduleComplex"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "HochschildCohomology.hochschildBimoduleCohomologyComap_comp"
+          },
+          "destination": {
+            "fragment": "L908-L918"
+          },
+          "snippet": {
+            "line": 908,
+            "text": "theorem hochschildBimoduleCohomologyComap_comp {εA : A →ₐ[R] R} {εB : B →ₐ[R] R}\n    {εC : C →ₐ[R] R} (φ : A →ₐ[R] B) (ψ : B →ₐ[R] C)\n    (hφ : εB.comp φ = εA) (hψ : εC.comp ψ = εB) (M : Type*) [AddCommGroup M] [Module R M]\n    (n : ℕ) :\n    hochschildBimoduleCohomologyComap (ψ.comp φ)\n        (by rw [← AlgHom.comp_assoc, hψ, hφ]) M n =\n      (hochschildBimoduleCohomologyComap φ hφ M n).comp\n        (hochschildBimoduleCohomologyComap ψ hψ M n) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 4, Definition 4.2 and Remark 4.4” (annotations/PaperLib/Algebra/ClusterAlgebra/FiniteTypeClassification.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.MatrixMutationEquiv",
+        "module": "PaperLib.Algebra.ClusterAlgebra.FiniteTypeClassification"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.MatrixMutationEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L154-L157",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/FiniteTypeClassification.lean"
+          },
+          "snippet": {
+            "line": 154,
+            "text": "def MatrixMutationEquiv {K K' : Type*} [DecidableEq K] (B : Matrix K K ℤ)\n    (B' : Matrix K' K' ℤ) : Prop :=\n  ∃ (e : K ≃ K') (B₁ : Matrix K K ℤ),\n    Relation.ReflTransGen MatrixMutationStep B B₁ ∧ B₁ = B'.submatrix e e"
+          }
+        }
+      }
+    }
+  ]
+}

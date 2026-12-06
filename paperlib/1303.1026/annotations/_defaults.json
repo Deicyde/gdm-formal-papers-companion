@@ -1,0 +1,65 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1303.1026v3",
+    "version": "v3",
+    "sha256": "4f22a6c2f995a8ea5c597eff8d8ab850daaa09fe9087c6672efbc9c94f4aba22",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1109/tit.2015.2456634",
+      "URL": "https://arxiv.org/abs/1303.1026v3",
+      "author": [
+        {
+          "family": "Blackburn",
+          "given": "Simon R."
+        }
+      ],
+      "container-title": "IEEE Transactions on Information Theory",
+      "id": "arxiv-1303.1026v3",
+      "issued": {
+        "date-parts": [
+          [2015]
+        ]
+      },
+      "title": "Non-Overlapping Codes"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1303.1026v3",
+      "openalex": "W1825683889"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 157895,
+        "physical_page_count": 14,
+        "source_id": "arxiv-1303.1026v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Words/NonOverlappingCode.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

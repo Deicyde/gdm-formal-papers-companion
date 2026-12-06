@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Chatterjee–Diaconis maximizer rigidity** (`[CD13, Thm 4.1]`): for `θ ≥ 0`, `p ∈ (0, 1)`, and any finite simple graph `F` with at least one edge, every graphon class `x : GraphonSpace Ω μ` achieving…” (annotations/PaperLib/Combinatorics/DenseGraphLimits/GeneralizedHolder.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "DenseGraphLimits.chatterjeeDiaconis_eq_const_of_isMax",
+        "module": "PaperLib.Combinatorics.DenseGraphLimits.GeneralizedHolder"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "DenseGraphLimits.chatterjeeDiaconis_eq_const_of_isMax"
+          },
+          "destination": {
+            "fragment": "L816-L901"
+          },
+          "snippet": {
+            "line": 816,
+            "text": "theorem chatterjeeDiaconis_eq_const_of_isMax {V : Type*} [Fintype V] (F : SimpleGraph V)\n    [DecidableRel F.Adj] {θ p : ℝ} (hθ : 0 ≤ θ) (hp : p ∈ Set.Ioo (0 : ℝ) 1)\n    (hk : 1 ≤ F.edgeFinset.card) {x : GraphonSpace Ω μ}\n    (hx : θ * homDensityOnSpace F x - graphonRateOnSpace p x =\n      ⨆ u : I, (θ * (u : ℝ) ^ F.edgeFinset.card - bernoulliRate p (u : ℝ))) :\n    ∃ u : I, x = SeparationQuotient.mk (Graphon.const μ u) ∧\n      θ * (u : ℝ) ^ F.edgeFinset.card - bernoulliRate p (u : ℝ) =\n        ⨆ v : I, (θ * (v : ℝ) ^ F.edgeFinset.card - bernoulliRate p (v : ℝ)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

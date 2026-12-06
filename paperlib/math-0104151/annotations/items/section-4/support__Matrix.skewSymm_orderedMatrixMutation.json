@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 4, Proposition 4.5” (annotations/PaperLib/Algebra/ClusterAlgebra/OrderedMutation.jsonl, line 3) GDM relates the paper to it by broadMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Matrix.skewSymm_orderedMatrixMutation",
+        "module": "PaperLib.Algebra.ClusterAlgebra.OrderedMutation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Matrix.skewSymm_orderedMatrixMutation",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L161-L164",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/OrderedMutation.lean"
+          },
+          "snippet": {
+            "line": 161,
+            "text": "theorem skewSymm_orderedMatrixMutation {R : Type*} [CommRing R] [LinearOrder R]\n    {B : Matrix K K R} (hB : Bᵀ = -B) (k : K) :\n    (B.orderedMatrixMutation k)ᵀ = -B.orderedMatrixMutation k := by"
+          }
+        }
+      }
+    }
+  ]
+}

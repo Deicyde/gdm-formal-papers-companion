@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, Proposition 2.3 and Remark 2.4” (annotations/PaperLib/Algebra/ClusterAlgebra/YSeed.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.YSeed.map_mutateWord",
+        "module": "PaperLib.Algebra.ClusterAlgebra.YSeed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.YSeed.map_mutateWord",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L727-L732",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/YSeed.lean"
+          },
+          "snippet": {
+            "line": 727,
+            "text": "theorem map_mutateWord [DecidableEq K] [CoefficientSemifield P] [CoefficientSemifield Q]\n    (f : CoefficientSemifieldHom P Q) (s : YSeed K P) (w : List K) :\n    (s.mutateWord w).map f = (s.map f).mutateWord w := by"
+          }
+        }
+      }
+    }
+  ]
+}

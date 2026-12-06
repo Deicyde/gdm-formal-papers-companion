@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (mutation equivalence to trees via local collapse moves)” (annotations/PaperLib/Algebra/ClusterAlgebra/TreeCollapseMoves.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.exists_orient_path_tail",
+        "module": "PaperLib.Algebra.ClusterAlgebra.TreeCollapseMoves"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.exists_orient_path_tail",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L385-L502",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/TreeCollapseMoves.lean"
+          },
+          "snippet": {
+            "line": 385,
+            "text": "theorem exists_orient_path_tail {K : Type*} [DecidableEq K] :\n    ∀ (s : ℕ) {B : Matrix K K ℤ}, Bᵀ = -B → (∀ i j, |B i j| ≤ 1) →\n      ∀ (t : Fin (s + 1) → K), Function.Injective t →\n      (∀ (i : Fin s) (x : K),\n        B (t i.castSucc) x ≠ 0 ↔\n          x = t i.succ ∨ (∃ h : 0 < i.val, x = t ⟨i.val - 1, by omega⟩)) →\n      ∀ (ε : Fin s → ℤ), (∀ i, ε i = 1 ∨ ε i = -1) →\n      ∃ w : List K, (∀ k ∈ w, ∃ i : Fin s, k = t i.castSucc) ∧\n        (∀ i : Fin s, matMutWord B w (t i.castSucc) (t i.succ) = ε i) ∧\n        (∀ u v : K,\n          (∀ i : Fin s, ¬((u = t i.castSucc ∧ v = t i.succ) ∨\n            (u = t i.succ ∧ v = t i.castSucc))) →\n          matMutWord B w u v = B u v) ∧\n        TauCeti.diagramGraph (matMutWord B w) = TauCeti.diagramGraph B := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

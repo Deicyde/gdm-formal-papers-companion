@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Lemmas 9.6-9.8)” (annotations/PaperLib/Algebra/ClusterAlgebra/TreeExtensionSpan.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.linear_span_of_tree_extension",
+        "module": "PaperLib.Algebra.ClusterAlgebra.TreeExtensionSpan"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.linear_span_of_tree_extension"
+          },
+          "destination": {
+            "fragment": "L464-L922",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/TreeExtensionSpan.lean"
+          },
+          "snippet": {
+            "line": 464,
+            "text": "theorem linear_span_of_tree_extension {K : Type*} [Finite K] [DecidableEq K]\n    {B : Matrix K K ℤ} (hSkew : Bᵀ = -B) (h1b : IsMutationOneBounded B)\n    (v₀ : K) (hTree : ((TauCeti.diagramGraph B).induce {x : K | x ≠ v₀}).IsTree)\n    (h2 : ∃ a b : K, a ≠ b ∧ B v₀ a ≠ 0 ∧ B v₀ b ≠ 0) :\n    ∃ (m : ℕ) (p : Fin (m + 1) → K),\n      1 ≤ m ∧ Function.Injective p ∧\n      (∀ i : Fin (m + 1), p i ≠ v₀) ∧\n      (∀ i : Fin m, B (p i.castSucc) (p i.succ) ≠ 0) ∧\n      B v₀ (p ⟨0, by omega⟩) ≠ 0 ∧ B v₀ (p ⟨m, by omega⟩) ≠ 0 ∧\n      ∀ z : K, B v₀ z ≠ 0 → z ∈ Set.range p := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "theorem-3.10",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…Hairer 2014, *Invent. Math.* 198(2), Theorem 3.10, $\\gamma < 0$ branch): for a valid anisotropic scaling $\\mathfrak{s}$ on $\\mathbb{R}^d$ ($d \\ge 1$), a finite regularity structure with min…” (annotations/PaperLib/Probability/SingularSPDE/PolynomialReconstruction.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 31,
+        "rect": [0.20628, 0.76405, 0.58744, 0.08551]
+      },
+      "title": "Theorem 3.10",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3.10@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.hairer_distributional_reconstruction_neg",
+        "module": "PaperLib.Probability.SingularSPDE.PolynomialReconstruction"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.hairer_distributional_reconstruction_neg",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1051-L1063",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Probability/SingularSPDE/PolynomialReconstruction.lean"
+          },
+          "snippet": {
+            "line": 1051,
+            "text": "theorem hairer_distributional_reconstruction_neg {d : ℕ} {I : Type*} {T : I → Type*}\n    [Finite I] [∀ a, SeminormedAddCommGroup (T a)] [∀ a, NormedSpace ℝ (T a)]\n    {s : Fin d → ℕ} {deg : I → ℝ} {r : ℕ} {α₀ γ : ℝ}\n    {P : (Fin d → ℝ) → ((∀ a, T a) →ₗ[ℝ] 𝓓'((⊤ : Opens (Fin d → ℝ)), ℝ))}\n    {Γ : (Fin d → ℝ) → (Fin d → ℝ) → ((∀ a, T a) →L[ℝ] (∀ a, T a))}\n    {f : (Fin d → ℝ) → ∀ a, T a}\n    (hd : 0 < d) (hs : IsScaling s)\n    (hα₀ : ∀ a : I, α₀ ≤ deg a) (hr : -α₀ < (r : ℝ)) (hγ : γ < 0)\n    (hmod : IsDistributionalModel s deg r P Γ)\n    (hf : IsDistModelledDistribution s deg Γ γ f)\n    (htrunc : IsTruncatedAtOn deg Set.univ γ f) :\n    ∃ R : 𝓓'((⊤ : Opens (Fin d → ℝ)), ℝ), HasReconstructionBound s r P γ f R :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [31]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

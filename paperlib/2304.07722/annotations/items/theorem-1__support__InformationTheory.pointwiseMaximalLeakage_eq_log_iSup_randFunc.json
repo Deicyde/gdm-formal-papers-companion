@@ -1,0 +1,51 @@
+{
+  "id": "theorem-1",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…Saeidian et al. 2023, Eq. (1) & Theorem 1): for any finite prior `pX`, nonnegative kernel `P`, and outcome `y` with $P_Y(y)…” (annotations/PaperLib/InformationTheory/DifferentialPrivacy/PointwiseMaximalLeakage.jsonl, line 2) GDM relates the paper to it by narrowMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.50673, 0.54315, 0.42937, 0.01504]
+      },
+      "title": "Theorem 1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "InformationTheory.pointwiseMaximalLeakage_eq_log_iSup_randFunc",
+        "module": "PaperLib.InformationTheory.DifferentialPrivacy.PointwiseMaximalLeakage"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InformationTheory.pointwiseMaximalLeakage_eq_log_iSup_randFunc"
+          },
+          "destination": {
+            "fragment": "L716-L738"
+          },
+          "snippet": {
+            "line": 716,
+            "text": "theorem pointwiseMaximalLeakage_eq_log_iSup_randFunc [Fintype X]\n    {pX : X → ℝ} {P : X → Y → ℝ} {y : Y} (hpX : IsProbDist pX) (hP : ∀ x y, 0 ≤ P x y)\n    (hy : 0 < outputMarginal pX P y) :\n    pointwiseMaximalLeakage pX P y =\n      Real.log (⨆ (p : Σ k : ℕ, {K : X → Fin (k + 1) → ℝ // IsDiscreteMarkovKernel K}),\n        pmlRandFuncRatio pX P y p.2.1) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

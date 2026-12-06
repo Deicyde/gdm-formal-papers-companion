@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 3” (annotations/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/LinearRate.jsonl, line 2) GDM's docstring says: “…Mokhtari–Eisen–Ribeiro Lemma 3**: local $R$-linear convergence of cyclic IQN, uniform positive-definiteness and weighted Frobenius stability, uniform operator-norm bounds…” (annotations/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/LinearRate.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.mokhtari_lemma3",
+        "module": "PaperLib.Optimization.FirstOrder.IncrementalQuasiNewton.LinearRate"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.mokhtari_lemma3"
+          },
+          "destination": {
+            "fragment": "L784-L1088"
+          },
+          "snippet": {
+            "line": 784,
+            "text": "theorem mokhtari_lemma3 {m : ℕ} (hm : 0 < m)\n    {ι : Type*} [Fintype ι] [DecidableEq ι]\n    {fGrad : Fin m → EuclideanSpace ℝ ι → EuclideanSpace ℝ ι}\n    {fHess : Fin m → EuclideanSpace ℝ ι → Matrix ι ι ℝ}\n    {ω_star : EuclideanSpace ℝ ι} {μ L₁ L₂ : ℝ}\n    (hμ : 0 < μ) (hL₁ : 0 < L₁) (hL₂ : 0 < L₂)\n    (hstat : ∑ i : Fin m, fGrad i ω_star = 0)\n    (hderiv : ∀ i : Fin m, ∀ x : EuclideanSpace ℝ ι,\n      HasFDerivAt (fGrad i) (Matrix.toEuclideanCLM (𝕜 := ℝ) (fHess i x)) x)\n    (hH_pd : ∀ i : Fin m, (fHess i ω_star).PosDef)\n    (hH_lo : ∀ i : Fin m, ∀ v : ι → ℝ, μ * (v ⬝ᵥ v) ≤ v ⬝ᵥ ((fHess i ω_star) *ᵥ v))\n    (hH_up : ∀ i : Fin m, ∀ v : ι → ℝ, v ⬝ᵥ ((fHess i ω_star) *ᵥ v) ≤ L₁ * (v ⬝ᵥ v))\n    (hHess_lip : ∀ i : Fin m, ∀ x y : EuclideanSpace ℝ ι,\n      ‖Matrix.toEuclideanCLM (𝕜 := ℝ) (fHess i x - fHess i y)‖ ≤ L₂ * ‖x - y‖)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/title; box by printed label (label)"
+      }
+    }
+  }
+}

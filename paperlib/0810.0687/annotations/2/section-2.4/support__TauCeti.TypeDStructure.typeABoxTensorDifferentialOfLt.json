@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 2, §2.4” (annotations/PaperLib/LowDimTopology/Bordered/TypeA/Basic.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.TypeDStructure.typeABoxTensorDifferentialOfLt",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeA.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.TypeDStructure.typeABoxTensorDifferentialOfLt",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L366-L369",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/TypeA/Basic.lean"
+          },
+          "snippet": {
+            "line": 366,
+            "text": "noncomputable def typeABoxTensorDifferentialOfLt {h : X → ℕ}\n    (hh : ∀ x y, N.coeff x y ≠ 0 → h x < h y) : N.boxTensor M →ₗ[R] N.boxTensor M :=\n  (N.typeABoxDifferential Mm).restrict fun _ ↦\n    N.typeABoxDifferential_mem_boxTensor_of_lt Mm hι hM hh"
+          }
+        }
+      }
+    }
+  ]
+}

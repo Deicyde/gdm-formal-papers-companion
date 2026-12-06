@@ -1,0 +1,53 @@
+{
+  "id": "conjecture-5.1",
+  "kind": "conjecture",
+  "note": "GDM's docstring says: “…Tringali and Wen, 2026, Conjecture 5.1): every additive automorphism of the large power monoid $\\mathcal{P}(\\mathbb{Z})$ is inner, and every additive automorphism of the reduced…” (annotations/PaperLib/Algebra/Group/Pointwise/PowerMonoid/Automorphism.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.11547, 0.70206, 0.76906, 0.07845]
+      },
+      "title": "Conjecture 5.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "conjecture-5.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "AddPowerSemigroup.ConjectureA",
+        "module": "PaperLib.Algebra.Group.Pointwise.PowerMonoid.Automorphism"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddPowerSemigroup.ConjectureA",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L474-L476",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/Group/Pointwise/PowerMonoid/Automorphism.lean"
+          },
+          "snippet": {
+            "line": 474,
+            "text": "def ConjectureA : Prop :=\n  (∀ f : AddAut (AddPowerSemigroup ℤ), AddPowerSemigroup.IsInnerAut f) ∧\n    (∀ f : AddAut (ReducedAddPowerMonoid ℤ), ReducedAddPowerMonoid.IsInnerAut f)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

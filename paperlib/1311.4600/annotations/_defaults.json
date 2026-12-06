@@ -1,0 +1,80 @@
+{
+  "id": "proposition-4.3",
+  "kind": "proposition",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Maynard 2015, Prop. 4.3).” (annotations/PaperLib/NumberTheory/Pretentious/MaynardTaoCore/MaynardVariationalSieve.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1311.4600v3",
+    "version": "v3",
+    "location": {
+      "page": 6,
+      "rect": [0.13341, 0.45764, 0.75336, 0.07205]
+    },
+    "title": "Proposition 4.3",
+    "sha256": "dce1a7a03004186f7116efe64c1c62f0792db973cce4208ac1bfb5050d63cda9",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.4007/annals.2015.181.1.7",
+      "URL": "https://arxiv.org/abs/1311.4600v3",
+      "author": [
+        {
+          "family": "Maynard",
+          "given": "James"
+        }
+      ],
+      "container-title": "Annals of Mathematics",
+      "id": "arxiv-1311.4600v3",
+      "issued": {
+        "date-parts": [
+          [2014]
+        ]
+      },
+      "title": "Small gaps between primes"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1311.4600v3",
+      "openalex": "W2106210395"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 270120,
+        "physical_page_count": 25,
+        "region": "proposition-4.3@0",
+        "source_id": "arxiv-1311.4600v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumberTheory/Pretentious/MaynardTaoCore/MaynardVariationalSieve.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

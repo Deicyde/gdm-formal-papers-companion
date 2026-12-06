@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…R. Liu, N. X. Truong, L. Xiao, and B. Zhao, \"A local analogue of the ghost conjecture of Bergdall–Pollack\", *Peking Math. J.* **7** (2024), 247–344, Propositions 4.11 and 4.28.” (annotations/PaperLib/NumberTheory/ModularForms/GhostSeriesPillars.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ModularForm.GhostSeries.ltxz_ghost_degree_and_gouvea_bound",
+        "module": "PaperLib.NumberTheory.ModularForms.GhostSeriesPillars"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ModularForm.GhostSeries.ltxz_ghost_degree_and_gouvea_bound"
+          },
+          "destination": {
+            "fragment": "L764-L778",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumberTheory/ModularForms/GhostSeriesPillars.lean"
+          },
+          "snippet": {
+            "line": 764,
+            "text": "theorem ltxz_ghost_degree_and_gouvea_bound\n    (p : ℕ) [Fact p.Prime] {a s : ℕ} (hp : 7 ≤ p) (ha1 : 1 ≤ a) (ha2 : a ≤ p - 4)\n    (hs : s < p - 1) :\n    (StrictMono fun n : ℕ ↦\n      ((ghostCoeffPoly p a s (n + 1)).natDegree : ℤ) - (ghostCoeffPoly p a s n).natDegree) ∧\n    (∀ n : ℕ, 1 ≤ n → ((ghostCoeffPoly p a s n).natDegree = 0 ↔ s = 0 ∧ n = 1)) ∧\n    (∀ k_bullet i : ℕ, (i : ℤ) < unramifiedClassicalRank p a s k_bullet →\n      ghostClassicalSlope p a s (ghostWeight p a s k_bullet : ℤ) i ≤\n        ((((ghostWeight p a s k_bullet : ℤ) - 1 -\n          min ((a : ℤ) + 1) ((p : ℤ) - 2 - (a : ℤ))) / ((p : ℤ) + 1) : ℤ) : ℝ)) :="
+          }
+        }
+      }
+    }
+  ]
+}

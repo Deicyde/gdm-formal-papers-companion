@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Proposition 9.3, degree-2 interior-branch tree-extension reduction with leaf endpoint)” (annotations/PaperLib/Algebra/ClusterAlgebra/Deg2BranchZero.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.mem_treeBranch_of_ne_deg2_path",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Deg2BranchZero"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.mem_treeBranch_of_ne_deg2_path",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L377-L404",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Deg2BranchZero.lean"
+          },
+          "snippet": {
+            "line": 377,
+            "text": "theorem mem_treeBranch_of_ne_deg2_path {V : Type*} {T : SimpleGraph V} (hTree : T.IsTree)\n    {m : ℕ} (p : Fin (m + 1) → V) (hp_inj : Function.Injective p)\n    (hstep : ∀ i : Fin m, T.Adj (p i.castSucc) (p i.succ))\n    {j : Fin (m + 1)} (hj0 : 0 < j.val) (hjm : j.val < m) :\n    p j ∉ treeBranch T (p ⟨1, by omega⟩) (p ⟨0, by omega⟩) ∧\n    p j ∉ treeBranch T (p ⟨m - 1, by omega⟩) (p ⟨m, by omega⟩) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

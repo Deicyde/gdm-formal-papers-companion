@@ -1,0 +1,78 @@
+{
+  "id": "lemma-3.1",
+  "kind": "lemma",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2312.17097v1",
+    "version": "v1",
+    "location": {
+      "page": 8,
+      "rect": [0.11771, 0.24703, 0.7657, 0.15756]
+    },
+    "title": "Lemma 3.1",
+    "sha256": "298c9f1e760982cd7cb5e2fcf07a8a96a1cd11cb997823071b7e8381a738f599",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1109/tit.2024.3402171",
+      "URL": "https://arxiv.org/abs/2312.17097v1",
+      "author": [
+        {
+          "family": "Tamo",
+          "given": "Itzhak"
+        }
+      ],
+      "container-title": "IEEE Transactions on Information Theory",
+      "id": "arxiv-2312.17097v1",
+      "issued": {
+        "date-parts": [
+          [2024]
+        ]
+      },
+      "title": "Tighter List-Size Bounds for List-Decoding and Recovery of Folded Reed-Solomon and Multiplicity Codes"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2312.17097v1",
+      "openalex": "W4396950002"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 266305,
+        "physical_page_count": 19,
+        "region": "lemma-3.1@0",
+        "source_id": "arxiv-2312.17097v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/InformationTheory/Coding/ListRecovery.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

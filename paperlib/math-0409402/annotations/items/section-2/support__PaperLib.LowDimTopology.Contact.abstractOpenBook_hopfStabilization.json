@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2 (stabilization does not change the manifold)” (annotations/PaperLib/LowDimTopology/Contact/BennequinGirouxOpenBook/OpenBookStabilization.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.LowDimTopology.Contact.abstractOpenBook_hopfStabilization",
+        "module": "PaperLib.LowDimTopology.Contact.BennequinGirouxOpenBook.OpenBookStabilization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.LowDimTopology.Contact.abstractOpenBook_hopfStabilization",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1427-L1488"
+          },
+          "snippet": {
+            "line": 1427,
+            "text": "theorem abstractOpenBook_hopfStabilization :\n    (∀ {g k : ℕ} (OB : AbstractOpenBook g k) (s : HopfStabilizationSign)\n        (w₀ : AnchoredWord (2 * g + k))\n        (h_disj : ∀ j : Fin k,\n          dehnTwistShear s\n              (TauCeti.KnotTheory.seifertIntersection OB.seifertMatrix *ᵥ\n                Multiplicative.toAdd (freeGroupAb (2 * g + k) w₀.toWord))\n              w₀ 0 (FreeGroup.map Fin.castSucc (OB.boundaryLoops j)) =\n            FreeGroup.map Fin.castSucc (OB.boundaryLoops j)),\n      let OB' := hopfStabilizationSameBoundary OB s w₀ h_disj\n      Nonempty (abstractOpenBookPi1 OB' ≃* abstractOpenBookPi1 OB) ∧\n        OB'.boundaryCount = OB.boundaryCount + 1 ∧\n        OB'.eulerChar = OB.eulerChar - 1 ∧\n        abstractOpenBookSeifertDet OB' = abstractOpenBookSeifertDet OB * s.selfLinking) ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

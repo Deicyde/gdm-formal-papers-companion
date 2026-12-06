@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.dist_disjointnessGraph_le_two_mul_log_add_two",
+        "module": "PaperLib.LowDimTopology.Hyperbolic.CurveGraph"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.dist_disjointnessGraph_le_two_mul_log_add_two",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L344-L350"
+          },
+          "snippet": {
+            "line": 344,
+            "text": "theorem dist_disjointnessGraph_le_two_mul_log_add_two {V : Type*} {inter : V → V → ℕ}\n    [hH : IsHempelIntersection inter] {α β : V} (h : 1 ≤ inter α β) :\n    (disjointnessGraph inter hH.symm).dist α β ≤ 2 * Nat.log 2 (inter α β) + 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

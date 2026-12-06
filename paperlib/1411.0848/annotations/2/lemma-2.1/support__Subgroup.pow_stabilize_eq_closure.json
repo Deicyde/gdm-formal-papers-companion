@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Subgroup.pow_stabilize_eq_closure",
+        "module": "PaperLib.GroupTheory.SubsetProduct.Eberhard"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Subgroup.pow_stabilize_eq_closure"
+          },
+          "destination": {
+            "fragment": "L131-L139"
+          },
+          "snippet": {
+            "line": 131,
+            "text": "theorem pow_stabilize_eq_closure (h1 : (1 : G) ∈ X) (hsym : X⁻¹ = X) {k : ℕ}\n    (hstab : X ^ (k + 1) ⊆ X ^ k) : (closure X : Set G) = X ^ k := by"
+          }
+        }
+      }
+    }
+  ]
+}

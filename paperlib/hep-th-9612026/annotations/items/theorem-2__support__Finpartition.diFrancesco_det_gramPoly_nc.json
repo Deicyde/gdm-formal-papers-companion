@@ -1,0 +1,51 @@
+{
+  "id": "theorem-2",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…Francesco, *Comm. Math. Phys.* 191 (1998), 543–583, Theorem 2;…” (annotations/PaperLib/Order/Partition/MeanderDeterminant.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.11438, 0.09343, 0.77124, 0.11279]
+      },
+      "title": "Theorem 2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Finpartition.diFrancesco_det_gramPoly_nc",
+        "module": "PaperLib.Order.Partition.MeanderDeterminant"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Finpartition.diFrancesco_det_gramPoly_nc"
+          },
+          "destination": {
+            "fragment": "L877-L934"
+          },
+          "snippet": {
+            "line": 877,
+            "text": "theorem diFrancesco_det_gramPoly_nc (k : ℕ) :\n    ((gramPolyMatrix ℤ (ncFinset k)).det.comp (X ^ 2)) *\n        ∏ r ∈ Icc 1 k, (chebyshevP ℤ r) ^ (-meanderD k r).toNat =\n      X ^ (blockExcessSum k (ncFinset k)).toNat *\n        ∏ r ∈ Icc 1 k, (chebyshevP ℤ r) ^ (meanderD k r).toNat := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

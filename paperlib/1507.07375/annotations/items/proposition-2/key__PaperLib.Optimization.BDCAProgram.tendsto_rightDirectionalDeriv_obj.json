@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Aragón Artacho–Fleming–Vuong (2018), Proposition 2(ii))**: at $y = P.\\mathrm{subproblemMin}(u)$ along any direction $d$, the right-hand difference quotient of $z \\mapsto (P.\\mathrm{obj}(z)).\\mat…” (annotations/PaperLib/Optimization/Nonconvex/DCProgramming/BDCA.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Optimization.BDCAProgram.tendsto_rightDirectionalDeriv_obj",
+        "module": "PaperLib.Optimization.Nonconvex.DCProgramming.BDCA"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Optimization.BDCAProgram.tendsto_rightDirectionalDeriv_obj"
+          },
+          "destination": {
+            "fragment": "L792-L818"
+          },
+          "snippet": {
+            "line": 792,
+            "text": "theorem BDCAProgram.tendsto_rightDirectionalDeriv_obj {u : H} (d : H) :\n    Tendsto\n      (fun t : ℝ ↦ ((P.obj (P.subproblemMin u + t • d)).toReal -\n        (P.obj (P.subproblemMin u)).toReal) / t)\n      (𝓝[>] 0)\n      (𝓝 (⟪P.gradG (P.subproblemMin u), d⟫_ℝ -\n        TauCeti.rightDirDerivOn (fun z ↦ (P.h z).toReal) P.U (P.subproblemMin u) d)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

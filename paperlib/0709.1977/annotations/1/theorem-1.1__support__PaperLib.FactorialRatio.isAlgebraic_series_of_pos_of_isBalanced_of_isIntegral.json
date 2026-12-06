@@ -1,0 +1,92 @@
+{
+  "id": "theorem-1.1",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…J. W. Bober, *Factorial ratios, hypergeometric series, and a family of step functions*, J. Lond. Math. Soc. (2) 79 (2009), no. 2, 422–444, Theorem 1.1 (DOI: 10.1112/jlms/jdn078).…” (annotations/PaperLib/NumberTheory/Transcendental/Hypergeometric/RodriguezVillegas.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/0709.1977v1",
+      "version": "v1",
+      "location": {
+        "page": 2,
+        "rect": [0.2037, 0.26263, 0.59259, 0.17677]
+      },
+      "title": "Theorem 1.1",
+      "sha256": "5f3cb3b1e7f74b791608669ce22a6d07ab51faac68436d806c9b329c9abf3201",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1112/jlms/jdn078",
+        "URL": "https://arxiv.org/abs/0709.1977v1",
+        "author": [
+          {
+            "family": "Bober",
+            "given": "Jonathan W."
+          }
+        ],
+        "container-title": "Journal of the London Mathematical Society",
+        "id": "arxiv-0709.1977v1",
+        "issued": {
+          "date-parts": [
+            [2009]
+          ]
+        },
+        "title": "Factorial ratios, hypergeometric series, and a family of step functions"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:0709.1977v1",
+        "doi": "10.1112/jlms/jdn078",
+        "openalex": "W2095669254"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 251110,
+          "physical_page_count": 23,
+          "region": "theorem-1.1@0",
+          "source_id": "arxiv-0709.1977v1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "PaperLib.FactorialRatio.isAlgebraic_series_of_pos_of_isBalanced_of_isIntegral",
+        "module": "PaperLib.NumberTheory.Transcendental.Hypergeometric.RodriguezVillegas"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.FactorialRatio.isAlgebraic_series_of_pos_of_isBalanced_of_isIntegral",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1235-L1245",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumberTheory/Transcendental/Hypergeometric/RodriguezVillegas.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 1235,
+            "text": "theorem isAlgebraic_series_of_pos_of_isBalanced_of_isIntegral {ℓ : ℕ}\n    {c : Fin ℓ → ℕ} {d : Fin (ℓ + 1) → ℕ}\n    (hc : ∀ i, 0 < c i) (hd : ∀ j, 0 < d j)\n    (hb : IsBalanced c d) (hi : IsIntegral c d) :\n    IsAlgebraic ℚ[X] (series c d) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "lemma-4.2",
+  "kind": "lemma",
+  "note": "GDM's docstring says: “…Marquis–Sabok, Lemma 4.2): for every $\\xi \\in \\Xi(\\eta)$, a vertex `y` belongs to $Q(x, \\xi)$ if and only if $\\xi(y)…” (annotations/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/CombGeodesicRay/Basic.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.1491, 0.52139, 0.70291, 0.06735]
+      },
+      "title": "Lemma 4.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-4.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.mem_combSector_iff_horofunction",
+        "module": "PaperLib.GroupTheory.HyperbolicProjectionHierarchy.CombGeodesicRay.Basic"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.mem_combSector_iff_horofunction"
+          },
+          "destination": {
+            "fragment": "L1342-L1400",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/CombGeodesicRay/Basic.lean"
+          },
+          "snippet": {
+            "line": 1342,
+            "text": "theorem mem_combSector_iff_horofunction {ν : ℕ} (hrips : Γ.IsRipsHyperbolicWith ν) (o x : V)\n    {η : @Metric.GromovBoundary V hrips.connected.metricSpace.toPseudoMetricSpace o\n      hrips.isGromovHyperbolic}\n    {ξ : @Metric.HorofunctionCompactification V\n      hrips.connected.metricSpace.toPseudoMetricSpace o}\n    (hξ : ξ ∈ horoLimitSet hrips o η) (y : V) :\n    y ∈ combSector hrips o x η ξ ↔ ξ.1 y - ξ.1 x = -(Γ.dist x y : ℝ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

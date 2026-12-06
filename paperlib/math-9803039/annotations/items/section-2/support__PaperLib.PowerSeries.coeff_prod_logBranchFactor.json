@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.PowerSeries.coeff_prod_logBranchFactor",
+        "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.PowerSeries.coeff_prod_logBranchFactor",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L280-L369"
+          },
+          "snippet": {
+            "line": 280,
+            "text": "theorem coeff_prod_logBranchFactor (L : Rˣ) {J : Finset I} {N : I → ℕ}\n    (hN : ∀ i ∈ J, 0 < N i) (ν : I → ℕ) (m : ℕ) :\n    PowerSeries.coeff m (∏ i ∈ J, logBranchFactor L (N i) (ν i)) =\n      ∑ k ∈ interiorContactFinset J N m, ∏ i ∈ J, ((↑L⁻¹ : R) ^ (ν i)) ^ (k i) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "lemma-3.4",
+  "kind": "lemma",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1208.1954v3",
+    "version": "v3",
+    "location": {
+      "page": 13,
+      "rect": [0.2037, 0.67424, 0.59259, 0.09428]
+    },
+    "title": "Lemma 3.4",
+    "sha256": "ba585912fd1aaee848e8d557a1f25a1465c6d6c032a2c3c39980ec290ecaed1e",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1090/s0894-0347-2014-00810-9",
+      "URL": "https://arxiv.org/abs/1208.1954v3",
+      "author": [
+        {
+          "family": "Bate",
+          "given": "David"
+        }
+      ],
+      "container-title": "Journal of the American Mathematical Society",
+      "id": "arxiv-1208.1954v3",
+      "issued": {
+        "date-parts": [
+          [2014]
+        ]
+      },
+      "title": "Structure of measures in Lipschitz differentiability spaces"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1208.1954v3",
+      "openalex": "W1973507952"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 618855,
+        "physical_page_count": 61,
+        "region": "lemma-3.4@0",
+        "source_id": "arxiv-1208.1954v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/Geometric/LipschitzDifferentiability.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [13]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

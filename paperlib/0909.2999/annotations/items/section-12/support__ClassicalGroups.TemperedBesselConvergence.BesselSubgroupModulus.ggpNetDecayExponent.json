@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClassicalGroups.TemperedBesselConvergence.BesselSubgroupModulus.ggpNetDecayExponent",
+        "module": "PaperLib.RepresentationTheory.ClassicalGroups.TemperedBesselConvergence.BesselSubgroupModulus"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClassicalGroups.TemperedBesselConvergence.BesselSubgroupModulus.ggpNetDecayExponent",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L627-L629"
+          },
+          "snippet": {
+            "line": 627,
+            "text": "noncomputable def ggpNetDecayExponent (m k : ℕ) {r : ℕ} (lam : Fin r → ℤ) : ℝ :=\n  xiDecayExponent m lam + xiDecayExponent (m + 2 * k + 1) lam -\n    besselUnipotentHalfModulus k lam - cartanHaarExponent m lam"
+          }
+        }
+      }
+    }
+  ]
+}

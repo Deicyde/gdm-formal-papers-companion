@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.IsNormalizedSchroedingerPair.oscillation_and_deriv_bounds_of_compact",
+        "module": "PaperLib.MeasureTheory.OptimalTransport.EntropicPotentialBounds"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.IsNormalizedSchroedingerPair.oscillation_and_deriv_bounds_of_compact"
+          },
+          "destination": {
+            "fragment": "L635-L660"
+          },
+          "snippet": {
+            "line": 635,
+            "text": "theorem IsNormalizedSchroedingerPair.oscillation_and_deriv_bounds_of_compact\n    {d : ℕ} (k : ℕ) :\n    ∃ C : ℝ, 0 < C ∧\n      ∀ {Ω : Set (EuclideanSpace ℝ (Fin d))}, IsCompact Ω → Ω.Nonempty →\n      ∀ {P Q : Measure (EuclideanSpace ℝ (Fin d))} [IsProbabilityMeasure P]\n        [IsProbabilityMeasure Q], P Ωᶜ = 0 → Q Ωᶜ = 0 →\n      ∀ {f g : EuclideanSpace ℝ (Fin d) → ℝ}, IsNormalizedSchroedingerPair 1 P Q f g →\n        ContDiff ℝ (⊤ : ℕ∞) f ∧ ContDiff ℝ (⊤ : ℕ∞) g ∧\n        (∀ x ∈ convexHull ℝ Ω, ∀ x' ∈ convexHull ℝ Ω,\n          |f x - f x'| ≤ Metric.diam Ω * ‖x - x'‖ ∧\n          |g x - g x'| ≤ Metric.diam Ω * ‖x - x'‖) ∧\n        (∀ x ∈ convexHull ℝ Ω,\n          |f x| ≤ (3 / 2 : ℝ) * Metric.diam Ω ^ 2 ∧\n          |g x| ≤ (3 / 2 : ℝ) * Metric.diam Ω ^ 2) ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

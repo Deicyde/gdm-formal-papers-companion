@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.closedHypoInt",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.FujitaBrunnMinkowski"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.closedHypoInt",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L140-L142"
+          },
+          "snippet": {
+            "line": 140,
+            "text": "@[expose] def closedHypoInt (L : NormFilteredGradedAlgebra K A) {d : ℕ}\n    (v : AdmissibleFlagValuation K A d) : Set ((Fin d → ℝ) × ℝ) :=\n  {p | p.1 ∈ interior (L.okounkovBody v) ∧ 0 < p.2 ∧ p.2 ≤ L.concaveTransformReal v p.1}",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.one_le_measure_vadd_neg_supportFaceSet_of_weaklyTilesComplementWith",
+        "module": "PaperLib.Analysis.Fourier.SpectralMeasure.WeakTilingPolytope"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.one_le_measure_vadd_neg_supportFaceSet_of_weaklyTilesComplementWith"
+          },
+          "destination": {
+            "fragment": "L639-L855"
+          },
+          "snippet": {
+            "line": 639,
+            "text": "theorem one_le_measure_vadd_neg_supportFaceSet_of_weaklyTilesComplementWith {d : ℕ}\n    {Ω : Set (EuclideanSpace ℝ (Fin d))} {μ : Measure (EuclideanSpace ℝ (Fin d))}\n    (hconv : Convex ℝ Ω) (hcomp : IsCompact Ω) (hint : (interior Ω).Nonempty)\n    (hwt : WeaklyTilesComplementWith Ω μ)\n    {x u : EuclideanSpace ℝ (Fin d)} (hx : x ∈ frontier Ω)\n    (hu_norm : ‖u‖ = 1) (hu_mem : u ∈ _root_.Convex.normalCone Ω {x})\n    (hu_uniq : ∀ v : EuclideanSpace ℝ (Fin d),\n      ‖v‖ = 1 → v ∈ _root_.Convex.normalCone Ω {x} → v = u) :\n    1 ≤ μ (x +ᵥ (-_root_.Convex.supportFaceSet Ω (-u))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

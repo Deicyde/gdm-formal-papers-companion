@@ -1,0 +1,25 @@
+{
+  "note": "GDM's annotation names the part as: “Appendix A, Lemma 6.1” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/DerivativeFourier.jsonl, line 5) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.realGowersNorm_three_pow_eight_eq_expect_sum_pow_four",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.DerivativeFourier"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.realGowersNorm_three_pow_eight_eq_expect_sum_pow_four"
+          },
+          "destination": {
+            "fragment": "L517-L527"
+          },
+          "snippet": {
+            "line": 517,
+            "text": "theorem realGowersNorm_three_pow_eight_eq_expect_sum_pow_four {n : ℕ}\n    (f : (Fin n → ZMod 2) → ℝ) :\n    realGowersNorm 3 f ^ 8 =\n      𝔼 y : Fin n → ZMod 2, ∑ α : Fin n → ZMod 2, f2Fourier (f2Deriv y f) α ^ 4 := by"
+          }
+        }
+      }
+    }
+  ]
+}

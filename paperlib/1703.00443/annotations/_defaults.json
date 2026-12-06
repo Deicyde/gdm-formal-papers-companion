@@ -1,0 +1,81 @@
+{
+  "id": "equation-6",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…Amos & Kolter 2017, Eq. (6))…” (annotations/PaperLib/Optimization/NonlinearProgramming/QuadraticSensitivity.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1703.00443v5",
+    "version": "v5",
+    "location": {
+      "page": 3,
+      "rect": [0.49891, 0.66077, 0.38889, 0.0665]
+    },
+    "title": "(6)",
+    "sha256": "9a86805aa1bf2adb6fbc4a8609d266b99d7f4cb2fa0b4ebaae58cb6034b5b1cf",
+    "citation": {
+      "type": "manuscript",
+      "URL": "https://arxiv.org/abs/1703.00443v5",
+      "author": [
+        {
+          "family": "Amos",
+          "given": "Brandon"
+        },
+        {
+          "family": "Kolter",
+          "given": "J. Zico"
+        }
+      ],
+      "id": "arxiv-1703.00443v5",
+      "issued": {
+        "date-parts": [
+          [2017]
+        ]
+      },
+      "title": "OptNet: Differentiable Optimization as a Layer in Neural Networks"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1703.00443v5",
+      "openalex": "W2592457170"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 970789,
+        "physical_page_count": 13,
+        "region": "equation-6@0",
+        "source_id": "arxiv-1703.00443v5"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "def"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Optimization/NonlinearProgramming/QuadraticSensitivity.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (equation number)"
+      }
+    }
+  }
+}

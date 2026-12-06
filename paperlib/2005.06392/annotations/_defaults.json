@@ -1,0 +1,79 @@
+{
+  "kind": "lemma",
+  "note": "GDM's docstring says: “…Mei et al., 2020, Lemmas 7 and 14).” (annotations/PaperLib/Probability/Decision/MarkovDecisionProcess/SoftmaxPolicyGradient.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2005.06392v3",
+    "version": "v3",
+    "sha256": "5afa9725299089f7aa087d0c7448d67249ae55a4195154c9d0211a128fcd6f54",
+    "citation": {
+      "type": "article",
+      "URL": "https://arxiv.org/abs/2005.06392v3",
+      "author": [
+        {
+          "family": "Mei",
+          "given": "Jincheng"
+        },
+        {
+          "family": "Xiao",
+          "given": "Chenjun"
+        },
+        {
+          "family": "Szepesvari",
+          "given": "Csaba"
+        },
+        {
+          "family": "Schuurmans",
+          "given": "Dale"
+        }
+      ],
+      "id": "arxiv-2005.06392v3",
+      "issued": {
+        "date-parts": [
+          [2020]
+        ]
+      },
+      "title": "On the Global Convergence Rates of Softmax Policy Gradient Methods"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2005.06392v3",
+      "openalex": "W3024652448"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 2493576,
+        "physical_page_count": 65,
+        "source_id": "arxiv-2005.06392v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Probability/Decision/MarkovDecisionProcess/SoftmaxPolicyGradient.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

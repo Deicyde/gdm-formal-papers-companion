@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5: Hit-increasing subsets, canonical Vietoris multirelation, and monotone Lower-Vietoris families” (annotations/PaperLib/Order/Lattice/MonotoneSemilatticeVietoris.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Order.relHitImage",
+        "module": "PaperLib.Order.Lattice.MonotoneSemilatticeVietoris"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Order.relHitImage",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L68-L69"
+          },
+          "snippet": {
+            "line": 68,
+            "text": "def relHitImage {X : Type*} [TopologicalSpace X] (M : MSpace X) (Y : Set X) : Set (Set X) :=\n  {Z ∈ subbasicIntersections M.toSSpace.subbase | ∃ y ∈ Y, (y, Z) ∈ M.rel}"
+          }
+        }
+      }
+    }
+  ]
+}

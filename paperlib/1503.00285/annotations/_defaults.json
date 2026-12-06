@@ -1,0 +1,73 @@
+{
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1503.00285v6",
+    "version": "v6",
+    "sha256": "7343335619b54a024c10b14e4a89746f333d4187e225089e7207480732515e48",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1093/imrn/rnx135",
+      "URL": "https://arxiv.org/abs/1503.00285v6",
+      "author": [
+        {
+          "family": "Demonet",
+          "given": "Laurent"
+        },
+        {
+          "family": "Iyama",
+          "given": "Osamu"
+        },
+        {
+          "family": "Jasso",
+          "given": "Gustavo"
+        }
+      ],
+      "container-title": "International Mathematics Research Notices",
+      "id": "arxiv-1503.00285v6",
+      "issued": {
+        "date-parts": [
+          [2019]
+        ]
+      },
+      "title": "τ-tilting finite algebras, bricks, and g-vectors"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1503.00285v6",
+      "openalex": "W2733449447"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 334726,
+        "physical_page_count": 29,
+        "source_id": "arxiv-1503.00285v6"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

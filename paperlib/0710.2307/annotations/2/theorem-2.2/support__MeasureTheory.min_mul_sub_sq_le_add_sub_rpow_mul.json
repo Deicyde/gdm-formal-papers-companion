@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.min_mul_sub_sq_le_add_sub_rpow_mul",
+        "module": "PaperLib.MeasureTheory.Integral.HolderStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.min_mul_sub_sq_le_add_sub_rpow_mul"
+          },
+          "destination": {
+            "fragment": "L121-L132"
+          },
+          "snippet": {
+            "line": 121,
+            "text": "theorem min_mul_sub_sq_le_add_sub_rpow_mul {α s t : ℝ}\n    (hα₀ : 0 < α) (hα₁ : α < 1) (hs : 0 ≤ s) (ht : 0 ≤ t) :\n    min α (1 - α) * (s - t) ^ 2 ≤\n      α * s ^ 2 + (1 - α) * t ^ 2 - s ^ (2 * α) * t ^ (2 * (1 - α)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Submodule.isGradedSubmodule_bot",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Submodule.isGradedSubmodule_bot",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L730-L731"
+          },
+          "snippet": {
+            "line": 730,
+            "text": "@[simp] theorem isGradedSubmodule_bot (grad : ℕ → Submodule K M) :\n    IsGradedSubmodule grad (⊥ : Submodule K M) := bot_le"
+          }
+        }
+      }
+    }
+  ]
+}

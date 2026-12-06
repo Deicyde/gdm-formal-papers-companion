@@ -1,0 +1,54 @@
+{
+  "id": "section-2.4",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “Section 2.4, spectral-to-edge lower bound” (annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/InducedStability.jsonl, line 2) GDM relates the paper to it by broadMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.11438, 0.71212, 0.74837, 0.01936]
+      },
+      "title": "Section 2.4",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-2.4@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.CliqueFree.card_edgeFinset_ge_of_adjSpectralRadius_ge",
+        "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.InducedStability"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.CliqueFree.card_edgeFinset_ge_of_adjSpectralRadius_ge",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L861-L892",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/InducedStability.lean"
+          },
+          "snippet": {
+            "line": 861,
+            "text": "theorem CliqueFree.card_edgeFinset_ge_of_adjSpectralRadius_ge {V : Type*} [Fintype V]\n    {G : SimpleGraph V} [DecidableRel G.Adj] {r : ℕ} (hr : 2 ≤ r) {α : ℝ}\n    (hα_ub : α ≤ 1 - 1 / (r : ℝ)) (hcf : G.CliqueFree (r + 1))\n    (hμ : (1 - 1 / (r : ℝ) - α) * (Fintype.card V : ℝ) ≤ G.adjSpectralRadius) :\n    (((r : ℝ) - 1) / (2 * r) - α) * (Fintype.card V : ℝ) ^ 2 ≤ #G.edgeFinset := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

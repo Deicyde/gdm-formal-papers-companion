@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.IsSingularAt",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.IsSingularAt",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L801-L801"
+          },
+          "snippet": {
+            "line": 801,
+            "text": "def IsSingularAt (γ : RawChain X n) (i : Fin (n + 1)) : Prop := ¬ IsSmoothAt γ i"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Geometry.barycentric_mesh_shrink_star_subset_simplex",
+        "module": "PaperLib.Geometry.Orbifold.Bundle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Geometry.barycentric_mesh_shrink_star_subset_simplex"
+          },
+          "destination": {
+            "fragment": "L1365-L1378"
+          },
+          "snippet": {
+            "line": 1365,
+            "text": "theorem barycentric_mesh_shrink_star_subset_simplex\n    {ι : Type*} (V_cov : ι → Set (⊤ : AbstractSimplicialComplex (Fin 2)).Realization)\n    (hopen : ∀ i, IsOpen (V_cov i)) (hcover : ⋃ i, V_cov i = Set.univ) :\n    ∃ (W : Type) (K_m : AbstractSimplicialComplex W),\n      (∀ σ ∈ K_m, σ.card ≤ 2) ∧\n      ∃ p : C((⊤ : AbstractSimplicialComplex (Fin 2)).Realization,\n          (TauCeti.PreAbstractSimplicialComplex.barycentricSubdivision\n            K_m.toPreAbstractSimplicialComplex).Realization),\n        ∀ σ : TauCeti.SetLike.Face K_m.toPreAbstractSimplicialComplex,\n          ∃ i : ι, p ⁻¹' (TauCeti.PreAbstractSimplicialComplex.barycentricSubdivision\n            K_m.toPreAbstractSimplicialComplex).openStarRealization σ ⊆ V_cov i :="
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "theorem-8.1",
+  "kind": "theorem",
+  "note": "GDM's annotation names the part as: “Appendix A & Appendix C.3, Theorem 8.1 (Affine homomorphism extraction)” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/BoundedTorsionFreiman.jsonl, line 5) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 24,
+        "rect": [0.11438, 0.60017, 0.74183, 0.15236]
+      },
+      "title": "Theorem 8.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-8.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.exists_affine_linearMap_of_additive_triples",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.BoundedTorsionFreiman"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.exists_affine_linearMap_of_additive_triples",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L702-L770",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Additive/QuadraticFourier/BoundedTorsionFreiman.lean"
+          },
+          "snippet": {
+            "line": 702,
+            "text": "theorem exists_affine_linearMap_of_additive_triples {p : ℕ} [Fact p.Prime]\n    {V W : Type*} [AddCommGroup V] [Module (ZMod p) V] [Fintype V] [DecidableEq V]\n    [AddCommGroup W] [Module (ZMod p) W] [DecidableEq W]\n    (A : Finset V) (φ : V → W) {β : ℝ} (hβ_pos : 0 < β) (hβ_le : β ≤ 1)\n    (htriples : β * (Fintype.card V : ℝ) ^ 2 ≤\n      (#((A ×ˢ A).filter fun q ↦ q.1 + q.2 ∈ A ∧ φ q.1 + φ q.2 = φ (q.1 + q.2)) : ℝ)) :\n    ∃ (D : V →ₗ[ZMod p] W) (z : W),\n      β ^ 3 / (4 * ((4096 / β ^ 8) ^ 2) ^ 2 * (p : ℝ) ^ ⌊((4096 / β ^ 8) ^ 2) ^ 4⌋₊) *\n          (Fintype.card V : ℝ) ≤\n        (#(A.filter fun x ↦ φ x = D x + z) : ℝ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [24]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

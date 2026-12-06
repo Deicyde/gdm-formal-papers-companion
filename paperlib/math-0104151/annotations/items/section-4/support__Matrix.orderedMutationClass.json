@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 4” (annotations/PaperLib/Algebra/ClusterAlgebra/OrderedMutation.jsonl, line 4) GDM relates the paper to it by broadMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Matrix.orderedMutationClass",
+        "module": "PaperLib.Algebra.ClusterAlgebra.OrderedMutation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Matrix.orderedMutationClass",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L265-L266",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/OrderedMutation.lean"
+          },
+          "snippet": {
+            "line": 265,
+            "text": "def orderedMutationClass (B : Matrix K K R) : Set (Matrix K K R) :=\n  Set.range B.orderedMatrixAtWord"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2.5 (Parameterized bipartite Unique Games gap problem)” (annotations/PaperLib/Computability/ProbabilisticProof/UniqueGames.jsonl, line 8) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.UniqueGamesConjectureBipartiteAt",
+        "module": "PaperLib.Computability.ProbabilisticProof.UniqueGames"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.UniqueGamesConjectureBipartiteAt",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L393-L396",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/UniqueGames.lean"
+          },
+          "snippet": {
+            "line": 393,
+            "text": "def UniqueGamesConjectureBipartiteAt (γ : ℝ) (σ : ℕ) : Prop :=\n  1 ≤ σ ∧ IsPromiseNPHard (encodeUniqueGame σ)\n    {G : UniqueGame σ | G.IsBipartite ∧ 1 - γ ≤ G.optValue}\n    {G : UniqueGame σ | G.IsBipartite ∧ G.optValue ≤ γ}"
+          }
+        }
+      }
+    }
+  ]
+}

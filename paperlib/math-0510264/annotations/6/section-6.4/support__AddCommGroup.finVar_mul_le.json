@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 11 (Section 6.4)” (annotations/PaperLib/Computability/ProbabilisticProof/ProductInfluence.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AddCommGroup.finVar_mul_le",
+        "module": "PaperLib.Computability.ProbabilisticProof.ProductInfluence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddCommGroup.finVar_mul_le"
+          },
+          "destination": {
+            "fragment": "L224-L230"
+          },
+          "snippet": {
+            "line": 224,
+            "text": "theorem finVar_mul_le {f g : Ω → ℂ} (hf : ∀ x, ‖f x‖ ≤ 1) (hg : ∀ x, ‖g x‖ ≤ 1) :\n    finVar (fun x ↦ f x * g x) ≤ 3 * (finVar f + finVar g) := by"
+          }
+        }
+      }
+    }
+  ]
+}

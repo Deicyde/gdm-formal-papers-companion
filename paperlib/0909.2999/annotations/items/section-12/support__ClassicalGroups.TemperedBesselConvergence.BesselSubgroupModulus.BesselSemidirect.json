@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClassicalGroups.TemperedBesselConvergence.BesselSubgroupModulus.BesselSemidirect",
+        "module": "PaperLib.RepresentationTheory.ClassicalGroups.TemperedBesselConvergence.BesselSubgroupModulus"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClassicalGroups.TemperedBesselConvergence.BesselSubgroupModulus.BesselSemidirect",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L134-L139"
+          },
+          "snippet": {
+            "line": 134,
+            "text": "structure BesselSemidirect (H : Type u) (N : Type v) [Group H] [Group N]\n    (act : H →* MulAut N) where\n  /-- The reductive Levi / Gross–Prasad diagonal component in `H`. -/\n  levi : H\n  /-- The unipotent radical component in `N`. -/\n  unip : N"
+          }
+        }
+      }
+    }
+  ]
+}

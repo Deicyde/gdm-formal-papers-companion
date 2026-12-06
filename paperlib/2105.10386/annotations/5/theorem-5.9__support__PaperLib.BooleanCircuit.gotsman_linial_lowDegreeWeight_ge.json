@@ -1,0 +1,54 @@
+{
+  "id": "theorem-5.9",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…O'Donnell Thm. 5.9]: every degree-`d` polynomial threshold function `f` has degree-`≤ d` Fourier weight at least `exp (-2 d)`.” (annotations/PaperLib/Computability/Circuit/PolynomialThreshold.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 116,
+        "rect": [0.20261, 0.46212, 0.59586, 0.0202]
+      },
+      "title": "Theorem 5.9",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-5.9@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.BooleanCircuit.gotsman_linial_lowDegreeWeight_ge",
+        "module": "PaperLib.Computability.Circuit.PolynomialThreshold"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.BooleanCircuit.gotsman_linial_lowDegreeWeight_ge",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1248-L1256",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/Circuit/PolynomialThreshold.lean"
+          },
+          "snippet": {
+            "line": 1248,
+            "text": "theorem gotsman_linial_lowDegreeWeight_ge {d : ℕ} {f : (ι → Bool) → Bool}\n    (hf : IsPolyThreshold d f) :\n    Real.exp (-(2 * (d : ℝ))) ≤\n      ∑ S ∈ Finset.univ.filter (fun S : Finset ι ↦ S.card ≤ d),\n        fourierCoeff (fun x ↦ bangSign (f x)) S ^ 2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [116]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

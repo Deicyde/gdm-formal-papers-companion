@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MvPolynomial.isRadical_fin2_hillarWindfeldt_witness",
+        "module": "PaperLib.RingTheory.Nullstellensatz.ZeroDimensional"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MvPolynomial.isRadical_fin2_hillarWindfeldt_witness"
+          },
+          "destination": {
+            "fragment": "L682-L685"
+          },
+          "snippet": {
+            "line": 682,
+            "text": "theorem isRadical_fin2_hillarWindfeldt_witness :\n    (Ideal.span {(X (0 : Fin 2) : MvPolynomial (Fin 2) ℚ) ^ 2 - 1, X 1 - X 0 ^ 2}).IsRadical := by"
+          }
+        }
+      }
+    }
+  ]
+}

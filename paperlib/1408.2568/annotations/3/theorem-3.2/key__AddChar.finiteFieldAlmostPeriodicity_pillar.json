@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Schoen–Sisask 2016, *Forum Math. Sigma* 4, e5, Theorem 3.2): for every $\\varepsilon \\in (0, 1)$, there exists a constant $C_\\varepsilon \\ge 1$ such that for every finite field $F$, every finite-dime…” (annotations/PaperLib/Combinatorics/Additive/AlmostPeriodicity.jsonl, line 2) GDM relates the paper to it by relatedMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AddChar.finiteFieldAlmostPeriodicity_pillar",
+        "module": "PaperLib.Combinatorics.Additive.AlmostPeriodicity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddChar.finiteFieldAlmostPeriodicity_pillar"
+          },
+          "destination": {
+            "fragment": "L228-L414"
+          },
+          "snippet": {
+            "line": 228,
+            "text": "theorem finiteFieldAlmostPeriodicity_pillar {ε : ℝ} (hε0 : 0 < ε) (hε1 : ε < 1) :\n    ∃ C : ℝ, 1 ≤ C ∧ ∀ {F : Type*} [Field F] [Fintype F]\n      {E : Type*} [AddCommGroup E] [Module F E] [Fintype E]\n      {d : ℝ}, 0 ≤ d →\n      ∀ (M₁ M₂ S : Finset E),\n      (2 : ℝ) ^ (-d) ≤ (#M₁ : ℝ) / Fintype.card E →\n      (2 : ℝ) ^ (-d) ≤ (#M₂ : ℝ) / Fintype.card E →\n      ∃ V : Submodule F E,\n        Module.finrank F (E ⧸ V) ≤ ⌈C * (d + 1) ^ 4⌉₊ ∧\n        |expectInner\n            (expectConv (normalizedIndicator (Set.toFinite (V : Set E)).toFinset)\n              (expectConv (normalizedIndicator M₁) (normalizedIndicator M₂)))\n            (indicatorFun S) -\n          expectInner (expectConv (normalizedIndicator M₁) (normalizedIndicator M₂))\n  …"
+          }
+        }
+      }
+    }
+  ]
+}

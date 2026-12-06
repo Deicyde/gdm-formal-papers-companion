@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Liu–Truong–Xiao–Zhao, Proposition 4.11(1), proved unconditionally under standard Lean axioms): for `7 ≤ p`, `1 ≤ a ≤ p - 4`, and `s < p - 1`, `n ↦ (ghostCoeffPoly p a s (n + 1)).nat…” (annotations/PaperLib/NumberTheory/ModularForms/GhostDegreeGrowth.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ModularForm.GhostSeries.ghostCoeffPoly_natDegree_increment_strictMono",
+        "module": "PaperLib.NumberTheory.ModularForms.GhostDegreeGrowth"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ModularForm.GhostSeries.ghostCoeffPoly_natDegree_increment_strictMono"
+          },
+          "destination": {
+            "fragment": "L332-L370",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumberTheory/ModularForms/GhostDegreeGrowth.lean"
+          },
+          "snippet": {
+            "line": 332,
+            "text": "theorem ghostCoeffPoly_natDegree_increment_strictMono\n    (p : ℕ) [Fact p.Prime] {a s : ℕ} (hp : 7 ≤ p) (ha1 : 1 ≤ a) (ha2 : a ≤ p - 4)\n    (hs : s < p - 1) :\n    StrictMono fun n : ℕ ↦\n      ((ghostCoeffPoly p a s (n + 1)).natDegree : ℤ) - (ghostCoeffPoly p a s n).natDegree := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "theorem-2.2",
+  "kind": "theorem",
+  "note": "GDM's annotation note says: “…Aldaz's sharp two-sided quantitative stability bounds for Young's and Hölder's inequalities (Theorem 2.2)…” (annotations/PaperLib/MeasureTheory/Integral/HolderStability.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/0710.2307v2",
+    "version": "v2",
+    "location": {
+      "page": 3,
+      "rect": [0.11111, 0.47643, 0.78322, 0.15741]
+    },
+    "title": "Theorem 2.2",
+    "sha256": "22822dcde092182d45b8c93c033a29a70d0bb0f6b69c63bde242e739ade66ee5",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/j.jmaa.2008.01.104",
+      "URL": "https://arxiv.org/abs/0710.2307v2",
+      "author": [
+        {
+          "family": "Aldaz",
+          "given": "J. M."
+        }
+      ],
+      "container-title": "Journal of Mathematical Analysis and Applications",
+      "id": "arxiv-0710.2307v2",
+      "issued": {
+        "date-parts": [
+          [2008]
+        ]
+      },
+      "title": "A stability version of Hölder's inequality"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:0710.2307v2",
+      "openalex": "W2132836770"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 227553,
+        "physical_page_count": 15,
+        "region": "theorem-2.2@0",
+        "source_id": "arxiv-0710.2307v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/Integral/HolderStability.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

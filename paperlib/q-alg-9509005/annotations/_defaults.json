@@ -1,0 +1,84 @@
+{
+  "id": "lemma-9.6",
+  "kind": "lemma",
+  "note": "GDM's annotation note says: “…Dong–Li–Mason Lemma 9.6 identifying vacuum-like vectors with module homomorphisms from the adjoint module, closure of `IsNatGradable` under submodules/quotients/sh…” (annotations/PaperLib/Algebra/Vertex/LocalSystem.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/q-alg/9509005v1",
+    "version": "v1",
+    "location": {
+      "page": 27,
+      "rect": [0.11438, 0.31229, 0.74837, 0.08838]
+    },
+    "title": "Lemma 9.6",
+    "sha256": "326e155f8f77f645bccb3b9c13f3c11f12a5023f324289ec38061b734cf6612c",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1007/s002080050161",
+      "URL": "https://arxiv.org/abs/q-alg/9509005v1",
+      "author": [
+        {
+          "family": "Dong",
+          "given": "Chongying"
+        },
+        {
+          "family": "Li",
+          "given": "Haisheng"
+        },
+        {
+          "family": "Mason",
+          "given": "Geoffrey"
+        }
+      ],
+      "container-title": "Mathematische Annalen",
+      "id": "arxiv-q-alg-9509005v1",
+      "issued": {
+        "date-parts": [
+          [1998]
+        ]
+      },
+      "title": "Twisted representations of vertex operator algebras"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:q-alg/9509005v1",
+      "openalex": "W2023804668"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 309875,
+        "physical_page_count": 29,
+        "region": "lemma-9.6@0",
+        "source_id": "arxiv-q-alg-9509005v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/Vertex/LocalSystem.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [27]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

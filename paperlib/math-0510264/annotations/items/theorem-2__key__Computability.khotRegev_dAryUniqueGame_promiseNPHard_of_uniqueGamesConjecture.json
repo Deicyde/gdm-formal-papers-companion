@@ -1,0 +1,56 @@
+{
+  "id": "theorem-2",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's annotation names the part as: “Theorem 2 (Section 2.5, label th:outer)” (annotations/PaperLib/Computability/ProbabilisticProof/KhotRegev.jsonl, line 6) GDM's annotation note says: “…Theorem 2 of Samorodnitsky-Trevisan in ZFC conditional on UniqueGamesConjecture, including pairwise-distinct variables per constraint and nonempty constraint lists.” (annotations/PaperLib/Computability/ProbabilisticProof/KhotRegev.jsonl, line 6) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 13,
+        "rect": [0.11438, 0.55303, 0.77124, 0.06818]
+      },
+      "title": "Theorem 2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.khotRegev_dAryUniqueGame_promiseNPHard_of_uniqueGamesConjecture",
+        "module": "PaperLib.Computability.ProbabilisticProof.KhotRegev"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.khotRegev_dAryUniqueGame_promiseNPHard_of_uniqueGamesConjecture",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1329-L1379",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/KhotRegev.lean"
+          },
+          "snippet": {
+            "line": 1329,
+            "text": "theorem khotRegev_dAryUniqueGame_promiseNPHard_of_uniqueGamesConjecture\n    (hUGC : UniqueGamesConjecture) {d : ℕ} (hd : 2 ≤ d) {γ : ℝ} (hγ : 0 < γ) :\n    ∃ σ : ℕ, 2 ≤ σ ∧ IsPromiseNPHard (encodeDAryUniqueGame d σ)\n      {H : DAryUniqueGame d σ | H.HasDistinctConstraints ∧ H.constraints ≠ [] ∧\n        1 - γ ≤ H.strongValue}\n      {H : DAryUniqueGame d σ | H.HasDistinctConstraints ∧ H.constraints ≠ [] ∧\n        H.weakValue ≤ γ} := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [13]
+      },
+      "provenance": {
+        "method": "GDM PaperLib note/title; box by printed label (label)"
+      }
+    }
+  }
+}

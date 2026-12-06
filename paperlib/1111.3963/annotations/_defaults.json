@@ -1,0 +1,67 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1111.3963v3",
+    "version": "v3",
+    "sha256": "03327507e9a061a3f321486ed2e4d22a866b34eb1b8850afec005d4e8a8c3069",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1093/imrn/rnt016",
+      "URL": "https://arxiv.org/abs/1111.3963v3",
+      "author": [
+        {
+          "family": "Chekhov",
+          "given": "Leonid"
+        },
+        {
+          "family": "Shapiro",
+          "given": "Michael"
+        }
+      ],
+      "container-title": "International Mathematics Research Notices",
+      "id": "arxiv-1111.3963v3",
+      "issued": {
+        "date-parts": [
+          [2013]
+        ]
+      },
+      "title": "Teichmüller Spaces of Riemann Surfaces with Orbifold Points of Arbitrary Order and Cluster Variables"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1111.3963v3",
+      "openalex": "W2044603885"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 343469,
+        "physical_page_count": 20,
+        "source_id": "arxiv-1111.3963v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Generalized.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

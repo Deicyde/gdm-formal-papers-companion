@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicTopology.Singular.simplicialVolume_pos_of_isomQuotient_upperHalfSpace",
+        "module": "PaperLib.AlgebraicTopology.Singular.LocallySymmetricVolume"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicTopology.Singular.simplicialVolume_pos_of_isomQuotient_upperHalfSpace"
+          },
+          "destination": {
+            "fragment": "L689-L716"
+          },
+          "snippet": {
+            "line": 689,
+            "text": "theorem simplicialVolume_pos_of_isomQuotient_upperHalfSpace\n    {E H M : Type} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]\n    [NormedAddCommGroup H] [InnerProductSpace ℝ H] [FiniteDimensional ℝ H]\n    [TopologicalSpace M] [T2Space M] [CompactSpace M] [ConnectedSpace M] [ChartedSpace E M]\n    {n : ℕ} (hn : 2 ≤ n) (hE : Module.finrank ℝ E = n) (hH : Module.finrank ℝ H + 1 = n)\n    (oM : TauCeti.HomologicalOrientation M E n)\n    (Γ : Subgroup (TauCeti.Isom 𝓘(ℝ, WithLp 2 (H × ℝ)) (TauCeti.UpperHalfSpace H)))\n    [ProperlyDiscontinuousSMul Γ (TauCeti.UpperHalfSpace H)]\n    [IsCancelSMul Γ (TauCeti.UpperHalfSpace H)]\n    (e : M ≃ₜ MulAction.orbitRel.Quotient Γ (TauCeti.UpperHalfSpace H)) :\n    0 < oM.simplicialVolume hE :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

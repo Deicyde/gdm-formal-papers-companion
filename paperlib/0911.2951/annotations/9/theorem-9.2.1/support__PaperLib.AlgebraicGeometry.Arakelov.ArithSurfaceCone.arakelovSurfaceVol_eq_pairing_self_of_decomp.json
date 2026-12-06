@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.Arakelov.ArithSurfaceCone.arakelovSurfaceVol_eq_pairing_self_of_decomp",
+        "module": "PaperLib.AlgebraicGeometry.Arithmetic.Arakelov.ArithmeticSurfaceZariski"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.Arakelov.ArithSurfaceCone.arakelovSurfaceVol_eq_pairing_self_of_decomp"
+          },
+          "destination": {
+            "fragment": "L424-L435"
+          },
+          "snippet": {
+            "line": 424,
+            "text": "theorem ArithSurfaceCone.arakelovSurfaceVol_eq_pairing_self_of_decomp\n    {S : ArithSurfaceCone pairing} (hSymm : pairing.IsSymm)\n    {L P N : E} (hD : S.IsArithZariskiDecomp L P N) :\n    S.arakelovSurfaceVol L = pairing P P := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

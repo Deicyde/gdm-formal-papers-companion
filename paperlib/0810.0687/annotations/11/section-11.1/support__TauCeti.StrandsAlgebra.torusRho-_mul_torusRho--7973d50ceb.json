@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 11, §11.1” (annotations/PaperLib/LowDimTopology/Bordered/Torus.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.StrandsAlgebra.torusRho₂_mul_torusRho₁",
+        "module": "PaperLib.LowDimTopology.Bordered.Torus"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.StrandsAlgebra.torusRho₂_mul_torusRho₁",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L486-L487"
+          },
+          "snippet": {
+            "line": 486,
+            "text": "theorem torusRho₂_mul_torusRho₁ : torusRho₂ R * torusRho₁ R = 0 :="
+          }
+        }
+      }
+    }
+  ]
+}

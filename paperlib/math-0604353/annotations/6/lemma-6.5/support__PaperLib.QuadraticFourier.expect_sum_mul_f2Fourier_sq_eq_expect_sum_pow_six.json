@@ -1,0 +1,25 @@
+{
+  "note": "GDM's annotation names the part as: “Appendix A, Lemma 6.5” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/DerivativeFourier.jsonl, line 8) GDM relates the paper to it by broadMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.expect_sum_mul_f2Fourier_sq_eq_expect_sum_pow_six",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.DerivativeFourier"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.expect_sum_mul_f2Fourier_sq_eq_expect_sum_pow_six"
+          },
+          "destination": {
+            "fragment": "L557-L678"
+          },
+          "snippet": {
+            "line": 557,
+            "text": "theorem expect_sum_mul_f2Fourier_sq_eq_expect_sum_pow_six {n : ℕ}\n    (f : (Fin n → ZMod 2) → ℝ) :\n    (𝔼 x : Fin n → ZMod 2, 𝔼 y : Fin n → ZMod 2,\n      ∑ α : Fin n → ZMod 2, ∑ β : Fin n → ZMod 2,\n        f2Fourier (f2Deriv x f) α ^ 2 * f2Fourier (f2Deriv y f) β ^ 2 *\n          f2Fourier (f2Deriv (x + y) f) (α + β) ^ 2) =\n      𝔼 y : Fin n → ZMod 2, ∑ α : Fin n → ZMod 2, f2Fourier (f2Deriv y f) α ^ 6 := by"
+          }
+        }
+      }
+    }
+  ]
+}

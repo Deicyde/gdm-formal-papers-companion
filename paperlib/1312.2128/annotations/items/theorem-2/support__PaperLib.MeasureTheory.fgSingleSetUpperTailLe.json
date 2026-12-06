@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation note says: “…Fournier–Guillin (2015, Theorem 2).” (annotations/PaperLib/MeasureTheory/OptimalTransport/FournierGuillinConcentration.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.fgSingleSetUpperTailLe",
+        "module": "PaperLib.MeasureTheory.OptimalTransport.FournierGuillinConcentration"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.fgSingleSetUpperTailLe",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L390-L462",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/OptimalTransport/FournierGuillinConcentration.lean"
+          },
+          "snippet": {
+            "line": 390,
+            "text": "theorem fgSingleSetUpperTailLe {E : Type*} [MeasurableSpace E] (P : Measure E)\n    [IsProbabilityMeasure P] {S : Set E} (hS : MeasurableSet S) {q : ℝ} (hq : P.real S ≤ q)\n    {N : ℕ} (hN : 1 ≤ N) {t : ℝ} (ht : 2 * q ≤ t) :\n    (Measure.pi fun _ : Fin N ↦ P)\n        {ξ : Fin N → E | t ≤ (uniformProbMeasure ξ).real S - P.real S} ≤\n      ENNReal.ofReal (Real.exp (-(N : ℝ) * t / 2)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Bartlett–Harvey–Liaw–Mehrabian (2019), Theorem 6** for `reluArchClass z Φ₀.dims`.” (annotations/PaperLib/NumericalAnalysis/NeuralNetwork/PseudoDimension.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "NeuralNetwork.ANN.hasPseudoDimLe_reluArchClass",
+        "module": "PaperLib.NumericalAnalysis.NeuralNetwork.PseudoDimension"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "NeuralNetwork.ANN.hasPseudoDimLe_reluArchClass"
+          },
+          "destination": {
+            "fragment": "L808-L815"
+          },
+          "snippet": {
+            "line": 808,
+            "text": "theorem hasPseudoDimLe_reluArchClass {z : ℕ} (Φ₀ : ANN)\n    (hin₀ : Φ₀.inDim = z) (hout₀ : Φ₀.outDim = 1) (hS : 2 ≤ Φ₀.paramCount) :\n    ProbabilityTheory.HasPseudoDimLe (reluArchClass z Φ₀.dims)\n      ⌊24 * (Φ₀.paramCount : ℝ) * (Φ₀.length : ℝ) * Real.log (Φ₀.paramCount : ℝ)⌋₊ := by"
+          }
+        }
+      }
+    }
+  ]
+}

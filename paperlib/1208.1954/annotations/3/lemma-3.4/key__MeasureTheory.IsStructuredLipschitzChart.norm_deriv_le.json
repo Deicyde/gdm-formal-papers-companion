@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Bate Lemma 3.4**: on a $\\lambda$-structured Lipschitz chart $(U, \\varphi)$, the operator norm of any chart derivative at $x_0 \\in U$ satisfies $\\|L\\| \\le…” (annotations/PaperLib/MeasureTheory/Geometric/LipschitzDifferentiability.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.IsStructuredLipschitzChart.norm_deriv_le",
+        "module": "PaperLib.MeasureTheory.Geometric.LipschitzDifferentiability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.IsStructuredLipschitzChart.norm_deriv_le"
+          },
+          "destination": {
+            "fragment": "L509-L516"
+          },
+          "snippet": {
+            "line": 509,
+            "text": "theorem IsStructuredLipschitzChart.norm_deriv_le [MeasurableSpace X] {μ : Measure X} {U : Set X}\n    {n : ℕ} {φ : X → EuclideanSpace ℝ (Fin n)} {lam : ℝ}\n    (hchart : IsStructuredLipschitzChart μ U n φ lam) {f : X → ℝ}\n    {L : EuclideanSpace ℝ (Fin n) →L[ℝ] ℝ}\n    {x₀ : X} (hx₀ : x₀ ∈ U) (hdiff : HasChartDerivAt f φ L x₀)\n    (hfin : TauCeti.localLipschitzConstant f x₀ ≠ ⊤) :\n    ‖L‖ ≤ (TauCeti.localLipschitzConstant f x₀).toReal / lam :="
+          }
+        }
+      }
+    }
+  ]
+}

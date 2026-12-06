@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…Liu–Truong–Xiao–Zhao, Proposition 4.18(2), proved unconditionally under standard Lean axioms): for `7 ≤ p`, `1 ≤ a ≤ p - 4`, `s < p - 1`, `2 ≤ k_0` not congruent to `ghostBaseWeight…” (annotations/PaperLib/NumberTheory/ModularForms/GhostDualityPairing.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ModularForm.GhostSeries.ghostAtkinLehnerPairing",
+        "module": "PaperLib.NumberTheory.ModularForms.GhostDualityPairing"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ModularForm.GhostSeries.ghostAtkinLehnerPairing"
+          },
+          "destination": {
+            "fragment": "L1388-L1471",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumberTheory/ModularForms/GhostDualityPairing.lean"
+          },
+          "snippet": {
+            "line": 1388,
+            "text": "theorem ghostAtkinLehnerPairing\n    (p : ℕ) [Fact p.Prime] {a s : ℕ} (hp : 7 ≤ p) (ha1 : 1 ≤ a) (ha2 : a ≤ p - 4)\n    (hs : s < p - 1) (k₀ : ℤ) (i : ℕ) (hk : 2 ≤ k₀)\n    (hcong : (k₀ - (ghostBaseWeight p a s : ℤ)) % ((p : ℤ) - 1) ≠ 0)\n    (hi : i < (iwahoriClassicalRank p a s k₀).toNat) :\n    ghostClassicalSlope p a s k₀ i +\n      ghostClassicalSlope p a (modSubOne p (k₀ - 2 - (a : ℤ) - (s : ℤ))) k₀\n        ((iwahoriClassicalRank p a s k₀).toNat - 1 - i) = (k₀ : ℝ) - 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

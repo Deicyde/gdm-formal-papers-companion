@@ -1,0 +1,95 @@
+{
+  "id": "lemma-3.1",
+  "kind": "lemma",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1006.1087v1",
+    "version": "v1",
+    "location": {
+      "page": 5,
+      "rect": [0.2037, 0.49579, 0.59259, 0.07997]
+    },
+    "title": "Lemma 3.1 (printed Theorem 3.1)",
+    "sha256": "1854e6b3673862a3c45a88fd92a0e49b23d19ce8d74dde81e605eeec96cd4416",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/j.jpaa.2011.02.005",
+      "URL": "https://arxiv.org/abs/1006.1087v1",
+      "author": [
+        {
+          "family": "Mahmoudi",
+          "given": "Mohammad"
+        },
+        {
+          "family": "Mousivand",
+          "given": "Amir"
+        },
+        {
+          "family": "Crupi",
+          "given": "Marilena"
+        },
+        {
+          "family": "Rinaldo",
+          "given": "Giancarlo"
+        },
+        {
+          "family": "Terai",
+          "given": "Naoki"
+        },
+        {
+          "family": "Yassemi",
+          "given": "Siamak"
+        }
+      ],
+      "container-title": "Journal of Pure and Applied Algebra",
+      "id": "arxiv-1006.1087v1",
+      "issued": {
+        "date-parts": [
+          [2011]
+        ]
+      },
+      "title": "Vertex decomposability and regularity of very well-covered graphs"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1006.1087v1",
+      "openalex": "W2096737814"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 189747,
+        "physical_page_count": 11,
+        "region": "lemma-3.1@0",
+        "source_id": "arxiv-1006.1087v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/StanleyReisner/VeryWellCovered.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (number)"
+      }
+    }
+  }
+}

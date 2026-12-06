@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation note says: “…Kowalski–Słomczyńska Lemma 2.3 relating splitting quasi-identities qb_n to surjective pp-morphisms onto LeePoset n.” (annotations/PaperLib/Order/Pseudocomplemented/LeePoset.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ComplPseudocomplementedLattice.LeeAlgebra.spectrumOrderIso",
+        "module": "PaperLib.Order.Pseudocomplemented.LeePoset"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ComplPseudocomplementedLattice.LeeAlgebra.spectrumOrderIso",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L264-L357"
+          },
+          "snippet": {
+            "line": 264,
+            "text": "noncomputable def spectrumOrderIso (n : ℕ) : PrimeFilterSpectrum (LeeAlgebra n) ≃o LeePoset n := by\n  classical\n  let toPoset : PrimeFilterSpectrum (LeeAlgebra n) → LeePoset n := fun P ↦\n    if h : LeeAlgebra.ofFinset (Finset.univ : Finset (Fin n)) ∈ P then\n      LeePoset.atom (Classical.choose (exists_atom_mem_of_univ_mem P h))\n    else LeePoset.bot\n  have hleft : ∀ w : LeePoset n, toPoset (primeOfLeePoset w) = w := by\n    intro w\n    cases w with\n    | bot =>\n      dsimp only [toPoset]\n      split_ifs with h\n      · rw [mem_primeOfLeePoset_bot] at h\n        exact absurd h (LeeAlgebra.ofFinset_ne_top _)\n      · rfl\n    | atom j =>\n      have hj : LeeAlgebra.ofFinset (Finset.univ : Finset (Fin n)) ∈\n          primeOfLeePoset (LeePoset.atom j) :=\n        mem_primeOfLeePoset_atom.mpr (LeeAlgebra.ofFinset_le_ofFinset.mpr (Finset.subset_univ {j}))\n      dsimp only [toPoset]\n      split_ifs\n      have hi := Classical.choose_spec (exists_atom_mem_of_univ_mem\n        (primeOfLeePoset (LeePoset.atom j)) hj)\n      rw [mem_primeOfLeePoset_atom, LeeAlgebra.ofFinset_le_ofFinset,\n        Finset.singleton_subset_iff, Finset.mem_singleton] at hi\n      exact congrArg LeePoset.atom hi.symm\n  have hright : ∀ P : PrimeFilterSpectrum (LeeAlgebra n), primeOfLeePoset (toPoset P) = P := by\n    intro P\n    dsimp only [toPoset]\n    split_ifs with h\n    · set i := Classical.choose (exists_atom_mem_of_univ_mem P h)\n      have hi : LeeAlgebra.ofFinset {i} ∈ P :=\n        Classical.choose_spec (exists_atom_mem_of_univ_mem P h)\n      ext x\n      induction x using LeeAlgebra.recTopCoe with\n      | top =>\n        simp\n      | coe s =>\n        rw [mem_primeOfLeePoset_atom, LeeAlgebra.ofFinset_le_ofFinset, Finset.singleton_subset_iff]\n        refine ⟨fun his ↦ P.mem_of_le (LeeAlgebra.ofFinset_le_ofFinset.mpr\n          (Finset.singleton_subset_iff.mpr his)) hi, fun hsP ↦ ?_⟩\n        by_contra his\n        have hbot : LeeAlgebra.ofFinset {i} ⊓ LeeAlgebra.ofFinset s ∈ P := P.inf_mem hi hsP\n        rw [← LeeAlgebra.ofFinset_inf, Finset.disjoint_iff_inter_eq_empty.mp\n          (Finset.disjoint_singleton_left.mpr his), LeeAlgebra.ofFinset_empty] at hbot\n        exact P.bot_notMem hbot\n    · ext x\n      induction x using LeeAlgebra.recTopCoe with\n      | top =>\n        simp\n      | coe s =>\n        rw [mem_primeOfLeePoset_bot]\n        refine ⟨fun hs ↦ absurd hs (LeeAlgebra.ofFinset_ne_top s), fun hsP ↦ ?_⟩\n        exact absurd (P.mem_of_le (LeeAlgebra.ofFinset_le_ofFinset.mpr (Finset.subset_univ s))\n          hsP) h\n  have hrel : ∀ w₁ w₂ : LeePoset n, primeOfLeePoset w₁ ≤ primeOfLeePoset w₂ ↔ w₁ ≤ w₂ := by\n    intro w₁ w₂\n    cases w₁ with\n    | bot =>\n      cases w₂ with\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

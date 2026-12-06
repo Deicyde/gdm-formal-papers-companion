@@ -1,0 +1,32 @@
+{
+  "note": "GDM's annotation note says: “Bate (2020) Theorem 1.1: residual set of 1-Lipschitz maps into R^m sends purely n-unrectifiable finite-H^n sets to H^n-null images.” (annotations/PaperLib/MeasureTheory/Geometric/LipschitzPerturbation.jsonl, line 2) GDM's docstring says: “…Bate 2020 Theorem 1.1 / Bate 2022 Theorem 6.3)**: on any complete metric Borel space `X`, for all `m, n : ℕ` and any purely `n`-unrectifiable set `S ⊆ X` with `μ…” (annotations/PaperLib/MeasureTheory/Geometric/LipschitzPerturbation.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.mem_residual_oneLipschitzMap_hausdorffMeasure_image_eq_zero",
+        "module": "PaperLib.MeasureTheory.Geometric.LipschitzPerturbation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.mem_residual_oneLipschitzMap_hausdorffMeasure_image_eq_zero"
+          },
+          "destination": {
+            "fragment": "L708-L718"
+          },
+          "snippet": {
+            "line": 708,
+            "text": "theorem mem_residual_oneLipschitzMap_hausdorffMeasure_image_eq_zero\n    {X : Type*} [MetricSpace X] [CompleteSpace X] [MeasurableSpace X] [BorelSpace X]\n    {m n : ℕ} {S : Set X}\n    (hS_pu : PurelyUnrectifiable n S) (hS_fin : μH[(n : ℝ)] S < ⊤)\n    (hS_pos : ∀ᵐ x ∂((μH[(n : ℝ)]).restrict S),\n      0 < lowerBallDensity ((μH[(n : ℝ)]).restrict S) n x) :\n    {f : OneLipschitzMap X (EuclideanSpace ℝ (Fin m)) | μH[(n : ℝ)] (f '' S) = 0} ∈\n      residual (OneLipschitzMap X (EuclideanSpace ℝ (Fin m))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

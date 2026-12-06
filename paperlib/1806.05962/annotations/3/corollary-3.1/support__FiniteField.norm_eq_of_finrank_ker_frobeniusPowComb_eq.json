@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "FiniteField.norm_eq_of_finrank_ker_frobeniusPowComb_eq",
+        "module": "PaperLib.FieldTheory.Finite.LinearizedKernel"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FiniteField.norm_eq_of_finrank_ker_frobeniusPowComb_eq"
+          },
+          "destination": {
+            "fragment": "L528-L538"
+          },
+          "snippet": {
+            "line": 528,
+            "text": "theorem norm_eq_of_finrank_ker_frobeniusPowComb_eq [Finite E] {s : ℕ}\n    (hs : Nat.Coprime s (Module.finrank F E)) {k : ℕ}\n    {a : Fin (k + 1) → E} (ha : a (Fin.last k) ≠ 0)\n    (hker : Module.finrank F (LinearMap.ker (frobeniusPowComb F E s a)) = k) :\n    Algebra.norm F (a 0) =\n      (-1 : F) ^ (Module.finrank F E * k) * Algebra.norm F (a (Fin.last k)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

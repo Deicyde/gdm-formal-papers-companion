@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation note says: “…J. Bergdall and R. Pollack, \"Slopes of modular forms and the ghost conjecture, II\", Trans. Amer. Math. Soc. 372 (2019), 357-388, Corollary 3.2).” (annotations/PaperLib/NumberTheory/ModularForms/GhostSeriesPillars.jsonl, line 7) GDM's docstring says: “…J. Bergdall and R. Pollack, \"Slopes of modular forms and the ghost conjecture, II\", *Trans. Amer. Math. Soc.* **372** (2019), 357–388, Corollary 3.2.” (annotations/PaperLib/NumberTheory/ModularForms/GhostSeriesPillars.jsonl, line 7) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ModularForm.GhostSeries.bergdall_pollack_ghost_slope_distribution",
+        "module": "PaperLib.NumberTheory.ModularForms.GhostSeriesPillars"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ModularForm.GhostSeries.bergdall_pollack_ghost_slope_distribution"
+          },
+          "destination": {
+            "fragment": "L1037-L1047",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumberTheory/ModularForms/GhostSeriesPillars.lean"
+          },
+          "snippet": {
+            "line": 1037,
+            "text": "theorem bergdall_pollack_ghost_slope_distribution\n    (p : ℕ) [Fact p.Prime] {a s : ℕ} (hp : 5 ≤ p) (ha1 : 1 ≤ a) (ha2 : a ≤ p - 4)\n    (hs : s < p - 1) :\n    Tendsto\n      (fun k_bullet : ℕ ↦\n        normalizedSlopeProbMeasure (ghostWeight p a s k_bullet)\n          (Multiset.ofList (List.ofFn fun i :\n              Fin (2 * (k_bullet : ℤ) + 2 - 2 * deltaShift p a s).toNat ↦\n            ghostClassicalSlope p a s (ghostWeight p a s k_bullet : ℤ) i.1)))\n      atTop (𝓝 (gouveaLimitProbMeasure p (Nat.Prime.one_le Fact.out))) :="
+          }
+        }
+      }
+    }
+  ]
+}

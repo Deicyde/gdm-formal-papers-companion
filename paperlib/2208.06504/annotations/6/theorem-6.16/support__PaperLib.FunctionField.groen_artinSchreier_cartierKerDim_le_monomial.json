@@ -1,0 +1,32 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 6.16” (annotations/PaperLib/FieldTheory/FunctionField/GroenBound.jsonl, line 3) GDM's docstring says: “…S. R. Groen, *\"Powers of the Cartier operator on Artin–Schreier covers\"*, *Int. J. Number Theory* **20** (2024), no. 7, 1901–1941, Theorem 6.16, `doi:10.1142/s1793042124500945`, `arXiv:2208.06504`): Over a perfect field `k` of prime characteristic `p`, let `f ∈ k[X]` be any polynomi…” (annotations/PaperLib/FieldTheory/FunctionField/GroenBound.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.FunctionField.groen_artinSchreier_cartierKerDim_le_monomial",
+        "module": "PaperLib.FieldTheory.FunctionField.GroenBound"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.FunctionField.groen_artinSchreier_cartierKerDim_le_monomial"
+          },
+          "destination": {
+            "fragment": "L1390-L1406"
+          },
+          "snippet": {
+            "line": 1390,
+            "text": "theorem groen_artinSchreier_cartierKerDim_le_monomial\n    (k : Type*) [Field k] [PerfectField k] (p : ℕ) [Fact p.Prime] [CharP k p]\n    (h : ℕ) [Fact (¬ p ∣ (p ^ h + 1))] (f : k[X]) [Fact (¬ p ∣ f.natDegree)]\n    (hdeg : f.natDegree = p ^ h + 1) (r : ℕ) :\n    cartierKerDim k (TauCeti.ArtinSchreierPoly.FunctionField k p f) p r ≤\n      cartierKerDim k (ArtinSchreierMonomial.FunctionField k p (p ^ h + 1)) p r := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/title; box by printed label (label)"
+      }
+    }
+  }
+}

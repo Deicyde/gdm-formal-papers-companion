@@ -1,0 +1,25 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2.2, Inequality (8)” (annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/MoonMoser.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.moon_moser_clique_mono_of_lt_cliqueNum",
+        "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.MoonMoser"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.moon_moser_clique_mono_of_lt_cliqueNum"
+          },
+          "destination": {
+            "fragment": "L520-L530"
+          },
+          "snippet": {
+            "line": 520,
+            "text": "theorem moon_moser_clique_mono_of_lt_cliqueNum (G : SimpleGraph V) [DecidableRel G.Adj] {s t : ℕ}\n    (hs : 1 ≤ s) (hst : s ≤ t) (htω : t < G.cliqueNum) :\n    (((s + 1 : ℕ) : ℝ) * #(G.cliqueFinset (s + 1))) / ((s : ℝ) * #(G.cliqueFinset s)) -\n        (Fintype.card V : ℝ) / (s : ℝ) ≤\n      (((t + 1 : ℕ) : ℝ) * #(G.cliqueFinset (t + 1))) / ((t : ℝ) * #(G.cliqueFinset t)) -\n        (Fintype.card V : ℝ) / (t : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

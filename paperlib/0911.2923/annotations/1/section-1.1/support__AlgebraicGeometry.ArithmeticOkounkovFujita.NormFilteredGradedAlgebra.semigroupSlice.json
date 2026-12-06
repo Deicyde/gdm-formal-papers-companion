@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.semigroupSlice",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.FlagValuationFiltration"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.semigroupSlice",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L659-L661"
+          },
+          "snippet": {
+            "line": 659,
+            "text": "noncomputable def semigroupSlice (L : NormFilteredGradedAlgebra K A) {d : ℕ}\n    (v : AdmissibleFlagValuation K A d) (t : ℝ) : AddSubmonoid (Lex (Fin d → ℤ) × ℕ) :=\n  v.toAlgebraValuation.seriesSemigroup (L.slice t)"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.add_sub_rpow_mul_le_max_mul_sub_sq",
+        "module": "PaperLib.MeasureTheory.Integral.HolderStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.add_sub_rpow_mul_le_max_mul_sub_sq"
+          },
+          "destination": {
+            "fragment": "L261-L272"
+          },
+          "snippet": {
+            "line": 261,
+            "text": "theorem add_sub_rpow_mul_le_max_mul_sub_sq {α s t : ℝ}\n    (hα₀ : 0 < α) (hα₁ : α < 1) (hs : 0 ≤ s) (ht : 0 ≤ t) :\n    α * s ^ 2 + (1 - α) * t ^ 2 - s ^ (2 * α) * t ^ (2 * (1 - α)) ≤\n      max α (1 - α) * (s - t) ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

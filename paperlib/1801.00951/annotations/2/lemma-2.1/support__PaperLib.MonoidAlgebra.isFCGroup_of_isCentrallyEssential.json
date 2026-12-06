@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MonoidAlgebra.isFCGroup_of_isCentrallyEssential",
+        "module": "PaperLib.RingTheory.Noncommutative.CentrallyEssential.GroupAlgebra"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MonoidAlgebra.isFCGroup_of_isCentrallyEssential"
+          },
+          "destination": {
+            "fragment": "L82-L109"
+          },
+          "snippet": {
+            "line": 82,
+            "text": "theorem isFCGroup_of_isCentrallyEssential {R G : Type*} [Ring R] [Nontrivial R] [Group G]\n    (hce : NonUnitalRing.IsCentrallyEssential (MonoidAlgebra R G)) : Group.IsFCGroup G := by"
+          }
+        }
+      }
+    }
+  ]
+}

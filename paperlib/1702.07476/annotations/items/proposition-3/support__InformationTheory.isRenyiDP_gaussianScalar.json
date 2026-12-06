@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…Mironov's (2017) Rényi differential privacy calculus: order monotonicity, Markov-kernel post-processing, Proposition 2 adaptive composition, Proposition 3 RDP-to-(ε, δ)-DP conversion, and tight Gaussian RDP mechanisms.” (annotations/PaperLib/InformationTheory/DifferentialPrivacy/RenyiPrivacy.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "InformationTheory.isRenyiDP_gaussianScalar",
+        "module": "PaperLib.InformationTheory.DifferentialPrivacy.RenyiPrivacy"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InformationTheory.isRenyiDP_gaussianScalar",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L695-L701"
+          },
+          "snippet": {
+            "line": 695,
+            "text": "theorem isRenyiDP_gaussianScalar {Z : Type*} {n : ℕ} (q : (Fin n → Z) → ℝ)\n    {Δ σ α : ℝ} (hσ : 0 < σ) (hα : 0 < α)\n    (hq : ∀ ⦃S S' : Fin n → Z⦄, AdjacentDatasets S S' → |q S - q S'| ≤ Δ) :\n    IsRenyiDP (ENNReal.ofReal α) (α * Δ ^ 2 / (2 * σ ^ 2))\n      (fun S ↦ gaussianReal (q S) ⟨σ ^ 2, sq_nonneg σ⟩) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

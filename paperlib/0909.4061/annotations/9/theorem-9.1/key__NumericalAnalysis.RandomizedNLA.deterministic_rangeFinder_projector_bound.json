@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Halko–Martinsson–Tropp deterministic range-finder error bound (Theorem 9.1)**.” (annotations/PaperLib/NumericalAnalysis/RandomizedNLA/Core/RandomizedSVD.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "NumericalAnalysis.RandomizedNLA.deterministic_rangeFinder_projector_bound",
+        "module": "PaperLib.NumericalAnalysis.RandomizedNLA.Core.RandomizedSVD"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "NumericalAnalysis.RandomizedNLA.deterministic_rangeFinder_projector_bound"
+          },
+          "destination": {
+            "fragment": "L190-L215",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumericalAnalysis/RandomizedNLA/Core/RandomizedSVD.lean"
+          },
+          "snippet": {
+            "line": 190,
+            "text": "theorem deterministic_rangeFinder_projector_bound {m n k r l : ℕ}\n    (A : Matrix (Fin m) (Fin n) ℝ) (Ω : Matrix (Fin n) (Fin l) ℝ)\n    (V₁ : Matrix (Fin n) (Fin k) ℝ) (V₂ : Matrix (Fin n) (Fin r) ℝ)\n    (hV₁ : V₁ᵀ * V₁ = 1) (hV₂ : V₂ᵀ * V₂ = 1) (hV₁₂ : V₁ᵀ * V₂ = 0)\n    (hVsum : V₁ * V₁ᵀ + V₂ * V₂ᵀ = 1) (hΩ₁ : (V₁ᵀ * Ω) * (V₁ᵀ * Ω).pinv = 1) :\n    ‖(A * Ω).complRangeProjector * A‖ ^ 2 ≤\n      ‖A * V₂‖ ^ 2 + ‖A * V₂ * (V₂ᵀ * Ω) * (V₁ᵀ * Ω).pinv‖ ^ 2 ∧\n    Matrix.OrderedSVD.spectralOpNorm ((A * Ω).complRangeProjector * A) ^ 2 ≤\n      Matrix.OrderedSVD.spectralOpNorm (A * V₂) ^ 2 +\n        Matrix.OrderedSVD.spectralOpNorm (A * V₂ * (V₂ᵀ * Ω) * (V₁ᵀ * Ω).pinv) ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

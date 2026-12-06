@@ -1,0 +1,32 @@
+{
+  "note": "GDM's annotation names the part as: “Definition 2.1” (annotations/PaperLib/LinearAlgebra/Grassmannian/SchubertDecomposable.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Grassmannian.schubertBlockEnds",
+        "module": "PaperLib.LinearAlgebra.Grassmannian.SchubertDecomposable"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Grassmannian.schubertBlockEnds"
+          },
+          "destination": {
+            "fragment": "L56-L57"
+          },
+          "snippet": {
+            "line": 56,
+            "text": "def schubertBlockEnds {ℓ m : ℕ} (α : Fin ℓ ↪o Fin m) : Finset (Fin ℓ) :=\n  Finset.univ.filter fun i ↦ ∃ hi : i.1 + 1 < ℓ, (α i : ℕ) + 2 ≤ (α ⟨i.1 + 1, hi⟩ : ℕ)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Wang 2025, Lemma 4.1), and separation of the dart quadrilateral.” (annotations/PaperLib/NumericalAnalysis/FiniteElement/WeakGalerkin/BubbleStability.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NumericalAnalysis.FiniteElement.WeakGalerkin.pow_le_interiorBubble_of_mem_half_ball",
+        "module": "PaperLib.NumericalAnalysis.FiniteElement.WeakGalerkin.BubbleStability"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NumericalAnalysis.FiniteElement.WeakGalerkin.pow_le_interiorBubble_of_mem_half_ball"
+          },
+          "destination": {
+            "fragment": "L198-L231"
+          },
+          "snippet": {
+            "line": 198,
+            "text": "theorem pow_le_interiorBubble_of_mem_half_ball {T : PolygonalElement N} {x₀ : Vec2}\n    {hT ρ : ℝ} (hreg : IsStarBallRegular T x₀ hT ρ)\n    {x : Vec2} (hx : x ∈ Metric.ball x₀ ((ρ / 2) * hT)) :\n    (ρ / 2) ^ (2 * N) ≤ interiorBubble T hT x := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

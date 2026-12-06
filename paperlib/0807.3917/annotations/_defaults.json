@@ -1,0 +1,74 @@
+{
+  "id": "proposition-5",
+  "kind": "proposition",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/0807.3917v5",
+    "version": "v5",
+    "location": {
+      "page": 7,
+      "rect": [0.50654, 0.20455, 0.41721, 0.01936]
+    },
+    "title": "Proposition 5",
+    "sha256": "36046a14f967b7b8be88a9e7beb4dd1de475a1d689b97dc43a05a3279e1c2f4d",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1109/tit.2009.2021379",
+      "URL": "https://arxiv.org/abs/0807.3917v5",
+      "author": [
+        {
+          "family": "Arıkan",
+          "given": "Erdal"
+        }
+      ],
+      "container-title": "IEEE Transactions on Information Theory",
+      "id": "arxiv-0807.3917v5",
+      "issued": {
+        "date-parts": [
+          [2009]
+        ]
+      },
+      "title": "Channel Polarization: A Method for Constructing Capacity-Achieving Codes for Symmetric Binary-Input Memoryless Channels"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:0807.3917v5",
+      "openalex": "W2150498905"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 545830,
+        "physical_page_count": 23,
+        "region": "proposition-5@0",
+        "source_id": "arxiv-0807.3917v5"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/InformationTheory/ChannelCapacity/BinarySymmetricKernel.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

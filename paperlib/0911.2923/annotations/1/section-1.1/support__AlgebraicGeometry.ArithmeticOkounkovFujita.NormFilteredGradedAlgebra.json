@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.FlagValuationFiltration"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L341-L385"
+          },
+          "snippet": {
+            "line": 341,
+            "text": "structure NormFilteredGradedAlgebra (K A : Type*) [Field K] [NumberField K] [CommRing A]\n    [Algebra K A] where\n  /-- Graded `K`-vector spaces `W_m = H^0(X_K, L_K^{\\otimes m})`. -/\n  series : ℕ → Submodule K A\n  /-- Multiplicative graded linear series structure on `series`. -/\n  isGraded : IsGradedLinearSeries series\n  /-- Finite-dimensionality of each graded piece `series m` over `K`. -/\n  finiteDimensional : ∀ m : ℕ, FiniteDimensional K (series m)\n  /-- Integral `𝓞 K`-submodules `M_m \\subseteq W_m` of integral global sections. -/\n  integralSections : ∀ m : ℕ, Submodule (𝓞 K) (series m)\n  /-- The identity section `1` is integral in degree `0`. -/\n  one_mem_integral : (⟨1, isGraded.one_mem_zero⟩ : series 0) ∈ integralSections 0\n  /-- Multiplication of integral sections is integral. -/\n  mul_mem_integral : ∀ {m n : ℕ} {x : series m} {y : series n},\n    x ∈ integralSections m → y ∈ integralSections n →\n      (⟨x.1 * y.1, isGraded.mul_mem x.2 y.2⟩ : series (m + n)) ∈ integralSections (m + n)\n  /-- Each `integralSections m` is finitely generated over `𝓞 K`. -/\n  finite_integral : ∀ m : ℕ, Module.Finite (𝓞 K) (integralSections m)\n  /-- Integral sections span `series m` over `K`. -/\n  span_integral_eq_top : ∀ m : ℕ, Submodule.span K (integralSections m : Set (series m)) = ⊤\n  /-- Archimedean sup-norms at each infinite place `w` on `series m`. -/\n  placeNorm : ∀ m : ℕ, InfinitePlace K → series m → ℝ\n  /-- Nonnegativity of `placeNorm`. -/\n  placeNorm_nonneg : ∀ (m : ℕ) (w : InfinitePlace K) (x : series m), 0 ≤ placeNorm m w x\n  /-- Triangle inequality for `placeNorm`. -/\n  placeNorm_add_le : ∀ (m : ℕ) (w : InfinitePlace K) (x y : series m),\n    placeNorm m w (x + y) ≤ placeNorm m w x + placeNorm m w y\n  /-- Place-homogeneity `‖c • x‖_w = w(c) * ‖x‖_w` for `c : K`. -/\n  placeNorm_smul : ∀ (m : ℕ) (w : InfinitePlace K) (c : K) (x : series m),\n    placeNorm m w (c • x) = w c * placeNorm m w x\n  /-- Unit section normalization `‖1‖_{0, w} ≤ 1`. -/\n  placeNorm_one_le : ∀ w : InfinitePlace K,\n    placeNorm 0 w ⟨1, isGraded.one_mem_zero⟩ ≤ 1\n  /-- Submultiplicativity of archimedean sup-norms under section multiplication. -/\n  placeNorm_mul_le : ∀ (m n : ℕ) (w : InfinitePlace K) (x : series m) (y : series n),\n    placeNorm (m + n) w ⟨x.1 * y.1, isGraded.mul_mem x.2 y.2⟩ ≤\n      placeNorm m w x * placeNorm n w y\n  /-- Global archimedean norm on the real scalar extension `ℝ ⊗[ℤ] (series m)`. -/\n  realExtensionNorm : ∀ m : ℕ, Seminorm ℝ (ℝ ⊗[ℤ] (series m))\n  /-- Agreement of `realExtensionNorm m` on `1 ⊗ₜ x` with `⨆ w, placeNorm m w x`. -/\n  realExtensionNorm_tmul_one : ∀ (m : ℕ) (x : series m),\n    realExtensionNorm m ((1 : ℝ) ⊗ₜ[ℤ] x) = ⨆ w : InfinitePlace K, placeNorm m w x\n  /-- Definiteness of `realExtensionNorm m` on `ℝ ⊗[ℤ] (series m)`. -/\n  realExtensionNorm_eq_zero_iff : ∀ (m : ℕ) (u : ℝ ⊗[ℤ] (series m)),\n    realExtensionNorm m u = 0 ↔ u = 0"
+          }
+        }
+      }
+    }
+  ]
+}

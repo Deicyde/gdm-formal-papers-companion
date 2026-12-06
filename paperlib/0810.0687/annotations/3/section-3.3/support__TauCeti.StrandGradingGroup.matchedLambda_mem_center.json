@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 3, §3.3” (annotations/PaperLib/LowDimTopology/Bordered/RefinedGrading.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.StrandGradingGroup.matchedLambda_mem_center",
+        "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.StrandGradingGroup.matchedLambda_mem_center",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L340-L345"
+          },
+          "snippet": {
+            "line": 340,
+            "text": "theorem matchedLambda_mem_center (M : α → β) :\n    matchedLambda M ∈ Subgroup.center (matchedGradingGroup M) := by"
+          }
+        }
+      }
+    }
+  ]
+}

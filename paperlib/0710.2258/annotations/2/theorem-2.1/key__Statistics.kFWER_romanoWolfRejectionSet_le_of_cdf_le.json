@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Romano–Wolf (2007) Theorem 2.1 under quantile calibration**: when deterministic critical values `c K` satisfy monotonicity at `trueNulls H μ` and `1 - α ≤ cdf (μ.map fun…” (annotations/PaperLib/Statistics/MultipleTesting/RomanoWolf.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Statistics.kFWER_romanoWolfRejectionSet_le_of_cdf_le",
+        "module": "PaperLib.Statistics.MultipleTesting.RomanoWolf"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Statistics.kFWER_romanoWolfRejectionSet_le_of_cdf_le"
+          },
+          "destination": {
+            "fragment": "L645-L665"
+          },
+          "snippet": {
+            "line": 645,
+            "text": "theorem kFWER_romanoWolfRejectionSet_le_of_cdf_le {𝒳 : Type*} [MeasurableSpace 𝒳]\n    (H : ι → Set (Measure 𝒳)) (μ : Measure 𝒳) [IsProbabilityMeasure μ]\n    {k : ℕ} (hk₁ : 1 ≤ k) (T : 𝒳 → ι → ℝ) (hT : Measurable T)\n    (c : Finset ι → ℝ) (hmono : ∀ K, trueNulls H μ ⊆ K → k ≤ #K → c (trueNulls H μ) ≤ c K)\n    {α : ℝ} (hcdf : 1 - α ≤ cdf (μ.map fun x ↦\n      descOrderStat (fun i : trueNulls H μ ↦ T x i.1) k) (c (trueNulls H μ))) :\n    kFWER H μ k (fun x ↦ romanoWolfRejectionSet k (T x) c) ≤ α := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "note": "GDM's annotation note says: “Shah-Peters (2020, Theorem 2)…” (annotations/PaperLib/Statistics/Nonparametric/ConditionalIndependenceHardness.jsonl, line 3) GDM's docstring says: “…Shah and Peters 2020, *Annals of Statistics* 48(3), 1514–1538, Theorem 2): when `1 ≤ dZ`, any `[0, 1]`-valued Borel measurable test `φ` whose Type I error is at most `α` over all Lebesgue-absolutely-continuous co…” (annotations/PaperLib/Statistics/Nonparametric/ConditionalIndependenceHardness.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.shah_peters_conditional_independence_hardness",
+        "module": "PaperLib.Statistics.Nonparametric.ConditionalIndependenceHardness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.shah_peters_conditional_independence_hardness"
+          },
+          "destination": {
+            "fragment": "L1062-L1186"
+          },
+          "snippet": {
+            "line": 1062,
+            "text": "theorem shah_peters_conditional_independence_hardness\n    {dX dY dZ : ℕ} (hdZ : 1 ≤ dZ) (n : ℕ) (α : ℝ)\n    {φ : (Fin n → (Fin dX → ℝ) × (Fin dY → ℝ) × (Fin dZ → ℝ)) → ℝ}\n    (hφ_meas : Measurable φ) (hφ_bdd : ∀ ω, φ ω ∈ Icc (0 : ℝ) 1)\n    (h_null : ∀ Q : Measure ((Fin dX → ℝ) × (Fin dY → ℝ) × (Fin dZ → ℝ)),\n      IsLebesgueContLaw Q ∧ IsCondIndepLaw Q →\n        ∫ ω, φ ω ∂(Measure.pi fun _ : Fin n ↦ Q) ≤ α)\n    {P : Measure ((Fin dX → ℝ) × (Fin dY → ℝ) × (Fin dZ → ℝ))}\n    (hP : IsLebesgueContLaw P) :\n    ∫ ω, φ ω ∂(Measure.pi fun _ : Fin n ↦ P) ≤ α := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

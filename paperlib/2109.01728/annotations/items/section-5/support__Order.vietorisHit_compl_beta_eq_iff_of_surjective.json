@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5: Dual representation of quotients and one-to-one monotone meet-relations via Vietoris families” (annotations/PaperLib/Order/Lattice/MonotoneSemilatticeVietoris.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Order.vietorisHit_compl_beta_eq_iff_of_surjective",
+        "module": "PaperLib.Order.Lattice.MonotoneSemilatticeVietoris"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Order.vietorisHit_compl_beta_eq_iff_of_surjective",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L781-L800"
+          },
+          "snippet": {
+            "line": 781,
+            "text": "theorem vietorisHit_compl_beta_eq_iff_of_surjective {A : Type u} {B : Type v}\n    [SemilatticeInf A] [OrderTop A] [SemilatticeInf B] [OrderTop B]\n    {h : InfTopHom A B} (hh : Function.Surjective h) (a b : A) :\n    vietorisHit (SemilatticeSpectrum.subbasicOpens A)\n        (Set.range (relImage (dualHomRel h))) (SemilatticeSpectrum.beta a)ᶜ =\n      vietorisHit (SemilatticeSpectrum.subbasicOpens A)\n        (Set.range (relImage (dualHomRel h))) (SemilatticeSpectrum.beta b)ᶜ ↔\n      h a = h b := by"
+          }
+        }
+      }
+    }
+  ]
+}

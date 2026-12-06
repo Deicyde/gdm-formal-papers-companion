@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 2, §2.4” (annotations/PaperLib/LowDimTopology/Bordered/TypeA/Homotopy.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.LowDimTopology.Bordered.TypeA.TypeDStructure.typeABoxTensorCompHomotopyOfLt",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeA.Homotopy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.LowDimTopology.Bordered.TypeA.TypeDStructure.typeABoxTensorCompHomotopyOfLt",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L464-L467",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/TypeA/Homotopy.lean"
+          },
+          "snippet": {
+            "line": 464,
+            "text": "noncomputable def typeABoxTensorCompHomotopyOfLt (F : Matrix X X' A) {G : Matrix X' X'' A}\n    (hG : IsHomomorphism N' N'' G) : N.boxTensor M →ₗ[R] N''.boxTensor M :=\n  (typeABoxCompHomotopy N N' N'' Mm F G).restrict fun φ _ ↦\n    typeABoxCompHomotopy_mem_boxTensor_of_lt N Mm hι hM hh hh' hh'' F hG φ"
+          }
+        }
+      }
+    }
+  ]
+}

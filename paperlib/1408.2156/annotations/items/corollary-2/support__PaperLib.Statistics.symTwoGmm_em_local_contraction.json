@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…S. Balakrishnan, M. J. Wainwright, and B. Yu, *Ann. Statist.* **45** (2017), no. 1, 77–120, Corollary 2), proved unconditionally under standard Lean axioms.” (annotations/PaperLib/Statistics/Asymptotic/MixtureEMContraction.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Statistics.symTwoGmm_em_local_contraction",
+        "module": "PaperLib.Statistics.Asymptotic.MixtureEMContraction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Statistics.symTwoGmm_em_local_contraction"
+          },
+          "destination": {
+            "fragment": "L322-L445",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Statistics/Asymptotic/MixtureEMContraction.lean"
+          },
+          "snippet": {
+            "line": 322,
+            "text": "theorem symTwoGmm_em_local_contraction :\n    ∃ η₀ > (0 : ℝ), ∃ κ ∈ Set.Ioo (0 : ℝ) 1,\n      ∃ c₁ > (0 : ℝ), ∃ c₂ > (0 : ℝ), ∃ c₃ > (1 : ℝ),\n        ∀ {d n : ℕ} {σ δ : ℝ} (θStar θ₀ : EuclideanSpace ℝ (Fin d)),\n          1 ≤ d → 0 < σ → η₀ * σ ≤ ‖θStar‖ →\n          ‖θ₀ - θStar‖ ≤ ‖θStar‖ / 4 →\n          0 < δ → δ < 1 →\n          c₁ * (d : ℝ) * Real.log (1 / δ) ≤ (n : ℝ) →\n          ENNReal.ofReal (1 - δ) ≤\n            (Measure.pi fun _ : Fin n ↦\n              (2⁻¹ : ℝ≥0∞) •\n                  multivariateGaussian θStar ((σ ^ 2) • (1 : Matrix (Fin d) (Fin d) ℝ)) +\n                (2⁻¹ : ℝ≥0∞) •\n                  multivariateGaussian (-θStar) ((σ ^ 2) • (1 : Matrix (Fin d) (Fin d) ℝ)))\n  …"
+          }
+        }
+      }
+    }
+  ]
+}

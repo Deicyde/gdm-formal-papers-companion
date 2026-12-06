@@ -1,0 +1,49 @@
+{
+  "id": "theorem-39",
+  "kind": "theorem",
+  "note": "GDM's annotation names the part as: “Theorem 39: Global order monotonicity of extended Rényi divergence across [-∞, +∞]” (annotations/PaperLib/InformationTheory/Renyi/NegativeDivergence.jsonl, line 3) GDM's annotation note says: “…Erven–Harremoës Theorem 39: D_α(ν ‖ μ)…” (annotations/PaperLib/InformationTheory/Renyi/NegativeDivergence.jsonl, line 3) GDM's docstring says: “…Erven–Harremoës Theorem 39`): for any probability measures $\\nu, \\mu$ and any extended orders $\\alpha_1 \\le \\alpha_2$ in $[-\\infty, +\\infty]$, $D_{\\alpha_1}(\\nu \\Vert…” (annotations/PaperLib/InformationTheory/Renyi/NegativeDivergence.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 22,
+        "rect": [0.07625, 0.5867, 0.41721, 0.03114]
+      },
+      "title": "Theorem 39",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-39@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "InformationTheory.extRenyiDiv_mono",
+        "module": "PaperLib.InformationTheory.Renyi.NegativeDivergence"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InformationTheory.extRenyiDiv_mono"
+          },
+          "destination": {
+            "fragment": "L1070-L1127"
+          },
+          "snippet": {
+            "line": 1070,
+            "text": "theorem extRenyiDiv_mono {ν μ : Measure X} [IsProbabilityMeasure ν] [IsProbabilityMeasure μ] :\n    Monotone (fun α : EReal ↦ extRenyiDiv α ν μ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note/title; box by printed label (label)"
+      }
+    }
+  }
+}

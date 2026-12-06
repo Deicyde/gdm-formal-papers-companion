@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation note says: “…Chambert-Loir 2006, Section 1).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArchMetricOps.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArchContinuousMetric.pow",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.ArchMetricOps"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArchContinuousMetric.pow",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L431-L434",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArchMetricOps.lean"
+          },
+          "snippet": {
+            "line": 431,
+            "text": "@[expose] noncomputable def pow (m : ArchContinuousMetric K L) :\n    ∀ n : ℕ, ArchContinuousMetric K (L.tensorPow n)\n  | 0 => (trivialMetric K X).ofIso (eqToIso L.tensorPow_zero.symm)\n  | n + 1 => ((m.pow n).tensorProduct m).ofIso (eqToIso (L.tensorPow_succ n).symm)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

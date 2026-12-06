@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2.5 (Unique Games and optimal value)” (annotations/PaperLib/Computability/ProbabilisticProof/UniqueGames.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.UniqueGame",
+        "module": "PaperLib.Computability.ProbabilisticProof.UniqueGames"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.UniqueGame",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L175-L179",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/UniqueGames.lean"
+          },
+          "snippet": {
+            "line": 175,
+            "text": "structure UniqueGame (σ : ℕ) where\n  /-- Number of variables $|V|$. -/\n  numVars : ℕ\n  /-- List of binary permutation constraints. -/\n  constraints : List (UniqueGameConstraint numVars σ)"
+          }
+        }
+      }
+    }
+  ]
+}

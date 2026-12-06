@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 6.4 (k-fold product influence inequality)” (annotations/PaperLib/Computability/ProbabilisticProof/ProductInfluence.jsonl, line 8) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AddCommGroup.prodCoordInf_fin_prod_le",
+        "module": "PaperLib.Computability.ProbabilisticProof.ProductInfluence"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddCommGroup.prodCoordInf_fin_prod_le"
+          },
+          "destination": {
+            "fragment": "L443-L534"
+          },
+          "snippet": {
+            "line": 443,
+            "text": "theorem prodCoordInf_fin_prod_le {k : ℕ} (hk : 1 ≤ k) (i : ι)\n    {F : Fin k → (∀ j, α j) → ℂ} (hF : ∀ r x, ‖F r x‖ ≤ 1) :\n    prodCoordInf i (fun x ↦ ∏ r : Fin k, F r x) ≤\n      3 * (k : ℝ) ^ (Real.log 3 / Real.log 2) * ∑ r : Fin k, prodCoordInf i (F r) := by"
+          }
+        }
+      }
+    }
+  ]
+}

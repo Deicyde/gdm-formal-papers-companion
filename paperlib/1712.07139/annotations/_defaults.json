@@ -1,0 +1,77 @@
+{
+  "id": "theorem-1.1",
+  "kind": "theorem",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1712.07139v2",
+    "version": "v2",
+    "location": {
+      "page": 2,
+      "rect": [0.19507, 0.76405, 0.61099, 0.12747]
+    },
+    "title": "Theorem 1.1",
+    "sha256": "c4ff10b4f03f120a0ad09235b00c3cc66cdfed97ca87bf5482ea5bb1f455c4e4",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.4310/acta.2020.v224.n1.a1",
+      "URL": "https://arxiv.org/abs/1712.07139v2",
+      "author": [
+        {
+          "family": "Bate",
+          "given": "David"
+        }
+      ],
+      "container-title": "Acta Mathematica",
+      "id": "arxiv-1712.07139v2",
+      "issued": {
+        "date-parts": [
+          [2020]
+        ]
+      },
+      "title": "Purely unrectifiable metric spaces and perturbations of Lipschitz functions"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1712.07139v2",
+      "openalex": "W2777147084"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 548898,
+        "physical_page_count": 42,
+        "region": "theorem-1.1@0",
+        "source_id": "arxiv-1712.07139v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/Geometric/LipschitzPerturbation.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

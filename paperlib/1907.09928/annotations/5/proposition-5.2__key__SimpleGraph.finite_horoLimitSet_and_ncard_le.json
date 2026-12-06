@@ -1,0 +1,54 @@
+{
+  "id": "proposition-5.2",
+  "kind": "proposition",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Marquis–Sabok, Proposition 5.2): if every time slice of `CGR(o, η)` has cardinality at most `B`, then `Ξ(η)` is finite with `(horoLimitSet hrips o η).ncard ≤ B`.” (annotations/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/CombGeodesicRay.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 13,
+        "rect": [0.1491, 0.52219, 0.70291, 0.04913]
+      },
+      "title": "Proposition 5.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-5.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.finite_horoLimitSet_and_ncard_le",
+        "module": "PaperLib.GroupTheory.HyperbolicProjectionHierarchy.CombGeodesicRay"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.finite_horoLimitSet_and_ncard_le"
+          },
+          "destination": {
+            "fragment": "L398-L460",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/CombGeodesicRay.lean"
+          },
+          "snippet": {
+            "line": 398,
+            "text": "theorem finite_horoLimitSet_and_ncard_le {ν B : ℕ} (hrips : Γ.IsRipsHyperbolicWith ν) (o : V)\n    (η : @Metric.GromovBoundary V hrips.connected.metricSpace.toPseudoMetricSpace o\n      hrips.isGromovHyperbolic)\n    (hslice : ∀ i : ℕ, {v : V | ∃ γ ∈ cgrSet hrips o o η, γ i = v}.encard ≤ B) :\n    (horoLimitSet hrips o η).Finite ∧ (horoLimitSet hrips o η).ncard ≤ B := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [13]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

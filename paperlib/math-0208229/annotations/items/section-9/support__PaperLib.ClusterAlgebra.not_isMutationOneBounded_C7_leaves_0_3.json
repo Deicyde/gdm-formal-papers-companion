@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (cycle leaf collapses and minimal cycle-plus-tail / fan obstructions)” (annotations/PaperLib/Algebra/ClusterAlgebra/CycleObstructions.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.not_isMutationOneBounded_C7_leaves_0_3",
+        "module": "PaperLib.Algebra.ClusterAlgebra.CycleObstructions"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.not_isMutationOneBounded_C7_leaves_0_3",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1081-L1142",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/CycleObstructions.lean"
+          },
+          "snippet": {
+            "line": 1081,
+            "text": "theorem not_isMutationOneBounded_C7_leaves_0_3\n    {B : Matrix (Fin 9) (Fin 9) ℤ} (hSkew : Bᵀ = -B)\n    (hcyc : B 0 1 = 1 ∧ B 1 2 = 1 ∧ B 2 3 = 1 ∧ B 3 4 = 1 ∧\n      B 4 5 = 1 ∧ B 5 6 = 1 ∧ B 6 0 = 1)\n    (hG : ∀ i j : Fin 9, B i j ≠ 0 ↔\n      (i, j) ∈ ([(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 0), (0, 7), (3, 8)] :\n        List (Fin 9 × Fin 9)) ∨\n      (j, i) ∈ ([(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 0), (0, 7), (3, 8)] :\n        List (Fin 9 × Fin 9))) :\n    ¬ IsMutationOneBounded B := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

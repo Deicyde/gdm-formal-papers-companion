@@ -1,0 +1,68 @@
+{
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/0710.2258v1",
+    "version": "v1",
+    "sha256": "e9130ec39f2188e94770a41ccdaddb597850f8e216b4be0671194e5f45f6eea2",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1214/009053606000001622",
+      "URL": "https://arxiv.org/abs/0710.2258v1",
+      "author": [
+        {
+          "family": "Romano",
+          "given": "Joseph P."
+        },
+        {
+          "family": "Wolf",
+          "given": "Michael"
+        }
+      ],
+      "container-title": "The Annals of Statistics",
+      "id": "arxiv-0710.2258v1",
+      "issued": {
+        "date-parts": [
+          [2007]
+        ]
+      },
+      "title": "Control of generalized error rates in multiple testing"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:0710.2258v1",
+      "openalex": "W2071206313"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 363874,
+        "physical_page_count": 32,
+        "source_id": "arxiv-0710.2258v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Statistics/MultipleTesting/RomanoWolf.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Halko–Martinsson–Tropp deterministic structural master theorem (Theorem 9.1)**: for an orthogonal block partition `A = U₁ * S₁ * V₁ᵀ + U₂ * S₂ * V₂ᵀ` with `U₂ᵀ * U₂ = 1` and `(V₁ᵀ * Ω)…” (annotations/PaperLib/NumericalAnalysis/RandomizedNLA/RandomizedSVDSketch/RandomizedRangeFinder.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "NumericalAnalysis.SchwarzFilterSketch.hmtDeterministic_rangeFinder_errorBound",
+        "module": "PaperLib.NumericalAnalysis.RandomizedNLA.RandomizedSVDSketch.RandomizedRangeFinder"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "NumericalAnalysis.SchwarzFilterSketch.hmtDeterministic_rangeFinder_errorBound"
+          },
+          "destination": {
+            "fragment": "L310-L343",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumericalAnalysis/RandomizedNLA/RandomizedSVDSketch/RandomizedRangeFinder.lean"
+          },
+          "snippet": {
+            "line": 310,
+            "text": "theorem hmtDeterministic_rangeFinder_errorBound {m n k r p₁ p₂ l : ℕ}\n    (A : Matrix (Fin m) (Fin n) ℝ) (Ω : Matrix (Fin n) (Fin l) ℝ)\n    (U₁ : Matrix (Fin m) (Fin p₁) ℝ) (U₂ : Matrix (Fin m) (Fin p₂) ℝ)\n    (S₁ : Matrix (Fin p₁) (Fin k) ℝ) (S₂ : Matrix (Fin p₂) (Fin r) ℝ)\n    (V₁ : Matrix (Fin n) (Fin k) ℝ) (V₂ : Matrix (Fin n) (Fin r) ℝ)\n    (hA : A = U₁ * S₁ * V₁ᵀ + U₂ * S₂ * V₂ᵀ) (hU₂ : U₂ᵀ * U₂ = 1)\n    (hV₁ : V₁ᵀ * V₁ = 1) (hV₂ : V₂ᵀ * V₂ = 1) (hV₁₂ : V₁ᵀ * V₂ = 0)\n    (hVsum : V₁ * V₁ᵀ + V₂ * V₂ᵀ = 1) (hΩ₁ : (V₁ᵀ * Ω) * (V₁ᵀ * Ω).pinv = 1) :\n    ‖(1 - (A * Ω) * (A * Ω).pinv) * A‖ ^ 2 ≤\n      ‖S₂‖ ^ 2 + ‖S₂ * (V₂ᵀ * Ω) * (V₁ᵀ * Ω).pinv‖ ^ 2 ∧\n    Matrix.OrderedSVD.spectralOpNorm ((1 - (A * Ω) * (A * Ω).pinv) * A) ^ 2 ≤\n      Matrix.OrderedSVD.spectralOpNorm S₂ ^ 2 +\n        Matrix.OrderedSVD.spectralOpNorm (S₂ * (V₂ᵀ * Ω) * (V₁ᵀ * Ω).pinv) ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

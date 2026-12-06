@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.algebraNorm_torsionZetaProduct_orbitZeta",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.algebraNorm_torsionZetaProduct_orbitZeta",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L716-L727"
+          },
+          "snippet": {
+            "line": 716,
+            "text": "theorem algebraNorm_torsionZetaProduct_orbitZeta\n    {τH : NovikovSeries K H N} {τK₀ : NovikovSeries K K₀ (N.comp K₀.subtype)}\n    (hτ : τK₀ = Algebra.norm (NovikovSeries K K₀ (N.comp K₀.subtype)) τH)\n    (hpos : ∀ i, 0 < N (γ i)) (hfin : Tendsto (fun i ↦ N (γ i)) cofinite atTop)\n    (ε : ι → ℕ → ℤ) :\n    Algebra.norm (NovikovSeries K K₀ (N.comp K₀.subtype))\n        (torsionZetaProduct τH (orbitZeta K N γ ε)) =\n      torsionZetaProduct τK₀\n        (orbitZeta K (N.comp K₀.subtype) (fun i ↦ K₀.liftClass (γ i))\n          (fun i n ↦ ((K₀.index / addOrderOf (γ i : H ⧸ K₀) : ℕ) : ℤ) *\n            ε i (addOrderOf (γ i : H ⧸ K₀) * n))) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

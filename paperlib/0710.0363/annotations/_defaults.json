@@ -1,0 +1,65 @@
+{
+  "kind": "lemma",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/0710.0363v3",
+    "version": "v3",
+    "sha256": "4e570950591c082f731e9e8977895b510c41e8a638ac3cc8a42823404c9b4aa3",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1137/070709311",
+      "URL": "https://arxiv.org/abs/0710.0363v3",
+      "author": [
+        {
+          "family": "Bal",
+          "given": "Guillaume"
+        }
+      ],
+      "container-title": "Multiscale Modeling & Simulation",
+      "id": "arxiv-0710.0363v3",
+      "issued": {
+        "date-parts": [
+          [2008]
+        ]
+      },
+      "title": "Central Limits and Homogenization in Random Media"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:0710.0363v3",
+      "openalex": "W2962804622"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 418016,
+        "physical_page_count": 37,
+        "source_id": "arxiv-0710.0363v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Probability/Moments/SpatialMixing.lean",
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

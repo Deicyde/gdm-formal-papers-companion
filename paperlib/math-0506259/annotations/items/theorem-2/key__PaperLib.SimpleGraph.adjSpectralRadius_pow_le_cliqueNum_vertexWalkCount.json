@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 2” (annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/WalkRadius.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.adjSpectralRadius_pow_le_cliqueNum_vertexWalkCount",
+        "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.WalkRadius"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.adjSpectralRadius_pow_le_cliqueNum_vertexWalkCount"
+          },
+          "destination": {
+            "fragment": "L980-L985"
+          },
+          "snippet": {
+            "line": 980,
+            "text": "theorem adjSpectralRadius_pow_le_cliqueNum_vertexWalkCount {V : Type*} [Fintype V] [Nonempty V]\n    (G : SimpleGraph V) [DecidableRel G.Adj] {s : ℕ} (hs : 1 ≤ s) :\n    G.adjSpectralRadius ^ s ≤\n      (((G.cliqueNum : ℝ) - 1) / (G.cliqueNum : ℝ)) * (vertexWalkCount G s : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

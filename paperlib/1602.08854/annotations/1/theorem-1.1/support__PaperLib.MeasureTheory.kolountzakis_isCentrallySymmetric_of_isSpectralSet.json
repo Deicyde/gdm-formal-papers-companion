@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.kolountzakis_isCentrallySymmetric_of_isSpectralSet",
+        "module": "PaperLib.Analysis.Fourier.SpectralMeasure.SpectralPolytopeSymmetry"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.kolountzakis_isCentrallySymmetric_of_isSpectralSet"
+          },
+          "destination": {
+            "fragment": "L522-L542"
+          },
+          "snippet": {
+            "line": 522,
+            "text": "theorem kolountzakis_isCentrallySymmetric_of_isSpectralSet\n    {d : ℕ} {Ω : Set (EuclideanSpace ℝ (Fin d))}\n    (hconv : Convex ℝ Ω) (hcomp : IsCompact Ω) (hint : (interior Ω).Nonempty)\n    (hspec : _root_.MeasureTheory.IsSpectralSet Ω) :\n    PaperLib.Convex.IsCentrallySymmetric Ω := by"
+          }
+        }
+      }
+    }
+  ]
+}

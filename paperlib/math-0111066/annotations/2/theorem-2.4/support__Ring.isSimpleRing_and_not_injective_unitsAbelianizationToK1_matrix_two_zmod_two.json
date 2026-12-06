@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 2.4” (annotations/PaperLib/RingTheory/SimpleRing/PurelyInfiniteK1.jsonl, line 3) GDM relates the paper to it by narrowMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Ring.isSimpleRing_and_not_injective_unitsAbelianizationToK1_matrix_two_zmod_two",
+        "module": "PaperLib.RingTheory.SimpleRing.PurelyInfiniteK1"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Ring.isSimpleRing_and_not_injective_unitsAbelianizationToK1_matrix_two_zmod_two",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L351-L378",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/SimpleRing/PurelyInfiniteK1.lean"
+          },
+          "snippet": {
+            "line": 351,
+            "text": "theorem isSimpleRing_and_not_injective_unitsAbelianizationToK1_matrix_two_zmod_two :\n    IsSimpleRing (Matrix (Fin 2) (Fin 2) (ZMod 2)) ∧\n      Subsingleton (TauCeti.AlgebraicK1 (Matrix (Fin 2) (Fin 2) (ZMod 2))) ∧\n      ¬ Function.Injective (unitsAbelianizationToK1 (Matrix (Fin 2) (Fin 2) (ZMod 2))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

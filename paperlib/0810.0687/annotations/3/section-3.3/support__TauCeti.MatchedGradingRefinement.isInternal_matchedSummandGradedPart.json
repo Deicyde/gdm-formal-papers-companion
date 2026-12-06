@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 3, §3.3” (annotations/PaperLib/LowDimTopology/Bordered/RefinedGrading.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.MatchedGradingRefinement.isInternal_matchedSummandGradedPart",
+        "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.MatchedGradingRefinement.isInternal_matchedSummandGradedPart",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L517-L521"
+          },
+          "snippet": {
+            "line": 517,
+            "text": "theorem isInternal_matchedSummandGradedPart {R : Type*} [CommRing R]\n    [DecidableEq (matchedGradingGroup M)] :\n    DirectSum.IsInternal (ψ.matchedSummandGradedPart R) :="
+          }
+        }
+      }
+    }
+  ]
+}

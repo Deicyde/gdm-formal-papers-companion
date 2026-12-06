@@ -1,0 +1,78 @@
+{
+  "kind": "theorem",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0610203v2",
+    "version": "v2",
+    "sha256": "5cb857f6c4d4f060f05628e349051a60a9e7b64a2aaced80314c089da78edc34",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1090/s0894-0347-09-00649-3",
+      "URL": "https://arxiv.org/abs/math/0610203v2",
+      "author": [
+        {
+          "family": "Birkar",
+          "given": "Caucher"
+        },
+        {
+          "family": "Cascini",
+          "given": "Paolo"
+        },
+        {
+          "family": "Hacon",
+          "given": "Christopher D."
+        },
+        {
+          "family": "McKernan",
+          "given": "James"
+        }
+      ],
+      "container-title": "Journal of the American Mathematical Society",
+      "id": "arxiv-math-0610203v2",
+      "issued": {
+        "date-parts": [
+          [2010]
+        ]
+      },
+      "title": "Existence of minimal models for varieties of log general type"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0610203v2",
+      "doi": "10.1090/s0894-0347-09-00649-3",
+      "openalex": "W2158129746"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 724289,
+        "physical_page_count": 81,
+        "source_id": "arxiv-math-0610203v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/Birational/BCHM.lean",
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

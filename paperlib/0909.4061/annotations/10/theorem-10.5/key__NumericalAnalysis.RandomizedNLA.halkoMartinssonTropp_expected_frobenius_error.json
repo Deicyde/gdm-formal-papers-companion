@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…Halko–Martinsson–Tropp expected Frobenius error bound (Theorem 10.5)**: for any real matrix `A : Matrix (Fin m)…” (annotations/PaperLib/NumericalAnalysis/RandomizedNLA/Core/RandomizedSVD.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "NumericalAnalysis.RandomizedNLA.halkoMartinssonTropp_expected_frobenius_error",
+        "module": "PaperLib.NumericalAnalysis.RandomizedNLA.Core.RandomizedSVD"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "NumericalAnalysis.RandomizedNLA.halkoMartinssonTropp_expected_frobenius_error"
+          },
+          "destination": {
+            "fragment": "L1180-L1227",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumericalAnalysis/RandomizedNLA/Core/RandomizedSVD.lean"
+          },
+          "snippet": {
+            "line": 1180,
+            "text": "theorem halkoMartinssonTropp_expected_frobenius_error {m n : ℕ}\n    (A : Matrix (Fin m) (Fin n) ℝ) (k p : ℕ) (hp : 2 ≤ p) :\n    ∫ Ω : Matrix (Fin n) (Fin (k + p)) ℝ,\n      ‖(A * Ω).complRangeProjector * A‖\n      ∂TauCeti.Probability.stdGaussianMatrix n (k + p) ≤\n      √(1 + (k : ℝ) / ((p : ℝ) - 1)) *\n        √(∑ j : Fin (min m n), if k ≤ j.1 then Matrix.OrderedSVD.singVal A j ^ 2 else 0) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

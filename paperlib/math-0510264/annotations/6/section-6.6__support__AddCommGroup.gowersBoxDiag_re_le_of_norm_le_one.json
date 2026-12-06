@@ -1,0 +1,55 @@
+{
+  "id": "section-6.6",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “Theorem 12 (Section 6.6)” (annotations/PaperLib/Computability/ProbabilisticProof/GowersInfluence.jsonl, line 6) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 25,
+        "rect": [0.11438, 0.22727, 0.77124, 0.01684]
+      },
+      "title": "Section 6.6",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-6.6@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "AddCommGroup.gowersBoxDiag_re_le_of_norm_le_one",
+        "module": "PaperLib.Computability.ProbabilisticProof.GowersInfluence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddCommGroup.gowersBoxDiag_re_le_of_norm_le_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L306-L359",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/GowersInfluence.lean"
+          },
+          "snippet": {
+            "line": 306,
+            "text": "theorem gowersBoxDiag_re_le_of_norm_le_one {d : ℕ} (hd : 1 ≤ d) {f : (∀ j, G j) → ℂ}\n    (hf : ∀ x, ‖f x‖ ≤ 1) :\n    (gowersBoxDiag d f).re ≤\n      (gowersBoxDiag 1 f).re + ((6 : ℝ) ^ (d - 1) - 1) / 5 * maxProdCoordInf f := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [25]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "theorem-3.1",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Stephenson (2018), Theorem 3.1**: A critical, irreducible, nondegenerate multitype Bienaymé–Galton–Watson tree with small exponential moments, rooted at type `j` and cond…” (annotations/PaperLib/Probability/BranchingProcess/KestenLocalLimit.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 12,
+        "rect": [0.11547, 0.18938, 0.77018, 0.12916]
+      },
+      "title": "Theorem 3.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.stephenson_multitype_local_limit",
+        "module": "PaperLib.Probability.BranchingProcess.KestenLocalLimit"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.stephenson_multitype_local_limit"
+          },
+          "destination": {
+            "fragment": "L67-L305",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Probability/BranchingProcess/KestenLocalLimit.lean"
+          },
+          "snippet": {
+            "line": 67,
+            "text": "theorem stephenson_multitype_local_limit\n    {ι : Type*} [Fintype ι] [DecidableEq ι] [MeasurableSpace ι] [MeasurableSingletonClass ι]\n    (ζ : ι → PMF (List ι))\n    (hnondeg : IsNondegenerateMultitype ζ)\n    (hcrit : IsCriticalMultitype ζ)\n    (hirr : IsIrreducibleMultitype ζ)\n    (hexp : HasSmallExpMomentsMultitype ζ)\n    (γ : ι → ℕ) (hγ : ∃ i : ι, 0 < γ i) (j : ι) (k : ℕ → ℕ)\n    (hk_pos : ∀ n, 0 < multitypeBGWMeasure ζ j\n      {T : MultitypePlaneTree ι | T.IsFinite ∧ ∑ i : ι, γ i * T.typeCount i = k n})\n    (hk_tendsto : Tendsto k atTop atTop) :\n    TendstoLocalTree (fun n ↦ conditionedMultitypeBGWMeasure ζ γ j (k n))\n      (kestenTreeMeasure ζ hcrit hirr j) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [12]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

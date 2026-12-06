@@ -1,0 +1,90 @@
+{
+  "id": "conjecture-34",
+  "kind": "conjecture",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2207.10171v3",
+    "version": "v3",
+    "location": {
+      "page": 18,
+      "rect": [0.13072, 0.14057, 0.69063, 0.14478]
+    },
+    "title": "Conjecture 34",
+    "sha256": "a041858491c65b528ae50c8397bdc81e52bb32aa2c6c559243bed3485bede93f",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.46298/dmtcs.9919",
+      "URL": "https://arxiv.org/abs/2207.10171v3",
+      "author": [
+        {
+          "family": "Meleshko",
+          "given": "Joseph"
+        },
+        {
+          "family": "Ochem",
+          "given": "Pascal"
+        },
+        {
+          "family": "Shallit",
+          "given": "Jeffrey"
+        },
+        {
+          "family": "Shan",
+          "given": "Sonja Linghui"
+        }
+      ],
+      "container-title": "Discrete Mathematics & Theoretical Computer Science",
+      "id": "arxiv-2207.10171v3",
+      "issued": {
+        "date-parts": [
+          [2023]
+        ]
+      },
+      "title": "Pseudoperiodic Words and a Question of Shevelev"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2207.10171v3",
+      "openalex": "W4387672295"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 633302,
+        "physical_page_count": 25,
+        "region": "conjecture-34@0",
+        "source_id": "arxiv-2207.10171v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "def"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Words/Pseudoperiodic.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [18]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

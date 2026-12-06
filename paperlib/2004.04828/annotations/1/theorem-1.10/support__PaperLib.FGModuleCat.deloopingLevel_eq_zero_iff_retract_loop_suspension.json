@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Gélinas's Theorem 1.10: `dell M = 0` if and only if `[M]` is a retract of `Ω Σ [M]` in `stableModuleCategory A`.” (annotations/PaperLib/RepresentationTheory/ArtinAlgebra/DeloopingLevel/Adjunction.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.FGModuleCat.deloopingLevel_eq_zero_iff_retract_loop_suspension",
+        "module": "PaperLib.RepresentationTheory.ArtinAlgebra.DeloopingLevel.Adjunction"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.FGModuleCat.deloopingLevel_eq_zero_iff_retract_loop_suspension"
+          },
+          "destination": {
+            "fragment": "L735-L742"
+          },
+          "snippet": {
+            "line": 735,
+            "text": "theorem deloopingLevel_eq_zero_iff_retract_loop_suspension (M : _root_.FGModuleCat.{u} Aᵐᵒᵖ) :\n    deloopingLevel A M = 0 ↔\n      Nonempty (Retract\n        ((stableModuleFunctor A).obj M)\n        ((stableModuleLoop A).obj\n          ((stableModuleSuspension A).obj ((stableModuleFunctor A).obj M)))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

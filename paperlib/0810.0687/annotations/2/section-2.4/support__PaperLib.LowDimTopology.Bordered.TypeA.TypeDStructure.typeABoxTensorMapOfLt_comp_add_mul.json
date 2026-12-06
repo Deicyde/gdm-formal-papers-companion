@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 2, §2.4” (annotations/PaperLib/LowDimTopology/Bordered/TypeA/Homotopy.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.LowDimTopology.Bordered.TypeA.TypeDStructure.typeABoxTensorMapOfLt_comp_add_mul",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeA.Homotopy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.LowDimTopology.Bordered.TypeA.TypeDStructure.typeABoxTensorMapOfLt_comp_add_mul",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L477-L487",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/TypeA/Homotopy.lean"
+          },
+          "snippet": {
+            "line": 477,
+            "text": "theorem typeABoxTensorMapOfLt_comp_add_mul {F : Matrix X X' A} {G : Matrix X' X'' A}\n    (hF : IsHomomorphism N N' F) (hG : IsHomomorphism N' N'' G) :\n    typeABoxTensorMapOfLt Mm hι hM hh' hh'' hG.1 ∘ₗ typeABoxTensorMapOfLt Mm hι hM hh hh' hF.1 +\n      typeABoxTensorMapOfLt Mm hι hM hh hh'' (mul_mem_morphisms hF.1 hG.1) =\n      N''.typeABoxTensorDifferentialOfLt Mm hι hM hh'' ∘ₗ\n          typeABoxTensorCompHomotopyOfLt Mm hι hM hh hh' hh'' F hG +\n        typeABoxTensorCompHomotopyOfLt Mm hι hM hh hh' hh'' F hG ∘ₗ\n          N.typeABoxTensorDifferentialOfLt Mm hι hM hh :="
+          }
+        }
+      }
+    }
+  ]
+}

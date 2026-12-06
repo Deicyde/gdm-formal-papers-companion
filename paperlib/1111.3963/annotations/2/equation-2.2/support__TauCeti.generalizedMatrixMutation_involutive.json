@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.generalizedMatrixMutation_involutive",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Generalized"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.generalizedMatrixMutation_involutive",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L207-L209"
+          },
+          "snippet": {
+            "line": 207,
+            "text": "theorem generalizedMatrixMutation_involutive [DecidableEq K] (r : K → ℕ) (k : K) :\n    Function.Involutive fun B : Matrix K K ℤ ↦ generalizedMatrixMutation r B k :="
+          }
+        }
+      }
+    }
+  ]
+}

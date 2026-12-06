@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.ProductCompatible",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.FujitaBrunnMinkowski"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.ProductCompatible",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L312-L323"
+          },
+          "snippet": {
+            "line": 312,
+            "text": "structure ProductCompatible (L₁ L₂ L₃ : NormFilteredGradedAlgebra K A) : Prop where\n  /-- Degreewise multiplication of graded linear series lands in `L₃.series m`. -/\n  series_mul_le : ∀ m : ℕ, L₁.series m * L₂.series m ≤ L₃.series m\n  /-- Multiplication of integral sections lands in `L₃.integralSections m`. -/\n  integral_mul_mem : ∀ {m : ℕ} {x : L₁.series m} {y : L₂.series m},\n    x ∈ L₁.integralSections m → y ∈ L₂.integralSections m →\n      (⟨x.1 * y.1, series_mul_le m (Submodule.mul_mem_mul x.2 y.2)⟩ : L₃.series m) ∈\n        L₃.integralSections m\n  /-- Submultiplicativity of archimedean place norms across `L₁, L₂, L₃`. -/\n  placeNorm_mul_le : ∀ (m : ℕ) (w : InfinitePlace K) (x : L₁.series m) (y : L₂.series m),\n    L₃.placeNorm m w ⟨x.1 * y.1, series_mul_le m (Submodule.mul_mem_mul x.2 y.2)⟩ ≤\n      L₁.placeNorm m w x * L₂.placeNorm m w y",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Paper 11, Conjecture 3.24” (annotations/PaperLib/Order/Extension/TreeBetweennessConjecture.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Order.isInducedDualForestTreeBetweenness_of_semilatticeSup",
+        "module": "PaperLib.Order.Extension.TreeBetweennessConjecture"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Order.isInducedDualForestTreeBetweenness_of_semilatticeSup",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L816-L819"
+          },
+          "snippet": {
+            "line": 816,
+            "text": "theorem isInducedDualForestTreeBetweenness_of_semilatticeSup (P : Type w) [SemilatticeSup P]\n    (hF : _root_.Order.IsDualForestPoset P) :\n    IsInducedDualForestTreeBetweenness (dualForestBetweenness P) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

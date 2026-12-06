@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.rightCompanion",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Generalized"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.rightCompanion",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L254-L255"
+          },
+          "snippet": {
+            "line": 254,
+            "text": "def rightCompanion (r : K → ℕ) (B : Matrix K K ℤ) : Matrix K K ℤ :=\n  Matrix.of fun i j ↦ B i j * (r j : ℤ)"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Baláži–Masáková–Pelantová (2007), Theorem 1.2(a)**: if `w : ℕ → α` is uniformly recurrent and not closed under reversal, then `oneSidedPalindromeComplexity w n = 0` for all sufficiently la…” (annotations/PaperLib/Combinatorics/Words/PalindromeComplexity.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "InfiniteWord.oneSidedPalindromeComplexity_eq_zero_eventually_of_not_closedUnderReversal",
+        "module": "PaperLib.Combinatorics.Words.PalindromeComplexity"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InfiniteWord.oneSidedPalindromeComplexity_eq_zero_eventually_of_not_closedUnderReversal"
+          },
+          "destination": {
+            "fragment": "L533-L553"
+          },
+          "snippet": {
+            "line": 533,
+            "text": "theorem oneSidedPalindromeComplexity_eq_zero_eventually_of_not_closedUnderReversal\n    {w : ℕ → α} (hur : IsUniformlyRecurrentOneSided w)\n    (hnot : ¬ IsClosedUnderReversalOneSided w) :\n    ∀ᶠ n : ℕ in Filter.atTop, oneSidedPalindromeComplexity w n = 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

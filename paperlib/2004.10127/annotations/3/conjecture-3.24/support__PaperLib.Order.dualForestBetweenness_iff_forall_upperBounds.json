@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Paper 11, Conjecture 3.24” (annotations/PaperLib/Order/Extension/TreeBetweennessConjecture.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Order.dualForestBetweenness_iff_forall_upperBounds",
+        "module": "PaperLib.Order.Extension.TreeBetweennessConjecture"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Order.dualForestBetweenness_iff_forall_upperBounds",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L508-L524"
+          },
+          "snippet": {
+            "line": 508,
+            "text": "theorem dualForestBetweenness_iff_forall_upperBounds {P : Type*} [PartialOrder P]\n    (hJ : ∀ a b : P, ∃ m : P, IsLUB ({a, b} : Set P) m) {x y z : P} :\n    dualForestBetweenness P x y z ↔\n      x ≠ y ∧ x ≠ z ∧ y ≠ z ∧ (x < y ∨ z < y) ∧ ∀ u : P, x ≤ u → z ≤ u → y ≤ u := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

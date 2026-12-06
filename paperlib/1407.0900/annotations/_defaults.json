@@ -1,0 +1,69 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1407.0900v3",
+    "version": "v3",
+    "sha256": "3d4f2fce11009693c5d8549713b0833ce56be8e6ac870c6d6bceeed23240fc5f",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1137/15m1054201",
+      "URL": "https://arxiv.org/abs/1407.0900v3",
+      "author": [
+        {
+          "family": "Ye",
+          "given": "Ke"
+        },
+        {
+          "family": "Lim",
+          "given": "Lek-Heng"
+        }
+      ],
+      "container-title": "SIAM Journal on Matrix Analysis and Applications",
+      "id": "arxiv-1407.0900v3",
+      "issued": {
+        "date-parts": [
+          [2016]
+        ]
+      },
+      "title": "Schubert Varieties and Distances between Subspaces of Different Dimensions"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1407.0900v3",
+      "openalex": "W2963346868"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 322213,
+        "physical_page_count": 20,
+        "source_id": "arxiv-1407.0900v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

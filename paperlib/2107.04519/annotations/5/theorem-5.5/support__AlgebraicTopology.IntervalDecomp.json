@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 5.5: persistence intervals, barcode order, strict nesting, interval decompositions, associated matrices, and block functions” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/PersistenceBarcode.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicTopology.IntervalDecomp",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.PersistenceBarcode"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicTopology.IntervalDecomp",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L528-L535"
+          },
+          "snippet": {
+            "line": 528,
+            "text": "structure IntervalDecomp (V : ℝ ⥤ ModuleCat K) where\n  /-- The finite barcode $\\mathbf{B}(V)$ (without repeated intervals). -/\n  barcode : Finset PersistenceInterval\n  /-- Objectwise $K$-linear equivalence with the finite product of interval modules. -/\n  equiv : ∀ t : ℝ, V.obj t ≃ₗ[K] (∀ I : barcode, (intervalModule K I.1.toSet).obj t)\n  /-- Naturality: the equivalence intertwines transition maps along every $s \\le t$. -/\n  map_equiv : ∀ ⦃s t : ℝ⦄ (h : s ≤ t) (v : V.obj s) (I : barcode),\n    equiv t (V.map (homOfLE h) v) I = (intervalModule K I.1.toSet).map (homOfLE h) (equiv s v I)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

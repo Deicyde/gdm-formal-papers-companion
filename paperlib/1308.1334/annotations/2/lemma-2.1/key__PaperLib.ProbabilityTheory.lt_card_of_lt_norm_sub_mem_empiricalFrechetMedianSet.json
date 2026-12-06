@@ -1,0 +1,58 @@
+{
+  "note": "GDM's docstring says: “…Minsker 2015, Lemma 2.1): in any real inner-product space `E`, if `y_star ∈ empiricalFrechetMedianSet x` satisfies `minskerConst α * r < ‖y_star - μ‖` for `α ∈ (0,…” (annotations/PaperLib/Statistics/Estimation/FrechetMean/GeometricMedian.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.18301, 0.73316, 0.63181, 0.13721]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.18301, 0.1734, 0.63181, 0.01599]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ProbabilityTheory.lt_card_of_lt_norm_sub_mem_empiricalFrechetMedianSet",
+        "module": "PaperLib.Statistics.Estimation.FrechetMean.GeometricMedian"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ProbabilityTheory.lt_card_of_lt_norm_sub_mem_empiricalFrechetMedianSet"
+          },
+          "destination": {
+            "fragment": "L256-L396",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Statistics/Estimation/FrechetMean/GeometricMedian.lean"
+          },
+          "snippet": {
+            "line": 256,
+            "text": "theorem lt_card_of_lt_norm_sub_mem_empiricalFrechetMedianSet {ι E : Type*}\n    [Fintype ι] [Nonempty ι] [NormedAddCommGroup E] [InnerProductSpace ℝ E]\n    {x : ι → E} {y_star μ : E} (hy : y_star ∈ empiricalFrechetMedianSet x)\n    {α r : ℝ} (hα₀ : 0 < α) (hα₁ : α < 1 / 2) (hr : 0 < r)\n    (hdist : minskerConst α * r < ‖y_star - μ‖) :\n    α * (Fintype.card ι : ℝ) <\n      ((Finset.univ.filter fun j : ι ↦ r < ‖x j - μ‖).card : ℝ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

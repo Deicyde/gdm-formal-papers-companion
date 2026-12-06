@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Anscombe–Fehm 2016, Theorem 1.1;…” (annotations/PaperLib/ModelTheory/Algebra/EquicharHenselianExistential.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ValuationSubring.not_isZLarge_of_existentialAKE",
+        "module": "PaperLib.ModelTheory.Algebra.EquicharHenselianExistential"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ValuationSubring.not_isZLarge_of_existentialAKE"
+          },
+          "destination": {
+            "fragment": "L1107-L1258"
+          },
+          "snippet": {
+            "line": 1107,
+            "text": "theorem not_isZLarge_of_existentialAKE {K : Type u} [_root_.Field K]\n    {A : ValuationSubring K} [HenselianLocalRing A]\n    (hA_ne : A ≠ ⊤)\n    (hchar : ringChar K = ringChar (ResidueField A))\n    (hDef : A.IsUniversalZeroDefinable) :\n    ¬ PaperLib.Field.IsZLarge (ResidueField A) := by"
+          }
+        }
+      }
+    }
+  ]
+}

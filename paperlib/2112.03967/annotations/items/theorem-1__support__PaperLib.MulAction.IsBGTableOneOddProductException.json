@@ -1,0 +1,53 @@
+{
+  "id": "theorem-1",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…Burness and Guralnick (*Fixed point ratios for finite primitive groups and applications*, Advances in Mathematics **411** (2022), Paper No. 108778, Theorem 1, Corollaries 1–3, and Table 1, pp.…” (annotations/PaperLib/GroupTheory/FiniteSimpleGroup/FixedPointRatio/BurnessGuralnick.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.12892, 0.13856, 0.74439, 0.1829]
+      },
+      "title": "Theorem 1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MulAction.IsBGTableOneOddProductException",
+        "module": "PaperLib.GroupTheory.FiniteSimpleGroup.FixedPointRatio.BurnessGuralnick"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MulAction.IsBGTableOneOddProductException",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L102-L113",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/GroupTheory/FiniteSimpleGroup/FixedPointRatio/BurnessGuralnick.lean"
+          },
+          "snippet": {
+            "line": 102,
+            "text": "def IsBGTableOneOddProductException (G Ω : Type*) [Group G] [_root_.MulAction G Ω]\n    (x : G) (p : ℕ) : Prop :=\n  ∃ e : ℕ, 1 ≤ e ∧\n    ((p = 3 ∧ Nat.card Ω = 28 ^ e ∧\n        Nonempty (Subgroup.socle G ≃* (Fin e → Matrix.symplecticGroup (Fin 3) (ZMod 2))) ∧\n        PaperLib.MulAction.fixedPointRatio G Ω x = 5 / 14) ∨\n      (∃ f : ℕ, 3 ≤ f ∧ p = 2 ^ f - 1 ∧ Nat.card Ω = (2 ^ f + 1) ^ e ∧\n        (have : Fact (Nat.Prime 2) := ⟨Nat.prime_two⟩\n         Nonempty\n           (Subgroup.socle G ≃*\n             (Fin e → Matrix.ProjectiveSpecialLinearGroup (Fin 2) (GaloisField 2 f)))) ∧\n        PaperLib.MulAction.fixedPointRatio G Ω x = 2 / (((2 ^ f + 1 : ℕ) : ℝ))))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, Definition 2.1” (annotations/PaperLib/Algebra/ClusterAlgebra/WeightedQuiver.jsonl, line 4) GDM relates the paper to it by broadMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/0811.1703v4",
+    "version": "v4",
+    "sha256": "4e55d5df93927bbb8b35c63ce1525c331c40227b32204b58f31320b8293785f3",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.4171/jems/329",
+      "URL": "https://arxiv.org/abs/0811.1703v4",
+      "author": [
+        {
+          "family": "Felikson",
+          "given": "Anna"
+        },
+        {
+          "family": "Shapiro",
+          "given": "Michael"
+        },
+        {
+          "family": "Tumarkin",
+          "given": "Pavel"
+        }
+      ],
+      "container-title": "Journal of the European Mathematical Society",
+      "id": "arxiv-0811.1703v4",
+      "issued": {
+        "date-parts": [
+          [2012]
+        ]
+      },
+      "title": "Skew-symmetric cluster algebras of finite mutation type"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:0811.1703v4",
+      "openalex": "W1966145121"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 618042,
+        "physical_page_count": 49,
+        "source_id": "arxiv-0811.1703v4"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "location": {
+      "declaration": "Matrix.IsMutationFinite",
+      "module": "PaperLib.Algebra.ClusterAlgebra.WeightedQuiver"
+    },
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "id": "Matrix.IsMutationFinite",
+          "kind": "def"
+        },
+        "destination": {
+          "fragment": "L373-L373",
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/WeightedQuiver.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "line": 373,
+          "text": "def IsMutationFinite (B : Matrix K K R) : Prop := B.orderedMutationClass.Finite",
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

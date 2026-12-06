@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “Chen (2015, Theorem 2)…” (annotations/PaperLib/Statistics/HighDimensional/MatrixCompletionRecovery.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Optimization.unique_nuclearNorm_completion_iff_strict_min",
+        "module": "PaperLib.Statistics.HighDimensional.MatrixCompletionRecovery"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Optimization.unique_nuclearNorm_completion_iff_strict_min"
+          },
+          "destination": {
+            "fragment": "L71-L88"
+          },
+          "snippet": {
+            "line": 71,
+            "text": "theorem unique_nuclearNorm_completion_iff_strict_min {n₁ n₂ : ℕ}\n    (mask : Fin n₁ × Fin n₂ → Bool) (X_s : Matrix (Fin n₁) (Fin n₂) ℝ) :\n    (∀ X : Matrix (Fin n₁) (Fin n₂) ℝ,\n      IsNuclearNormCompletionSolution mask X_s X ↔ X = X_s) ↔\n      IsNuclearNormCompletionSolution mask X_s X_s ∧\n        ∀ Y : Matrix (Fin n₁) (Fin n₂) ℝ,\n          (∀ i j, mask (i, j) = true → Y i j = X_s i j) →\n            Y ≠ X_s → Matrix.matrixNuclearNorm X_s < Matrix.matrixNuclearNorm Y := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

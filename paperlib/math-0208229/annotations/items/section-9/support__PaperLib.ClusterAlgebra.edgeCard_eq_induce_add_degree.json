@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Simply-laced Dynkin tree structure and branch decomposition)” (annotations/PaperLib/Algebra/ClusterAlgebra/DynkinTreeStructure.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.edgeCard_eq_induce_add_degree",
+        "module": "PaperLib.Algebra.ClusterAlgebra.DynkinTreeStructure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.edgeCard_eq_induce_add_degree",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L155-L213",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/DynkinTreeStructure.lean"
+          },
+          "snippet": {
+            "line": 155,
+            "text": "theorem edgeCard_eq_induce_add_degree {K : Type*} [Fintype K] [DecidableEq K]\n    (G : SimpleGraph K) [DecidableRel G.Adj] (v₀ : K) :\n    G.edgeFinset.card =\n      (G.induce {x : K | x ≠ v₀}).edgeFinset.card + G.degree v₀ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

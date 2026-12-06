@@ -1,0 +1,51 @@
+{
+  "id": "theorem-1",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…Francesco, *Comm. Math. Phys.* 191 (1998), 543–583, Theorem 1).” (annotations/PaperLib/Order/Partition/MeanderDeterminant.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.11438, 0.77273, 0.77124, 0.08838]
+      },
+      "title": "Theorem 1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Finpartition.diFrancesco_det_gramPoly_ncPairing",
+        "module": "PaperLib.Order.Partition.MeanderDeterminant"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Finpartition.diFrancesco_det_gramPoly_ncPairing"
+          },
+          "destination": {
+            "fragment": "L830-L872"
+          },
+          "snippet": {
+            "line": 830,
+            "text": "theorem diFrancesco_det_gramPoly_ncPairing (s : ℕ) :\n    (gramPolyMatrix ℤ (ncPairingFinset (2 * s))).det *\n        ∏ r ∈ Icc 1 s, (chebyshevP ℤ r) ^ (-meanderD s r).toNat =\n      ∏ r ∈ Icc 1 s, (chebyshevP ℤ r) ^ (meanderD s r).toNat := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

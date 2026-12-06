@@ -1,0 +1,55 @@
+{
+  "id": "corollary-6.4",
+  "kind": "corollary",
+  "note": "GDM's docstring says: “…Mohajerin Esfahani–Kuhn 2018, Corollary 6.4): if `v : E` is a unit vector along which the ray difference quotient `(f (ξ₀ + t • v)…” (annotations/PaperLib/Optimization/WassersteinDRO/VariationRegularization.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 27,
+        "rect": [0.09978, 0.66323, 0.80157, 0.04834]
+      },
+      "title": "Corollary 6.4 (printed Remark 6.4)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-6.4@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.sSup_integral_wassersteinAmbiguityBall_one_eq_add_lipschitz_of_ray",
+        "module": "PaperLib.Optimization.WassersteinDRO.VariationRegularization"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.sSup_integral_wassersteinAmbiguityBall_one_eq_add_lipschitz_of_ray",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L330-L347",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Optimization/WassersteinDRO/VariationRegularization.lean"
+          },
+          "snippet": {
+            "line": 330,
+            "text": "theorem sSup_integral_wassersteinAmbiguityBall_one_eq_add_lipschitz_of_ray [NormedSpace ℝ E]\n    {P : Measure E} [IsProbabilityMeasure P] (hP : TauCeti.HasFiniteMoment 1 P)\n    {ε : ℝ} (hε : 0 ≤ ε) {L : ℝ≥0} {f : E → ℝ} (hf : LipschitzWith L f)\n    {ξ₀ v : E} (hv : ‖v‖ = 1)\n    (hray : Filter.Tendsto (fun t : ℝ ↦ (f (ξ₀ + t • v) - f ξ₀) / t)\n      Filter.atTop (nhds (L : ℝ))) :\n    sSup ((fun Q ↦ ∫ ξ, f ξ ∂Q) '' ChanceConstrained.wassersteinAmbiguityBall 1 Set.univ P ε) =\n      ∫ ξ, f ξ ∂P + ε * (L : ℝ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [27]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (number)"
+      }
+    }
+  }
+}

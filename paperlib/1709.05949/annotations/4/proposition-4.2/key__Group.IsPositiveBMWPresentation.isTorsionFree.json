@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Caprace (2019), Prop. 4.2(ii) (generalized to all positive BMW presentations)**: Every group defined by a positive BMW presentation is torsion-free.” (annotations/PaperLib/GroupTheory/Presentation/BMWTorsionFree.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Group.IsPositiveBMWPresentation.isTorsionFree",
+        "module": "PaperLib.GroupTheory.Presentation.BMWTorsionFree"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Group.IsPositiveBMWPresentation.isTorsionFree"
+          },
+          "destination": {
+            "fragment": "L492-L848",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/GroupTheory/Presentation/BMWTorsionFree.lean"
+          },
+          "snippet": {
+            "line": 492,
+            "text": "theorem IsPositiveBMWPresentation.isTorsionFree {A X : Type*}\n    {R : Set (FreeGroup (A ⊕ X))} (hR : IsPositiveBMWPresentation R) :\n    ∀ g : PresentedGroup R, IsOfFinOrder g → g = 1 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

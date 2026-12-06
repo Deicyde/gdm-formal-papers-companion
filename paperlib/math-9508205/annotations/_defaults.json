@@ -1,0 +1,74 @@
+{
+  "id": "claim-2.5",
+  "kind": "claim",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/9508205v1",
+    "version": "v1",
+    "location": {
+      "page": 19,
+      "rect": [0.11438, 0.54461, 0.59368, 0.04714]
+    },
+    "title": "Claim 2.5 (printed Definition 2.5)",
+    "sha256": "ef93f7f164d5ddcaa6806ee89dcdbf8a9e3b2b79379f9b85f175317dfb72a870",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/0168-0072(95)00066-6",
+      "URL": "https://arxiv.org/abs/math/9508205v1",
+      "author": [
+        {
+          "family": "Shelah",
+          "given": "Saharon"
+        }
+      ],
+      "container-title": "Annals of Pure and Applied Logic",
+      "id": "arxiv-math-9508205v1",
+      "issued": {
+        "date-parts": [
+          [1996]
+        ]
+      },
+      "title": "Toward classifying unstable theories"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/9508205v1",
+      "openalex": "W2021341336"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 306356,
+        "physical_page_count": 30,
+        "region": "claim-2.5@0",
+        "source_id": "arxiv-math-9508205v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/ModelTheory/Classification/StrongOrderProperty.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [19]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

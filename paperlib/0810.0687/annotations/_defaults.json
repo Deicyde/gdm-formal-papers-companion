@@ -1,0 +1,72 @@
+{
+  "kind": "section",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/0810.0687v6",
+    "version": "v6",
+    "sha256": "a96d1931360627aaf7dd2c590bd1b405aef8abbe1bd091fa8ffeaf825bf3c4be",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1090/memo/1216",
+      "URL": "https://arxiv.org/abs/0810.0687v6",
+      "author": [
+        {
+          "family": "Lipshitz",
+          "given": "Robert"
+        },
+        {
+          "family": "Ozsváth",
+          "given": "Peter S."
+        },
+        {
+          "family": "Thurston",
+          "given": "Dylan P."
+        }
+      ],
+      "container-title": "Memoirs of the American Mathematical Society",
+      "id": "arxiv-0810.0687v6",
+      "issued": {
+        "date-parts": [
+          [2018]
+        ]
+      },
+      "title": "Bordered Heegaard Floer homology"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:0810.0687v6",
+      "openalex": "W1642974873"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 4524682,
+        "physical_page_count": 292,
+        "source_id": "arxiv-0810.0687v6"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

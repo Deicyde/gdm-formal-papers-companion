@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 4.2” (annotations/PaperLib/RepresentationTheory/TauTilting/Correspondence.jsonl, line 3) GDM's annotation note says: “Demonet–Iyama–Jasso Theorem 4.2: equivalence of τ-tilting finiteness, finitely many bricks, finitely many left finite bricks, and finitely many torsion classes.” (annotations/PaperLib/RepresentationTheory/TauTilting/Correspondence.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ModuleCat.isTauTiltingFinite_iff_finite_bricks",
+        "module": "PaperLib.RepresentationTheory.TauTilting.Correspondence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ModuleCat.isTauTiltingFinite_iff_finite_bricks"
+          },
+          "destination": {
+            "fragment": "L954-L956"
+          },
+          "snippet": {
+            "line": 954,
+            "text": "theorem isTauTiltingFinite_iff_finite_bricks :\n    IsTauTiltingFinite k Λ ↔ Finite (Skeleton (brickProp k Λ).FullSubcategory) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note/title; box by printed label (label)"
+      }
+    }
+  }
+}

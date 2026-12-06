@@ -1,0 +1,80 @@
+{
+  "id": "section-1",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “Section 1, Bounded edge weights and finite mutation classes” (annotations/PaperLib/Algebra/ClusterAlgebra/WeightedQuiver.jsonl, line 5) GDM relates the paper to it by closeMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/0804.0787v1",
+    "version": "v1",
+    "location": {
+      "page": 2,
+      "rect": [0.2037, 0.81734, 0.59259, 0.01599]
+    },
+    "title": "Section 1",
+    "sha256": "e6c535f956dad8a34a1dd363db2de06dfd7ae796e5495cd42d79c7d6ca6073dc",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.37236/863",
+      "URL": "https://arxiv.org/abs/0804.0787v1",
+      "author": [
+        {
+          "family": "Derksen",
+          "given": "Harm"
+        },
+        {
+          "family": "Owen",
+          "given": "Theodore"
+        }
+      ],
+      "container-title": "The Electronic Journal of Combinatorics",
+      "id": "arxiv-0804.0787v1",
+      "issued": {
+        "date-parts": [
+          [2008]
+        ]
+      },
+      "title": "New Graphs of Finite Mutation Type"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:0804.0787v1",
+      "openalex": "W2169633307"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 181002,
+        "physical_page_count": 14,
+        "region": "section-1@0",
+        "source_id": "arxiv-0804.0787v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/WeightedQuiver.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

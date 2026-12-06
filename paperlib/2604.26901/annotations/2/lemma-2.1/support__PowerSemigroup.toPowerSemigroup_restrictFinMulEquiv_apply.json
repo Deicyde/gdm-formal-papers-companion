@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PowerSemigroup.toPowerSemigroup_restrictFinMulEquiv_apply",
+        "module": "PaperLib.Algebra.Group.Pointwise.PowerMonoid.FinitaryRestriction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PowerSemigroup.toPowerSemigroup_restrictFinMulEquiv_apply",
+            "kind": "lemma"
+          },
+          "destination": {
+            "fragment": "L566-L570"
+          },
+          "snippet": {
+            "line": 566,
+            "text": "lemma toPowerSemigroup_restrictFinMulEquiv_apply {H K : Type*} [CommSemigroup H] [IsCancelMul H]\n    [CommSemigroup K] [IsCancelMul K] (f : PowerSemigroup H ≃* PowerSemigroup K)\n    (X : FinPowerSemigroup H) :\n    FinPowerSemigroup.toPowerSemigroup (restrictFinMulEquiv f X) =\n      f (FinPowerSemigroup.toPowerSemigroup X) := rfl"
+          }
+        }
+      }
+    }
+  ]
+}

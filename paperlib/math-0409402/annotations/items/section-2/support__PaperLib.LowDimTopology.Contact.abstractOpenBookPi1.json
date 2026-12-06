@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2” (annotations/PaperLib/LowDimTopology/Contact/BennequinGirouxOpenBook/OpenBookStabilization.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.LowDimTopology.Contact.abstractOpenBookPi1",
+        "module": "PaperLib.LowDimTopology.Contact.BennequinGirouxOpenBook.OpenBookStabilization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.LowDimTopology.Contact.abstractOpenBookPi1",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L252-L253"
+          },
+          "snippet": {
+            "line": 252,
+            "text": "abbrev abstractOpenBookPi1 {g k : ℕ} (OB : AbstractOpenBook g k) : Type :=\n  FreeGroup (Fin (2 * g + k)) ⧸ abstractOpenBookRelSubgroup OB",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

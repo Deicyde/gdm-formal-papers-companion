@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MonoidAlgebra.isCentrallyEssential_iff_of_isRightOreLocalization",
+        "module": "PaperLib.RingTheory.Noncommutative.CentrallyEssential.GroupAlgebra"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MonoidAlgebra.isCentrallyEssential_iff_of_isRightOreLocalization"
+          },
+          "destination": {
+            "fragment": "L549-L610"
+          },
+          "snippet": {
+            "line": 549,
+            "text": "theorem isCentrallyEssential_iff_of_isRightOreLocalization {F G Q : Type*} [Field F] [Group G]\n    [Group.IsFCGroup G] [Ring Q] {h : MonoidAlgebra F G →+* Q}\n    (hh : OreLocalization.IsRightOreLocalization (MonoidAlgebra F G)⁰ h) :\n    NonUnitalRing.IsCentrallyEssential (MonoidAlgebra F G) ↔\n      NonUnitalRing.IsCentrallyEssential Q := by"
+          }
+        }
+      }
+    }
+  ]
+}

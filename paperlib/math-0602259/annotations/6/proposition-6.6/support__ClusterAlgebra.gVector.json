@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 6, Proposition 6.6” (annotations/PaperLib/Algebra/ClusterAlgebra/Duality.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.gVector",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Duality"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.gVector",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L264-L264"
+          },
+          "snippet": {
+            "line": 264,
+            "text": "def gVector (B₀ : Matrix K K ℤ) (w : List K) (j : K) : K → ℤ := fun i ↦ gMatrix B₀ w i j"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Lemmas 9.6-9.8 and Proposition 9.3)” (annotations/PaperLib/Algebra/ClusterAlgebra/DirectedContraction.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.contract_directed_path",
+        "module": "PaperLib.Algebra.ClusterAlgebra.DirectedContraction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.contract_directed_path"
+          },
+          "destination": {
+            "fragment": "L130-L267",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/DirectedContraction.lean"
+          },
+          "snippet": {
+            "line": 130,
+            "text": "theorem contract_directed_path {K : Type*} [DecidableEq K] :\n    ∀ (m : ℕ) {B : Matrix K K ℤ},\n      Bᵀ = -B → IsMutationOneBounded B →\n      ∀ (x : K) (q : Fin (m + 1) → K)\n        (hq_inj : Function.Injective q) (hqx : ∀ i : Fin (m + 1), q i ≠ x),\n        ∀ {σ : ℤ}, (σ = 1 ∨ σ = -1) →\n        B x (q ⟨0, by omega⟩) = σ →\n        (∀ i : Fin m, B (q i.castSucc) (q i.succ) = σ) →\n        (∀ i : Fin m, B x (q i.succ) = 0) →\n        (∀ i : Fin m, ∀ z : K, B (q i.castSucc) z ≠ 0 →\n          z = (if h : 0 < i.val then q ⟨i.val - 1, by omega⟩ else x) ∨ z = q i.succ) →\n        ∃ B' : Matrix {z : K // ∀ i : Fin m, z ≠ q i.castSucc}\n            {z : K // ∀ i : Fin m, z ≠ q i.castSucc} ℤ,\n          B'ᵀ = -B' ∧ IsMutationOneBounded B' ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

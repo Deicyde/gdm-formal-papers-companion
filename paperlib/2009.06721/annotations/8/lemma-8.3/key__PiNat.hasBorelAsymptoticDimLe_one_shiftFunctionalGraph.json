@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 8.3” (annotations/PaperLib/SetTheory/Descriptive/ShiftAsymptoticDim.jsonl, line 1) GDM's docstring says: “…Conley–Jackson–Marks–Seward–Tucker-Drob theorem (`[ConJacMarSewTuc20, Lemma 8.3]`)**: for any finite standard Borel alphabet `S`, `(ℕ → S, (PiNat.shiftFunctionalGraph S).pathEDist)` has Borel asymptotic dimension at mos…” (annotations/PaperLib/SetTheory/Descriptive/ShiftAsymptoticDim.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PiNat.hasBorelAsymptoticDimLe_one_shiftFunctionalGraph",
+        "module": "PaperLib.SetTheory.Descriptive.ShiftAsymptoticDim"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PiNat.hasBorelAsymptoticDimLe_one_shiftFunctionalGraph",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L549-L753",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/SetTheory/Descriptive/ShiftAsymptoticDim.lean"
+          },
+          "snippet": {
+            "line": 549,
+            "text": "theorem hasBorelAsymptoticDimLe_one_shiftFunctionalGraph [MeasurableSpace S]\n    [StandardBorelSpace S] [Finite S] :\n    HasBorelAsymptoticDimLe (shiftFunctionalGraph S).pathEDist 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/title; box by printed label (label)"
+      }
+    }
+  }
+}

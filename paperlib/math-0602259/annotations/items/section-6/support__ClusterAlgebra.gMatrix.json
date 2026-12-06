@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 6, Proposition 6.6” (annotations/PaperLib/Algebra/ClusterAlgebra/Duality.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.gMatrix",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Duality"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.gMatrix",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L240-L242"
+          },
+          "snippet": {
+            "line": 240,
+            "text": "def gMatrix (B₀ : Matrix K K ℤ) (w : List K) : Matrix K K ℤ :=\n  (w.foldl (fun (p : TropicalYSeed K × Matrix K K ℤ) k ↦\n    (p.1.mutate k, gMatrixStep B₀ p.2 p.1.exchange p.1.cMatrix k)) (initialYSeed B₀, 1)).2"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.StrandsAlgebra.finrank_matchedSummand_one",
+        "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.StrandsAlgebra.finrank_matchedSummand_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L170-L173"
+          },
+          "snippet": {
+            "line": 170,
+            "text": "theorem finrank_matchedSummand_one [StrongRankCondition R] :\n    Module.finrank R (matchedSummand R M 1) =\n      Fintype.card (Set.range M) + Fintype.card {p : α × α // p.1 < p.2} := by"
+          }
+        }
+      }
+    }
+  ]
+}

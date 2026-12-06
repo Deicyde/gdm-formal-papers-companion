@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.clusterSeed_x_eq_of_cMatrix_eq",
+        "module": "PaperLib.Algebra.ClusterAlgebra.ChamberUniqueness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.clusterSeed_x_eq_of_cMatrix_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1427-L1438"
+          },
+          "snippet": {
+            "line": 1427,
+            "text": "theorem clusterSeed_x_eq_of_cMatrix_eq {I F : Type*} [Fintype I] [DecidableEq I]\n    [Field F] [CharZero F] {s₀ : TauCeti.ClusterSeed I F}\n    (hAlg : AlgebraicIndependent ℚ s₀.x) (hSkew : s₀.Bᵀ = -s₀.B) {w₁ w₂ : List I}\n    (hC : (ySeedAtWord s₀.B w₁).cMatrix = (ySeedAtWord s₀.B w₂).cMatrix) :\n    (s₀.mutateWord w₁).x = (s₀.mutateWord w₂).x := by"
+          }
+        }
+      }
+    }
+  ]
+}

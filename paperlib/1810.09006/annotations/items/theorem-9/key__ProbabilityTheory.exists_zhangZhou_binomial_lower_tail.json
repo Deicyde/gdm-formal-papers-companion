@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.exists_zhangZhou_binomial_lower_tail",
+        "module": "PaperLib.Probability.Distributions.BinomialTail.LowerTail"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.exists_zhangZhou_binomial_lower_tail"
+          },
+          "destination": {
+            "fragment": "L1057-L1067"
+          },
+          "snippet": {
+            "line": 1057,
+            "text": "theorem exists_zhangZhou_binomial_lower_tail {β : ℝ} (hβ : 1 < β) :\n    ∃ c C : ℝ, 0 < c ∧ 0 < C ∧\n      ∀ (n : ℕ) (p : unitInterval) {ε : ℝ},\n        1 ≤ n → 0 < (p : ℝ) → (p : ℝ) < 1 →\n        0 ≤ ε → ε ≤ (1 - (p : ℝ)) / β → 1 / (n : ℝ) ≤ ε + (p : ℝ) →\n        c * Real.exp (-C * (n : ℝ) * InformationTheory.binaryKLDiv (ε + (p : ℝ)) (p : ℝ)) ≤\n          Bin(n, p).real {k : ℕ | (n : ℝ) * (ε + (p : ℝ)) ≤ (k : ℝ)} :="
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MonoidAlgebra.isCentrallyEssential_semigroup_of_isRightClassicalQuotient",
+        "module": "PaperLib.RingTheory.Noncommutative.CentrallyEssential.GroupAlgebra"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MonoidAlgebra.isCentrallyEssential_semigroup_of_isRightClassicalQuotient"
+          },
+          "destination": {
+            "fragment": "L1093-L1132"
+          },
+          "snippet": {
+            "line": 1093,
+            "text": "theorem isCentrallyEssential_semigroup_of_isRightClassicalQuotient {F S Q : Type*} [Field F]\n    [Semigroup S] [IsCancelMul S] [Nonempty S] [Ring Q] {h : MonoidAlgebra F S →ₙ+* Q}\n    (hh : NonUnitalRing.IsRightClassicalQuotient h)\n    (hce : NonUnitalRing.IsCentrallyEssential Q) :\n    NonUnitalRing.IsCentrallyEssential (MonoidAlgebra F S) := by"
+          }
+        }
+      }
+    }
+  ]
+}

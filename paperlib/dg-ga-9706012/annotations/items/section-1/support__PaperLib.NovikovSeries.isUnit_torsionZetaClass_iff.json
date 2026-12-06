@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.isUnit_torsionZetaClass_iff",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.isUnit_torsionZetaClass_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L680-L682"
+          },
+          "snippet": {
+            "line": 680,
+            "text": "@[grind =] theorem isUnit_torsionZetaClass_iff {m : G →* Sˣ} {τ ζ : S} :\n    IsUnit (torsionZetaClass m τ ζ) ↔ IsUnit τ ∧ IsUnit ζ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

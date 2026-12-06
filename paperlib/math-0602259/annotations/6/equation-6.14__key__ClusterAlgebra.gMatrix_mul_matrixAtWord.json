@@ -1,0 +1,55 @@
+{
+  "id": "equation-6.14",
+  "kind": "equation",
+  "status": "formalized",
+  "note": "GDM's annotation names the part as: “Section 6, eq. (6.14)” (annotations/PaperLib/Algebra/ClusterAlgebra/Duality.jsonl, line 3) GDM's docstring says: “…Fomin–Zelevinsky IV, Eq. (6.14)): for any skew-symmetrizable initial matrix `B₀` and any word `w`, `gMatrix B₀ w * matrixAtWord B₀ w = B₀ * ((ySeedAtWord B₀ w).cMatrix)ᵀ`.” (annotations/PaperLib/Algebra/ClusterAlgebra/Duality.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 23,
+        "rect": [0.1329, 0.52778, 0.70588, 0.03535]
+      },
+      "title": "(6.14)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-6.14@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.gMatrix_mul_matrixAtWord",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Duality"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.gMatrix_mul_matrixAtWord",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L485-L564",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Duality.lean"
+          },
+          "snippet": {
+            "line": 485,
+            "text": "theorem gMatrix_mul_matrixAtWord {B₀ : Matrix K K ℤ} {d : K → ℤ}\n    (hB₀ : B₀.IsSkewSymmetrizer d) (w : List K) :\n    gMatrix B₀ w * matrixAtWord B₀ w = B₀ * ((ySeedAtWord B₀ w).cMatrix)ᵀ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [23]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring/title; box by printed label (equation number)"
+      }
+    }
+  }
+}

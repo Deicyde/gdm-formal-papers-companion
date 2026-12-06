@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Marquis–Sabok Theorem 5.9), and graph-isomorphism equivariance.” (annotations/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/CombGeodesicRay.jsonl, line 3) GDM's docstring says: “…Marquis–Sabok Theorem 5.9 (Finite Symmetric Difference of Modified Geodesic Ray Bundles)**: if every time slice of `CGR(z, η)` (`z : V`, `i : ℕ`)…” (annotations/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/CombGeodesicRay.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.finite_symmDiff_modifiedGeodesicRayBundle",
+        "module": "PaperLib.GroupTheory.HyperbolicProjectionHierarchy.CombGeodesicRay"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.finite_symmDiff_modifiedGeodesicRayBundle"
+          },
+          "destination": {
+            "fragment": "L768-L801"
+          },
+          "snippet": {
+            "line": 768,
+            "text": "theorem finite_symmDiff_modifiedGeodesicRayBundle {ν B : ℕ} (hrips : Γ.IsRipsHyperbolicWith ν)\n    (o x y : V)\n    (η : @Metric.GromovBoundary V hrips.connected.metricSpace.toPseudoMetricSpace o\n      hrips.isGromovHyperbolic)\n    (hslice : ∀ (z : V) (i : ℕ), {v : V | ∃ γ ∈ cgrSet hrips o z η, γ i = v}.encard ≤ B) :\n    (modifiedGeodesicRayBundle hrips o x η ∆ modifiedGeodesicRayBundle hrips o y η).Finite := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

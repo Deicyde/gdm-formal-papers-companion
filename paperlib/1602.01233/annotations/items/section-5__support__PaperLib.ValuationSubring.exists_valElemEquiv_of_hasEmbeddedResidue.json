@@ -1,0 +1,53 @@
+{
+  "id": "section-5",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “Section 5” (annotations/PaperLib/ModelTheory/Algebra/ResidueAmalgamation.jsonl, line 2) GDM relates the paper to it by relatedMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 19,
+        "rect": [0.11771, 0.15123, 0.7657, 0.01742]
+      },
+      "title": "Section 5",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-5@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ValuationSubring.exists_valElemEquiv_of_hasEmbeddedResidue",
+        "module": "PaperLib.ModelTheory.Algebra.ResidueAmalgamation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ValuationSubring.exists_valElemEquiv_of_hasEmbeddedResidue"
+          },
+          "destination": {
+            "fragment": "L900-L1223",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/ModelTheory/Algebra/ResidueAmalgamation.lean"
+          },
+          "snippet": {
+            "line": 900,
+            "text": "theorem exists_valElemEquiv_of_hasEmbeddedResidue {K : Type u} [_root_.Field K]\n    (A : ValuationSubring K)\n    (hEmb : PaperLib.Field.HasEmbeddedResidue (ResidueField A)) :\n    ∃ (K₁ : Type u) (_ : _root_.Field K₁) (A₁ : ValuationSubring K₁)\n      (V₁ : ValuationSubring (ResidueField A₁)),\n      ValElemEquiv A A₁ ∧ V₁ ≠ ⊤ ∧\n      Nonempty (ResidueField V₁ →+* ResidueField A₁) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [19]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

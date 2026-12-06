@@ -1,0 +1,54 @@
+{
+  "id": "theorem-5.2",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…O'Donnell Thm. 5.2]: every Boolean function computed by a `LinearThresholdGate` has degree-`≤ 1` Fourier weight at least `1 / 2`.” (annotations/PaperLib/Computability/Circuit/PolynomialThreshold.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 114,
+        "rect": [0.20261, 0.86953, 0.59586, 0.0202]
+      },
+      "title": "Theorem 5.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-5.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.BooleanCircuit.ltf_levelOneWeight_ge",
+        "module": "PaperLib.Computability.Circuit.PolynomialThreshold"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.BooleanCircuit.ltf_levelOneWeight_ge",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1260-L1270",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/Circuit/PolynomialThreshold.lean"
+          },
+          "snippet": {
+            "line": 1260,
+            "text": "theorem ltf_levelOneWeight_ge {lg : LinearThresholdGate ι} {f : (ι → Bool) → Bool}\n    (hf : lg.Computes f) :\n    (1 / 2 : ℝ) ≤\n      ∑ S ∈ Finset.univ.filter (fun S : Finset ι ↦ S.card ≤ 1),\n        fourierCoeff (fun x ↦ bangSign (f x)) S ^ 2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [114]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

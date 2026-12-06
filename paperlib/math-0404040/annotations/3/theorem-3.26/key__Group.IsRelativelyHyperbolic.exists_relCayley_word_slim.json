@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Osin's Theorem 3.26 (word-metric slim triangles and Rips hyperbolicity of the relative Cayley graph).” (annotations/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/RelativeCayleySlim.jsonl, line 3) GDM's docstring says: “…Osin, Theorem 3.26): for any relatively hyperbolic pair `(G, H)` and any finite generating subset `X ⊆ G`, there exists `ν : ℕ` such that every geodesic trian…” (annotations/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/RelativeCayleySlim.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Group.IsRelativelyHyperbolic.exists_relCayley_word_slim",
+        "module": "PaperLib.GroupTheory.HyperbolicProjectionHierarchy.RelativeCayleySlim"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Group.IsRelativelyHyperbolic.exists_relCayley_word_slim"
+          },
+          "destination": {
+            "fragment": "L1056-L1288"
+          },
+          "snippet": {
+            "line": 1056,
+            "text": "theorem IsRelativelyHyperbolic.exists_relCayley_word_slim {κ : Type*} {H : κ → Subgroup G}\n    (hRH : IsRelativelyHyperbolic G H) {X : Set G} (hX_fin : X.Finite)\n    (hX_gen : Subgroup.closure X = ⊤) :\n    ∃ ν : ℕ, ∀ ⦃a b c : G⦄ ⦃p : (relCayleyGraph X H).Walk a b⦄\n      ⦃q : (relCayleyGraph X H).Walk b c⦄ ⦃r : (relCayleyGraph X H).Walk a c⦄,\n      p.IsGeodesic → q.IsGeodesic → r.IsGeodesic →\n      ∀ u ∈ p.support, ∃ v : G, (v ∈ q.support ∨ v ∈ r.support) ∧ signedWordDist X u v ≤ ν := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

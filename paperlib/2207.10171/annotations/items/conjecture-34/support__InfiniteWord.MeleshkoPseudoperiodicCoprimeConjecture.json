@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Meleshko–Ochem–Shallit–Shan Conjecture 34**: restriction to relatively prime pairs `Nat.Coprime a b`.” (annotations/PaperLib/Combinatorics/Words/Pseudoperiodic.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "InfiniteWord.MeleshkoPseudoperiodicCoprimeConjecture",
+        "module": "PaperLib.Combinatorics.Words.Pseudoperiodic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InfiniteWord.MeleshkoPseudoperiodicCoprimeConjecture"
+          },
+          "destination": {
+            "fragment": "L173-L175"
+          },
+          "snippet": {
+            "line": 173,
+            "text": "@[expose] def MeleshkoPseudoperiodicCoprimeConjecture : Prop :=\n  ∀ a b : ℕ, 1 ≤ a → a < b → b ≠ 2 * a → Nat.Coprime a b →\n    ∃ x : ℕ → Bool, IsStrictPowerFreeInf 3 x ∧ IsPseudoperiodic x [a, b]"
+          }
+        }
+      }
+    }
+  ]
+}

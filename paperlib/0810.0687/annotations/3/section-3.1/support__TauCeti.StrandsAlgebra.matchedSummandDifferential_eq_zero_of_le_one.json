@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.StrandsAlgebra.matchedSummandDifferential_eq_zero_of_le_one",
+        "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.StrandsAlgebra.matchedSummandDifferential_eq_zero_of_le_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L89-L97"
+          },
+          "snippet": {
+            "line": 89,
+            "text": "theorem matchedSummandDifferential_eq_zero_of_le_one {k : ℕ} (hk : k ≤ 1) :\n    matchedSummandDifferential R M k = 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

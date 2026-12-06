@@ -1,0 +1,58 @@
+{
+  "note": "GDM's annotation note says: “…Minsker's deterministic outlier-resistance lemma (Lemma 2.1), and exponential subgaussian deviation bounds for the geometric median of independent blocks.” (annotations/PaperLib/Statistics/Robust/GeometricMedianExt.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.18301, 0.73316, 0.63181, 0.13721]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.18301, 0.1734, 0.63181, 0.01599]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.norm_sub_le_minskerBreakdownConst_mul_of_isGeometricMedian",
+        "module": "PaperLib.Statistics.Robust.GeometricMedianExt"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.norm_sub_le_minskerBreakdownConst_mul_of_isGeometricMedian"
+          },
+          "destination": {
+            "fragment": "L483-L561",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Statistics/Robust/GeometricMedianExt.lean"
+          },
+          "snippet": {
+            "line": 483,
+            "text": "theorem norm_sub_le_minskerBreakdownConst_mul_of_isGeometricMedian [Fintype ι] [Nonempty ι]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] {y : ι → E} {θ z : E} {α r : ℝ}\n    (hα : α < 1 / 2) (hz : IsGeometricMedian y z)\n    (hbad : ((Finset.univ.filter fun i : ι ↦ r < ‖y i - θ‖).card : ℝ) ≤ α * Fintype.card ι) :\n    ‖z - θ‖ ≤ minskerBreakdownConst α * r := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

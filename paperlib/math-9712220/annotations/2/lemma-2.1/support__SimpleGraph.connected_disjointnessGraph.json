@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.connected_disjointnessGraph",
+        "module": "PaperLib.LowDimTopology.Hyperbolic.CurveGraph"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.connected_disjointnessGraph",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L338-L340"
+          },
+          "snippet": {
+            "line": 338,
+            "text": "theorem connected_disjointnessGraph {V : Type*} [Nonempty V] {inter : V → V → ℕ}\n    [hH : IsHempelIntersection inter] :\n    (disjointnessGraph inter hH.symm).Connected := ⟨reachable_disjointnessGraph⟩"
+          }
+        }
+      }
+    }
+  ]
+}

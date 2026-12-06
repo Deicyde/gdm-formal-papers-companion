@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "InformationTheory.IsRelationRenyiDP.isRelationDP",
+        "module": "PaperLib.InformationTheory.DifferentialPrivacy.RenyiPrivacy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InformationTheory.IsRelationRenyiDP.isRelationDP",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L662-L668"
+          },
+          "snippet": {
+            "line": 662,
+            "text": "theorem IsRelationRenyiDP.isRelationDP {D Y : Type*} [MeasurableSpace Y]\n    {R : D → D → Prop} {α ε : ℝ} {M : D → Measure Y} [∀ d, IsProbabilityMeasure (M d)]\n    (hM : IsRelationRenyiDP R (ENNReal.ofReal α) ε M)\n    (hR : ∀ d d' : D, R d d' → R d' d) (hα : 1 < α) (hε : 0 ≤ ε) {δ : ℝ} (hδ : 0 < δ) :\n    IsRelationDP R M (ε + Real.log (1 / δ) / (α - 1)) δ :="
+          }
+        }
+      }
+    }
+  ]
+}

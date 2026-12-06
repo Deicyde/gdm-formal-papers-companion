@@ -1,0 +1,68 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2002.10318v3",
+    "version": "v3",
+    "sha256": "97f5c1bef7799710b792fe39d558c3623306e0c792086c85afa308a911ef2210",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1090/tran/8930",
+      "URL": "https://arxiv.org/abs/2002.10318v3",
+      "author": [
+        {
+          "family": "David",
+          "given": "Guy C."
+        },
+        {
+          "family": "Schul",
+          "given": "Raanan"
+        }
+      ],
+      "container-title": "Transactions of the American Mathematical Society",
+      "id": "arxiv-2002.10318v3",
+      "issued": {
+        "date-parts": [
+          [2023]
+        ]
+      },
+      "title": "Quantitative decompositions of Lipschitz mappings into metric spaces"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2002.10318v3",
+      "openalex": "W3007491586"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 631521,
+        "physical_page_count": 53,
+        "source_id": "arxiv-2002.10318v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

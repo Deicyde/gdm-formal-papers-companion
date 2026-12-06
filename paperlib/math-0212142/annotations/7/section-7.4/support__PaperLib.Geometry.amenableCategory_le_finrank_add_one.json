@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Geometry.amenableCategory_le_finrank_add_one",
+        "module": "PaperLib.Geometry.Orbifold.Bundle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Geometry.amenableCategory_le_finrank_add_one"
+          },
+          "destination": {
+            "fragment": "L1339-L1348"
+          },
+          "snippet": {
+            "line": 1339,
+            "text": "theorem amenableCategory_le_finrank_add_one\n    {M : Type*} [TopologicalSpace M] [T2Space M] [CompactSpace M] {dim : ℕ}\n    [ChartedSpace (EuclideanSpace ℝ (Fin dim)) M]\n    [IsManifold 𝓘(ℝ, EuclideanSpace ℝ (Fin dim)) ∞ M] :\n    amenableCategory M ≤ ((dim + 1 : ℕ) : ℕ∞) := by"
+          }
+        }
+      }
+    }
+  ]
+}

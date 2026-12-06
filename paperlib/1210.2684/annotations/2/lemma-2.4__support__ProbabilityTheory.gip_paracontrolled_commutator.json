@@ -1,0 +1,55 @@
+{
+  "id": "lemma-2.4",
+  "kind": "lemma",
+  "note": "GDM's docstring says: “…Gubinelli–Imkeller–Perkowski 2015, *Forum Math. Pi* 3, e6, Lemmas 2.1 & 2.4;…” (annotations/PaperLib/Probability/SingularSPDE/ParacontrolledCalculus.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 11,
+        "rect": [0.1065, 0.22565, 0.78812, 0.09264]
+      },
+      "title": "Lemma 2.4",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.4@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.gip_paracontrolled_commutator",
+        "module": "PaperLib.Probability.SingularSPDE.ParacontrolledCalculus"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.gip_paracontrolled_commutator",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L454-L498",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Probability/SingularSPDE/ParacontrolledCalculus.lean"
+          },
+          "snippet": {
+            "line": 454,
+            "text": "theorem gip_paracontrolled_commutator {d : ℕ} (hd : 1 ≤ d)\n    {χ ϱ : EuclideanSpace ℝ (Fin d) → ℝ} (hLP : IsDyadicLPPartition d χ ϱ) :\n    (∀ α β : ℝ, 0 < α →\n      ∃ C : ℝ, 0 < C ∧ ∀ u v : TorusDistribution d,\n        MemTorusBesovHolder χ ϱ α u → MemTorusBesovHolder χ ϱ β v →\n          MemTorusBesovHolder χ ϱ β (torusParaproduct χ ϱ u v) ∧\n          torusBesovNorm χ ϱ β (torusParaproduct χ ϱ u v) ≤\n            C * torusBesovNorm χ ϱ α u * torusBesovNorm χ ϱ β v) ∧\n    (∀ α β : ℝ, α < 0 →\n      ∃ C : ℝ, 0 < C ∧ ∀ u v : TorusDistribution d,\n        MemTorusBesovHolder χ ϱ α u → MemTorusBesovHolder χ ϱ β v →\n          MemTorusBesovHolder χ ϱ (α + β) (torusParaproduct χ ϱ u v) ∧\n          torusBesovNorm χ ϱ (α + β) (torusParaproduct χ ϱ u v) ≤\n            C * torusBesovNorm χ ϱ α u * torusBesovNorm χ ϱ β v) ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [11]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

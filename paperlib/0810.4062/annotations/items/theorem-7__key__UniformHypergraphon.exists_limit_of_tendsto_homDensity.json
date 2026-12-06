@@ -1,0 +1,48 @@
+{
+  "id": "theorem-7",
+  "note": "GDM's docstring says: “…Elek–Szegedy, Theorem 7)**: for `1 ≤ k`, `0 < n m`, and `n m → ∞`, if every finite `k`-uniform hypergraph `F` has a convergent homomorphism density sequence `t(F,…” (annotations/PaperLib/Combinatorics/Hypergraph/HypergraphonLimit.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 21,
+        "rect": [0.16667, 0.26936, 0.65359, 0.06313]
+      },
+      "title": "Theorem 7",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-7@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "UniformHypergraphon.exists_limit_of_tendsto_homDensity",
+        "module": "PaperLib.Combinatorics.Hypergraph.HypergraphonLimit"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "UniformHypergraphon.exists_limit_of_tendsto_homDensity"
+          },
+          "destination": {
+            "fragment": "L363-L371",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Hypergraph/HypergraphonLimit.lean"
+          },
+          "snippet": {
+            "line": 363,
+            "text": "theorem exists_limit_of_tendsto_homDensity {k : ℕ} (hk : 1 ≤ k) {n : ℕ → ℕ}\n    (hn : ∀ m, 0 < n m) (hgrow : Tendsto n atTop atTop)\n    (G : ∀ m, UniformHypergraph k (Fin (n m)))\n    (hlim : ∀ (r : ℕ) (F : UniformHypergraph k (Fin r)),\n      ∃ c : ℝ, Tendsto (fun m ↦ ((F.homDensity (G m) : ℝ))) atTop (𝓝 c)) :\n    ∃ W : Hypergraphon k, TendstoGraphs G W := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [21]
+      }
+    }
+  }
+}

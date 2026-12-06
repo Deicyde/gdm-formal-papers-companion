@@ -1,0 +1,48 @@
+{
+  "id": "lemma-2.6",
+  "note": "GDM's docstring says: “…Bal, *Multiscale Model. Simul.* 7(2):677–702, 2008, Lemma 2.6): let $D \\subseteq \\mathbb{R}^d$ be a bounded measurable domain, $(p, p')$ be Hölder conjugate exponents ($1 < p < \\infty$), $K : \\mathbb{R…” (annotations/PaperLib/Probability/Moments/SpatialMixing.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.122, 0.07071, 0.7342, 0.10943]
+      },
+      "title": "Lemma 2.6",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.6@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.integral_sq_double_integral_le_of_spatialMixing",
+        "module": "PaperLib.Probability.Moments.SpatialMixing"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.integral_sq_double_integral_le_of_spatialMixing"
+          },
+          "destination": {
+            "fragment": "L1113-L1392"
+          },
+          "snippet": {
+            "line": 1113,
+            "text": "theorem integral_sq_double_integral_le_of_spatialMixing {d : ℕ} {Ω : Type*}\n    [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]\n    {D : Set (EuclideanSpace ℝ (Fin d))} (hD_meas : MeasurableSet D)\n    (hD_bdd : Bornology.IsBounded D) {p p' : ℝ} (hpp' : p.HolderConjugate p')\n    {K : EuclideanSpace ℝ (Fin d) → ℂ}\n    (hK_lp : MemLp K (ENNReal.ofReal p) (volume.restrict (D - D)))\n    {u : EuclideanSpace ℝ (Fin d) → ℂ} (hu_l2 : MemLp u 2 (volume.restrict D))\n    {q : EuclideanSpace ℝ (Fin d) → Ω → ℝ} {M : ℝ} {φ : ℝ → ℝ}\n    (hq_joint : Measurable (Function.uncurry q))\n    (hq_mean : ∀ z, ∫ ω, q z ω ∂P = 0) (hq_bdd : ∀ z ω, |q z ω| ≤ M)\n    (hφ_nn : ∀ r, 0 ≤ φ r) (hφ_anti : Antitone φ) (hmix : IsSpatialAlphaMixing q P φ)\n    (hφ_lp' : MemLp (fun z : EuclideanSpace ℝ (Fin d) ↦ Real.sqrt (φ (‖z‖ / 2)))\n      (ENNReal.ofReal p') volume)\n    {ε : ℝ} (hε : 0 < ε) :\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10]
+      }
+    }
+  }
+}

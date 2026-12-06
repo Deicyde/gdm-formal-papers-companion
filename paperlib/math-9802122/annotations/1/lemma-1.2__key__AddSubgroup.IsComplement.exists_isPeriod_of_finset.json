@@ -1,0 +1,48 @@
+{
+  "id": "lemma-1.2",
+  "note": "GDM's docstring says: “…Coven–Meyerowitz Lemma 1.2): every translational tiling $A \\oplus T = \\mathbb{Z}$ by a finite set $A \\subset \\mathbb{Z}$ is periodic.” (annotations/PaperLib/Combinatorics/IntegerTiling/Periodicity.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.14924, 0.45455, 0.71024, 0.05471]
+      },
+      "title": "Lemma 1.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-1.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "AddSubgroup.IsComplement.exists_isPeriod_of_finset",
+        "module": "PaperLib.Combinatorics.IntegerTiling.Periodicity"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddSubgroup.IsComplement.exists_isPeriod_of_finset"
+          },
+          "destination": {
+            "fragment": "L470-L554"
+          },
+          "snippet": {
+            "line": 470,
+            "text": "theorem IsComplement.exists_isPeriod_of_finset {A : Finset ℤ} {T : Set ℤ}\n    (h : IsComplement (A : Set ℤ) T) : ∃ N : ℕ, Int.IsPeriod T N := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      }
+    }
+  }
+}

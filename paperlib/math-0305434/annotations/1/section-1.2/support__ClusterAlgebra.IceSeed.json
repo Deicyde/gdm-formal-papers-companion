@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 1.2, Definitions 1.1-1.2” (annotations/PaperLib/Algebra/ClusterAlgebra/IceCluster.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.IceSeed",
+        "module": "PaperLib.Algebra.ClusterAlgebra.IceCluster"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.IceSeed",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L36-L40",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/IceCluster.lean"
+          },
+          "snippet": {
+            "line": 36,
+            "text": "@[ext] structure IceSeed (I K F : Type*) (row : K ↪ I) where\n  /-- The tuple of mutable and frozen variables indexed by `I`. -/\n  x : I → F\n  /-- The extended integer exchange matrix with rows `I` and mutable columns `K`. -/\n  B : Matrix I K ℤ"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "proposition-5.16",
+  "kind": "proposition",
+  "note": "GDM's docstring says: “…Liu–Truong–Xiao–Zhao near-Steinberg vertex characterization, interval nestedness, and multiplicity linearity** (`[LTXZ24]`, Proposition 5.16, Theorem 5.19, and Proposition 5.26): for `p ≥ 7`, `1 ≤ a ≤ p - 4`, `s < p - 1`, and any ultrametric normed `ℚ_[p]`-field `K` and `w_star :…” (annotations/PaperLib/NumberTheory/ModularForms/GhostPolygonVertices.jsonl, line 5) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 64,
+        "rect": [0.11438, 0.68266, 0.77124, 0.05892]
+      },
+      "title": "Proposition 5.16",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-5.16@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ModularForm.GhostSeries.ltxz_ghost_near_steinberg_vertices",
+        "module": "PaperLib.NumberTheory.ModularForms.GhostPolygonVertices"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ModularForm.GhostSeries.ltxz_ghost_near_steinberg_vertices"
+          },
+          "destination": {
+            "fragment": "L867-L912",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumberTheory/ModularForms/GhostPolygonVertices.lean"
+          },
+          "snippet": {
+            "line": 867,
+            "text": "theorem ltxz_ghost_near_steinberg_vertices\n    (p : ℕ) [Fact p.Prime] {a s : ℕ} (hp : 7 ≤ p) (ha1 : 1 ≤ a) (ha2 : a ≤ p - 4)\n    (hs : s < p - 1) {K : Type*} [NormedField K] [NormedAlgebra ℚ_[p] K] [IsUltrametricDist K]\n    {w_star : K} (hw : ‖w_star‖ < 1) :\n    (∀ k_bullet k'_bullet : ℕ, k'_bullet ≠ k_bullet →\n      1 ≤ nearSteinbergRadius p a s w_star k_bullet →\n      ghostDeltaIncrement p a s k_bullet (nearSteinbergRadius p a s w_star k_bullet) ≤\n        (padicNormAddVal p ℚ_[p]\n          (((weightPoint p (ghostWeight p a s k'_bullet : ℤ) : ℤ_[p]) : ℚ_[p]) -\n            ((weightPoint p (ghostWeight p a s k_bullet : ℤ) : ℤ_[p]) : ℚ_[p]))).untop₀ →\n      |(k'_bullet : ℤ) - (k_bullet : ℤ)| > (nearSteinbergRadius p a s w_star k_bullet : ℤ) ∧\n        |unramifiedClassicalRank p a s k'_bullet -\n          ((k_bullet : ℤ) + 1 - deltaShift p a s)| ≥\n            (nearSteinbergRadius p a s w_star k_bullet : ℤ) ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [64]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

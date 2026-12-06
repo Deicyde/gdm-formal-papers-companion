@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Submodule.isGradedSubmodule_def",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Submodule.isGradedSubmodule_def",
+            "kind": "lemma"
+          },
+          "destination": {
+            "fragment": "L670-L671"
+          },
+          "snippet": {
+            "line": 670,
+            "text": "lemma isGradedSubmodule_def (grad : ℕ → Submodule K M) (U : Submodule K M) :\n    IsGradedSubmodule grad U = (U ≤ ⨆ n : ℕ, U ⊓ grad n) := by rfl"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.FirstOrder.ValuedField.exists_residue_partialElem_extend",
+        "module": "PaperLib.ModelTheory.Algebra.SaturatedValuedExtension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.FirstOrder.ValuedField.exists_residue_partialElem_extend"
+          },
+          "destination": {
+            "fragment": "L743-L915"
+          },
+          "snippet": {
+            "line": 743,
+            "text": "theorem exists_residue_partialElem_extend\n    {K : Type u} {L : Type v} [_root_.Field K] [_root_.Field L]\n    {A : ValuationSubring K} {B : ValuationSubring L}\n    (hsatB : @Language.IsLambdaSaturated Language.valuedRing L (valStructure B) (Order.succ ℵ₀))\n    {E' : Subfield K} [Countable E']\n    {I₀ : Type v} [Countable I₀] (r₀ : I₀ → ResidueField A) (s₀ : I₀ → ResidueField B)\n    (h₀ : @Language.ElementarilyEquivalentOnTuples Language.ring (ResidueField A) (ResidueField B)\n      (FirstOrder.Ring.compatibleRingOfRing _).toStructure\n      (FirstOrder.Ring.compatibleRingOfRing _).toStructure I₀ r₀ s₀) :\n    ∃ σ : ResidueField (A.comap E'.subtype) →+* ResidueField B,\n      (∀ i : I₀, ∀ x : ResidueField (A.comap E'.subtype),\n        residueSubfieldMap A E' x = r₀ i → σ x = s₀ i) ∧\n      @Language.ElementarilyEquivalentOnTuples Language.ring (ResidueField A) (ResidueField B)\n        (FirstOrder.Ring.compatibleRingOfRing _).toStructure\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

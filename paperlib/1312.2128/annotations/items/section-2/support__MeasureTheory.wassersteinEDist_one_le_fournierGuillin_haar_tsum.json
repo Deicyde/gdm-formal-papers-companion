@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.wassersteinEDist_one_le_fournierGuillin_haar_tsum",
+        "module": "PaperLib.MeasureTheory.OptimalTransport.FournierGuillinHaar"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.wassersteinEDist_one_le_fournierGuillin_haar_tsum"
+          },
+          "destination": {
+            "fragment": "L747-L919"
+          },
+          "snippet": {
+            "line": 747,
+            "text": "theorem wassersteinEDist_one_le_fournierGuillin_haar_tsum (d : ℕ)\n    (μ ν : Measure (EuclideanSpace ℝ (Fin d))) [IsProbabilityMeasure μ] [IsProbabilityMeasure ν]\n    (hμ : TauCeti.HasFiniteMoment 1 μ) (hν : TauCeti.HasFiniteMoment 1 ν) :\n    TauCeti.wassersteinEDist 1 μ ν ≤\n      ∑' k : ℕ, ∑' ℓ : ℕ,\n        ENNReal.ofReal (Real.sqrt d * (2 : ℝ) ^ k * ((2 : ℝ)⁻¹ ^ (ℓ + 1))) *\n          ∑ F : Fin d → Fin (2 ^ (ℓ + 1)),\n            ENNReal.ofReal\n              |μ.real (fournierGuillinCell d k (ℓ + 1) F ∩ fournierGuillinAnnulus d k) -\n                ν.real (fournierGuillinCell d k (ℓ + 1) F ∩ fournierGuillinAnnulus d k)| := by"
+          }
+        }
+      }
+    }
+  ]
+}

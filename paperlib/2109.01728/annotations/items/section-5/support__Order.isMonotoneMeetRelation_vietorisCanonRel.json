@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5: Dual representation of quotients and one-to-one monotone meet-relations via Vietoris families” (annotations/PaperLib/Order/Lattice/MonotoneSemilatticeVietoris.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Order.isMonotoneMeetRelation_vietorisCanonRel",
+        "module": "PaperLib.Order.Lattice.MonotoneSemilatticeVietoris"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Order.isMonotoneMeetRelation_vietorisCanonRel",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L284-L293"
+          },
+          "snippet": {
+            "line": 284,
+            "text": "theorem isMonotoneMeetRelation_vietorisCanonRel {X : Type u} [TopologicalSpace X]\n    {M : MSpace X} {F : Set (Set X)} (hF : IsMonotoneLowerVietorisFamily M F) :\n    IsMonotoneMeetRelation hF.toMSpace M (vietorisCanonRel M.toSSpace.subbase F) := by"
+          }
+        }
+      }
+    }
+  ]
+}

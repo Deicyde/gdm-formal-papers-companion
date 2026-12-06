@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.IceSeed.mutate_x_frozen",
+        "module": "PaperLib.Algebra.ClusterAlgebra.IceCluster"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.IceSeed.mutate_x_frozen",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L183-L184"
+          },
+          "snippet": {
+            "line": 183,
+            "text": "theorem mutate_x_frozen (s : IceSeed I K F row) (k : K) {i : I} (hi : i ∉ Set.range row) :\n    (s.mutate k).x i = s.x i := s.mutate_x_of_ne fun h ↦ hi ⟨k, h.symm⟩"
+          }
+        }
+      }
+    }
+  ]
+}

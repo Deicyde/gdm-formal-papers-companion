@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.jetPolyHom",
+        "module": "PaperLib.AlgebraicGeometry.Singularity.ArcSpace.JetIdeal"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.jetPolyHom",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L194-L196"
+          },
+          "snippet": {
+            "line": 194,
+            "text": "@[expose] noncomputable def jetPolyHom (s : ℕ) :\n    MvPolynomial V k →ₐ[k] Polynomial (MvPolynomial (JetVar V s) k) :=\n  MvPolynomial.aeval fun x ↦ ∑ i : Fin (s + 1), Polynomial.monomial (i : ℕ) (MvPolynomial.X (x, i))"
+          }
+        }
+      }
+    }
+  ]
+}

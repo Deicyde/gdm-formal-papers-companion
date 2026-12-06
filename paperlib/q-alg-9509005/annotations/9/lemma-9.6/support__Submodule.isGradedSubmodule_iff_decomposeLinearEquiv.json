@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Submodule.isGradedSubmodule_iff_decomposeLinearEquiv",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Submodule.isGradedSubmodule_iff_decomposeLinearEquiv",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L680-L701"
+          },
+          "snippet": {
+            "line": 680,
+            "text": "theorem isGradedSubmodule_iff_decomposeLinearEquiv {grad : ℕ → Submodule K M}\n    [DirectSum.Decomposition grad] {U : Submodule K M} :\n    IsGradedSubmodule grad U ↔\n      ∀ x ∈ U, ∀ n : ℕ, ((DirectSum.decomposeLinearEquiv grad x n : grad n) : M) ∈ U := by"
+          }
+        }
+      }
+    }
+  ]
+}

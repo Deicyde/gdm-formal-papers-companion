@@ -1,0 +1,25 @@
+{
+  "note": "GDM's annotation names the part as: “Remark 2.4 & Appendix A, Lemma 6.1 (U^2–ℓ^4 identity)” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/DerivativeFourier.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.realGowersNorm_two_pow_four_eq_sum_pow_four",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.DerivativeFourier"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.realGowersNorm_two_pow_four_eq_sum_pow_four"
+          },
+          "destination": {
+            "fragment": "L500-L513"
+          },
+          "snippet": {
+            "line": 500,
+            "text": "theorem realGowersNorm_two_pow_four_eq_sum_pow_four {n : ℕ} (f : (Fin n → ZMod 2) → ℝ) :\n    realGowersNorm 2 f ^ 4 = ∑ α : Fin n → ZMod 2, f2Fourier f α ^ 4 := by"
+          }
+        }
+      }
+    }
+  ]
+}

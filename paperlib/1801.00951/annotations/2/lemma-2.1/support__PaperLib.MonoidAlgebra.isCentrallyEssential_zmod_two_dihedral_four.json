@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MonoidAlgebra.isCentrallyEssential_zmod_two_dihedral_four",
+        "module": "PaperLib.RingTheory.Noncommutative.CentrallyEssential.GroupAlgebra"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MonoidAlgebra.isCentrallyEssential_zmod_two_dihedral_four"
+          },
+          "destination": {
+            "fragment": "L1178-L1224"
+          },
+          "snippet": {
+            "line": 1178,
+            "text": "theorem isCentrallyEssential_zmod_two_dihedral_four :\n    NonUnitalRing.IsCentrallyEssential (MonoidAlgebra (ZMod 2) (DihedralGroup 4)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

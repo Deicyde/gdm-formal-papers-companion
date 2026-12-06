@@ -1,0 +1,48 @@
+{
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.08715, 0.13468, 0.39107, 0.01684]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 22,
+        "rect": [0.08715, 0.45539, 0.80065, 0.01599]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.exists_lipschitzWith_grad_mdpRegCostValue_softmax",
+        "module": "PaperLib.Probability.Decision.MarkovDecisionProcess.SoftmaxPolicyGradient"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.exists_lipschitzWith_grad_mdpRegCostValue_softmax"
+          },
+          "destination": {
+            "fragment": "L575-L727"
+          },
+          "snippet": {
+            "line": 575,
+            "text": "theorem exists_lipschitzWith_grad_mdpRegCostValue_softmax :\n    ∃ L : ℝ≥0, LipschitzWith L (softmaxRegGrad P c τ hγ₀ hγ₁ ρ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

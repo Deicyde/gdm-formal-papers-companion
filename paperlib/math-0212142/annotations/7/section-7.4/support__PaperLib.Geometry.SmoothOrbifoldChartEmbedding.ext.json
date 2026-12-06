@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Geometry.SmoothOrbifoldChartEmbedding.ext",
+        "module": "PaperLib.Geometry.Orbifold.Bundle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Geometry.SmoothOrbifoldChartEmbedding.ext"
+          },
+          "destination": {
+            "fragment": "L162-L163"
+          },
+          "snippet": {
+            "line": 162,
+            "text": "theorem ext {f g : SmoothOrbifoldChartEmbedding C₁ C₂} (h : ∀ x, f x = g x) : f = g :="
+          }
+        }
+      }
+    }
+  ]
+}

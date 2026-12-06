@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation note says: “…Yuan 2008, Section 2.2).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/SmallSectionSequence.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArchContinuousMetric.pullbackDualIso",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.SmallSectionSequence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArchContinuousMetric.pullbackDualIso",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L60-L81",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/SmallSectionSequence.lean"
+          },
+          "snippet": {
+            "line": 60,
+            "text": "noncomputable def ArchContinuousMetric.pullbackDualIso {X Y : Scheme.{u}} (φ : Y ⟶ X)\n    (L : InvertibleSheaf X) :\n    (InvertibleSheaf.pullback φ).obj L.dual ≅ ((InvertibleSheaf.pullback φ).obj L).dual :=\n  have : L.obj.IsLocallyFree := TauCeti.AlgebraicGeometry.InvertibleSheaf.isLocallyFree_obj L\n  have : L.obj.IsFinitePresentation :=\n    TauCeti.SheafOfModules.IsInvertible.isFinitePresentation.{u, u, u} (hM := L.property)\n  let E : TauCeti.AlgebraicGeometry.FiniteLocallyFreeSheaf X := ⟨L.obj, ⟨‹_›, ‹_›⟩⟩\n  have hIso : IsIso (TauCeti.AlgebraicGeometry.pullbackIhomComparison E.obj φ) :=\n    TauCeti.AlgebraicGeometry.FiniteLocallyFreeSheaf.isIso_pullbackIhomComparison E φ\n  have hIsoApp : IsIso ((TauCeti.AlgebraicGeometry.pullbackIhomComparison E.obj φ).app\n      (𝟙_ X.Modules)) :=\n    inferInstance\n  ObjectProperty.isoMk (TauCeti.AlgebraicGeometry.SheafOfModules.isInvertible Y)\n    (eqToIso (InvertibleSheaf.pullback_obj_obj φ L.dual) ≪≫\n      (Scheme.Modules.pullback φ).mapIso (eqToIso (InvertibleSheaf.dual_obj_eq_ihom L)) ≪≫\n      @asIso _ _ _ _ ((TauCeti.AlgebraicGeometry.pullbackIhomComparison E.obj φ).app\n        (𝟙_ X.Modules)) hIsoApp ≪≫\n      (ihom ((Scheme.Modules.pullback φ).obj L.obj)).mapIso\n        (Scheme.Modules.pullbackObjUnitIso φ) ≪≫\n      eqToIso (congrArg (fun M : Y.Modules ↦ (ihom M).obj (𝟙_ Y.Modules))\n        (InvertibleSheaf.pullback_obj_obj φ L).symm) ≪≫\n      eqToIso (InvertibleSheaf.dual_obj_eq_ihom ((InvertibleSheaf.pullback φ).obj L)).symm)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

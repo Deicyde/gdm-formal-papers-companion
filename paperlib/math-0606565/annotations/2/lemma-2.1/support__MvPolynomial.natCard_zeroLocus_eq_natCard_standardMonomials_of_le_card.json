@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MvPolynomial.natCard_zeroLocus_eq_natCard_standardMonomials_of_le_card",
+        "module": "PaperLib.RingTheory.Nullstellensatz.ZeroDimensional"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MvPolynomial.natCard_zeroLocus_eq_natCard_standardMonomials_of_le_card"
+          },
+          "destination": {
+            "fragment": "L552-L560"
+          },
+          "snippet": {
+            "line": 552,
+            "text": "theorem natCard_zeroLocus_eq_natCard_standardMonomials_of_le_card {K σ : Type*} [Field K]\n    (m : MonomialOrder σ) (I : Ideal (MvPolynomial σ K))\n    (hfin : (m.standardMonomials I).Finite)\n    {S : Finset (σ → K)} (hS : (S : Set (σ → K)) ⊆ zeroLocus K I)\n    (hle : Nat.card (m.standardMonomials I) ≤ S.card) :\n    Nat.card (zeroLocus K I) = Nat.card (m.standardMonomials I) := by"
+          }
+        }
+      }
+    }
+  ]
+}

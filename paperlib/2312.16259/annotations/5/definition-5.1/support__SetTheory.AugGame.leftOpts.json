@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Siegel 2023, Definition 5.1, arXiv:2312.16259).” (annotations/PaperLib/SetTheory/Game/MisereForm.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SetTheory.AugGame.leftOpts",
+        "module": "PaperLib.SetTheory.Game.MisereForm"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SetTheory.AugGame.leftOpts"
+          },
+          "destination": {
+            "fragment": "L202-L221"
+          },
+          "snippet": {
+            "line": 202,
+            "text": "noncomputable def leftOpts (G : AugGame) : Finset AugGame :=\n  Quotient.liftOn G\n    (fun t ↦ (t.leftList.map ofRaw).toFinset)\n    (fun a b hab ↦ by\n      cases a with\n      | mk L₁ R₁ tL₁ tR₁ =>\n        cases b with\n        | mk L₂ R₂ tL₂ tR₂ =>\n          change RawAugGame.Iso _ _ at hab\n          rw [RawAugGame.iso_mk_iff] at hab\n          rcases hab with ⟨_, _, h1, h2, _, _⟩\n          ext z\n          simp only [List.mem_toFinset, List.mem_map]\n          constructor\n          · rintro ⟨x, hx, rfl⟩\n            obtain ⟨y, hy, hxy⟩ := h1 x hx\n            exact ⟨y, hy, (ofRaw_eq_iff.mpr hxy).symm⟩\n          · rintro ⟨y, hy, rfl⟩\n            obtain ⟨x, hx, hxy⟩ := h2 y hy\n            exact ⟨x, hx, ofRaw_eq_iff.mpr hxy⟩)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

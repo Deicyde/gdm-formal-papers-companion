@@ -1,0 +1,48 @@
+{
+  "id": "theorem-4.5",
+  "note": "GDM's docstring says: “…Dyckerhoff (2016), Theorems 4.4 and 4.5**: on a nonempty compact metric space $K$, if $D_n \\to D$ uniformly on $K$, $D$ is upper semicontinuous with strictly monotone levels on $(…” (annotations/PaperLib/Topology/Semicontinuity/LevelSetHausdorff.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 11,
+        "rect": [0.20261, 0.59007, 0.59259, 0.01768]
+      },
+      "title": "Theorem 4.5",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-4.5@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Metric.tendsto_uniform_hausdorffDist_superlevel",
+        "module": "PaperLib.Topology.Semicontinuity.LevelSetHausdorff"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Metric.tendsto_uniform_hausdorffDist_superlevel"
+          },
+          "destination": {
+            "fragment": "L430-L453"
+          },
+          "snippet": {
+            "line": 430,
+            "text": "theorem tendsto_uniform_hausdorffDist_superlevel\n    {K : Type*} [MetricSpace K] [CompactSpace K] [Nonempty K]\n    {D_n : ℕ → K → ℝ} {D : K → ℝ} {m M α₁ α₂ : ℝ}\n    (h_unif : ∀ ε > 0, ∀ᶠ n in atTop, ∀ x : K, |D_n n x - D x| ≤ ε)\n    (hD : UpperSemicontinuous D) (hMono : Topology.IsStrictlyMonotoneLevels D m M)\n    (hM : M ≤ ⨆ x, D x) (hIcc : Set.Icc α₁ α₂ ⊆ Set.Ioo m M) :\n    (∀ ε > 0, ∀ᶠ n in atTop, ∀ α ∈ Set.Icc α₁ α₂,\n      Metric.hausdorffDist {x | α ≤ D_n n x} {x | α ≤ D x} < ε) ∧\n    Tendsto (fun n ↦ ⨆ α ∈ Set.Icc α₁ α₂,\n      Metric.hausdorffDist {x | α ≤ D_n n x} {x | α ≤ D x}) atTop (𝓝 0) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [11]
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "theorem-1.1",
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1111.2561v3",
+    "version": "v3",
+    "location": {
+      "page": 2,
+      "rect": [0.20261, 0.22559, 0.59259, 0.05724]
+    },
+    "title": "Theorem 1.1",
+    "sha256": "3e3f33b4a68045fce7462e63d7e99f0b7c3ca43874c63e9d75c632769f8d170a",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1090/s0002-9939-2014-11874-0",
+      "URL": "https://arxiv.org/abs/1111.2561v3",
+      "author": [
+        {
+          "family": "Azzam",
+          "given": "Jonas"
+        },
+        {
+          "family": "Schul",
+          "given": "Raanan"
+        }
+      ],
+      "container-title": "Proceedings of the American Mathematical Society",
+      "id": "arxiv-1111.2561v3",
+      "issued": {
+        "date-parts": [
+          [2014]
+        ]
+      },
+      "title": "A quantitative metric differentiation theorem"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1111.2561v3",
+      "openalex": "W2117819344"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 144480,
+        "physical_page_count": 10,
+        "region": "theorem-1.1@0",
+        "source_id": "arxiv-1111.2561v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

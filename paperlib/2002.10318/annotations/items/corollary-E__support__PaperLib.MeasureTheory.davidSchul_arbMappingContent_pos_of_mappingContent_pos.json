@@ -1,0 +1,53 @@
+{
+  "id": "corollary-E",
+  "kind": "corollary",
+  "note": "GDM's docstring says: “…G. C. David and R. Schul, *Quantitative decompositions of Lipschitz mappings into metric spaces*, *Trans. Amer. Math. Soc.* **376** (2023), `doi:10.1090/tran/8930`, Corollary E): for any $n \\ge 1$, $m \\in \\mathbb{N}$, and $\\delta > 0$, there exists $\\delta' > 0$ such that every $1$-Lipschitz map $f \\colon [0, 1]^{n…” (annotations/PaperLib/MeasureTheory/Geometric/MappingContent/Pillars.jsonl, line 5) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 11,
+        "rect": [0.10131, 0.14478, 0.79847, 0.14562]
+      },
+      "title": "Corollary E",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-E@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.davidSchul_arbMappingContent_pos_of_mappingContent_pos",
+        "module": "PaperLib.MeasureTheory.Geometric.MappingContent.Pillars"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.davidSchul_arbMappingContent_pos_of_mappingContent_pos"
+          },
+          "destination": {
+            "fragment": "L256-L267",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/Geometric/MappingContent/Pillars.lean"
+          },
+          "snippet": {
+            "line": 256,
+            "text": "theorem davidSchul_arbMappingContent_pos_of_mappingContent_pos {n : ℕ} (hn : 1 ≤ n) (m : ℕ)\n    {δ : ℝ} (hδ : 0 < δ) :\n    ∃ δ' > 0, ∀ (Y : Type u) [MetricSpace Y] (f : EuclideanSpace ℝ (Fin (n + m)) → Y),\n      LipschitzOnWith 1 f (closedUnitCube (n + m)) →\n      ∀ A ⊆ closedUnitCube (n + m),\n        ENNReal.ofReal δ ≤ mappingContent n m f A →\n        ENNReal.ofReal δ' ≤ arbMappingContent n m f A := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [11]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 1.24 and Section 5 (Disjointness of cluster chambers via unimodular principal-coefficient lift)” (annotations/PaperLib/Algebra/ClusterAlgebra/ClusterConeDisjoint.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.ySeedAtWord_unimodularLift_map_inl_full",
+        "module": "PaperLib.Algebra.ClusterAlgebra.ClusterConeDisjoint"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.ySeedAtWord_unimodularLift_map_inl_full",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L53-L101",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/ClusterConeDisjoint.lean"
+          },
+          "snippet": {
+            "line": 53,
+            "text": "theorem ySeedAtWord_unimodularLift_map_inl_full {I : Type*} [Fintype I] [DecidableEq I]\n    (B₀ : Matrix I I ℤ) (w : List I) :\n    (∀ i j : I, (ySeedAtWord (unimodularLiftMatrix B₀) (w.map Sum.inl)).exchange\n        (Sum.inl i) (Sum.inl j) = (ySeedAtWord B₀ w).exchange i j) ∧\n    (∀ i j : I, (ySeedAtWord (unimodularLiftMatrix B₀) (w.map Sum.inl)).cMatrix\n        (Sum.inl i) (Sum.inl j) = (ySeedAtWord B₀ w).cMatrix i j) ∧\n    (∀ i j : I, (ySeedAtWord (unimodularLiftMatrix B₀) (w.map Sum.inl)).cMatrix\n        (Sum.inl i) (Sum.inr j) = 0) ∧\n    (∀ i j : I, (ySeedAtWord (unimodularLiftMatrix B₀) (w.map Sum.inl)).cMatrix\n        (Sum.inr i) (Sum.inr j) = (1 : Matrix I I ℤ) i j) := by"
+          }
+        }
+      }
+    }
+  ]
+}

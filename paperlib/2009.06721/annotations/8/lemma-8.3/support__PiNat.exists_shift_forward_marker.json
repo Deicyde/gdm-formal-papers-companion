@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 8.3” (annotations/PaperLib/SetTheory/Descriptive/ShiftMarker.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PiNat.exists_shift_forward_marker",
+        "module": "PaperLib.SetTheory.Descriptive.ShiftMarker"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PiNat.exists_shift_forward_marker",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L868-L875",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/SetTheory/Descriptive/ShiftMarker.lean"
+          },
+          "snippet": {
+            "line": 868,
+            "text": "theorem exists_shift_forward_marker [MeasurableSpace S] [StandardBorelSpace S] [Finite S]\n    (L : ℕ) :\n    ∃ (M : Set (ℕ → S)) (B : ℕ),\n      MeasurableSet M ∧ M ⊆ (shiftEventuallyPeriodicSet S)ᶜ ∧\n        (∀ x ∈ M, ∀ k ∈ Finset.Icc 1 L, shift^[k] x ∉ M) ∧\n        (∀ x ∉ shiftEventuallyPeriodicSet S, ∃ k ≤ B, shift^[k] x ∈ M) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

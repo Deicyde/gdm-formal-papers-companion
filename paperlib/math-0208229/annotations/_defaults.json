@@ -1,0 +1,63 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0208229v2",
+    "version": "v2",
+    "sha256": "4bd9e894c23d3e566bdebd20366f26bb3e634053e879433ff9268f7e44c1083e",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1007/s00222-003-0302-y",
+      "URL": "https://arxiv.org/abs/math/0208229v2",
+      "author": [
+        {
+          "family": "Fomin",
+          "given": "Sergey"
+        },
+        {
+          "family": "Zelevinsky",
+          "given": "Andrei"
+        }
+      ],
+      "container-title": "Inventiones mathematicae",
+      "id": "arxiv-math-0208229v2",
+      "issued": {
+        "date-parts": [
+          [2003]
+        ]
+      },
+      "title": "Cluster algebras II: Finite type classification"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0208229v2",
+      "openalex": "W2058502187"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 622129,
+        "physical_page_count": 50,
+        "source_id": "arxiv-math-0208229v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

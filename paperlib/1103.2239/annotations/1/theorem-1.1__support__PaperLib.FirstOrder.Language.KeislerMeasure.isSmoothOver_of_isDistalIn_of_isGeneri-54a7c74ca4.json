@@ -1,0 +1,91 @@
+{
+  "id": "theorem-1.1",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…Simon 2013, Theorem 1.1;…” (annotations/PaperLib/ModelTheory/NIP/KeislerMeasure/DistalSmooth.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1103.2239v2",
+      "version": "v2",
+      "location": {
+        "page": 4,
+        "rect": [0.17756, 0.62374, 0.65795, 0.14226]
+      },
+      "title": "Theorem 1.1",
+      "sha256": "06e9a0fc877854c0184c999bd962ed3a4b2c3461023db990418e4a6c83605b6b",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1016/j.apal.2012.10.015",
+        "URL": "https://arxiv.org/abs/1103.2239v2",
+        "author": [
+          {
+            "family": "Simon",
+            "given": "Pierre"
+          }
+        ],
+        "container-title": "Annals of Pure and Applied Logic",
+        "id": "arxiv-1103.2239v2",
+        "issued": {
+          "date-parts": [
+            [2013]
+          ]
+        },
+        "title": "Distal and non-distal NIP theories"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1103.2239v2",
+        "openalex": "W2093636480"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 467832,
+          "physical_page_count": 50,
+          "region": "theorem-1.1@0",
+          "source_id": "arxiv-1103.2239v2"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "PaperLib.FirstOrder.Language.KeislerMeasure.isSmoothOver_of_isDistalIn_of_isGenericallyStableOver",
+        "module": "PaperLib.ModelTheory.NIP.KeislerMeasure.DistalSmooth"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.FirstOrder.Language.KeislerMeasure.isSmoothOver_of_isDistalIn_of_isGenericallyStableOver",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1036-L1100",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/ModelTheory/NIP/KeislerMeasure/DistalSmooth.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 1036,
+            "text": "theorem isSmoothOver_of_isDistalIn_of_isGenericallyStableOver\n    {L : Language.{u, v}} {M : Type w} [L.Structure M] [Nonempty M]\n    {κ : Cardinal.{w}} (hκ : ℵ₀ < κ) (hM : L.IsTypeSaturated M κ)\n    (hdist : L.IsDistalIn M) (N : L.ElementarySubstructure M)\n    (hN : #(N : Set M) < κ) {α : Type u₁} [Finite α]\n    {μ : L.KeislerMeasure (Set.univ : Set M) α}\n    (hgs : IsGenericallyStableOver μ (N : Set M)) :\n    IsSmoothOver μ (N : Set M) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

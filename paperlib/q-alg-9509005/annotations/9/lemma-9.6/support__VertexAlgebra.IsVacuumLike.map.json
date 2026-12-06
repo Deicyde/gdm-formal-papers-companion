@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.IsVacuumLike.map",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.IsVacuumLike.map",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L451-L452"
+          },
+          "snippet": {
+            "line": 451,
+            "text": "theorem map (h : IsVacuumLike W ω ρ) (f : FormalVertexModuleHom W W₂) :\n    IsVacuumLike W₂ ω (f ρ) := by rw [isVacuumLike_iff, ← f.map_ncoeff, h, map_zero]"
+          }
+        }
+      }
+    }
+  ]
+}

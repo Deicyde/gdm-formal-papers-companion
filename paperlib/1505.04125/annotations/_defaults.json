@@ -1,0 +1,80 @@
+{
+  "id": "section-2",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “Section 2” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1505.04125v2",
+    "version": "v2",
+    "location": {
+      "page": 6,
+      "rect": [0.19507, 0.82185, 0.61323, 0.01584]
+    },
+    "title": "Section 2",
+    "sha256": "f0d577323061c9c2ad51d402b6e9be22f2ca711f833a61b67dd3da5d51794133",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.4310/hha.2017.v19.n2.a3",
+      "URL": "https://arxiv.org/abs/1505.04125v2",
+      "author": [
+        {
+          "family": "Hepworth",
+          "given": "Richard"
+        },
+        {
+          "family": "Willerton",
+          "given": "Simon"
+        }
+      ],
+      "container-title": "Homology, Homotopy and Applications",
+      "id": "arxiv-1505.04125v2",
+      "issued": {
+        "date-parts": [
+          [2017]
+        ]
+      },
+      "title": "Categorifying the magnitude of a graph"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1505.04125v2",
+      "openalex": "W1502356607"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 315511,
+        "physical_page_count": 30,
+        "region": "section-2@0",
+        "source_id": "arxiv-1505.04125v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

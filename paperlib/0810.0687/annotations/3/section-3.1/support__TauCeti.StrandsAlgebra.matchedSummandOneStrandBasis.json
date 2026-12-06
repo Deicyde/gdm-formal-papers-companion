@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.StrandsAlgebra.matchedSummandOneStrandBasis",
+        "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.StrandsAlgebra.matchedSummandOneStrandBasis",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L149-L151"
+          },
+          "snippet": {
+            "line": 149,
+            "text": "def matchedSummandOneStrandBasis :\n    Module.Basis (Set.range M ⊕ {p : α × α // p.1 < p.2}) R (matchedSummand R M 1) :=\n  (oneStrandBasis R M).map (LinearEquiv.ofEq _ _ (matchedSummand_toSubmodule_eq R M 1).symm)"
+          }
+        }
+      }
+    }
+  ]
+}

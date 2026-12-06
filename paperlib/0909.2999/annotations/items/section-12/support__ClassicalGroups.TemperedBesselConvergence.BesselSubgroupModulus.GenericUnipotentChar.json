@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClassicalGroups.TemperedBesselConvergence.BesselSubgroupModulus.GenericUnipotentChar",
+        "module": "PaperLib.RepresentationTheory.ClassicalGroups.TemperedBesselConvergence.BesselSubgroupModulus"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClassicalGroups.TemperedBesselConvergence.BesselSubgroupModulus.GenericUnipotentChar",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L366-L371"
+          },
+          "snippet": {
+            "line": 366,
+            "text": "structure GenericUnipotentChar {H : Type u} {N : Type v} [Group H] [Group N]\n    (act : H →* MulAut N) where\n  /-- Underlying unitary character `N →* Circle`. -/\n  toHom : N →* Circle\n  /-- `H`-conjugation invariance `ψ(h · u) = ψ(u)`. -/\n  map_act' : ∀ (h : H) (u : N), toHom (act h u) = toHom u"
+          }
+        }
+      }
+    }
+  ]
+}

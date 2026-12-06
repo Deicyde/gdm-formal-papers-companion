@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PowerSemigroup.finite_setOf_mul_eq",
+        "module": "PaperLib.Algebra.Group.Pointwise.PowerMonoid.FinitaryRestriction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PowerSemigroup.finite_setOf_mul_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L87-L97"
+          },
+          "snippet": {
+            "line": 87,
+            "text": "theorem finite_setOf_mul_eq {H : Type*} [Semigroup H] {A B : PowerSemigroup H}\n    (hB : (B : Set H).Finite) (ha : ∃ a ∈ A, IsRightRegular a) :\n    {X : PowerSemigroup H | X * A = B}.Finite := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "proposition-5.7",
+  "kind": "proposition",
+  "note": "GDM's annotation note says: “…Proposition 5.7 of Liu–Qu–Yao 2022)…” (annotations/PaperLib/MeasureTheory/Geometric/SeparatedNested/Dimension.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2108.13257v2",
+    "version": "v2",
+    "location": {
+      "page": 36,
+      "rect": [0.15686, 0.42677, 0.70261, 0.17424]
+    },
+    "title": "Proposition 5.7",
+    "sha256": "8d4881b24935aa83f1dab3060478ae404e5a38a9c86cfab410529f24919e3759",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1007/s00220-022-04417-7",
+      "URL": "https://arxiv.org/abs/2108.13257v2",
+      "author": [
+        {
+          "family": "Liu",
+          "given": "Qinghui"
+        },
+        {
+          "family": "Qu",
+          "given": "Yanhui"
+        },
+        {
+          "family": "Yao",
+          "given": "Xiao"
+        }
+      ],
+      "container-title": "Communications in Mathematical Physics",
+      "id": "arxiv-2108.13257v2",
+      "issued": {
+        "date-parts": [
+          [2022]
+        ]
+      },
+      "title": "The Spectrum of Period-Doubling Hamiltonian"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2108.13257v2",
+      "openalex": "W3196951876",
+      "zbmath": "1502.81033"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 1185936,
+        "physical_page_count": 60,
+        "region": "proposition-5.7@0",
+        "source_id": "arxiv-2108.13257v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/Geometric/SeparatedNested/Dimension.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [36]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

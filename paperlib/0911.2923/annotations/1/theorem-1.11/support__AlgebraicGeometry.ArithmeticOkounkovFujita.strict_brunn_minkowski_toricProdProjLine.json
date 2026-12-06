@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation note says: “…Boucksom and Chen 2011, Theorem 1.11), the Yuan-Chen arithmetic Brunn-Minkowski inequality (Yuan 2009;…” (annotations/PaperLib/AlgebraicGeometry/ArithmeticOkounkovFujita/ChenOkounkovFujita.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.strict_brunn_minkowski_toricProdProjLine",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.ChenOkounkovFujita"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.strict_brunn_minkowski_toricProdProjLine"
+          },
+          "destination": {
+            "fragment": "L1165-L1201",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticOkounkovFujita/ChenOkounkovFujita.lean"
+          },
+          "snippet": {
+            "line": 1165,
+            "text": "theorem strict_brunn_minkowski_toricProdProjLine :\n    let L₁ := toricProdProjLineBundle 2 1 1 1 1\n    let L₂ := toricProdProjLineBundle 1 2 2 1 1\n    let L₃ := toricProdProjLineBundle 3 3 3 1 1\n    L₁.arakelovVol 2 = 30 ∧ L₂.arakelovVol 2 = 42 ∧ L₃.arakelovVol 2 = 324 ∧\n      NormFilteredGradedAlgebra.ProductCompatible L₁ L₂ L₃ ∧\n      L₁.arakelovVol 2 ^ ((2 + 1 : ℝ)⁻¹) + L₂.arakelovVol 2 ^ ((2 + 1 : ℝ)⁻¹) <\n        L₃.arakelovVol 2 ^ ((2 + 1 : ℝ)⁻¹) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

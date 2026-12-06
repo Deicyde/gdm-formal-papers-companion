@@ -1,0 +1,73 @@
+{
+  "kind": "lemma",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/9802122v1",
+    "version": "v1",
+    "sha256": "81dd11ac4b4de68f58ac90069fa301f66730f18980cd000544d16fe39689f133",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1006/jabr.1998.7628",
+      "URL": "https://arxiv.org/abs/math/9802122v1",
+      "author": [
+        {
+          "family": "Coven",
+          "given": "Ethan M."
+        },
+        {
+          "family": "Meyerowitz",
+          "given": "Aaron"
+        }
+      ],
+      "container-title": "Journal of Algebra",
+      "id": "arxiv-math-9802122v1",
+      "issued": {
+        "date-parts": [
+          [1999]
+        ]
+      },
+      "title": "Tiling the Integers with Translates of One Finite Set"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/9802122v1",
+      "doi": "10.1006/jabr.1998.7628",
+      "openalex": "W2027360963"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 168466,
+        "physical_page_count": 12,
+        "source_id": "arxiv-math-9802122v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/IntegerTiling/Periodicity.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

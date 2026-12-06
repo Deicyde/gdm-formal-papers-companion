@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.sum_gpPostVar_le_max",
+        "module": "PaperLib.Statistics.GaussianProcess.InformationGain"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.sum_gpPostVar_le_max"
+          },
+          "destination": {
+            "fragment": "L1066-L1074"
+          },
+          "snippet": {
+            "line": 1066,
+            "text": "theorem sum_gpPostVar_le_max {k : X → X → ℝ} (hk : Matrix.PosSemidef k) {σ : ℝ}\n    (hσ : σ ≠ 0) (hk₁ : ∀ z, k z z ≤ 1) (x : ℕ → X) (T : ℕ) :\n    ∑ t ∈ Finset.range T, gpPostVar k σ (fun i : Fin t ↦ x i) (x t) ≤\n      (2 / Real.log (1 + σ⁻¹ ^ 2)) * gpMaxInfoGain k σ T := by"
+          }
+        }
+      }
+    }
+  ]
+}

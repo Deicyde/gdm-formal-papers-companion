@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.IsVacuumLike.toHom_def",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.IsVacuumLike.toHom_def",
+            "kind": "lemma"
+          },
+          "destination": {
+            "fragment": "L500-L501"
+          },
+          "snippet": {
+            "line": 500,
+            "text": "lemma toHom_def (hω : A.IsConformalVector ω c) (hρ : IsVacuumLike W ω ρ) (v : V) :\n    hρ.toHom hω v = ((W.field v)[[-1]]) ρ := by rfl"
+          }
+        }
+      }
+    }
+  ]
+}

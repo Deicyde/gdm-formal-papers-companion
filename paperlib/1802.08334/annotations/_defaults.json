@@ -1,0 +1,81 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1802.08334v4",
+    "version": "v4",
+    "sha256": "4aa7cd485ba0d399756b04912ef9626942bbd6a0dd088dbbb89229f43fc947f4",
+    "citation": {
+      "type": "article",
+      "DOI": "10.48550/arxiv.1802.08334",
+      "URL": "https://arxiv.org/abs/1802.08334v4",
+      "author": [
+        {
+          "family": "Simchowitz",
+          "given": "Max"
+        },
+        {
+          "family": "Mania",
+          "given": "Horia"
+        },
+        {
+          "family": "Tu",
+          "given": "Stephen"
+        },
+        {
+          "family": "Jordan",
+          "given": "Michael I."
+        },
+        {
+          "family": "Recht",
+          "given": "Benjamin"
+        }
+      ],
+      "id": "arxiv-1802.08334v4",
+      "issued": {
+        "date-parts": [
+          [2018]
+        ]
+      },
+      "title": "Learning Without Mixing: Towards A Sharp Analysis of Linear System Identification"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1802.08334v4",
+      "openalex": "W2788862106"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 552551,
+        "physical_page_count": 33,
+        "source_id": "arxiv-1802.08334v4"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": true
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.isPolytope_of_isSpectralSet_of_convex",
+        "module": "PaperLib.Analysis.Fourier.SpectralMeasure.WeakTilingPolytope"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.isPolytope_of_isSpectralSet_of_convex"
+          },
+          "destination": {
+            "fragment": "L931-L945"
+          },
+          "snippet": {
+            "line": 931,
+            "text": "theorem isPolytope_of_isSpectralSet_of_convex {d : ℕ}\n    {Ω : Set (EuclideanSpace ℝ (Fin d))}\n    (hconv : Convex ℝ Ω) (hcomp : IsCompact Ω)\n    (hspec : _root_.MeasureTheory.IsSpectralSet Ω) :\n    _root_.Convex.IsPolytope Ω := by"
+          }
+        }
+      }
+    }
+  ]
+}

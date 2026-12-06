@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 2, §2.4” (annotations/PaperLib/LowDimTopology/Bordered/TypeD.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.TypeDStructure.boxTensorHomologyMap_eq_of_areHomotopic",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeD"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.TypeDStructure.boxTensorHomologyMap_eq_of_areHomotopic",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L721-L739",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/TypeD.lean"
+          },
+          "snippet": {
+            "line": 721,
+            "text": "theorem boxTensorHomologyMap_eq_of_areHomotopic [CharP R 2] (hι : ∀ s, d (ι s) = 0)\n    {dM : M →ₗ[R] M} (hM : IsUngradedDGRightModule d dM) {F G : Matrix X X' A}\n    (hF : IsHomomorphism N N' F) (hG : IsHomomorphism N N' G) (hFG : AreHomotopic N N' F G) :\n    boxTensorHomologyMap M hι hM hF = boxTensorHomologyMap M hι hM hG := by"
+          }
+        }
+      }
+    }
+  ]
+}

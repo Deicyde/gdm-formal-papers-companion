@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MvPolynomial.natCard_zeroLocus_lt_finrank_span_X_zero_sq_rat",
+        "module": "PaperLib.RingTheory.Nullstellensatz.ZeroDimensional"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MvPolynomial.natCard_zeroLocus_lt_finrank_span_X_zero_sq_rat"
+          },
+          "destination": {
+            "fragment": "L716-L758"
+          },
+          "snippet": {
+            "line": 716,
+            "text": "theorem natCard_zeroLocus_lt_finrank_span_X_zero_sq_rat :\n    Nat.card (zeroLocus ℚ (Ideal.span {(X (0 : Fin 1) : MvPolynomial (Fin 1) ℚ) ^ 2})) <\n      Module.finrank ℚ (MvPolynomial (Fin 1) ℚ ⧸\n        Ideal.span {(X (0 : Fin 1) : MvPolynomial (Fin 1) ℚ) ^ 2}) := by"
+          }
+        }
+      }
+    }
+  ]
+}

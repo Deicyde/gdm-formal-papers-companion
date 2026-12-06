@@ -1,0 +1,53 @@
+{
+  "id": "theorem-5.1",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…Saïd–Kobayashi–Ørsted, *Compos. Math.* 148 (2012), Theorem 5.1, eq.…” (annotations/PaperLib/Analysis/Fourier/DunklTransform/Operator.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 53,
+        "rect": [0.13617, 0.1734, 0.72876, 0.22727]
+      },
+      "title": "Theorem 5.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-5.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.IsDunklOscillatorTransform",
+        "module": "PaperLib.Analysis.Fourier.DunklTransform.Operator"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.IsDunklOscillatorTransform",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L869-L880",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Analysis/Fourier/DunklTransform/Operator.lean"
+          },
+          "snippet": {
+            "line": 869,
+            "text": "def IsDunklOscillatorTransform (R : RootSystem E) (k : E → ℝ) (a : ℝ)\n    (U : Lp ℂ 2 (dunklMeasure R k a) ≃ₗᵢ[ℂ] Lp ℂ 2 (dunklMeasure R k a))\n    (B : E → E → ℂ) : Prop :=\n  IsDunklTransformKernel R k a U B ∧\n    ∀ (j m : ℕ) (p : E → ℂ), IsDunklHarmonicHomogeneous R k m p →\n      ∀ ξ : E,\n        Integrable (fun x ↦ B ξ x * dunklLaguerreFunction R k a j m p x)\n          (dunklMeasure R k a) ∧\n        (dunklNormConst R k a : ℂ) *\n            ∫ x, B ξ x * dunklLaguerreFunction R k a j m p x ∂(dunklMeasure R k a) =\n          (-1 : ℂ) ^ j * Complex.exp (-Complex.I * Real.pi * (m : ℂ) / (a : ℂ)) *\n            dunklLaguerreFunction R k a j m p ξ"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [53]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

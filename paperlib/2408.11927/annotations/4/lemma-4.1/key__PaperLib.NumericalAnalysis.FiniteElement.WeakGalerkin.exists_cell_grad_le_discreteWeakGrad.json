@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Wang 2025, Lemma 4.1), and separation of the dart quadrilateral.” (annotations/PaperLib/NumericalAnalysis/FiniteElement/WeakGalerkin/BubbleStability.jsonl, line 3) GDM's docstring says: “…Wang 2025, Lemma 4.1)**: for every `N ≥ 3`, `k : ℕ`, and `ρ > 0`, there exists `C > 0` depending only on `N, k, ρ` such that for all `r ≥ 2 * N + k - 1`, every…” (annotations/PaperLib/NumericalAnalysis/FiniteElement/WeakGalerkin/BubbleStability.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NumericalAnalysis.FiniteElement.WeakGalerkin.exists_cell_grad_le_discreteWeakGrad",
+        "module": "PaperLib.NumericalAnalysis.FiniteElement.WeakGalerkin.BubbleStability"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NumericalAnalysis.FiniteElement.WeakGalerkin.exists_cell_grad_le_discreteWeakGrad"
+          },
+          "destination": {
+            "fragment": "L653-L800"
+          },
+          "snippet": {
+            "line": 653,
+            "text": "theorem exists_cell_grad_le_discreteWeakGrad {N : ℕ} (_hN : 3 ≤ N) (k : ℕ) {ρ : ℝ} (hρ : 0 < ρ) :\n    ∃ C > 0, ∀ {r : ℕ}, 2 * N + k - 1 ≤ r →\n      ∀ {T : PolygonalElement N} {x₀ : Vec2} {hT : ℝ},\n        IsStarBallRegular T x₀ hT ρ →\n        ∀ (hne : T.interiorSet.Nonempty) {v : WeakFunction},\n          v.val₀ ∈ Module.polyFunSubmodule Vec2 k →\n          (∀ i : Fin N,\n            IntervalIntegrable\n              (fun t ↦ v.valB ((1 - t) • T.poly i + t • T.poly (finRotate N i)))\n              volume 0 1) →\n          cellVecNormSq T (gradVec v.val₀) ≤\n            C * cellVecNormSq T (discreteWeakGrad hne r v).toFun := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

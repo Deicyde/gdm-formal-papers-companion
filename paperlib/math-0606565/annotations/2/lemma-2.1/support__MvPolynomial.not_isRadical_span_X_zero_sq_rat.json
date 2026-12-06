@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MvPolynomial.not_isRadical_span_X_zero_sq_rat",
+        "module": "PaperLib.RingTheory.Nullstellensatz.ZeroDimensional"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MvPolynomial.not_isRadical_span_X_zero_sq_rat"
+          },
+          "destination": {
+            "fragment": "L707-L711"
+          },
+          "snippet": {
+            "line": 707,
+            "text": "theorem not_isRadical_span_X_zero_sq_rat :\n    ¬ (Ideal.span {(X (0 : Fin 1) : MvPolynomial (Fin 1) ℚ) ^ 2}).IsRadical := by"
+          }
+        }
+      }
+    }
+  ]
+}

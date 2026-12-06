@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 3, §3.2” (annotations/PaperLib/LowDimTopology/Bordered/PointedMatchedCircle.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.PointedMatchedCircle.card_pairs",
+        "module": "PaperLib.LowDimTopology.Bordered.PointedMatchedCircle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.PointedMatchedCircle.card_pairs",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L302-L305"
+          },
+          "snippet": {
+            "line": 302,
+            "text": "theorem card_pairs (Z : TauCeti.PointedMatchedCircle n) : #(pairs Z) = 2 * genus Z := by"
+          }
+        }
+      }
+    }
+  ]
+}

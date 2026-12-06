@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…T. C. Burness and R. M. Guralnick, *Fixed point ratios for finite primitive groups and applications*, Adv. Math. **411** (2022), Paper No. 108778, Corollary 3 and Table 1, pp.…” (annotations/PaperLib/GroupTheory/FiniteSimpleGroup/FixedPointRatio/BurnessGuralnick.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MulAction.burnessGuralnick_almostSimple_oddPrime_fpr",
+        "module": "PaperLib.GroupTheory.FiniteSimpleGroup.FixedPointRatio.BurnessGuralnick"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MulAction.burnessGuralnick_almostSimple_oddPrime_fpr",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L524-L547",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/GroupTheory/FiniteSimpleGroup/FixedPointRatio/BurnessGuralnick.lean"
+          },
+          "snippet": {
+            "line": 524,
+            "text": "theorem burnessGuralnick_almostSimple_oddPrime_fpr\n    {G : Type u} {Ω : Type v} [Group G] [Finite G] [_root_.MulAction G Ω] [FaithfulSMul G Ω]\n    [Finite Ω] (has : Group.IsAlmostSimple G) (hprim : IsPreprimitive G Ω)\n    {p : ℕ} (hp : p.Prime) (hp3 : 3 ≤ p) {x : G} (hx : orderOf x = p) :\n    fixedPointRatio G Ω x ≤ 1 / (p : ℝ) ∨ IsAltSubsetAction G Ω ∨\n      IsBGTableOneOddException G Ω x p := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

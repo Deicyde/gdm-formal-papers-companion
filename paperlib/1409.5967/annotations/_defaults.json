@@ -1,0 +1,63 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1409.5967v3",
+    "version": "v3",
+    "sha256": "e64ed2c60b1da4f3e15f4b902d2bba967d8644dcef00e8d21a831a572a6535b7",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.2140/pjm.2015.277.201",
+      "URL": "https://arxiv.org/abs/1409.5967v3",
+      "author": [
+        {
+          "family": "Nakanishi",
+          "given": "Tomoki"
+        }
+      ],
+      "container-title": "Pacific Journal of Mathematics",
+      "id": "arxiv-1409.5967v3",
+      "issued": {
+        "date-parts": [
+          [2015]
+        ]
+      },
+      "title": "Structure of seeds in generalized cluster algebras"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1409.5967v3",
+      "openalex": "W2100026134"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 215822,
+        "physical_page_count": 15,
+        "source_id": "arxiv-1409.5967v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Generalized.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

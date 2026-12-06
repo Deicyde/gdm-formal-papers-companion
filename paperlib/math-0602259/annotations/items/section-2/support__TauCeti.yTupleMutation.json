@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, Definition 2.1 and eq. (2.3)” (annotations/PaperLib/Algebra/ClusterAlgebra/YSeed.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.yTupleMutation",
+        "module": "PaperLib.Algebra.ClusterAlgebra.YSeed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.yTupleMutation",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L517-L519",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/YSeed.lean"
+          },
+          "snippet": {
+            "line": 517,
+            "text": "def yTupleMutation {K P : Type*} [DecidableEq K] [CoefficientSemifield P]\n    (y : K → P) (B : Matrix K K ℤ) (k : K) : K → P :=\n  fun i ↦ if i = k then (y k)⁻¹ else y i * y k ^ ((B k i)⁺ : ℤ) * (1 + y k) ^ (-B k i)"
+          }
+        }
+      }
+    }
+  ]
+}

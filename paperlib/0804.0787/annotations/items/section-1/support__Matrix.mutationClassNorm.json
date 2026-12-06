@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Matrix.mutationClassNorm",
+        "module": "PaperLib.Algebra.ClusterAlgebra.WeightedQuiver"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Matrix.mutationClassNorm",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L544-L545"
+          },
+          "snippet": {
+            "line": 544,
+            "text": "noncomputable def mutationClassNorm (B : Matrix K K ℝ) : ℝ≥0∞ :=\n  ⨆ B' ∈ B.orderedMutationClass, ENNReal.ofReal B'.quiverNorm"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.finite_clusterVariables_of_acyclic_posDef",
+        "module": "PaperLib.Algebra.ClusterAlgebra.ChamberUniqueness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.finite_clusterVariables_of_acyclic_posDef",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1444-L1468"
+          },
+          "snippet": {
+            "line": 1444,
+            "text": "theorem finite_clusterVariables_of_acyclic_posDef {I F : Type*} [Fintype I] [DecidableEq I]\n    [Field F] [CharZero F] {s₀ : TauCeti.ClusterSeed I F}\n    (hAlg : AlgebraicIndependent ℚ s₀.x) (hSkew : s₀.Bᵀ = -s₀.B)\n    (hAcyc : (TauCeti.diagramGraph s₀.B).IsAcyclic)\n    (hPos : ((cartanCounterpart s₀.B).map (Int.cast : ℤ → ℚ)).PosDef) :\n    s₀.clusterVariables.Finite := by"
+          }
+        }
+      }
+    }
+  ]
+}

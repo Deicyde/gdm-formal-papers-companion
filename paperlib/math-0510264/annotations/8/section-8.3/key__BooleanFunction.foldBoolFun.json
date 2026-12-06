@@ -1,0 +1,29 @@
+{
+  "note": "GDM's annotation names the part as: “Section 8.3 (Folding of Boolean functions)” (annotations/PaperLib/Computability/ProbabilisticProof/GowersInfluence.jsonl, line 12) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "BooleanFunction.foldBoolFun",
+        "module": "PaperLib.Computability.ProbabilisticProof.GowersInfluence"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "BooleanFunction.foldBoolFun",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L643-L644",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/GowersInfluence.lean"
+          },
+          "snippet": {
+            "line": 643,
+            "text": "def foldBoolFun {ι : Type*} (i₀ : ι) (f : (ι → Bool) → ℝ) (x : ι → Bool) : ℝ :=\n  if x i₀ then -f (antipodal x) else f x",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

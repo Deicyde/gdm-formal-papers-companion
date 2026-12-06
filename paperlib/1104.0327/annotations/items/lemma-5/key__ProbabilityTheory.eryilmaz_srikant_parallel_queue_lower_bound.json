@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.eryilmaz_srikant_parallel_queue_lower_bound",
+        "module": "PaperLib.Probability.Queueing.ParallelLowerBound"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.eryilmaz_srikant_parallel_queue_lower_bound"
+          },
+          "destination": {
+            "fragment": "L570-L597"
+          },
+          "snippet": {
+            "line": 570,
+            "text": "theorem eryilmaz_srikant_parallel_queue_lower_bound\n    {n : ℕ} (hn : 0 < n) {S : Type*} [MeasurableSpace S] [Countable S]\n    [MeasurableSingletonClass S] (κ : Kernel S S) [IsMarkovKernel κ]\n    (π : Measure S) [IsProbabilityMeasure π] (hπ : κ.Invariant π)\n    (QSum : S → ℝ) (hQSum_nonneg : ∀ x, 0 ≤ QSum x) (USum : S → S → ℝ)\n    (lam sigmaLamSq : ℝ) (mu sigmaMuSq : Fin n → ℝ) (Smax : ℝ) (hSmax : 0 ≤ Smax)\n    (hε : 0 < (∑ l, mu l) - (n : ℝ) * lam)\n    (hUSum_nonneg : ∀ x y, (κ x).real {y} ≠ 0 → 0 ≤ USum x y)\n    (hUSum_le : ∀ x y, (κ x).real {y} ≠ 0 → USum x y ≤ (n : ℝ) * Smax)\n    (hQU_nonneg : ∀ x y, (κ x).real {y} ≠ 0 → 0 ≤ QSum y * USum x y)\n    (hSumm_Q : ∀ x, Summable (fun y ↦ (κ x).real {y} * QSum y))\n    (hSumm_Q2 : ∀ x, Summable (fun y ↦ (κ x).real {y} * (QSum y) ^ 2))\n    (hSumm_U : ∀ x, Summable (fun y ↦ (κ x).real {y} * USum x y))\n    (hSumm_U2 : ∀ x, Summable (fun y ↦ (κ x).real {y} * (USum x y) ^ 2))\n  …"
+          }
+        }
+      }
+    }
+  ]
+}

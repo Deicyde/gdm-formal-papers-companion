@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 2, §2.4” (annotations/PaperLib/LowDimTopology/Bordered/TypeA/Homotopy.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.LowDimTopology.Bordered.TypeA.dualNumberMasseyModule",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeA.Homotopy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.LowDimTopology.Bordered.TypeA.dualNumberMasseyModule",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L846-L849",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/TypeA/Homotopy.lean"
+          },
+          "snippet": {
+            "line": 846,
+            "text": "def dualNumberMasseyModule : UngradedAInfinityRightModule\n      (0 : DualNumber (ZMod 2) →ₗ[ZMod 2] DualNumber (ZMod 2)) (ZMod 2 × ZMod 2) where\n  act := dualNumberMasseyAct\n  stasheff := dualNumberMasseyAct_stasheff"
+          }
+        }
+      }
+    }
+  ]
+}

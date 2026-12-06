@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.ProperChain.isSmoothAt_and_isSmoothAt_faceMap_succ_iff",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.ProperChain.isSmoothAt_and_isSmoothAt_faceMap_succ_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1236-L1243"
+          },
+          "snippet": {
+            "line": 1236,
+            "text": "theorem ProperChain.isSmoothAt_and_isSmoothAt_faceMap_succ_iff (γ : ProperChain X (n + 2))\n    {i j : Fin (n + 2)} (hij : i ≤ j) :\n    (IsSmoothAt (γ : RawChain X (n + 2)) j.succ ∧\n        IsSmoothAt (faceMap j.succ (γ : RawChain X (n + 2))) i) ↔\n      (IsSmoothAt (γ : RawChain X (n + 2)) i.castSucc ∧\n        IsSmoothAt (faceMap i.castSucc (γ : RawChain X (n + 2))) j) := by"
+          }
+        }
+      }
+    }
+  ]
+}

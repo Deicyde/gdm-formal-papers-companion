@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicTopology.lazyReduction_zero_of_col_eq_zero",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.LazyReduction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicTopology.lazyReduction_zero_of_col_eq_zero"
+          },
+          "destination": {
+            "fragment": "L583-L588"
+          },
+          "snippet": {
+            "line": 583,
+            "text": "theorem lazyReduction_zero_of_col_eq_zero {N : ℕ} {K : Type*} [Field K]\n    (D : Matrix (Fin N) (Fin N) K) {i j : Fin N} (hij : i < j)\n    (hzero : (reduceMatrix D).col i = 0) :\n    (reduceMatrixV D) i j = 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

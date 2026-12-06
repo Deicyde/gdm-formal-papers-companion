@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Boer & Mandjes (2017) Theorem 3 on product probability spaces: replacing the unknown Poisson rate $\\lambda$ with $\\widehat{\\lambda}_m = -\\log \\widehat{p}_0(x, m)$ preserve…” (annotations/PaperLib/Statistics/Nonparametric/BromwichDecompounding/ConvergenceRate.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Statistics.dataDrivenBromwichDecompounding_pi_rate",
+        "module": "PaperLib.Statistics.Nonparametric.BromwichDecompounding.ConvergenceRate"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Statistics.dataDrivenBromwichDecompounding_pi_rate"
+          },
+          "destination": {
+            "fragment": "L887-L924"
+          },
+          "snippet": {
+            "line": 887,
+            "text": "theorem dataDrivenBromwichDecompounding_pi_rate {lam c w : ℝ} {ν : Measure ℝ}\n    [IsProbabilityMeasure ν]\n    (hlam : 0 < lam) (hν0 : ν (Set.Iic 0) = 0)\n    (hc : 0 < c) (hc_branch : lam * ∫ t : ℝ, Real.exp (-c * t) ∂ν < Real.pi)\n    (hw : 0 < w)\n    (hF_contDiff : ContDiffOn ℝ 1 (ProbabilityTheory.cdf ν) (Set.Ici 0))\n    (hF_twice : DifferentiableAt ℝ (deriv (ProbabilityTheory.cdf ν)) w) :\n    ∃ C > 0, ∀ m : ℕ, 1 ≤ m →\n      ∫ y : Fin m → ℝ,\n        |dataDrivenBromwichDecompoundEst c (fun j ↦ if h : j < m then y ⟨j, h⟩ else 0) m w -\n          ProbabilityTheory.cdf ν w|\n        ∂(Measure.pi fun _ : Fin m ↦\n          TauCeti.Probability.compoundPoissonMeasure lam.toNNReal ν) ≤\n        C * Real.log ((m : ℝ) + 1) / Real.sqrt (m : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

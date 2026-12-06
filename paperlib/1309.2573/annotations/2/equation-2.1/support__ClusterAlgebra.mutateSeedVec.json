@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.mutateSeedVec",
+        "module": "PaperLib.Algebra.ClusterAlgebra.QuasiCluster"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.mutateSeedVec",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L185-L187"
+          },
+          "snippet": {
+            "line": 185,
+            "text": "def mutateSeedVec {κ : Type*} [DecidableEq κ] (ω : LinearMap.BilinForm ℤ N) (e : κ → N)\n    (k : κ) : κ → N :=\n  fun i ↦ if i = k then -e k else e i + (ω (e i) (e k))⁺ • e k"
+          }
+        }
+      }
+    }
+  ]
+}

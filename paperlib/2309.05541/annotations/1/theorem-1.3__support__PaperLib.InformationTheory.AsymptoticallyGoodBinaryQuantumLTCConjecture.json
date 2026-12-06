@@ -1,0 +1,149 @@
+{
+  "id": "theorem-1.3",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…Wills–Lin–Hsieh (*IEEE Trans. Inf. Theory* 71(1), 2025, 426–458, Theorem 1.3 and Table 4)…” (annotations/PaperLib/InformationTheory/Coding/QuantumLTC.jsonl, line 1) GDM relates the paper to it by narrowMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/2309.05541v3",
+      "version": "v3",
+      "location": {
+        "page": 4,
+        "rect": [0.11438, 0.86027, 0.77124, 0.0463]
+      },
+      "title": "Theorem 1.3",
+      "sha256": "765c1fec1670157df462d77c26b2b35c29b7de4943bffcd0322fdb76aab07350",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1109/tit.2024.3503500",
+        "URL": "https://arxiv.org/abs/2309.05541v3",
+        "author": [
+          {
+            "family": "Wills",
+            "given": "Adam"
+          },
+          {
+            "family": "Lin",
+            "given": "Ting-Chun"
+          },
+          {
+            "family": "Hsieh",
+            "given": "Min-Hsiu"
+          }
+        ],
+        "container-title": "IEEE Transactions on Information Theory",
+        "id": "arxiv-2309.05541v3",
+        "issued": {
+          "date-parts": [
+            [2024]
+          ]
+        },
+        "title": "Tradeoff Constructions for Quantum Locally Testable Codes"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:2309.05541v3",
+        "openalex": "W4404563823"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 660337,
+          "physical_page_count": 48,
+          "region": "theorem-1.3@0",
+          "source_id": "arxiv-2309.05541v3"
+        }
+      }
+    },
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/2309.05541v3",
+      "version": "v3",
+      "location": {
+        "page": 5,
+        "rect": [0.11438, 0.09007, 0.77124, 0.02104]
+      },
+      "title": "Theorem 1.3",
+      "sha256": "765c1fec1670157df462d77c26b2b35c29b7de4943bffcd0322fdb76aab07350",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1109/tit.2024.3503500",
+        "URL": "https://arxiv.org/abs/2309.05541v3",
+        "author": [
+          {
+            "family": "Wills",
+            "given": "Adam"
+          },
+          {
+            "family": "Lin",
+            "given": "Ting-Chun"
+          },
+          {
+            "family": "Hsieh",
+            "given": "Min-Hsiu"
+          }
+        ],
+        "container-title": "IEEE Transactions on Information Theory",
+        "id": "arxiv-2309.05541v3",
+        "issued": {
+          "date-parts": [
+            [2024]
+          ]
+        },
+        "title": "Tradeoff Constructions for Quantum Locally Testable Codes"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:2309.05541v3",
+        "openalex": "W4404563823"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 660337,
+          "physical_page_count": 48,
+          "region": "theorem-1.3@1",
+          "source_id": "arxiv-2309.05541v3"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "PaperLib.InformationTheory.AsymptoticallyGoodBinaryQuantumLTCConjecture",
+        "module": "PaperLib.InformationTheory.Coding.QuantumLTC"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.InformationTheory.AsymptoticallyGoodBinaryQuantumLTCConjecture",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L267-L271",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/InformationTheory/Coding/QuantumLTC.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 267,
+            "text": "def AsymptoticallyGoodBinaryQuantumLTCConjecture : Prop :=\n  ∃ (n rX rZ q : ℕ → ℕ)\n    (Q : ∀ m, TauCeti.CSSCode (ZMod 2) (Fin (n m)) (Fin (rX m)) (Fin (rZ m)))\n    (ρ δ C : ℝ) (d : ℕ),\n    IsAsymptoticallyGoodBinaryQuantumLTC n rX rZ q Q ρ δ C d",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4, 5]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

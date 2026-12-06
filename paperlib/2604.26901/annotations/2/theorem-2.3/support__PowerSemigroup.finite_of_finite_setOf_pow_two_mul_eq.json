@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PowerSemigroup.finite_of_finite_setOf_pow_two_mul_eq",
+        "module": "PaperLib.Algebra.Group.Pointwise.PowerMonoid.FinitaryRestriction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PowerSemigroup.finite_of_finite_setOf_pow_two_mul_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L463-L472"
+          },
+          "snippet": {
+            "line": 463,
+            "text": "theorem finite_of_finite_setOf_pow_two_mul_eq {H : Type*} [CommSemigroup H] [IsCancelMul H]\n    {A : PowerSemigroup H} {n : ℕ+} (hn : 1 < n)\n    (hfin : {X : PowerSemigroup H | A ^ (2 * n) = A ^ n * X}.Finite) :\n    (A : Set H).Finite := by"
+          }
+        }
+      }
+    }
+  ]
+}

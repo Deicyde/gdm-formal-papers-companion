@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 7.1 (Equation 1, Linear Gowers Inner Product)” (annotations/PaperLib/Computability/ProbabilisticProof/GowersCrossInfluence.jsonl, line 7) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AddCommGroup.linearGowersInner",
+        "module": "PaperLib.Computability.ProbabilisticProof.GowersCrossInfluence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AddCommGroup.linearGowersInner",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L947-L949"
+          },
+          "snippet": {
+            "line": 947,
+            "text": "def linearGowersInner {d : ℕ} {H : Type*} [AddCommGroup H] [Fintype H]\n    (F : (Fin d → Bool) → H → ℂ) : ℂ :=\n  𝔼 h : (Fin d → H), ∏ ω : Fin d → Bool, parityConj (cubeWeight ω) (F ω (cubeShift ω h))"
+          }
+        }
+      }
+    }
+  ]
+}

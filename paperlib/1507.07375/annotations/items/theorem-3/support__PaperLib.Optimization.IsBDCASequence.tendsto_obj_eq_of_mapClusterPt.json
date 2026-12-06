@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Aragón Artacho–Fleming–Vuong 2018, Theorem 3): at any cluster point $x^\\star \\in P.U$ where $z \\mapsto (P.h(z)).\\mathrm{toReal}$ is continuous, the objective sequence converges to $\\va…” (annotations/PaperLib/Optimization/Nonconvex/DCProgramming/BDCAConvergence.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Optimization.IsBDCASequence.tendsto_obj_eq_of_mapClusterPt",
+        "module": "PaperLib.Optimization.Nonconvex.DCProgramming.BDCAConvergence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Optimization.IsBDCASequence.tendsto_obj_eq_of_mapClusterPt"
+          },
+          "destination": {
+            "fragment": "L106-L119"
+          },
+          "snippet": {
+            "line": 106,
+            "text": "theorem IsBDCASequence.tendsto_obj_eq_of_mapClusterPt {xstar : H} (hxstar : xstar ∈ P.U)\n    (hclust : MapClusterPt xstar atTop x)\n    (hcont : ContinuousAt (fun z ↦ (P.h z).toReal) xstar) :\n    Tendsto (fun k ↦ (P.obj (x k)).toReal) atTop (𝓝 (P.obj xstar).toReal) := by"
+          }
+        }
+      }
+    }
+  ]
+}

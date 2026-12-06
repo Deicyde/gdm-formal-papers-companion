@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Geometry.SmoothOrbifoldChartEmbedding.ofAnalytic_apply",
+        "module": "PaperLib.Geometry.Orbifold.Bundle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Geometry.SmoothOrbifoldChartEmbedding.ofAnalytic_apply"
+          },
+          "destination": {
+            "fragment": "L191-L195"
+          },
+          "snippet": {
+            "line": 191,
+            "text": "theorem ofAnalytic_apply {C₁' : OrbifoldChart.{u, v} X dim₁}\n    {C₂' : OrbifoldChart.{u, v} X dim₂} (f : OrbifoldChartEmbedding C₁' C₂')\n    (x : C₁'.chartSet) :\n    ofAnalytic f x = f x :="
+          }
+        }
+      }
+    }
+  ]
+}

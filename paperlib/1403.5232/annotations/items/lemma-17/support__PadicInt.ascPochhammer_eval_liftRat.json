@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PadicInt.ascPochhammer_eval_liftRat",
+        "module": "PaperLib.NumberTheory.Padics.MoritaPochhammer"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PadicInt.ascPochhammer_eval_liftRat"
+          },
+          "destination": {
+            "fragment": "L248-L253"
+          },
+          "snippet": {
+            "line": 248,
+            "text": "theorem ascPochhammer_eval_liftRat {q : ℚ} (hq : ¬ p ∣ q.den) (n : ℕ) :\n    (ascPochhammer ℤ_[p] n).eval (liftRat (p := p) q hq) =\n      liftRat (p := p) ((ascPochhammer ℚ n).eval q) (not_dvd_den_ascPochhammer_eval hq n) := by"
+          }
+        }
+      }
+    }
+  ]
+}

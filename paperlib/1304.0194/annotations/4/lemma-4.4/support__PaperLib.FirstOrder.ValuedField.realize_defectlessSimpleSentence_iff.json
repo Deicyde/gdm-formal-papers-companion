@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 4.4” (annotations/PaperLib/ModelTheory/Algebra/DefectlessInvariance.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.FirstOrder.ValuedField.realize_defectlessSimpleSentence_iff",
+        "module": "PaperLib.ModelTheory.Algebra.DefectlessInvariance"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.FirstOrder.ValuedField.realize_defectlessSimpleSentence_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L921-L997",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/ModelTheory/Algebra/DefectlessInvariance.lean"
+          },
+          "snippet": {
+            "line": 921,
+            "text": "theorem realize_defectlessSimpleSentence_iff {K : Type u} [_root_.Field K]\n    (A : ValuationSubring K) [HenselianLocalRing A] {n : ℕ} (hn : 0 < n) :\n    @Language.Sentence.Realize _ K (valStructure A) (defectlessSimpleSentence n) ↔\n      ∀ (p : Polynomial K) (hp_mon : p.Monic), p.natDegree = n → (hp : Irreducible p) →\n        let _ : Fact (Irreducible p) := ⟨hp⟩\n        let _ : Module.Finite K (AdjoinRoot p) := hp_mon.finite_adjoinRoot\n        let _ : Algebra.IsAlgebraic K (AdjoinRoot p) :=\n          Algebra.IsAlgebraic.of_finite K (AdjoinRoot p)\n        A.ramificationIndex (A.algebraicExtension (AdjoinRoot p)) *\n          A.residueDegree (A.algebraicExtension (AdjoinRoot p)) = n := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

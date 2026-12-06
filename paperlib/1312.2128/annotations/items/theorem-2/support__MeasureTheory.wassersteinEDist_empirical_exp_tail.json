@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation note says: “Fournier–Guillin (2015, Theorem 2)…” (annotations/PaperLib/MeasureTheory/OptimalTransport/EmpiricalWassersteinConcentration.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.wassersteinEDist_empirical_exp_tail",
+        "module": "PaperLib.MeasureTheory.OptimalTransport.EmpiricalWassersteinConcentration"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.wassersteinEDist_empirical_exp_tail",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L844-L858",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/OptimalTransport/EmpiricalWassersteinConcentration.lean"
+          },
+          "snippet": {
+            "line": 844,
+            "text": "theorem wassersteinEDist_empirical_exp_tail {E : Type*} [NormedAddCommGroup E]\n    [ProperSpace E] [MeasurableSpace E] [BorelSpace E] {P : Measure E} [IsProbabilityMeasure P]\n    {p a t ε : ℝ} (hp : 1 ≤ p) (hap : p ≤ a) (ht : 0 < t)\n    (hlight : ∫⁻ u, ENNReal.ofReal (Real.exp (t * ‖u‖ ^ a)) ∂P < ⊤) (hε : 0 < ε) :\n    ∃ C₁ > 0, ∃ C₂ > 0, ∀ N ≥ 1,\n      (Measure.pi fun _ : Fin N ↦ P)\n        {d : Fin N → E |\n          ENNReal.ofReal ε ≤ TauCeti.wassersteinEDist (ENNReal.ofReal p) P (uniformProbMeasure d)} ≤\n        ENNReal.ofReal (C₁ * Real.exp (-C₂ * (N : ℝ))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

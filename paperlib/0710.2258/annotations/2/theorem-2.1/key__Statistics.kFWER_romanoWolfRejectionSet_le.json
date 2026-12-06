@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Romano–Wolf (2007) Theorem 2.1**: if for every outcome `x` and superset `K ⊇ trueNulls H μ` of size at least `k` we have `c x (trueNulls H μ)…” (annotations/PaperLib/Statistics/MultipleTesting/RomanoWolf.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Statistics.kFWER_romanoWolfRejectionSet_le",
+        "module": "PaperLib.Statistics.MultipleTesting.RomanoWolf"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Statistics.kFWER_romanoWolfRejectionSet_le"
+          },
+          "destination": {
+            "fragment": "L624-L639"
+          },
+          "snippet": {
+            "line": 624,
+            "text": "theorem kFWER_romanoWolfRejectionSet_le {𝒳 : Type*} [MeasurableSpace 𝒳]\n    (H : ι → Set (Measure 𝒳)) (μ : Measure 𝒳) [IsFiniteMeasure μ]\n    {k : ℕ} (hk₁ : 1 ≤ k) (T : 𝒳 → ι → ℝ) (c : 𝒳 → Finset ι → ℝ)\n    (hmono : ∀ x K, trueNulls H μ ⊆ K → k ≤ #K → c x (trueNulls H μ) ≤ c x K) :\n    kFWER H μ k (fun x ↦ romanoWolfRejectionSet k (T x) (c x)) ≤\n      μ.real {x | c x (trueNulls H μ) <\n        descOrderStat (fun i : trueNulls H μ ↦ T x i.1) k} := by"
+          }
+        }
+      }
+    }
+  ]
+}

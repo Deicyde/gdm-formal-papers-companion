@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5: Hit-increasing subsets, canonical Vietoris multirelation, and monotone Lower-Vietoris families” (annotations/PaperLib/Order/Lattice/MonotoneSemilatticeVietoris.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Order.vietorisInducedMultirel",
+        "module": "PaperLib.Order.Lattice.MonotoneSemilatticeVietoris"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Order.vietorisInducedMultirel",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L397-L404"
+          },
+          "snippet": {
+            "line": 397,
+            "text": "noncomputable def vietorisInducedMultirel {A : Type u} {B : Type v}\n    [SemilatticeInf A] [OrderTop A] [SemilatticeInf B] [OrderTop B]\n    (h : InfTopHom A B) (R₂ : Set (SemilatticeSpectrum B × Set (SemilatticeSpectrum B))) :\n    Set (LowerVietoris (SemilatticeSpectrum.subbasicOpens A)\n          (Set.range (relImage (dualHomRel h))) ×\n         Set (LowerVietoris (SemilatticeSpectrum.subbasicOpens A)\n          (Set.range (relImage (dualHomRel h))))) :=\n  {p | (Classical.choose p.1.2, vietorisRangeMap h ⁻¹' p.2) ∈ R₂}"
+          }
+        }
+      }
+    }
+  ]
+}

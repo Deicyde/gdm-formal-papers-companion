@@ -1,0 +1,111 @@
+{
+  "id": "conjecture-1.7",
+  "kind": "conjecture",
+  "note": "GDM's docstring says: “…Bonini–Carroll–Dinh–Dye–Frederick–Pearse Conference-Graph Curvature Conjecture** (*Involve* 13 (2020), 559–576, Conjecture 1.7): for every integer `β ≥ 2` and every strongly regular conference graph `G` on `4 * β + 1` vertices with parameters `(4 * β + 1, 2 * β, β -…” (annotations/PaperLib/Combinatorics/GraphCurvature/ConferenceGraph.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1907.06733v1",
+      "version": "v1",
+      "location": {
+        "page": 3,
+        "rect": [0.11438, 0.45286, 0.77124, 0.12374]
+      },
+      "title": "Conjecture 1.7",
+      "sha256": "095e5f3db3922fded01735ca7fef61b1503e33d50dd96e594b75bf7c597af5cf",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.2140/involve.2020.13.559",
+        "URL": "https://arxiv.org/abs/1907.06733v1",
+        "author": [
+          {
+            "family": "Bonini",
+            "given": "Vincent"
+          },
+          {
+            "family": "Carroll",
+            "given": "Conor"
+          },
+          {
+            "family": "Dinh",
+            "given": "Uyen"
+          },
+          {
+            "family": "Dye",
+            "given": "Sydney"
+          },
+          {
+            "family": "Frederick",
+            "given": "Joshua"
+          },
+          {
+            "family": "Pearse",
+            "given": "Erin"
+          }
+        ],
+        "container-title": "Involve, a Journal of Mathematics",
+        "id": "arxiv-1907.06733v1",
+        "issued": {
+          "date-parts": [
+            [2020]
+          ]
+        },
+        "title": "Condensed Ricci curvature of complete and strongly regular graphs"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1907.06733v1",
+        "openalex": "W2956229832"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 203096,
+          "physical_page_count": 14,
+          "region": "conjecture-1.7@0",
+          "source_id": "arxiv-1907.06733v1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "SimpleGraph.ConferenceGraphRicciConjecture",
+        "module": "PaperLib.Combinatorics.GraphCurvature.ConferenceGraph"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.ConferenceGraphRicciConjecture",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L320-L322",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/GraphCurvature/ConferenceGraph.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 320,
+            "text": "def ConferenceGraphRicciConjecture : Prop :=\n  ∀ (β : ℕ), 2 ≤ β → ∀ (G : SimpleGraph (Fin (4 * β + 1))) [DecidableRel G.Adj],\n    G.ConferenceGraphRicciConjectureAt β",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

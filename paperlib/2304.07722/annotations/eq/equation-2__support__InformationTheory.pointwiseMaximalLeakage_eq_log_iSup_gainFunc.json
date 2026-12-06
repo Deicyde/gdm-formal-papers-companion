@@ -1,0 +1,51 @@
+{
+  "id": "equation-2",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…Saeidian et al. 2023, Eq. (2)): for any finite prior `pX`, finite nonempty guess space `G`, nonnegative kernel `P`, and outcome `y` with $P_Y(y)…” (annotations/PaperLib/InformationTheory/DifferentialPrivacy/PointwiseMaximalLeakage.jsonl, line 2) GDM relates the paper to it by narrowMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.06502, 0.12589, 0.42937, 0.01663]
+      },
+      "title": "(2)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "InformationTheory.pointwiseMaximalLeakage_eq_log_iSup_gainFunc",
+        "module": "PaperLib.InformationTheory.DifferentialPrivacy.PointwiseMaximalLeakage"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InformationTheory.pointwiseMaximalLeakage_eq_log_iSup_gainFunc"
+          },
+          "destination": {
+            "fragment": "L745-L814"
+          },
+          "snippet": {
+            "line": 745,
+            "text": "theorem pointwiseMaximalLeakage_eq_log_iSup_gainFunc {G : Type*} [Fintype X] [Fintype G]\n    [Nonempty G] {pX : X → ℝ} {P : X → Y → ℝ} {y : Y} (hpX : IsProbDist pX)\n    (hP : ∀ x y, 0 ≤ P x y) (hy : 0 < outputMarginal pX P y) :\n    pointwiseMaximalLeakage pX P y =\n      Real.log (⨆ (g : {g : X → G → ℝ // (∀ x xhat, 0 ≤ g x xhat) ∧\n        ∃ xhat, 0 < ∑ x : X, pX x * g x xhat}), pmlGainFuncRatio pX P y g.1) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (equation number)"
+      }
+    }
+  }
+}

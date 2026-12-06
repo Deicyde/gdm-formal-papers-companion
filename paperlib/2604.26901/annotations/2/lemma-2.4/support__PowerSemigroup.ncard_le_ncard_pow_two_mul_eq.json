@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PowerSemigroup.ncard_le_ncard_pow_two_mul_eq",
+        "module": "PaperLib.Algebra.Group.Pointwise.PowerMonoid.FinitaryRestriction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PowerSemigroup.ncard_le_ncard_pow_two_mul_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L481-L496"
+          },
+          "snippet": {
+            "line": 481,
+            "text": "theorem ncard_le_ncard_pow_two_mul_eq {H : Type*} [CommSemigroup H] [IsCancelMul H]\n    {A : PowerSemigroup H} {n : ℕ+} (hn : 1 < n)\n    (hfin : {X : PowerSemigroup H | A ^ (2 * n) = A ^ n * X}.Finite) :\n    (A : Set H).ncard ≤ {X : PowerSemigroup H | A ^ (2 * n) = A ^ n * X}.ncard := by"
+          }
+        }
+      }
+    }
+  ]
+}

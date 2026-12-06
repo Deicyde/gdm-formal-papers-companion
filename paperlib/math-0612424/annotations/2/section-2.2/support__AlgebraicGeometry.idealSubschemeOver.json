@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation note says: “…Yuan 2008, Section 2.2).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/SmallSectionSequence.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.idealSubschemeOver",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.SmallSectionSequence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.idealSubschemeOver",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L208-L211",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/SmallSectionSequence.lean"
+          },
+          "snippet": {
+            "line": 208,
+            "text": "@[instance_reducible] noncomputable def idealSubschemeOver {R : Type u} [CommRing R]\n    [Scheme.Over X (Spec (.of R))] (I : X.IdealSheafData) :\n    Scheme.Over I.subscheme (Spec (.of R)) :=\n  ⟨I.subschemeι ≫ (X ↘ Spec (.of R))⟩",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

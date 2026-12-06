@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.RawChain",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.RawChain",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L252-L252"
+          },
+          "snippet": {
+            "line": 252,
+            "text": "abbrev RawChain (X : Type*) (n : ℕ) := Fin (n + 1) → X"
+          }
+        }
+      }
+    }
+  ]
+}

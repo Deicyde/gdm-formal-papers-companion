@@ -1,0 +1,47 @@
+{
+  "id": "conjecture-5",
+  "note": "GDM's annotation names the part as: “Conjecture 5” (annotations/PaperLib/Combinatorics/SpectralGraph/WalkEntropy.jsonl, line 2) GDM's docstring says: “…Kloster, Král', and Sullivan, *Linear Algebra Appl.* 546 (2018), 115–121 / arXiv:1708.09700v1, Conjecture 5): every nonempty finite simple graph `G` is walk-regular if and only if there exists `q : ℚ` with `0 < q` and `G.walkEntropy (q : ℝ)…” (annotations/PaperLib/Combinatorics/SpectralGraph/WalkEntropy.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.13834, 0.18603, 0.67647, 0.03704]
+      },
+      "title": "Conjecture 5",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "conjecture-5@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.WalkEntropyRationalTempConjecture",
+        "module": "PaperLib.Combinatorics.SpectralGraph.WalkEntropy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.WalkEntropyRationalTempConjecture"
+          },
+          "destination": {
+            "fragment": "L778-L780"
+          },
+          "snippet": {
+            "line": 778,
+            "text": "def WalkEntropyRationalTempConjecture : Prop :=\n  ∀ ⦃V : Type⦄ [Fintype V] [Nonempty V] (G : SimpleGraph V),\n    G.IsWalkRegular ↔ ∃ q : ℚ, 0 < q ∧ G.walkEntropy (q : ℝ) = Real.log (Fintype.card V)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      }
+    }
+  }
+}

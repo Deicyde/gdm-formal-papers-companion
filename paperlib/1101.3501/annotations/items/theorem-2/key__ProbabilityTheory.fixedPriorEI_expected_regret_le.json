@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Bull (2011), Theorem 2 (Expected-Regret Rate for Fixed-Prior Matérn-$5/2$ EI)**: under the hypotheses of `ProbabilityTheory.fixedPriorEI_regret_le`, for any proba…” (annotations/PaperLib/Statistics/Bayesian/ExpectedImprovementRate.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.fixedPriorEI_expected_regret_le",
+        "module": "PaperLib.Statistics.Bayesian.ExpectedImprovementRate"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.fixedPriorEI_expected_regret_le"
+          },
+          "destination": {
+            "fragment": "L1309-L1367"
+          },
+          "snippet": {
+            "line": 1309,
+            "text": "theorem fixedPriorEI_expected_regret_le {d : ℕ} (hd : 0 < d)\n    {R₀ : Set (EuclideanSpace ℝ (Fin d))}\n    (hR₀_compact : IsCompact R₀) (hR₀_int : (interior R₀).Nonempty)\n    {ℓ : Fin d → ℝ} (hℓ : ∀ j, 0 < ℓ j)\n    {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [CompleteSpace H]\n    [RKHS ℝ H ↥R₀ ℝ]\n    (hker : ∀ x y : ↥R₀, RKHS.kernel H x y 1 = maternFiveHalvesKernel ℓ x.1 y.1)\n    (m₀ : H) {σ B_g : ℝ} (hσ : 0 < σ) (hBg : 0 ≤ B_g) {k₀ : ℕ} (hk₀ : 1 ≤ k₀)\n    {Ω_EI : Type*} [MeasurableSpace Ω_EI] (P_EI : Measure Ω_EI) [IsProbabilityMeasure P_EI] :\n    ∃ C_EI ≥ 0, ∃ n₀ : ℕ, ∃ (hn₀ : 1 ≤ n₀),\n      ∀ (g : H), ‖g‖ ≤ B_g →\n      ∀ (z : Ω_EI → ℕ → ↥R₀),\n        (∀ᵐ ω ∂P_EI, IsFixedPriorEITrajectory H m₀ σ g k₀ (z ω)) →\n        (∀ n (hn : 1 ≤ n), AEStronglyMeasurable\n  …"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Falconer–Fraser Proposition 3.4 ($V_\\alpha$ Space Characterization)**: for `a < b`, `0 ≤ β ≤ 1`, and `ContinuousOn f (Icc a b)`, `upperBoxDim (graphOn f (Icc a b))…” (annotations/PaperLib/MeasureTheory/Geometric/GraphDimension/FalconerFraser.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.upperBoxDim_graphOn_Icc_le_iff_forall_falconerFraserSpace",
+        "module": "PaperLib.MeasureTheory.Geometric.GraphDimension.FalconerFraser"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.upperBoxDim_graphOn_Icc_le_iff_forall_falconerFraserSpace"
+          },
+          "destination": {
+            "fragment": "L1310-L1316"
+          },
+          "snippet": {
+            "line": 1310,
+            "text": "theorem upperBoxDim_graphOn_Icc_le_iff_forall_falconerFraserSpace {f : ℝ → ℝ} {a b β : ℝ}\n    (hab : a < b) (hβ0 : 0 ≤ β) (hβ1 : β ≤ 1) (hf : ContinuousOn f (Icc a b)) :\n    Metric.upperBoxDim (graphOn f (Icc a b)) ≤ ENNReal.ofReal (1 + β) ↔\n      ∀ α < 1 - β,\n        ∃ g : FalconerFraserSpace a b α, ∀ x (hx : x ∈ Icc a b), g ⟨x, hx⟩ = f x := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "note": "GDM's annotation note says: “…Yuan 2008, Theorem 2.2;…” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArithmeticBignessCriterion.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.11438, 0.7702, 0.77124, 0.14478]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.11438, 0.61953, 0.77124, 0.12121]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.Arakelov.ArithIntersectionCone.isBig_sub_of_hasYuanSiu",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.ArithmeticBignessCriterion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.Arakelov.ArithIntersectionCone.isBig_sub_of_hasYuanSiu"
+          },
+          "destination": {
+            "fragment": "L81-L116",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArithmeticBignessCriterion.lean"
+          },
+          "snippet": {
+            "line": 81,
+            "text": "theorem isBig_sub_of_hasYuanSiu (hSiu : S.HasYuanSiu) {A B : E}\n    (hA : A ∈ S.nefCone) (hB : B ∈ S.nefCone)\n    (hpos : 0 < S.selfInter A - (d : ℝ) * S.mixedPair A B) :\n    S.IsBig (A - B) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

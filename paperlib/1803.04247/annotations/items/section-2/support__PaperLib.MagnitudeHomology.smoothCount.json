@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.smoothCount",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.smoothCount",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L841-L841"
+          },
+          "snippet": {
+            "line": 841,
+            "text": "noncomputable def smoothCount (γ : RawChain X n) : ℕ := (smoothIndices γ).card"
+          }
+        }
+      }
+    }
+  ]
+}

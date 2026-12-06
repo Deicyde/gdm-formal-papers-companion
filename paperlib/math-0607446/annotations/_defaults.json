@@ -1,0 +1,73 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0607446v2",
+    "version": "v2",
+    "sha256": "b0d9edd5fe997faecee9d6624ed278e01efaafa51314f2d20419ca03bc27f289",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1090/s0894-0347-06-00546-7",
+      "URL": "https://arxiv.org/abs/math/0607446v2",
+      "author": [
+        {
+          "family": "Cohn",
+          "given": "H."
+        },
+        {
+          "family": "Kumar",
+          "given": "A."
+        }
+      ],
+      "container-title": "Journal of the American Mathematical Society",
+      "id": "arxiv-math-0607446v2",
+      "issued": {
+        "date-parts": [
+          [2006]
+        ]
+      },
+      "title": "Universally optimal distribution of points on spheres"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0607446v2",
+      "openalex": "W1879145692"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 518221,
+        "physical_page_count": 50,
+        "source_id": "arxiv-math-0607446v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumericalAnalysis/SphericalDesign/UniversalOptimality.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [16]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

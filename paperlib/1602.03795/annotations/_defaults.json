@@ -1,0 +1,85 @@
+{
+  "id": "corollary-2.9",
+  "kind": "corollary",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1602.03795v4",
+    "version": "v4",
+    "location": {
+      "page": 6,
+      "rect": [0.14815, 0.76599, 0.71351, 0.13721]
+    },
+    "title": "Corollary 2.9",
+    "sha256": "c33d5e0ea95ae2285224314b2006724096ad52c1043f945989bafc2e7c4c51fd",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1017/s0308210518000161",
+      "URL": "https://arxiv.org/abs/1602.03795v4",
+      "author": [
+        {
+          "family": "Korepanov",
+          "given": "Alexey"
+        },
+        {
+          "family": "Kosloff",
+          "given": "Zemer"
+        },
+        {
+          "family": "Melbourne",
+          "given": "Ian"
+        }
+      ],
+      "container-title": "Proceedings of the Royal Society of Edinburgh Section A: Mathematics",
+      "id": "arxiv-1602.03795v4",
+      "issued": {
+        "date-parts": [
+          [2018]
+        ]
+      },
+      "title": "Explicit coupling argument for non-uniformly hyperbolic transformations"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1602.03795v4",
+      "openalex": "W2963297848"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 303909,
+        "physical_page_count": 29,
+        "region": "corollary-2.9@0",
+        "source_id": "arxiv-1602.03795v4"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": true
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

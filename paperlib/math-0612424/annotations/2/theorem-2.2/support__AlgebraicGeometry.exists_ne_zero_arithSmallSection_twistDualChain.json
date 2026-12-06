@@ -1,0 +1,51 @@
+{
+  "note": "GDM's annotation note says: “…Yuan 2008, Theorem 2.2;…” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArithmeticBignessCriterion.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.11438, 0.7702, 0.77124, 0.14478]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.11438, 0.61953, 0.77124, 0.12121]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.exists_ne_zero_arithSmallSection_twistDualChain",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.ArithmeticBignessCriterion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.exists_ne_zero_arithSmallSection_twistDualChain"
+          },
+          "destination": {
+            "fragment": "L680-L699",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArithmeticBignessCriterion.lean"
+          },
+          "snippet": {
+            "line": 680,
+            "text": "theorem exists_ne_zero_arithSmallSection_twistDualChain (M B : InvertibleSheaf X)\n    (m_M : ArchContinuousMetric K (fiberLineBundle R K M))\n    (m_B : ArchContinuousMetric K (fiberLineBundle R K B))\n    {s : Γ(B.obj, ⊤)} (hs : B.IsRegularSection s)\n    [Scheme.Over (B.zeroLocusIdealSheaf s).subscheme (Spec (.of R))]\n    [Scheme.Hom.IsOver (B.zeroLocusIdealSheaf s).subschemeι (Spec (.of R))]\n    {c C₀ : ℝ} (hc : 2 ≤ c) (hC₀ : 0 ≤ C₀)\n    (hs_lb : ∀ p, c ≤ m_B.norm ⊤ (fiberSection R K B s) p)\n    (hfin_m : ∀ j : ℕ, Finite (arithBoundedSections\n      (twistDualMetricChain M B m_M m_B j) C₀))\n    (hfin_D : ∀ j : ℕ, Finite (arithBoundedSections\n      (twistDualDivisorMetric M B m_M m_B (B.zeroLocusIdealSheaf s) j) C₀))\n    {k : ℕ}\n    (hdom : ∑ j ∈ Finset.range k, h0HatBounded\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

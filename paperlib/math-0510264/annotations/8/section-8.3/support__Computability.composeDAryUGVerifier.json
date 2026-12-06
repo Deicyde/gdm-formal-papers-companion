@@ -1,0 +1,29 @@
+{
+  "note": "GDM's annotation names the part as: “Section 8.3 (Outer-inner verifier in proof of Theorem 29)” (annotations/PaperLib/Computability/ProbabilisticProof/LongCodeComposition.jsonl, line 6) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.composeDAryUGVerifier",
+        "module": "PaperLib.Computability.ProbabilisticProof.LongCodeComposition"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.composeDAryUGVerifier",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L864-L874",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/LongCodeComposition.lean"
+          },
+          "snippet": {
+            "line": 864,
+            "text": "def composeDAryUGVerifier {q σ : ℕ} (hq : 1 ≤ q) (hσ : 1 ≤ σ) (B : ℕ)\n    (T : InnerLongCodeTest q σ) : PCPVerifier (encodeDAryUniqueGame q σ) q where\n  numCoins H := T.numCoins + outerCoinCount B H\n  proofLen H := max 1 (H.numVars * 2 ^ σ)\n  query := composeRawQuery hσ B T\n  accept := composeRawAccept hσ B T\n  query_lt := composeRawQuery_lt hσ B T\n  poly_numCoins := computableInPolyTime_composeNumCoins hq B T\n  poly_proofLen := computableInPolyTime_composeProofLen q σ\n  poly_query := computableInPolyTime_composeRawQuery hq hσ B T\n  poly_accept := computableInPolyTime_composeRawAccept hq hσ B T",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

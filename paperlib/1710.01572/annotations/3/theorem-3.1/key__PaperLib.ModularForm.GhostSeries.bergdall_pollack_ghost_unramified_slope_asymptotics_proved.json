@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation note says: “…Bergdall-Pollack II Theorem 3.1 (logarithmic asymptotics for unramified ghost slopes)…” (annotations/PaperLib/NumberTheory/ModularForms/GhostSlopeAsymptotics.jsonl, line 2) GDM's docstring says: “…Bergdall–Pollack Theorem 3.1 (proved under standard Lean axioms)**: for `5 ≤ p`, `1 ≤ a ≤ p - 4`, and `s < p - 1`, there exists `C ≥ 0` such that for all `k_bullet ≥ 1`…” (annotations/PaperLib/NumberTheory/ModularForms/GhostSlopeAsymptotics.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ModularForm.GhostSeries.bergdall_pollack_ghost_unramified_slope_asymptotics_proved",
+        "module": "PaperLib.NumberTheory.ModularForms.GhostSlopeAsymptotics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ModularForm.GhostSeries.bergdall_pollack_ghost_unramified_slope_asymptotics_proved"
+          },
+          "destination": {
+            "fragment": "L531-L619",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumberTheory/ModularForms/GhostSlopeAsymptotics.lean"
+          },
+          "snippet": {
+            "line": 531,
+            "text": "theorem bergdall_pollack_ghost_unramified_slope_asymptotics_proved\n    (p : ℕ) [Fact p.Prime] {a s : ℕ} (hp : 5 ≤ p) (ha1 : 1 ≤ a) (ha2 : a ≤ p - 4)\n    (hs : s < p - 1) :\n    ∃ C : ℝ, 0 ≤ C ∧ ∀ k_bullet : ℕ, 1 ≤ k_bullet → ∀ i : ℕ,\n      (i : ℤ) < unramifiedClassicalRank p a s k_bullet →\n      |ghostClassicalSlope p a s (ghostWeight p a s k_bullet : ℤ) i -\n        ((p : ℝ) - 1) / 2 * ((i : ℝ) + 1)| ≤\n          C * Real.log (ghostWeight p a s k_bullet : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

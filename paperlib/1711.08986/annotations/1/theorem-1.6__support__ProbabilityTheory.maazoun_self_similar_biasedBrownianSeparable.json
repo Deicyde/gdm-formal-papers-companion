@@ -1,0 +1,47 @@
+{
+  "id": "theorem-1.6",
+  "note": "GDM's docstring says: “…Maazoun (2020), *On the Brownian separable permuton*, *Combinatorics, Probability and Computing* 29, no. 2, pp. 241–266, Cambridge University Press, doi:10.1017/S0963548319000300, Theorem 1.6.” (annotations/PaperLib/Probability/Permuton/Maazoun.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.11771, 0.60618, 0.77915, 0.17829]
+      },
+      "title": "Theorem 1.6",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-1.6@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.maazoun_self_similar_biasedBrownianSeparable",
+        "module": "PaperLib.Probability.Permuton.Maazoun"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.maazoun_self_similar_biasedBrownianSeparable"
+          },
+          "destination": {
+            "fragment": "L603-L609"
+          },
+          "snippet": {
+            "line": 603,
+            "text": "theorem maazoun_self_similar_biasedBrownianSeparable (p : unitInterval) :\n    maazounTransformLaw p (biasedBrownianSeparablePermutonLaw p) =\n      biasedBrownianSeparablePermutonLaw p := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

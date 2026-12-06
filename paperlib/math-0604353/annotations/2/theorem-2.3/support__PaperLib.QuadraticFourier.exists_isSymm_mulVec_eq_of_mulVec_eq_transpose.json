@@ -1,0 +1,25 @@
+{
+  "note": "GDM's annotation names the part as: “Appendix A, proof of Theorem 2.3 (Subspace-to-ambient symmetric extension)” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/SymplecticSignPoly.jsonl, line 6) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.exists_isSymm_mulVec_eq_of_mulVec_eq_transpose",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.SymplecticSignPoly"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.exists_isSymm_mulVec_eq_of_mulVec_eq_transpose"
+          },
+          "destination": {
+            "fragment": "L95-L177"
+          },
+          "snippet": {
+            "line": 95,
+            "text": "theorem exists_isSymm_mulVec_eq_of_mulVec_eq_transpose {n : ℕ}\n    (D : Matrix (Fin n) (Fin n) (ZMod 2)) :\n    ∃ S : Matrix (Fin n) (Fin n) (ZMod 2),\n      S.IsSymm ∧ ∀ u : Fin n → ZMod 2, D.mulVec u = D.transpose.mulVec u →\n        S.mulVec u = D.mulVec u := by"
+          }
+        }
+      }
+    }
+  ]
+}

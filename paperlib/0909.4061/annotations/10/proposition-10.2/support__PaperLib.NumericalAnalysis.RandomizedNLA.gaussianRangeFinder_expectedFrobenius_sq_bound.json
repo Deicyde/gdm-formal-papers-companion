@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NumericalAnalysis.RandomizedNLA.gaussianRangeFinder_expectedFrobenius_sq_bound",
+        "module": "PaperLib.NumericalAnalysis.RandomizedNLA.RandomizedSVDSketch.GaussianRangeFinder"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NumericalAnalysis.RandomizedNLA.gaussianRangeFinder_expectedFrobenius_sq_bound"
+          },
+          "destination": {
+            "fragment": "L864-L1003"
+          },
+          "snippet": {
+            "line": 864,
+            "text": "theorem gaussianRangeFinder_expectedFrobenius_sq_bound {m n : ℕ}\n    (A : Matrix (Fin m) (Fin n) ℝ) (k p : ℕ) (hp : 2 ≤ p) :\n    ∫ Ω : Matrix (Fin n) (Fin (k + p)) ℝ,\n      ‖(1 - (A * Ω) * (A * Ω).pinv) * A‖ ^ 2\n      ∂TauCeti.Probability.stdGaussianMatrix n (k + p) ≤\n      (1 + (k : ℝ) / ((p : ℝ) - 1)) *\n        ∑ j : Fin (min m n), if k ≤ j.1 then Matrix.OrderedSVD.singVal A j ^ 2 else 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

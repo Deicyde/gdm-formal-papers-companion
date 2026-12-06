@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Geometry.OrbifoldBundle.isAmenableSubset_preimage_targetSet",
+        "module": "PaperLib.Geometry.Orbifold.Bundle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Geometry.OrbifoldBundle.isAmenableSubset_preimage_targetSet"
+          },
+          "destination": {
+            "fragment": "L873-L940"
+          },
+          "snippet": {
+            "line": 873,
+            "text": "theorem isAmenableSubset_preimage_targetSet {F : Type uF} [TopologicalSpace F] [T2Space F]\n    {M : Type uM} [TopologicalSpace M] {B : Type u} [TopologicalSpace B]\n    {f : C(M, B)} {dim : ℕ} (B_orb : OrbifoldBundle.{uF, uM, u, v, w} F M B f dim)\n    (hF : ∀ y : F, TauCeti.HasFoelnerSets (FundamentalGroup F y))\n    (i : B_orb.orbifold.Index) :\n    TopologicalSpace.IsAmenableSubset (f ⁻¹' (B_orb.orbifold.charts i).targetSet) := by"
+          }
+        }
+      }
+    }
+  ]
+}

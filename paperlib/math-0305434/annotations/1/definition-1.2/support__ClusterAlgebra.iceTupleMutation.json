@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.iceTupleMutation",
+        "module": "PaperLib.Algebra.ClusterAlgebra.IceCluster"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.iceTupleMutation",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L127-L128"
+          },
+          "snippet": {
+            "line": 127,
+            "text": "def iceTupleMutation (row : K ↪ I) (x : I → F) (B : Matrix I K ℤ) (k : K) : I → F :=\n  fun i ↦ if i = row k then (x (row k))⁻¹ * exchangeBinomial x B k else x i"
+          }
+        }
+      }
+    }
+  ]
+}

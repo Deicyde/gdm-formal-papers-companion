@@ -1,0 +1,49 @@
+{
+  "id": "theorem-4.11",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Angelopoulos, Barber, and Bates, Theorem 4.11): for exchangeable data `(X_0, Y_0), ..., (X_n, Y_n)` with `Y_n ∈ Yset` almost surely and any group `k` of positive test probability, the M…” (annotations/PaperLib/Statistics/Nonparametric/MondrianConformal.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 67,
+        "rect": [0.1427, 0.40909, 0.71678, 0.01431]
+      },
+      "title": "Theorem 4.11",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-4.11@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Statistics.mondrian_conformal_coverage_ge",
+        "module": "PaperLib.Statistics.Nonparametric.MondrianConformal"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Statistics.mondrian_conformal_coverage_ge"
+          },
+          "destination": {
+            "fragment": "L743-L791"
+          },
+          "snippet": {
+            "line": 743,
+            "text": "theorem mondrian_conformal_coverage_ge {X Y : Type*} [MeasurableSpace X] [MeasurableSpace Y]\n    (P : Measure Ω) [IsProbabilityMeasure P] (Yset : Set Y) {score : X → Y → ℝ} {g : X → Y → K}\n    (hscore : Measurable (Function.uncurry score)) (hg : Measurable (Function.uncurry g))\n    (XObs : Fin (n + 1) → Ω → X) (YObs : Fin (n + 1) → Ω → Y)\n    (hXY : ∀ j, Measurable (fun ω ↦ (XObs j ω, YObs j ω)))\n    (hexch : ProbabilityTheory.IsExchangeable (fun ω j ↦ (XObs j ω, YObs j ω)) P)\n    (hY : ∀ᵐ ω ∂P, YObs (Fin.last n) ω ∈ Yset)\n    {k : K} (hk : P {ω | g (XObs (Fin.last n) ω) (YObs (Fin.last n) ω) = k} ≠ 0)\n    {α : ℝ} (hα : α ∈ Set.Ioo (0 : ℝ) 1) :\n    ENNReal.ofReal (1 - α) ≤\n      P[{ω | YObs (Fin.last n) ω ∈ mondrianConformalSet Yset score g\n          (fun i ↦ XObs i.castSucc ω) (fun i ↦ YObs i.castSucc ω) α (XObs (Fin.last n) ω)} |\n        {ω | g (XObs (Fin.last n) ω) (YObs (Fin.last n) ω) = k}] := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [67]
+      }
+    }
+  }
+}

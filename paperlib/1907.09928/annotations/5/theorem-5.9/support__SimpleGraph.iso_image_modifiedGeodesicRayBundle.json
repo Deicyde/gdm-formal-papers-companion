@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Marquis–Sabok Theorem 5.9), and graph-isomorphism equivariance.” (annotations/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/CombGeodesicRay.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.iso_image_modifiedGeodesicRayBundle",
+        "module": "PaperLib.GroupTheory.HyperbolicProjectionHierarchy.CombGeodesicRay"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.iso_image_modifiedGeodesicRayBundle"
+          },
+          "destination": {
+            "fragment": "L1025-L1090"
+          },
+          "snippet": {
+            "line": 1025,
+            "text": "theorem iso_image_modifiedGeodesicRayBundle {ν : ℕ} (hrips : Γ.IsRipsHyperbolicWith ν) (o x : V)\n    (φ : Γ ≃g Γ)\n    (η : @Metric.GromovBoundary V hrips.connected.metricSpace.toPseudoMetricSpace o\n      hrips.isGromovHyperbolic) :\n    let _ := hrips.connected.metricSpace; let _ := hrips.isGromovHyperbolic\n    let _ := hrips.connected.isRoughlyGeodesic\n    φ '' modifiedGeodesicRayBundle hrips o x η =\n      modifiedGeodesicRayBundle hrips o (φ x) (Metric.gromovBoundaryHomeomorph\n        (φ.isometryEquiv hrips.connected hrips.connected).isQuasiIsometry o o η) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

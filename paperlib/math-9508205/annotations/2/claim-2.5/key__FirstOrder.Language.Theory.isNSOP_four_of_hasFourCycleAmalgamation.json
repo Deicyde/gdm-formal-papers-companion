@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Claim 2.5” (annotations/PaperLib/ModelTheory/Classification/StrongOrderProperty.jsonl, line 2) GDM's annotation note says: “Shelah's 4-cycle amalgamation criterion ([Sh:500, Claim 2.5])…” (annotations/PaperLib/ModelTheory/Classification/StrongOrderProperty.jsonl, line 2) GDM's docstring says: “…Shelah's 4-Cycle Amalgamation Criterion (`[Sh:500, Claim 2.5]`)**: over a finite relational language `L`, if `T₀` is universal, `T` is complete with quantifier elimination, every nonempty model of `T`…” (annotations/PaperLib/ModelTheory/Classification/StrongOrderProperty.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "FirstOrder.Language.Theory.isNSOP_four_of_hasFourCycleAmalgamation",
+        "module": "PaperLib.ModelTheory.Classification.StrongOrderProperty"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FirstOrder.Language.Theory.isNSOP_four_of_hasFourCycleAmalgamation",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L525-L685"
+          },
+          "snippet": {
+            "line": 525,
+            "text": "theorem Theory.isNSOP_four_of_hasFourCycleAmalgamation [L.IsRelational]\n    [Finite (Σ n, L.Relations n)] {T₀ T : L.Theory} [T₀.IsUniversal]\n    (hT_comp : T.IsComplete) (hT_qe : T.HasQuantifierElimination)\n    (hsub : ∀ (M : Type (max u v)) [L.Structure M] [Nonempty M], M ⊨ T → M ⊨ T₀)\n    (hemb : ∀ (N₀ : Type (max u v)) [L.Structure N₀] [Nonempty N₀], N₀ ⊨ T₀ →\n      ∃ (N : Type (max u v)) (_ : L.Structure N) (_ : Nonempty N),\n        N ⊨ T ∧ Nonempty (N₀ ↪[L] N))\n    (hamal : T₀.HasFourCycleAmalgamation) :\n    T.IsNSOP 4 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note/title; box by printed label (number)"
+      }
+    }
+  }
+}

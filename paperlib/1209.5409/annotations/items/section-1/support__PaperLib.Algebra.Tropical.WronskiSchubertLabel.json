@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Algebra.Tropical.WronskiSchubertLabel",
+        "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Algebra.Tropical.WronskiSchubertLabel",
+            "kind": "inductive"
+          },
+          "destination": {
+            "fragment": "L102-L107"
+          },
+          "snippet": {
+            "line": 102,
+            "text": "inductive WronskiSchubertLabel : Type\n  /-- The dual partition label $\\lambda^\\vee$ imposed at $\\infty \\in A_1$. -/\n  | dual : WronskiSchubertLabel\n  /-- The single-box divisor label $\\square$ imposed at each $a_j \\in A_1$. -/\n  | box : WronskiSchubertLabel\n  deriving DecidableEq"
+          }
+        }
+      }
+    }
+  ]
+}

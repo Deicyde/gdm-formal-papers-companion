@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.dualBasis_sub_mem_frozenDual_of_agree_on_unfrozen",
+        "module": "PaperLib.Algebra.ClusterAlgebra.QuasiCluster"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.dualBasis_sub_mem_frozenDual_of_agree_on_unfrozen"
+          },
+          "destination": {
+            "fragment": "L707-L723"
+          },
+          "snippet": {
+            "line": 707,
+            "text": "theorem dualBasis_sub_mem_frozenDual_of_agree_on_unfrozen {κ ι : Type*} [Finite ι] [DecidableEq ι]\n    (L : QuasiClusterLattice N) (ι_uf : κ ↪ ι) (b₁ b₂ : Module.Basis ι ℤ N)\n    (hagree : ∀ k : κ, b₁ (ι_uf k) = b₂ (ι_uf k))\n    (hspan : L.unfrozen ≤ Submodule.span ℤ (Set.range (b₁ ∘ ι_uf))) (k : κ) :\n    b₁.dualBasis (ι_uf k) - b₂.dualBasis (ι_uf k) ∈ L.frozenDual := by"
+          }
+        }
+      }
+    }
+  ]
+}

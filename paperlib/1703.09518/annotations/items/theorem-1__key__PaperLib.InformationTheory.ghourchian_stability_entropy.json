@@ -1,0 +1,100 @@
+{
+  "id": "theorem-1",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Ghourchian–Gohari–Amini (2017) Theorem 1**: for `0 < d`, `0 < α`, `0 < m`, `0 < ν`, and any `p, q` in `IsBoundedACClass α ν m`: 1.…” (annotations/PaperLib/InformationTheory/Entropy/Stability/Continuity.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1703.09518v1",
+      "version": "v1",
+      "location": {
+        "page": 2,
+        "rect": [0.50654, 0.56734, 0.41721, 0.03283]
+      },
+      "title": "Theorem 1",
+      "sha256": "8cb177ccfe9bd6de2a76e472814d9dfe2c563fa498b76477fba7f76401292416",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1109/lcomm.2017.2689770",
+        "URL": "https://arxiv.org/abs/1703.09518v1",
+        "author": [
+          {
+            "family": "Ghourchian",
+            "given": "Hadi"
+          },
+          {
+            "family": "Gohari",
+            "given": "Amin"
+          },
+          {
+            "family": "Amini",
+            "given": "Arash"
+          }
+        ],
+        "container-title": "IEEE Communications Letters",
+        "id": "arxiv-1703.09518v1",
+        "issued": {
+          "date-parts": [
+            [2017]
+          ]
+        },
+        "title": "Existence and Continuity of Differential Entropy for a Class of Distributions"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1703.09518v1",
+        "openalex": "W2600991676"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 130876,
+          "physical_page_count": 4,
+          "region": "theorem-1@0",
+          "source_id": "arxiv-1703.09518v1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "PaperLib.InformationTheory.ghourchian_stability_entropy",
+        "module": "PaperLib.InformationTheory.Entropy.Stability.Continuity"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.InformationTheory.ghourchian_stability_entropy",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L319-L571",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/InformationTheory/Entropy/Stability/Continuity.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 319,
+            "text": "theorem ghourchian_stability_entropy {d : ℕ} {α ν m : ℝ}\n    (hd : 0 < d) (hα : 0 < α) (hm : 0 < m) (hν : 0 < ν)\n    {p q : EuclideanSpace ℝ (Fin d) → ℝ}\n    (hp : IsBoundedACClass α ν m p) (hq : IsBoundedACClass α ν m q) :\n    Integrable (fun y ↦ p y * Real.log (p y)) volume ∧\n    Integrable (fun y ↦ q y * Real.log (q y)) volume ∧\n    (let δ := ∫ y, |p y - q y| ∂volume\n     let c₁ := (d : ℝ) / α * |Real.log (2 * α * ν / d)| + |Real.log (m * Real.exp 1)| +\n       Real.log (Real.exp 1 / 2) + (d : ℝ) * Real.log (2 * Real.Gamma (1 + α⁻¹)) +\n       (d : ℝ) / α + 1\n     let c₂ := (d : ℝ) / α + 2\n     |shannonDiffEntropy p - shannonDiffEntropy q| ≤ δ * (c₁ - c₂ * Real.log δ)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5 (Characteristic equivalence, type-informativeness of combinators/conditionals, and canonical joining of bounds)” (annotations/PaperLib/Logic/ProofTheory/FunctionalInterpretation/CanonicalFunctionTypes.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "FunctionalInterpretation.BaseInterp.canonicalTypeBase_combS_interp",
+        "module": "PaperLib.Logic.ProofTheory.FunctionalInterpretation.CanonicalFunctionTypes"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FunctionalInterpretation.BaseInterp.canonicalTypeBase_combS_interp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L572-L743"
+          },
+          "snippet": {
+            "line": 572,
+            "text": "theorem canonicalTypeBase_combS_interp (B₀ : BaseInterp L M W G)\n    (tPosG tNegG : L.Ground → List (StarType W))\n    (tRelG : ∀ X : L.Ground, M.carrier (.ground X) →\n      TupleVal G (tPosG X) → TupleVal G (tNegG X) → Prop)\n    {C : StarType W → Type c} (I : StarTargetInterp G C) (D : WitDomain I)\n    (ρ σ γ : FiniteType L.Ground) :\n    (canonicalTypeBase B₀ tPosG tNegG tRelG).IsUInterpretable I D\n      (SrcFormula.typePred\n        (.arrow (.arrow γ (.arrow σ ρ)) (.arrow (.arrow γ σ) (.arrow γ ρ)))\n        (SrcTerm.combS (L := L.withTypePreds) (Γ := []))) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

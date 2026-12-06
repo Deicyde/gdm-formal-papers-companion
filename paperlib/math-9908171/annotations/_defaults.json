@@ -1,0 +1,78 @@
+{
+  "id": "theorem-1",
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/9908171v2",
+    "version": "v2",
+    "location": {
+      "page": 17,
+      "rect": [0.11438, 0.55219, 0.77124, 0.03114]
+    },
+    "title": "Theorem 1",
+    "sha256": "e10d8cc5c7024f54515e7345bb4139ab8d27651d050d22cba9079f16f1613420",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1215/s0012-7094-00-10131-7",
+      "URL": "https://arxiv.org/abs/math/9908171v2",
+      "author": [
+        {
+          "family": "Khovanov",
+          "given": "Mikhail"
+        }
+      ],
+      "container-title": "Duke Mathematical Journal",
+      "id": "arxiv-math-9908171v2",
+      "issued": {
+        "date-parts": [
+          [2000]
+        ]
+      },
+      "title": "A categorification of the Jones polynomial"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/9908171v2",
+      "openalex": "W2138044972"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 473030,
+        "physical_page_count": 52,
+        "region": "theorem-1@0",
+        "source_id": "arxiv-math-9908171v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "text": "theorem khovanovHomology_reidemeisterEquiv {n m : ℕ}\n    {D : OrientedPDCode n} {D' : OrientedPDCode m}\n    (hD : D.toPDCode.IsPlanar) (hD' : D'.toPDCode.IsPlanar)\n    (h : D.ReidemeisterEquiv D') (R : Type u) [CommRing R] (i j : ℤ) :\n    Nonempty ((D.khovanovHomology hD R i j) ≃ₗ[R] (D'.khovanovHomology hD' R i j)) :=",
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [17]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

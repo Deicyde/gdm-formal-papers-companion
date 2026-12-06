@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…S. Balakrishnan, M. J. Wainwright, and B. Yu, *Statistical guarantees for the EM algorithm: From population to sample-based analysis*, *Annals of Statistics* (*Ann. Statist.*) **45** (2017), no. 1, 77–120, Corollary 2), proved unconditionally under standard Lean axioms: there exist a signal-to-noise ratio threshold `η₀ > 0`, a contraction factor `κ ∈ (0,…” (annotations/PaperLib/Statistics/Asymptotic/GaussianMixtureEM.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Statistics.balakrishnanWainwrightYu_symTwoGMM_em_error",
+        "module": "PaperLib.Statistics.Asymptotic.GaussianMixtureEM"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Statistics.balakrishnanWainwrightYu_symTwoGMM_em_error"
+          },
+          "destination": {
+            "fragment": "L457-L474",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Statistics/Asymptotic/GaussianMixtureEM.lean"
+          },
+          "snippet": {
+            "line": 457,
+            "text": "theorem balakrishnanWainwrightYu_symTwoGMM_em_error :\n    ∃ η₀ > (0 : ℝ), ∃ κ ∈ Set.Ioo (0 : ℝ) 1,\n      ∃ c₁ > (0 : ℝ), ∃ c₂ > (0 : ℝ), ∃ c₃ > (1 : ℝ),\n        ∀ {d n : ℕ} {σ δ : ℝ} (θStar θ₀ : EuclideanSpace ℝ (Fin d)),\n          1 ≤ d → 0 < σ → η₀ * σ ≤ ‖θStar‖ →\n          ‖θ₀ - θStar‖ ≤ ‖θStar‖ / 4 →\n          0 < δ → δ < 1 →\n          c₁ * (d : ℝ) * Real.log (1 / δ) ≤ (n : ℝ) →\n          ENNReal.ofReal (1 - δ) ≤\n            (Measure.pi fun _ : Fin n ↦ symTwoGmmMeasure θStar σ)\n              {x : Fin n → EuclideanSpace ℝ (Fin d) |\n                ∀ (θSeq : ℕ → EuclideanSpace ℝ (Fin d)) (T : ℕ),\n                  IsSymTwoGmmEmTrajectory σ x θSeq →\n                  θSeq 0 = θ₀ →\n  …"
+          }
+        }
+      }
+    }
+  ]
+}

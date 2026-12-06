@@ -1,0 +1,149 @@
+{
+  "id": "theorem-3.1",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…J.-Y. Shao, L. Qi, and S. Hu, *Some new trace formulas of tensors with applications in spectral hypergraph theory*, Linear Multilinear Algebra 63(5) (2015), 971–992, Theorem 3.1 / eq.…” (annotations/PaperLib/LinearAlgebra/NonnegativeTensor/TraceFormula.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1307.5690v1",
+      "version": "v1",
+      "location": {
+        "page": 10,
+        "rect": [0.1122, 0.39899, 0.7756, 0.18182]
+      },
+      "title": "Theorem 3.1",
+      "sha256": "2cc7f8e1a1c46c48b6d72f556b7839b39677a73741f40dec0770279403171c08",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1080/03081087.2014.910208",
+        "URL": "https://arxiv.org/abs/1307.5690v1",
+        "author": [
+          {
+            "family": "Shao",
+            "given": "Jia-Yu"
+          },
+          {
+            "family": "Qi",
+            "given": "Liqun"
+          },
+          {
+            "family": "Hu",
+            "given": "Shenglong"
+          }
+        ],
+        "container-title": "Linear and Multilinear Algebra",
+        "id": "arxiv-1307.5690v1",
+        "issued": {
+          "date-parts": [
+            [2015]
+          ]
+        },
+        "title": "Some new trace formulas of tensors with applications in spectral hypergraph theory"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1307.5690v1",
+        "openalex": "W2074140319"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 210972,
+          "physical_page_count": 23,
+          "region": "theorem-3.1@0",
+          "source_id": "arxiv-1307.5690v1"
+        }
+      }
+    },
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1307.5690v1",
+      "version": "v1",
+      "location": {
+        "page": 15,
+        "rect": [0.1122, 0.74074, 0.7756, 0.13721]
+      },
+      "title": "Theorem 3.1",
+      "sha256": "2cc7f8e1a1c46c48b6d72f556b7839b39677a73741f40dec0770279403171c08",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1080/03081087.2014.910208",
+        "URL": "https://arxiv.org/abs/1307.5690v1",
+        "author": [
+          {
+            "family": "Shao",
+            "given": "Jia-Yu"
+          },
+          {
+            "family": "Qi",
+            "given": "Liqun"
+          },
+          {
+            "family": "Hu",
+            "given": "Shenglong"
+          }
+        ],
+        "container-title": "Linear and Multilinear Algebra",
+        "id": "arxiv-1307.5690v1",
+        "issued": {
+          "date-parts": [
+            [2015]
+          ]
+        },
+        "title": "Some new trace formulas of tensors with applications in spectral hypergraph theory"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1307.5690v1",
+        "openalex": "W2074140319"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 210972,
+          "physical_page_count": 23,
+          "region": "theorem-3.1@1",
+          "source_id": "arxiv-1307.5690v1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "Hypermatrix.spectralMoment_eq_shaoQiHuTraceSum",
+        "module": "PaperLib.LinearAlgebra.NonnegativeTensor.TraceFormula"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Hypermatrix.spectralMoment_eq_shaoQiHuTraceSum",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L192-L196",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LinearAlgebra/NonnegativeTensor/TraceFormula.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 192,
+            "text": "theorem spectralMoment_eq_shaoQiHuTraceSum\n    {V : Type*} [Fintype V] [DecidableEq V] [Nonempty V] {r : ℕ} (hr : 2 ≤ r)\n    (A : Hypermatrix r V ℂ) {d : ℕ} (hd : 1 ≤ d) :\n    A.spectralMoment d = ((r - 1 : ℂ) ^ (Fintype.card V - 1)) * A.shaoQiHuTraceSum d :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10, 15]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

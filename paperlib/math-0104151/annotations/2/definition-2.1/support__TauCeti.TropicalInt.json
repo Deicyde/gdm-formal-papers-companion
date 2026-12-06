@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.TropicalInt",
+        "module": "PaperLib.Algebra.ClusterAlgebra.YSeed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.TropicalInt",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L90-L93"
+          },
+          "snippet": {
+            "line": 90,
+            "text": "structure TropicalInt where\n  /-- The underlying integer exponent of an element of `Trop(ℤ)`. -/\n  val : ℤ\n  deriving DecidableEq"
+          }
+        }
+      }
+    }
+  ]
+}

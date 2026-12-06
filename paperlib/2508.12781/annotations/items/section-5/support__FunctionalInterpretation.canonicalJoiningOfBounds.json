@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5 (Characteristic equivalence, type-informativeness of combinators/conditionals, and canonical joining of bounds)” (annotations/PaperLib/Logic/ProofTheory/FunctionalInterpretation/CanonicalFunctionTypes.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "FunctionalInterpretation.canonicalJoiningOfBounds",
+        "module": "PaperLib.Logic.ProofTheory.FunctionalInterpretation.CanonicalFunctionTypes"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FunctionalInterpretation.canonicalJoiningOfBounds",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1384-L1416"
+          },
+          "snippet": {
+            "line": 1384,
+            "text": "def canonicalJoiningOfBounds (B₀ : BaseInterp L M W G)\n    (tPosG tNegG : L.Ground → List (StarType W))\n    (tRelG : ∀ X : L.Ground, M.carrier (.ground X) →\n      TupleVal G (tPosG X) → TupleVal G (tNegG X) → Prop)\n    {C : StarType W → Type c} (I : StarTargetInterp G C) (D : WitDomain I)\n    (rJoin : ∀ r : L.Rel,\n      ClosedStarTermTuple C (funTuple (B₀.posTypes r ++ B₀.posTypes r) (B₀.posTypes r)))\n    (rJoin_comm : ∀ (r : L.Rel) (a b : TupleVal G (B₀.posTypes r)),\n      TupleVal.applyTuple ((rJoin r).eval I) (TupleVal.append a b) =\n        TupleVal.applyTuple ((rJoin r).eval I) (TupleVal.append b a))\n    (rJoin_mono : ∀ (r : L.Rel) (xs : SrcTupleVal M.carrier (L.relArity r))\n      (a b : TupleVal G (B₀.posTypes r)) (d : TupleVal G (B₀.negTypes r)),\n      B₀.relInterp r xs a d →\n        B₀.relInterp r xs (TupleVal.applyTuple ((rJoin r).eval I) (TupleVal.append a b)) d)\n    (tJoinG : ∀ X : L.Ground, ClosedStarTermTuple C (funTuple (tPosG X ++ tPosG X) (tPosG X)))\n    (tJoinG_comm : ∀ (X : L.Ground) (a b : TupleVal G (tPosG X)),\n      TupleVal.applyTuple ((tJoinG X).eval I) (TupleVal.append a b) =\n        TupleVal.applyTuple ((tJoinG X).eval I) (TupleVal.append b a))\n    (tJoinG_mono : ∀ (X : L.Ground) (x : M.carrier (.ground X))\n      (a b : TupleVal G (tPosG X)) (d : TupleVal G (tNegG X)),\n      tRelG X x a d →\n        tRelG X x (TupleVal.applyTuple ((tJoinG X).eval I) (TupleVal.append a b)) d) :\n    JoiningOfBounds (BaseInterp.canonicalTypeBase B₀ tPosG tNegG tRelG) I D where\n  joinOp\n    | .inl r => rJoin r\n    | .inr σ => canonicalJoinTypeOp tPosG tNegG tJoinG σ\n  joinRel_comm\n    | .inl r => rJoin_comm r\n    | .inr σ => canonicalJoinTypeOp_comm I tPosG tNegG tJoinG tJoinG_comm σ\n  joinRel_mono\n    | .inl r => rJoin_mono r\n    | .inr σ => fun args a b d h ↦\n        canonicalJoinTypeOp_mono I tPosG tNegG tRelG tJoinG tJoinG_mono σ args.1 a b d h",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

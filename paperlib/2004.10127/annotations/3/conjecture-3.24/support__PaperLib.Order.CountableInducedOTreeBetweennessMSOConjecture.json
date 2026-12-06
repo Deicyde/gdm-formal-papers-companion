@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Paper 11, Conjecture 3.24” (annotations/PaperLib/Order/Extension/TreeBetweennessConjecture.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Order.CountableInducedOTreeBetweennessMSOConjecture",
+        "module": "PaperLib.Order.Extension.TreeBetweennessConjecture"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Order.CountableInducedOTreeBetweennessMSOConjecture",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L956-L963"
+          },
+          "snippet": {
+            "line": 956,
+            "text": "def CountableInducedOTreeBetweennessMSOConjecture : Prop :=\n  ∃ φ : PaperLib.FirstOrder.Language.MSOSentence\n      PaperLib.FirstOrder.Language.ternaryRelLanguage,\n    ∀ ⦃N : Type⦄ [Countable N] (B : N → N → N → Prop),\n      @PaperLib.FirstOrder.Language.MSOSentence.Realize\n        PaperLib.FirstOrder.Language.ternaryRelLanguage N\n        (PaperLib.FirstOrder.Language.ternaryRelStructure B) φ ↔\n        IsInducedDualForestTreeBetweenness B"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

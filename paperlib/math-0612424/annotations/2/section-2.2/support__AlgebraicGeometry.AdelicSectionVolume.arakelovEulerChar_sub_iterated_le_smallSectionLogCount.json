@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation note says: “…Yuan 2008, Section 2.2).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/NefDifferenceVolume.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.AdelicSectionVolume.arakelovEulerChar_sub_iterated_le_smallSectionLogCount",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.NefDifferenceVolume"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.AdelicSectionVolume.arakelovEulerChar_sub_iterated_le_smallSectionLogCount",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L502-L520",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/NefDifferenceVolume.lean"
+          },
+          "snippet": {
+            "line": 502,
+            "text": "theorem arakelovEulerChar_sub_iterated_le_smallSectionLogCount\n    {A : Type*} [CommRing A] (R : ℕ → AdelicGradedSectionRing A) {m : ℕ}\n    (hr₀ : 1 ≤ (R 0).rank m)\n    (Q : ℕ → Type*) [∀ j, AddCommGroup (Q j)]\n    (ι : ∀ j : ℕ, (R (j + 1)).sections m →+ (R j).sections m)\n    (res : ∀ j : ℕ, (R j).sections m →+ Q j)\n    (h_ker : ∀ j (u : (R j).sections m), res j u = 0 → u ∈ Set.range (ι j))\n    (S_Q : ∀ j : ℕ, Finset (Q j))\n    (h_img : ∀ j (u : (R j).sections m), (u : A) ∈ (R j).smallSections m → res j u ∈ S_Q j)\n    (hdiv : ∀ j (y : (R (j + 1)).sections m),\n      (R j).supNorm m (ι j y : A) ≤ 2 → (R (j + 1)).supNorm m (y : A) ≤ 1)\n    (k : ℕ) :\n    (R 0).arakelovEulerChar m - (((R 0).rank m : ℝ) / 2) * Real.log ((R 0).rank m : ℝ) -\n        ((R 0).rank m : ℝ) * Real.log (Nat.ceil (2 * (R 0).distortion m) : ℝ) -\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

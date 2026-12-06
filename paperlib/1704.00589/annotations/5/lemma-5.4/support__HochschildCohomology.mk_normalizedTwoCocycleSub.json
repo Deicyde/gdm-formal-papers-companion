@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "HochschildCohomology.mk_normalizedTwoCocycleSub",
+        "module": "PaperLib.RingTheory.HochschildCohomology.BimoduleComplex"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "HochschildCohomology.mk_normalizedTwoCocycleSub"
+          },
+          "destination": {
+            "fragment": "L1041-L1053"
+          },
+          "snippet": {
+            "line": 1041,
+            "text": "theorem mk_normalizedTwoCocycleSub\n    (c : hochschildBimoduleCocycles R A (CharacterBimodule ε R) 2) :\n    hochschildBimoduleCohomology.mk R A (CharacterBimodule ε R) 2\n        ⟨normalizedTwoCocycleSub ε c.1, normalizedTwoCocycleSub_mem_cocycles ε c.2⟩ =\n      hochschildBimoduleCohomology.mk R A (CharacterBimodule ε R) 2 c := by"
+          }
+        }
+      }
+    }
+  ]
+}

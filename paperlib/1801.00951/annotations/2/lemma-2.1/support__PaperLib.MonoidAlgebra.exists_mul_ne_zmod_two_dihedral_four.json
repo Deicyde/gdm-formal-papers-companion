@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MonoidAlgebra.exists_mul_ne_zmod_two_dihedral_four",
+        "module": "PaperLib.RingTheory.Noncommutative.CentrallyEssential.GroupAlgebra"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MonoidAlgebra.exists_mul_ne_zmod_two_dihedral_four"
+          },
+          "destination": {
+            "fragment": "L1227-L1235"
+          },
+          "snippet": {
+            "line": 1227,
+            "text": "theorem exists_mul_ne_zmod_two_dihedral_four :\n    ∃ a b : MonoidAlgebra (ZMod 2) (DihedralGroup 4), a * b ≠ b * a := by"
+          }
+        }
+      }
+    }
+  ]
+}

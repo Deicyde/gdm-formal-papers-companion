@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 6, Proposition 6.6, eqs. (6.12)-(6.13)” (annotations/PaperLib/Algebra/ClusterAlgebra/Duality.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.gVector_append_singleton_same_negPart",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Duality"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.gVector_append_singleton_same_negPart",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L580-L592"
+          },
+          "snippet": {
+            "line": 580,
+            "text": "theorem gVector_append_singleton_same_negPart {B₀ : Matrix K K ℤ} {d : K → ℤ}\n    (hB₀ : B₀.IsSkewSymmetrizer d) (w : List K) (k : K) :\n    gVector B₀ (w ++ [k]) k =\n      -gVector B₀ w k + (∑ m : K, (matrixAtWord B₀ w m k)⁻ • gVector B₀ w m) -\n        B₀.mulVec (fun m ↦ ((ySeedAtWord B₀ w).cMatrix k m)⁻) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Rickard 2019, Proposition 2.1(h)): if `0 ⟶ S₁ ⟶ E ⟶ S₂ ⟶ 0` is short exact in `ModuleCat.{u} R` and `∐ (fun _ : ℕ ↦ S₁)…” (annotations/PaperLib/RingTheory/Homological/InjectiveGeneration/FiniteCosyzygy.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.DerivedCategory.mem_left_of_shortExact_periodic_coproduct",
+        "module": "PaperLib.RingTheory.Homological.InjectiveGeneration.FiniteCosyzygy"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.DerivedCategory.mem_left_of_shortExact_periodic_coproduct"
+          },
+          "destination": {
+            "fragment": "L529-L562",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/Homological/InjectiveGeneration/FiniteCosyzygy.lean"
+          },
+          "snippet": {
+            "line": 529,
+            "text": "theorem mem_left_of_shortExact_periodic_coproduct\n    (P : ObjectProperty (DerivedCategory (ModuleCat.{u} R)))\n    [P.IsTriangulated] [P.IsClosedUnderIsomorphisms] [P.IsClosedUnderColimitsOfShape (Discrete ℕ)]\n    {S₁ E S₂ : ModuleCat.{u} R} {j : S₁ ⟶ E} {p : E ⟶ S₂} {hjp : j ≫ p = 0}\n    (hSES : (ShortComplex.mk j p hjp).ShortExact) (e : (∐ fun _ : ℕ ↦ S₁) ≅ (∐ fun _ : ℕ ↦ S₂))\n    (hE : P ((singleFunctor (ModuleCat.{u} R) 0).obj E)) :\n    P ((singleFunctor (ModuleCat.{u} R) 0).obj S₁) := by"
+          }
+        }
+      }
+    }
+  ]
+}

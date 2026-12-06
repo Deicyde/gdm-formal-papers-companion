@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "CategoryTheory.SzymCat.isoOfShiftEquivalent",
+        "module": "PaperLib.CategoryTheory.Localization.Szymczak"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "CategoryTheory.SzymCat.isoOfShiftEquivalent",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L371-L381"
+          },
+          "snippet": {
+            "line": 371,
+            "text": "def isoOfShiftEquivalent {X Y : EndCat C} (A : X ⟶ Y) (B : Y ⟶ X) (ℓ : ℕ)\n    (hAB : (A ≫ B).hom = X.endoPow ℓ) (hBA : (B ≫ A).hom = Y.endoPow ℓ) :\n    SzymCat.of X ≅ SzymCat.of Y where\n  hom := SzymCat.mk A 0\n  inv := SzymCat.mk B ℓ\n  hom_inv_id := by\n    have hAB' : A ≫ B = X.powHom ℓ := EndCat.hom_ext hAB\n    rw [mk_comp, Nat.zero_add, hAB', mk_powHom_eq_id]\n  inv_hom_id := by\n    have hBA' : B ≫ A = Y.powHom ℓ := EndCat.hom_ext hBA\n    rw [mk_comp, Nat.add_zero, hBA', mk_powHom_eq_id]"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5: Dual representation of quotients and one-to-one monotone meet-relations via Vietoris families” (annotations/PaperLib/Order/Lattice/MonotoneSemilatticeVietoris.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Order.isMonotoneLowerVietorisFamily_range_dualHomRel",
+        "module": "PaperLib.Order.Lattice.MonotoneSemilatticeVietoris"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Order.isMonotoneLowerVietorisFamily_range_dualHomRel",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L588-L596"
+          },
+          "snippet": {
+            "line": 588,
+            "text": "theorem isMonotoneLowerVietorisFamily_range_dualHomRel {A₁ : Type u} {A₂ : Type v}\n    [SemilatticeInf A₁] [OrderTop A₁] [SemilatticeInf A₂] [OrderTop A₂]\n    {M₁ : MonotoneSemilattice A₁} {M₂ : MonotoneSemilattice A₂}\n    (h : MonotoneSemilatticeHom M₁ M₂) (hh : Function.Surjective h) :\n    IsMonotoneLowerVietorisFamily M₁.dualMSpace\n      (Set.range (relImage (dualHomRel h.toInfTopHom))) :="
+          }
+        }
+      }
+    }
+  ]
+}

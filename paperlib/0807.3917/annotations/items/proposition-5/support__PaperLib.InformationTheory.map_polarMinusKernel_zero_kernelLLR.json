@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…Arıkan's Proposition 5 Bhattacharyya inequality Z(W⁻)…” (annotations/PaperLib/InformationTheory/ChannelCapacity/BinarySymmetricKernel.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.InformationTheory.map_polarMinusKernel_zero_kernelLLR",
+        "module": "PaperLib.InformationTheory.ChannelCapacity.BinarySymmetricKernel"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.InformationTheory.map_polarMinusKernel_zero_kernelLLR",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L745-L784"
+          },
+          "snippet": {
+            "line": 745,
+            "text": "theorem map_polarMinusKernel_zero_kernelLLR {Y : Type*} [MeasurableSpace Y]\n    (W : Kernel (ZMod 2) Y) [IsMarkovKernel W] (hW : IsBMSKernel W) :\n    (polarMinusKernel W 0).map (kernelLLR (polarMinusKernel W)) =\n      ((W 0).prod (W 0)).map (fun p ↦ projLLRExt (kernelLLR W p.1) (kernelLLR W p.2)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

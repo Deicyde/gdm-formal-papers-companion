@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Corollary 5.3” (annotations/PaperLib/ModelTheory/Algebra/AnscombeFehm.jsonl, line 3) GDM's docstring says: “…S. Anscombe and A. Fehm, Proc. Lond. Math. Soc. (3) **115** (2017), no. 2, 293–322, Corollary 5.3): if `(K, A)` is a nontrivially Henselian valued field of equal characteristic (`ringChar K = ringChar (ResidueField A)`)…” (annotations/PaperLib/ModelTheory/Algebra/AnscombeFehm.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ValuationSubring.not_isZLarge_of_isUniversalZeroDefinable",
+        "module": "PaperLib.ModelTheory.Algebra.AnscombeFehm"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ValuationSubring.not_isZLarge_of_isUniversalZeroDefinable"
+          },
+          "destination": {
+            "fragment": "L181-L186",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/ModelTheory/Algebra/AnscombeFehm.lean"
+          },
+          "snippet": {
+            "line": 181,
+            "text": "theorem not_isZLarge_of_isUniversalZeroDefinable {K : Type u} [_root_.Field K]\n    {A : ValuationSubring K} [HenselianLocalRing A] (hA_ne : A ≠ ⊤)\n    (hchar : ringChar K = ringChar (ResidueField A))\n    (hDef : A.IsUniversalZeroDefinable) :\n    ¬ PaperLib.Field.IsZLarge (ResidueField A) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/title; box by printed label (label)"
+      }
+    }
+  }
+}

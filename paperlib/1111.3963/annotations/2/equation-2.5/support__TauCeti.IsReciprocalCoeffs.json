@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.IsReciprocalCoeffs",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Generalized"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.IsReciprocalCoeffs"
+          },
+          "destination": {
+            "fragment": "L315-L316"
+          },
+          "snippet": {
+            "line": 315,
+            "text": "def IsReciprocalCoeffs {R : Type*} [CommSemiring R] {r : ℕ} (z : Fin (r + 1) → R) : Prop :=\n  z 0 = 1 ∧ z ⟨r, Nat.lt_succ_self r⟩ = 1 ∧ ∀ s : Fin (r + 1), z s.rev = z s"
+          }
+        }
+      }
+    }
+  ]
+}

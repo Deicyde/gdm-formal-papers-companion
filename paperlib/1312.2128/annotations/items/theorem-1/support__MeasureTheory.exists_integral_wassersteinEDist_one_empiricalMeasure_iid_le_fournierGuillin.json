@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.exists_integral_wassersteinEDist_one_empiricalMeasure_iid_le_fournierGuillin",
+        "module": "PaperLib.MeasureTheory.OptimalTransport.FournierGuillinRateExt"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.exists_integral_wassersteinEDist_one_empiricalMeasure_iid_le_fournierGuillin"
+          },
+          "destination": {
+            "fragment": "L703-L717"
+          },
+          "snippet": {
+            "line": 703,
+            "text": "theorem exists_integral_wassersteinEDist_one_empiricalMeasure_iid_le_fournierGuillin\n    {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]\n    {d : ℕ} {q : ℝ} (hq : FournierGuillinExponentCond d q)\n    {μ : Measure (EuclideanSpace ℝ (Fin d))} [IsProbabilityMeasure μ]\n    (hμ : TauCeti.HasFiniteMoment (ENNReal.ofReal q) μ)\n    {W : ℕ → Ω → EuclideanSpace ℝ (Fin d)} (hW_meas : ∀ t, Measurable (W t))\n    (hW_indep : ProbabilityTheory.iIndepFun W P) (hW_law : ∀ t, P.map (W t) = μ) :\n    ∃ C : ℝ, 0 < C ∧ ∀ n : ℕ, 1 ≤ n →\n      ∫ ω, (TauCeti.wassersteinEDist 1 μ\n        (TauCeti.Probability.empiricalMeasure (fun t ↦ W t ω) n :\n          Measure (EuclideanSpace ℝ (Fin d)))).toReal ∂P\n      ≤ C * fournierGuillinRate d q n := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "lemma-2.1",
+  "note": "GDM's docstring says: “…Bal, *Multiscale Model. Simul.* 7(2):677–702, 2008, Lemma 2.1): for a centered, uniformly $M$-bounded measurable real random field `q : E → Ω → ℝ` satisfying `IsSpatialAlphaMixing q P φ` with nonnegati…” (annotations/PaperLib/Probability/Moments/SpatialMixing.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.122, 0.18098, 0.7342, 0.03872]
+      },
+      "title": "Lemma 2.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-2.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.spatialMixing_four_point_moment_le",
+        "module": "PaperLib.Probability.Moments.SpatialMixing"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.spatialMixing_four_point_moment_le"
+          },
+          "destination": {
+            "fragment": "L678-L723"
+          },
+          "snippet": {
+            "line": 678,
+            "text": "theorem spatialMixing_four_point_moment_le {E Ω : Type*} [PseudoMetricSpace E]\n    [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]\n    {q : E → Ω → ℝ} {M : ℝ} {φ : ℝ → ℝ}\n    (hq_meas : ∀ z, Measurable (q z)) (hq_mean : ∀ z, ∫ ω, q z ω ∂P = 0)\n    (hq_bdd : ∀ z ω, |q z ω| ≤ M) (hφ_nn : ∀ r, 0 ≤ φ r) (hφ_anti : Antitone φ)\n    (hmix : IsSpatialAlphaMixing q P φ) (x₁ x₂ x₃ x₄ : E) :\n    |∫ ω, q x₁ ω * q x₂ ω * q x₃ ω * q x₄ ω ∂P| ≤\n      8 * M ^ 4 *\n        (Real.sqrt (φ (dist x₁ x₂ / 2)) * Real.sqrt (φ (dist x₃ x₄ / 2)) +\n          Real.sqrt (φ (dist x₁ x₃ / 2)) * Real.sqrt (φ (dist x₂ x₄ / 2)) +\n          Real.sqrt (φ (dist x₁ x₄ / 2)) * Real.sqrt (φ (dist x₂ x₃ / 2))) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6]
+      }
+    }
+  }
+}

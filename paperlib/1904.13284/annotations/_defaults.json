@@ -1,0 +1,78 @@
+{
+  "id": "example-6.11",
+  "kind": "example",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1904.13284v3",
+    "version": "v3",
+    "location": {
+      "page": 21,
+      "rect": [0.11547, 0.17894, 0.77018, 0.01584]
+    },
+    "title": "Example 6.11",
+    "sha256": "ee27da445063bd48a9b7a9ceffc0aab2d7cb882bb1df4b27a5036a45c396af5a",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1007/s10468-021-10094-2",
+      "URL": "https://arxiv.org/abs/1904.13284v3",
+      "author": [
+        {
+          "family": "Cummings",
+          "given": "Charley"
+        }
+      ],
+      "container-title": "Algebras and Representation Theory",
+      "id": "arxiv-1904.13284v3",
+      "issued": {
+        "date-parts": [
+          [2021]
+        ]
+      },
+      "title": "Ring Constructions and Generation of the Unbounded Derived Module Category"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1904.13284v3",
+      "openalex": "W2942879621"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 315586,
+        "physical_page_count": 29,
+        "region": "example-6.11@0",
+        "source_id": "arxiv-1904.13284v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/Homological/InjectiveGeneration/Triangular.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [21]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

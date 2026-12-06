@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5 (Cluster fan coverage and inductive finiteness on the source-positive half-space)” (annotations/PaperLib/Algebra/ClusterAlgebra/FiniteFanCoverage.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.source_pos_cone_cMatrix_finite",
+        "module": "PaperLib.Algebra.ClusterAlgebra.FiniteFanCoverage"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.source_pos_cone_cMatrix_finite",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L815-L983",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/FiniteFanCoverage.lean"
+          },
+          "snippet": {
+            "line": 815,
+            "text": "theorem source_pos_cone_cMatrix_finite {I : Type*} [Fintype I] [DecidableEq I]\n    {B : Matrix I I ℤ} (hSkew : Bᵀ = -B) {k : I} (hSrc : ∀ j : I, 0 ≤ B k j)\n    (hSubFin : (Set.range fun u : List {x : I // x ≠ k} ↦\n      (ySeedAtWord (B.submatrix Subtype.val Subtype.val) u).cMatrix).Finite) :\n    {C : Matrix I I ℤ | ∃ w : List I, (ySeedAtWord B w).cMatrix = C ∧\n      ∀ q ∈ clusterCone (fun _ ↦ 1) B w, 0 < q k}.Finite := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "section-8.1",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “Definition 26 (Section 8.1, K-Function Long Code Test)” (annotations/PaperLib/Computability/ProbabilisticProof/LongCodeComposition.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 36,
+        "rect": [0.11438, 0.79461, 0.77124, 0.01684]
+      },
+      "title": "Section 8.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-8.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.InnerLongCodeTest",
+        "module": "PaperLib.Computability.ProbabilisticProof.LongCodeComposition"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.InnerLongCodeTest",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L43-L49",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/LongCodeComposition.lean"
+          },
+          "snippet": {
+            "line": 43,
+            "text": "structure InnerLongCodeTest (q σ : ℕ) where\n  /-- Number of fair random coins flipped by the inner test. -/\n  numCoins : ℕ\n  /-- Query point in `Fin σ → Bool` sent to the `p`-th oracle on inner coin vector `u`. -/\n  queryPoint : (Fin numCoins → Bool) → Fin q → (Fin σ → Bool)\n  /-- Acceptance predicate on inner coins `u` and `q` Boolean oracle answers. -/\n  accept : (Fin numCoins → Bool) → (Fin q → Bool) → Bool",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [36]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

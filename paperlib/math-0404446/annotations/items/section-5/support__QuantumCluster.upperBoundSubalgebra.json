@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "QuantumCluster.upperBoundSubalgebra",
+        "module": "PaperLib.Algebra.ClusterAlgebra.QuantumSeed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumCluster.upperBoundSubalgebra",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L971-L974"
+          },
+          "snippet": {
+            "line": 971,
+            "text": "def upperBoundSubalgebra {R F ι : Type*} [CommSemiring R] [Semiring F] [Algebra R F]\n    {T : ι → Type*} [∀ i, Semiring (T i)] [∀ i, Algebra R (T i)]\n    (chart : ∀ i : ι, T i →ₐ[R] F) (i₀ : ι) (adj : Set ι) : Subalgebra R F :=\n  (chart i₀).range ⊓ ⨅ i ∈ adj, (chart i).range"
+          }
+        }
+      }
+    }
+  ]
+}

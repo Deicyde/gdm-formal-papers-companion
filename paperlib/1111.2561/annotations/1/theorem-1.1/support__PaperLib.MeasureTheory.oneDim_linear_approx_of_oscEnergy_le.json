@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…Azzam-Schul (2014, Theorem 1.1).” (annotations/PaperLib/MeasureTheory/Geometric/MappingContent/MetricDifferentiationCore.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.oneDim_linear_approx_of_oscEnergy_le",
+        "module": "PaperLib.MeasureTheory.Geometric.MappingContent.MetricDifferentiationCore"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.oneDim_linear_approx_of_oscEnergy_le"
+          },
+          "destination": {
+            "fragment": "L530-L763",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/Geometric/MappingContent/MetricDifferentiationCore.lean"
+          },
+          "snippet": {
+            "line": 530,
+            "text": "theorem oneDim_linear_approx_of_oscEnergy_le {Y : Type*} [PseudoMetricSpace Y]\n    {g : ℝ → Y} (hg : LipschitzWith 1 g) {M k : ℕ} {j : ℤ} {η₁ : ℝ} (hη₁ : 0 < η₁)\n    (hE : (2 : ℝ) ^ k * oscEnergy g M k j ≤ η₁ ^ 2) :\n    ∀ s ∈ Icc ((j : ℝ) * (2 : ℝ) ^ (-(k : ℤ))) (((j + 1 : ℤ) : ℝ) * (2 : ℝ) ^ (-(k : ℤ))),\n      ∀ t ∈ Icc ((j : ℝ) * (2 : ℝ) ^ (-(k : ℤ))) (((j + 1 : ℤ) : ℝ) * (2 : ℝ) ^ (-(k : ℤ))),\n        |dist (g s) (g t) - (dyadicSpeed g k j * |s - t|)| ≤\n          (2 * η₁ + 4 * (2 : ℝ) ^ (-(M : ℤ))) * (2 : ℝ) ^ (-(k : ℤ)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Aragón Artacho–Fleming–Vuong (2018), Proposition 2(iii))**: for any $\\alpha > 0$, there exists $\\delta > 0$ such that every step size $\\lambda \\in [0, \\delta]$ stays in $P.U$ and satisfies the Ar…” (annotations/PaperLib/Optimization/Nonconvex/DCProgramming/BDCA.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Optimization.BDCAProgram.exists_pos_armijo_interval",
+        "module": "PaperLib.Optimization.Nonconvex.DCProgramming.BDCA"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Optimization.BDCAProgram.exists_pos_armijo_interval"
+          },
+          "destination": {
+            "fragment": "L903-L954"
+          },
+          "snippet": {
+            "line": 903,
+            "text": "theorem BDCAProgram.exists_pos_armijo_interval {x u : H} (hx : x ∈ P.U)\n    (hu : u ∈ subdifferential (innerₗ H) P.h x) {α : ℝ} (hα : 0 < α) :\n    ∃ δ > 0, ∀ lam ∈ Set.Icc (0 : ℝ) δ,\n      P.subproblemMin u + lam • (P.subproblemMin u - x) ∈ P.U ∧\n      (P.obj (P.subproblemMin u + lam • (P.subproblemMin u - x))).toReal ≤\n        (P.obj (P.subproblemMin u)).toReal - α * lam ^ 2 * ‖P.subproblemMin u - x‖ ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

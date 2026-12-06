@@ -1,0 +1,95 @@
+{
+  "id": "conjecture-1.7",
+  "kind": "conjecture",
+  "note": "GDM's annotation names the part as: “Conjecture 1.7” (annotations/PaperLib/Combinatorics/SpectralGraph/SpectralColoring.jsonl, line 1) GDM's annotation note says: “…Martinsson-Steiner spectral chromatic conjecture (Local Shearer bound, Conjecture 1.7)…” (annotations/PaperLib/Combinatorics/SpectralGraph/SpectralColoring.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/2501.00567v1",
+      "version": "v1",
+      "location": {
+        "page": 4,
+        "rect": [0.09193, 0.20823, 0.81726, 0.02138]
+      },
+      "title": "Conjecture 1.7",
+      "sha256": "e7014223938091f08f61db8b72465e2a5ac3b8fecb581095b8eeeecc537fa181",
+      "citation": {
+        "type": "article",
+        "DOI": "10.48550/arxiv.2501.00567",
+        "URL": "https://arxiv.org/abs/2501.00567v1",
+        "author": [
+          {
+            "family": "Martinsson",
+            "given": "Anders"
+          },
+          {
+            "family": "Steiner",
+            "given": "Raphael"
+          }
+        ],
+        "container-title": "arXiv",
+        "id": "arxiv-2501.00567v1",
+        "issued": {
+          "date-parts": [
+            [2024]
+          ]
+        },
+        "title": "Local Shearer bound"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:2501.00567v1",
+        "openalex": "W4406031804"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 233445,
+          "physical_page_count": 11,
+          "region": "conjecture-1.7@0",
+          "source_id": "arxiv-2501.00567v1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "SimpleGraph.MartinssonSteinerSpectralChromaticConjecture",
+        "module": "PaperLib.Combinatorics.SpectralGraph.SpectralColoring"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.MartinssonSteinerSpectralChromaticConjecture",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L301-L306",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/SpectralGraph/SpectralColoring.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 301,
+            "text": "def MartinssonSteinerSpectralChromaticConjecture : Prop :=\n  ∀ ε : ℝ, 0 < ε → ∃ R : ℝ, 1 < R ∧\n    ∀ (n : ℕ) (G : SimpleGraph (Fin n)) [DecidableRel G.Adj],\n      G.CliqueFree 3 → R ≤ G.adjSpectralRadius →\n        (G.chromaticNumber.toNat : ℝ) ≤\n          (1 + ε) * (G.adjSpectralRadius / Real.log G.adjSpectralRadius)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib note/title; box by printed label (label)"
+      }
+    }
+  }
+}

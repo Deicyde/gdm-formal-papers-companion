@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.ClusterSeed.vars_mem_oneStepUpperBound",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Subalgebra"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.ClusterSeed.vars_mem_oneStepUpperBound",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L324-L328"
+          },
+          "snippet": {
+            "line": 324,
+            "text": "theorem vars_mem_oneStepUpperBound (s₀ : ClusterSeed K F) (hB : ∀ k, s₀.B k k = 0)\n    (hx : ∀ k, s₀.x k ≠ 0) (hE : ∀ k, clusterExchangeBinomial s₀.x s₀.B k ≠ 0) (i : K) :\n    s₀.x i ∈ s₀.oneStepUpperBound R :="
+          }
+        }
+      }
+    }
+  ]
+}

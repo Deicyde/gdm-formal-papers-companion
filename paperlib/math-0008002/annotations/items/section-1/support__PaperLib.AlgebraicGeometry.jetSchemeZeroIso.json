@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.jetSchemeZeroIso",
+        "module": "PaperLib.AlgebraicGeometry.Singularity.ArcSpace.JetIdeal"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.jetSchemeZeroIso",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L949-L960"
+          },
+          "snippet": {
+            "line": 949,
+            "text": "@[expose] noncomputable def jetSchemeZeroIso (k : Type u) [CommRing k] (V : Type u)\n    (I : Ideal (MvPolynomial V k)) : jetScheme k V 0 I ≅ Spec (.of (MvPolynomial V k ⧸ I)) where\n  hom := Spec.map (CommRingCat.ofHom (jetQuotAlgZeroEquiv k V I).symm.toRingHom)\n  inv := Spec.map (CommRingCat.ofHom (jetQuotAlgZeroEquiv k V I).toRingHom)\n  hom_inv_id := by\n    dsimp only [jetScheme]; rw [← Spec.map_comp, ← Spec.map_id]\n    exact congr_arg Spec.map (CommRingCat.hom_ext\n      (RingHom.ext fun x ↦ (jetQuotAlgZeroEquiv k V I).symm_apply_apply x))\n  inv_hom_id := by\n    dsimp only [jetScheme]; rw [← Spec.map_comp, ← Spec.map_id]\n    exact congr_arg Spec.map (CommRingCat.hom_ext\n      (RingHom.ext fun x ↦ (jetQuotAlgZeroEquiv k V I).apply_symm_apply x))"
+          }
+        }
+      }
+    }
+  ]
+}

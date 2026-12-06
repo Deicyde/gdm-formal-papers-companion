@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Meleshko–Ochem–Shallit–Shan Conjecture 34**: for all positive integers `1 ≤ a < b` with `b ≠ 2 * a`, there exists an infinite binary `3^+`-free `[a, b]`-pseudoperiodic word.” (annotations/PaperLib/Combinatorics/Words/Pseudoperiodic.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "InfiniteWord.MeleshkoPseudoperiodicConjecture",
+        "module": "PaperLib.Combinatorics.Words.Pseudoperiodic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InfiniteWord.MeleshkoPseudoperiodicConjecture"
+          },
+          "destination": {
+            "fragment": "L157-L159"
+          },
+          "snippet": {
+            "line": 157,
+            "text": "@[expose] def MeleshkoPseudoperiodicConjecture : Prop :=\n  ∀ a b : ℕ, 1 ≤ a → a < b → b ≠ 2 * a →\n    ∃ x : ℕ → Bool, IsStrictPowerFreeInf 3 x ∧ IsPseudoperiodic x [a, b]"
+          }
+        }
+      }
+    }
+  ]
+}

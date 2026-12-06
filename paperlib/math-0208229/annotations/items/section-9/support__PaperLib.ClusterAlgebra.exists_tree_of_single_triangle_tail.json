@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (mutation equivalence to trees via local collapse moves)” (annotations/PaperLib/Algebra/ClusterAlgebra/TreeCollapseMoves.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.exists_tree_of_single_triangle_tail",
+        "module": "PaperLib.Algebra.ClusterAlgebra.TreeCollapseMoves"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.exists_tree_of_single_triangle_tail",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L719-L758",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/TreeCollapseMoves.lean"
+          },
+          "snippet": {
+            "line": 719,
+            "text": "theorem exists_tree_of_single_triangle_tail {K : Type*} [Fintype K] [DecidableEq K]\n    {B : Matrix K K ℤ} (hSkew : Bᵀ = -B) (h1b : IsMutationOneBounded B)\n    (hConn : (TauCeti.diagramGraph B).Connected)\n    (hcard : (TauCeti.diagramGraph B).edgeFinset.card = Fintype.card K)\n    {s : ℕ} (w z : K) (t : Fin (s + 1) → K)\n    (ht_inj : Function.Injective t) (hw : w ∉ Set.range t)\n    (hz : z ∉ Set.range t) (hwz : w ≠ z)\n    (htw : B (t ⟨s, by omega⟩) w = 1) (hwz1 : B w z = 1) (hzt : B z (t ⟨s, by omega⟩) = 1)\n    (hts_adj : ∀ x : K, B (t ⟨s, by omega⟩) x ≠ 0 ↔\n      x = w ∨ x = z ∨ (∃ h : 0 < s, x = t ⟨s - 1, by omega⟩))\n    (ht_adj : ∀ (i : Fin s) (x : K),\n      B (t i.castSucc) x ≠ 0 ↔\n        x = t i.succ ∨ (∃ h : 0 < i.val, x = t ⟨i.val - 1, by omega⟩)) :\n    ∃ word : List K, (TauCeti.diagramGraph (matMutWord B word)).IsTree := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

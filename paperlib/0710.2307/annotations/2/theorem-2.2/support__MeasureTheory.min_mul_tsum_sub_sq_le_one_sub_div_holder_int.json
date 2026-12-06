@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.min_mul_tsum_sub_sq_le_one_sub_div_holder_int",
+        "module": "PaperLib.MeasureTheory.Integral.HolderStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.min_mul_tsum_sub_sq_le_one_sub_div_holder_int"
+          },
+          "destination": {
+            "fragment": "L751-L772"
+          },
+          "snippet": {
+            "line": 751,
+            "text": "theorem min_mul_tsum_sub_sq_le_one_sub_div_holder_int (hpq : p.HolderConjugate q)\n    (ha : Summable (fun k : ℤ ↦ |a k| ^ p)) (hb : Summable (fun k : ℤ ↦ |b k| ^ q))\n    (ha_pos : 0 < (∑' k : ℤ, |a k| ^ p) ^ (1 / p))\n    (hb_pos : 0 < (∑' k : ℤ, |b k| ^ q) ^ (1 / q)) :\n    let u : ℤ → ℝ := fun k ↦ |a k| ^ (p / 2) / ((∑' j : ℤ, |a j| ^ p) ^ (1 / p)) ^ (p / 2)\n    let v : ℤ → ℝ := fun k ↦ |b k| ^ (q / 2) / ((∑' j : ℤ, |b j| ^ q) ^ (1 / q)) ^ (q / 2)\n    min p⁻¹ q⁻¹ * ∑' k : ℤ, (u k - v k) ^ 2 ≤\n      1 - (∑' k : ℤ, |a k * b k|) /\n        ((∑' k : ℤ, |a k| ^ p) ^ (1 / p) * (∑' k : ℤ, |b k| ^ q) ^ (1 / q)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

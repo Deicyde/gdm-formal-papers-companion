@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Candès–Li–Soltanolkotabi 2015, Thm. 3.3): extending `candes_wirtinger_flow_scaled` to include `phaseDist x_s (wirtingerFlowIter v b μ x₀ t)` tending to `0` as `t → ∞` whenever `0…” (annotations/PaperLib/Statistics/HighDimensional/PhaseRetrievalRecovery.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.candes_wirtinger_flow_tendsto",
+        "module": "PaperLib.Statistics.HighDimensional.PhaseRetrievalRecovery"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.candes_wirtinger_flow_tendsto"
+          },
+          "destination": {
+            "fragment": "L563-L615"
+          },
+          "snippet": {
+            "line": 563,
+            "text": "theorem candes_wirtinger_flow_tendsto :\n    ∃ C > 0, ∃ c > 0, ∃ C_prob > 0,\n      ∀ {n m : ℕ}, 1 ≤ n → 1 ≤ m → C * (n : ℝ) * Real.log n ≤ (m : ℝ) →\n        ∀ x_s : EuclideanSpace ℂ (Fin n),\n          1 - C_prob / (n : ℝ) ^ 2 ≤\n            (Measure.pi fun _ : Fin m ↦ properComplexGaussianMeasure (0 : Fin n → ℂ) 1).real\n              {w : Fin m → Fin n → ℂ |\n                let v : Fin m → EuclideanSpace ℂ (Fin n) := fun k ↦ WithLp.toLp 2 (w k)\n                let b : Fin m → ℝ := fun k ↦ ‖⟪v k, x_s⟫_ℂ‖\n                ∀ x₀ : EuclideanSpace ℂ (Fin n), IsSpectralInitializer v b x₀ →\n                  ∀ μ : ℝ, 0 ≤ μ → μ * ‖x_s‖ ^ 2 ≤ c / (n : ℝ) →\n                    (∀ t : ℕ, phaseDist x_s (wirtingerFlowIter v b μ x₀ t) ≤\n                      (1 / 8 : ℝ) * (1 - μ * ‖x_s‖ ^ 2 / 4) ^ ((t : ℝ) / 2) * ‖x_s‖) ∧\n                    (0 < μ →\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "kind": "theorem",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1611.08721v2",
+    "version": "v2",
+    "sha256": "72269c19000d228518044bcfb99f6c1ab1f12cd8ca31640c93456914b0c7711d",
+    "citation": {
+      "type": "article",
+      "DOI": "10.48550/arxiv.1611.08721",
+      "URL": "https://arxiv.org/abs/1611.08721v2",
+      "author": [
+        {
+          "family": "Dyckerhoff",
+          "given": "Rainer"
+        }
+      ],
+      "id": "arxiv-1611.08721v2",
+      "issued": {
+        "date-parts": [
+          [2016]
+        ]
+      },
+      "title": "Convergence of depths and depth-trimmed regions"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1611.08721v2",
+      "openalex": "W1575763193"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 393086,
+        "physical_page_count": 35,
+        "source_id": "arxiv-1611.08721v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Topology/Semicontinuity/LevelSetHausdorff.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

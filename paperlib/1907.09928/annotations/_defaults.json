@@ -1,0 +1,68 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1907.09928v2",
+    "version": "v2",
+    "sha256": "1b9be592b07c2888108f9a1318543c90dbdeec4b514a6852dac6870f603ad473",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1007/s00208-020-02001-9",
+      "URL": "https://arxiv.org/abs/1907.09928v2",
+      "author": [
+        {
+          "family": "Marquis",
+          "given": "Timothée"
+        },
+        {
+          "family": "Sabok",
+          "given": "Marcin"
+        }
+      ],
+      "container-title": "Mathematische Annalen",
+      "id": "arxiv-1907.09928v2",
+      "issued": {
+        "date-parts": [
+          [2020]
+        ]
+      },
+      "title": "Hyperfiniteness of boundary actions of hyperbolic groups"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1907.09928v2",
+      "openalex": "W2963910445"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 711087,
+        "physical_page_count": 22,
+        "source_id": "arxiv-1907.09928v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

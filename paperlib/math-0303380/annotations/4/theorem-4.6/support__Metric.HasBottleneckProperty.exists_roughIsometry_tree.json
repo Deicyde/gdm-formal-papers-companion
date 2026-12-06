@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Manning 2005, Theorem 4.6): every nonempty geodesic pseudometric space satisfying `HasBottleneckProperty Δ X` admits a surjective $(1, 4 + 6\\Delta)$-quasi-isometry o…” (annotations/PaperLib/Geometry/Metric/QuasiTree.jsonl, line 5) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Metric.HasBottleneckProperty.exists_roughIsometry_tree",
+        "module": "PaperLib.Geometry.Metric.QuasiTree"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Metric.HasBottleneckProperty.exists_roughIsometry_tree"
+          },
+          "destination": {
+            "fragment": "L820-L930"
+          },
+          "snippet": {
+            "line": 820,
+            "text": "theorem HasBottleneckProperty.exists_roughIsometry_tree [TauCeti.IsGeodesicSpace X] [Nonempty X]\n    {Δ : ℝ} (hB : HasBottleneckProperty Δ X) :\n    ∃ (V : Type u) (T : SimpleGraph V) (hT : T.IsTree),\n      have : Fact T.Connected := ⟨hT.connected⟩\n      ∃ f : X → T.WithGraphDist, IsQuasiIsometry 1 (4 + 6 * Δ) f := by"
+          }
+        }
+      }
+    }
+  ]
+}

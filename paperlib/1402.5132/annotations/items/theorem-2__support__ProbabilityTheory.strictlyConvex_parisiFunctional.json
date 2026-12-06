@@ -1,0 +1,95 @@
+{
+  "id": "theorem-2",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…Auffinger–Chen 2015, Thm. 2): whenever `0 < pSpinCovSeries β 1`, `parisiFunctional β h` is strictly convex.” (annotations/PaperLib/Probability/SpinGlassConformalKPZ/ParisiConvexity.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1402.5132v3",
+      "version": "v3",
+      "location": {
+        "page": 3,
+        "rect": [0.1122, 0.65909, 0.77996, 0.02104]
+      },
+      "title": "Theorem 2",
+      "sha256": "6d1cd1836eab75c785d926794332686b6210d754ec4a044dd200dd3152accf60",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1007/s00220-014-2254-z",
+        "URL": "https://arxiv.org/abs/1402.5132v3",
+        "author": [
+          {
+            "family": "Auffinger",
+            "given": "Antonio"
+          },
+          {
+            "family": "Chen",
+            "given": "Wei-Kuo"
+          }
+        ],
+        "container-title": "Communications in Mathematical Physics",
+        "id": "arxiv-1402.5132v3",
+        "issued": {
+          "date-parts": [
+            [2014]
+          ]
+        },
+        "title": "The Parisi Formula has a Unique Minimizer"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1402.5132v3",
+        "openalex": "W2171641771"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 206726,
+          "physical_page_count": 17,
+          "region": "theorem-2@0",
+          "source_id": "arxiv-1402.5132v3"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "ProbabilityTheory.strictlyConvex_parisiFunctional",
+        "module": "PaperLib.Probability.SpinGlassConformalKPZ.ParisiConvexity"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.strictlyConvex_parisiFunctional",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1171-L1356",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Probability/SpinGlassConformalKPZ/ParisiConvexity.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 1171,
+            "text": "theorem strictlyConvex_parisiFunctional {β : ℕ → ℝ} (hβ : IsAdmissiblePSpinWeights β)\n    (hpos : 0 < pSpinCovSeries β 1) (h : ℝ) :\n    IsStrictlyConvexParisiFunctional (parisiFunctional β h) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

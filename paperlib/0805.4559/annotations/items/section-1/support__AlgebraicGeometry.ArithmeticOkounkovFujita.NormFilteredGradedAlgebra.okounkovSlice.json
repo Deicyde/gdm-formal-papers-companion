@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.okounkovSlice",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.FlagValuationFiltration"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.okounkovSlice",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L693-L695"
+          },
+          "snippet": {
+            "line": 693,
+            "text": "noncomputable def okounkovSlice (L : NormFilteredGradedAlgebra K A) {d : ℕ}\n    (v : AdmissibleFlagValuation K A d) (t : ℝ) : Set (Fin d → ℝ) :=\n  v.toAlgebraValuation.seriesNewtonOkounkovBody (L.slice t) (coordMap d)"
+          }
+        }
+      }
+    }
+  ]
+}

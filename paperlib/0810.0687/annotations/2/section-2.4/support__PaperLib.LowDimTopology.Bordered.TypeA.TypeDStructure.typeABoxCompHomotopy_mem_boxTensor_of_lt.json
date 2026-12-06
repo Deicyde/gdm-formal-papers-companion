@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 2, §2.4” (annotations/PaperLib/LowDimTopology/Bordered/TypeA/Homotopy.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.LowDimTopology.Bordered.TypeA.TypeDStructure.typeABoxCompHomotopy_mem_boxTensor_of_lt",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeA.Homotopy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.LowDimTopology.Bordered.TypeA.TypeDStructure.typeABoxCompHomotopy_mem_boxTensor_of_lt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L351-L367",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/TypeA/Homotopy.lean"
+          },
+          "snippet": {
+            "line": 351,
+            "text": "theorem typeABoxCompHomotopy_mem_boxTensor_of_lt [CharP R 2] (N : TypeDStructure d ι X)\n    (Mm : UngradedAInfinityRightModule d M) (hι : ∀ s, d (ι s) = 0) (hM : Mm.IsIdempotentUnital ι)\n    {h : X → ℕ} (hh : ∀ x y, N.coeff x y ≠ 0 → h x < h y) {h' : X' → ℕ}\n    (hh' : ∀ x y, N'.coeff x y ≠ 0 → h' x < h' y) {h'' : X'' → ℕ}\n    (hh'' : ∀ x y, N''.coeff x y ≠ 0 → h'' x < h'' y) (F : Matrix X X' A) {G : Matrix X' X'' A}\n    (hG : IsHomomorphism N' N'' G) (φ : X → M) :\n    typeABoxCompHomotopy N N' N'' Mm F G φ ∈ N''.boxTensor M := by"
+          }
+        }
+      }
+    }
+  ]
+}

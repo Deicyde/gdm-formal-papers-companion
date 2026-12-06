@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Geometry.exists_triangulation_unitInterval_effectiveOrbifold",
+        "module": "PaperLib.Geometry.Orbifold.Bundle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Geometry.exists_triangulation_unitInterval_effectiveOrbifold"
+          },
+          "destination": {
+            "fragment": "L1383-L1414"
+          },
+          "snippet": {
+            "line": 1383,
+            "text": "theorem exists_triangulation_unitInterval_effectiveOrbifold :\n    ∃ (V : Type) (_ : Fintype V) (_ : DecidableEq V)\n      (K : AbstractSimplicialComplex V),\n      (∀ σ ∈ K, σ.card ≤ 1 + 1) ∧ Nonempty (K.Realization ≃ₜ Set.Icc (0 : ℝ) 1) := by"
+          }
+        }
+      }
+    }
+  ]
+}

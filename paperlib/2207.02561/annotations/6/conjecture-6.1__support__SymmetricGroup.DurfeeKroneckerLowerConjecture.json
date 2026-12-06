@@ -1,0 +1,47 @@
+{
+  "id": "conjecture-6.1",
+  "note": "GDM's annotation names the part as: “Conjecture 6.1” (annotations/PaperLib/RepresentationTheory/SymmetricGroup/SelfConjugateKronecker.jsonl, line 6) GDM's annotation note says: “Pak–Panova Durfee-bounded Kronecker cubic-exponent lower-bound conjecture (J. Algebra 629, 2023, Conjecture 6.1).” (annotations/PaperLib/RepresentationTheory/SymmetricGroup/SelfConjugateKronecker.jsonl, line 6) GDM's docstring says: “…Pak and Panova, *J. Algebra* **629** (2023), 358–380, Conjecture 6.1): there exists a universal constant $c > 0$ such that for all $n, k \\ge 1$, some triple $\\lambda, \\mu, \\nu \\vdash n$ with $d(\\lambda), d(\\m…” (annotations/PaperLib/RepresentationTheory/SymmetricGroup/SelfConjugateKronecker.jsonl, line 6) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 14,
+        "rect": [0.14706, 0.88552, 0.67865, 0.03956]
+      },
+      "title": "Conjecture 6.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "conjecture-6.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "SymmetricGroup.DurfeeKroneckerLowerConjecture",
+        "module": "PaperLib.RepresentationTheory.SymmetricGroup.SelfConjugateKronecker"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SymmetricGroup.DurfeeKroneckerLowerConjecture"
+          },
+          "destination": {
+            "fragment": "L1167-L1172"
+          },
+          "snippet": {
+            "line": 1167,
+            "text": "def DurfeeKroneckerLowerConjecture : Prop :=\n  ∃ c : ℝ, 0 < c ∧ ∀ n k : ℕ, 1 ≤ n → 1 ≤ k →\n    ∃ lam μ ν : n.Partition,\n      lam.durfee ≤ k ∧ μ.durfee ≤ k ∧ ν.durfee ≤ k ∧\n        (n : ℝ) ^ (4 * (k : ℝ) ^ (3 : ℕ) - c * (k : ℝ) ^ (2 : ℕ)) ≤\n          (spechtKroneckerCoeff lam μ ν : ℝ)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [14]
+      }
+    }
+  }
+}

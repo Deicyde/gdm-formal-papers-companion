@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Manning 2005, Theorem 4.6): a nonempty geodesic pseudometric space is a quasi-tree if and only if it satisfies Manning's bottleneck property.” (annotations/PaperLib/Geometry/Metric/QuasiTree.jsonl, line 5) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Metric.isQuasiTree_iff_isBottleneckSpace",
+        "module": "PaperLib.Geometry.Metric.QuasiTree"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Metric.isQuasiTree_iff_isBottleneckSpace"
+          },
+          "destination": {
+            "fragment": "L945-L947"
+          },
+          "snippet": {
+            "line": 945,
+            "text": "theorem isQuasiTree_iff_isBottleneckSpace [TauCeti.IsGeodesicSpace X] [Nonempty X] :\n    IsQuasiTree X ↔ IsBottleneckSpace X :="
+          }
+        }
+      }
+    }
+  ]
+}

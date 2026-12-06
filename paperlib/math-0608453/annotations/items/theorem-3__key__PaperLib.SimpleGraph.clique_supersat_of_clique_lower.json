@@ -1,0 +1,55 @@
+{
+  "id": "theorem-3",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's annotation names the part as: “Theorem 3” (annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/MoonMoser.jsonl, line 5) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.11438, 0.58586, 0.74728, 0.1431]
+      },
+      "title": "Theorem 3",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.clique_supersat_of_clique_lower",
+        "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.MoonMoser"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.clique_supersat_of_clique_lower",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L642-L770",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/MoonMoser.lean"
+          },
+          "snippet": {
+            "line": 642,
+            "text": "theorem clique_supersat_of_clique_lower (G : SimpleGraph V) [DecidableRel G.Adj] {s r : ℕ}\n    (hs : 1 ≤ s) (hsr : s ≤ r) (hrω : r < G.cliqueNum) {α : ℝ} (hα : 0 ≤ α)\n    (hcond :\n      (Fintype.card V : ℝ) ^ (s + 1) *\n          (∏ t ∈ Finset.Icc 1 s, (((r - t : ℕ) : ℝ) / ((r : ℝ) * t) + α)) ≤\n        ((s + 1 : ℕ) : ℝ) * #(G.cliqueFinset (s + 1))) :\n    α * ((r : ℝ) ^ 2 / ((r + 1 : ℕ) : ℝ)) * ((Fintype.card V : ℝ) / r) ^ (r + 1) ≤\n      (#(G.cliqueFinset (r + 1)) : ℝ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

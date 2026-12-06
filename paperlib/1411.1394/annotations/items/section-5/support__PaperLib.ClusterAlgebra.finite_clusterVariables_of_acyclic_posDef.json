@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 1.24, Section 5, and Corollary 5.5 (Uniqueness of cluster variables from c-matrices)” (annotations/PaperLib/Algebra/ClusterAlgebra/ChamberUniqueness.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.finite_clusterVariables_of_acyclic_posDef",
+        "module": "PaperLib.Algebra.ClusterAlgebra.ChamberUniqueness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.finite_clusterVariables_of_acyclic_posDef",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1444-L1468",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/ChamberUniqueness.lean"
+          },
+          "snippet": {
+            "line": 1444,
+            "text": "theorem finite_clusterVariables_of_acyclic_posDef {I F : Type*} [Fintype I] [DecidableEq I]\n    [Field F] [CharZero F] {s₀ : TauCeti.ClusterSeed I F}\n    (hAlg : AlgebraicIndependent ℚ s₀.x) (hSkew : s₀.Bᵀ = -s₀.B)\n    (hAcyc : (TauCeti.diagramGraph s₀.B).IsAcyclic)\n    (hPos : ((cartanCounterpart s₀.B).map (Int.cast : ℤ → ℚ)).PosDef) :\n    s₀.clusterVariables.Finite := by"
+          }
+        }
+      }
+    }
+  ]
+}

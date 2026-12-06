@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 1.24, Section 5, and Corollary 5.5 (Uniqueness of cluster variables from c-matrices)” (annotations/PaperLib/Algebra/ClusterAlgebra/ChamberUniqueness.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.universalGeometricSeed_x_eq_of_cMatrix_eq",
+        "module": "PaperLib.Algebra.ClusterAlgebra.ChamberUniqueness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.universalGeometricSeed_x_eq_of_cMatrix_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L916-L1054",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/ChamberUniqueness.lean"
+          },
+          "snippet": {
+            "line": 916,
+            "text": "theorem universalGeometricSeed_x_eq_of_cMatrix_eq {I : Type*} [Fintype I] [DecidableEq I]\n    {B₀ : Matrix I I ℤ} (hSkew : B₀ᵀ = -B₀) {w₁ w₂ : List I}\n    (hC : (ySeedAtWord B₀ w₁).cMatrix = (ySeedAtWord B₀ w₂).cMatrix) (i : I) :\n    ((_root_.ClusterAlgebra.universalGeometricSeed (principalWideMatrix B₀)).mutateWord w₁).x i =\n      ((_root_.ClusterAlgebra.universalGeometricSeed (principalWideMatrix B₀)).mutateWord w₂).x i :="
+          }
+        }
+      }
+    }
+  ]
+}

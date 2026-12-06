@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…Arıkan's Proposition 5 Bhattacharyya inequality Z(W⁻)…” (annotations/PaperLib/InformationTheory/ChannelCapacity/BinarySymmetricKernel.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.InformationTheory.instIsMarkovKernelPolarMinusKernel",
+        "module": "PaperLib.InformationTheory.ChannelCapacity.BinarySymmetricKernel"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.InformationTheory.instIsMarkovKernelPolarMinusKernel",
+            "kind": "instance"
+          },
+          "destination": {
+            "fragment": "L225-L229"
+          },
+          "snippet": {
+            "line": 225,
+            "text": "instance instIsMarkovKernelPolarMinusKernel (W : Kernel (ZMod 2) Y) [IsMarkovKernel W] :\n    IsMarkovKernel (polarMinusKernel W) := ⟨fun s ↦ ⟨by\n  rw [polarMinusKernel_apply, smul_apply, add_apply, ← Set.univ_prod_univ, Measure.prod_prod,\n    Measure.prod_prod, measure_univ, measure_univ, measure_univ, measure_univ, smul_eq_mul,\n    mul_one, one_add_one_eq_two, ENNReal.inv_mul_cancel] <;> simp⟩⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

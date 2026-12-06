@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 2.4” (annotations/PaperLib/RingTheory/SimpleRing/PurelyInfiniteK1.jsonl, line 3) GDM relates the paper to it by narrowMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Ring.IsPurelyInfiniteSimple.unitsAbelianizationEquiv_symm_ofUnits",
+        "module": "PaperLib.RingTheory.SimpleRing.PurelyInfiniteK1"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Ring.IsPurelyInfiniteSimple.unitsAbelianizationEquiv_symm_ofUnits",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L129-L134",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/SimpleRing/PurelyInfiniteK1.lean"
+          },
+          "snippet": {
+            "line": 129,
+            "text": "theorem IsPurelyInfiniteSimple.unitsAbelianizationEquiv_symm_ofUnits {R : Type u} [Ring R]\n    (h : IsPurelyInfiniteSimple R) (u : Rˣ) :\n    (IsPurelyInfiniteSimple.unitsAbelianizationEquiv h).symm\n      (TauCeti.AlgebraicK1.ofUnits R u) = Group.Abelianization.of u := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

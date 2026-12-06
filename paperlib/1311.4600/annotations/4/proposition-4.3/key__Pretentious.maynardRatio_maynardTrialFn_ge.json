@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Pretentious.maynardRatio_maynardTrialFn_ge",
+        "module": "PaperLib.NumberTheory.Pretentious.MaynardTaoCore.MaynardVariationalSieve"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Pretentious.maynardRatio_maynardTrialFn_ge"
+          },
+          "destination": {
+            "fragment": "L741-L781"
+          },
+          "snippet": {
+            "line": 741,
+            "text": "theorem maynardRatio_maynardTrialFn_ge {d : ℕ} (hd : 1 ≤ d) {A : ℝ} (hA : 0 < A)\n    (hη : 0 < (d + 1 : ℝ) - (Real.exp A - 1) / A -\n      (d : ℝ) * ((A - 1 + Real.exp (-A)) / (A * (1 - Real.exp (-A))))) :\n    let T : ℝ := (Real.exp A - 1) / A\n    let γ : ℝ := (1 - Real.exp (-A)) / A\n    let μ : ℝ := (A - 1 + Real.exp (-A)) / (A * (1 - Real.exp (-A)))\n    0 < maynardIntegralI (d + 1) (maynardTrialFn (d + 1) A T) ∧\n      (A / (1 - Real.exp (-A))) *\n        (1 - (d : ℝ) * (T / (A ^ 2 * γ)) / ((d + 1 : ℝ) - T - (d : ℝ) * μ) ^ 2) ≤\n        maynardRatio (maynardTrialFn (d + 1) A T) := by"
+          }
+        }
+      }
+    }
+  ]
+}

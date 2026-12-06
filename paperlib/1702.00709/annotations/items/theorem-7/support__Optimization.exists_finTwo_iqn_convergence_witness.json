@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 7” (annotations/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/Convergence.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.exists_finTwo_iqn_convergence_witness",
+        "module": "PaperLib.Optimization.FirstOrder.IncrementalQuasiNewton.Convergence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.exists_finTwo_iqn_convergence_witness"
+          },
+          "destination": {
+            "fragment": "L1118-L1377"
+          },
+          "snippet": {
+            "line": 1118,
+            "text": "theorem exists_finTwo_iqn_convergence_witness :\n    ∃ (ω₀ : EuclideanSpace ℝ (Fin 2)) (B₀ : Fin 2 → Matrix (Fin 2) (Fin 2) ℝ),\n      ω₀ ≠ 0 ∧ iqnWitnessGrad 0 0 ≠ 0 ∧ iqnWitnessHess 0 0 ≠ iqnWitnessHess 1 0 ∧\n      (∀ i : Fin 2, B₀ i ≠ iqnWitnessHess i 0) ∧\n      (∀ i : Fin 2, ∀ x : EuclideanSpace ℝ (Fin 2),\n        HasGradientAt (iqnWitnessFun i) (iqnWitnessGrad i x) x) ∧\n      IsLocalMin (fun x ↦ (1 / (2 : ℝ)) * ∑ i : Fin 2, iqnWitnessFun i x) 0 ∧\n      (∀ k : ℕ, 1 ≤ k →\n        ‖WithLp.toLp 2 (iqnCyclicSeq (by norm_num : 0 < 2) iqnWitnessGrad ω₀ B₀ k).ω - 0‖ ≤\n          (1 / 2 : ℝ) ^ ((k - 1) / 2 + 2) * ‖ω₀ - 0‖) ∧\n      Filter.Tendsto\n        (fun k : ℕ ↦ WithLp.toLp 2 (iqnCyclicSeq (by norm_num : 0 < 2) iqnWitnessGrad ω₀ B₀ k).ω)\n        Filter.atTop (nhds 0) ∧\n      Filter.Tendsto\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

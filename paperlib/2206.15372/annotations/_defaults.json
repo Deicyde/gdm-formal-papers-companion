@@ -1,0 +1,74 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2206.15372v2",
+    "version": "v2",
+    "sha256": "3d4c477ef0bf2f569fa37f08445286b13d6e8aa61fba4dd72d5e6b31fcffdf27",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1007/s42543-023-00063-7",
+      "URL": "https://arxiv.org/abs/2206.15372v2",
+      "author": [
+        {
+          "family": "Liu",
+          "given": "Ruochuan"
+        },
+        {
+          "family": "Truong",
+          "given": "N. X."
+        },
+        {
+          "family": "Xiao",
+          "given": "Liang"
+        },
+        {
+          "family": "Zhao",
+          "given": "Bin"
+        }
+      ],
+      "container-title": "Peking Mathematical Journal",
+      "id": "arxiv-2206.15372v2",
+      "issued": {
+        "date-parts": [
+          [2023]
+        ]
+      },
+      "title": "A Local Analogue of the Ghost Conjecture of Bergdall-Pollack"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2206.15372v2",
+      "doi": "10.1007/s42543-023-00063-7",
+      "openalex": "W4385483557"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 927727,
+        "physical_page_count": 79,
+        "source_id": "arxiv-2206.15372v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

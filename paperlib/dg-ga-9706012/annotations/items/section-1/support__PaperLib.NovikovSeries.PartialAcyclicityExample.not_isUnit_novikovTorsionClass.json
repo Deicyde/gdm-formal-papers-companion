@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.PartialAcyclicityExample.not_isUnit_novikovTorsionClass",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.PartialAcyclicityExample.not_isUnit_novikovTorsionClass",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L841-L843"
+          },
+          "snippet": {
+            "line": 841,
+            "text": "theorem not_isUnit_novikovTorsionClass : ¬IsUnit novikovTorsionClass := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

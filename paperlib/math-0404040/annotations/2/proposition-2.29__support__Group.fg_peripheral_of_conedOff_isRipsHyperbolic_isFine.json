@@ -1,0 +1,52 @@
+{
+  "id": "proposition-2.29",
+  "kind": "proposition",
+  "note": "GDM's docstring says: “…Osin, Proposition 2.29;…” (annotations/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/RelativeCayleySlim.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 22,
+        "rect": [0.21569, 0.79293, 0.56863, 0.09933]
+      },
+      "title": "Proposition 2.29",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-2.29@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Group.fg_peripheral_of_conedOff_isRipsHyperbolic_isFine",
+        "module": "PaperLib.GroupTheory.HyperbolicProjectionHierarchy.RelativeCayleySlim"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Group.fg_peripheral_of_conedOff_isRipsHyperbolic_isFine"
+          },
+          "destination": {
+            "fragment": "L191-L270"
+          },
+          "snippet": {
+            "line": 191,
+            "text": "theorem fg_peripheral_of_conedOff_isRipsHyperbolic_isFine {G : Type*} [Group G]\n    {κ : Type*} {S : Set G} (hS_gen : Subgroup.closure S = ⊤)\n    {H : κ → Subgroup G} (hrips : (conedOffCayleyGraph S H).IsRipsHyperbolic)\n    (hfine : (conedOffCayleyGraph S H).IsFine) (k : κ) : Group.FG (H k) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [22]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

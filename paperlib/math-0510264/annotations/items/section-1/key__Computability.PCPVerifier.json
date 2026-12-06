@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 1 (Definition of PCP_{c,s}[r(n), q] verifiers)” (annotations/PaperLib/Computability/ProbabilisticProof/PCPVerifier.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.PCPVerifier",
+        "module": "PaperLib.Computability.ProbabilisticProof.PCPVerifier"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.PCPVerifier",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L244-L268"
+          },
+          "snippet": {
+            "line": 244,
+            "text": "structure PCPVerifier {α αΓ : Type} (ea : α → List αΓ) (q : ℕ) where\n  /-- Number of random coins flipped on input `x`. -/\n  numCoins : α → ℕ\n  /-- Length of the Boolean proof string $\\pi \\in \\{0, 1\\}^{\\mathrm{proofLen}(x)}$. -/\n  proofLen : α → ℕ\n  /-- Non-adaptive query index `j ∈ Fin q` on input `x` and coin tape `w : List Bool`. -/\n  query : α → List Bool → Fin q → ℕ\n  /-- Decision predicate on input `x`, coin tape `w : List Bool`, and `q`-bit answer list. -/\n  accept : α → List Bool → List Bool → Bool\n  /-- Every query index lies strictly inside `[0, proofLen x)`. -/\n  query_lt : ∀ x w j, query x w j < proofLen x\n  /-- `numCoins` is computable in polynomial time. -/\n  poly_numCoins : ComputableInPolyTime ea unaryUnit numCoins\n  /-- `proofLen` is computable in polynomial time. -/\n  poly_proofLen : ComputableInPolyTime ea unaryUnit proofLen\n  /-- Each query-position generator is computable in polynomial time. -/\n  poly_query : ∀ j : Fin q,\n    ComputableInPolyTime (encodeProdList ea (id : List Bool → List Bool)) unaryUnit\n      (fun p ↦ query p.1 p.2 j)\n  /-- The acceptance predicate is computable in polynomial time. -/\n  poly_accept :\n    ComputableInPolyTime\n      (encodeProdList (encodeProdList ea (id : List Bool → List Bool))\n        (id : List Bool → List Bool))\n      encodeBool (fun p ↦ accept p.1.1 p.1.2 p.2)"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "theorem-7.6",
+  "kind": "theorem",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/0903.0056v2",
+    "version": "v2",
+    "location": {
+      "page": 15,
+      "rect": [0.12745, 0.25337, 0.77124, 0.01599]
+    },
+    "title": "Theorem 7.6",
+    "sha256": "c7c03e4ed5480115fb72a47b39df9bcf1a0a7955c240302af380d08a53fe695d",
+    "citation": {
+      "type": "article-journal",
+      "URL": "https://arxiv.org/abs/0903.0056v2",
+      "author": [
+        {
+          "family": "Ara",
+          "given": "Pere"
+        },
+        {
+          "family": "Brustenga",
+          "given": "Miquel"
+        },
+        {
+          "family": "Cortiñas",
+          "given": "Guillermo"
+        }
+      ],
+      "container-title": "Münster Journal of Mathematics",
+      "id": "arxiv-0903.0056v2",
+      "issued": {
+        "date-parts": [
+          [2009]
+        ]
+      },
+      "title": "K-theory of Leavitt path algebras"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:0903.0056v2",
+      "openalex": "W1859685204"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 343418,
+        "physical_page_count": 20,
+        "region": "theorem-7.6@0",
+        "source_id": "arxiv-0903.0056v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/KTheory/LeavittPathAlgebra/RoseKTheory.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [15]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

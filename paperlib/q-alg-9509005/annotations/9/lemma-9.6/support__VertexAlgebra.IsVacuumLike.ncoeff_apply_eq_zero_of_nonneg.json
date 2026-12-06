@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.IsVacuumLike.ncoeff_apply_eq_zero_of_nonneg",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.IsVacuumLike.ncoeff_apply_eq_zero_of_nonneg",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L463-L482"
+          },
+          "snippet": {
+            "line": 463,
+            "text": "theorem ncoeff_apply_eq_zero_of_nonneg (hω : A.IsConformalVector ω c) (hρ : IsVacuumLike W ω ρ)\n    (v : V) (n : ℤ) (hn : 0 ≤ n) : ((W.field v)[[n]]) ρ = 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

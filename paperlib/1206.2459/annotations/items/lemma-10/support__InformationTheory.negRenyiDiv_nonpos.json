@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 10: Skew symmetry and negative-order properties of Rényi divergence” (annotations/PaperLib/InformationTheory/Renyi/NegativeDivergence.jsonl, line 4) GDM's annotation note says: “…Erven–Harremoës Lemma 10 skew symmetry relating α and 1 - α, nonpositivity for α < 0, univariate Gaussian negative-order formulas, and a non-concavity witness.” (annotations/PaperLib/InformationTheory/Renyi/NegativeDivergence.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "InformationTheory.negRenyiDiv_nonpos",
+        "module": "PaperLib.InformationTheory.Renyi.NegativeDivergence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InformationTheory.negRenyiDiv_nonpos"
+          },
+          "destination": {
+            "fragment": "L367-L373"
+          },
+          "snippet": {
+            "line": 367,
+            "text": "theorem negRenyiDiv_nonpos {ν μ : Measure X}\n    [IsProbabilityMeasure ν] [IsProbabilityMeasure μ] {α : ℝ} (hα : α < 0) :\n    negRenyiDiv α ν μ ≤ 0 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note/title; box by printed label (label)"
+      }
+    }
+  }
+}

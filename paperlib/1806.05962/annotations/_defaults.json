@@ -1,0 +1,91 @@
+{
+  "id": "corollary-3.1",
+  "kind": "corollary",
+  "note": "GDM's annotation names the part as: “Corollary 3.1” (annotations/PaperLib/FieldTheory/Finite/LinearizedKernel.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1806.05962v2",
+    "version": "v2",
+    "location": {
+      "page": 8,
+      "rect": [0.17756, 0.52778, 0.6427, 0.04209]
+    },
+    "title": "Corollary 3.1",
+    "sha256": "38284a3a256c2f9a05d33a48ee4ab9b4a874f8700cfafc52780241fe59666a88",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/j.ffa.2018.11.009",
+      "URL": "https://arxiv.org/abs/1806.05962v2",
+      "author": [
+        {
+          "family": "Csajbók",
+          "given": "Bence"
+        },
+        {
+          "family": "Marino",
+          "given": "Giuseppe"
+        },
+        {
+          "family": "Polverino",
+          "given": "Olga"
+        },
+        {
+          "family": "Zullo",
+          "given": "Ferdinando"
+        }
+      ],
+      "container-title": "Finite Fields and Their Applications",
+      "id": "arxiv-1806.05962v2",
+      "issued": {
+        "date-parts": [
+          [2018]
+        ]
+      },
+      "title": "A characterization of linearized polynomials with maximum kernel"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1806.05962v2",
+      "openalex": "W2807901133"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 237148,
+        "physical_page_count": 28,
+        "region": "corollary-3.1@0",
+        "source_id": "arxiv-1806.05962v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/FieldTheory/Finite/LinearizedKernel.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 1.2, Definitions 1.1-1.2” (annotations/PaperLib/Algebra/ClusterAlgebra/IceCluster.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.IceSeed.mutate_x_frozen",
+        "module": "PaperLib.Algebra.ClusterAlgebra.IceCluster"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.IceSeed.mutate_x_frozen",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L183-L184",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/IceCluster.lean"
+          },
+          "snippet": {
+            "line": 183,
+            "text": "theorem mutate_x_frozen (s : IceSeed I K F row) (k : K) {i : I} (hi : i ∉ Set.range row) :\n    (s.mutate k).x i = s.x i := s.mutate_x_of_ne fun h ↦ hi ⟨k, h.symm⟩"
+          }
+        }
+      }
+    }
+  ]
+}

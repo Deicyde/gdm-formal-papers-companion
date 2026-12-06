@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.greenfeld_lev_facets_centrallySymmetric_of_isSpectralSet",
+        "module": "PaperLib.Analysis.Fourier.SpectralMeasure.SpectralPolytopeSymmetry"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.greenfeld_lev_facets_centrallySymmetric_of_isSpectralSet"
+          },
+          "destination": {
+            "fragment": "L922-L1034"
+          },
+          "snippet": {
+            "line": 922,
+            "text": "theorem greenfeld_lev_facets_centrallySymmetric_of_isSpectralSet\n    {d : ℕ} {Ω : Set (EuclideanSpace ℝ (Fin d))}\n    (hpoly : _root_.Convex.IsPolytope Ω) (hint : (interior Ω).Nonempty)\n    (hsym : PaperLib.Convex.IsCentrallySymmetric Ω) (hspec : _root_.MeasureTheory.IsSpectralSet Ω)\n    {F : Set (EuclideanSpace ℝ (Fin d))} (hF : _root_.Convex.IsFacet Ω F) :\n    PaperLib.Convex.IsCentrallySymmetric F := by"
+          }
+        }
+      }
+    }
+  ]
+}

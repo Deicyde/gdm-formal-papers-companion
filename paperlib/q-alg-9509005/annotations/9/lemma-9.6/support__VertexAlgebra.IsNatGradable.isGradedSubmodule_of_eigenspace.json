@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.IsNatGradable.isGradedSubmodule_of_eigenspace",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.IsNatGradable.isGradedSubmodule_of_eigenspace",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L898-L963"
+          },
+          "snippet": {
+            "line": 898,
+            "text": "theorem isGradedSubmodule_of_eigenspace [CharZero K] (hW : IsNatGradable W weight grad)\n    (T : M →ₗ[K] M) (c₀ : K) (hT : ∀ (n : ℕ) {u : M}, u ∈ grad n → T u = (c₀ + (n : K)) • u)\n    {U : Submodule K M} (hUT : ∀ u ∈ U, T u ∈ U) : Submodule.IsGradedSubmodule grad U := by"
+          }
+        }
+      }
+    }
+  ]
+}

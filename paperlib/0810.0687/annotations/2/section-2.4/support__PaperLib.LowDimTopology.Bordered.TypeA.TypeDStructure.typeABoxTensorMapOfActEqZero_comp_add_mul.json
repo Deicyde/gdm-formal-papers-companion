@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 2, §2.4” (annotations/PaperLib/LowDimTopology/Bordered/TypeA/Homotopy.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.LowDimTopology.Bordered.TypeA.TypeDStructure.typeABoxTensorMapOfActEqZero_comp_add_mul",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeA.Homotopy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.LowDimTopology.Bordered.TypeA.TypeDStructure.typeABoxTensorMapOfActEqZero_comp_add_mul",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L266-L277",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/TypeA/Homotopy.lean"
+          },
+          "snippet": {
+            "line": 266,
+            "text": "theorem typeABoxTensorMapOfActEqZero_comp_add_mul {F : Matrix X X' A} {G : Matrix X' X'' A}\n    (hF : IsHomomorphism N N' F) (hG : IsHomomorphism N' N'' G) :\n    typeABoxTensorMapOfActEqZero Mm hι hM hK hG.1 ∘ₗ\n        typeABoxTensorMapOfActEqZero Mm hι hM hK hF.1 +\n      typeABoxTensorMapOfActEqZero Mm hι hM hK (mul_mem_morphisms hF.1 hG.1) =\n      N''.typeABoxTensorDifferentialOfActEqZero Mm hι hM hK ∘ₗ\n          typeABoxTensorCompHomotopyOfActEqZero Mm hι hM hK N F hG +\n        typeABoxTensorCompHomotopyOfActEqZero Mm hι hM hK N F hG ∘ₗ\n          N.typeABoxTensorDifferentialOfActEqZero Mm hι hM hK :="
+          }
+        }
+      }
+    }
+  ]
+}

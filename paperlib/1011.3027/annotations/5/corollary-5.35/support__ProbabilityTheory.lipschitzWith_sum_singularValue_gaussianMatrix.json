@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Vershynin 2012, Corollary 5.35).” (annotations/PaperLib/Statistics/HighDimensional/GaussianSingularValues.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.lipschitzWith_sum_singularValue_gaussianMatrix",
+        "module": "PaperLib.Statistics.HighDimensional.GaussianSingularValues"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.lipschitzWith_sum_singularValue_gaussianMatrix"
+          },
+          "destination": {
+            "fragment": "L417-L482"
+          },
+          "snippet": {
+            "line": 417,
+            "text": "theorem lipschitzWith_sum_singularValue_gaussianMatrix (N n r : ℕ) :\n    LipschitzWith ⟨Real.sqrt r, Real.sqrt_nonneg r⟩\n      (fun x : EuclideanSpace ℝ (Fin N × Fin n) ↦\n        ∑ i : Fin r, (gaussianMatrix N n x.ofLp).singularValue i) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

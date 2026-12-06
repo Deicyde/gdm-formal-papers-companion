@@ -1,0 +1,48 @@
+{
+  "id": "theorem-12",
+  "note": "GDM's docstring says: “…Elek–Szegedy Theorem 12 (Almost-sure convergence of random samples)**: for `1 ≤ k` and every `k`-hypergraphon `W`, almost every sample sequence `ω : (n : ℕ)…” (annotations/PaperLib/Combinatorics/Hypergraph/HypergraphonSampleConvergence.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 29,
+        "rect": [0.16667, 0.81987, 0.65359, 0.03956]
+      },
+      "title": "Theorem 12",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-12@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "UniformHypergraphon.ae_tendsto_homDensity_sample",
+        "module": "PaperLib.Combinatorics.Hypergraph.HypergraphonSampleConvergence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "UniformHypergraphon.ae_tendsto_homDensity_sample"
+          },
+          "destination": {
+            "fragment": "L753-L841",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Hypergraph/HypergraphonSampleConvergence.lean"
+          },
+          "snippet": {
+            "line": 753,
+            "text": "theorem ae_tendsto_homDensity_sample {k : ℕ} (W : Hypergraphon k) (hk : 1 ≤ k) :\n    ∀ᵐ ω : (n : ℕ) → SampleSpace k n ∂Measure.infinitePi (sampleMeasure k),\n      ∀ (r : ℕ) (F : UniformHypergraph k (Fin r)),\n        Tendsto (fun n : ℕ ↦ ((F.homDensity (sampleHypergraph W hk n (ω n)) : ℝ)))\n          atTop (𝓝 (W.homDensity F)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [29]
+      }
+    }
+  }
+}

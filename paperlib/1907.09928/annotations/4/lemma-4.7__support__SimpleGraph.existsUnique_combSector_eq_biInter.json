@@ -1,0 +1,53 @@
+{
+  "id": "lemma-4.7",
+  "kind": "lemma",
+  "note": "GDM's docstring says: “…Marquis–Sabok, Lemma 4.7): if `x ∈ specialVertices hrips o η`, then there exists a unique `ξ' ∈ horoLimitSet hrips o η` such that `⋂ ξ ∈ horoLimitSet hrips o η, com…” (annotations/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/CombGeodesicRay.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.1491, 0.74406, 0.70291, 0.03724]
+      },
+      "title": "Lemma 4.7",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-4.7@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.existsUnique_combSector_eq_biInter",
+        "module": "PaperLib.GroupTheory.HyperbolicProjectionHierarchy.CombGeodesicRay"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.existsUnique_combSector_eq_biInter"
+          },
+          "destination": {
+            "fragment": "L127-L173",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/CombGeodesicRay.lean"
+          },
+          "snippet": {
+            "line": 127,
+            "text": "theorem existsUnique_combSector_eq_biInter {ν : ℕ} (hrips : Γ.IsRipsHyperbolicWith ν) (o : V)\n    {η : @Metric.GromovBoundary V hrips.connected.metricSpace.toPseudoMetricSpace o\n      hrips.isGromovHyperbolic}\n    {x : V} (hx : x ∈ specialVertices hrips o η) :\n    ∃! ξ' : @Metric.HorofunctionCompactification V\n      hrips.connected.metricSpace.toPseudoMetricSpace o,\n      ξ' ∈ horoLimitSet hrips o η ∧\n        (⋂ ξ ∈ horoLimitSet hrips o η, combSector hrips o x η ξ) = combSector hrips o x η ξ' := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

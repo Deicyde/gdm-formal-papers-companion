@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.kerMultEquivFrozenTorus",
+        "module": "PaperLib.Algebra.ClusterAlgebra.IceCluster"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.kerMultEquivFrozenTorus"
+          },
+          "destination": {
+            "fragment": "L765-L801"
+          },
+          "snippet": {
+            "line": 765,
+            "text": "noncomputable def kerMultEquivFrozenTorus {I K : Type*} [Fintype I] [DecidableEq I]\n    {row : K ↪ I} (B : Matrix I K ℤ) (k : Type*) [CommGroupWithZero k]\n    (Bhat Ahat : Matrix I I ℤ) (hBA : Bhat * Ahat = 1) (hAB : Ahat * Bhat = 1)\n    (hrow : ∀ j i, Bhat (row j) i = -B i j) :\n    ({i : I // i ∉ Set.range row} → kˣ) ≃* ↥(multMap B k).ker :=\n  let instD : DecidablePred (fun x : I ↦ x ∉ Set.range row) := Classical.decPred _\n  let extF (t : {i : I // i ∉ Set.range row} → kˣ) (i : I) : kˣ :=\n    if h : i ∉ Set.range row then t ⟨i, h⟩ else 1\n  let prodF (t : {i : I // i ∉ Set.range row} → kˣ) (i : I) : kˣ :=\n    ∏ j : {i : I // i ∉ Set.range row}, t j ^ Ahat i j.1\n  have hprod_eq t i : prodF t i = ∏ x : I, extF t x ^ Ahat i x :=\n    (Finset.prod_congr rfl fun j _ ↦ by simp only [extF, eq_true j.2, ↓reduceDIte]).trans\n      (subtype_ext_prod _ _ fun x hx ↦ by simp only [extF, eq_false hx, ↓reduceDIte, one_zpow])\n  { toFun := fun t ↦ ⟨prodF t, by\n      rw [MonoidHom.mem_ker]; funext j; simp only [multMap_apply, Pi.one_apply, hprod_eq]\n      have hB i : B i j = -Bhat (row j) i := by rw [hrow j i, neg_neg]\n      simp_rw [hB, zpow_neg, Finset.prod_inv_distrib, prod_zpow_matrix_mul, hBA,\n        prod_zpow_one_matrix]\n      have hnot : ¬ row j ∉ Set.range row := fun h ↦ h ⟨j, rfl⟩\n      simp only [extF, eq_false hnot, ↓reduceDIte, inv_one]⟩\n    invFun := fun s j ↦ ∏ i : I, s.1 i ^ Bhat j.1 i\n    left_inv := fun t ↦ funext fun j ↦ by\n      dsimp only; simp_rw [hprod_eq, prod_zpow_matrix_mul, hBA, prod_zpow_one_matrix]\n      simp only [extF, eq_true j.2, ↓reduceDIte]\n    right_inv := fun s ↦ Subtype.ext (funext fun i ↦ by\n      let u x := ∏ y : I, s.1 y ^ Bhat x y\n      have hker j : ∏ y : I, s.1 y ^ B y j = 1 := congr_fun (MonoidHom.mem_ker.mp s.2) j\n      have hu_ext : extF (fun j ↦ u j.1) = u := by\n        ext x; by_cases hx : x ∉ Set.range row\n        · simp only [extF, eq_true hx, ↓reduceDIte, u]\n        · obtain ⟨j, rfl⟩ := not_not.mp hx\n          simp only [extF, eq_false hx, ↓reduceDIte]\n          simp [u, hrow j, zpow_neg, Finset.prod_inv_distrib, hker j]\n      change prodF _ i = s.1 i; rw [hprod_eq, hu_ext]\n      simp [u, prod_zpow_matrix_mul, hAB, prod_zpow_one_matrix])\n    map_mul' := fun _ _ ↦ Subtype.ext (funext fun _ ↦ by\n      simp [prodF, mul_zpow, Finset.prod_mul_distrib]) }"
+          }
+        }
+      }
+    }
+  ]
+}

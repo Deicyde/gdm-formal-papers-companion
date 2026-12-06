@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.properChainSigmaEndpointsEquiv",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.properChainSigmaEndpointsEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L444-L449"
+          },
+          "snippet": {
+            "line": 444,
+            "text": "def properChainSigmaEndpointsEquiv (X : Type*) (n : ℕ) :\n    ProperChain X n ≃ Σ p : X × X, EndpointProperChain X n p.1 p.2 where\n  toFun γ := ⟨(γ 0, γ (Fin.last n)), ⟨γ, rfl, rfl⟩⟩\n  invFun s := s.2.1\n  left_inv _ := rfl\n  right_inv s := by rcases s with ⟨⟨x, y⟩, ⟨γ, hx, hy⟩⟩; dsimp at hx hy; subst hx hy; rfl"
+          }
+        }
+      }
+    }
+  ]
+}

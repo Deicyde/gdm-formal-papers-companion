@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2.5 (Optimum value 3/4 of the 4-variable example)” (annotations/PaperLib/Computability/ProbabilisticProof/UniqueGames.jsonl, line 7) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.samorodnitskyTrevisanExampleUG_optValue",
+        "module": "PaperLib.Computability.ProbabilisticProof.UniqueGames"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.samorodnitskyTrevisanExampleUG_optValue",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L317-L373",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/UniqueGames.lean"
+          },
+          "snippet": {
+            "line": 317,
+            "text": "theorem samorodnitskyTrevisanExampleUG_optValue :\n    samorodnitskyTrevisanExampleUG.optValue = 3 / 4 := by"
+          }
+        }
+      }
+    }
+  ]
+}

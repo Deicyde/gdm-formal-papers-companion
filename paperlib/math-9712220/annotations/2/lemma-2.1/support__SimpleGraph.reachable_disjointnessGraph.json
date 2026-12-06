@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.reachable_disjointnessGraph",
+        "module": "PaperLib.LowDimTopology.Hyperbolic.CurveGraph"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.reachable_disjointnessGraph",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L327-L334"
+          },
+          "snippet": {
+            "line": 327,
+            "text": "theorem reachable_disjointnessGraph {V : Type*} {inter : V → V → ℕ}\n    [hH : IsHempelIntersection inter] (α β : V) :\n    (disjointnessGraph inter hH.symm).Reachable α β := by"
+          }
+        }
+      }
+    }
+  ]
+}

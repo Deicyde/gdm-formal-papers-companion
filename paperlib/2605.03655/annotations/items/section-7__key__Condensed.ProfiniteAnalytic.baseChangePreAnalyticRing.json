@@ -1,0 +1,91 @@
+{
+  "id": "section-7",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “§7, Base change” (annotations/PaperLib/Condensed/AnalyticRing/CompletionFunctor/PreAnalyticCompletion.jsonl, line 6) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/2605.03655v1",
+      "version": "v1",
+      "location": {
+        "page": 42,
+        "rect": [0.1024, 0.14815, 0.77233, 0.01684]
+      },
+      "title": "Section 7",
+      "sha256": "4bb1e7a508c12b0cec65792888b6c4cefc6645c8dae5705fed7adb1b32514549",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.48550/arxiv.2605.03655",
+        "URL": "https://arxiv.org/abs/2605.03655v1",
+        "author": [
+          {
+            "family": "Scholze",
+            "given": "Peter"
+          }
+        ],
+        "container-title": "arXiv (Cornell University)",
+        "id": "arxiv-2605.03655v1",
+        "issued": {
+          "date-parts": [
+            [2026]
+          ]
+        },
+        "title": "Lectures on Analytic Geometry"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:2605.03655v1",
+        "openalex": "W7160385925"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 972441,
+          "physical_page_count": 110,
+          "region": "section-7@0",
+          "source_id": "arxiv-2605.03655v1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "Condensed.ProfiniteAnalytic.baseChangePreAnalyticRing",
+        "module": "PaperLib.Condensed.AnalyticRing.CompletionFunctor.PreAnalyticCompletion"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Condensed.ProfiniteAnalytic.baseChangePreAnalyticRing",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1096-L1106",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Condensed/AnalyticRing/CompletionFunctor/PreAnalyticCompletion.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 1096,
+            "text": "noncomputable def baseChangePreAnalyticRing {A B : CondensedRingObj.{u}} (φ : A ⟶ B)\n    (P : PreAnalyticRing.{u} A) : PreAnalyticRing.{u} B where\n  gen := P.gen ⋙ condensedExtendScalars φ\n  preservesFiniteCoproducts :=\n    let _ : (condensedExtendScalars φ).IsLeftAdjoint :=\n      (condensedExtendRestrictAdjunction φ).isLeftAdjoint\n    let _ : PreservesFiniteCoproducts (condensedExtendScalars φ) :=\n      ⟨fun _ ↦ PreservesFiniteCoproducts.of_preserves_binary_and_initial _ _⟩\n    Limits.comp_preservesFiniteCoproducts P.gen (condensedExtendScalars φ)\n  unit := (freeStoneanBaseChangeIso φ).inv ≫\n    Functor.whiskerRight P.unit (condensedExtendScalars φ)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [42]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

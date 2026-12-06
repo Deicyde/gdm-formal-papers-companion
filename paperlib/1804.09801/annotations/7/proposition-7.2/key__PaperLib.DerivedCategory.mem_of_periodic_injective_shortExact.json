@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Rickard 2019, Proposition 7.2): if `0 ⟶ Y ⟶ I ⟶ Y ⟶ 0` is short exact in `ModuleCat.{u} R` with `I` injective, then `Y[0]` lies in `PaperLib.CategoryTheory.ObjectPropert…” (annotations/PaperLib/RingTheory/Homological/InjectiveGeneration/FiniteCosyzygy.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.DerivedCategory.mem_of_periodic_injective_shortExact",
+        "module": "PaperLib.RingTheory.Homological.InjectiveGeneration.FiniteCosyzygy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.DerivedCategory.mem_of_periodic_injective_shortExact"
+          },
+          "destination": {
+            "fragment": "L421-L429"
+          },
+          "snippet": {
+            "line": 421,
+            "text": "theorem mem_of_periodic_injective_shortExact\n    {Y I : ModuleCat.{u} R} [Injective I] {j : Y ⟶ I} {p : I ⟶ Y} {hjp : j ≫ p = 0}\n    (hSES : (ShortComplex.mk j p hjp).ShortExact) :\n    CategoryTheory.ObjectProperty.localizingClosureOfSize.{u} (isInjectiveSingle R)\n      ((singleFunctor (ModuleCat.{u} R) 0).obj Y) :="
+          }
+        }
+      }
+    }
+  ]
+}

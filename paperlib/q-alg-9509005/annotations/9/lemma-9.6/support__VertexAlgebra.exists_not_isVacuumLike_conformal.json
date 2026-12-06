@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.exists_not_isVacuumLike_conformal",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.exists_not_isVacuumLike_conformal",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1370-L1388"
+          },
+          "snippet": {
+            "line": 1370,
+            "text": "theorem exists_not_isVacuumLike_conformal :\n    ∃ (V : Type) (_ : AddCommGroup V) (_ : Module ℚ V) (A : FormalVertexAxioms ℚ V)\n      (ω v : V), Nontrivial V ∧ A.IsConformalVector ω 1 ∧\n        ¬ IsVacuumLike (PaperLib.Algebra.Vertex.FormalVertexAxioms.selfModule A) ω v := by"
+          }
+        }
+      }
+    }
+  ]
+}

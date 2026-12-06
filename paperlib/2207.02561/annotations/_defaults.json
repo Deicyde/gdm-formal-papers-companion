@@ -1,0 +1,72 @@
+{
+  "kind": "conjecture",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2207.02561v2",
+    "version": "v2",
+    "sha256": "204959d4ebeddfad627d0e3e839231c41e7cafdffac6f04816ea31a1e21cf557",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/j.jalgebra.2023.04.006",
+      "URL": "https://arxiv.org/abs/2207.02561v2",
+      "author": [
+        {
+          "family": "Pak",
+          "given": "Igor"
+        },
+        {
+          "family": "Panova",
+          "given": "Greta"
+        }
+      ],
+      "container-title": "Journal of Algebra",
+      "id": "arxiv-2207.02561v2",
+      "issued": {
+        "date-parts": [
+          [2023]
+        ]
+      },
+      "title": "Durfee squares, symmetric partitions and bounds on Kronecker coefficients"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2207.02561v2",
+      "openalex": "W4362660538"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 492963,
+        "physical_page_count": 16,
+        "source_id": "arxiv-2207.02561v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "def"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RepresentationTheory/SymmetricGroup/SelfConjugateKronecker.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring/note/title; box by printed label (label)"
+      }
+    }
+  }
+}

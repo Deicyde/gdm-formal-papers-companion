@@ -1,0 +1,99 @@
+{
+  "id": "corollary-2.2",
+  "kind": "corollary",
+  "note": "GDM's docstring says: “…D. Ghioca, T. J. Tucker, and M. E. Zieve, *Invent. Math.* **171** (2008), no. 2, 463–483, Corollary 2.2, DOI: `10.1007/s00222-007-0087-5`)…” (annotations/PaperLib/Dynamics/Polynomial/SIntegralDecomp.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/0705.1954v2",
+      "version": "v2",
+      "location": {
+        "page": 5,
+        "rect": [0.2037, 0.76094, 0.59259, 0.08418]
+      },
+      "title": "Corollary 2.2",
+      "sha256": "18354181a861f4749a69485af51c987cfde95564956b101f51ffe2762fa5bd99",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1007/s00222-007-0087-5",
+        "URL": "https://arxiv.org/abs/0705.1954v2",
+        "author": [
+          {
+            "family": "Ghioca",
+            "given": "Dragos"
+          },
+          {
+            "family": "Tucker",
+            "given": "Thomas J."
+          },
+          {
+            "family": "Zieve",
+            "given": "Michael E."
+          }
+        ],
+        "container-title": "Inventiones mathematicae",
+        "id": "arxiv-0705.1954v2",
+        "issued": {
+          "date-parts": [
+            [2008]
+          ]
+        },
+        "title": "Intersections of polynomial orbits, and a dynamical Mordell–Lang conjecture"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:0705.1954v2",
+        "openalex": "W2072754428"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 266047,
+          "physical_page_count": 20,
+          "region": "corollary-2.2@0",
+          "source_id": "arxiv-0705.1954v2"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "PaperLib.NumberField.GhiocaTuckerZieveSIntegralDecomp",
+        "module": "PaperLib.Dynamics.Polynomial.SIntegralDecomp"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NumberField.GhiocaTuckerZieveSIntegralDecomp",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L110-L117",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Dynamics/Polynomial/SIntegralDecomp.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 110,
+            "text": "@[expose] def GhiocaTuckerZieveSIntegralDecomp (K L : Type*) [Field K] [NumberField K] [Field L]\n    [Algebra K L] : Prop :=\n  ∃ ℋ : Finset L[X],\n    ∀ (S : Finset (FinitePlace K)) (F G : K[X]),\n      1 < F.natDegree → F.natDegree = G.natDegree →\n      {p : K × K | p.1 ∈ sIntegerSubring S ∧ p.2 ∈ sIntegerSubring S ∧\n        F.eval p.1 = G.eval p.2}.Infinite →\n      ∃ H ∈ ℋ, _root_.Polynomial.IsGTZDecomposableWith L F G H",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 7” (annotations/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/Convergence.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.iqnWitnessFun_def",
+        "module": "PaperLib.Optimization.FirstOrder.IncrementalQuasiNewton.Convergence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.iqnWitnessFun_def"
+          },
+          "destination": {
+            "fragment": "L1033-L1036"
+          },
+          "snippet": {
+            "line": 1033,
+            "text": "theorem iqnWitnessFun_def (i : Fin 2) (x : EuclideanSpace ℝ (Fin 2)) :\n    iqnWitnessFun i x =\n      if i = 0 then 2 * (x 0) ^ 2 + (3 / 2) * (x 1) ^ 2 + (1 - Real.cos (x 0)) + x 0\n      else (3 / 2) * (x 0) ^ 2 + 2 * (x 1) ^ 2 + (1 - Real.cos (x 1)) - x 0 := rfl",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

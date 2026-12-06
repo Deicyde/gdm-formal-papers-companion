@@ -1,0 +1,51 @@
+{
+  "id": "theorem-2",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Ye–Lim Factorization Theorem** (`[YeLim2016, Theorem 2]`): every diagonally `Matrix.unitaryGroup (Fin N)…” (annotations/PaperLib/Topology/Grassmannian/PrincipalOrbit.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.11438, 0.74411, 0.77124, 0.05387]
+      },
+      "title": "Theorem 2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.finiteGrassmannian.exists_eq_comp_ascendingPrincipalAngles_of_unitaryGroup_invariant",
+        "module": "PaperLib.Topology.Grassmannian.PrincipalOrbit"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.finiteGrassmannian.exists_eq_comp_ascendingPrincipalAngles_of_unitaryGroup_invariant"
+          },
+          "destination": {
+            "fragment": "L707-L727",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Topology/Grassmannian/PrincipalOrbit.lean"
+          },
+          "snippet": {
+            "line": 707,
+            "text": "theorem exists_eq_comp_ascendingPrincipalAngles_of_unitaryGroup_invariant\n    {α : Type*} [Nonempty α] (d : finiteGrassmannian 𝕜 r N → finiteGrassmannian 𝕜 r N → α)\n    (hd : ∀ (Q : Matrix.unitaryGroup (Fin N) 𝕜) (V W : finiteGrassmannian 𝕜 r N),\n      d (Q • V) (Q • W) = d V W) :\n    ∃ f : (Fin r → ℝ) → α, ∀ V W : finiteGrassmannian 𝕜 r N,\n      d V W = f (ascendingPrincipalAngles V W) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      }
+    }
+  }
+}

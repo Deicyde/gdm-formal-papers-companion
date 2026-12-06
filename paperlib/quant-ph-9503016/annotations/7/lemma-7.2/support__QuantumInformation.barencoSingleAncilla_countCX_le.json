@@ -1,0 +1,57 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 7.2 and Lemma 7.3 unitary correctness, ancilla invariance, gate-count bounds, and controlled-lifting semantics” (annotations/PaperLib/LinearAlgebra/QuantumInformation/BarencoDecomposition.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 18,
+        "rect": [0.14924, 0.59007, 0.71351, 0.04966]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7.2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 19,
+        "rect": [0.14924, 0.1069, 0.71242, 0.04798]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7.2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "QuantumInformation.barencoSingleAncilla_countCX_le",
+        "module": "PaperLib.LinearAlgebra.QuantumInformation.BarencoDecomposition"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumInformation.barencoSingleAncilla_countCX_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L546-L548"
+          },
+          "snippet": {
+            "line": 546,
+            "text": "theorem barencoSingleAncilla_countCX_le {n : ℕ} (C : Finset (Fin n)) (t b : Fin n) :\n    elemCountCX (barencoSingleAncilla C t b) ≤ 1 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

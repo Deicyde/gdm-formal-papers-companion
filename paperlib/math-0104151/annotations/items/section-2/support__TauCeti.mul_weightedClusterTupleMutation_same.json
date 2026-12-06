@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, eq. (2.2)” (annotations/PaperLib/Algebra/ClusterAlgebra/Seed.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.mul_weightedClusterTupleMutation_same",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Seed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.mul_weightedClusterTupleMutation_same",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L627-L631",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Seed.lean"
+          },
+          "snippet": {
+            "line": 627,
+            "text": "theorem mul_weightedClusterTupleMutation_same (pPos pNeg : F) {x : K → F} (B : Matrix K K ℤ)\n    {k : K} (hx : x k ≠ 0) :\n    x k * weightedClusterTupleMutation pPos pNeg x B k k =\n      weightedExchangeBinomial pPos pNeg x B k := by"
+          }
+        }
+      }
+    }
+  ]
+}

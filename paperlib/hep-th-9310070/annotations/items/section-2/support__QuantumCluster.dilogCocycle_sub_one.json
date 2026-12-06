@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "QuantumCluster.dilogCocycle_sub_one",
+        "module": "PaperLib.Algebra.ClusterAlgebra.QuantumSeed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumCluster.dilogCocycle_sub_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L257-L290"
+          },
+          "snippet": {
+            "line": 257,
+            "text": "theorem dilogCocycle_sub_one (hω : IsAlternatingForm ω) (v : Rˣ) {u₀ : Λ} (hu₀ : u₀ ≠ 0)\n    (s z : ℤ) :\n    dilogCocycle hω v hu₀ s (z - 1) =\n      dilogStepUnit hω v hu₀ s (-z) * dilogCocycle hω v hu₀ s z := by"
+          }
+        }
+      }
+    }
+  ]
+}

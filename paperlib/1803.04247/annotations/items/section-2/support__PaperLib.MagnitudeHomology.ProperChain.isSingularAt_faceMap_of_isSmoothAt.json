@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.ProperChain.isSingularAt_faceMap_of_isSmoothAt",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.ProperChain.isSingularAt_faceMap_of_isSmoothAt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1260-L1265"
+          },
+          "snippet": {
+            "line": 1260,
+            "text": "theorem ProperChain.isSingularAt_faceMap_of_isSmoothAt (γ : ProperChain X (n + 1))\n    {j : Fin (n + 2)} (hj : IsSmoothAt (γ : RawChain X (n + 1)) j) {k : Fin (n + 1)}\n    (hk : IsSingularAt (γ : RawChain X (n + 1)) (j.succAbove k)) :\n    IsSingularAt (faceMap j (γ : RawChain X (n + 1))) k := by"
+          }
+        }
+      }
+    }
+  ]
+}

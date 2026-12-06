@@ -1,0 +1,54 @@
+{
+  "id": "theorem-9.23",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…O'Donnell Thm. 9.23]: if `p` has degree at most `d`, positive variance `Var(p)…” (annotations/PaperLib/Combinatorics/BooleanFunction/MultilinearInvariance.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 263,
+        "rect": [0.20261, 0.2096, 0.59586, 0.07492]
+      },
+      "title": "Theorem 9.23",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-9.23@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.BooleanFunction.bonami_beckner_tail_bound",
+        "module": "PaperLib.Combinatorics.BooleanFunction.MultilinearInvariance"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.BooleanFunction.bonami_beckner_tail_bound",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L238-L252",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/BooleanFunction/MultilinearInvariance.lean"
+          },
+          "snippet": {
+            "line": 238,
+            "text": "theorem bonami_beckner_tail_bound {d : ℕ} {p : (ι → Bool) → ℝ}\n    (hp : ∀ S : Finset ι, d < S.card → fourierCoeff p S = 0) (hV : 0 < cubeVariance p)\n    {t : ℝ} (ht : Real.sqrt (2 * Real.exp 1) ^ d ≤ t) :\n    (dens {x : ι → Bool | t * Real.sqrt (cubeVariance p) ≤ |p x - 𝔼 y : ι → Bool, p y|} : ℝ) ≤\n      Real.exp (-((d : ℝ) / (2 * Real.exp 1) * t ^ (2 / (d : ℝ)))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [263]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

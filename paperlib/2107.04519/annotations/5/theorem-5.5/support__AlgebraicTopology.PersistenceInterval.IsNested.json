@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 5.5: persistence intervals, barcode order, strict nesting, interval decompositions, associated matrices, and block functions” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/PersistenceBarcode.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicTopology.PersistenceInterval.IsNested",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.PersistenceBarcode"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicTopology.PersistenceInterval.IsNested",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L402-L403"
+          },
+          "snippet": {
+            "line": 402,
+            "text": "def IsNested (I₁ I₂ : PersistenceInterval) : Prop :=\n  I₁ ≠ I₂ ∧ I₁.birth ≤ I₂.birth ∧ I₂.right ≤ I₁.right"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

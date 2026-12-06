@@ -1,0 +1,51 @@
+{
+  "note": "GDM's annotation note says: “…Yuan 2008, Theorem 2.2).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/YuanSiuInequality.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.11438, 0.7702, 0.77124, 0.14478]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.11438, 0.61953, 0.77124, 0.12121]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.AdelicSectionVolume.arakelovVol_sub_ge_yuanSiu_of_iterated_quotient",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.YuanSiuInequality"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.AdelicSectionVolume.arakelovVol_sub_ge_yuanSiu_of_iterated_quotient"
+          },
+          "destination": {
+            "fragment": "L115-L182",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/YuanSiuInequality.lean"
+          },
+          "snippet": {
+            "line": 115,
+            "text": "theorem arakelovVol_sub_ge_yuanSiu_of_iterated_quotient\n    {A : Type*} [CommRing A] (d : ℕ)\n    (R_A R_diff : AdelicGradedSectionRing A)\n    (chain : ℕ → ℕ → AdelicGradedSectionRing A)\n    (hchain_zero : ∀ᶠ m in atTop, chain m 0 = R_A)\n    (hchain_end : ∀ᶠ m in atTop, chain m m = R_diff)\n    (Q : ℕ → ℕ → Type*) [∀ m j, AddCommGroup (Q m j)]\n    (ι : ∀ m j : ℕ, j < m → (chain m (j + 1)).sections m →+ (chain m j).sections m)\n    (res : ∀ m j : ℕ, j < m → (chain m j).sections m →+ Q m j)\n    (h_ker : ∀ m j (hj : j < m) (u : (chain m j).sections m),\n      res m j hj u = 0 → u ∈ Set.range (ι m j hj))\n    (S_Q : ∀ m j : ℕ, j < m → Finset (Q m j))\n    (h_img : ∀ m j (hj : j < m) (u : (chain m j).sections m),\n      (u : A) ∈ (chain m j).smallSections m → res m j hj u ∈ S_Q m j hj)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

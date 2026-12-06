@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 1 (Logarithmic-randomness class PCP_{c,s}[O(log n), q])” (annotations/PaperLib/Computability/ProbabilisticProof/PCPVerifier.jsonl, line 6) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.InLogPCP",
+        "module": "PaperLib.Computability.ProbabilisticProof.PCPVerifier"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.InLogPCP",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L446-L447"
+          },
+          "snippet": {
+            "line": 446,
+            "text": "def InLogPCP {α αΓ : Type} (ea : α → List αΓ) (q : ℕ) (c s : ℝ) (L : Set α) : Prop :=\n  ∃ C : ℕ, InPCP ea (fun n ↦ C * Nat.log 2 n + C) q c s L"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1205.2050v2",
+    "version": "v2",
+    "sha256": "0cc5b1b141c1ebf85568a14bc8f7b959297b8cd98c65f86db92f668fc65d4b7e",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1093/imrn/rnt075",
+      "URL": "https://arxiv.org/abs/1205.2050v2",
+      "author": [
+        {
+          "family": "Brüstle",
+          "given": "Thomas"
+        },
+        {
+          "family": "Dupont",
+          "given": "Grégoire"
+        },
+        {
+          "family": "Pérotin",
+          "given": "Matthieu"
+        }
+      ],
+      "container-title": "International Mathematics Research Notices",
+      "id": "arxiv-1205.2050v2",
+      "issued": {
+        "date-parts": [
+          [2013]
+        ]
+      },
+      "title": "On Maximal Green Sequences"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1205.2050v2",
+      "openalex": "W2963315318"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 417015,
+        "physical_page_count": 26,
+        "source_id": "arxiv-1205.2050v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Reddening.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (number)"
+      }
+    }
+  }
+}

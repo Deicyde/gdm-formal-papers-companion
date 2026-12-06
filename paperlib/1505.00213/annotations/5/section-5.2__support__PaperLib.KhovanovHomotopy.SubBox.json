@@ -1,0 +1,54 @@
+{
+  "id": "section-5.2",
+  "kind": "section",
+  "note": "GDM's docstring says: “…Lawson–Lipshitz–Sarkar 2020, §5.2).” (annotations/PaperLib/KnotTheory/Khovanov/BoxRealization.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 44,
+        "rect": [0.11438, 0.77525, 0.77124, 0.01431]
+      },
+      "title": "Section 5.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-5.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.KhovanovHomotopy.SubBox",
+        "module": "PaperLib.KnotTheory.Khovanov.BoxRealization"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.KhovanovHomotopy.SubBox",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L71-L81",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/KnotTheory/Khovanov/BoxRealization.lean"
+          },
+          "snippet": {
+            "line": 71,
+            "text": "structure SubBox (k : ℕ) : Type where\n  /-- Lower endpoint in each coordinate. -/\n  lo : Fin k → ℝ\n  /-- Upper endpoint in each coordinate. -/\n  hi : Fin k → ℝ\n  /-- Lower endpoints are nonnegative. -/\n  lo_nonneg : ∀ r, 0 ≤ lo r\n  /-- Sub-boxes have strictly positive width in every coordinate. -/\n  lo_lt_hi : ∀ r, lo r < hi r\n  /-- Upper endpoints are at most `1`. -/\n  hi_le_one : ∀ r, hi r ≤ 1"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [44]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (section heading)"
+      }
+    }
+  }
+}

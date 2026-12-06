@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 4.4” (annotations/PaperLib/ModelTheory/Algebra/DefectlessInvariance.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.FirstOrder.ValuedField.isDefectless_iff_forall_defectlessSimpleSentence",
+        "module": "PaperLib.ModelTheory.Algebra.DefectlessInvariance"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.FirstOrder.ValuedField.isDefectless_iff_forall_defectlessSimpleSentence",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1001-L1065",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/ModelTheory/Algebra/DefectlessInvariance.lean"
+          },
+          "snippet": {
+            "line": 1001,
+            "text": "theorem isDefectless_iff_forall_defectlessSimpleSentence {K : Type u} [_root_.Field K]\n    [PerfectField K] (A : ValuationSubring K) [HenselianLocalRing A] :\n    A.IsDefectless ↔\n      ∀ n : ℕ, 0 < n →\n        @Language.Sentence.Realize _ K (valStructure A) (defectlessSimpleSentence n) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

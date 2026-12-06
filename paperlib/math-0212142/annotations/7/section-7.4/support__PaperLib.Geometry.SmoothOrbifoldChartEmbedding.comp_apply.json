@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Geometry.SmoothOrbifoldChartEmbedding.comp_apply",
+        "module": "PaperLib.Geometry.Orbifold.Bundle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Geometry.SmoothOrbifoldChartEmbedding.comp_apply"
+          },
+          "destination": {
+            "fragment": "L247-L251"
+          },
+          "snippet": {
+            "line": 247,
+            "text": "theorem comp_apply {C₃ : OrbifoldChart.{u, v₃} X dim₃}\n    (g : SmoothOrbifoldChartEmbedding C₂ C₃) (f : SmoothOrbifoldChartEmbedding C₁ C₂)\n    (x : C₁.chartSet) :\n    (g.comp f) x = g (f x) :="
+          }
+        }
+      }
+    }
+  ]
+}

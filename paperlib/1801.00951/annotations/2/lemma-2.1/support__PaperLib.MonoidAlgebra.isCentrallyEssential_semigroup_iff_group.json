@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MonoidAlgebra.isCentrallyEssential_semigroup_iff_group",
+        "module": "PaperLib.RingTheory.Noncommutative.CentrallyEssential.GroupAlgebra"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MonoidAlgebra.isCentrallyEssential_semigroup_iff_group"
+          },
+          "destination": {
+            "fragment": "L797-L853"
+          },
+          "snippet": {
+            "line": 797,
+            "text": "theorem isCentrallyEssential_semigroup_iff_group {F S G : Type*} [Field F] [Semigroup S]\n    [Group G] {ι : S →ₙ* G}\n    (hι : Semigroup.IsRightGroupOfFractions ι)\n    (hZ : ∀ g : G, ∃ s : S, ∃ z ∈ Subsemigroup.center S, g = ι s * (ι z)⁻¹) :\n    NonUnitalRing.IsCentrallyEssential (MonoidAlgebra F S) ↔\n      NonUnitalRing.IsCentrallyEssential (MonoidAlgebra F G) := by"
+          }
+        }
+      }
+    }
+  ]
+}

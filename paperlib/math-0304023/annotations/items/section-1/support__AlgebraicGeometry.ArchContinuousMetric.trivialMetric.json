@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation note says: “…Chambert-Loir 2006, Section 1).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArchContinuousMetric.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArchContinuousMetric.trivialMetric",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.ArchContinuousMetric"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArchContinuousMetric.trivialMetric",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L67-L91",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArchContinuousMetric.lean"
+          },
+          "snippet": {
+            "line": 67,
+            "text": "@[expose] noncomputable def trivialMetric (K : Type u) [NormedField K] (X : Scheme.{u})\n    [Scheme.Over X (Spec (.of K))] : ArchContinuousMetric K (InvertibleSheaf.trivial X) where\n  norm U s p :=\n    p.evalNorm U (show Γ(X, U) from (InvertibleSheaf.trivialObjIsoUnit X).hom.app U s)\n  norm_nonneg _ _ p := p.evalNorm_nonneg _ _\n  norm_of_notMem _ _ _ hp := Scheme.Analytification.evalNorm_of_notMem _ hp\n  norm_res {U V} h s p hp := by\n    have hnat : (show Γ(X, V) from (InvertibleSheaf.trivialObjIsoUnit X).hom.app V\n        ((InvertibleSheaf.trivial X).obj.presheaf.map (homOfLE h).op s)) =\n        X.presheaf.map (homOfLE h).op\n          (show Γ(X, U) from (InvertibleSheaf.trivialObjIsoUnit X).hom.app U s) :=\n      (InvertibleSheaf.trivialObjIsoUnit X).hom.mapPresheaf.naturality_apply (homOfLE h).op s\n    rw [hnat, Scheme.Analytification.evalNorm_res h _ hp]\n  norm_smul U r s p := by\n    have hsm : (show Γ(X, U) from (InvertibleSheaf.trivialObjIsoUnit X).hom.app U (r • s)) =\n        r * (show Γ(X, U) from (InvertibleSheaf.trivialObjIsoUnit X).hom.app U s) := by\n      rw [Scheme.Modules.Hom.app_smul]; rfl\n    rw [hsm, Scheme.Analytification.evalNorm_mul]\n  norm_pos_of_mem_nonvanishingLocus U s p hp := by\n    refine Scheme.Analytification.evalNorm_pos_of_mem_basicOpen _ ?_\n    rw [← Scheme.Modules.nonvanishingLocus_unit]\n    change p.toScheme ∈ (𝟙_ X.Modules).nonvanishingLocus\n      ((InvertibleSheaf.trivialObjIsoUnit X).hom.app U s)\n    rwa [Scheme.Modules.nonvanishingLocus_hom_app (InvertibleSheaf.trivialObjIsoUnit X) s]\n  continuousOn_norm U _ := Scheme.Analytification.continuousOn_evalNorm U _",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

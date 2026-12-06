@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Coven–Meyerowitz Lemma 2.1: $B = \\{0, 2\\} \\subseteq \\mathbb{Z}/12\\mathbb{Z}$ has `Int.fundamentalPeriod (ZMod.periodicComplement 12 B)…” (annotations/PaperLib/Combinatorics/IntegerTiling/Periodicity.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Int.exists_fundamentalPeriod_periodicComplement_eq_twelve",
+        "module": "PaperLib.Combinatorics.IntegerTiling.Periodicity"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Int.exists_fundamentalPeriod_periodicComplement_eq_twelve"
+          },
+          "destination": {
+            "fragment": "L774-L805"
+          },
+          "snippet": {
+            "line": 774,
+            "text": "theorem exists_fundamentalPeriod_periodicComplement_eq_twelve :\n    ∃ (A : Finset ℤ) (B : Finset (ZMod 12)),\n      (∀ a ∈ A, 0 ≤ a) ∧\n      AddSubgroup.IsComplement (A : Set ℤ) (ZMod.periodicComplement 12 B) ∧\n      fundamentalPeriod (ZMod.periodicComplement 12 B) = 12 ∧\n      Polynomial.cyclotomic 2 ℤ ∣ maskPoly A ∧\n      Polynomial.cyclotomic 3 ℤ ∣ maskPoly A ∧\n      2 ∣ fundamentalPeriod (ZMod.periodicComplement 12 B) ∧\n      3 ∣ fundamentalPeriod (ZMod.periodicComplement 12 B) := by"
+          }
+        }
+      }
+    }
+  ]
+}

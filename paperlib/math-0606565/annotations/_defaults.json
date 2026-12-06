@@ -1,0 +1,83 @@
+{
+  "id": "lemma-2.1",
+  "kind": "lemma",
+  "note": "GDM's annotation note says: “…Hillar–Windfeldt Lemma 2.1 (`dim_F (F[X]/I)…” (annotations/PaperLib/RingTheory/Nullstellensatz/ZeroDimensional.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0606565v4",
+    "version": "v4",
+    "location": {
+      "page": 5,
+      "rect": [0.2037, 0.71465, 0.59259, 0.08165]
+    },
+    "title": "Lemma 2.1",
+    "sha256": "c89a68d3c3d40083083acbfbfcf4cd3e9959b19f906e3c382e139d32803e2043",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/j.jctb.2007.08.004",
+      "URL": "https://arxiv.org/abs/math/0606565v4",
+      "author": [
+        {
+          "family": "Hillar",
+          "given": "Christopher J."
+        },
+        {
+          "family": "Windfeldt",
+          "given": "Troels"
+        }
+      ],
+      "container-title": "Journal of Combinatorial Theory, Series B",
+      "id": "arxiv-math-0606565v4",
+      "issued": {
+        "date-parts": [
+          [2007]
+        ]
+      },
+      "title": "Algebraic characterization of uniquely vertex colorable graphs"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0606565v4",
+      "openalex": "W2153918277"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 231679,
+        "physical_page_count": 15,
+        "region": "lemma-2.1@0",
+        "source_id": "arxiv-math-0606565v4"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/Nullstellensatz/ZeroDimensional.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

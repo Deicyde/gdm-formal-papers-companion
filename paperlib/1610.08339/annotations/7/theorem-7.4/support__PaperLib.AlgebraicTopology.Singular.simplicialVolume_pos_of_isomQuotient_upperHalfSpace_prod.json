@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicTopology.Singular.simplicialVolume_pos_of_isomQuotient_upperHalfSpace_prod",
+        "module": "PaperLib.AlgebraicTopology.Singular.LocallySymmetricVolume"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicTopology.Singular.simplicialVolume_pos_of_isomQuotient_upperHalfSpace_prod"
+          },
+          "destination": {
+            "fragment": "L723-L769"
+          },
+          "snippet": {
+            "line": 723,
+            "text": "theorem simplicialVolume_pos_of_isomQuotient_upperHalfSpace_prod\n    {E H₁ H₂ M : Type} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]\n    [NormedAddCommGroup H₁] [InnerProductSpace ℝ H₁] [FiniteDimensional ℝ H₁]\n    [NormedAddCommGroup H₂] [InnerProductSpace ℝ H₂] [FiniteDimensional ℝ H₂]\n    [TopologicalSpace M] [T2Space M] [CompactSpace M] [ConnectedSpace M] [ChartedSpace E M]\n    {n : ℕ} (hn : 2 ≤ n) (hE : Module.finrank ℝ E = n)\n    (hH₁ : 1 ≤ Module.finrank ℝ H₁) (hH₂ : 1 ≤ Module.finrank ℝ H₂)\n    (hdim : Module.finrank ℝ H₁ + 1 + (Module.finrank ℝ H₂ + 1) = n)\n    (oM : TauCeti.HomologicalOrientation M E n)\n    (Γ : Subgroup (TauCeti.Isom\n      (𝓘(ℝ, WithLp 2 (H₁ × ℝ)).prod 𝓘(ℝ, WithLp 2 (H₂ × ℝ)))\n      (TauCeti.UpperHalfSpace H₁ × TauCeti.UpperHalfSpace H₂)))\n    [ProperlyDiscontinuousSMul Γ (TauCeti.UpperHalfSpace H₁ × TauCeti.UpperHalfSpace H₂)]\n    [IsCancelSMul Γ (TauCeti.UpperHalfSpace H₁ × TauCeti.UpperHalfSpace H₂)]\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Elder–Lafrenière–McNicholas–Striker–Welch (2024, Theorem 2.20)…” (annotations/PaperLib/Order/Interval/IntervalClosedSet.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Order.IntervalClosedSet.elmswGlobalRow",
+        "module": "PaperLib.Order.Interval.IntervalClosedSet"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Order.IntervalClosedSet.elmswGlobalRow",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L722-L728"
+          },
+          "snippet": {
+            "line": 722,
+            "text": "def elmswGlobalRow [Preorder P] (I : IntervalClosedSet P) : Set P :=\n  incomparableSet (I : Set P) ∪\n    ((lowerClosure (incomparableIn (I : Set P) (ceiling (I : Set P))) : Set P) \\\n      ((I : Set P) ∪ (lowerClosure (ceiling (I : Set P)) : Set P))) ∪\n    ((lowerClosure (ceiling (I : Set P)) : Set P) \\\n      (lowerClosure (minElements (I : Set P) ∩ (lowerClosure (ceiling (I : Set P)) : Set P)) :\n        Set P))"
+          }
+        }
+      }
+    }
+  ]
+}

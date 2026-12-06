@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PowerSemigroup.restrictFinMulEquiv",
+        "module": "PaperLib.Algebra.Group.Pointwise.PowerMonoid.FinitaryRestriction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PowerSemigroup.restrictFinMulEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L546-L561"
+          },
+          "snippet": {
+            "line": 546,
+            "text": "def restrictFinMulEquiv {H K : Type*} [CommSemigroup H] [IsCancelMul H]\n    [CommSemigroup K] [IsCancelMul K] (f : PowerSemigroup H ≃* PowerSemigroup K) :\n    FinPowerSemigroup H ≃* FinPowerSemigroup K where\n  toFun X := ⟨(f (FinPowerSemigroup.toPowerSemigroup X) : Set K),\n    (finite_map_iff_of_mulEquiv f _).mpr X.coe_finite,\n    (f (FinPowerSemigroup.toPowerSemigroup X)).coe_nonempty⟩\n  invFun Y := ⟨(f.symm (FinPowerSemigroup.toPowerSemigroup Y) : Set H),\n    (finite_map_iff_of_mulEquiv f.symm _).mpr Y.coe_finite,\n    (f.symm (FinPowerSemigroup.toPowerSemigroup Y)).coe_nonempty⟩\n  left_inv X := FinPowerSemigroup.toPowerSemigroup_injective (f.symm_apply_apply _)\n  right_inv Y := FinPowerSemigroup.toPowerSemigroup_injective (f.apply_symm_apply _)\n  map_mul' X₁ X₂ := FinPowerSemigroup.toPowerSemigroup_injective (by\n    change f (FinPowerSemigroup.toPowerSemigroup (X₁ * X₂)) =\n      f (FinPowerSemigroup.toPowerSemigroup X₁) *\n        f (FinPowerSemigroup.toPowerSemigroup X₂)\n    rw [map_mul, map_mul])"
+          }
+        }
+      }
+    }
+  ]
+}

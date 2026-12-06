@@ -1,0 +1,32 @@
+{
+  "note": "GDM's annotation names the part as: “Proposition 11: Weak triangle inequality for supercritical Hellinger integrals and Rényi divergences” (annotations/PaperLib/InformationTheory/Renyi/WeakTriangle.jsonl, line 3) GDM's annotation note says: “…Mironov (2017) Proposition 11 weak triangle inequality for supercritical Rényi divergences, together with concrete Bool witnesses demonstrating failure of the ordinary t…” (annotations/PaperLib/InformationTheory/Renyi/WeakTriangle.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.InformationTheory.exists_bool_renyiDiv_weakTriangle_strict",
+        "module": "PaperLib.InformationTheory.Renyi.WeakTriangle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.InformationTheory.exists_bool_renyiDiv_weakTriangle_strict"
+          },
+          "destination": {
+            "fragment": "L427-L490"
+          },
+          "snippet": {
+            "line": 427,
+            "text": "theorem exists_bool_renyiDiv_weakTriangle_strict :\n    ∃ P Q R : Measure Bool, IsProbabilityMeasure P ∧ IsProbabilityMeasure Q ∧\n      IsProbabilityMeasure R ∧\n      0 < renyiDiv (ENNReal.ofReal 2) P Q ∧\n      renyiDiv (ENNReal.ofReal 2) P Q <\n        ENNReal.ofReal ((2 - (2 : ℝ)⁻¹) / (2 - 1)) * renyiDiv (ENNReal.ofReal (2 * 2)) P R +\n          renyiDiv (ENNReal.ofReal (2 * (2 - (2 : ℝ)⁻¹))) R Q ∧\n      ENNReal.ofReal ((2 - (2 : ℝ)⁻¹) / (2 - 1)) * renyiDiv (ENNReal.ofReal (2 * 2)) P R +\n          renyiDiv (ENNReal.ofReal (2 * (2 - (2 : ℝ)⁻¹))) R Q < ∞ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note/title; box by printed label (label)"
+      }
+    }
+  }
+}

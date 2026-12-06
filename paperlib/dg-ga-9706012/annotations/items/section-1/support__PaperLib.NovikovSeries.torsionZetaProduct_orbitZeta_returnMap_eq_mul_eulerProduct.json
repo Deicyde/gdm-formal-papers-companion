@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.torsionZetaProduct_orbitZeta_returnMap_eq_mul_eulerProduct",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.torsionZetaProduct_orbitZeta_returnMap_eq_mul_eulerProduct",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L754-L759"
+          },
+          "snippet": {
+            "line": 754,
+            "text": "theorem torsionZetaProduct_orbitZeta_returnMap_eq_mul_eulerProduct :\n    torsionZetaProduct τ (orbitZeta K N γ (fun i k ↦ SignType.sign (1 - f i ^ k).det)) =\n      τ * eulerProduct γ hpos (fun i ↦ (-1) ^ ((f i).charpoly.roots.filter (· < -1)).card)\n        (fun i ↦ -(-1) ^ (((f i).charpoly.roots.filter (1 < ·)).card +\n          ((f i).charpoly.roots.filter (· < -1)).card)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

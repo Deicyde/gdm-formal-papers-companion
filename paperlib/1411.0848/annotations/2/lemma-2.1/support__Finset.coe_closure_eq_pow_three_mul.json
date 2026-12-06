@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Finset.coe_closure_eq_pow_three_mul",
+        "module": "PaperLib.GroupTheory.SubsetProduct.Eberhard"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Finset.coe_closure_eq_pow_three_mul"
+          },
+          "destination": {
+            "fragment": "L389-L399"
+          },
+          "snippet": {
+            "line": 389,
+            "text": "theorem coe_closure_eq_pow_three_mul {G : Type*} [Group G] [Fintype G] [DecidableEq G]\n    {A : Finset G} (h1 : (1 : G) ∈ A) (hsym : A⁻¹ = A) {r : ℕ}\n    (hr : Fintype.card G < (r + 1) * A.card) :\n    (Subgroup.closure (A : Set G) : Set G) = ((A ^ (3 * r) : Finset G) : Set G) := by"
+          }
+        }
+      }
+    }
+  ]
+}

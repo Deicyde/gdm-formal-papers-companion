@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.singularIndices",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.singularIndices",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L831-L832"
+          },
+          "snippet": {
+            "line": 831,
+            "text": "noncomputable def singularIndices (γ : RawChain X n) : Finset (Fin (n + 1)) := by\n  classical exact Finset.univ.filter (IsSingularAt γ)"
+          }
+        }
+      }
+    }
+  ]
+}

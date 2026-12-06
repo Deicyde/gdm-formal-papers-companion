@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Proposition 9.3, degree-2 interior-branch tree-extension reduction with leaf endpoint)” (annotations/PaperLib/Algebra/ClusterAlgebra/Deg2BranchZero.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.path_opposite_branches_disjoint",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Deg2BranchZero"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.path_opposite_branches_disjoint"
+          },
+          "destination": {
+            "fragment": "L282-L303",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Deg2BranchZero.lean"
+          },
+          "snippet": {
+            "line": 282,
+            "text": "theorem path_opposite_branches_disjoint {V : Type*} {T : SimpleGraph V} (hTree : T.IsTree)\n    {m : ℕ} (p : Fin (m + 1) → V) (hp_inj : Function.Injective p)\n    (hstep : ∀ i : Fin m, T.Adj (p i.castSucc) (p i.succ))\n    {i₁ i₂ : ℕ} (h1 : 0 < i₁) (h12 : i₁ ≤ i₂) (h2 : i₂ < m) (x : V)\n    (hx₁ : x ∈ treeBranch T (p ⟨i₁, by omega⟩) (p ⟨i₁ - 1, by omega⟩))\n    (hx₂ : x ∈ treeBranch T (p ⟨i₂, by omega⟩) (p ⟨i₂ + 1, by omega⟩)) : False := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

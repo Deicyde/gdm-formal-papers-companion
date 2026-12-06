@@ -1,0 +1,75 @@
+{
+  "id": "proposition-4.2",
+  "kind": "proposition",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1709.05949v3",
+    "version": "v3",
+    "location": {
+      "page": 14,
+      "rect": [0.14013, 0.20285, 0.72197, 0.47306]
+    },
+    "title": "Proposition 4.2",
+    "sha256": "f47c4158db9b5eecd51b37bc32382b0cef9a1be0765a87a222907175c88b0376",
+    "citation": {
+      "type": "chapter",
+      "DOI": "10.1017/9781108692397.003",
+      "URL": "https://arxiv.org/abs/1709.05949v3",
+      "author": [
+        {
+          "family": "Caprace",
+          "given": "Pierre-Emmanuel"
+        }
+      ],
+      "container-title": "Groups St Andrews 2017 in Birmingham",
+      "id": "arxiv-1709.05949v3",
+      "issued": {
+        "date-parts": [
+          [2019]
+        ]
+      },
+      "title": "Finite and infinite quotients of discrete and indiscrete groups"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1709.05949v3",
+      "openalex": "W2755076526"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 903433,
+        "physical_page_count": 54,
+        "region": "proposition-4.2@0",
+        "source_id": "arxiv-1709.05949v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [14]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

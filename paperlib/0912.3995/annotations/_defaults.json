@@ -1,0 +1,84 @@
+{
+  "kind": "lemma",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/0912.3995v4",
+    "version": "v4",
+    "sha256": "981a17a4d356ac79c19864440fa2d56bbece59057dbeddfa20609b470b741c29",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1109/tit.2011.2182033",
+      "URL": "https://arxiv.org/abs/0912.3995v4",
+      "author": [
+        {
+          "family": "Srinivas",
+          "given": "Niranjan"
+        },
+        {
+          "family": "Krause",
+          "given": "Andreas"
+        },
+        {
+          "family": "Kakade",
+          "given": "Sham M."
+        },
+        {
+          "family": "Seeger",
+          "given": "Matthias"
+        }
+      ],
+      "container-title": "IEEE Transactions on Information Theory",
+      "id": "arxiv-0912.3995v4",
+      "issued": {
+        "date-parts": [
+          [2012]
+        ]
+      },
+      "title": "Information-Theoretic Regret Bounds for Gaussian Process Optimization in the Bandit Setting"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:0912.3995v4",
+      "openalex": "W2951665052"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 735139,
+        "physical_page_count": 17,
+        "source_id": "arxiv-0912.3995v4"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Statistics/GaussianProcess/InformationGain.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "section-9.2",
+  "kind": "section",
+  "note": "GDM's docstring says: “…O'Donnell Sec. 9.2].” (annotations/PaperLib/Combinatorics/BooleanFunction/MultilinearInvariance.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 252,
+        "rect": [0.2037, 0.80051, 0.59586, 0.01599]
+      },
+      "title": "Section 9.2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-9.2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.BooleanFunction.bonami_beckner_two_four_noise",
+        "module": "PaperLib.Combinatorics.BooleanFunction.MultilinearInvariance"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.BooleanFunction.bonami_beckner_two_four_noise",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L207-L209",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/BooleanFunction/MultilinearInvariance.lean"
+          },
+          "snippet": {
+            "line": 207,
+            "text": "theorem bonami_beckner_two_four_noise (p : (ι → Bool) → ℝ) :\n    𝔼 x : ι → Bool, noiseOp (Real.sqrt 3)⁻¹ p x ^ 4 ≤ (𝔼 x : ι → Bool, p x ^ 2) ^ 2 :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [252]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (section heading)"
+      }
+    }
+  }
+}

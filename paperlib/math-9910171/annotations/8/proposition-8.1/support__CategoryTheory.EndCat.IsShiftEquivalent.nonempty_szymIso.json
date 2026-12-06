@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "CategoryTheory.EndCat.IsShiftEquivalent.nonempty_szymIso",
+        "module": "PaperLib.CategoryTheory.Localization.Szymczak"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "CategoryTheory.EndCat.IsShiftEquivalent.nonempty_szymIso",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L403-L406"
+          },
+          "snippet": {
+            "line": 403,
+            "text": "theorem nonempty_szymIso {X Y : EndCat C} (h : IsShiftEquivalent X Y) :\n    Nonempty (SzymCat.of X ≅ SzymCat.of Y) :="
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 1” (annotations/PaperLib/Combinatorics/SpectralGraph/TranspositionQuadraticSegment.jsonl, line 1) GDM's annotation note says: “Kravchuk (2024) Lemma 1 first-row prepending and dropping identities for Young-diagram total cell content.” (annotations/PaperLib/Combinatorics/SpectralGraph/TranspositionQuadraticSegment.jsonl, line 1) GDM's docstring says: “…A. Kravchuk, 2024, Lemma 1): if $\\mu \\vdash m$ has first row at most $\\ell$ with $\\ell \\ge 1$, then prepending a row of length $\\ell$ produces a partition $\\lambda \\v…” (annotations/PaperLib/Combinatorics/SpectralGraph/TranspositionQuadraticSegment.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Nat.Partition.exists_prepend_row_totalContent",
+        "module": "PaperLib.Combinatorics.SpectralGraph.TranspositionQuadraticSegment"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Nat.Partition.exists_prepend_row_totalContent"
+          },
+          "destination": {
+            "fragment": "L92-L170"
+          },
+          "snippet": {
+            "line": 92,
+            "text": "theorem exists_prepend_row_totalContent {m l : ℕ} (hl : 1 ≤ l) (μ : m.Partition)\n    (hrow : (YoungDiagram.ofPartition μ).rowLen 0 ≤ l) :\n    ∃ lam : (l + m).Partition,\n      (YoungDiagram.ofPartition lam).rowLens = l :: (YoungDiagram.ofPartition μ).rowLens ∧\n        lam.totalContent = μ.totalContent + (l.choose 2 : ℤ) - (m : ℤ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

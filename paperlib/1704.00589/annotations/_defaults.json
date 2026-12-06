@@ -1,0 +1,86 @@
+{
+  "id": "lemma-5.4",
+  "kind": "lemma",
+  "note": "GDM's annotation note says: “Bichon–Franz–Gerhold splitting characterization (Lemma 5.4): a 2-cocycle class [Phi] in H^2(A, _chi k_varepsilon)…” (annotations/PaperLib/RingTheory/HochschildCohomology/BimoduleComplex.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1704.00589v2",
+    "version": "v2",
+    "location": {
+      "page": 13,
+      "rect": [0.11771, 0.3658, 0.7657, 0.13064]
+    },
+    "title": "Lemma 5.4",
+    "sha256": "fecfba6b2847ccdb5b33c8b6065f8999cb3a1d4a4cce989b6dec689351c804a0",
+    "citation": {
+      "type": "article",
+      "DOI": "10.48550/arxiv.1704.00589",
+      "URL": "https://arxiv.org/abs/1704.00589v2",
+      "author": [
+        {
+          "family": "Bichon",
+          "given": "Julien"
+        },
+        {
+          "family": "Franz",
+          "given": "Uwe"
+        },
+        {
+          "family": "Gerhold",
+          "given": "Malte"
+        }
+      ],
+      "id": "arxiv-1704.00589v2",
+      "issued": {
+        "date-parts": [
+          [2017]
+        ]
+      },
+      "title": "Homological properties of quantum permutation algebras"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1704.00589v2",
+      "openalex": "W2604615109"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 250628,
+        "physical_page_count": 17,
+        "region": "lemma-5.4@0",
+        "source_id": "arxiv-1704.00589v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/HochschildCohomology/BimoduleComplex.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [13]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

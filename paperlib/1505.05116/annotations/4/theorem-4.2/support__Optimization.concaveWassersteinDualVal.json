@@ -1,0 +1,28 @@
+{
+  "note": "GDM's docstring says: “…Esfahani–Kuhn (2018) Theorem 4.2 for a finite-max concave loss `l ξ = sup_k lk k ξ` over support `Ξ`, empirical samples `ζ`, and 1-Wasserstein radius `δ`.” (annotations/PaperLib/Optimization/WassersteinDRO/ConcaveDuality.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.concaveWassersteinDualVal",
+        "module": "PaperLib.Optimization.WassersteinDRO.ConcaveDuality"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.concaveWassersteinDualVal",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L769-L777"
+          },
+          "snippet": {
+            "line": 769,
+            "text": "def concaveWassersteinDualVal {m N K : ℕ} {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    (e : E ≃ₗ[ℝ] (Fin m → ℝ)) (Ξ : Set (Fin m → ℝ)) (ζ : Fin N → (Fin m → ℝ))\n    (δ : ℝ) (lk : Fin K → (Fin m → ℝ) → EReal) : ℝ :=\n  sInf {v : ℝ | ∃ (lam : ℝ) (s : Fin N → ℝ) (z : Fin N → Fin K → Fin m → ℝ),\n    v = lam * δ + (N : ℝ)⁻¹ * ∑ i, s i ∧\n    0 ≤ lam ∧\n    (∀ i k, ‖coordDotFunctional e (z i k)‖ ≤ lam) ∧\n    (∀ i k, ∀ ξ ∈ Ξ,\n      ((z i k ⬝ᵥ ξ : ℝ) : EReal) + lk k ξ - ((z i k ⬝ᵥ ζ i : ℝ) : EReal) ≤ (s i : EReal))}",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

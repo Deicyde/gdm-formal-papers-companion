@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.disjoint_vadd_neg_supportFaceSet_of_unique_normal",
+        "module": "PaperLib.Analysis.Fourier.SpectralMeasure.WeakTilingPolytope"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.disjoint_vadd_neg_supportFaceSet_of_unique_normal"
+          },
+          "destination": {
+            "fragment": "L516-L545"
+          },
+          "snippet": {
+            "line": 516,
+            "text": "theorem disjoint_vadd_neg_supportFaceSet_of_unique_normal {E : Type*}\n    [SeminormedAddCommGroup E] [InnerProductSpace ℝ E] {Ω : Set E} {x₁ x₂ u₁ u₂ : E}\n    (hx₁ : x₁ ∈ Ω) (hx₂ : x₂ ∈ Ω)\n    (hu₁_norm : ‖u₁‖ = 1) (hu₁_mem : u₁ ∈ _root_.Convex.normalCone Ω {x₁})\n    (hu₂_uniq : ∀ v : E, ‖v‖ = 1 → v ∈ _root_.Convex.normalCone Ω {x₂} → v = u₂)\n    (hne : u₁ ≠ u₂) :\n    Disjoint (x₁ +ᵥ (-_root_.Convex.supportFaceSet Ω (-u₁)))\n      (x₂ +ᵥ (-_root_.Convex.supportFaceSet Ω (-u₂))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

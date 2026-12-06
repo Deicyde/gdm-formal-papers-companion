@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 6, Conjecture 6.11” (annotations/PaperLib/Algebra/ClusterAlgebra/Duality.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.det_gMatrix",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Duality"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.det_gMatrix",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L995-L1002"
+          },
+          "snippet": {
+            "line": 995,
+            "text": "theorem det_gMatrix {B₀ : Matrix K K ℤ} {d : K → ℤ}\n    (hB₀ : B₀.IsSkewSymmetrizer d) (w : List K) :\n    (gMatrix B₀ w).det = (-1 : ℤ) ^ w.length := by"
+          }
+        }
+      }
+    }
+  ]
+}

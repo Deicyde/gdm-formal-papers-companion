@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Pretentious.shortIntervalVariance_le_integral_dyadicDirichletPoly",
+        "module": "PaperLib.NumberTheory.Pretentious.MaynardTaoCore.MatomakiRadziwill"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Pretentious.shortIntervalVariance_le_integral_dyadicDirichletPoly"
+          },
+          "destination": {
+            "fragment": "L555-L602"
+          },
+          "snippet": {
+            "line": 555,
+            "text": "theorem shortIntervalVariance_le_integral_dyadicDirichletPoly\n    (f : ℕ → ℂ) {X δ Δ : ℝ} (hX : 1 ≤ X) (hδ : 0 < δ) (hδΔ : δ ≤ Δ) (hΔ : Real.exp Δ ≤ 2) :\n    shortIntervalVariance f X δ Δ ≤ (1 / (2 * Real.pi)) *\n      ∫ t : ℝ, ‖dyadicDirichletPoly f X t‖ ^ 2 * ‖shortIntervalKernelDiff δ Δ t‖ ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

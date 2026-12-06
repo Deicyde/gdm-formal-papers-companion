@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 7” (annotations/PaperLib/Optimization/FirstOrder/IncrementalQuasiNewton/Convergence.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.iqnWitnessHess_def",
+        "module": "PaperLib.Optimization.FirstOrder.IncrementalQuasiNewton.Convergence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.iqnWitnessHess_def"
+          },
+          "destination": {
+            "fragment": "L1069-L1072"
+          },
+          "snippet": {
+            "line": 1069,
+            "text": "theorem iqnWitnessHess_def (i : Fin 2) (x : EuclideanSpace ℝ (Fin 2)) :\n    iqnWitnessHess i x =\n      if i = 0 then Matrix.diagonal ![4 + Real.cos (x 0), 3]\n      else Matrix.diagonal ![3, 4 + Real.cos (x 1)] := rfl",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

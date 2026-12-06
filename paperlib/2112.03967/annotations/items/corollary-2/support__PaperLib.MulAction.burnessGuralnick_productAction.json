@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…T. C. Burness and R. M. Guralnick, *Fixed point ratios for finite primitive groups and applications*, Adv. Math. **411** (2022), Paper No. 108778, Corollary 2 and Remark 2, p.…” (annotations/PaperLib/GroupTheory/FiniteSimpleGroup/FixedPointRatio/BurnessGuralnick.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MulAction.burnessGuralnick_productAction",
+        "module": "PaperLib.GroupTheory.FiniteSimpleGroup.FixedPointRatio.BurnessGuralnick"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MulAction.burnessGuralnick_productAction",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L414-L462"
+          },
+          "snippet": {
+            "line": 414,
+            "text": "theorem burnessGuralnick_productAction\n    {G : Type u} {Ω : Type v} [Group G] [Finite G] [_root_.MulAction G Ω] [FaithfulSMul G Ω]\n    [Finite Ω] (hprim : IsPreprimitive G Ω) {p : ℕ} (hp : p.Prime) {x : G} (hx : orderOf x = p) :\n    fixedPointRatio G Ω x ≤ 1 / Real.sqrt ((p : ℝ) + 1) ∨ IsAltProductAction G Ω := by"
+          }
+        }
+      }
+    }
+  ]
+}

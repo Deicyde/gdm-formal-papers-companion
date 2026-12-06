@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Reed–Wood Lemma 3.2): for `1 ≤ r`, `2 * 1 ^ 2 * r ^ 2 ≤ G.treewidth` implies `1 ≤ G.pumpkinVertexPack r`.” (annotations/PaperLib/Combinatorics/GraphMinor/TreewidthPartition.jsonl, line 5) GDM relates the paper to it by relatedMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.one_le_pumpkinVertexPack_of_two_mul_sq_le_treewidth",
+        "module": "PaperLib.Combinatorics.GraphMinor.TreewidthPartition"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.one_le_pumpkinVertexPack_of_two_mul_sq_le_treewidth"
+          },
+          "destination": {
+            "fragment": "L540-L549",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/GraphMinor/TreewidthPartition.lean"
+          },
+          "snippet": {
+            "line": 540,
+            "text": "theorem one_le_pumpkinVertexPack_of_two_mul_sq_le_treewidth [Finite V] (G : SimpleGraph V)\n    {r : ℕ} (hr : 1 ≤ r) (htw : 2 * 1 ^ 2 * r ^ 2 ≤ G.treewidth) :\n    1 ≤ G.pumpkinVertexPack r := by"
+          }
+        }
+      }
+    }
+  ]
+}

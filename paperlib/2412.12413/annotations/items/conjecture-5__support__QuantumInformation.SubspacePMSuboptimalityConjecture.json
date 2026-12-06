@@ -1,0 +1,90 @@
+{
+  "id": "conjecture-5",
+  "kind": "conjecture",
+  "note": "GDM's annotation names the part as: “Conjecture 5” (annotations/PaperLib/LinearAlgebra/QuantumInformation/SubspaceSuboptimality.jsonl, line 3) GDM's annotation note says: “…Senen-Cerda 2024, Conjecture 5)…” (annotations/PaperLib/LinearAlgebra/QuantumInformation/SubspaceSuboptimality.jsonl, line 3) GDM's docstring says: “…Senen-Cerda 2024, Conjecture 5): there exists a universal constant $C \\ge 1$ such that $R(n, r)…” (annotations/PaperLib/LinearAlgebra/QuantumInformation/SubspaceSuboptimality.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/2412.12413v1",
+      "version": "v1",
+      "location": {
+        "page": 19,
+        "rect": [0.13901, 0.83597, 0.72422, 0.01823]
+      },
+      "title": "Conjecture 5",
+      "sha256": "665950839097b9a41e4aa6d8689c2552ce59ff8418b3b449454b1db40c16fd3f",
+      "citation": {
+        "type": "article",
+        "DOI": "10.48550/arxiv.2412.12413",
+        "URL": "https://arxiv.org/abs/2412.12413v1",
+        "author": [
+          {
+            "family": "Senen-Cerda",
+            "given": "Albert"
+          }
+        ],
+        "id": "arxiv-2412.12413v1",
+        "issued": {
+          "date-parts": [
+            [2024]
+          ]
+        },
+        "title": "The suboptimality ratio of projective measurements restricted to low-rank subspaces"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:2412.12413v1",
+        "openalex": "W4405351892"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 941585,
+          "physical_page_count": 36,
+          "region": "conjecture-5@0",
+          "source_id": "arxiv-2412.12413v1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "QuantumInformation.SubspacePMSuboptimalityConjecture",
+        "module": "PaperLib.LinearAlgebra.QuantumInformation.SubspaceSuboptimality"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumInformation.SubspacePMSuboptimalityConjecture",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1395-L1396",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LinearAlgebra/QuantumInformation/SubspaceSuboptimality.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 1395,
+            "text": "def SubspacePMSuboptimalityConjecture : Prop :=\n  ∃ C : ℝ, 1 ≤ C ∧ ∀ n r : ℕ, 1 ≤ r → r ≤ n → subspaceSuboptimalityRatio n r ≤ C",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [19]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring/note/title; box by printed label (label)"
+      }
+    }
+  }
+}

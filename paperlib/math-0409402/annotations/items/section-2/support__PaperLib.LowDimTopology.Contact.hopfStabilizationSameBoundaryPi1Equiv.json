@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2 (stabilization does not change the manifold)” (annotations/PaperLib/LowDimTopology/Contact/BennequinGirouxOpenBook/OpenBookStabilization.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.LowDimTopology.Contact.hopfStabilizationSameBoundaryPi1Equiv",
+        "module": "PaperLib.LowDimTopology.Contact.BennequinGirouxOpenBook.OpenBookStabilization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.LowDimTopology.Contact.hopfStabilizationSameBoundaryPi1Equiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L759-L869"
+          },
+          "snippet": {
+            "line": 759,
+            "text": "def hopfStabilizationSameBoundaryPi1Equiv {g k : ℕ} (OB : AbstractOpenBook g k)\n    (s : HopfStabilizationSign) (w₀ : AnchoredWord (2 * g + k))\n    (h_disj : ∀ j : Fin k,\n      dehnTwistShear s\n          (TauCeti.KnotTheory.seifertIntersection OB.seifertMatrix *ᵥ\n            Multiplicative.toAdd (freeGroupAb (2 * g + k) w₀.toWord))\n          w₀ 0 (FreeGroup.map Fin.castSucc (OB.boundaryLoops j)) =\n        FreeGroup.map Fin.castSucc (OB.boundaryLoops j)) :\n    abstractOpenBookPi1 (hopfStabilizationSameBoundary OB s w₀ h_disj) ≃*\n      abstractOpenBookPi1 OB := by\n  let r := 2 * g + k\n  let OB' := hopfStabilizationSameBoundary OB s w₀ h_disj\n  let a := TauCeti.KnotTheory.seifertIntersection OB.seifertMatrix *ᵥ\n    Multiplicative.toAdd (freeGroupAb r w₀.toWord)\n  let w := OB.monodromy w₀.toWord * w₀.toWord⁻¹\n  let t : FreeGroup (Fin (r + 1)) := FreeGroup.of (Fin.last r)\n  let ε := s.selfLinking\n  let M := murasugiExtMonodromy OB.monodromy w\n  let T := dehnTwistShear s a w₀ 0\n  let ι : FreeGroup (Fin r) →* FreeGroup (Fin (r + 1)) := FreeGroup.map Fin.castSucc\n  let q : FreeGroup (Fin (2 * g + k)) →* abstractOpenBookPi1 OB :=\n    QuotientGroup.mk' (abstractOpenBookRelSubgroup OB)\n  let q' : FreeGroup (Fin (2 * g + (k + 1))) →* abstractOpenBookPi1 OB' :=\n    QuotientGroup.mk' (abstractOpenBookRelSubgroup OB')\n  have htw_last : OB'.boundaryTwists (Fin.last k) = t ^ ε := by\n    rw [hopfStabilizationSameBoundary_boundaryTwists]; exact Fin.lastCases_last\n  have htw_cast : ∀ j : Fin k,\n      OB'.boundaryTwists j.castSucc = t ^ ε * T (ι (OB.boundaryTwists j)) := fun j ↦ by\n    rw [hopfStabilizationSameBoundary_boundaryTwists]; exact Fin.lastCases_castSucc j\n  have ht_ker : t ∈ abstractOpenBookRelSubgroup OB' := by\n    have hpow : t ^ ε ∈ abstractOpenBookRelSubgroup OB' :=\n      Subgroup.subset_normalClosure (Or.inr ⟨Fin.last k, htw_last⟩)\n    cases s with\n    | pos =>\n      have hpos : t⁻¹ ∈ abstractOpenBookRelSubgroup OB' := by simpa [ε] using hpow\n      simpa using (abstractOpenBookRelSubgroup OB').inv_mem hpos\n    | neg => simpa [ε] using hpow\n  have : (abstractOpenBookRelSubgroup OB').Normal := abstractOpenBookRelSubgroup_normal OB'\n  have hqt : q' t = 1 := (QuotientGroup.eq_one_iff _).mpr ht_ker\n  have hq'_T : ∀ z : FreeGroup (Fin (r + 1)), q' (T z) = q' z :=\n    hom_dehnTwistShear_eq_of_last_eq_one q' hqt s a w₀ 0\n  have hι_le : abstractOpenBookRelSubgroup OB ≤ (abstractOpenBookRelSubgroup OB').comap ι := by\n    have : ((abstractOpenBookRelSubgroup OB').comap ι).Normal :=\n      (abstractOpenBookRelSubgroup_normal OB').comap ι\n    refine Subgroup.normalClosure_le_normal fun y hy ↦ ?_\n    change ι y ∈ abstractOpenBookRelSubgroup OB'\n    rcases hy with ⟨u, rfl⟩ | ⟨j, rfl⟩\n    · have hqrel : q' (OB'.monodromy (ι u) * (ι u)⁻¹) = 1 :=\n        (QuotientGroup.eq_one_iff _).mpr (Subgroup.subset_normalClosure (Or.inl ⟨ι u, rfl⟩))\n      have hqeq : q' (OB'.monodromy (ι u) * (ι u)⁻¹) = q' (ι (OB.monodromy u * u⁻¹)) := by\n        change q' (t ^ ε * T (M (ι u)) * (t ^ ε)⁻¹ * (ι u)⁻¹) = _\n        simp only [map_mul, map_inv, map_zpow, hqt, _root_.one_zpow, one_mul, inv_one, mul_one,\n          hq'_T, M, ι, murasugiExtMonodromy_castSucc]\n      rw [hqeq] at hqrel; exact (QuotientGroup.eq_one_iff _).mp hqrel\n    · have hqrel : q' (OB'.boundaryTwists j.castSucc) = 1 :=\n        (QuotientGroup.eq_one_iff _).mpr (Subgroup.subset_normalClosure (Or.inr ⟨j.castSucc, rfl⟩))\n      have hqeq : q' (OB'.boundaryTwists j.castSucc) = q' (ι (OB.boundaryTwists j)) := by\n        rw [htw_cast j]; simp [map_mul, map_zpow, hqt, hq'_T]\n      rw [hqeq] at hqrel; exact (QuotientGroup.eq_one_iff _).mp hqrel\n  have hp_le :\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

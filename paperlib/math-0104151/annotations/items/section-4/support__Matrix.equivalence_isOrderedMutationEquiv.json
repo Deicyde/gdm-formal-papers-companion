@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 4” (annotations/PaperLib/Algebra/ClusterAlgebra/OrderedMutation.jsonl, line 4) GDM relates the paper to it by broadMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Matrix.equivalence_isOrderedMutationEquiv",
+        "module": "PaperLib.Algebra.ClusterAlgebra.OrderedMutation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Matrix.equivalence_isOrderedMutationEquiv",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L331-L333",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/OrderedMutation.lean"
+          },
+          "snippet": {
+            "line": 331,
+            "text": "theorem equivalence_isOrderedMutationEquiv :\n    Equivalence (IsOrderedMutationEquiv (K := K) (R := R)) :="
+          }
+        }
+      }
+    }
+  ]
+}

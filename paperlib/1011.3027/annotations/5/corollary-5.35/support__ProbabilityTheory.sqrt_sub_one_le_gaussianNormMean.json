@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Vershynin 2012, Corollary 5.35).” (annotations/PaperLib/Statistics/HighDimensional/GaussianSingularValues.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.sqrt_sub_one_le_gaussianNormMean",
+        "module": "PaperLib.Statistics.HighDimensional.GaussianSingularValues"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.sqrt_sub_one_le_gaussianNormMean"
+          },
+          "destination": {
+            "fragment": "L244-L258"
+          },
+          "snippet": {
+            "line": 244,
+            "text": "theorem sqrt_sub_one_le_gaussianNormMean (k : ℕ) (hk : 1 ≤ k) :\n    Real.sqrt ((k : ℝ) - 1) ≤ gaussianNormMean k := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

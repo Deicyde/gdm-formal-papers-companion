@@ -1,0 +1,76 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1703.02930v3",
+    "version": "v3",
+    "sha256": "0939bf61d8ea81b9167a3e958ca3864af5c25874710f7b03bfc0d76248bab643",
+    "citation": {
+      "type": "article",
+      "DOI": "10.48550/arxiv.1703.02930",
+      "URL": "https://arxiv.org/abs/1703.02930v3",
+      "author": [
+        {
+          "family": "Bartlett",
+          "given": "Peter L."
+        },
+        {
+          "family": "Harvey",
+          "given": "Nick"
+        },
+        {
+          "family": "Liaw",
+          "given": "Christopher"
+        },
+        {
+          "family": "Mehrabian",
+          "given": "Abbas"
+        }
+      ],
+      "id": "arxiv-1703.02930v3",
+      "issued": {
+        "date-parts": [
+          [2017]
+        ]
+      },
+      "title": "Nearly-tight VC-dimension and pseudodimension bounds for piecewise linear neural networks"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1703.02930v3",
+      "openalex": "W2800415562"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 445055,
+        "physical_page_count": 16,
+        "source_id": "arxiv-1703.02930v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumericalAnalysis/NeuralNetwork/PseudoDimension.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

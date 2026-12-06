@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.StrandsAlgebra.matchedSummand_eq_bot_of_card_image_lt",
+        "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.StrandsAlgebra.matchedSummand_eq_bot_of_card_image_lt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L128-L131"
+          },
+          "snippet": {
+            "line": 128,
+            "text": "theorem matchedSummand_eq_bot_of_card_image_lt {k : ℕ} (hk : #(univ.image M) < k) :\n    matchedSummand R M k = ⊥ :="
+          }
+        }
+      }
+    }
+  ]
+}

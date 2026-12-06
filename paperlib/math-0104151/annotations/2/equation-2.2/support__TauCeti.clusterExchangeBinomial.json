@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, eq. (2.2)” (annotations/PaperLib/Algebra/ClusterAlgebra/Seed.jsonl, line 1) GDM relates the paper to it by broadMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.clusterExchangeBinomial",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Seed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.clusterExchangeBinomial",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L120-L121"
+          },
+          "snippet": {
+            "line": 120,
+            "text": "def clusterExchangeBinomial (x : K → F) (B : Matrix K K ℤ) (k : K) : F :=\n  clusterPosMonomial x B k + clusterNegMonomial x B k"
+          }
+        }
+      }
+    }
+  ]
+}

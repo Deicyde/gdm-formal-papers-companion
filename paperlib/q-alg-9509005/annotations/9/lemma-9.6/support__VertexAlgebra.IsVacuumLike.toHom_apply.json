@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.IsVacuumLike.toHom_apply",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.IsVacuumLike.toHom_apply",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L504-L505"
+          },
+          "snippet": {
+            "line": 504,
+            "text": "@[simp, grind =] theorem toHom_apply (hω : A.IsConformalVector ω c) (hρ : IsVacuumLike W ω ρ)\n    (v : V) : hρ.toHom hω v = ((W.field v)[[-1]]) ρ := by rfl"
+          }
+        }
+      }
+    }
+  ]
+}

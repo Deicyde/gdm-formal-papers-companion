@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Sections 2--4” (annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl, line 1) GDM relates the paper to it by relatedMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.OutputPolyTimeEnumerableOn",
+        "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.OutputPolyTimeEnumerableOn",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L256-L261",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean"
+          },
+          "snippet": {
+            "line": 256,
+            "text": "def OutputPolyTimeEnumerableOn {α αΓ : Type} (ea : α → List αΓ) (dom : Set α)\n    (sols : α → Finset (List Bool)) : Prop :=\n  ∃ (tm : Turing.FinTM2) (eIn : tm.Γ tm.k₀ ≃ αΓ) (eOut : tm.Γ tm.k₁ ≃ Bool) (P : Polynomial ℕ),\n    ∀ x ∈ dom, ∃ L : List (List Bool), L.toFinset = sols x ∧\n      Nonempty (Turing.TM2OutputsInTime tm ((ea x).map eIn.symm)\n        (some ((encodeBitChunks L).map eOut.symm)) (P.eval ((ea x).length + (sols x).card)))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

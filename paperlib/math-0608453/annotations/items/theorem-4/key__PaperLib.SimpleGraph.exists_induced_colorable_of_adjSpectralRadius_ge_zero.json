@@ -1,0 +1,25 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 4 (α = 0 Turán rigidity boundary)” (annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/InducedStability.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.exists_induced_colorable_of_adjSpectralRadius_ge_zero",
+        "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.InducedStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.exists_induced_colorable_of_adjSpectralRadius_ge_zero"
+          },
+          "destination": {
+            "fragment": "L964-L1051"
+          },
+          "snippet": {
+            "line": 964,
+            "text": "theorem exists_induced_colorable_of_adjSpectralRadius_ge_zero {V : Type*} [Fintype V] [Nonempty V]\n    (G : SimpleGraph V) [DecidableRel G.Adj] {r : ℕ} (hr : 2 ≤ r) (hcf : G.CliqueFree (r + 1))\n    (hμ : (1 - 1 / (r : ℝ)) * (Fintype.card V : ℝ) ≤ G.adjSpectralRadius) :\n    ∃ U : Finset V,\n      U.Nonempty ∧\n      (G.induce (U : Set V)).Colorable r ∧\n      #U = Fintype.card V ∧\n      ((G.induce (U : Set V)).minDegree : ℝ) = (1 - 1 / (r : ℝ)) * (Fintype.card V : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

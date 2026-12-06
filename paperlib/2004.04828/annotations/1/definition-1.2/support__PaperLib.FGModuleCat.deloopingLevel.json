@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Gélinas, Adv. Math. **394** (2022), 108052, Definition 1.2): the infimum of all `n : ℕ` such that `Ω^n [M]` is a retract of `Ω^(n + 1)…” (annotations/PaperLib/RepresentationTheory/ArtinAlgebra/DeloopingLevel/Defs.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.FGModuleCat.deloopingLevel",
+        "module": "PaperLib.RepresentationTheory.ArtinAlgebra.DeloopingLevel.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.FGModuleCat.deloopingLevel"
+          },
+          "destination": {
+            "fragment": "L162-L166"
+          },
+          "snippet": {
+            "line": 162,
+            "text": "noncomputable def deloopingLevel (M : FGModuleCat.{u} Aᵐᵒᵖ) : ℕ∞ :=\n  ⨅ (n : ℕ) (_ : ∃ N : FGModuleCat.{u} Aᵐᵒᵖ,\n    Nonempty (Retract\n      ((iter (stableModuleLoop A) n).obj ((stableModuleFunctor A).obj M))\n      ((iter (stableModuleLoop A) (n + 1)).obj ((stableModuleFunctor A).obj N)))), (n : ℕ∞)"
+          }
+        }
+      }
+    }
+  ]
+}

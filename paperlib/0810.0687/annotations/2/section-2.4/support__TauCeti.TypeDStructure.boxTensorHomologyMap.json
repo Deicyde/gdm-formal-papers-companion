@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 2, §2.4” (annotations/PaperLib/LowDimTopology/Bordered/TypeD.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.TypeDStructure.boxTensorHomologyMap",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeD"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.TypeDStructure.boxTensorHomologyMap",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L679-L684",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/TypeD.lean"
+          },
+          "snippet": {
+            "line": 679,
+            "text": "noncomputable def boxTensorHomologyMap [CharP R 2] (hι : ∀ s, d (ι s) = 0) {dM : M →ₗ[R] M}\n    (hM : IsUngradedDGRightModule d dM) {F : Matrix X X' A} (hF : IsHomomorphism N N' F) :\n    (N.boxTensorDifferential hι hM).homology (N.boxTensorDifferential_comp_self hι hM) →ₗ[R]\n      (N'.boxTensorDifferential hι hM).homology (N'.boxTensorDifferential_comp_self hι hM) :=\n  LinearMap.homologyMap (boxTensorMap M hF.1) (N.boxTensorDifferential_comp_self hι hM)\n    (N'.boxTensorDifferential_comp_self hι hM) (boxTensorMap_comp_boxTensorDifferential hι hM hF)"
+          }
+        }
+      }
+    }
+  ]
+}

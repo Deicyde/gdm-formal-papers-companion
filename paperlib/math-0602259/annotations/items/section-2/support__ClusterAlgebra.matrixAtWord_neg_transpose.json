@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, Proposition 2.6” (annotations/PaperLib/Algebra/ClusterAlgebra/Duality.jsonl, line 5) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.matrixAtWord_neg_transpose",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Duality"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.matrixAtWord_neg_transpose",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L150-L152",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Duality.lean"
+          },
+          "snippet": {
+            "line": 150,
+            "text": "theorem matrixAtWord_neg_transpose (B₀ : Matrix K K ℤ) (w : List K) :\n    matrixAtWord (-B₀ᵀ) w = -(matrixAtWord B₀ w)ᵀ := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation note says: “…Chambert-Loir 2006, Section 1).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArchContinuousMetric.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArchContinuousMetric.metricDist",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.ArchContinuousMetric"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArchContinuousMetric.metricDist",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L537-L538",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticSiuDifference/ArchContinuousMetric.lean"
+          },
+          "snippet": {
+            "line": 537,
+            "text": "@[expose] noncomputable def metricDist (m₁ m₂ : ArchContinuousMetric K L) : ℝ :=\n  ⨆ p : X.Analytification K, |m₁.relPotential m₂ p|",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

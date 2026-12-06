@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.singularCount",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.singularCount",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L861-L861"
+          },
+          "snippet": {
+            "line": 861,
+            "text": "noncomputable def singularCount (γ : RawChain X n) : ℕ := (singularIndices γ).card"
+          }
+        }
+      }
+    }
+  ]
+}

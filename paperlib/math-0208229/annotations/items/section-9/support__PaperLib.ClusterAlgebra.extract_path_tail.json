@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Simply-laced Dynkin tree structure and branch decomposition)” (annotations/PaperLib/Algebra/ClusterAlgebra/DynkinTreeStructure.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.extract_path_tail",
+        "module": "PaperLib.Algebra.ClusterAlgebra.DynkinTreeStructure"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.extract_path_tail",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L429-L605",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/DynkinTreeStructure.lean"
+          },
+          "snippet": {
+            "line": 429,
+            "text": "theorem extract_path_tail {V : Type*} [Fintype V]\n    {T : SimpleGraph V} [DecidableRel T.Adj] (hTree : T.IsTree) :\n    ∀ (N : ℕ) (prev curr : V),\n      T.Adj prev curr →\n      armCard T prev curr ≤ N →\n      (∀ x : V, x ∈ treeBranch T prev curr → T.degree x ≤ 2) →\n      ∃ (s : ℕ) (t : Fin s → V),\n        Function.Injective t ∧\n        (∀ i : Fin s, t i ∈ treeBranch T prev curr ∧ t i ≠ curr) ∧\n        (∀ x : V, x ∈ treeBranch T prev curr ↔ x = curr ∨ x ∈ Set.range t) ∧\n        (∀ x : V, T.Adj curr x ↔ x = prev ∨ ∃ hs : 0 < s, x = t ⟨0, hs⟩) ∧\n        (∀ i : Fin s, ∀ x : V, T.Adj (t i) x ↔\n          (if h : 0 < i.val then x = t ⟨i.val - 1, by omega⟩ else x = curr) ∨\n          ∃ hi : i.val + 1 < s, x = t ⟨i.val + 1, hi⟩) ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

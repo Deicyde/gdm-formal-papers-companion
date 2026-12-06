@@ -1,0 +1,73 @@
+{
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1102.2670v1",
+    "version": "v1",
+    "sha256": "64333d497159dbc0f554fbe93b4e9dc2db4866b03c54c166b94e1b05aacf718a",
+    "citation": {
+      "type": "manuscript",
+      "DOI": "10.48550/arxiv.1102.2670",
+      "URL": "https://arxiv.org/abs/1102.2670v1",
+      "author": [
+        {
+          "family": "Abbasi-Yadkori",
+          "given": "Yasin"
+        },
+        {
+          "family": "Pál",
+          "given": "Dávid"
+        },
+        {
+          "family": "Szepesvári",
+          "given": "Csaba"
+        }
+      ],
+      "id": "arxiv-1102.2670v1",
+      "issued": {
+        "date-parts": [
+          [2011]
+        ]
+      },
+      "title": "Online Least Squares Estimation with Self-Normalized Processes: An Application to Bandit Problems"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1102.2670v1",
+      "openalex": "W1480398149"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 233759,
+        "physical_page_count": 13,
+        "source_id": "arxiv-1102.2670v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation note says: “Fournier–Guillin (2015, Theorem 2)…” (annotations/PaperLib/MeasureTheory/OptimalTransport/FournierGuillinRate.jsonl, line 3) GDM's docstring says: “…N. Fournier and A. Guillin, *On the rate of convergence in Wasserstein distance of the empirical measure*, *Probability Theory and Related Fields* (*Probab. Theory Related Fields* / PTRF, Springer) **162** (2015), no. 3–4, 707–738, Theorem 2, case $p = 1$, $\\alpha = a > 1$): for any Borel probability measure $P$ on $\\mathbb{R}^d$ ($d \\ge 1$)…” (annotations/PaperLib/MeasureTheory/OptimalTransport/FournierGuillinRate.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.fournierGuillin_wassersteinEDist_one_tail",
+        "module": "PaperLib.MeasureTheory.OptimalTransport.FournierGuillinRate"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.fournierGuillin_wassersteinEDist_one_tail",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L184-L200",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/OptimalTransport/FournierGuillinRate.lean"
+          },
+          "snippet": {
+            "line": 184,
+            "text": "theorem fournierGuillin_wassersteinEDist_one_tail\n    {d : ℕ} (hd : 1 ≤ d) {P : Measure (EuclideanSpace ℝ (Fin d))}\n    [IsProbabilityMeasure P] {a γ A : ℝ} (ha : 1 < a) (hγ : 0 < γ) (hA : 0 < A)\n    (hlight : ∫⁻ u, ENNReal.ofReal (Real.exp (γ * ‖u‖ ^ a)) ∂P ≤ ENNReal.ofReal A) :\n    ∃ C₁ > (0 : ℝ), ∃ C₂ > (0 : ℝ), ∀ (N : ℕ), 1 ≤ N → ∀ (x : ℝ), 0 < x →\n      (Measure.pi fun _ : Fin N ↦ P)\n        {ξ : Fin N → EuclideanSpace ℝ (Fin d) |\n          ENNReal.ofReal x ≤\n            TauCeti.wassersteinEDist 1 P (uniformProbMeasure ξ)} ≤\n        ENNReal.ofReal (C₁ * Real.exp\n          (-C₂ * (N : ℝ) * min (fournierGuillinOneRate d x) (x ^ a))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2.1, telescoped walk–clique inequality” (annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/CliquePolynomial.jsonl, line 7) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.vertexWalkCount_sub_sum_clique_le",
+        "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.CliquePolynomial"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.vertexWalkCount_sub_sum_clique_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L218-L284",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/CliquePolynomial.lean"
+          },
+          "snippet": {
+            "line": 218,
+            "text": "theorem vertexWalkCount_sub_sum_clique_le (G : SimpleGraph V) [DecidableRel G.Adj]\n    {r l : ℕ} (hr : 2 ≤ r) (hl : 2 ≤ l) :\n    (vertexWalkCount G (l + r) : ℝ) -\n        ∑ s ∈ Finset.Icc 2 r,\n          ((s - 1 : ℕ) : ℝ) * (#(G.cliqueFinset s) : ℝ) *\n            (vertexWalkCount G (l + r - s) : ℝ) ≤\n      ((r + 1 : ℕ) : ℝ) * (#(G.cliqueFinset (r + 1)) : ℝ) *\n        (vertexWalkCount G (l - 1) : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

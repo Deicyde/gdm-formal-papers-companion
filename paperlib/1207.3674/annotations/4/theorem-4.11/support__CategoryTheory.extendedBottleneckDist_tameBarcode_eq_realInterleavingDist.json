@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 4.11: Converse stability, algebraic stability, and Barcode Isometry Theorem for bounded-below tame modules” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/ExtendedBarcodeIsometry.jsonl, line 4) GDM's docstring says: “…Chazal, de Silva, Glisse, and Oudot 2016, Theorem 4.11;…” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/ExtendedBarcodeIsometry.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "CategoryTheory.extendedBottleneckDist_tameBarcode_eq_realInterleavingDist",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.ExtendedBarcodeIsometry"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "CategoryTheory.extendedBottleneckDist_tameBarcode_eq_realInterleavingDist"
+          },
+          "destination": {
+            "fragment": "L1262-L1271",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicTopology/PersistentHomology/ExtendedBarcodeIsometry.lean"
+          },
+          "snippet": {
+            "line": 1262,
+            "text": "theorem extendedBottleneckDist_tameBarcode_eq_realInterleavingDist (K : Type u) [Field K]\n    {M N : ℝ ⥤ ModuleCat.{u} K}\n    (hM : IsFiniteTypePersistenceModule M) (hbM : IsBoundedBelowPersistenceModule M)\n    (hN : IsFiniteTypePersistenceModule N) (hbN : IsBoundedBelowPersistenceModule N) :\n    AlgebraicTopology.extendedBottleneckDist\n      (tameBarcode M hM hbM) (tameBarcode N hN hbN) =\n      realInterleavingDist M N :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/title; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Matrix.isMutationBounded_map_intCast_iff_isMutationFinite",
+        "module": "PaperLib.Algebra.ClusterAlgebra.WeightedQuiver"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Matrix.isMutationBounded_map_intCast_iff_isMutationFinite",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L655-L676"
+          },
+          "snippet": {
+            "line": 655,
+            "text": "theorem isMutationBounded_map_intCast_iff_isMutationFinite (B : Matrix K K ℤ) :\n    (B.map (Int.cast : ℤ → ℝ)).IsMutationBounded ↔\n      (B.map (Int.cast : ℤ → ℝ)).IsMutationFinite := by"
+          }
+        }
+      }
+    }
+  ]
+}

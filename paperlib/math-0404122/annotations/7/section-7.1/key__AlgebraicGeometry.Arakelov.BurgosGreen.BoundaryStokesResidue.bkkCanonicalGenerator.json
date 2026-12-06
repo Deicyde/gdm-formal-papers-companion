@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Burgos Gil, Kramer, and Kühn 2007, §7.1).” (annotations/PaperLib/AlgebraicGeometry/Arakelov/BurgosGreen/BoundaryStokesResidue.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.Arakelov.BurgosGreen.BoundaryStokesResidue.bkkCanonicalGenerator",
+        "module": "PaperLib.AlgebraicGeometry.Arakelov.BurgosGreen.BoundaryStokesResidue"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.Arakelov.BurgosGreen.BoundaryStokesResidue.bkkCanonicalGenerator"
+          },
+          "destination": {
+            "fragment": "L952-L953",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/Arakelov/BurgosGreen/BoundaryStokesResidue.lean"
+          },
+          "snippet": {
+            "line": 952,
+            "text": "noncomputable def bkkCanonicalGenerator (r _θ : ℝ) : ℝ :=\n  1 / (2 * r * Real.log (1 / r) * Real.log (Real.log (1 / r)))"
+          }
+        }
+      }
+    }
+  ]
+}

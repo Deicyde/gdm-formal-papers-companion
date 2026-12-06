@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.not_isRational_euler_polynomial_complex",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.not_isRational_euler_polynomial_complex",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1298-L1330"
+          },
+          "snippet": {
+            "line": 1298,
+            "text": "theorem not_isRational_euler_polynomial_complex :\n    ¬ IsRational ((0 : Derivation ℂ (Polynomial ℂ) (Polynomial ℂ)).formalVertexAxioms)\n      TauCeti.FormalVertexAxioms.eulerWeightComplex := by"
+          }
+        }
+      }
+    }
+  ]
+}

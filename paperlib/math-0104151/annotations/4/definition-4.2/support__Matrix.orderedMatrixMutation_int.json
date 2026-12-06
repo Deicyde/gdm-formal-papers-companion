@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 4, Definition 4.2” (annotations/PaperLib/Algebra/ClusterAlgebra/OrderedMutation.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Matrix.orderedMatrixMutation_int",
+        "module": "PaperLib.Algebra.ClusterAlgebra.OrderedMutation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Matrix.orderedMatrixMutation_int",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L145-L147",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/OrderedMutation.lean"
+          },
+          "snippet": {
+            "line": 145,
+            "text": "@[simp, grind =] theorem orderedMatrixMutation_int (B : Matrix K K ℤ) (k : K) :\n    B.orderedMatrixMutation k = TauCeti.matrixMutation (Function.Embedding.refl K) B k := by"
+          }
+        }
+      }
+    }
+  ]
+}

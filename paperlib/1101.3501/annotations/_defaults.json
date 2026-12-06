@@ -1,0 +1,79 @@
+{
+  "id": "theorem-2",
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1101.3501v3",
+    "version": "v3",
+    "location": {
+      "page": 11,
+      "rect": [0.19507, 0.39034, 0.60987, 0.06809]
+    },
+    "title": "Theorem 2",
+    "sha256": "de3c80c096388b96a03057d7bda4ce7ec2182f3ed15eb75c3db9168af51fe121",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.48550/arxiv.1101.3501",
+      "URL": "https://arxiv.org/abs/1101.3501v3",
+      "author": [
+        {
+          "family": "Bull",
+          "given": "Adam D."
+        }
+      ],
+      "container-title": "arXiv (Cornell University)",
+      "id": "arxiv-1101.3501v3",
+      "issued": {
+        "date-parts": [
+          [2011]
+        ]
+      },
+      "title": "Convergence rates of efficient global optimization algorithms"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1101.3501v3",
+      "openalex": "W2964172739"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 311811,
+        "physical_page_count": 30,
+        "region": "theorem-2@0",
+        "source_id": "arxiv-1101.3501v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "key",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Statistics/Bayesian/ExpectedImprovementRate.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": true
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [11]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

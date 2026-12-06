@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 5.5: persistence intervals, barcode order, strict nesting, interval decompositions, associated matrices, and block functions” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/PersistenceBarcode.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicTopology.PersistenceInterval",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.PersistenceBarcode"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicTopology.PersistenceInterval",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L245-L251"
+          },
+          "snippet": {
+            "line": 245,
+            "text": "structure PersistenceInterval where\n  /-- Birth parameter `a ∈ ℝ`. -/\n  birth : ℝ\n  /-- Right-endpoint specification (`lt b`, `le b`, or `top`). -/\n  right : RightBound\n  /-- Nonemptiness: `birth` satisfies the right bound. -/\n  birth_valid : right.toPred birth"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

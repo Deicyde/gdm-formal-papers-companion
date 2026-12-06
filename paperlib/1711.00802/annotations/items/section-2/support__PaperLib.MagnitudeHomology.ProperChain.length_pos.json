@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.ProperChain.length_pos",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.ProperChain.length_pos",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L562-L563"
+          },
+          "snippet": {
+            "line": 562,
+            "text": "theorem ProperChain.length_pos (γ : ProperChain X (n + 1)) : 0 < γ.length :="
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MvPolynomial.finrank_quotient_eq_natCard_standardMonomials",
+        "module": "PaperLib.RingTheory.Nullstellensatz.ZeroDimensional"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MvPolynomial.finrank_quotient_eq_natCard_standardMonomials"
+          },
+          "destination": {
+            "fragment": "L519-L523"
+          },
+          "snippet": {
+            "line": 519,
+            "text": "theorem finrank_quotient_eq_natCard_standardMonomials {K σ : Type*} [Field K]\n    (m : MonomialOrder σ) (I : Ideal (MvPolynomial σ K)) :\n    Module.finrank K (MvPolynomial σ K ⧸ I) = Nat.card (m.standardMonomials I) :="
+          }
+        }
+      }
+    }
+  ]
+}

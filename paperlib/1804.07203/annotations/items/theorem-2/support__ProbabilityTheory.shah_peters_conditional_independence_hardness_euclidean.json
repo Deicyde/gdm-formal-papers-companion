@@ -1,0 +1,32 @@
+{
+  "note": "GDM's annotation note says: “Shah-Peters (2020, Theorem 2)…” (annotations/PaperLib/Statistics/Nonparametric/ConditionalIndependenceHardness.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.shah_peters_conditional_independence_hardness_euclidean",
+        "module": "PaperLib.Statistics.Nonparametric.ConditionalIndependenceHardness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.shah_peters_conditional_independence_hardness_euclidean"
+          },
+          "destination": {
+            "fragment": "L1331-L1373"
+          },
+          "snippet": {
+            "line": 1331,
+            "text": "theorem shah_peters_conditional_independence_hardness_euclidean\n    {d : ℕ} (hd : 3 ≤ d) (n : ℕ) (α : ℝ) {φ : (Fin n → Fin d → ℝ) → ℝ}\n    (hφ_meas : Measurable φ) (hφ_bdd : ∀ ω, φ ω ∈ Icc (0 : ℝ) 1)\n    (h_null : ∀ Q : Measure (Fin d → ℝ),\n      IsLebesgueContLaw Q ∧ IsCondIndepLaw (Q.map (euclideanTripleEquiv hd)) →\n        ∫ ω, φ ω ∂(Measure.pi fun _ : Fin n ↦ Q) ≤ α)\n    {P : Measure (Fin d → ℝ)} (hP : IsLebesgueContLaw P) :\n    ∫ ω, φ ω ∂(Measure.pi fun _ : Fin n ↦ P) ≤ α := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

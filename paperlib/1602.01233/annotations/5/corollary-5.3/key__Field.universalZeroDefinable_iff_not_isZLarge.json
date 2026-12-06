@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Corollary 5.3” (annotations/PaperLib/ModelTheory/Algebra/AnscombeFehm.jsonl, line 8) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Field.universalZeroDefinable_iff_not_isZLarge",
+        "module": "PaperLib.ModelTheory.Algebra.AnscombeFehm"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Field.universalZeroDefinable_iff_not_isZLarge"
+          },
+          "destination": {
+            "fragment": "L329-L350",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/ModelTheory/Algebra/AnscombeFehm.lean"
+          },
+          "snippet": {
+            "line": 329,
+            "text": "theorem universalZeroDefinable_iff_not_isZLarge (F : Type u) [_root_.Field F] :\n    (∃ (K : Type u) (_ : _root_.Field K) (A : ValuationSubring K) (_ : HenselianLocalRing A),\n      A ≠ ⊤ ∧ ringChar K = ringChar (ResidueField A) ∧\n      RingElemEquiv (ResidueField A) F ∧ A.IsUniversalZeroDefinable) ↔\n    ¬ PaperLib.Field.IsZLarge F := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

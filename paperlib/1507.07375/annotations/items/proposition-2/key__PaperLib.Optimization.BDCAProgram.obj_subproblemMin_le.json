@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Aragón Artacho–Fleming–Vuong (2018), Proposition 2(i), `EReal` form)**: $(g \\mathbin{\\dot{-}} h)(y)…” (annotations/PaperLib/Optimization/Nonconvex/DCProgramming/BDCA.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Optimization.BDCAProgram.obj_subproblemMin_le",
+        "module": "PaperLib.Optimization.Nonconvex.DCProgramming.BDCA"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Optimization.BDCAProgram.obj_subproblemMin_le"
+          },
+          "destination": {
+            "fragment": "L778-L786"
+          },
+          "snippet": {
+            "line": 778,
+            "text": "theorem BDCAProgram.obj_subproblemMin_le {x u : H} (hx : x ∈ P.U)\n    (hu : u ∈ subdifferential (innerₗ H) P.h x) :\n    P.obj (P.subproblemMin u) ≤\n      P.obj x - ((P.ρ * ‖P.subproblemMin u - x‖ ^ 2 : ℝ) : EReal) := by"
+          }
+        }
+      }
+    }
+  ]
+}

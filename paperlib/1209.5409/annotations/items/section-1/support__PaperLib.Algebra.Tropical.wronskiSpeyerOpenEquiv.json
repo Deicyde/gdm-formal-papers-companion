@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Algebra.Tropical.wronskiSpeyerOpenEquiv",
+        "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Algebra.Tropical.wronskiSpeyerOpenEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L648-L660"
+          },
+          "snippet": {
+            "line": 648,
+            "text": "noncomputable def wronskiSpeyerOpenEquiv (F : Type*) [Field F] (n : ℕ) :\n    wronskiSpeyerOpenFamily F n ≃\n      {aP : openModuliM0 F n × wronskiPencilLocus F n //\n        P1.curvePoly aP.1.1 = Polynomial.wronskian aP.2.1.1 aP.2.1.2} where\n  toFun y :=\n    let hf := mem_wronskiSpeyerOpenFamily_proj y.2\n    ⟨(⟨y.1.2, hf.1⟩, ⟨y.1.1 (SpeyerTriple.std n), hf.2.1⟩), hf.2.2⟩\n  invFun aP :=\n    ⟨(wronskiChartPullback aP.1.1.1 aP.1.2.1, aP.1.1.1),\n      wronskiChartPullback_mem_wronskiSpeyerOpenFamily aP.1.1.2 aP.2⟩\n  left_inv y := Subtype.ext (Prod.ext y.2.1.1.1.symm rfl)\n  right_inv aP :=\n    Subtype.ext (Prod.ext rfl (Subtype.ext (wronskiChartPullback_std aP.1.1.1 aP.1.2.1)))"
+          }
+        }
+      }
+    }
+  ]
+}

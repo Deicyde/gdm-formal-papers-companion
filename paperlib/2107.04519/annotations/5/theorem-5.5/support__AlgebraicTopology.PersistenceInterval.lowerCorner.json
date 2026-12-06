@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 5.5: persistence intervals, barcode order, strict nesting, interval decompositions, associated matrices, and block functions” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/PersistenceBarcode.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicTopology.PersistenceInterval.lowerCorner",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.PersistenceBarcode"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicTopology.PersistenceInterval.lowerCorner",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L450-L453"
+          },
+          "snippet": {
+            "line": 450,
+            "text": "noncomputable def lowerCorner (B : Finset PersistenceInterval) (I : PersistenceInterval) :\n    Finset PersistenceInterval := by\n  classical\n  exact B.filter fun J ↦ J.birth ≤ I.birth ∧ J.right ≤ I.right"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

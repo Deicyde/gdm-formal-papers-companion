@@ -1,0 +1,54 @@
+{
+  "id": "theorem-2.9",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…Green and Tao, *Ann. of Math.* **175**(2) (2012), 465–540, Thm. 1.16 & Thm.…” (annotations/PaperLib/Dynamics/NilfactorGowers/NilmanifoldEquidistribution.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 13,
+        "rect": [0.13341, 0.85511, 0.75336, 0.05384]
+      },
+      "title": "Theorem 2.9",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.9@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "QuotientGroup.green_tao_nilmanifold_equidistribution",
+        "module": "PaperLib.Dynamics.NilfactorGowers.NilmanifoldEquidistribution"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuotientGroup.green_tao_nilmanifold_equidistribution"
+          },
+          "destination": {
+            "fragment": "L240-L245",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Dynamics/NilfactorGowers/NilmanifoldEquidistribution.lean"
+          },
+          "snippet": {
+            "line": 240,
+            "text": "theorem green_tao_nilmanifold_equidistribution {s d : ℕ} (hs : 1 ≤ s) (hd : 1 ≤ d) :\n    ∃ A : ℝ, 1 ≤ A ∧ HasUniformEquidistributionExponent s d A := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [13]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

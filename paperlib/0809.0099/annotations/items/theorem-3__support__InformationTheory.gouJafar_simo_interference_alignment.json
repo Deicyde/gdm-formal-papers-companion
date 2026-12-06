@@ -1,0 +1,96 @@
+{
+  "id": "theorem-3",
+  "kind": "theorem",
+  "note": "GDM's docstring says: “…T. Gou and S. A. Jafar, \"Degrees of Freedom of the $K$ User $M \\times N$ MIMO Interference Channel,\" *IEEE Trans. Inform. Theory*, vol. 56, no. 12, pp. 6040–6057, Dec. 2010, Theorem 3 & Appendix A): for `0 < NT`, `NT ≤ NR`, `iaEta NT NR < K`, and any extension parameter `n : ℕ`, almost every complex channel realization ov…” (annotations/PaperLib/InformationTheory/ChannelCapacity/InterferenceAlignment.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/0809.0099v1",
+      "version": "v1",
+      "location": {
+        "page": 10,
+        "rect": [0.07625, 0.2037, 0.84749, 0.14983]
+      },
+      "title": "Theorem 3",
+      "sha256": "1ef5576f150b41419178e51f7d0809530d8672107145c13a2f91be5fc71f0ce0",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1109/tit.2010.2080830",
+        "URL": "https://arxiv.org/abs/0809.0099v1",
+        "author": [
+          {
+            "family": "Gou",
+            "given": "Tiangao"
+          },
+          {
+            "family": "Jafar",
+            "given": "Syed A."
+          }
+        ],
+        "container-title": "IEEE Transactions on Information Theory",
+        "id": "arxiv-0809.0099v1",
+        "issued": {
+          "date-parts": [
+            [2010]
+          ]
+        },
+        "title": "Degrees of Freedom of the K User M × N MIMO Interference Channel"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:0809.0099v1",
+        "openalex": "W2012454404",
+        "zbmath": "1366.94368"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 275928,
+          "physical_page_count": 28,
+          "region": "theorem-3@0",
+          "source_id": "arxiv-0809.0099v1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "InformationTheory.gouJafar_simo_interference_alignment",
+        "module": "PaperLib.InformationTheory.ChannelCapacity.InterferenceAlignment"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InformationTheory.gouJafar_simo_interference_alignment",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L796-L862",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/InformationTheory/ChannelCapacity/InterferenceAlignment.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 796,
+            "text": "theorem gouJafar_simo_interference_alignment {K NT NR : ℕ} (hNT : 0 < NT)\n    (hNR : NT ≤ NR) (hK : iaEta NT NR < K) (n : ℕ) :\n    ∀ᵐ hSeq : (Fin (iaExtensionLen K NT NR n) → Fin K → Fin K → Fin NR → Fin NT → ℂ)\n      ∂iaChannelMeasure (iaExtensionLen K NT NR n) K NR NT,\n      ∃ (V : ∀ j : Fin K,\n          Matrix (Fin (iaExtensionLen K NT NR n * NT)) (Fin (iaUserStreamLen K NT NR n j)) ℂ)\n        (U : ∀ j : Fin K,\n          Matrix (Fin (iaExtensionLen K NT NR n * NR)) (Fin (iaUserStreamLen K NT NR n j)) ℂ),\n        IsZeroForcingAligned\n          (fun j i ↦ timeVaryingBlockMatrix (fun t ↦ Matrix.of (hSeq t j i))) V U := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

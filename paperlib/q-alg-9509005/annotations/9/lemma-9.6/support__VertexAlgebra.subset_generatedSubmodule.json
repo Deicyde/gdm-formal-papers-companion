@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.subset_generatedSubmodule",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.subset_generatedSubmodule",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L546-L549"
+          },
+          "snippet": {
+            "line": 546,
+            "text": "theorem subset_generatedSubmodule (W : FormalVertexModule A M) (S : Set M) :\n    S ⊆ (generatedSubmodule W S : Set M) := fun _ hx ↦ by"
+          }
+        }
+      }
+    }
+  ]
+}

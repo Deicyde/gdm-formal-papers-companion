@@ -1,0 +1,32 @@
+{
+  "note": "GDM's annotation note says: “Shah-Peters (2020, Theorem 2)…” (annotations/PaperLib/Statistics/Nonparametric/ConditionalIndependenceHardness.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.euclideanTripleEquiv_apply",
+        "module": "PaperLib.Statistics.Nonparametric.ConditionalIndependenceHardness"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.euclideanTripleEquiv_apply"
+          },
+          "destination": {
+            "fragment": "L1261-L1264"
+          },
+          "snippet": {
+            "line": 1261,
+            "text": "theorem euclideanTripleEquiv_apply {d : ℕ} (hd : 3 ≤ d) (v : Fin d → ℝ) :\n    euclideanTripleEquiv hd v =\n      (v ⟨0, by omega⟩, v ⟨1, by omega⟩, fun k ↦ v ⟨k.1 + 2, by omega⟩) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

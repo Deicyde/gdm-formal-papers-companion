@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Elder–Lafrenière–McNicholas–Striker–Welch 2024, Theorem 2.20): applying ICS toggles in the reverse order of any linear extension `e` produces the interval-closed set with carrier `elmswGlobalRow I`.” (annotations/PaperLib/Order/Interval/IntervalClosedSet.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Order.IntervalClosedSet.coe_rowmotionAlong_eq_elmswGlobalRow",
+        "module": "PaperLib.Order.Interval.IntervalClosedSet"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Order.IntervalClosedSet.coe_rowmotionAlong_eq_elmswGlobalRow",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L888-L983"
+          },
+          "snippet": {
+            "line": 888,
+            "text": "theorem coe_rowmotionAlong_eq_elmswGlobalRow [PartialOrder P] [Fintype P]\n    {e : Fin (Fintype.card P) ≃ P} (he : e.IsLinearExtension) (I : IntervalClosedSet P) :\n    ((rowmotionAlong e I : IntervalClosedSet P) : Set P) = elmswGlobalRow I := by"
+          }
+        }
+      }
+    }
+  ]
+}

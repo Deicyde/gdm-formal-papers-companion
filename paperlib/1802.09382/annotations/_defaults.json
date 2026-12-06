@@ -1,0 +1,72 @@
+{
+  "id": "section-B",
+  "kind": "section",
+  "note": "GDM's annotation note says: “…Schwede 2018, App. B).” (annotations/PaperLib/Topology/CWComplex/EquivariantTriangulationLift.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1802.09382v1",
+    "version": "v1",
+    "location": {
+      "page": 4,
+      "rect": [0.20628, 0.30641, 0.53027, 0.01425]
+    },
+    "title": "Appendix B",
+    "sha256": "511933a4535ae96465b8a222aa8f6b3c9d9dcf62260f08032ef200e3431315eb",
+    "citation": {
+      "type": "book",
+      "DOI": "10.1017/9781108349161",
+      "URL": "https://arxiv.org/abs/1802.09382v1",
+      "author": [
+        {
+          "family": "Schwede",
+          "given": "Stefan"
+        }
+      ],
+      "id": "arxiv-1802.09382v1",
+      "issued": {
+        "date-parts": [
+          [2018]
+        ]
+      },
+      "title": "Global Homotopy Theory"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1802.09382v1",
+      "openalex": "W2788056314"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 5914905,
+        "physical_page_count": 836,
+        "region": "section-B@0",
+        "source_id": "arxiv-1802.09382v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Topology/CWComplex/EquivariantTriangulationLift.lean",
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib note; box by printed label (section heading)"
+      }
+    }
+  }
+}

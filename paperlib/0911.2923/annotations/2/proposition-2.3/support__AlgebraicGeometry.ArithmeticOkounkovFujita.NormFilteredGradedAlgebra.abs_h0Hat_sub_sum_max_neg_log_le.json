@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.abs_h0Hat_sub_sum_max_neg_log_le",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.MinkowskiSandwich"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.abs_h0Hat_sub_sum_max_neg_log_le"
+          },
+          "destination": {
+            "fragment": "L1312-L1317"
+          },
+          "snippet": {
+            "line": 1312,
+            "text": "theorem abs_h0Hat_sub_sum_max_neg_log_le (L : NormFilteredGradedAlgebra K A) (m : ℕ) :\n    |L.h0Hat m - ∑ i, max (-Real.log (L.successiveMinima m i)) 0| ≤\n      3 * ((Module.finrank ℚ K * Module.finrank K (L.series m) : ℕ) : ℝ) *\n        Real.log ((Module.finrank ℚ K * Module.finrank K (L.series m) : ℕ) + 2) :="
+          }
+        }
+      }
+    }
+  ]
+}

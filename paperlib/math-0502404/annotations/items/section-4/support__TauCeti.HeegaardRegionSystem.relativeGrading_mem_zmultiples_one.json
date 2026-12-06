@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 4” (annotations/PaperLib/LowDimTopology/Heegaard/SpincGrading/MaslovIntegrality.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.HeegaardRegionSystem.relativeGrading_mem_zmultiples_one",
+        "module": "PaperLib.LowDimTopology.Heegaard.SpincGrading.MaslovIntegrality"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.HeegaardRegionSystem.relativeGrading_mem_zmultiples_one"
+          },
+          "destination": {
+            "fragment": "L186-L201",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Heegaard/SpincGrading/MaslovIntegrality.lean"
+          },
+          "snippet": {
+            "line": 186,
+            "text": "theorem relativeGrading_mem_zmultiples_one [Fintype Point] [DecidableEq Region] [Fintype Region]\n    [Fintype Basepoint] [Subsingleton Basepoint]\n    (H : HeegaardRegionSystem n Point Region Basepoint)\n    {χ : Region → ℤ} (z : Basepoint) (hχ : ∑ r, χ r - Fintype.card Point = 2 - 2 * (n : ℤ))\n    {x : H.Generator} (hP : ∀ P ∈ H.periodicDomains, H.maslovIndex χ x x P = 0)\n    (y : H.Generator) :\n    H.relativeGrading χ x y ∈ AddSubgroup.zmultiples (1 : ℚ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

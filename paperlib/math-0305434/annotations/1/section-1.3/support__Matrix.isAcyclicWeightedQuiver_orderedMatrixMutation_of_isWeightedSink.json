@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Matrix.isAcyclicWeightedQuiver_orderedMatrixMutation_of_isWeightedSink",
+        "module": "PaperLib.Algebra.ClusterAlgebra.WeightedQuiver"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Matrix.isAcyclicWeightedQuiver_orderedMatrixMutation_of_isWeightedSink",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L251-L260"
+          },
+          "snippet": {
+            "line": 251,
+            "text": "theorem isAcyclicWeightedQuiver_orderedMatrixMutation_of_isWeightedSink {B : Matrix K K R}\n    {k : K} (hB : B.IsAcyclicWeightedQuiver) (hk : B.IsWeightedSink k) :\n    (B.orderedMatrixMutation k).IsAcyclicWeightedQuiver := by"
+          }
+        }
+      }
+    }
+  ]
+}

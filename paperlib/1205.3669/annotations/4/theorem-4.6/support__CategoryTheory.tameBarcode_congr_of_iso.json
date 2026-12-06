@@ -1,0 +1,32 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 4.6: Critical Value Lemma, equivalence of tameness with finite type, and isomorphism invariance of tameBarcode” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/TameModuleExt.jsonl, line 4) GDM's annotation note says: “…Bubenik–Scott Theorem 4.6 characterizing finite-type modules as tame modules, off-critical equality with persistentBetti, isomorphism invariance, and biproduct addit…” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/TameModuleExt.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "CategoryTheory.tameBarcode_congr_of_iso",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.TameModuleExt"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "CategoryTheory.tameBarcode_congr_of_iso"
+          },
+          "destination": {
+            "fragment": "L1399-L1412"
+          },
+          "snippet": {
+            "line": 1399,
+            "text": "theorem tameBarcode_congr_of_iso {M N : ℝ ⥤ ModuleCat.{u} K} (e : M ≅ N)\n    (hM : IsFiniteTypePersistenceModule M) (hbM : IsBoundedBelowPersistenceModule M)\n    (hN : IsFiniteTypePersistenceModule N) (hbN : IsBoundedBelowPersistenceModule N) :\n    tameBarcode M hM hbM = tameBarcode N hN hbN := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note/title; box by printed label (label)"
+      }
+    }
+  }
+}

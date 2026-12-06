@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Lemmas 9.6-9.8 and Proposition 9.3)” (annotations/PaperLib/Algebra/ClusterAlgebra/DirectedContraction.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.not_isMutationOneBounded_C_ge7_leaves_0_3",
+        "module": "PaperLib.Algebra.ClusterAlgebra.DirectedContraction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.not_isMutationOneBounded_C_ge7_leaves_0_3",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L704-L1007",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/DirectedContraction.lean"
+          },
+          "snippet": {
+            "line": 704,
+            "text": "theorem not_isMutationOneBounded_C_ge7_leaves_0_3 {K : Type*} [DecidableEq K]\n    {B : Matrix K K ℤ} (hSkew : Bᵀ = -B) (h1b : IsMutationOneBounded B)\n    {L : ℕ} (hL : 7 ≤ L)\n    (c : Fin L → K) (hc_inj : Function.Injective c)\n    (l₀ l₃ : K) (hl03 : l₀ ≠ l₃)\n    (hl0_not : ∀ i : Fin L, l₀ ≠ c i) (hl3_not : ∀ i : Fin L, l₃ ≠ c i)\n    (hcyc : ∀ i : Fin L, B (c i) (c ⟨(i.val + 1) % L, Nat.mod_lt _ (by omega)⟩) = 1)\n    (hl0_adj : B (c ⟨0, by omega⟩) l₀ ≠ 0) (hl3_adj : B (c ⟨3, by omega⟩) l₃ ≠ 0)\n    (hno_cc : ∀ i j : Fin L,\n      B (c i) (c j) ≠ 0 → (i.val + 1) % L = j.val ∨ (j.val + 1) % L = i.val)\n    (hno_l0 : ∀ i : Fin L, i.val ≠ 0 → B (c i) l₀ = 0)\n    (hno_l3 : ∀ i : Fin L, i.val ≠ 3 → B (c i) l₃ = 0)\n    (hno_l03 : B l₀ l₃ = 0) : False := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

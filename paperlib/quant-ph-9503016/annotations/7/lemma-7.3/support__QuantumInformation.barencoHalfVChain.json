@@ -1,0 +1,57 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 7.2 V-chain, Lemma 7.3 single-ancilla MCX/MCZ circuits, and controlled classical circuit lifting” (annotations/PaperLib/LinearAlgebra/QuantumInformation/BarencoDecomposition.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 19,
+        "rect": [0.14924, 0.7862, 0.71351, 0.07576]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7.3@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 20,
+        "rect": [0.14924, 0.10943, 0.71242, 0.30219]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7.3@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "QuantumInformation.barencoHalfVChain",
+        "module": "PaperLib.LinearAlgebra.QuantumInformation.BarencoDecomposition"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumInformation.barencoHalfVChain",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L51-L58"
+          },
+          "snippet": {
+            "line": 51,
+            "text": "def barencoHalfVChain {n : ℕ} (r : Fin n) :\n    List (Fin n) → List (Fin n) → Fin n → List (ElementaryGate n)\n  | [c], [], t => if h : c ≠ t ∧ r ≠ t then [.toffoli c r t h.1 h.2] else []\n  | c :: cs, a :: ancs, t =>\n    if h : c ≠ a ∧ r ≠ a then\n      [.toffoli c r a h.1 h.2] ++ barencoHalfVChain a cs ancs t ++ [.toffoli c r a h.1 h.2]\n    else []\n  | _, _, _ => []"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

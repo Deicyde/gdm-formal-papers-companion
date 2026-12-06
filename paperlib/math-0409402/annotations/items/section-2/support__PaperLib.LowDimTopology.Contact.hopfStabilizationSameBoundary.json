@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2” (annotations/PaperLib/LowDimTopology/Contact/BennequinGirouxOpenBook/OpenBookStabilization.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.LowDimTopology.Contact.hopfStabilizationSameBoundary",
+        "module": "PaperLib.LowDimTopology.Contact.BennequinGirouxOpenBook.OpenBookStabilization"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.LowDimTopology.Contact.hopfStabilizationSameBoundary",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L301-L473"
+          },
+          "snippet": {
+            "line": 301,
+            "text": "def hopfStabilizationSameBoundary {g k : ℕ} (OB : AbstractOpenBook g k)\n    (s : HopfStabilizationSign) (w₀ : AnchoredWord (2 * g + k))\n    (h_disj : ∀ j : Fin k,\n      dehnTwistShear s\n          (TauCeti.KnotTheory.seifertIntersection OB.seifertMatrix *ᵥ\n            Multiplicative.toAdd (freeGroupAb (2 * g + k) w₀.toWord))\n          w₀ 0 (FreeGroup.map Fin.castSucc (OB.boundaryLoops j)) =\n        FreeGroup.map Fin.castSucc (OB.boundaryLoops j)) :\n    AbstractOpenBook g (k + 1) :=\n  let r := 2 * g + k\n  let Ω : Matrix (Fin r) (Fin r) ℤ := TauCeti.KnotTheory.seifertIntersection OB.seifertMatrix\n  let v₀ : Fin r → ℤ := Multiplicative.toAdd (freeGroupAb r w₀.toWord)\n  let a : Fin r → ℤ := Ω *ᵥ v₀\n  let w : FreeGroup (Fin r) := OB.monodromy w₀.toWord * w₀.toWord⁻¹\n  let t : FreeGroup (Fin (r + 1)) := FreeGroup.of (Fin.last r)\n  let ε := s.selfLinking\n  let M := murasugiExtMonodromy OB.monodromy w\n  let T := dehnTwistShear s a w₀ 0\n  let φ' : FreeGroup (Fin (r + 1)) ≃* FreeGroup (Fin (r + 1)) :=\n    (M.trans T).trans (MulAut.conj (t ^ ε))\n  have hΩ_alt : Ω.IsAlternating := by\n    change (OB.seifertMatrix - OB.seifertMatrixᵀ).IsAlternating\n    rw [Matrix.isAlternating_iff]\n    exact ⟨by ext i j; simp, fun i ↦ by simp⟩\n  have ha_pair : a ⬝ᵥ v₀ = 0 := by\n    have hskew : ∀ x y, Ω x y = -Ω y x :=\n      fun x y ↦ congrFun (congrFun (Matrix.isAlternating_iff.mp hΩ_alt).1 y) x\n    have hsum : (∑ x : Fin r, ∑ y : Fin r, v₀ x * Ω x y * v₀ y) = 0 := by\n      have hneg : (∑ x : Fin r, ∑ y : Fin r, v₀ x * Ω x y * v₀ y) =\n          -(∑ x : Fin r, ∑ y : Fin r, v₀ x * Ω x y * v₀ y) := by\n        conv_lhs => rw [Finset.sum_comm]; arg 2; ext y; arg 2; ext x; rw [hskew x y]\n        simp only [Finset.sum_neg_distrib, mul_neg, neg_mul]\n        congr 1; refine Finset.sum_congr rfl fun y _ ↦ Finset.sum_congr rfl fun x _ ↦ by ring\n      omega\n    have hdot : a ⬝ᵥ v₀ = -(∑ x : Fin r, ∑ y : Fin r, v₀ x * Ω x y * v₀ y) := by\n      simp only [a, dotProduct, Matrix.mulVec, Finset.sum_mul, ← Finset.sum_neg_distrib]\n      rw [Finset.sum_comm]\n      refine Finset.sum_congr rfl fun x _ ↦ Finset.sum_congr rfl fun y _ ↦ by\n        rw [hskew y x]; ring\n    rw [hdot, hsum, neg_zero]\n  { monodromy := φ'\n    boundaryTwists := Fin.lastCases (t ^ ε) fun j ↦\n      t ^ ε * T (FreeGroup.map Fin.castSucc (OB.boundaryTwists j))\n    boundaryLoops := Fin.lastCases ((FreeGroup.map Fin.castSucc w₀.toWord)⁻¹ * t) fun j ↦\n      FreeGroup.map Fin.castSucc (OB.boundaryLoops j)\n    seifertMatrix := hopfPlumbingMatrix OB.seifertMatrix a s\n    intersection_congr := by\n      rw [hopfPlumbingMatrix_sub_transpose]\n      obtain ⟨P, hP, hcongr⟩ := OB.intersection_congr\n      exact exists_congr_sympRadIntersection_sameBoundary hΩ_alt hP hcongr v₀\n    monodromy_seifert_compat := fun hV' ↦ by\n      have hV : TauCeti.KnotTheory.IsUnimodularSeifertMatrix OB.seifertMatrix :=\n        (isUnimodularSeifertMatrix_hopfPlumbingMatrix_iff OB.seifertMatrix a s).mp hV'\n      have hconj : freeGroupAbMatrix φ'.toMonoidHom =\n          freeGroupAbMatrix (T.toMonoidHom.comp M.toMonoidHom) := by\n        ext i j\n        have hab : freeGroupAb (r + 1) (φ' (FreeGroup.of j)) =\n            freeGroupAb (r + 1) (T (M (FreeGroup.of j))) := by\n          change freeGroupAb (r + 1) (t ^ ε * T (M (FreeGroup.of j)) * (t ^ ε)⁻¹) = _\n          rw [map_mul, map_mul, map_inv, mul_comm (freeGroupAb (r + 1) (t ^ ε)), mul_assoc,\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

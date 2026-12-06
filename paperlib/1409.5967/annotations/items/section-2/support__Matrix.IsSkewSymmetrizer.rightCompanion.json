@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Matrix.IsSkewSymmetrizer.rightCompanion",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Generalized"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Matrix.IsSkewSymmetrizer.rightCompanion",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L299-L305"
+          },
+          "snippet": {
+            "line": 299,
+            "text": "protected theorem _root_.Matrix.IsSkewSymmetrizer.rightCompanion {B : Matrix K K ℤ} {s : K → ℤ}\n    (hB : B.IsSkewSymmetrizer s) {r : K → ℕ} (hr : ∀ i, 0 < r i) :\n    (rightCompanion r B).IsSkewSymmetrizer (fun i ↦ s i * (r i : ℤ)) where"
+          }
+        }
+      }
+    }
+  ]
+}

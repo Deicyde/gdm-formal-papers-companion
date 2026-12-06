@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Dynamics.interior_omegaLimit_cantorITM_eq_empty",
+        "module": "PaperLib.Dynamics.IntervalMap.LorenzMap.IntervalTranslation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Dynamics.interior_omegaLimit_cantorITM_eq_empty",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L974-L981"
+          },
+          "snippet": {
+            "line": 974,
+            "text": "theorem interior_omegaLimit_cantorITM_eq_empty {y₀ : ℝ} (hy₀ : y₀ ∈ Ico 0 1) :\n    interior (omegaLimit atTop (fun n y ↦ cantorITM^[n] y) {y₀}) = ∅ := by"
+          }
+        }
+      }
+    }
+  ]
+}

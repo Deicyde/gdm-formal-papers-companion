@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.arakelovVol",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.ConcaveTransform"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.arakelovVol"
+          },
+          "destination": {
+            "fragment": "L778-L780"
+          },
+          "snippet": {
+            "line": 778,
+            "text": "@[expose] noncomputable def arakelovVol (L : NormFilteredGradedAlgebra K A) (d : ℕ) : ℝ :=\n  Filter.limsup (fun m : ℕ ↦\n    L.h0Hat m / ((m : ℝ) ^ (d + 1) / (Nat.factorial (d + 1) : ℝ))) atTop"
+          }
+        }
+      }
+    }
+  ]
+}

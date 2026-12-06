@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Fradelizi–Madiman–Wang Theorem 2.3 (2016)**: every one-dimensional log-concave probability density `f : ℝ → ℝ` has Shannon differential varentropy at most `1`: `shannonDiffVarentrop…” (annotations/PaperLib/InformationTheory/Entropy/DifferentialVarentropy.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "InformationTheory.shannonDiffVarentropy_le_one_of_isLogConcaveDensity",
+        "module": "PaperLib.InformationTheory.Entropy.DifferentialVarentropy"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "InformationTheory.shannonDiffVarentropy_le_one_of_isLogConcaveDensity"
+          },
+          "destination": {
+            "fragment": "L830-L895"
+          },
+          "snippet": {
+            "line": 830,
+            "text": "theorem shannonDiffVarentropy_le_one_of_isLogConcaveDensity {f : ℝ → ℝ}\n    (hf : MeasureTheory.IsLogConcaveDensity f) :\n    shannonDiffVarentropy f ≤ 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

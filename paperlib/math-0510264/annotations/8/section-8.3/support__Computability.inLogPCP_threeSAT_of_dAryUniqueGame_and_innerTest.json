@@ -1,0 +1,29 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 29 (Section 8.3, label th:main)” (annotations/PaperLib/Computability/ProbabilisticProof/LongCodeComposition.jsonl, line 9) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.inLogPCP_threeSAT_of_dAryUniqueGame_and_innerTest",
+        "module": "PaperLib.Computability.ProbabilisticProof.LongCodeComposition"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.inLogPCP_threeSAT_of_dAryUniqueGame_and_innerTest",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1386-L1436",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/LongCodeComposition.lean"
+          },
+          "snippet": {
+            "line": 1386,
+            "text": "theorem inLogPCP_threeSAT_of_dAryUniqueGame_and_innerTest\n    {q σ : ℕ} (hq : 2 ≤ q) (hσ : 2 ≤ σ) (B d_deg : ℕ) (hd_deg : 1 ≤ d_deg)\n    {γ c_in s_in ε_in τ : ℝ}\n    (hc_in_nn : 0 ≤ c_in) (hs_in_nn : 0 ≤ s_in) (hε_pos : 0 < ε_in) (hτ_pos : 0 < τ)\n    (hγ_sound : γ < ε_in * τ ^ 2 / (d_deg : ℝ) ^ 2)\n    (hOuter : IsPromiseNPHard (encodeDAryUniqueGame q σ)\n      {H : DAryUniqueGame q σ |\n        H.HasDistinctConstraints ∧ H.constraints ≠ [] ∧ 1 - γ ≤ H.strongValue}\n      {H : DAryUniqueGame q σ |\n        H.HasDistinctConstraints ∧ H.constraints ≠ [] ∧ H.weakValue ≤ γ})\n    (T : InnerLongCodeTest q σ)\n    (hComplete : ∀ a : Fin σ, c_in ≤ T.evalBoolOracle (fun _ ↦ fun z ↦ z a))\n    (hSound : ∀ G : Fin q → (Fin σ → Bool) → Bool,\n      (∀ p, BooleanFunction.cubeExpect (fun z ↦ CommunicationComplexity.boolSign (G p z)) = 0) →\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

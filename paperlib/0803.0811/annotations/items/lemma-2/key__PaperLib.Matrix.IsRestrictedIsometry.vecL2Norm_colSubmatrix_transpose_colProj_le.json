@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Dai–Milenkovic (2009) Lemma 2 (Part 2)**: for supports $S, Q \\subseteq n$ both disjoint from $L \\subseteq n$, if $A$ satisfies $\\mathrm{RIP}(|S| + |L|, \\delta_1)$, $\\mat…” (annotations/PaperLib/Statistics/HighDimensional/SubspaceProjectionRIP.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Matrix.IsRestrictedIsometry.vecL2Norm_colSubmatrix_transpose_colProj_le",
+        "module": "PaperLib.Statistics.HighDimensional.SubspaceProjectionRIP"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Matrix.IsRestrictedIsometry.vecL2Norm_colSubmatrix_transpose_colProj_le"
+          },
+          "destination": {
+            "fragment": "L536-L578"
+          },
+          "snippet": {
+            "line": 536,
+            "text": "theorem IsRestrictedIsometry.vecL2Norm_colSubmatrix_transpose_colProj_le\n    {A : Matrix m n ℝ} {S Q L : Finset n} {δ₁ δ₂ δL : ℝ}\n    (hSL : Disjoint S L) (hQL : Disjoint Q L)\n    (hA₁ : A.IsRestrictedIsometry (S.card + L.card) δ₁)\n    (hA₂ : A.IsRestrictedIsometry (Q.card + L.card) δ₂)\n    (hAL : A.IsRestrictedIsometry L.card δL)\n    (hδL : δL < 1) (a : S → ℝ) :\n    vecL2Norm ((colSubmatrix A Q)ᵀ *ᵥ\n      (orthColProjMatrix (colSubmatrix A L) *ᵥ ((colSubmatrix A S) *ᵥ a))) ≤\n      (δ₁ * δ₂ / (1 - δL)) * vecL2Norm a := by"
+          }
+        }
+      }
+    }
+  ]
+}

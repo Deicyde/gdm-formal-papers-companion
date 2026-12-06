@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Conjecture 1 (r = 2 bipartite case)” (annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/InducedStability.jsonl, line 10) GDM relates the paper to it by narrowMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.IsBipartite.satisfiesBollobasNikiforovBound_two",
+        "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.InducedStability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.IsBipartite.satisfiesBollobasNikiforovBound_two",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1259-L1314",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/InducedStability.lean"
+          },
+          "snippet": {
+            "line": 1259,
+            "text": "theorem IsBipartite.satisfiesBollobasNikiforovBound_two {V : Type*} [Fintype V] [DecidableEq V]\n    {G : SimpleGraph V} [DecidableRel G.Adj] (hG : G.IsBipartite)\n    (hV : 3 ≤ Fintype.card V) :\n    SatisfiesBollobasNikiforovBound G 2 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

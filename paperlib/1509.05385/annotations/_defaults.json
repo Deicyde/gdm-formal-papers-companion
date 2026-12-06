@@ -1,0 +1,70 @@
+{
+  "note": "GDM's annotation names the part as: “Section 3, Definition 3.1 and Lemma 3.2” (annotations/PaperLib/Algebra/ClusterAlgebra/QuasiCluster.jsonl, line 5) GDM relates the paper to it by closeMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1509.05385v2",
+    "version": "v2",
+    "sha256": "cbfe153846b8eb499a8cfd4ed4134c8b7be94370f8d0f969ec6db4a3228e38c9",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/j.aam.2016.06.005",
+      "URL": "https://arxiv.org/abs/1509.05385v2",
+      "author": [
+        {
+          "family": "Fraser",
+          "given": "Chris"
+        }
+      ],
+      "container-title": "Advances in Applied Mathematics",
+      "id": "arxiv-1509.05385v2",
+      "issued": {
+        "date-parts": [
+          [2016]
+        ]
+      },
+      "title": "Quasi-homomorphisms of cluster algebras"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1509.05385v2",
+      "openalex": "W1870192516"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 482511,
+        "physical_page_count": 34,
+        "source_id": "arxiv-1509.05385v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/QuasiCluster.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

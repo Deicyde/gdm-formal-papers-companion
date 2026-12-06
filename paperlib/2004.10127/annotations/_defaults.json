@@ -1,0 +1,74 @@
+{
+  "id": "conjecture-3.24",
+  "kind": "conjecture",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2004.10127v4",
+    "version": "v4",
+    "location": {
+      "page": 31,
+      "rect": [0.1427, 0.26599, 0.71351, 0.01599]
+    },
+    "title": "Conjecture 3.24",
+    "sha256": "48144c665e4b34e6263e7efe853e8c016707f1ea321044e60957957af92ef2ed",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.23638/lmcs-17(1:11)2021",
+      "URL": "https://arxiv.org/abs/2004.10127v4",
+      "author": [
+        {
+          "family": "Courcelle",
+          "given": "Bruno"
+        }
+      ],
+      "container-title": "Logical Methods in Computer Science",
+      "id": "arxiv-2004.10127v4",
+      "issued": {
+        "date-parts": [
+          [2021]
+        ]
+      },
+      "title": "Axiomatization of betweenness in order-theoretic trees"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2004.10127v4",
+      "openalex": "W3017907887"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 789940,
+        "physical_page_count": 42,
+        "region": "conjecture-3.24@0",
+        "source_id": "arxiv-2004.10127v4"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Order/Extension/TreeBetweennessConjecture.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [31]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

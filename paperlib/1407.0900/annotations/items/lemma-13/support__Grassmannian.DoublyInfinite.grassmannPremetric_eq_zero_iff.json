@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Grassmannian.DoublyInfinite.grassmannPremetric_eq_zero_iff",
+        "module": "PaperLib.Topology.Grassmannian.DoublyInfinite"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Grassmannian.DoublyInfinite.grassmannPremetric_eq_zero_iff"
+          },
+          "destination": {
+            "fragment": "L576-L585"
+          },
+          "snippet": {
+            "line": 576,
+            "text": "theorem grassmannPremetric_eq_zero_iff {X Y : DoublyInfinite 𝕜} :\n    grassmannPremetric X Y = 0 ↔ X.toSubmodule ≤ Y.toSubmodule ∨ Y.toSubmodule ≤ X.toSubmodule := by"
+          }
+        }
+      }
+    }
+  ]
+}

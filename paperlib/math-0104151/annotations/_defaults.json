@@ -1,0 +1,66 @@
+{
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0104151v1",
+    "version": "v1",
+    "sha256": "e53f5220c9fdbf6d0de74332bb17743106ccd107627d098369235d16c77851a6",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1090/s0894-0347-01-00385-x",
+      "URL": "https://arxiv.org/abs/math/0104151v1",
+      "author": [
+        {
+          "family": "Fomin",
+          "given": "Sergey"
+        },
+        {
+          "family": "Zelevinsky",
+          "given": "Andrei"
+        }
+      ],
+      "container-title": "Journal of the American Mathematical Society",
+      "id": "arxiv-math-0104151v1",
+      "issued": {
+        "date-parts": [
+          [2001]
+        ]
+      },
+      "title": "Cluster algebras I: Foundations"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0104151v1",
+      "openalex": "W1898987871"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 415477,
+        "physical_page_count": 33,
+        "source_id": "arxiv-math-0104151v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

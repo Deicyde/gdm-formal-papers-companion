@@ -1,0 +1,35 @@
+{
+  "note": "GDM's annotation note says: “Fournier–Guillin (2015, Theorem 2)…” (annotations/PaperLib/MeasureTheory/OptimalTransport/FournierGuillinRate.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.fournierGuillin_wassersteinEDist_one_coverage",
+        "module": "PaperLib.MeasureTheory.OptimalTransport.FournierGuillinRate"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.fournierGuillin_wassersteinEDist_one_coverage",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L252-L285",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/OptimalTransport/FournierGuillinRate.lean"
+          },
+          "snippet": {
+            "line": 252,
+            "text": "theorem fournierGuillin_wassersteinEDist_one_coverage\n    {d : ℕ} (hd : 1 ≤ d) {P : Measure (EuclideanSpace ℝ (Fin d))}\n    [IsProbabilityMeasure P] {a γ A : ℝ} (ha : 1 < a) (hγ : 0 < γ) (hA : 0 < A)\n    (hlight : ∫⁻ u, ENNReal.ofReal (Real.exp (γ * ‖u‖ ^ a)) ∂P ≤ ENNReal.ofReal A) :\n    ∃ C₁ > (0 : ℝ), ∃ C₂ > (0 : ℝ),\n      ∀ {ε δ : ℝ}, 0 < ε → 0 < δ → ∀ {N : ℕ},\n        max 1 ⌈Real.log (C₁ / δ) /\n          (C₂ * min (fournierGuillinOneRate d ε) (ε ^ a))⌉₊ ≤ N →\n        ENNReal.ofReal (1 - δ) ≤\n          (Measure.pi fun _ : Fin N ↦ P)\n            {ξ : Fin N → EuclideanSpace ℝ (Fin d) |\n              TauCeti.wassersteinEDist 1 P (uniformProbMeasure ξ) < ENNReal.ofReal ε} := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 4” (annotations/PaperLib/LowDimTopology/Heegaard/ConnectedSum/DisjointSum.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.HeegaardRegionSystem.generatorPointMeasure_disjointSum",
+        "module": "PaperLib.LowDimTopology.Heegaard.ConnectedSum.DisjointSum"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.HeegaardRegionSystem.generatorPointMeasure_disjointSum"
+          },
+          "destination": {
+            "fragment": "L317-L341",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Heegaard/ConnectedSum/DisjointSum.lean"
+          },
+          "snippet": {
+            "line": 317,
+            "text": "@[grind =] theorem generatorPointMeasure_disjointSum (x₁ : H₁.Generator)\n    (x₂ : H₂.Generator) (D : Region₁ ⊕ Region₂ → ℤ) :\n    (H₁.disjointSum H₂).generatorPointMeasure\n      ((H₁.disjointSumGeneratorEquiv H₂).symm (x₁, x₂)) D =\n      H₁.generatorPointMeasure x₁ (D ∘ Sum.inl) +\n        H₂.generatorPointMeasure x₂ (D ∘ Sum.inr) := by"
+          }
+        }
+      }
+    }
+  ]
+}

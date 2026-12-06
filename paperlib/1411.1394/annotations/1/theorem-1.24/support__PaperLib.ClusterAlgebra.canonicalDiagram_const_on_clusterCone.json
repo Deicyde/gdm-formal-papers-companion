@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 1.24 and Section 5 (Cluster chamber structure of the canonical scattering diagram)” (annotations/PaperLib/Algebra/ClusterAlgebra/ScatteringChamber.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.canonicalDiagram_const_on_clusterCone",
+        "module": "PaperLib.Algebra.ClusterAlgebra.ScatteringChamber"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.canonicalDiagram_const_on_clusterCone",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L786-L793",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/ScatteringChamber.lean"
+          },
+          "snippet": {
+            "line": 786,
+            "text": "theorem canonicalDiagram_const_on_clusterCone {I : Type*} [Fintype I] [DecidableEq I]\n    {B₀ : Matrix I I ℤ} {d : I → ℤ}\n    (hB₀ : B₀.IsSkewSymmetrizer d) (hU : IsUnit B₀.det) (w : List I) {L : ℕ} (hL : 1 ≤ L)\n    {q₁ q₂ : I → ℚ} (hq₁c : q₁ ∈ clusterCone d B₀ w) (hq₂c : q₂ ∈ clusterCone d B₀ w)\n    (hq₁ : ∀ a ∈ primVecs I L, dotQ d a q₁ ≠ 0) (hq₂ : ∀ a ∈ primVecs I L, dotQ d a q₂ ≠ 0) :\n    (canonicalDiagram hB₀ hU L).eval (chamberOfPoint (primVecs I L) d hq₁) =\n      (canonicalDiagram hB₀ hU L).eval (chamberOfPoint (primVecs I L) d hq₂) :="
+          }
+        }
+      }
+    }
+  ]
+}

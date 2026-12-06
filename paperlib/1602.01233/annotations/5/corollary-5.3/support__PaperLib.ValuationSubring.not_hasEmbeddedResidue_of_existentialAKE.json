@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Proposition 5.1 and Corollary 5.3” (annotations/PaperLib/ModelTheory/Algebra/EquicharHenselianExistential.jsonl, line 4) GDM's docstring says: “…Anscombe–Fehm 2017, Corollary 5.3): if `(K, A)` is a nontrivial equal-characteristic Henselian valued field and `A` is existentially $\\emptyset$-definable in `K`, then `Resi…” (annotations/PaperLib/ModelTheory/Algebra/EquicharHenselianExistential.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ValuationSubring.not_hasEmbeddedResidue_of_existentialAKE",
+        "module": "PaperLib.ModelTheory.Algebra.EquicharHenselianExistential"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ValuationSubring.not_hasEmbeddedResidue_of_existentialAKE"
+          },
+          "destination": {
+            "fragment": "L1267-L1409",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/ModelTheory/Algebra/EquicharHenselianExistential.lean"
+          },
+          "snippet": {
+            "line": 1267,
+            "text": "theorem not_hasEmbeddedResidue_of_existentialAKE {K : Type u} [_root_.Field K]\n    {A : ValuationSubring K} [HenselianLocalRing A]\n    (hA_ne : A ≠ ⊤)\n    (hchar : ringChar K = ringChar (ResidueField A))\n    (hDef : A.IsExistentialZeroDefinable) :\n    ¬ PaperLib.Field.HasEmbeddedResidue (ResidueField A) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/title; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.IsVacuumLike.toHom_injective",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.IsVacuumLike.toHom_injective",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L512-L516"
+          },
+          "snippet": {
+            "line": 512,
+            "text": "theorem toHom_injective (hω : A.IsConformalVector ω c) (hρ : IsVacuumLike W ω ρ)\n    (hIrr : (PaperLib.Algebra.Vertex.FormalVertexAxioms.selfModule A).IsIrreducible)\n    (hρ0 : ρ ≠ 0) : Function.Injective (hρ.toHom hω) :="
+          }
+        }
+      }
+    }
+  ]
+}

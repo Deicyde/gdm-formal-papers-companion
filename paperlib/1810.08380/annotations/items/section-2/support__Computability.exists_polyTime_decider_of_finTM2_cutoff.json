@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Sections 2--4” (annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl, line 1) GDM relates the paper to it by relatedMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.exists_polyTime_decider_of_finTM2_cutoff",
+        "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.exists_polyTime_decider_of_finTM2_cutoff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L423-L468",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean"
+          },
+          "snippet": {
+            "line": 423,
+            "text": "theorem exists_polyTime_decider_of_finTM2_cutoff {α αΓ : Type} [Finite αΓ]\n    {ea : α → List αΓ} {dom : Set α} {sols : α → Finset (List Bool)}\n    (tm : Turing.FinTM2) (eIn : tm.Γ tm.k₀ ≃ αΓ) (eOut : tm.Γ tm.k₁ ≃ Bool)\n    {pred : α × List Bool → Bool}\n    (hpred : ComputableInPolyTime (encodeProdList ea (id : List Bool → List Bool))\n      encodeBool pred)\n    {B : α → ℕ} (hB : ComputableInPolyTime ea unaryUnit B)\n    (hspec : ∀ x ∈ dom, ∃ (L : List (List Bool)) (t : ℕ),\n      L.toFinset = sols x ∧\n      Nonempty (Turing.TM2OutputsInTime tm ((ea x).map eIn.symm)\n        (some ((encodeBitChunks L).map eOut.symm)) t) ∧\n      ((∀ w ∈ sols x, pred (x, w) = false) → t ≤ B x)) :\n    ∃ dec : α → Bool,\n      ComputableInPolyTime ea encodeBool dec ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

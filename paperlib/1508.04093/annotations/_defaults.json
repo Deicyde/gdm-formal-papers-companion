@@ -1,0 +1,86 @@
+{
+  "id": "theorem-2.3",
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1508.04093v2",
+    "version": "v2",
+    "location": {
+      "page": 4,
+      "rect": [0.11836, 0.55155, 0.7648, 0.06006]
+    },
+    "title": "Theorem 2.3",
+    "sha256": "3374e99ec7faf8f838a71a03c14bd5f65b90dc3f71adc6e3a1bb464b138d9e8f",
+    "citation": {
+      "type": "chapter",
+      "DOI": "10.1007/978-3-319-40519-3_3",
+      "URL": "https://arxiv.org/abs/1508.04093v2",
+      "author": [
+        {
+          "family": "Fradelizi",
+          "given": "Matthieu"
+        },
+        {
+          "family": "Madiman",
+          "given": "Mokshay"
+        },
+        {
+          "family": "Wang",
+          "given": "Liyao"
+        }
+      ],
+      "container-title": "High Dimensional Probability VII",
+      "id": "arxiv-1508.04093v2",
+      "issued": {
+        "date-parts": [
+          [2016]
+        ]
+      },
+      "title": "Optimal Concentration of Information Content for Log-Concave Densities"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1508.04093v2",
+      "openalex": "W1852636839"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 207586,
+        "physical_page_count": 15,
+        "region": "theorem-2.3@0",
+        "source_id": "arxiv-1508.04093v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/InformationTheory/Entropy/DifferentialVarentropy.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

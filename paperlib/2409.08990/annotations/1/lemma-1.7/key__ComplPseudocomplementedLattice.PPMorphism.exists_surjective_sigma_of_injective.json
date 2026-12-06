@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “Kowalski–Słomczyńska Lemma 1.7 dualizing p-algebra embeddings into finite products as surjective pp-morphisms from disjoint unions.” (annotations/PaperLib/Order/Pseudocomplemented/PriestleyDuality.jsonl, line 3) GDM's docstring says: “…Kowalski–Słomczyńska Lemma 1.7**: for any finite index type `I`, finite partial orders `X : I → Type*`, finite partial order `Y`, and injective homomorphism `φ : PAlgHom…” (annotations/PaperLib/Order/Pseudocomplemented/PriestleyDuality.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ComplPseudocomplementedLattice.PPMorphism.exists_surjective_sigma_of_injective",
+        "module": "PaperLib.Order.Pseudocomplemented.PriestleyDuality"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ComplPseudocomplementedLattice.PPMorphism.exists_surjective_sigma_of_injective"
+          },
+          "destination": {
+            "fragment": "L586-L594"
+          },
+          "snippet": {
+            "line": 586,
+            "text": "theorem exists_surjective_sigma_of_injective {I : Type*} [Finite I]\n    (X : I → Type*) [∀ i, PartialOrder (X i)] [∀ i, Finite (X i)]\n    (Y : Type*) [PartialOrder Y] [Finite Y]\n    (φ : PAlgHom (UpperSet Y)ᵒᵈ (∀ i, (UpperSet (X i))ᵒᵈ)) (hφ : Function.Injective φ) :\n    ∃ f : (Σ i, X i) →ₚₚ Y, Function.Surjective f := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, eq. (2.2)” (annotations/PaperLib/Algebra/ClusterAlgebra/Seed.jsonl, line 1) GDM relates the paper to it by broadMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.clusterNegMonomial",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Seed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.clusterNegMonomial",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L111-L112"
+          },
+          "snippet": {
+            "line": 111,
+            "text": "def clusterNegMonomial (x : K → F) (B : Matrix K K ℤ) (k : K) : F :=\n  ∏ i : K, x i ^ (B i k)⁻.toNat"
+          }
+        }
+      }
+    }
+  ]
+}

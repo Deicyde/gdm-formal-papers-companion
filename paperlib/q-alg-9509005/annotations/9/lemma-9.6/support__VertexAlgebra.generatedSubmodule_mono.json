@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.generatedSubmodule_mono",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.generatedSubmodule_mono",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L558-L561"
+          },
+          "snippet": {
+            "line": 558,
+            "text": "theorem generatedSubmodule_mono (W : FormalVertexModule A M) {S₁ S₂ : Set M} (h : S₁ ⊆ S₂) :\n    generatedSubmodule W S₁ ≤ generatedSubmodule W S₂ :="
+          }
+        }
+      }
+    }
+  ]
+}

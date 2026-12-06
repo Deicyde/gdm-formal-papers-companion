@@ -1,0 +1,85 @@
+{
+  "id": "corollary-2",
+  "kind": "corollary",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1408.2156v1",
+    "version": "v1",
+    "location": {
+      "page": 19,
+      "rect": [0.13725, 0.53788, 0.72876, 0.13384]
+    },
+    "title": "Corollary 2",
+    "sha256": "bb862ee791f942e45531b0ffd34857da964adde73ec9617d2bc03ea75b4dc37b",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1214/16-aos1435",
+      "URL": "https://arxiv.org/abs/1408.2156v1",
+      "author": [
+        {
+          "family": "Balakrishnan",
+          "given": "Sivaraman"
+        },
+        {
+          "family": "Wainwright",
+          "given": "Martin J."
+        },
+        {
+          "family": "Yu",
+          "given": "Bin"
+        }
+      ],
+      "container-title": "The Annals of Statistics",
+      "id": "arxiv-1408.2156v1",
+      "issued": {
+        "date-parts": [
+          [2017]
+        ]
+      },
+      "title": "Statistical guarantees for the EM algorithm: From population to sample-based analysis"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1408.2156v1",
+      "openalex": "W2962737134"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 1665913,
+        "physical_page_count": 54,
+        "region": "corollary-2@0",
+        "source_id": "arxiv-1408.2156v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": true
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [19]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

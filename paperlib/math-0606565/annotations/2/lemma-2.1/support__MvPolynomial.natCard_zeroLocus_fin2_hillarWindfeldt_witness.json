@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "MvPolynomial.natCard_zeroLocus_fin2_hillarWindfeldt_witness",
+        "module": "PaperLib.RingTheory.Nullstellensatz.ZeroDimensional"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MvPolynomial.natCard_zeroLocus_fin2_hillarWindfeldt_witness"
+          },
+          "destination": {
+            "fragment": "L697-L703"
+          },
+          "snippet": {
+            "line": 697,
+            "text": "theorem natCard_zeroLocus_fin2_hillarWindfeldt_witness :\n    Nat.card (zeroLocus ℚ\n      (Ideal.span {(X (0 : Fin 2) : MvPolynomial (Fin 2) ℚ) ^ 2 - 1, X 1 - X 0 ^ 2})) =\n      Module.finrank ℚ (MvPolynomial (Fin 2) ℚ ⧸\n        Ideal.span {(X (0 : Fin 2) : MvPolynomial (Fin 2) ℚ) ^ 2 - 1, X 1 - X 0 ^ 2}) := by"
+          }
+        }
+      }
+    }
+  ]
+}

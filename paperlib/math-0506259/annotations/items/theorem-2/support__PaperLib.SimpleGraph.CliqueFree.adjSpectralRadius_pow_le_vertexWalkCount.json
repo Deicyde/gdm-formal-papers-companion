@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 2 (K_{r+1}-free form)” (annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/WalkRadius.jsonl, line 5) GDM relates the paper to it by broadMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.CliqueFree.adjSpectralRadius_pow_le_vertexWalkCount",
+        "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.WalkRadius"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.CliqueFree.adjSpectralRadius_pow_le_vertexWalkCount"
+          },
+          "destination": {
+            "fragment": "L946-L967"
+          },
+          "snippet": {
+            "line": 946,
+            "text": "theorem CliqueFree.adjSpectralRadius_pow_le_vertexWalkCount {V : Type*} [Fintype V]\n    {G : SimpleGraph V} [DecidableRel G.Adj] {r s : ℕ} (hr : 1 ≤ r) (hs : 1 ≤ s)\n    (hcf : G.CliqueFree (r + 1)) :\n    G.adjSpectralRadius ^ s ≤ (((r : ℝ) - 1) / (r : ℝ)) * (vertexWalkCount G s : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

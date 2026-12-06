@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 4.4” (annotations/PaperLib/ModelTheory/Algebra/DefectlessInvariance.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.FirstOrder.ValuedField.defectlessSimpleSentence",
+        "module": "PaperLib.ModelTheory.Algebra.DefectlessInvariance"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.FirstOrder.ValuedField.defectlessSimpleSentence",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L896-L901",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/ModelTheory/Algebra/DefectlessInvariance.lean"
+          },
+          "snippet": {
+            "line": 896,
+            "text": "def defectlessSimpleSentence (n : ℕ) : Language.valuedRing.Sentence :=\n  Formula.iAlls (Fin n) <|\n    Formula.relabel Sum.inr <|\n      isFieldValFormula n ⟹\n        Formula.iSup fun p : {p : Fin (n + 1) × Fin (n + 1) // p.1.1 * p.2.1 = n} ↦\n          hasRamificationGeFormula n p.1.1.1 ⊓ hasResidueDegGeFormula n p.1.2.1"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

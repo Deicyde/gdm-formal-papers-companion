@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Reichardt 2011, Theorem 1.5): for all `n m : ℕ` and all total Boolean functions `f : BooleanFunction n` and `g : BooleanFunction m`, `(1 / 324)…” (annotations/PaperLib/Computability/QueryComplexity/QuantumComposition.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuantumQuery.boundedQueryComplexity_composeBool_bounds",
+        "module": "PaperLib.Computability.QueryComplexity.QuantumComposition"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuantumQuery.boundedQueryComplexity_composeBool_bounds"
+          },
+          "destination": {
+            "fragment": "L897-L909"
+          },
+          "snippet": {
+            "line": 897,
+            "text": "theorem boundedQueryComplexity_composeBool_bounds {n m : ℕ} (f : BooleanFunction n)\n    (g : BooleanFunction m) :\n    (1 / 324 : ℝ) * (boundedQueryComplexity f : ℝ) * (boundedQueryComplexity g : ℝ) ≤\n        (boundedQueryComplexity (composeBool f g) : ℝ) ∧\n      (boundedQueryComplexity (composeBool f g) : ℝ) ≤\n        3888 * (boundedQueryComplexity f : ℝ) * (boundedQueryComplexity g : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

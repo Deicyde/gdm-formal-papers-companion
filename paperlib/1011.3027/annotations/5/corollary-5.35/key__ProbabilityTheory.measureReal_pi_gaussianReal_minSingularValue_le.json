@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Vershynin 2012, Corollary 5.35).” (annotations/PaperLib/Statistics/HighDimensional/GaussianSingularValues.jsonl, line 3) GDM's docstring says: “…Vershynin Corollary 5.35)**: for an `N × n` i.i.d.…” (annotations/PaperLib/Statistics/HighDimensional/GaussianSingularValues.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.measureReal_pi_gaussianReal_minSingularValue_le",
+        "module": "PaperLib.Statistics.HighDimensional.GaussianSingularValues"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.measureReal_pi_gaussianReal_minSingularValue_le"
+          },
+          "destination": {
+            "fragment": "L933-L965"
+          },
+          "snippet": {
+            "line": 933,
+            "text": "theorem measureReal_pi_gaussianReal_minSingularValue_le {N n : ℕ} (hN : 1 ≤ N) (hn : 1 ≤ n)\n    {t : ℝ} (ht : 0 ≤ t) :\n    (Measure.pi fun _ : Fin N × Fin n ↦ gaussianReal 0 1).real\n        {ω | (gaussianMatrix N n ω).singularValue (n - 1) ≤\n          Real.sqrt ((N : ℝ) - 1) - Real.sqrt n - t} ≤\n      Real.exp (-t ^ 2 / 2) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

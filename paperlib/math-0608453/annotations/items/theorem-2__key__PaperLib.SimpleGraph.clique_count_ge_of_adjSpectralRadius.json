@@ -1,0 +1,55 @@
+{
+  "id": "theorem-2",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's annotation names the part as: “Theorem 2” (annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/CliquePolynomial.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.11438, 0.44697, 0.74728, 0.07071]
+      },
+      "title": "Theorem 2",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.SimpleGraph.clique_count_ge_of_adjSpectralRadius",
+        "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.CliquePolynomial"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.SimpleGraph.clique_count_ge_of_adjSpectralRadius",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L838-L985",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/CliquePolynomial.lean"
+          },
+          "snippet": {
+            "line": 838,
+            "text": "theorem clique_count_ge_of_adjSpectralRadius [Nonempty V] (G : SimpleGraph V)\n    [DecidableRel G.Adj] {r : ℕ} (hr : 2 ≤ r) :\n    (G.adjSpectralRadius / (Fintype.card V : ℝ) - 1 + 1 / (r : ℝ)) *\n        (((r : ℝ) * ((r : ℝ) - 1)) / ((r + 1 : ℕ) : ℝ)) *\n        ((Fintype.card V : ℝ) / (r : ℝ)) ^ (r + 1) ≤\n      (#(G.cliqueFinset (r + 1)) : ℝ) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

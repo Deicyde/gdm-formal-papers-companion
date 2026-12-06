@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Submodule.isGradedSubmodule_iff_eq_iSup",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Submodule.isGradedSubmodule_iff_eq_iSup",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L674-L676"
+          },
+          "snippet": {
+            "line": 674,
+            "text": "theorem isGradedSubmodule_iff_eq_iSup {grad : ℕ → Submodule K M} {U : Submodule K M} :\n    IsGradedSubmodule grad U ↔ U = ⨆ n : ℕ, U ⊓ grad n :="
+          }
+        }
+      }
+    }
+  ]
+}

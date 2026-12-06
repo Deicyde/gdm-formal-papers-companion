@@ -1,0 +1,51 @@
+{
+  "note": "GDM's docstring says: “…Bellec–Shen (2022), Theorem 1 (`G`-derivative formula)**: at any `(ε, G)` where `G' ↦ ridgeMEstimator ρ μ G' ε` is differentiable at `G` and `ψ = deriv ρ` is differentia…” (annotations/PaperLib/Statistics/HighDimensional/MEstimator/SmoothedDerivatives.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.14379, 0.40657, 0.75708, 0.14646]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-1@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 27,
+        "rect": [0.14379, 0.13889, 0.75708, 0.13636]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-1@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ProbabilityTheory.fderiv_ridgeMEstimator_design",
+        "module": "PaperLib.Statistics.HighDimensional.MEstimator.SmoothedDerivatives"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ProbabilityTheory.fderiv_ridgeMEstimator_design"
+          },
+          "destination": {
+            "fragment": "L503-L566"
+          },
+          "snippet": {
+            "line": 503,
+            "text": "theorem fderiv_ridgeMEstimator_design {n p : ℕ} (hn : 0 < n) {ρ : ℝ → ℝ} {μ : ℝ} (hμ : 0 < μ)\n    (hconv : ConvexOn ℝ Set.univ ρ) (hdiff : Differentiable ℝ ρ)\n    {G : Matrix (Fin n) (Fin p) ℝ} {ε : EuclideanSpace ℝ (Fin n)}\n    (hdiff_h : open scoped Matrix.Norms.Frobenius in\n      DifferentiableAt ℝ (fun G' : Matrix (Fin n) (Fin p) ℝ ↦ ridgeMEstimator ρ μ G' ε) G)\n    (hdiff_ψ : ∀ i : Fin n,\n      DifferentiableAt ℝ (deriv ρ) (ε i - (G.toEuclideanLin (ridgeMEstimator ρ μ G ε)) i))\n    (dG : Matrix (Fin n) (Fin p) ℝ) :\n    open scoped Matrix.Norms.Frobenius in\n    let h_μ := ridgeMEstimator ρ μ G ε\n    let r := ε - G.toEuclideanLin h_μ\n    let d := fun i : Fin n ↦ deriv (deriv ρ) (r i)\n    fderiv ℝ (fun G' : Matrix (Fin n) (Fin p) ℝ ↦ ridgeMEstimator ρ μ G' ε) G dG =\n      (smoothedInvHessian G d ((n : ℝ) * μ)).toEuclideanLin\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 3, Theorem 3.1 (type A_2 case)” (annotations/PaperLib/Algebra/ClusterAlgebra/Pentagon.jsonl, line 3) GDM relates the paper to it by narrowMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.lynessVar_mem_adjoin_laurent",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Pentagon"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.lynessVar_mem_adjoin_laurent",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L496-L515",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/Pentagon.lean"
+          },
+          "snippet": {
+            "line": 496,
+            "text": "theorem lynessVar_mem_adjoin_laurent {R : Type*} [CommRing R] [Algebra R F] (a b : F)\n    (i : Fin 5) :\n    lynessCycle a b i ∈ Algebra.adjoin R ({a, b, a⁻¹, b⁻¹} : Set F) := by"
+          }
+        }
+      }
+    }
+  ]
+}

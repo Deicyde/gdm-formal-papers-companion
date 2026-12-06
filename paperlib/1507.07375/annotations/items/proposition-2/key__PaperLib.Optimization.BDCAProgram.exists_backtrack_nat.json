@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Aragón Artacho–Fleming–Vuong (2018), Proposition 2(iii))**: Armijo backtracking terminates in finitely many halvings $m \\in \\mathbb{N}$.” (annotations/PaperLib/Optimization/Nonconvex/DCProgramming/BDCA.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Optimization.BDCAProgram.exists_backtrack_nat",
+        "module": "PaperLib.Optimization.Nonconvex.DCProgramming.BDCA"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Optimization.BDCAProgram.exists_backtrack_nat"
+          },
+          "destination": {
+            "fragment": "L958-L970"
+          },
+          "snippet": {
+            "line": 958,
+            "text": "theorem BDCAProgram.exists_backtrack_nat {x u : H} (hx : x ∈ P.U)\n    (hu : u ∈ subdifferential (innerₗ H) P.h x) {α β lamBar : ℝ} (hα : 0 < α)\n    (hβ : β ∈ Set.Ioo (0 : ℝ) 1) (hbar : 0 ≤ lamBar) :\n    ∃ m : ℕ, P.subproblemMin u + (β ^ m * lamBar) • (P.subproblemMin u - x) ∈ P.U ∧\n      (P.obj (P.subproblemMin u + (β ^ m * lamBar) • (P.subproblemMin u - x))).toReal ≤\n        (P.obj (P.subproblemMin u)).toReal -\n          α * (β ^ m * lamBar) ^ 2 * ‖P.subproblemMin u - x‖ ^ 2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

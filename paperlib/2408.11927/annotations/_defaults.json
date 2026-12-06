@@ -1,0 +1,63 @@
+{
+  "kind": "lemma",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2408.11927v1",
+    "version": "v1",
+    "sha256": "79b548eed5e19930cc0ba5867865a53a1faa3115806a57a06c7fc7037f17687d",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1016/j.cam.2025.116572",
+      "URL": "https://arxiv.org/abs/2408.11927v1",
+      "author": [
+        {
+          "family": "Wang",
+          "given": "Chunmei"
+        }
+      ],
+      "container-title": "Journal of Computational and Applied Mathematics",
+      "id": "arxiv-2408.11927v1",
+      "issued": {
+        "date-parts": [
+          [2025]
+        ]
+      },
+      "title": "Auto-stabilized weak Galerkin finite element methods on polytopal meshes without convexity constraints"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2408.11927v1",
+      "openalex": "W4408011643"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 232107,
+        "physical_page_count": 19,
+        "source_id": "arxiv-2408.11927v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

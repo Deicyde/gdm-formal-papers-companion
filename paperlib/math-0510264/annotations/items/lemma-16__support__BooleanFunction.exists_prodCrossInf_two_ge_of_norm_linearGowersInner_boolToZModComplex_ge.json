@@ -1,0 +1,55 @@
+{
+  "id": "lemma-16",
+  "kind": "lemma",
+  "note": "GDM's annotation names the part as: “Lemma 16 (Section 7.1, label lm:lip)” (annotations/PaperLib/Computability/ProbabilisticProof/GowersCrossInfluence.jsonl, line 10) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 30,
+        "rect": [0.11438, 0.633, 0.77124, 0.06145]
+      },
+      "title": "Lemma 16",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-16@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "BooleanFunction.exists_prodCrossInf_two_ge_of_norm_linearGowersInner_boolToZModComplex_ge",
+        "module": "PaperLib.Computability.ProbabilisticProof.GowersCrossInfluence"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "BooleanFunction.exists_prodCrossInf_two_ge_of_norm_linearGowersInner_boolToZModComplex_ge",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1164-L1226",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/GowersCrossInfluence.lean"
+          },
+          "snippet": {
+            "line": 1164,
+            "text": "theorem exists_prodCrossInf_two_ge_of_norm_linearGowersInner_boolToZModComplex_ge\n    {ι : Type*} [Fintype ι] [DecidableEq ι] {d : ℕ} (hd : 1 ≤ d)\n    {f : (Fin d → Bool) → (ι → Bool) → ℝ} (hf : ∀ ω x, |f ω x| ≤ 1)\n    (hbal : cubeExpect (f (fun _ ↦ true)) = 0)\n    {ε : ℝ} (hε : 0 < ε)\n    (hlin : ε ≤ ‖linearGowersInner (fun ω ↦ boolToZModComplex (f ω))‖) :\n    ∃ i : ι, ε ^ 4 / (16 : ℝ) ^ d ≤\n      prodCrossInf 2 i (fun ω ↦ boolToZModComplex (f ω)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [30]
+      },
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

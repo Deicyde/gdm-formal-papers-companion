@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.exists_periodic_asymptotic_weightedProgenyProb",
+        "module": "PaperLib.Probability.BranchingProcess.KestenLocalLimit.SingularityAnalysis"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.exists_periodic_asymptotic_weightedProgenyProb"
+          },
+          "destination": {
+            "fragment": "L1017-L1385"
+          },
+          "snippet": {
+            "line": 1017,
+            "text": "theorem exists_periodic_asymptotic_weightedProgenyProb\n    {ι : Type*} [Fintype ι] [DecidableEq ι] [MeasurableSpace ι] [MeasurableSingletonClass ι]\n    (ζ : ι → PMF (List ι)) (hnondeg : IsNondegenerateMultitype ζ)\n    (hcrit : IsCriticalMultitype ζ) (hirr : IsIrreducibleMultitype ζ)\n    (hexp : HasSmallExpMomentsMultitype ζ) (γ : ι → ℕ) (hγ : ∃ l : ι, 0 < γ l) :\n    ∃ (d : ℕ) (a : ι → ℕ) (C : ℝ), 0 < d ∧ 0 < C ∧\n      (∀ i q, q % d ≠ a i % d → weightedProgenyProb ζ γ i q = 0) ∧\n      (∀ i, Tendsto (fun q : ℕ ↦ (q : ℝ) ^ (3 / 2 : ℝ) * weightedProgenyProb ζ γ i q)\n        (atTop ⊓ 𝓟 {q : ℕ | q % d = a i % d})\n        (𝓝 (C * multitypeRightPerronVec ζ i))) := by"
+          }
+        }
+      }
+    }
+  ]
+}

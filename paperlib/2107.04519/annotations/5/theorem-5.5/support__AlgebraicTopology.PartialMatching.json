@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 5.5: persistence intervals, barcode order, strict nesting, interval decompositions, associated matrices, and block functions” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/PersistenceBarcode.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicTopology.PartialMatching",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.PersistenceBarcode"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicTopology.PartialMatching",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L510-L518"
+          },
+          "snippet": {
+            "line": 510,
+            "text": "structure PartialMatching (A B : Finset PersistenceInterval) where\n  /-- The finite set of matched pairs `(I, J)`. -/\n  pairs : Finset (PersistenceInterval × PersistenceInterval)\n  /-- Every matched pair lies in `A × B`. -/\n  subset_prod : ∀ p ∈ pairs, p.1 ∈ A ∧ p.2 ∈ B\n  /-- Each `I ∈ A` is matched to at most one `J ∈ B`. -/\n  unique_right : ∀ p₁ ∈ pairs, ∀ p₂ ∈ pairs, p₁.1 = p₂.1 → p₁.2 = p₂.2\n  /-- Each `J ∈ B` is matched to at most one `I ∈ A`. -/\n  unique_left : ∀ p₁ ∈ pairs, ∀ p₂ ∈ pairs, p₁.2 = p₂.2 → p₁.1 = p₂.1"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

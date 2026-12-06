@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation note says: “…Boucksom and Chen 2011, Lemma 1.6 and Theorem 1.11).” (annotations/PaperLib/AlgebraicGeometry/ArithmeticOkounkovFujita/ConcaveTransform.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.integrable_max_concaveTransformReal_zero",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticOkounkovFujita.ConcaveTransform"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.ArithmeticOkounkovFujita.NormFilteredGradedAlgebra.integrable_max_concaveTransformReal_zero"
+          },
+          "destination": {
+            "fragment": "L1071-L1110",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/ArithmeticOkounkovFujita/ConcaveTransform.lean"
+          },
+          "snippet": {
+            "line": 1071,
+            "text": "theorem integrable_max_concaveTransformReal_zero (L : NormFilteredGradedAlgebra K A) {d : ℕ}\n    (v : AdmissibleFlagValuation K A d) (hlin : L.IsLinearlyBounded)\n    (hbdd : L.HasBoundedBody v) :\n    Integrable (fun x : Fin d → ℝ ↦ max (L.concaveTransformReal v x) 0) volume := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

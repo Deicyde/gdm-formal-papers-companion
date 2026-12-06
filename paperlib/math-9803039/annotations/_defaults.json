@@ -1,0 +1,80 @@
+{
+  "id": "section-2",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “Sections 2-3” (annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/9803039v1",
+    "version": "v1",
+    "location": {
+      "page": 3,
+      "rect": [0.12963, 0.19781, 0.70153, 0.01684]
+    },
+    "title": "Section 2",
+    "sha256": "b2374c2309126c184cbb6b7b82e4510b2cde9ff3d985325cd1dddd826f392613",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1007/s002220050284",
+      "URL": "https://arxiv.org/abs/math/9803039v1",
+      "author": [
+        {
+          "family": "Denef",
+          "given": "Jan"
+        },
+        {
+          "family": "Loeser",
+          "given": "François"
+        }
+      ],
+      "container-title": "Inventiones Mathematicae",
+      "id": "arxiv-math-9803039v1",
+      "issued": {
+        "date-parts": [
+          [1999]
+        ]
+      },
+      "title": "Germs of arcs on singular algebraic varieties and motivic integration"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/9803039v1",
+      "openalex": "W1979137081"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 281907,
+        "physical_page_count": 27,
+        "region": "section-2@0",
+        "source_id": "arxiv-math-9803039v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "note": "GDM's docstring says: “…Korepanov, Kosloff, and Melbourne 2019, *Proc. Roy. Soc. Edinburgh Sect. A* 149, Corollary 2.9), proved under standard Lean axioms.” (annotations/PaperLib/Dynamics/YoungTower/SpectralGap.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Dynamics.IsFullBranchGibbsMarkov.exponential_decay_of_correlations_tower",
+        "module": "PaperLib.Dynamics.YoungTower.SpectralGap"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Dynamics.IsFullBranchGibbsMarkov.exponential_decay_of_correlations_tower"
+          },
+          "destination": {
+            "fragment": "L601-L873",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Dynamics/YoungTower/SpectralGap.lean"
+          },
+          "snippet": {
+            "line": 601,
+            "text": "theorem exponential_decay_of_correlations_tower\n    (hgm : IsFullBranchGibbsMarkov fbar m νbar P β₁)\n    {Rbar : Q → ℕ} (hRm : Measurable Rbar) (hR : ∀ y, 1 ≤ Rbar y)\n    (hInt : Integrable (fun y ↦ (Rbar y : ℝ)) νbar)\n    (hconst : ∃ Rj : J → ℕ, (∀ j, 1 ≤ Rj j) ∧\n      (∀ d : ℕ, (∀ j, d ∣ Rj j) → d = 1) ∧\n      (∀ j, ∀ y ∈ P j, Rbar y = Rj j))\n    {C₂ β₂ : ℝ} (_hC₂ : 0 < C₂) (hβ₂_pos : 0 < β₂) (hβ₂_lt : β₂ < 1)\n    (htail : ∀ j : ℕ,\n      (YoungTower.measure νbar Rbar).real { p | j < Rbar p.baseProj } ≤ C₂ * β₂ ^ j) :\n    ∃ C₃ > 0, ∃ β₃ ∈ Set.Ioo (0 : ℝ) 1,\n      ∀ (φ ψ : YoungTower Rbar → ℝ),\n        IsTowerBounded φ → IsTowerSymbolicLip φ →\n        Measurable ψ → IsTowerBounded ψ →\n  …"
+          }
+        }
+      }
+    }
+  ]
+}

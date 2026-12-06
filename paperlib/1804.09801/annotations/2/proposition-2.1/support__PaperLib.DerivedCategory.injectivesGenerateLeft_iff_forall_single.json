@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Rickard 2019, Proposition 2.1(e)): injectives generate the left derived category of `R` if and only if every degree-zero stalk module `M[0]` lies in `PaperLib.CategoryTheor…” (annotations/PaperLib/RingTheory/Homological/InjectiveGeneration/Defs.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.DerivedCategory.injectivesGenerateLeft_iff_forall_single",
+        "module": "PaperLib.RingTheory.Homological.InjectiveGeneration.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.DerivedCategory.injectivesGenerateLeft_iff_forall_single"
+          },
+          "destination": {
+            "fragment": "L1175-L1181",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/Homological/InjectiveGeneration/Defs.lean"
+          },
+          "snippet": {
+            "line": 1175,
+            "text": "theorem injectivesGenerateLeft_iff_forall_single :\n    InjectivesGenerateLeft R ↔\n      ∀ M : ModuleCat.{u} R,\n        CategoryTheory.ObjectProperty.localizingClosureOfSize.{u} (isInjectiveSingle R)\n          ((singleFunctor (ModuleCat.{u} R) 0).obj M) := by"
+          }
+        }
+      }
+    }
+  ]
+}

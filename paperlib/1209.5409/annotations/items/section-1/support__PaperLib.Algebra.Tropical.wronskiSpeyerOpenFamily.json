@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Algebra.Tropical.wronskiSpeyerOpenFamily",
+        "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Algebra.Tropical.wronskiSpeyerOpenFamily",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L217-L220"
+          },
+          "snippet": {
+            "line": 217,
+            "text": "def wronskiSpeyerOpenFamily (F : Type*) [Field F] (n : ℕ) :\n    Set ((SpeyerTriple n → F[X] × F[X]) × (Fin n → P1 F)) :=\n  speyerOpenFamily (wronskiChartX0 F) (wronskiChartX1 F) (wronskiChartXInfty F n)\n    (wronskiAmbientFamily F n) (openModuliM0 F n) .dual .box"
+          }
+        }
+      }
+    }
+  ]
+}

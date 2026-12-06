@@ -1,0 +1,29 @@
+{
+  "note": "GDM's annotation names the part as: “Section 8.3 (Soundness paragraph in proof of Theorem 29)” (annotations/PaperLib/Computability/ProbabilisticProof/LongCodeComposition.jsonl, line 8) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.composeDAryUGVerifier_soundness",
+        "module": "PaperLib.Computability.ProbabilisticProof.LongCodeComposition"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.composeDAryUGVerifier_soundness",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1251-L1376",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/ProbabilisticProof/LongCodeComposition.lean"
+          },
+          "snippet": {
+            "line": 1251,
+            "text": "theorem composeDAryUGVerifier_soundness {q σ : ℕ} (hq : 2 ≤ q) (hσ : 2 ≤ σ) (B d_deg : ℕ)\n    (hd_deg : 1 ≤ d_deg) {s_in ε_in τ : ℝ} (hs_in_nn : 0 ≤ s_in) (hε_pos : 0 < ε_in)\n    (hτ_pos : 0 < τ)\n    (T : InnerLongCodeTest q σ)\n    (hSound : ∀ G : Fin q → (Fin σ → Bool) → Bool,\n      (∀ p, BooleanFunction.cubeExpect (fun z ↦ CommunicationComplexity.boolSign (G p z)) = 0) →\n      s_in + ε_in ≤ T.evalBoolOracle G →\n      ∃ i : Fin σ,\n        τ ≤ BooleanFunction.lowDegCrossInf d_deg i\n          (fun p z ↦ CommunicationComplexity.boolSign (G p z)))\n    (H : DAryUniqueGame q σ) (hdist : H.HasDistinctConstraints) (hne : H.constraints ≠ [])\n    (hacc : s_in + 2 * ε_in + (1 : ℝ) / (2 : ℝ) ^ B ≤\n      (composeDAryUGVerifier (by omega) (by omega) B T).maxAcceptProb H) :\n    ε_in * τ ^ 2 / (d_deg : ℝ) ^ 2 ≤ H.weakValue := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

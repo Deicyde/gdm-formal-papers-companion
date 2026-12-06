@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Proposition 9.3, cycle-arc and triangle-tail zipping)” (annotations/PaperLib/Algebra/ClusterAlgebra/CycleArcZip.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.cycle_zip_down",
+        "module": "PaperLib.Algebra.ClusterAlgebra.CycleArcZip"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.cycle_zip_down"
+          },
+          "destination": {
+            "fragment": "L437-L944",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/CycleArcZip.lean"
+          },
+          "snippet": {
+            "line": 437,
+            "text": "theorem cycle_zip_down {K : Type*} [DecidableEq K] :\n    ∀ (r : ℕ) {B : Matrix K K ℤ}, Bᵀ = -B → IsMutationOneBounded B →\n      ∀ (c₁ c₂ p : K) (ot : Option K) (z : Fin (r + 1) → K),\n        Function.Injective z →\n        c₁ ≠ c₂ → c₁ ≠ p → c₂ ≠ p →\n        (∀ i, z i ≠ c₁) → (∀ i, z i ≠ c₂) → (∀ i, z i ≠ p) →\n        (∀ t₀, ot = some t₀ →\n          t₀ ≠ c₁ ∧ t₀ ≠ c₂ ∧ t₀ ≠ p ∧ ∀ i, t₀ ≠ z i) →\n        B c₁ c₂ = 1 →\n        B c₁ p = 1 →\n        B p (z ⟨r, by omega⟩) = 1 →\n        B (z ⟨r, by omega⟩) c₁ = 1 →\n        B c₂ (z 0) = 1 →\n        (∀ i : Fin r, B (z i.castSucc) (z i.succ) = 1) →\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "proposition-18",
+  "kind": "proposition",
+  "note": "GDM's docstring says: “…Jin–Netrapalli–Jordan 2020, Proposition 18)…” (annotations/PaperLib/Optimization/Minimax/LocalMinimax/Optimality.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.11438, 0.09343, 0.77233, 0.03451]
+      },
+      "title": "Proposition 18",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-18@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 20,
+        "rect": [0.11438, 0.84259, 0.77342, 0.07155]
+      },
+      "title": "Proposition 18",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-18@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Optimization.isLocalMinimax_of_second_order",
+        "module": "PaperLib.Optimization.Minimax.LocalMinimax.Optimality"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Optimization.isLocalMinimax_of_second_order",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L613-L621"
+          },
+          "snippet": {
+            "line": 613,
+            "text": "theorem isLocalMinimax_of_second_order [FiniteDimensional ℝ X] [FiniteDimensional ℝ Y]\n    {f : X → Y → ℝ} {x₀ : X} {y₀ : Y}\n    (hf : ContDiffAt ℝ 2 (Function.uncurry f) (x₀, y₀))\n    (hgx : gradFst f x₀ y₀ = 0) (hgs : gradSnd f x₀ y₀ = 0)\n    (hyy : IsNegDefOp (hessSndSnd f x₀ y₀)) (hschur : IsPosDefOp (schurHessian f x₀ y₀)) :\n    IsLocalMinimax f x₀ y₀ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9, 20]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

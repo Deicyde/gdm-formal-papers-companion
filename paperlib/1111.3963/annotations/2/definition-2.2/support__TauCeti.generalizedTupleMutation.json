@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, Definition 2.2” (annotations/PaperLib/Algebra/ClusterAlgebra/Generalized.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.generalizedTupleMutation",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Generalized"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.generalizedTupleMutation",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L452-L454"
+          },
+          "snippet": {
+            "line": 452,
+            "text": "def generalizedTupleMutation (r : K → ℕ) (z : (k : K) → Fin (r k + 1) → F)\n    (x : K → F) (B : Matrix K K ℤ) (k : K) : K → F := fun i ↦\n  if i = k then (x k)⁻¹ * generalizedExchangePoly r z x B k else x i"
+          }
+        }
+      }
+    }
+  ]
+}

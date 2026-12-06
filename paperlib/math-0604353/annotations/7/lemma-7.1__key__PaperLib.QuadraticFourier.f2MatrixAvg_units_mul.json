@@ -1,0 +1,56 @@
+{
+  "id": "lemma-7.1",
+  "kind": "lemma",
+  "status": "formalized",
+  "note": "GDM's annotation names the part as: “Appendix B, Lemma 7.1 (Left GL_t(F_2)-invariance)” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/BinaryMatroid.jsonl, line 2) GDM's annotation note says: “…Lemma 7.1 in arXiv:math/0604353).” (annotations/PaperLib/Combinatorics/Additive/QuadraticFourier/BinaryMatroid.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 20,
+        "rect": [0.11438, 0.38047, 0.74183, 0.03535]
+      },
+      "title": "Lemma 7.1",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7.1@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuadraticFourier.f2MatrixAvg_units_mul",
+        "module": "PaperLib.Combinatorics.Additive.QuadraticFourier.BinaryMatroid"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuadraticFourier.f2MatrixAvg_units_mul",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L119-L166",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Additive/QuadraticFourier/BinaryMatroid.lean"
+          },
+          "snippet": {
+            "line": 119,
+            "text": "theorem f2MatrixAvg_units_mul {t T n : ℕ} (P : (Matrix (Fin t) (Fin t) (ZMod 2))ˣ)\n    (A : Matrix (Fin t) (Fin T) (ZMod 2)) (f : (Fin n → ZMod 2) → ℝ) :\n    f2MatrixAvg ((P : Matrix (Fin t) (Fin t) (ZMod 2)) * A) f = f2MatrixAvg A f := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [20]
+      },
+      "provenance": {
+        "method": "GDM PaperLib note/title; box by printed label (label)"
+      }
+    }
+  }
+}

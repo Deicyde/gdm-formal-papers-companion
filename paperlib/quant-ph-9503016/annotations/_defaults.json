@@ -1,0 +1,96 @@
+{
+  "kind": "lemma",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/quant-ph/9503016v1",
+    "version": "v1",
+    "sha256": "e329e6e56e234a4c572f8eb2d493b07864e308027fe142985fb76e62229e154d",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1103/physreva.52.3457",
+      "URL": "https://arxiv.org/abs/quant-ph/9503016v1",
+      "author": [
+        {
+          "family": "Barenco",
+          "given": "Adriano"
+        },
+        {
+          "family": "Bennett",
+          "given": "Charles H."
+        },
+        {
+          "family": "Cleve",
+          "given": "Richard"
+        },
+        {
+          "family": "Divincenzo",
+          "given": "David Peter"
+        },
+        {
+          "family": "Margolus",
+          "given": "Norman"
+        },
+        {
+          "family": "Shor",
+          "given": "Peter W."
+        },
+        {
+          "family": "Sleator",
+          "given": "Tycho"
+        },
+        {
+          "family": "Smolin",
+          "given": "John A."
+        },
+        {
+          "family": "Weinfurter",
+          "given": "Harald"
+        }
+      ],
+      "container-title": "Physical Review A",
+      "id": "arxiv-quant-ph-9503016v1",
+      "issued": {
+        "date-parts": [
+          [1995]
+        ]
+      },
+      "title": "Elementary gates for quantum computation"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:quant-ph/9503016v1",
+      "openalex": "W2102008187"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 252283,
+        "physical_page_count": 31,
+        "source_id": "arxiv-quant-ph-9503016v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LinearAlgebra/QuantumInformation/BarencoDecomposition.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

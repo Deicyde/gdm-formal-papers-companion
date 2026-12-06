@@ -1,0 +1,83 @@
+{
+  "id": "lemma-5",
+  "kind": "lemma",
+  "status": "formalized",
+  "note": "GDM's docstring says: “…Eryilmaz–Srikant (2012, Lemma 5)…” (annotations/PaperLib/Probability/Queueing/ParallelLowerBound.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1104.0327v3",
+    "version": "v3",
+    "location": {
+      "page": 9,
+      "rect": [0.09804, 0.65825, 0.7963, 0.24411]
+    },
+    "title": "Lemma 5",
+    "sha256": "fe42b39f75c1032842f37260e7c7dd5ac54617b5cbab30f29d8776e417305303",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1007/s11134-012-9305-y",
+      "URL": "https://arxiv.org/abs/1104.0327v3",
+      "author": [
+        {
+          "family": "Eryilmaz",
+          "given": "Atilla"
+        },
+        {
+          "family": "Srikant",
+          "given": "R."
+        }
+      ],
+      "container-title": "Queueing Systems",
+      "id": "arxiv-1104.0327v3",
+      "issued": {
+        "date-parts": [
+          [2012]
+        ]
+      },
+      "title": "Asymptotically tight steady-state queue length bounds implied by drift conditions"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1104.0327v3",
+      "openalex": "W1995643834"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 560689,
+        "physical_page_count": 34,
+        "region": "lemma-5@0",
+        "source_id": "arxiv-1104.0327v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Probability/Queueing/ParallelLowerBound.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": true
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

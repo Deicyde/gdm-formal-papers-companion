@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClusterAlgebra.MatrixMutationEquiv",
+        "module": "PaperLib.Algebra.ClusterAlgebra.FiniteTypeClassification"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClusterAlgebra.MatrixMutationEquiv"
+          },
+          "destination": {
+            "fragment": "L154-L157"
+          },
+          "snippet": {
+            "line": 154,
+            "text": "def MatrixMutationEquiv {K K' : Type*} [DecidableEq K] (B : Matrix K K ℤ)\n    (B' : Matrix K' K' ℤ) : Prop :=\n  ∃ (e : K ≃ K') (B₁ : Matrix K K ℤ),\n    Relation.ReflTransGen MatrixMutationStep B B₁ ∧ B₁ = B'.submatrix e e"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "kind": "theorem",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2411.11824v5",
+    "version": "v5",
+    "sha256": "c74ea6301c771b03d3a28ad6dcad6db56d7e4056295a564837b16cd3251f1469",
+    "citation": {
+      "type": "article",
+      "DOI": "10.48550/arxiv.2411.11824",
+      "URL": "https://arxiv.org/abs/2411.11824v5",
+      "author": [
+        {
+          "family": "Angelopoulos",
+          "given": "Anastasios N."
+        },
+        {
+          "family": "Barber",
+          "given": "Rina Foygel"
+        },
+        {
+          "family": "Bates",
+          "given": "Stephen"
+        }
+      ],
+      "id": "arxiv-2411.11824v5",
+      "issued": {
+        "date-parts": [
+          [2024]
+        ]
+      },
+      "title": "Theoretical Foundations of Conformal Prediction"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2411.11824v5",
+      "openalex": "W4404571268"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 3320476,
+        "physical_page_count": 266,
+        "source_id": "arxiv-2411.11824v5"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Statistics/Nonparametric/MondrianConformal.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

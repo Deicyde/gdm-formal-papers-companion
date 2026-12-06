@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.IsVacuumLike.toHom_vacuum",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.IsVacuumLike.toHom_vacuum",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L508-L509"
+          },
+          "snippet": {
+            "line": 508,
+            "text": "theorem toHom_vacuum (hω : A.IsConformalVector ω c) (hρ : IsVacuumLike W ω ρ) :\n    hρ.toHom hω A.vacuum = ρ := by simp [toHom_apply]"
+          }
+        }
+      }
+    }
+  ]
+}

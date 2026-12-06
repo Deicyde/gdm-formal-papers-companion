@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "QuantumCluster.CompatiblePair.clusterVar_mul_mutatedClusterVar",
+        "module": "PaperLib.Algebra.ClusterAlgebra.QuantumSeed"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumCluster.CompatiblePair.clusterVar_mul_mutatedClusterVar",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L923-L936"
+          },
+          "snippet": {
+            "line": 923,
+            "text": "theorem clusterVar_mul_mutatedClusterVar (P : CompatiblePair I K L) (v : Rˣ) (k : K) :\n    let _ : Module.Free ℤ L := Module.Free.of_basis P.basisA\n    let _ : Module.Finite ℤ L := Module.Finite.of_basis P.basisA\n    P.clusterVar v (P.row k) * P.mutatedClusterVar v k =\n      ((v ^ (-P.ωA (P.basisA (P.row k)) (P.negExchangeVec k)) : Rˣ) : R) •\n        LatticeTorus.ofTorus P.hωA v (LatticeTorus.monomial (P.negExchangeVec k)) +\n      ((v ^ (-P.ωA (P.basisA (P.row k)) (P.posExchangeVec k)) : Rˣ) : R) •\n        LatticeTorus.ofTorus P.hωA v (LatticeTorus.monomial (P.posExchangeVec k)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

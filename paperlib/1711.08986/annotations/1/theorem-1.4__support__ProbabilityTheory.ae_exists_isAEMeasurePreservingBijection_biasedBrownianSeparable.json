@@ -1,0 +1,47 @@
+{
+  "id": "theorem-1.4",
+  "note": "GDM's docstring says: “…Maazoun (2020), *On the Brownian separable permuton*, *Combinatorics, Probability and Computing* 29, no. 2, pp. 241–266, Cambridge University Press, doi:10.1017/S0963548319000300, Theorem 1.4.” (annotations/PaperLib/Probability/Permuton/Maazoun.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.11771, 0.31775, 0.77915, 0.07845]
+      },
+      "title": "Theorem 1.4 (printed Corollary 1.4)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-1.4@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.ae_exists_isAEMeasurePreservingBijection_biasedBrownianSeparable",
+        "module": "PaperLib.Probability.Permuton.Maazoun"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.ae_exists_isAEMeasurePreservingBijection_biasedBrownianSeparable"
+          },
+          "destination": {
+            "fragment": "L589-L594"
+          },
+          "snippet": {
+            "line": 589,
+            "text": "theorem ae_exists_isAEMeasurePreservingBijection_biasedBrownianSeparable\n    (p : unitInterval) :\n    ∀ᵐ μ ∂(biasedBrownianSeparablePermutonLaw p),\n      ∃ (f : ℝ → ℝ) (hf : IsAEMeasurePreservingBijection f),\n        μ = Permuton.ofMeasurePreserving f hf.measurePreserving :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (number)"
+      }
+    }
+  }
+}

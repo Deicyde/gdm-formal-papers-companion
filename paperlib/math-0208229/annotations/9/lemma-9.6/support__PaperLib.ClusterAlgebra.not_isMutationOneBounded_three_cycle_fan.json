@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 9 (Lemmas 9.6-9.8 and Proposition 9.3)” (annotations/PaperLib/Algebra/ClusterAlgebra/DirectedContraction.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.not_isMutationOneBounded_three_cycle_fan",
+        "module": "PaperLib.Algebra.ClusterAlgebra.DirectedContraction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.not_isMutationOneBounded_three_cycle_fan"
+          },
+          "destination": {
+            "fragment": "L301-L700",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/DirectedContraction.lean"
+          },
+          "snippet": {
+            "line": 301,
+            "text": "theorem not_isMutationOneBounded_three_cycle_fan {K : Type*} [DecidableEq K]\n    {B : Matrix K K ℤ} (hSkew : Bᵀ = -B) (h1b : IsMutationOneBounded B)\n    {v₀ b : K} (hv₀b : v₀ ≠ b)\n    {σ : ℤ} (hσ : σ = 1 ∨ σ = -1) (hBv₀b : B v₀ b = σ)\n    {m₀ m₁ m₂ : ℕ}\n    (q₀ : Fin (m₀ + 1) → K) (q₁ : Fin (m₁ + 1) → K) (q₂ : Fin (m₂ + 1) → K)\n    (hq₀_inj : Function.Injective q₀) (hq₁_inj : Function.Injective q₁)\n    (hq₂_inj : Function.Injective q₂)\n    (hq₀_vb : ∀ i, q₀ i ≠ v₀ ∧ q₀ i ≠ b)\n    (hq₁_vb : ∀ i, q₁ i ≠ v₀ ∧ q₁ i ≠ b)\n    (hq₂_vb : ∀ i, q₂ i ≠ v₀ ∧ q₂ i ≠ b)\n    (hdisj01 : ∀ i j, q₀ i ≠ q₁ j) (hdisj02 : ∀ i j, q₀ i ≠ q₂ j)\n    (hdisj12 : ∀ i j, q₁ i ≠ q₂ j)\n    (hB_bq0 : B b (q₀ ⟨0, by omega⟩) = σ) (hB_q0v : B (q₀ ⟨m₀, by omega⟩) v₀ = σ)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

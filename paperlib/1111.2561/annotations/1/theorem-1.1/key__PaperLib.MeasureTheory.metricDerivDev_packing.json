@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…Azzam-Schul's quantitative metric differentiation Carleson packing bound on dyadic cubes with large metric derivative deviation (Theorem 1.1).” (annotations/PaperLib/MeasureTheory/Geometric/MappingContent/MetricDifferentiation.jsonl, line 1) GDM's docstring says: “…J. Azzam and R. Schul, *A quantitative metric differentiation theorem*, *Proc. Amer. Math. Soc.* **142** (2014), `doi:10.1090/s0002-9939-2014-11874-0`, Theorem 1.1), proved under standard Lean axioms: for every dimension $d \\ge 1$, threshold $\\varepsilon > 0$, and dilation factor $C_0 \\ge 1$, there exi…” (annotations/PaperLib/MeasureTheory/Geometric/MappingContent/MetricDifferentiation.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.metricDerivDev_packing",
+        "module": "PaperLib.MeasureTheory.Geometric.MappingContent.MetricDifferentiation"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.metricDerivDev_packing"
+          },
+          "destination": {
+            "fragment": "L988-L1445",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/Geometric/MappingContent/MetricDifferentiation.lean"
+          },
+          "snippet": {
+            "line": 988,
+            "text": "theorem metricDerivDev_packing {d : ℕ} (hd : 1 ≤ d) {ε C₀ : ℝ} (hε : 0 < ε) (hC₀ : 1 ≤ C₀) :\n    ∃ C > 0, ∀ (Y : Type u) [MetricSpace Y] (f : EuclideanSpace ℝ (Fin d) → Y),\n      LipschitzWith 1 f →\n      (∑' Q : {Q : UnitDyadicCube d // ENNReal.ofReal ε < metricDerivDev f C₀ Q},\n        volume (UnitDyadicCube.closedSet Q.1)) ≤ ENNReal.ofReal C := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

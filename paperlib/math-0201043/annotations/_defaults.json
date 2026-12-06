@@ -1,0 +1,73 @@
+{
+  "id": "theorem-1",
+  "kind": "theorem",
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/math/0201043v3",
+    "version": "v3",
+    "title": "Theorem 1",
+    "sha256": "a1172ca5b4928e4b6a45a83c6b3aafa4e1f6601f4ceb9e9b440c1c8dc8549ff0",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.2140/agt.2002.2.337",
+      "URL": "https://arxiv.org/abs/math/0201043v3",
+      "author": [
+        {
+          "family": "Bar-Natan",
+          "given": "Dror"
+        }
+      ],
+      "container-title": "Algebraic & Geometric Topology",
+      "id": "arxiv-math-0201043v3",
+      "issued": {
+        "date-parts": [
+          [2002]
+        ]
+      },
+      "title": "On Khovanov's categorification of the Jones polynomial"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:math/0201043v3",
+      "openalex": "W2087362534"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 1607898,
+        "physical_page_count": 34,
+        "source_id": "arxiv-math-0201043v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        },
+        "snippet": {
+          "text": "theorem khovanovHomology_reidemeisterEquiv {n m : ℕ}\n    {D : OrientedPDCode n} {D' : OrientedPDCode m}\n    (hD : D.toPDCode.IsPlanar) (hD' : D'.toPDCode.IsPlanar)\n    (h : D.ReidemeisterEquiv D') (R : Type u) [CommRing R] (i j : ℤ) :\n    Nonempty ((D.khovanovHomology hD R i j) ≃ₗ[R] (D'.khovanovHomology hD' R i j)) :=",
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5, 34]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

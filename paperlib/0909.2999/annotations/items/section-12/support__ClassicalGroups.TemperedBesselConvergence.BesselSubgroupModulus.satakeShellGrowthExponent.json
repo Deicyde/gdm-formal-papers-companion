@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "ClassicalGroups.TemperedBesselConvergence.BesselSubgroupModulus.satakeShellGrowthExponent",
+        "module": "PaperLib.RepresentationTheory.ClassicalGroups.TemperedBesselConvergence.BesselSubgroupModulus"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ClassicalGroups.TemperedBesselConvergence.BesselSubgroupModulus.satakeShellGrowthExponent",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L765-L769"
+          },
+          "snippet": {
+            "line": 765,
+            "text": "noncomputable def satakeShellGrowthExponent (m k : ℕ) (θ₁ θ₂ : ℝ) {r : ℕ}\n    (lam : Fin r → ℤ) : ℝ :=\n  cartanHaarExponent m lam + (-xiDecayExponent m lam + θ₁ * ∑ i : Fin r, (lam i : ℝ)) +\n    (besselUnipotentHalfModulus k lam - xiDecayExponent (m + 2 * k + 1) lam +\n      θ₂ * ∑ i : Fin r, (lam i : ℝ))"
+          }
+        }
+      }
+    }
+  ]
+}

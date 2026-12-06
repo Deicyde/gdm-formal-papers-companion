@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.FirstOrder.ValuedField.exists_valueGroup_orderEmb_extend",
+        "module": "PaperLib.ModelTheory.Algebra.SaturatedValuedExtension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.FirstOrder.ValuedField.exists_valueGroup_orderEmb_extend"
+          },
+          "destination": {
+            "fragment": "L539-L648"
+          },
+          "snippet": {
+            "line": 539,
+            "text": "theorem exists_valueGroup_orderEmb_extend {G : Type u}\n    [CommGroup G] [LinearOrder G] [IsOrderedMonoid G] [Countable G]\n    (hG_div : ∀ n ≠ 0, ∀ x : G, ∃ y : G, y ^ n = x)\n    {L : Type v} [_root_.Field L] {B : ValuationSubring L}\n    (hsatB : @Language.IsLambdaSaturated Language.valuedRing L (valStructure B) (Order.succ ℵ₀))\n    (hB_ne : B ≠ ⊤) (hB_div : B.IsDivisibleValueGroup)\n    (H₀ : Subgroup G) (hH₀_div : ∀ n ≠ 0, ∀ x : H₀, ∃ y : H₀, y ^ n = x)\n    (f₀ : H₀ →*o B.ValueGroupˣ) (hf₀_emb : ∀ x y : H₀, f₀ x ≤ f₀ y ↔ x ≤ y) :\n    ∃ ρ : G →*o B.ValueGroupˣ,\n      (∀ g₁ g₂ : G, ρ g₁ ≤ ρ g₂ ↔ g₁ ≤ g₂) ∧\n      (∀ h : H₀, ρ h.1 = f₀ h) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

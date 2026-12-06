@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.StrandsAlgebra.matchedSummand_toSubmodule_eq",
+        "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.StrandsAlgebra.matchedSummand_toSubmodule_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L78-L84"
+          },
+          "snippet": {
+            "line": 78,
+            "text": "theorem matchedSummand_toSubmodule_eq (k : ℕ) :\n    (matchedSummand R M k).toSubmodule =\n      (matchedSubalgebra R M).toSubmodule ⊓ strandCountPart R k := by"
+          }
+        }
+      }
+    }
+  ]
+}

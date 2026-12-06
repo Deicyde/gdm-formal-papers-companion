@@ -1,0 +1,71 @@
+{
+  "kind": "theorem",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1408.2568v1",
+    "version": "v1",
+    "sha256": "fb98edd6b51ffafd9ed0693df38e0626421bb7a64ba12f41fe5989be27bfd47f",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1017/fms.2016.2",
+      "URL": "https://arxiv.org/abs/1408.2568v1",
+      "author": [
+        {
+          "family": "Schoen",
+          "given": "Tomasz"
+        },
+        {
+          "family": "Sisask",
+          "given": "Olof"
+        }
+      ],
+      "container-title": "Forum of Mathematics, Sigma",
+      "id": "arxiv-1408.2568v1",
+      "issued": {
+        "date-parts": [
+          [2016]
+        ]
+      },
+      "title": "Roth's theorem for four variables and additive structures in sums of sparse sets"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1408.2568v1",
+      "openalex": "W68102810"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 312370,
+        "physical_page_count": 23,
+        "source_id": "arxiv-1408.2568v1"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Additive/AlmostPeriodicity.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": true
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

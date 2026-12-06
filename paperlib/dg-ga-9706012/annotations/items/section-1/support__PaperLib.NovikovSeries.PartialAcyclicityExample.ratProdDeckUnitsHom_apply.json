@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.PartialAcyclicityExample.ratProdDeckUnitsHom_apply",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.PartialAcyclicityExample.ratProdDeckUnitsHom_apply",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L854-L864"
+          },
+          "snippet": {
+            "line": 854,
+            "text": "theorem ratProdDeckUnitsHom_apply (h : Multiplicative (ZMod 2)) :\n    (ratProdDeckUnitsHom h : ℚ × ℚ) = if h.toAdd = 0 then (1, 1) else (1, -1) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

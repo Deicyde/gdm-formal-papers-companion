@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.not_isHolomorphic_euler_polynomial_complex",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.not_isHolomorphic_euler_polynomial_complex",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1284-L1294"
+          },
+          "snippet": {
+            "line": 1284,
+            "text": "theorem not_isHolomorphic_euler_polynomial_complex :\n    ¬ IsHolomorphic ((0 : Derivation ℂ (Polynomial ℂ) (Polynomial ℂ)).formalVertexAxioms)\n      TauCeti.FormalVertexAxioms.eulerWeightComplex := by"
+          }
+        }
+      }
+    }
+  ]
+}

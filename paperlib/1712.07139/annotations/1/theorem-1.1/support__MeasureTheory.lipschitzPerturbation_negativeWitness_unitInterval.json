@@ -1,0 +1,32 @@
+{
+  "note": "GDM's annotation note says: “Bate (2020) Theorem 1.1: residual set of 1-Lipschitz maps into R^m sends purely n-unrectifiable finite-H^n sets to H^n-null images.” (annotations/PaperLib/MeasureTheory/Geometric/LipschitzPerturbation.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.lipschitzPerturbation_negativeWitness_unitInterval",
+        "module": "PaperLib.MeasureTheory.Geometric.LipschitzPerturbation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.lipschitzPerturbation_negativeWitness_unitInterval"
+          },
+          "destination": {
+            "fragment": "L827-L873"
+          },
+          "snippet": {
+            "line": 827,
+            "text": "theorem lipschitzPerturbation_negativeWitness_unitInterval :\n    Nontrivial ℝ ∧\n      μH[(1 : ℝ)] (Set.Icc (0 : ℝ) 1) < ⊤ ∧\n      ¬ PurelyUnrectifiable 1 (Set.Icc (0 : ℝ) 1) ∧\n      ¬ Dense {f : OneLipschitzMap ℝ (EuclideanSpace ℝ (Fin 1)) |\n        μH[(1 : ℝ)] (f '' Set.Icc (0 : ℝ) 1) = 0} := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "lemma-1",
+  "kind": "lemma",
+  "note": "GDM's annotation names the part as: “Lemma 1: Nigmetov–Morozov Lazy Reduction Lemma, D·V = R invariants, and nested persistence pair corollary” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/LazyReduction.jsonl, line 4) GDM's annotation note says: “…Nigmetov–Morozov Lemma 1 (zero entries of V for zero columns and pivot bounds), and the nested persistence pair corollary.” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/LazyReduction.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/2203.16748v2",
+    "version": "v2",
+    "location": {
+      "page": 3,
+      "rect": [0.09913, 0.36785, 0.80283, 0.04545]
+    },
+    "title": "Lemma 1",
+    "sha256": "8f0b7c70ada05cb148ed3a847949cd0f89e2f437edacadbbf220e281a64f37fd",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1007/s00454-023-00613-x",
+      "URL": "https://arxiv.org/abs/2203.16748v2",
+      "author": [
+        {
+          "family": "Nigmetov",
+          "given": "Arnur"
+        },
+        {
+          "family": "Morozov",
+          "given": "Dmitriy"
+        }
+      ],
+      "container-title": "Discrete & Computational Geometry",
+      "id": "arxiv-2203.16748v2",
+      "issued": {
+        "date-parts": [
+          [2024]
+        ]
+      },
+      "title": "Topological Optimization with Big Steps"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:2203.16748v2",
+      "openalex": "W4390618975"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 4381492,
+        "physical_page_count": 26,
+        "region": "lemma-1@0",
+        "source_id": "arxiv-2203.16748v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicTopology/PersistentHomology/LazyReduction.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib note/title; box by printed label (label)"
+      }
+    }
+  }
+}

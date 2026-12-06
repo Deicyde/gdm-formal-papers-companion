@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 2, Definition 2.2 and eqs. (2.4)-(2.5)” (annotations/PaperLib/Algebra/ClusterAlgebra/Generalized.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.IsReciprocalCoeffs",
+        "module": "PaperLib.Algebra.ClusterAlgebra.Generalized"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.IsReciprocalCoeffs",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L315-L316"
+          },
+          "snippet": {
+            "line": 315,
+            "text": "def IsReciprocalCoeffs {R : Type*} [CommSemiring R] {r : ℕ} (z : Fin (r + 1) → R) : Prop :=\n  z 0 = 1 ∧ z ⟨r, Nat.lt_succ_self r⟩ = 1 ∧ ∀ s : Fin (r + 1), z s.rev = z s"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Rickard 2019, Proposition 2.1(h)): if `P` is a triangulated, isomorphism-closed property on `DerivedCategory (ModuleCat.{u} R)` closed under countable coproducts, and `C` i…” (annotations/PaperLib/RingTheory/Homological/InjectiveGeneration/Defs.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.DerivedCategory.mem_of_bounded_above",
+        "module": "PaperLib.RingTheory.Homological.InjectiveGeneration.Defs"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.DerivedCategory.mem_of_bounded_above"
+          },
+          "destination": {
+            "fragment": "L894-L954",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/RingTheory/Homological/InjectiveGeneration/Defs.lean"
+          },
+          "snippet": {
+            "line": 894,
+            "text": "theorem mem_of_bounded_above (P : ObjectProperty (DerivedCategory (ModuleCat.{u} R)))\n    [P.IsTriangulated] [P.IsClosedUnderIsomorphisms]\n    [P.IsClosedUnderColimitsOfShape (Discrete ℕ)]\n    (C : CochainComplex (ModuleCat.{u} R) ℤ)\n    (hbdd : ∃ b : ℤ, ∀ i : ℤ, i > b → IsZero (C.X i))\n    (hX : ∀ i : ℤ, P ((singleFunctor (ModuleCat.{u} R) 0).obj (C.X i))) :\n    P (Q.obj C) := by"
+          }
+        }
+      }
+    }
+  ]
+}

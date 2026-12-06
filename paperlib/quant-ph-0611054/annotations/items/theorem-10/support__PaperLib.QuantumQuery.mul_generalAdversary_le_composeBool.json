@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Høyer–Lee–Špalek 2007, Theorem 10): `ADV±(f)…” (annotations/PaperLib/Computability/QueryComplexity/QuantumComposition.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.QuantumQuery.mul_generalAdversary_le_composeBool",
+        "module": "PaperLib.Computability.QueryComplexity.QuantumComposition"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.QuantumQuery.mul_generalAdversary_le_composeBool"
+          },
+          "destination": {
+            "fragment": "L812-L840"
+          },
+          "snippet": {
+            "line": 812,
+            "text": "theorem mul_generalAdversary_le_composeBool {n m : ℕ} (f : BooleanFunction n)\n    (g : BooleanFunction m) :\n    generalAdversary (fun _ ↦ True) f * generalAdversary (fun _ ↦ True) g ≤\n      generalAdversary (fun _ ↦ True) (composeBool f g) := by"
+          }
+        }
+      }
+    }
+  ]
+}

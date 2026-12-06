@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.FirstOrder.ValuedField.exists_divisible_subgroup_step",
+        "module": "PaperLib.ModelTheory.Algebra.SaturatedValuedExtension"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.FirstOrder.ValuedField.exists_divisible_subgroup_step"
+          },
+          "destination": {
+            "fragment": "L419-L532"
+          },
+          "snippet": {
+            "line": 419,
+            "text": "theorem exists_divisible_subgroup_step {G G' : Type*}\n    [CommGroup G] [LinearOrder G] [IsOrderedMonoid G]\n    [CommGroup G'] [LinearOrder G'] [IsOrderedMonoid G']\n    (hG_div : ∀ n ≠ 0, ∀ x : G, ∃ y : G, y ^ n = x)\n    (hG'_div : ∀ n ≠ 0, ∀ x : G', ∃ y : G', y ^ n = x)\n    (H : Subgroup G) (hH_div : ∀ n ≠ 0, ∀ x : H, ∃ y : H, y ^ n = x)\n    (f : H →*o G') (hf_emb : ∀ x y : H, f x ≤ f y ↔ x ≤ y)\n    {g : G} (hg : g ∉ H) {d : G'}\n    (hcut_lt : ∀ h : H, (h : G) < g → f h < d)\n    (hcut_gt : ∀ h : H, g < (h : G) → d < f h) :\n    ∃ (H' : Subgroup G) (hHH' : H ≤ H') (f' : H' →*o G'),\n      (∀ n ≠ 0, ∀ x : H', ∃ y : H', y ^ n = x) ∧\n      (∀ x y : H', f' x ≤ f' y ↔ x ≤ y) ∧\n      (∀ h : H, f' ⟨h.1, hHH' h.2⟩ = f h) ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

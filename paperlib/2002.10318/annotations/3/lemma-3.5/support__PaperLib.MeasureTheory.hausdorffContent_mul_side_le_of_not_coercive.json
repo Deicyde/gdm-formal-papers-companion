@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation note says: “…David–Schul's two-sided comparability between ambient Hausdorff measure H^{n+m}(E) and mapping content H^{n,m}_∞(f, E) on Hard Sard sets (Lemma 3.5), and low-rank seminorm cube covering bounds.” (annotations/PaperLib/MeasureTheory/Geometric/MappingContent/HardSardMeasure.jsonl, line 1) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MeasureTheory.hausdorffContent_mul_side_le_of_not_coercive",
+        "module": "PaperLib.MeasureTheory.Geometric.MappingContent.HardSardMeasure"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MeasureTheory.hausdorffContent_mul_side_le_of_not_coercive"
+          },
+          "destination": {
+            "fragment": "L777-L1042",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/Geometric/MappingContent/HardSardMeasure.lean"
+          },
+          "snippet": {
+            "line": 777,
+            "text": "theorem hausdorffContent_mul_side_le_of_not_coercive {n m : ℕ} (hn : 1 ≤ n)\n    {c : ℝ} (hc_pos : 0 < c) (hc_le1 : c ≤ 1) {Y : Type*} [MetricSpace Y]\n    {f : EuclideanSpace ℝ (Fin (n + m)) → Y}\n    (hf : LipschitzOnWith 1 f (closedUnitCube (n + m)))\n    (Q : UnitDyadicCube (n + m)) (N : Seminorm ℝ (EuclideanSpace ℝ (Fin (n + m))))\n    (happrox : ∀ x ∈ UnitDyadicCube.closedSet Q, ∀ y ∈ UnitDyadicCube.closedSet Q,\n      |dist (f x) (f y) - N (x - y)| ≤ 3 * c * UnitDyadicCube.side Q)\n    (hnot_coerc : ¬ ∃ P : Submodule ℝ (EuclideanSpace ℝ (Fin (n + m))),\n      Module.finrank ℝ P = n ∧ ∀ v ∈ P, c * ‖v‖ ≤ N v) :\n    hausdorffContent n (f '' UnitDyadicCube.closedSet Q) *\n        (ENNReal.ofReal (UnitDyadicCube.side Q)) ^ m ≤\n      ENNReal.ofReal ((3 * Real.sqrt (n + m : ℕ)) ^ (n - 1) *\n        (8 * (n + m : ℕ) + 3) ^ n * c) * volume (UnitDyadicCube.closedSet Q) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

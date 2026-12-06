@@ -1,0 +1,54 @@
+{
+  "id": "lemma-1.6",
+  "note": "GDM's docstring says: “…Kowalski–Słomczyńska Lemma 1.6**: over a finite algebraic language `L`, every finite `L`-structure `B` modeling `quasivarietyOf K` embeds into a finite direct product `∀…” (annotations/PaperLib/Order/Pseudocomplemented/SplittingQuasiIdentity.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.2037, 0.20539, 0.59259, 0.06566]
+      },
+      "title": "Lemma 1.6",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-1.6@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "FirstOrder.Language.exists_finite_pi_embedding_of_models_quasivarietyOf",
+        "module": "PaperLib.Order.Pseudocomplemented.SplittingQuasiIdentity"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FirstOrder.Language.exists_finite_pi_embedding_of_models_quasivarietyOf",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L308-L348",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Order/Pseudocomplemented/SplittingQuasiIdentity.lean"
+          },
+          "snippet": {
+            "line": 308,
+            "text": "theorem exists_finite_pi_embedding_of_models_quasivarietyOf {L : Language.{u, v}}\n    [L.IsAlgebraic] [Finite L.Symbols] {K : Set (Bundled.{w} L.Structure)}\n    {B : Type w'} [L.Structure B] [Finite B] (hB : (quasivarietyOf K).Models B) :\n    ∃ (I : Type w') (_ : Fintype I) (A : I → Bundled.{w} L.Structure),\n      (∀ i, A i ∈ K) ∧ Nonempty (B ↪[L] ∀ i, A i) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

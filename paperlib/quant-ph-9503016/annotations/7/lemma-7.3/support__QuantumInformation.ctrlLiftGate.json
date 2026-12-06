@@ -1,0 +1,57 @@
+{
+  "note": "GDM's annotation names the part as: “Lemma 7.2 V-chain, Lemma 7.3 single-ancilla MCX/MCZ circuits, and controlled classical circuit lifting” (annotations/PaperLib/LinearAlgebra/QuantumInformation/BarencoDecomposition.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 19,
+        "rect": [0.14924, 0.7862, 0.71351, 0.07576]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7.3@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 20,
+        "rect": [0.14924, 0.10943, 0.71242, 0.30219]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-7.3@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "QuantumInformation.ctrlLiftGate",
+        "module": "PaperLib.LinearAlgebra.QuantumInformation.BarencoDecomposition"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "QuantumInformation.ctrlLiftGate",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L742-L746"
+          },
+          "snippet": {
+            "line": 742,
+            "text": "def ctrlLiftGate {n : ℕ} (ctrl b : Fin n) : ElementaryGate n → List (ElementaryGate n)\n  | .h _ | .z _ => []\n  | .x t => if h : ctrl ≠ t then [.cx ctrl t h] else []\n  | .cx c t hc => if h : ctrl ≠ t then [.toffoli ctrl c t h hc] else []\n  | .toffoli c₁ c₂ t _ _ => barencoVChain [ctrl, c₁, c₂] t [b]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

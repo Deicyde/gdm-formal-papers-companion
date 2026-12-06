@@ -1,0 +1,94 @@
+{
+  "id": "section-1",
+  "kind": "section",
+  "note": "GDM's docstring says: “…W. Bergweiler and J. Kotus (2012), *On the Hausdorff dimension of the escaping set of certain meromorphic functions*, Trans. Amer. Math. Soc. **364**(10), 5369–5394, Section 1.…” (annotations/PaperLib/Dynamics/Meromorphic/BaranskiSchubert.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/0901.3014v1",
+      "version": "v1",
+      "location": {
+        "page": 1,
+        "rect": [0.12309, 0.47306, 0.74401, 0.01852]
+      },
+      "title": "Section 1",
+      "sha256": "eef4d0d350d1e9e5e6f5f5fcda99c64f48fd07e28ecfbf85b89746865ad66e7b",
+      "citation": {
+        "type": "article-journal",
+        "URL": "https://arxiv.org/abs/0901.3014v1",
+        "author": [
+          {
+            "family": "Bergweiler",
+            "given": "Walter"
+          },
+          {
+            "family": "Kotus",
+            "given": "Janina"
+          }
+        ],
+        "container-title": "Transactions of the American Mathematical Society",
+        "id": "arxiv-0901.3014v1",
+        "issued": {
+          "date-parts": [
+            [2012]
+          ]
+        },
+        "title": "On the Hausdorff dimension of the escaping set of certain meromorphic functions"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:0901.3014v1",
+        "openalex": "W2006686695"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 230220,
+          "physical_page_count": 23,
+          "region": "section-1@0",
+          "source_id": "arxiv-0901.3014v1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "Dynamics.dimH_meromorphicEscapingSet_eq_two_of_asymptoticValue_infty",
+        "module": "PaperLib.Dynamics.Meromorphic.BaranskiSchubert"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Dynamics.dimH_meromorphicEscapingSet_eq_two_of_asymptoticValue_infty",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L104-L111",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Dynamics/Meromorphic/BaranskiSchubert.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 104,
+            "text": "theorem dimH_meromorphicEscapingSet_eq_two_of_asymptoticValue_infty (f : ℂ → ℂ)\n    (hf_tr : ValueDistribution.IsTranscendental f)\n    (hf_ord : ValueDistribution.IsFiniteNevanlinnaOrder f)\n    (hfB : InClassB f)\n    (hav : IsMeromorphicAsymptoticValue f (∞ : OnePoint ℂ)) :\n    dimH (meromorphicEscapingSet f) = 2 :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (section heading)"
+      }
+    }
+  }
+}

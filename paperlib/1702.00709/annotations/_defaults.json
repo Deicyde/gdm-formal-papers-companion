@@ -1,0 +1,70 @@
+{
+  "status": "formalized",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1702.00709v2",
+    "version": "v2",
+    "sha256": "a3f4484078f3ad6d289ee38ecb85f6b8359a7a45e3fc8303799c44ac1ce50ebe",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1137/17m1122943",
+      "URL": "https://arxiv.org/abs/1702.00709v2",
+      "author": [
+        {
+          "family": "Mokhtari",
+          "given": "Aryan"
+        },
+        {
+          "family": "Eisen",
+          "given": "Mark"
+        },
+        {
+          "family": "Ribeiro",
+          "given": "Alejandro"
+        }
+      ],
+      "container-title": "SIAM Journal on Optimization",
+      "id": "arxiv-1702.00709v2",
+      "issued": {
+        "date-parts": [
+          [2018]
+        ]
+      },
+      "title": "IQN: An Incremental Quasi-Newton Method with Local Superlinear Convergence Rate"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1702.00709v2",
+      "openalex": "W2587483164"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 640885,
+        "physical_page_count": 25,
+        "source_id": "arxiv-1702.00709v2"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "resolution": "exact"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false
+      }
+    }
+  }
+}

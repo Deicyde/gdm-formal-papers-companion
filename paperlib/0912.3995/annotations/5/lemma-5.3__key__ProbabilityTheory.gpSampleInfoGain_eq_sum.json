@@ -1,0 +1,40 @@
+{
+  "id": "lemma-5.3",
+  "note": "GDM's docstring says: “…Srinivas et al., Lemma 5.3)**.” (annotations/PaperLib/Statistics/GaussianProcess/InformationGain.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.08715, 0.60438, 0.38998, 0.04714]
+      },
+      "title": "Lemma 5.3",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "lemma-5.3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "ProbabilityTheory.gpSampleInfoGain_eq_sum",
+        "module": "PaperLib.Statistics.GaussianProcess.InformationGain"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "ProbabilityTheory.gpSampleInfoGain_eq_sum"
+          },
+          "destination": {
+            "fragment": "L633-L648"
+          },
+          "snippet": {
+            "line": 633,
+            "text": "theorem gpSampleInfoGain_eq_sum {k : X → X → ℝ} (hk : Matrix.PosSemidef k) {σ : ℝ} (hσ : σ ≠ 0)\n    (x : ℕ → X) (T : ℕ) :\n    gpSampleInfoGain k σ (fun i : Fin T ↦ x i) =\n      2⁻¹ * ∑ t ∈ Finset.range T,\n        Real.log (1 + σ⁻¹ ^ 2 * gpPostVar k σ (fun i : Fin t ↦ x i) (x t)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

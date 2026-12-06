@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.IsProperChain",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.IsProperChain",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L272-L272"
+          },
+          "snippet": {
+            "line": 272,
+            "text": "def IsProperChain {n : ℕ} (γ : RawChain X n) : Prop := ∀ i : Fin n, γ i.castSucc ≠ γ i.succ"
+          }
+        }
+      }
+    }
+  ]
+}

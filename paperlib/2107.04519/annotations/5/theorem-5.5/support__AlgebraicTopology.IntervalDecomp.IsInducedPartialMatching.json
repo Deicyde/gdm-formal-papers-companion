@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 5.5: persistence intervals, barcode order, strict nesting, interval decompositions, associated matrices, and block functions” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/PersistenceBarcode.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicTopology.IntervalDecomp.IsInducedPartialMatching",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.PersistenceBarcode"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicTopology.IntervalDecomp.IsInducedPartialMatching",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1410-L1413"
+          },
+          "snippet": {
+            "line": 1410,
+            "text": "def IsInducedPartialMatching {V U : ℝ ⥤ ModuleCat K} (dV : IntervalDecomp V)\n    (dU : IntervalDecomp U) (f : V ⟶ U) (M : PartialMatching dV.barcode dU.barcode) : Prop :=\n  (∀ p ∈ M.pairs, blockFunction dV dU f p.1 p.2 = 1) ∧\n  (∀ J ∈ blockTargetSupport dV dU f, ∃ I, (I, J) ∈ M.pairs)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

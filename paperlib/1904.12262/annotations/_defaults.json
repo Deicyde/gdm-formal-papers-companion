@@ -1,0 +1,83 @@
+{
+  "id": "section-4",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “no. 2, Section 4” (annotations/PaperLib/Analysis/Fourier/SpectralMeasure/WeakTilingPolytope.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1904.12262v4",
+    "version": "v4",
+    "location": {
+      "page": 12,
+      "rect": [0.12444, 0.65717, 0.75224, 0.01742]
+    },
+    "title": "Section 4",
+    "sha256": "888074b00aa6edf2739bd4e6c70b3e190e3e074c34e9fa9476139bc650970f21",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.4310/acta.2022.v228.n2.a3",
+      "URL": "https://arxiv.org/abs/1904.12262v4",
+      "author": [
+        {
+          "family": "Lev",
+          "given": "Nir"
+        },
+        {
+          "family": "Matolcsi",
+          "given": "Máté"
+        }
+      ],
+      "container-title": "Acta Mathematica",
+      "id": "arxiv-1904.12262v4",
+      "issued": {
+        "date-parts": [
+          [2022]
+        ]
+      },
+      "title": "The Fuglede conjecture for convex domains is true in all dimensions"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1904.12262v4",
+      "openalex": "W2941479952"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 390590,
+        "physical_page_count": 29,
+        "region": "section-4@0",
+        "source_id": "arxiv-1904.12262v4"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Analysis/Fourier/SpectralMeasure/WeakTilingPolytope.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [12]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

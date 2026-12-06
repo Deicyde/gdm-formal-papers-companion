@@ -1,0 +1,48 @@
+{
+  "id": "theorem-4",
+  "note": "GDM's docstring says: “…S. Chewi and A.-A. Pooladian, *An entropic generalization of Caffarelli's contraction theorem via covariance inequalities*, C. R. Math. Acad. Sci. Paris **361** (2023), 1471–1482, Theorem 4;…” (annotations/PaperLib/MeasureTheory/OptimalTransport/EntropicContraction.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.14379, 0.16667, 0.71242, 0.27609]
+      },
+      "title": "Theorem 4",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-4@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.chewi_pooladian_entropic_contraction",
+        "module": "PaperLib.MeasureTheory.OptimalTransport.EntropicContraction"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.chewi_pooladian_entropic_contraction"
+          },
+          "destination": {
+            "fragment": "L567-L583",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/MeasureTheory/OptimalTransport/EntropicContraction.lean"
+          },
+          "snippet": {
+            "line": 567,
+            "text": "theorem chewi_pooladian_entropic_contraction {E : Type*} [NormedAddCommGroup E]\n    [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E]\n    {V W : E → ℝ} {μ ν : Measure E} {α β ε : ℝ}\n    [IsProbabilityMeasure μ] [IsProbabilityMeasure ν]\n    (hμ : μ = volume.withDensity fun x ↦ ENNReal.ofReal (Real.exp (-V x)))\n    (hν : ν = volume.withDensity fun y ↦ ENNReal.ofReal (Real.exp (-W y)))\n    (hV_cd : ContDiff ℝ ∞ V) (hW_cd : ContDiff ℝ ∞ W)\n    (hα : 0 < α) (hβ : 0 < β) (hε : 0 < ε)\n    (hV_hess : ∀ x v : E, ⟪fderiv ℝ (∇ V) x v, v⟫ ≤ α * ‖v‖ ^ 2)\n    (hW_hess : ∀ y v : E, β * ‖v‖ ^ 2 ≤ ⟪fderiv ℝ (∇ W) y v, v⟫)\n    (hμ2 : TauCeti.HasFiniteMoment 2 μ) :\n    ∃ φ ψ : E → ℝ, ContDiff ℝ ∞ φ ∧ Measurable ψ ∧ Integrable ψ ν ∧\n      (∀ x : E, ∫ y : E, Real.exp ((⟪x, y⟫ - φ x - ψ y) / ε) ∂ν = 1) ∧\n      (∀ y : E, ∫ x : E, Real.exp ((⟪x, y⟫ - φ x - ψ y) / ε) ∂μ = 1) ∧\n  …"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      }
+    }
+  }
+}

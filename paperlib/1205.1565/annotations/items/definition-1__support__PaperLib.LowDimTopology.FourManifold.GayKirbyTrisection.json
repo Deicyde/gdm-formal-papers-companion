@@ -1,0 +1,95 @@
+{
+  "id": "definition-1",
+  "kind": "definition",
+  "note": "GDM's docstring says: “…Gay and Kirby 2016, *Geom. Topol.* 20, Definition 1): a cover $X = X_0 \\cup X_1 \\cup X_2$ by three subspaces with pairwise disjoint interiors such that $X_i \\cong \\natural^{k_i}(S^1 \\times B^…” (annotations/PaperLib/LowDimTopology/FourManifold/Trisection.jsonl, line 2) GDM relates the paper to it by closeMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1205.1565v3",
+      "version": "v3",
+      "location": {
+        "page": 2,
+        "rect": [0.20261, 0.45034, 0.61874, 0.12037]
+      },
+      "title": "Definition 1",
+      "sha256": "2b394cd9034874aadecbea8e58c3bd289ecac976e9a0f2b51bc6f6613eca1871",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.2140/gt.2016.20.3097",
+        "URL": "https://arxiv.org/abs/1205.1565v3",
+        "author": [
+          {
+            "family": "Gay",
+            "given": "David"
+          },
+          {
+            "family": "Kirby",
+            "given": "Robion"
+          }
+        ],
+        "container-title": "Geometry & Topology",
+        "id": "arxiv-1205.1565v3",
+        "issued": {
+          "date-parts": [
+            [2016]
+          ]
+        },
+        "title": "Trisecting 4-manifolds"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1205.1565v3",
+        "openalex": "W1657020938"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 406364,
+          "physical_page_count": 38,
+          "region": "definition-1@0",
+          "source_id": "arxiv-1205.1565v3"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "PaperLib.LowDimTopology.FourManifold.GayKirbyTrisection",
+        "module": "PaperLib.LowDimTopology.FourManifold.Trisection"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.LowDimTopology.FourManifold.GayKirbyTrisection",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L121-L138",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/FourManifold/Trisection.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 121,
+            "text": "structure GayKirbyTrisection (X : Type u) [TopologicalSpace X] (g k₁ k₂ k₃ : ℕ) where\n  /-- The three $4$-dimensional sectors $X_0, X_1, X_2 \\subseteq X$. -/\n  sector : Fin 3 → Set X\n  /-- The three sectors cover $X$. -/\n  iUnion_sector : (⋃ i : Fin 3, sector i) = Set.univ\n  /-- Distinct sectors have disjoint open interiors in $X$. -/\n  pairwise_disjoint_interior :\n    Pairwise fun i j ↦ Disjoint (interior (sector i)) (interior (sector j))\n  /-- Each sector $X_i$ is homeomorphic to the $4$-dimensional $1$-handlebody of genus $k_i$. -/\n  sector_homeomorph : ∀ i : Fin 3,\n    Nonempty (↥(sector i) ≃ₜ fourDimOneHandlebody (![k₁, k₂, k₃] i))\n  /-- Each off-diagonal intersection $X_i \\cap X_j$ is homeomorphic to `TauCeti.handlebody g`. -/\n  inter_homeomorph : ∀ i j : Fin 3, i ≠ j →\n    Nonempty (↥(sector i ∩ sector j) ≃ₜ TauCeti.handlebody g)\n  /-- The triple intersection $X_0 \\cap X_1 \\cap X_2$ is homeomorphic to the closed genus-$g$\n  surface `frontier (TauCeti.handlebody g)`. -/\n  central_homeomorph :\n    Nonempty (↥(sector 0 ∩ sector 1 ∩ sector 2) ≃ₜ frontier (TauCeti.handlebody g))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.map_generatedSubmodule",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.map_generatedSubmodule",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L564-L572"
+          },
+          "snippet": {
+            "line": 564,
+            "text": "theorem map_generatedSubmodule {W₁ : FormalVertexModule A M} {W₂ : FormalVertexModule A N}\n    (f : FormalVertexModuleHom W₁ W₂) (S : Set M) :\n    (generatedSubmodule W₁ S).map f.toLinearMap = generatedSubmodule W₂ (f '' S) := by"
+          }
+        }
+      }
+    }
+  ]
+}

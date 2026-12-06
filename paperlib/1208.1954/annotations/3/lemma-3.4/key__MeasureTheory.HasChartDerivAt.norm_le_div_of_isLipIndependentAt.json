@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Bate Lemma 3.4 (`ℝ` form)**: if $\\varphi$ is $\\lambda$-independent at $x_0$, $f$ is chart-differentiable with respect to $\\varphi$ at $x_0$ with derivativ…” (annotations/PaperLib/MeasureTheory/Geometric/LipschitzDifferentiability.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.HasChartDerivAt.norm_le_div_of_isLipIndependentAt",
+        "module": "PaperLib.MeasureTheory.Geometric.LipschitzDifferentiability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.HasChartDerivAt.norm_le_div_of_isLipIndependentAt"
+          },
+          "destination": {
+            "fragment": "L407-L416"
+          },
+          "snippet": {
+            "line": 407,
+            "text": "theorem HasChartDerivAt.norm_le_div_of_isLipIndependentAt {f : X → ℝ} {φ : X → E}\n    {L : E →L[ℝ] ℝ} {lam : ℝ} {x₀ : X}\n    (hind : IsLipIndependentAt φ lam x₀) (hdiff : HasChartDerivAt f φ L x₀)\n    (hfin : TauCeti.localLipschitzConstant f x₀ ≠ ⊤) :\n    ‖L‖ ≤ (TauCeti.localLipschitzConstant f x₀).toReal / lam := by"
+          }
+        }
+      }
+    }
+  ]
+}

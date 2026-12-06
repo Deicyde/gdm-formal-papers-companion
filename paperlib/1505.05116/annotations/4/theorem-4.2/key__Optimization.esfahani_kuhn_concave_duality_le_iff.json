@@ -1,0 +1,28 @@
+{
+  "note": "GDM's docstring says: “…Esfahani–Kuhn (2018) Theorem 4.2 — feasibility equivalence for `0 < δ`**: for a finite-dimensional real normed space `E` identified with `Fin m → ℝ` via `e`, a convex suppo…” (annotations/PaperLib/Optimization/WassersteinDRO/ConcaveDuality.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Optimization.esfahani_kuhn_concave_duality_le_iff",
+        "module": "PaperLib.Optimization.WassersteinDRO.ConcaveDuality"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Optimization.esfahani_kuhn_concave_duality_le_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L702-L764"
+          },
+          "snippet": {
+            "line": 702,
+            "text": "theorem esfahani_kuhn_concave_duality_le_iff\n    {m N K : ℕ} [NeZero N] {E : Type*}\n    [NormedAddCommGroup E] [NormedSpace ℝ E] [MeasurableSpace E] [BorelSpace E]\n    (e : E ≃ₗ[ℝ] (Fin m → ℝ)) {Ξ : Set (Fin m → ℝ)} (hΞ : Convex ℝ Ξ)\n    {ζ : Fin N → (Fin m → ℝ)} (hζ : ∀ i, ζ i ∈ Ξ)\n    {δ : ℝ} (hδ : 0 < δ)\n    {l : (Fin m → ℝ) → ℝ} (hl_meas : Measurable l)\n    (hgrowth : ∃ C₁ C₂ : ℝ, ∀ ξ ∈ Ξ, |l ξ| ≤ C₁ + C₂ * ‖e.symm ξ‖)\n    {lk : Fin K → (Fin m → ℝ) → EReal}\n    (hlk_conv : ∀ k, Convex ℝ {p : (Fin m → ℝ) × ℝ | -lk k p.1 ≤ (p.2 : EReal)})\n    (hlk_top : ∀ k, ∀ ξ ∈ Ξ, lk k ξ ≠ ⊤)\n    (hlk_ne_bot : ∀ k, ∃ ξ₀ ∈ Ξ, lk k ξ₀ ≠ ⊥)\n    (hl_eq : ∀ ξ ∈ Ξ, (l ξ : EReal) = ⨆ k : Fin K, lk k ξ)\n    (ε : ℝ) :\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

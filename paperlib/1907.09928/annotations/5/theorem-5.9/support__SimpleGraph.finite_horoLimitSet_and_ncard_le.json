@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Marquis–Sabok Theorem 5.9), and graph-isomorphism equivariance.” (annotations/PaperLib/GroupTheory/HyperbolicProjectionHierarchy/CombGeodesicRay.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.finite_horoLimitSet_and_ncard_le",
+        "module": "PaperLib.GroupTheory.HyperbolicProjectionHierarchy.CombGeodesicRay"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.finite_horoLimitSet_and_ncard_le"
+          },
+          "destination": {
+            "fragment": "L398-L460"
+          },
+          "snippet": {
+            "line": 398,
+            "text": "theorem finite_horoLimitSet_and_ncard_le {ν B : ℕ} (hrips : Γ.IsRipsHyperbolicWith ν) (o : V)\n    (η : @Metric.GromovBoundary V hrips.connected.metricSpace.toPseudoMetricSpace o\n      hrips.isGromovHyperbolic)\n    (hslice : ∀ i : ℕ, {v : V | ∃ γ ∈ cgrSet hrips o o η, γ i = v}.encard ≤ B) :\n    (horoLimitSet hrips o η).Finite ∧ (horoLimitSet hrips o η).ncard ≤ B := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

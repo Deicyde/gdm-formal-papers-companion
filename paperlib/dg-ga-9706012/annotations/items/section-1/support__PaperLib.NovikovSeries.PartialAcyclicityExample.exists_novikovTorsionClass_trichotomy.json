@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.PartialAcyclicityExample.exists_novikovTorsionClass_trichotomy",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.PartialAcyclicityExample.exists_novikovTorsionClass_trichotomy",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1008-L1048"
+          },
+          "snippet": {
+            "line": 1008,
+            "text": "theorem exists_novikovTorsionClass_trichotomy :\n    (∃ (n : ℤ → ℕ) (C : ChainComplex (ModuleCat.{0} (NovikovSeries ℤ (ZMod 2) 0)) ℤ)\n        (c : ∀ i, Basis (Fin (n i)) (NovikovSeries ℤ (ZMod 2) 0) (C.X i)),\n      {i | n i ≠ 0}.Finite ∧ n 0 = 2 ∧\n        IsUnit (HomologicalComplex.novikovSeriesReidemeisterTorsionClass (R := ℤ) (H := ZMod 2)\n          (N := 0) C c (FractionRing (NovikovSeries ℤ (ZMod 2) 0)))) ∧\n    (∃ (n : ℤ → ℕ) (C : ChainComplex (ModuleCat.{0} (NovikovSeries ℤ (ZMod 2) 0)) ℤ)\n        (c : ∀ i, Basis (Fin (n i)) (NovikovSeries ℤ (ZMod 2) 0) (C.X i)),\n      {i | n i ≠ 0}.Finite ∧\n        HomologicalComplex.novikovSeriesReidemeisterTorsionClass (R := ℤ) (H := ZMod 2) (N := 0) C c\n          (FractionRing (NovikovSeries ℤ (ZMod 2) 0)) ≠ 0 ∧\n        ¬IsUnit (HomologicalComplex.novikovSeriesReidemeisterTorsionClass (R := ℤ) (H := ZMod 2)\n          (N := 0) C c (FractionRing (NovikovSeries ℤ (ZMod 2) 0)))) ∧\n    (∃ (n : ℤ → ℕ) (C : ChainComplex (ModuleCat.{0} (NovikovSeries ℤ (ZMod 2) 0)) ℤ)\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

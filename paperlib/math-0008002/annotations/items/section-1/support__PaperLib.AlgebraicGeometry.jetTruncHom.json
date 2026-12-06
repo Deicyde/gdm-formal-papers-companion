@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.jetTruncHom",
+        "module": "PaperLib.AlgebraicGeometry.Singularity.ArcSpace.JetIdeal"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.jetTruncHom",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L498-L500"
+          },
+          "snippet": {
+            "line": 498,
+            "text": "@[expose] noncomputable def jetTruncHom (s : ℕ) :\n    MvPolynomial V k →ₐ[k] (Polynomial (MvPolynomial (JetVar V s) k) ⧸ jetTruncIdeal k s) :=\n  (Ideal.Quotient.mkₐ k (jetTruncIdeal k s)).comp (jetPolyHom k s)"
+          }
+        }
+      }
+    }
+  ]
+}

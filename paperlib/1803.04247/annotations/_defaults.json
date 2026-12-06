@@ -1,0 +1,80 @@
+{
+  "id": "section-2",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “Section 2” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.jsonl, line 3) GDM relates the paper to it by closeMatch.",
+  "subject": {
+    "type": "pdf",
+    "uri": "https://arxiv.org/pdf/1803.04247v3",
+    "version": "v3",
+    "location": {
+      "page": 3,
+      "rect": [0.2037, 0.44529, 0.59259, 0.01684]
+    },
+    "title": "Section 2",
+    "sha256": "cc888f7c454098c15e9d826f6878a9d08ce4ed2368d22873fdcb6f472c81eef0",
+    "citation": {
+      "type": "article-journal",
+      "DOI": "10.1112/blms.12469",
+      "URL": "https://arxiv.org/abs/1803.04247v3",
+      "author": [
+        {
+          "family": "Kaneta",
+          "given": "Ryuki"
+        },
+        {
+          "family": "Yoshinaga",
+          "given": "Masahiko"
+        }
+      ],
+      "container-title": "Bulletin of the London Mathematical Society",
+      "id": "arxiv-1803.04247v3",
+      "issued": {
+        "date-parts": [
+          [2021]
+        ]
+      },
+      "title": "Magnitude homology of metric spaces and order complexes"
+    },
+    "identifiers": {
+      "arxiv": "arXiv:1803.04247v3",
+      "openalex": "W2791473039"
+    },
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "bytes": 189579,
+        "physical_page_count": 16,
+        "region": "section-2@0",
+        "source_id": "arxiv-1803.04247v3"
+      }
+    }
+  },
+  "object": {
+    "type": "lean",
+    "uri": "https://github.com/google-deepmind/formal-papers",
+    "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.lean",
+          "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (section heading)"
+      }
+    }
+  }
+}

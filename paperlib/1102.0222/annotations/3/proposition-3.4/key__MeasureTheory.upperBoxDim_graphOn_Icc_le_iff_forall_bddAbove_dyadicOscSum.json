@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Falconer–Fraser Proposition 3.4 (Dyadic Oscillation Characterization)**: for `a < b`, `0 ≤ β ≤ 1`, and `ContinuousOn f (Icc a b)`, `upperBoxDim (graphOn f (Icc a b))…” (annotations/PaperLib/MeasureTheory/Geometric/GraphDimension/FalconerFraser.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "MeasureTheory.upperBoxDim_graphOn_Icc_le_iff_forall_bddAbove_dyadicOscSum",
+        "module": "PaperLib.MeasureTheory.Geometric.GraphDimension.FalconerFraser"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MeasureTheory.upperBoxDim_graphOn_Icc_le_iff_forall_bddAbove_dyadicOscSum"
+          },
+          "destination": {
+            "fragment": "L1272-L1304"
+          },
+          "snippet": {
+            "line": 1272,
+            "text": "theorem upperBoxDim_graphOn_Icc_le_iff_forall_bddAbove_dyadicOscSum {f : ℝ → ℝ} {a b β : ℝ}\n    (hab : a < b) (hβ0 : 0 ≤ β) (hβ1 : β ≤ 1) (hf : ContinuousOn f (Icc a b)) :\n    Metric.upperBoxDim (graphOn f (Icc a b)) ≤ ENNReal.ofReal (1 + β) ↔\n      ∀ α < 1 - β, BddAbove (Set.range fun n : ℕ ↦\n        (2 : ℝ) ^ ((n : ℝ) * (α - 1)) * dyadicOscSum f a b n) := by"
+          }
+        }
+      }
+    }
+  ]
+}

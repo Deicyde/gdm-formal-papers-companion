@@ -1,0 +1,34 @@
+{
+  "note": "GDM's annotation names the part as: “Proposition 10.2 and Theorem 10.5” (annotations/PaperLib/NumericalAnalysis/RandomizedNLA/RandomizedSVDSketch/GaussianRangeFinder.jsonl, line 1) GDM's docstring says: “…Halko–Martinsson–Tropp expected squared Frobenius error (Theorem 10.5, squared form)**: for any `A : Matrix (Fin m)…” (annotations/PaperLib/NumericalAnalysis/RandomizedNLA/RandomizedSVDSketch/GaussianRangeFinder.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NumericalAnalysis.RandomizedNLA.gaussianRangeFinder_expectedFrobenius_sq_bound",
+        "module": "PaperLib.NumericalAnalysis.RandomizedNLA.RandomizedSVDSketch.GaussianRangeFinder"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NumericalAnalysis.RandomizedNLA.gaussianRangeFinder_expectedFrobenius_sq_bound"
+          },
+          "destination": {
+            "fragment": "L864-L1003",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumericalAnalysis/RandomizedNLA/RandomizedSVDSketch/GaussianRangeFinder.lean"
+          },
+          "snippet": {
+            "line": 864,
+            "text": "theorem gaussianRangeFinder_expectedFrobenius_sq_bound {m n : ℕ}\n    (A : Matrix (Fin m) (Fin n) ℝ) (k p : ℕ) (hp : 2 ≤ p) :\n    ∫ Ω : Matrix (Fin n) (Fin (k + p)) ℝ,\n      ‖(1 - (A * Ω) * (A * Ω).pinv) * A‖ ^ 2\n      ∂TauCeti.Probability.stdGaussianMatrix n (k + p) ≤\n      (1 + (k : ℝ) / ((p : ℝ) - 1)) *\n        ∑ j : Fin (min m n), if k ≤ j.1 then Matrix.OrderedSVD.singVal A j ^ 2 else 0 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib docstring/title; box by printed label (label)"
+      }
+    }
+  }
+}

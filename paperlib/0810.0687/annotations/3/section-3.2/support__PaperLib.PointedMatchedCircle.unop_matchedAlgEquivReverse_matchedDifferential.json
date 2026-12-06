@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 3, §3.2” (annotations/PaperLib/LowDimTopology/Bordered/PointedMatchedCircle.jsonl, line 4) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.PointedMatchedCircle.unop_matchedAlgEquivReverse_matchedDifferential",
+        "module": "PaperLib.LowDimTopology.Bordered.PointedMatchedCircle"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.PointedMatchedCircle.unop_matchedAlgEquivReverse_matchedDifferential",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L924-L929"
+          },
+          "snippet": {
+            "line": 924,
+            "text": "theorem unop_matchedAlgEquivReverse_matchedDifferential (R : Type*) [CommSemiring R]\n    (Z : TauCeti.PointedMatchedCircle n) (x : TauCeti.StrandsAlgebra.matchedSubalgebra R Z.pair) :\n    unop (matchedAlgEquivReverse R Z (TauCeti.StrandsAlgebra.matchedDifferential R Z.pair x)) =\n      TauCeti.StrandsAlgebra.matchedDifferential R Z.reverse.pair\n        (unop (matchedAlgEquivReverse R Z x)) :="
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.h0HatBounded_le_iterated",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.SmallSectionSequence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.h0HatBounded_le_iterated"
+          },
+          "destination": {
+            "fragment": "L970-L1044"
+          },
+          "snippet": {
+            "line": 970,
+            "text": "theorem h0HatBounded_le_iterated (M B : ℕ → InvertibleSheaf X)\n    (e : ∀ j, M (j + 1) ≅ (M j).tensorProduct (B j).dual)\n    (s : ∀ j, Γ((B j).obj, ⊤)) (hs : ∀ j, (B j).IsRegularSection (s j))\n    [∀ j, Scheme.Over ((B j).zeroLocusIdealSheaf (s j)).subscheme (Spec (.of R))]\n    (m : ∀ j, ArchContinuousMetric K (fiberLineBundle R K (M j)))\n    (m_D : ∀ j, ArchContinuousMetric K (fiberLineBundle R K\n      ((InvertibleSheaf.pullback ((B j).zeroLocusIdealSheaf (s j)).subschemeι).obj (M j))))\n    (C C_D : ℕ → ℝ) (hC : ∀ j, 0 ≤ C j) (hCD : ∀ j, 0 ≤ C_D j)\n    (hdiv : ∀ j a, mulBySectionTop (M j) (B j) (s j) a ∈ arithBoundedSections (m j) (2 * C j) →\n      (e j).inv.hom.app ⊤ a ∈ arithBoundedSections (m (j + 1)) (C (j + 1)))\n    (hres : ∀ j u, u ∈ arithBoundedSections (m j) (C j) →\n      resToDivisorTop (M j) ((B j).zeroLocusIdealSheaf (s j)) u ∈\n        arithBoundedSections (m_D j) (C_D j))\n    (hfin_m : ∀ j, Finite (arithBoundedSections (m j) (C j)))\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

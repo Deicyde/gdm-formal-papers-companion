@@ -1,0 +1,32 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 6.16” (annotations/PaperLib/FieldTheory/FunctionField/GroenBound.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.FunctionField.groen_artinSchreier_cartierKerDim_le_X_pow_add_one",
+        "module": "PaperLib.FieldTheory.FunctionField.GroenBound"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.FunctionField.groen_artinSchreier_cartierKerDim_le_X_pow_add_one"
+          },
+          "destination": {
+            "fragment": "L1428-L1435"
+          },
+          "snippet": {
+            "line": 1428,
+            "text": "theorem groen_artinSchreier_cartierKerDim_le_X_pow_add_one\n    (k : Type*) [Field k] [PerfectField k] (p : ℕ) [Fact p.Prime] [CharP k p]\n    (h : ℕ) [Fact (¬ p ∣ (p ^ h + 1))] (f : k[X]) [Fact (¬ p ∣ f.natDegree)]\n    (hdeg : f.natDegree = p ^ h + 1) (r : ℕ) :\n    cartierKerDim k (TauCeti.ArtinSchreierPoly.FunctionField k p f) p r ≤\n      cartierKerDim k (TauCeti.ArtinSchreierPoly.FunctionField k p (X ^ (p ^ h + 1))) p r := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib title; box by printed label (label)"
+      }
+    }
+  }
+}

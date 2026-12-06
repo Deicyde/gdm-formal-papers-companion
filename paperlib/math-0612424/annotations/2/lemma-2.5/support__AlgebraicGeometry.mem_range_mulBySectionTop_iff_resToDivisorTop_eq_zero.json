@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "AlgebraicGeometry.mem_range_mulBySectionTop_iff_resToDivisorTop_eq_zero",
+        "module": "PaperLib.AlgebraicGeometry.ArithmeticSiuDifference.SmallSectionSequence"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "AlgebraicGeometry.mem_range_mulBySectionTop_iff_resToDivisorTop_eq_zero"
+          },
+          "destination": {
+            "fragment": "L411-L494"
+          },
+          "snippet": {
+            "line": 411,
+            "text": "theorem mem_range_mulBySectionTop_iff_resToDivisorTop_eq_zero (M B : InvertibleSheaf X)\n    {s : Γ(B.obj, ⊤)} (hs : B.IsRegularSection s) (u : Γ(M.obj, ⊤)) :\n    u ∈ Set.range (mulBySectionTop M B s) ↔\n      resToDivisorTop M (B.zeroLocusIdealSheaf s) u = 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.evalTrunc",
+        "module": "PaperLib.Algebra.ClusterAlgebra.TruncatedLaurent"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.evalTrunc",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L886-L896"
+          },
+          "snippet": {
+            "line": 886,
+            "text": "noncomputable def evalTrunc {I : Type*} [Fintype I] [DecidableEq I] {B₀ : Matrix I I ℤ} (L : ℕ)\n    (g : ScatteringGroup (unimodularLiftMatrix B₀)\n      (unimodularLiftSymmetrizer (fun _ ↦ 1)) L)\n    (m_x : I → ℤ) : TruncLaurent I L where\n  coeff n :=\n    AddMonoidAlgebra.single (-m_x + B₀.mulVec (toIntVec n))\n      (g.op.toFun (Sum.elim n 0) (Sum.elim m_x 0))\n  zero_of_gt n h := by\n    have hgt : L < expDeg (Sum.elim n (0 : I → ℕ)) := by\n      simpa [expDeg_def, Fintype.sum_sum_type] using h\n    rw [g.op.zero_of_gt _ _ hgt, AddMonoidAlgebra.single_zero]"
+          }
+        }
+      }
+    }
+  ]
+}

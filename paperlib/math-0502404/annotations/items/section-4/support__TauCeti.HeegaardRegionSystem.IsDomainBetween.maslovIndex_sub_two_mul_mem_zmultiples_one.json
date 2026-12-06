@@ -1,0 +1,26 @@
+{
+  "note": "GDM's annotation names the part as: “Section 4” (annotations/PaperLib/LowDimTopology/Heegaard/SpincGrading/MaslovIntegrality.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.HeegaardRegionSystem.IsDomainBetween.maslovIndex_sub_two_mul_mem_zmultiples_one",
+        "module": "PaperLib.LowDimTopology.Heegaard.SpincGrading.MaslovIntegrality"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.HeegaardRegionSystem.IsDomainBetween.maslovIndex_sub_two_mul_mem_zmultiples_one"
+          },
+          "destination": {
+            "fragment": "L177-L182",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Heegaard/SpincGrading/MaslovIntegrality.lean"
+          },
+          "snippet": {
+            "line": 177,
+            "text": "theorem IsDomainBetween.maslovIndex_sub_two_mul_mem_zmultiples_one [Fintype Point]\n    [DecidableEq Region] [Fintype Region] (χ : Region → ℤ) (z : Basepoint)\n    {x y : H.Generator} {D : Region → ℤ} (hD : H.IsDomainBetween x y D) :\n    H.maslovIndex χ x y D - 2 * D (H.basepoint z) ∈ AddSubgroup.zmultiples (1 : ℚ) :="
+          }
+        }
+      }
+    }
+  ]
+}

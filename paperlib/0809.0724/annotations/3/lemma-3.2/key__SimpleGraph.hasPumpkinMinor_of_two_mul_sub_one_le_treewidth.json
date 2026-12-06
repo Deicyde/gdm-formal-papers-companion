@@ -1,0 +1,27 @@
+{
+  "note": "GDM's docstring says: “…Reed–Wood Lemma 3.2 (linear treewidth threshold)**: for every `r ≥ 1` and every finite simple graph `G`, `2 * r - 1 ≤ G.treewidth` implies `G.HasPumpkinMinor r…” (annotations/PaperLib/Combinatorics/GraphMinor/PumpkinTreewidth.jsonl, line 2) GDM relates the paper to it by relatedMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SimpleGraph.hasPumpkinMinor_of_two_mul_sub_one_le_treewidth",
+        "module": "PaperLib.Combinatorics.GraphMinor.PumpkinTreewidth"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SimpleGraph.hasPumpkinMinor_of_two_mul_sub_one_le_treewidth"
+          },
+          "destination": {
+            "fragment": "L434-L436",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/GraphMinor/PumpkinTreewidth.lean"
+          },
+          "snippet": {
+            "line": 434,
+            "text": "theorem hasPumpkinMinor_of_two_mul_sub_one_le_treewidth [Finite V] (G : SimpleGraph V) {r : ℕ}\n    (hr : 1 ≤ r) (htw : 2 * r - 1 ≤ G.treewidth) : G.HasPumpkinMinor r :="
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ValuationSubring.not_isValDefinable_coarsening_of_isTame_divisible",
+        "module": "PaperLib.ModelTheory.Algebra.TameValuedField"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ValuationSubring.not_isValDefinable_coarsening_of_isTame_divisible"
+          },
+          "destination": {
+            "fragment": "L872-L1347"
+          },
+          "snippet": {
+            "line": 872,
+            "text": "theorem not_isValDefinable_coarsening_of_isTame_divisible {K : Type u} [_root_.Field K]\n    {A W : ValuationSubring K} (hA_tame : A.IsTame) (hA_div : A.IsDivisibleValueGroup)\n    (hAW : A < W) (hW_top : W ≠ ⊤) :\n    ¬ A.IsValDefinable W := by"
+          }
+        }
+      }
+    }
+  ]
+}

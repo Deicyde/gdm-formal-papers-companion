@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.jetAlgHomEquiv",
+        "module": "PaperLib.AlgebraicGeometry.Singularity.ArcSpace.JetIdeal"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.jetAlgHomEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L692-L715"
+          },
+          "snippet": {
+            "line": 692,
+            "text": "@[expose] noncomputable def jetAlgHomEquiv {k V A : Type*} [CommRing k] [CommRing A] [Algebra k A]\n    (s : ℕ) (I : Ideal (MvPolynomial V k)) :\n    (JetQuotAlg k V s I →ₐ[k] A) ≃ ((MvPolynomial V k ⧸ I) →ₐ[k] JetTruncAlg A s) where\n  toFun := jetAlgHomToArc s I\n  invFun := jetAlgHomOfArc s I\n  left_inv ψ := by\n    apply Ideal.Quotient.algHom_ext; refine MvPolynomial.algHom_ext fun ⟨x, i⟩ ↦ ?_\n    simp only [AlgHom.comp_apply, Ideal.Quotient.mkₐ_eq_mk, jetAlgHomOfArc_mk_X,\n      jetAlgHomToArc_mk, jetPolyHom_X, map_sum, Polynomial.mapAlgHom_monomial,\n      jetTruncAlgCoeff_mk, Polynomial.coeff_monomial]\n    rw [Finset.sum_eq_single i]\n    · simp\n    · intro b _ hb; have hne : (b : ℕ) ≠ (i : ℕ) := fun h ↦ hb (Fin.ext h); simp [hne]\n    · exact fun habs ↦ absurd (Finset.mem_univ _) habs\n  right_inv θ := by\n    apply Ideal.Quotient.algHom_ext; apply MvPolynomial.algHom_ext; intro x\n    refine jetTruncAlg_ext fun j hj ↦ ?_\n    simp only [AlgHom.comp_apply, Ideal.Quotient.mkₐ_eq_mk, jetAlgHomToArc_mk,\n      jetPolyHom_X, map_sum, Polynomial.mapAlgHom_monomial, jetTruncAlgCoeff_mk,\n      Polynomial.coeff_monomial]\n    rw [Finset.sum_eq_single ⟨j, Nat.lt_succ_of_le hj⟩]\n    · simp\n    · intro b _ hb; have hne : (b : ℕ) ≠ j := fun h ↦ hb (Fin.ext h); simp [hne]\n    · exact fun habs ↦ absurd (Finset.mem_univ _) habs"
+          }
+        }
+      }
+    }
+  ]
+}

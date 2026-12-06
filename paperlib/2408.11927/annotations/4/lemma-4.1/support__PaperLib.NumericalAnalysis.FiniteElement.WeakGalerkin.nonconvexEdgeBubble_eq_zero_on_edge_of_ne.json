@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Wang 2025, Lemma 4.1), and separation of the dart quadrilateral.” (annotations/PaperLib/NumericalAnalysis/FiniteElement/WeakGalerkin/BubbleStability.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NumericalAnalysis.FiniteElement.WeakGalerkin.nonconvexEdgeBubble_eq_zero_on_edge_of_ne",
+        "module": "PaperLib.NumericalAnalysis.FiniteElement.WeakGalerkin.BubbleStability"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NumericalAnalysis.FiniteElement.WeakGalerkin.nonconvexEdgeBubble_eq_zero_on_edge_of_ne"
+          },
+          "destination": {
+            "fragment": "L274-L279"
+          },
+          "snippet": {
+            "line": 274,
+            "text": "theorem nonconvexEdgeBubble_eq_zero_on_edge_of_ne (T : PolygonalElement N) (hT : ℝ)\n    {i j : Fin N} (hij : j ≠ i) {x : Vec2} (hx : x ∈ T.poly.edgeSet ℝ j) :\n    nonconvexEdgeBubble T hT i x = 0 := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}

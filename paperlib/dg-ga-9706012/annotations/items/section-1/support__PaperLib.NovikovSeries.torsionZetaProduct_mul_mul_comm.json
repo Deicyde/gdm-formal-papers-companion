@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.torsionZetaProduct_mul_mul_comm",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.torsionZetaProduct_mul_mul_comm",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L612-L616"
+          },
+          "snippet": {
+            "line": 612,
+            "text": "theorem torsionZetaProduct_mul_mul_comm {S : Type*} [CommSemigroup S] (τ₁ τ₂ ζ₁ ζ₂ : S) :\n    torsionZetaProduct (τ₁ * τ₂) (ζ₁ * ζ₂) =\n      torsionZetaProduct τ₁ ζ₁ * torsionZetaProduct τ₂ ζ₂ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

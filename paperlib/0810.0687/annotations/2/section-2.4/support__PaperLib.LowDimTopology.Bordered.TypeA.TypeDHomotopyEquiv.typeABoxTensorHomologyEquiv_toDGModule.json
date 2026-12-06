@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 2, §2.4” (annotations/PaperLib/LowDimTopology/Bordered/TypeA/Homotopy.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.LowDimTopology.Bordered.TypeA.TypeDHomotopyEquiv.typeABoxTensorHomologyEquiv_toDGModule",
+        "module": "PaperLib.LowDimTopology.Bordered.TypeA.Homotopy"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.LowDimTopology.Bordered.TypeA.TypeDHomotopyEquiv.typeABoxTensorHomologyEquiv_toDGModule",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L680-L692",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/TypeA/Homotopy.lean"
+          },
+          "snippet": {
+            "line": 680,
+            "text": "theorem TypeDHomotopyEquiv.typeABoxTensorHomologyEquiv_toDGModule (e : TypeDHomotopyEquiv N N') :\n    (TypeDHomotopyEquiv.typeABoxTensorHomologyEquivOfActEqZero\n        hM.toUngradedAInfinityRightModule hι\n        (hM.isIdempotentUnital_toUngradedAInfinityRightModule ι) hK e).trans\n      (LinearMap.homologyCongr\n        (typeABoxTensorDifferentialOfActEqZero_toUngradedAInfinityRightModule hι hM hK N') _ _) =\n      (LinearMap.homologyCongr\n        (typeABoxTensorDifferentialOfActEqZero_toUngradedAInfinityRightModule hι hM hK N) _ _).trans\n        (e.boxTensorHomologyEquiv M hι hM) := by"
+          }
+        }
+      }
+    }
+  ]
+}

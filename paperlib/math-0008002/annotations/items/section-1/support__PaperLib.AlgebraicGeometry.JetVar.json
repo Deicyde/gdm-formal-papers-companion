@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.AlgebraicGeometry.JetVar",
+        "module": "PaperLib.AlgebraicGeometry.Singularity.ArcSpace.JetIdeal"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.AlgebraicGeometry.JetVar",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L93-L93"
+          },
+          "snippet": {
+            "line": 93,
+            "text": "abbrev JetVar (V : Type*) (s : ℕ) : Type _ := V × Fin (s + 1)"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Theorem 1.24 and Section 5 (Disjointness of cluster chambers via unimodular principal-coefficient lift)” (annotations/PaperLib/Algebra/ClusterAlgebra/ClusterConeDisjoint.jsonl, line 1) GDM relates the paper to it by closeMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.ClusterAlgebra.clusterCone_eq_of_inter_nonempty",
+        "module": "PaperLib.Algebra.ClusterAlgebra.ClusterConeDisjoint"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.ClusterAlgebra.clusterCone_eq_of_inter_nonempty",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L684-L725",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Algebra/ClusterAlgebra/ClusterConeDisjoint.lean"
+          },
+          "snippet": {
+            "line": 684,
+            "text": "theorem clusterCone_eq_of_inter_nonempty {I : Type*} [Fintype I] [DecidableEq I]\n    {B₀ : Matrix I I ℤ} {d : I → ℤ} (hB₀ : B₀.IsSkewSymmetrizer d) (w₁ w₂ : List I)\n    (hinter : (clusterCone d B₀ w₁ ∩ clusterCone d B₀ w₂).Nonempty) :\n    clusterCone d B₀ w₁ = clusterCone d B₀ w₂ ∧\n      ∃ σ : Equiv.Perm I, ∀ i : I,\n        (ySeedAtWord B₀ w₁).cMatrix i = (ySeedAtWord B₀ w₂).cMatrix (σ i) := by"
+          }
+        }
+      }
+    }
+  ]
+}

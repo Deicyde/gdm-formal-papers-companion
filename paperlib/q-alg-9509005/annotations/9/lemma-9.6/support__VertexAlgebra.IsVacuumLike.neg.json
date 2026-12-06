@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "VertexAlgebra.IsVacuumLike.neg",
+        "module": "PaperLib.Algebra.Vertex.LocalSystem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "VertexAlgebra.IsVacuumLike.neg",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L439-L440"
+          },
+          "snippet": {
+            "line": 439,
+            "text": "theorem neg (h : IsVacuumLike W ω ρ) : IsVacuumLike W ω (-ρ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

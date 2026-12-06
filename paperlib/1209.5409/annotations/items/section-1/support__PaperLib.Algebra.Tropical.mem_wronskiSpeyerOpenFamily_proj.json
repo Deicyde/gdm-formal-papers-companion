@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Algebra.Tropical.mem_wronskiSpeyerOpenFamily_proj",
+        "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Algebra.Tropical.mem_wronskiSpeyerOpenFamily_proj",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L322-L371"
+          },
+          "snippet": {
+            "line": 322,
+            "text": "theorem mem_wronskiSpeyerOpenFamily_proj\n    {y : (SpeyerTriple n → F[X] × F[X]) × (Fin n → P1 F)}\n    (hy : y ∈ wronskiSpeyerOpenFamily F n) :\n    y.2 ∈ openModuliM0 F n ∧\n      y.1 (SpeyerTriple.std n) ∈ wronskiPencilLocus F n ∧\n      P1.curvePoly y.2 =\n        Polynomial.wronskian (y.1 (SpeyerTriple.std n)).1 (y.1 (SpeyerTriple.std n)).2 := by"
+          }
+        }
+      }
+    }
+  ]
+}

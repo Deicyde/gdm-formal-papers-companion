@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Section 5 (Characteristic equivalence, type-informativeness of combinators/conditionals, and canonical joining of bounds)” (annotations/PaperLib/Logic/ProofTheory/FunctionalInterpretation/CanonicalFunctionTypes.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "FunctionalInterpretation.BaseInterp.canonicalTypeBase_app_interp",
+        "module": "PaperLib.Logic.ProofTheory.FunctionalInterpretation.CanonicalFunctionTypes"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "FunctionalInterpretation.BaseInterp.canonicalTypeBase_app_interp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L361-L447"
+          },
+          "snippet": {
+            "line": 361,
+            "text": "theorem canonicalTypeBase_app_interp (B₀ : BaseInterp L M W G)\n    (tPosG tNegG : L.Ground → List (StarType W))\n    (tRelG : ∀ X : L.Ground, M.carrier (.ground X) →\n      TupleVal G (tPosG X) → TupleVal G (tNegG X) → Prop)\n    {C : StarType W → Type c} (I : StarTargetInterp G C) (D : WitDomain I)\n    (σ τ : FiniteType L.Ground) :\n    (canonicalTypeBase B₀ tPosG tNegG tRelG).IsUInterpretable I D (appClosureSentence L σ τ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "theorem-3.5",
+  "kind": "theorem",
+  "status": "formalized",
+  "note": "GDM's annotation note says: “…Lia–Longobardi–Marino–Trombetti (2024, Theorem 3.5)…” (annotations/PaperLib/LinearAlgebra/LinearSet/ScatteredPlane.jsonl, line 4) GDM's docstring says: “…S. Lia, G. Longobardi, G. Marino, and R. Trombetti, *Short rank-metric codes and scattered subspaces*, *SIAM J. Discrete Math.* 38 (2024), no. 4, 2578–2598, Theorem 3.5, doi:10.1137/23M1574749): for any finite field extension $E / F$ of odd degree $m = [E : F] \\ge 5$ satisfying $|F| \\ge 4$ or $3 \\nmid m$, t…” (annotations/PaperLib/LinearAlgebra/LinearSet/ScatteredPlane.jsonl, line 4) GDM relates the paper to it by exactMatch.",
+  "subject": [
+    {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/2306.01315v2",
+      "version": "v2",
+      "location": {
+        "page": 11,
+        "rect": [0.11438, 0.42088, 0.74837, 0.26431]
+      },
+      "title": "Theorem 3.5",
+      "sha256": "55549e0e187dc2c4d97824b742cf78d6aa0e468e94d4240f29a6b53394414d8e",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1137/23m1574749",
+        "URL": "https://arxiv.org/abs/2306.01315v2",
+        "author": [
+          {
+            "family": "Lia",
+            "given": "Stefano"
+          },
+          {
+            "family": "Longobardi",
+            "given": "Giovanni"
+          },
+          {
+            "family": "Marino",
+            "given": "Giuseppe"
+          },
+          {
+            "family": "Trombetti",
+            "given": "Rocco"
+          }
+        ],
+        "container-title": "SIAM Journal on Discrete Mathematics",
+        "id": "arxiv-2306.01315v2",
+        "issued": {
+          "date-parts": [
+            [2024]
+          ]
+        },
+        "title": "Short Rank-Metric Codes and Scattered Subspaces"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:2306.01315v2",
+        "doi": "10.1137/23m1574749",
+        "openalex": "W4403198787"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "bytes": 281257,
+          "physical_page_count": 25,
+          "region": "theorem-3.5@0",
+          "source_id": "arxiv-2306.01315v2"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+      "location": {
+        "declaration": "Projectivization.liaLongobardiMarinoTrombetti_exists_isHScattered_one",
+        "module": "PaperLib.LinearAlgebra.LinearSet.ScatteredPlane"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Projectivization.liaLongobardiMarinoTrombetti_exists_isHScattered_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L389-L411",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LinearAlgebra/LinearSet/ScatteredPlane.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 389,
+            "text": "theorem liaLongobardiMarinoTrombetti_exists_isHScattered_one\n    (F E : Type*) [Field F] [Field E] [Algebra F E] [Finite E]\n    (hm : 5 ≤ Module.finrank F E)\n    (hodd : Odd (Module.finrank F E))\n    (hqm : 4 ≤ Nat.card F ∨ ¬ 3 ∣ Module.finrank F E) :\n    ∃ U : Submodule F (Fin 3 → E),\n      IsHScattered E 1 U ∧ Module.finrank F U = Module.finrank F E + 2 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [11]
+      },
+      "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring/note; box by printed label (label)"
+      }
+    }
+  }
+}

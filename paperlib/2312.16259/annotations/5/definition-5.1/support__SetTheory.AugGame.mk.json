@@ -1,0 +1,33 @@
+{
+  "note": "GDM's annotation note says: “…Siegel 2023, Definition 5.1, arXiv:2312.16259).” (annotations/PaperLib/SetTheory/Game/MisereForm.jsonl, line 3) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "SetTheory.AugGame.mk",
+        "module": "PaperLib.SetTheory.Game.MisereForm"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "SetTheory.AugGame.mk"
+          },
+          "destination": {
+            "fragment": "L196-L199"
+          },
+          "snippet": {
+            "line": 196,
+            "text": "noncomputable def mk (L R : Finset AugGame) (tL tR : Bool) : AugGame :=\n  ofRaw (RawAugGame.mk\n    (L.toList.map Quotient.out)\n    (R.toList.map Quotient.out) tL tR)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM PaperLib note; box by printed label (label)"
+      }
+    }
+  }
+}
