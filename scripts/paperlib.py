@@ -197,7 +197,7 @@ def plausible(kind: str, num: str, flat: str, end: int) -> bool:
 
 
 def cited_year(flat: str, ge: int) -> int | None:
-    m = re.match(r"(?:['’]s)?\s*[,(]?\s*((?:19|20)\d{2})[a-z]?\b", flat[ge:ge + 16])
+    m = re.match(r"(?:\s+et\s+al\.?)?(?:['’]s)?\s*[,(]?\s*((?:19|20)\d{2})[a-z]?\b", flat[ge:ge + 24])
     return int(m.group(1)) if m else None
 
 
@@ -247,11 +247,13 @@ def attributed(text: str, works: dict[str, dict]) -> list[tuple[str, tuple[str, 
         for n in w["names"]:
             for m in re.finditer(rf"(?<![\w]){re.escape(n)}(?![\w])", flat):
                 occ.append((m.start(), m.end(), ax))
-    # A first author cited with several years (`Simon 2013, Theorem 1.1; Simon 2015, Lemma 7.17`) is several works.
+    # A first author cited with several years (`Simon 2013, Theorem 1.1; Simon 2015, Lemma 7.17`,
+    # `Anscombe–Fehm 2016, Theorem 1.1; Anscombe–Fehm 2017, Corollary 5.3`) is several works.
     years: dict[str, set] = defaultdict(set)
     for s, e, ax in occ:
         if works[ax]["families"] and flat[s:e] in (works[ax]["families"][0], works[ax]["families"][0].split(" ")[-1]):
-            y = cited_year(flat, e)
+            g = group(flat, s, e, works[ax])
+            y = cited_year(flat, g[1] if g else e)
             if y:
                 years[ax].add(y)
 
@@ -303,10 +305,22 @@ def attributed(text: str, works: dict[str, dict]) -> list[tuple[str, tuple[str, 
                 if after:
                     first = min(s for s, _e, _a in after)
                     cands = [c for c in after if c[0] == first]
+        # `Equation (1) in Bollobás–Nikiforov 2007`: a label followed by `in`, `of` or `from` and a citation belongs
+        # to that citation, so unless the citation is one of the works (`Conjecture 1 of Hoang Ly and Emina Soljanin,
+        # …, arXiv:2504.14410v1`), neither the label before it nor the clause around it may claim it.
+        foreign = False
+        if not cands:
+            m = _AFTER.match(flat, end)
+            n = m and re.match(rf"{_INITIALS}({_NAME})", flat[m.end():])
+            if n and n.group(1).split()[-1] not in _KIND_WORDS:
+                stop = re.search(r"[;)]", flat[m.end():m.end() + 200])
+                hi = m.end() + (stop.start() if stop else 200)
+                foreign = (not any(ok(ax, s, e, start, end) for s, e, ax in occ if m.end() <= s and e <= hi)
+                           and not any(i in works for i in _ARXIV_ID.findall(flat, m.end(), hi)))
         chained = None
-        if not cands and prev and prev[1] <= start and _CHAIN.fullmatch(flat[prev[1]:start]):
+        if not cands and not foreign and prev and prev[1] <= start and _CHAIN.fullmatch(flat[prev[1]:start]):
             chained = prev
-        if not cands and not chained:
+        if not cands and not chained and not foreign:
             # The citation clause the label closes: `(Li and Peng, *Electron. J. Combin.* 29(4) (2022), P4.10,
             # Conjecture 5.1)`; a parenthesis with no author takes the phrase just before it:
             # `**Kubis–Vejnar Theorem (2012, Theorem 2.1)**`.
