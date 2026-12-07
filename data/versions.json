@@ -1,0 +1,37 @@
+{
+ "about": "Papers whose GDM label names an arXiv version that the formalization does not follow. `gdm` is the version GDM names, `show` the version the overlay shows, and `printed` maps a label GDM writes to the label `show` prints where the two differ. For each paper one Claude agent compared GDM's references with every arXiv version and two more tried to refute the switch; then one agent placed every numbered item GDM links in the shown version and two more checked each placement (7 December 2026). Only what no checker refuted is listed. No person has reviewed this.",
+ "works": {
+  "0802.2211": {
+   "gdm": "v1",
+   "show": "v2",
+   "why": "GDM's README dates its TeX 17/10/08, the date on v2. Theorems 2.1 and 2.2, Lemmas 4.1 and 4.2, Corollary 3.5 and the Section 2.2 figures are as v2 prints them; in v1 these numbers are other statements or absent."
+  },
+  "1410.0742": {
+   "gdm": "v1",
+   "show": "v4",
+   "why": "Every number GDM cites (Lemmas 3 and 4, Theorems 5 to 7, Proposition 8, Theorem 12, equations (2) to (14)) is v4's. v1 to v3 number the same results differently and have no Proposition 8."
+  },
+  "2106.11577": {
+   "gdm": "v1",
+   "show": "v3",
+   "why": "GDM's equations (1) to (34) and lemma numbers follow the journal text of v2 and v3; v1 numbers equations by section. GDM's Section 5.3 and its name for the subproblem (34) are only in v3."
+  },
+  "2210.12547": {
+   "gdm": "v1",
+   "show": "v2",
+   "why": "GDM's Sections 4.1 to 5.3, Algorithms 1 to 4 and Appendices C and D are v2's; v1 has no algorithms and no Appendix D. GDM's Lemmas 1 and 2 are v2's Lemmas 4.2 and 4.3.",
+   "printed": {"Lemma 1": "Lemma 4.2", "Lemma 2": "Lemma 4.3"}
+  },
+  "2410.15201": {
+   "gdm": "v1",
+   "show": "v3",
+   "why": "v1 and v2 are an earlier paper, Learning the Rolling Penny Dynamics. GDM's title, equation (25), Appendices B and C and Sections 3.3 to 5.2 are v3's. GDM's Theorems 1 and 2 are v3's Theorems 5 and 6, and GDM's Sharp Theorem 2.1 is Theorem 6 read as printed.",
+   "printed": {"Theorem 1": "Theorem 5", "Theorem 2": "Theorem 6", "Theorem 2.1": "Theorem 6"}
+  },
+  "2508.15907": {
+   "gdm": "v1",
+   "show": "v2",
+   "why": "GDM's title and submission date (20 January 2026) are v2's. v1 has no Section 4, and its decay-of-correlations theorem and partition-ratio lemma state different things."
+  }
+ }
+}

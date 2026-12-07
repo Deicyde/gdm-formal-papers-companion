@@ -2,6 +2,7 @@
 
     batch.py <works.json> --repos <period-repos dir> --pdfs <pdf cache> --fc <formal-companion checkout>
              --paperlib-git <formal-papers clone> [--out papers] [--results data/results.json] [--jobs N]
+             [--versions data/versions.json] [--placements data/section-placements.json]
 """
 
 from __future__ import annotations
@@ -36,12 +37,15 @@ def main() -> int:
     ap.add_argument("--out", type=Path, default=HERE.parent / "papers")
     ap.add_argument("--results", type=Path, default=HERE.parent / "data" / "results.json")
     ap.add_argument("--jobs", type=int, default=1)
+    ap.add_argument("--versions", type=Path, help="papers whose arXiv version GDM names wrongly, and the one to show")
+    ap.add_argument("--placements", type=Path, help="section declarations Claude agents placed on statements")
     args = ap.parse_args()
     works = json.loads(args.works.read_text())
+    shown = json.loads(args.versions.read_text())["works"] if args.versions else {}
     results = json.loads(args.results.read_text()) if args.results.exists() else {}
     cf = str(args.fc / "bin" / "cf")
     def one(work: dict) -> tuple[str, dict]:
-        ident = work["arxiv"] + (work.get("version") or "")
+        ident = work["arxiv"] + ((shown.get(work["arxiv"]) or {}).get("show") or work.get("version") or "")
         pdf = args.pdfs / f"{ident}.pdf"
         if not pdf.exists():
             return ident, {"status": "no pdf"}
@@ -50,7 +54,9 @@ def main() -> int:
         code, log = run([sys.executable, str(HERE / "produce.py"), str(args.repos / f"fp-{work['period']}" / work["path"]),
                          str(pdf), str(out), "--repo", work["repo"], "--commit", work["commit"], "--path", work["path"],
                          "--fc", str(args.fc), "--paperlib-git", str(args.paperlib_git),
-                         "--version", work.get("version") or ""])
+                         "--version", work.get("version") or ""]
+                        + (["--versions", str(args.versions)] if args.versions else [])
+                        + (["--placements", str(args.placements)] if args.placements else []))
         if code:
             print("FAIL produce", ident, log.splitlines()[-1] if log else "", flush=True)
             return ident, {"status": "produce failed", "log": log[-600:]}
