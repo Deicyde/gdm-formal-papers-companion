@@ -296,16 +296,39 @@ class Document:
             return self._lettered_subsection(m.group(1), m.group(2))
         lettered = re.fullmatch(r"[A-Z](?:\.\d+)*", num) is not None
         roman_doc = any(_ROMAN_SECTION.match(r.text) and _is_section(r, self.body_height) for r in self.rows)
+        contents = self._contents_rows()
         after_appendix = False
         for i, row in enumerate(self.rows):
             if re.match(r"^(?:[IVX]+\.?\s+)?(?:APPENDIX|Appendix|APPENDICES|Appendices)\b", row.text):
                 after_appendix = True
+            if i in contents:
+                continue
             if _is_section(row, self.body_height) == num:
                 # In a document numbered I, II, …, `A.` heads a subsection; only after APPENDIX is it Appendix A.
                 if lettered and roman_doc and not after_appendix and not _APPENDIX.match(row.text):
                     continue
                 return Placement(self._boxes([row]), tags.label(tags.SECTION, num), "section heading")
         return None
+
+    def _contents_rows(self) -> set[int]:
+        """Rows of a table of contents: `8 Title 19`, with or without dot leaders. A row with dot leaders is one;
+        otherwise a numbered row ending in a page number is one when its page has at least three such rows."""
+        cached = getattr(self, "_contents", None)
+        if cached is not None:
+            return cached
+        entry = re.compile(r"^(?:(?:Appendix|APPENDIX)\s+)?(?:\d+|[A-Z]|[IVX]+)(?:\.\d+)*\.?\s+\S.*\s(?:\.\s?)*\d{1,4}$")
+        by_page: dict[int, list[int]] = {}
+        out: set[int] = set()
+        self._contents = out
+        for i, row in enumerate(self.rows):
+            if re.search(r"(?:\.\s?){4,}\s*\d{1,4}$", row.text):
+                out.add(i)
+            if entry.match(row.text):
+                by_page.setdefault(row.page, []).append(i)
+        for rows in by_page.values():
+            if len(rows) >= 3:
+                out.update(rows)
+        return out
 
     def _lettered_subsection(self, section: str, letter: str) -> Placement | None:
         """IEEE's `B. Title` under the section headed `IV.`: what `Section IV.B` names."""
