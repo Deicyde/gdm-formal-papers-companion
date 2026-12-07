@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Sections 2–3.3”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.integral_taylorPoly_two_hilbertGaussian",
+        "module": "Papers.arxiv_2011_09985.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.integral_taylorPoly_two_hilbertGaussian",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L877-L903"
+          },
+          "snippet": {
+            "line": 877,
+            "text": "theorem integral_taylorPoly_two_hilbertGaussian (φ : H → ℝ) (mBar : H) {C : H →L[ℝ] H}\n    (hpos : C.IsPositive)\n    (htc : C ∈ ((TauCeti.OperatorIdealFamily.traceClass ℝ).operatorGauge H H).finiteSubmodule)\n    {H_φ : H →L[ℝ] H} (hH : ∀ x y : H, ⟪H_φ x, y⟫_ℝ = iteratedFDeriv ℝ 2 φ mBar ![x, y]) :\n    ∫ m, taylorPoly φ mBar 2 m ∂(hilbertGaussian mBar C) =\n      φ mBar + (1 / 2 : ℝ) * (C.comp H_φ).operatorTrace := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.IsEpsRegular",
+        "module": "Papers.arxiv_1808_03157.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.IsEpsRegular"
+          },
+          "destination": {
+            "fragment": "L404-L407"
+          },
+          "snippet": {
+            "line": 404,
+            "text": "def IsEpsRegular (G : SimpleGraph V) [DecidableRel G.Adj] (ε : ℝ) (U W : Finset V) : Prop :=\n  ∀ ⦃U' : Finset V⦄, U' ⊆ U → ∀ ⦃W' : Finset V⦄, W' ⊆ W →\n    ε * (#U : ℝ) ≤ (#U' : ℝ) → ε * (#W : ℝ) ≤ (#W' : ℝ) →\n    |(G.edgeDensity U' W' : ℝ) - (G.edgeDensity U W : ℝ)| ≤ ε"
+          }
+        }
+      }
+    }
+  ]
+}

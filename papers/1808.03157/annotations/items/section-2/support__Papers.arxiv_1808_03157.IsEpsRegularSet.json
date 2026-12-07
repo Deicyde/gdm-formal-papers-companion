@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.IsEpsRegularSet",
+        "module": "Papers.arxiv_1808_03157.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.IsEpsRegularSet"
+          },
+          "destination": {
+            "fragment": "L652-L653"
+          },
+          "snippet": {
+            "line": 652,
+            "text": "def IsEpsRegularSet (G : SimpleGraph V) [DecidableRel G.Adj] (ε : ℝ) (U : Finset V) : Prop :=\n  IsEpsRegular G ε U U"
+          }
+        }
+      }
+    }
+  ]
+}

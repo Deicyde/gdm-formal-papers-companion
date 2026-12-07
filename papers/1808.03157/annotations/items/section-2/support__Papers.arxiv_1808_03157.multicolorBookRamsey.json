@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.multicolorBookRamsey",
+        "module": "Papers.arxiv_1808_03157.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.multicolorBookRamsey"
+          },
+          "destination": {
+            "fragment": "L181-L182"
+          },
+          "snippet": {
+            "line": 181,
+            "text": "@[expose] noncomputable def multicolorBookRamsey (q k n : ℕ) : ℕ :=\n  edgeRamseyNumber (fun _ : Fin q ↦ genBookGraph k n)"
+          }
+        }
+      }
+    }
+  ]
+}

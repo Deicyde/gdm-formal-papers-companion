@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Sections 2–3.3”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.IsPDEChanceOptMinimizer",
+        "module": "Papers.arxiv_2011_09985.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.IsPDEChanceOptMinimizer",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L460-L464",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/Defs.lean"
+          },
+          "snippet": {
+            "line": 460,
+            "text": "def IsPDEChanceOptMinimizer {U V : Type*} [NormedAddCommGroup V] [NormedSpace ℝ V]\n    (μ : Measure M) (R : U → M → Z → StrongDual ℝ V) (q f : U → M → Z → ℝ) (P : Z → ℝ)\n    (α : ℝ) (uSol : M → Z → U) (zStar : Z) : Prop :=\n  (∀ m z v, weakResidual R (uSol m z) v m z = 0) ∧\n    IsChanceOptMinimizer μ (reducedMap q uSol) P (reducedMap f uSol) α zStar"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Sections 4.3–4.4 & Appendices E.2–E.3 (Algorithm 2)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.RoutingInstance.routeTimeWarp_eq_zero_iff",
+        "module": "Papers.arxiv_2609_29597.SearchAndSqueeze"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.RoutingInstance.routeTimeWarp_eq_zero_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1196-L1200",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/SearchAndSqueeze.lean"
+          },
+          "snippet": {
+            "line": 1196,
+            "text": "theorem routeTimeWarp_eq_zero_iff (I : RoutingInstance C) (hI : I.IsWellPosed) {rC : List C}\n    (hp_chain : (RouteVertices rC).IsChain (fun u v ↦ (u, v) ∈ I.arcs))\n    {t : ℝ} (ht_base : t ∈ I.pathBaseDom .orig) :\n    I.routeTimeWarp rC t = 0 ↔ t ∈ (I.routeRTF rC).Dom :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

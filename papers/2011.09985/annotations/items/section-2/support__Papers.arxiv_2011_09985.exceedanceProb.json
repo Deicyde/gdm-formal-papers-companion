@@ -1,0 +1,33 @@
+{
+  "note": "GDM's module doc says: “Section 2: `weakResidual`, `strong_eq_zero_iff_weakResidual_eq_zero`, `reducedMap`, `costFunctional`, `nonnegIndicator`, `exceedanceProb`, `exceedanceProb_eq_measureReal`, `chanceFeasibleSet`, `IsChanceOptMinimizer`, `IsPDEChanceOptMinimizer`, `mem_chanceFeasibleSet_iff_isMeasureJCCFeasible`.” GDM's correspondence table lists it as: Sections 2–3.3.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.exceedanceProb",
+        "module": "Papers.arxiv_2011_09985.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.exceedanceProb",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L361-L362"
+          },
+          "snippet": {
+            "line": 361,
+            "text": "noncomputable def exceedanceProb (μ : Measure M) (f : M → Z → ℝ) (z : Z) : ℝ :=\n  ∫ m, nonnegIndicator (f m z) ∂μ"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

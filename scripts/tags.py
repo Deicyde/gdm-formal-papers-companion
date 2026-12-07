@@ -45,7 +45,9 @@ EQ_RE = re.compile(r"(?<![A-Za-z])(?:(?:[Ee]q(?:uation)?s?|[Ee]qns?)\.?[\s~]*\(?
                    r"(?:\s*(?:--|–|—|-|to|and)\s*\(?(?P<num2>[A-Z]?\d+(?:\.\d+)*[a-z]?)\)?)?")
 # A word needs a space after it (`Section4Main.lean` is a file); `§` does not.
 SEC_RE = re.compile(r"(?<![A-Za-z])(?:(?:(?:(?:Sub)?[Ss]ections?|Sec\.)[\s~]+|§\s*)(?P<roman>[IVX]{1,5})(?:[.-](?P<sub>[A-Z]))?(?![\w]|\.\w)"
-                    r"|(?:(?:(?:Sub)?[Ss]ections?|Sec\.|Appendix|App\.)[\s~]+|§\s*)(?P<num>\d+(?:\.\d+)*|[A-Z](?![A-Za-z])(?:\.\d+)*)(?![\w.]*\d)(?![A-Za-z]))")
+                    r"|(?:(?:(?:Sub)?[Ss]ections?|Sec\.|Appendix|App\.)[\s~]+|§\s*)(?P<num>\d+(?:\.\d+)*|[A-Z](?![A-Za-z])(?:\.\d+)*)(?![\w.]*\d)(?![A-Za-z])"
+                    # `Sections 2--4`, `§§3.1–3.2`, `Sections 2 and 3`: the other sections of a range or list.
+                    r"(?P<more>(?:\s*(?:--|–|—|-|to|and|&|,)\s*(?:§\s*)?\d{1,2}(?:\.\d{1,2})*(?![\w.]*\d)(?![A-Za-z]))*))")
 
 
 def roman(numeral: str) -> int | None:
@@ -145,7 +147,9 @@ def find(text: str, sections: bool = False, external: bool = False) -> list[tupl
                 num = f"{value}.{m.group('sub')}" if m.group("sub") else str(value)
             else:
                 num = m.group("num")
-            hits.append((SECTION, num, m.start(), m.end()))
+            more = m.groupdict().get("more")
+            for n in _expand((num + more).replace("--", "–").replace("§", "")) if more else [num]:
+                hits.append((SECTION, n, m.start(), m.end()))
     hits.sort(key=lambda h: h[2])
     return hits
 

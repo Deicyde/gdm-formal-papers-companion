@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Sections 4.3–4.4 & Appendices E.2–E.3 (Algorithm 2)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.mindur_eq_sInf_breakpoints_and_attained",
+        "module": "Papers.arxiv_2609_29597.SearchAndSqueeze"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.mindur_eq_sInf_breakpoints_and_attained",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L145-L273",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/SearchAndSqueeze.lean"
+          },
+          "snippet": {
+            "line": 145,
+            "text": "theorem mindur_eq_sInf_breakpoints_and_attained {C : Type*} (I : RoutingInstance C)\n    (hI : I.IsWellPosed) {i j : C} (hij : (.cust i, .cust j) ∈ I.arcs)\n    {β : List (ℝ × ℝ)} (hrep : RepresentsChain β (I.arcATF (.cust i) (.cust j)))\n    (hlo_hi : proxLo I i j ≤ proxHi I i j) :\n    (∃ t₀, t₀ ∈ (({proxLo I i j, proxHi I i j} : Set ℝ) ∪\n        {x : ℝ | ∃ p ∈ β, p.1 = x ∧ x ∈ Set.Ioo (proxLo I i j) (proxHi I i j)}) ∧\n      evalTotal (I.ttf (.cust i) (.cust j)) t₀ = mindur I i j ∧\n      ∀ t ∈ Set.Icc (proxLo I i j) (proxHi I i j),\n        evalTotal (I.ttf (.cust i) (.cust j)) t₀ ≤ evalTotal (I.ttf (.cust i) (.cust j)) t) ∧\n    mindur I i j = sInf (evalTotal (I.ttf (.cust i) (.cust j)) ''\n      (({proxLo I i j, proxHi I i j} : Set ℝ) ∪\n        {x : ℝ | ∃ p ∈ β, p.1 = x ∧ x ∈ Set.Ioo (proxLo I i j) (proxHi I i j)})) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

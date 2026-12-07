@@ -1,0 +1,27 @@
+{
+  "note": "GDM's README table says: “Sections 2–6 definitions (Definitions 2.1, 2.2, 3.1, 3.2, 3.4, 4.1)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.IsSimpleBraidMove",
+        "module": "Papers.arxiv_1603_03138.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.IsSimpleBraidMove",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L659-L660",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1603.03138/Papers/arxiv_1603_03138/Defs.lean"
+          },
+          "snippet": {
+            "line": 659,
+            "text": "def IsSimpleBraidMove (cs : CoxeterSystem M W) (s t : W) (a b : List B) : Prop :=\n  ∃ i j : B, cs.simple i = s ∧ cs.simple j = t ∧ IsBraidMoveAt M i j a b"
+          }
+        }
+      }
+    }
+  ]
+}

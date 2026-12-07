@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Section 1, 2 & 4 core definitions”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.IsEpsRegular",
+        "module": "Papers.arxiv_1808_03157.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.IsEpsRegular",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L404-L407",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/Defs.lean"
+          },
+          "snippet": {
+            "line": 404,
+            "text": "def IsEpsRegular (G : SimpleGraph V) [DecidableRel G.Adj] (ε : ℝ) (U W : Finset V) : Prop :=\n  ∀ ⦃U' : Finset V⦄, U' ⊆ U → ∀ ⦃W' : Finset V⦄, W' ⊆ W →\n    ε * (#U : ℝ) ≤ (#U' : ℝ) → ε * (#W : ℝ) ≤ (#W' : ℝ) →\n    |(G.edgeDensity U' W' : ℝ) - (G.edgeDensity U W : ℝ)| ≤ ε",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

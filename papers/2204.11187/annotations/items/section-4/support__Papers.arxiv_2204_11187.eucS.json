@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “`secant-arxiv.tex` Sections 1–4 (`arXiv:2204.11187v1`): `Real.sec`, `unitCircleSet`, `unitHyperbolaSet`, `homogHyperbolaZeroLocus`, `projStereographic`, `eucO`–`eucS`, and half-angle identities.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_11187.eucS",
+        "module": "Papers.arxiv_2204_11187.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_11187.eucS",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L690-L690",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2204.11187/Papers/arxiv_2204_11187/Defs.lean"
+          },
+          "snippet": {
+            "line": 690,
+            "text": "noncomputable def eucS (θ : ℝ) : EuclideanSpace ℝ (Fin 2) := !₂[Real.sec θ + Real.tan θ, 0]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

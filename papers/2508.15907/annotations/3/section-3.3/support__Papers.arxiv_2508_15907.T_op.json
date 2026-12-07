@@ -1,0 +1,29 @@
+{
+  "note": "GDM's README table says: “§3.2–3.3, §4.1 cluster operators & trace factorization”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.T_op",
+        "module": "Papers.arxiv_2508_15907.ClusterOperators"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.T_op",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L70-L77",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/ClusterOperators.lean"
+          },
+          "snippet": {
+            "line": 70,
+            "text": "noncomputable def T_op (R : ℕ) (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n    (v : (x : Lattice D) → LocalAlg (latticeBall R x) q) (β : ℝ)\n    (I₁ I₂ : Finset (Lattice D)) (hsub : ∀ x ∈ I₁, latticeBall R x ⊆ I₂) : LocalAlg I₂ q :=\n  ∑ M ∈ I₁.powerset.attach,\n    ((-1 : ℂ) ^ (#I₁ - #M.1)) •\n      NormedSpace.exp (-(β • (H0 h I₂ +\n        ∑ x ∈ M.1.attach,\n          TauCeti.QuantumSpin.inclusion (hsub x.1 (Finset.mem_powerset.mp M.2 x.2)) (v x.1))))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

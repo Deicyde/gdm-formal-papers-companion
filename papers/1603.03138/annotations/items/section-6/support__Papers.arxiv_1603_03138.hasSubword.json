@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Sections 2–6 definitions (Definitions 2.1, 2.2, 3.1, 3.2, 3.4, 4.1)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.hasSubword",
+        "module": "Papers.arxiv_1603_03138.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.hasSubword",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1267-L1269",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1603.03138/Papers/arxiv_1603_03138/Defs.lean"
+          },
+          "snippet": {
+            "line": 1267,
+            "text": "noncomputable def hasSubword (p : conjBraidPairs cs) (a : List B) : ℤ := by\n  classical\n  exact if rhoWord p.1.1 p.1.2 <+ cs.leftInvSeq a then 1 else 0"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

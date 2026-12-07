@@ -1,4 +1,5 @@
 {
+  "note": "GDM's README table says: “Sections 4.3–4.4 & Appendices E.2–E.3 (Algorithm 2)”",
   "object": [
     {
       "location": {
@@ -12,7 +13,8 @@
             "kind": "theorem"
           },
           "destination": {
-            "fragment": "L1196-L1200"
+            "fragment": "L1196-L1200",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/SearchAndSqueeze.lean"
           },
           "snippet": {
             "line": 1196,
@@ -21,5 +23,12 @@
         }
       }
     }
-  ]
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
 }

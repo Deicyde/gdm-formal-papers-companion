@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.bookRamsey",
+        "module": "Papers.arxiv_1808_03157.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.bookRamsey"
+          },
+          "destination": {
+            "fragment": "L117-L118"
+          },
+          "snippet": {
+            "line": 117,
+            "text": "@[expose] noncomputable def bookRamsey (k n : ℕ) : ℕ :=\n  edgeRamseyNumber₂ (genBookGraph k n) (genBookGraph k n)"
+          }
+        }
+      }
+    }
+  ]
+}

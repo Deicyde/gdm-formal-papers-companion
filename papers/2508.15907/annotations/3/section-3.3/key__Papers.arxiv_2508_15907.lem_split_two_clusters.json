@@ -1,10 +1,12 @@
 {
+  "note": "GDM's README table says: “§3.3 `def:confsuppweight`, `lem:split-two-clusters`, `defn:supercluster`, `thm:sum-over-superclusters-with-A-B-in-different-clusters-vanish`, `lem:superclust`”",
   "object": [
     {
       "location": {
         "declaration": "Papers.arxiv_2508_15907.lem_split_two_clusters",
         "module": "Papers.arxiv_2508_15907.ClusterExpansion"
       },
+      "role": "key",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
@@ -12,7 +14,8 @@
             "kind": "theorem"
           },
           "destination": {
-            "fragment": "L340-L399"
+            "fragment": "L340-L399",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/ClusterExpansion.lean"
           },
           "snippet": {
             "line": 340,

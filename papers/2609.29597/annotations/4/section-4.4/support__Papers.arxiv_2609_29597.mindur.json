@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README says: “**Taxonomy complexity, balanced route trees, and solver contracts (Sections 3.3, 4.2–4.4, Appendices D.1, E.1–E.3)**: FIFO `-1` slope lower bound, 1/2/3-breakpoint customer vertex-RTF case split and `p + 3` arc-RTF bound, Figure 1 route construction, bottom-up BBT calculation in $\\mathcal{O}(m p \\log_2 m)$ time and me…” GDM's correspondence table lists it as: Sections 4.3–4.4 & Appendices E.2–E.3 (Algorithm 2).",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.mindur",
+        "module": "Papers.arxiv_2609_29597.SearchAndSqueeze"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.mindur",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L83-L84",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/SearchAndSqueeze.lean"
+          },
+          "snippet": {
+            "line": 83,
+            "text": "noncomputable def mindur {C : Type*} (I : RoutingInstance C) (i j : C) : ℝ :=\n  sInf (evalTotal (I.ttf (.cust i) (.cust j)) '' Set.Icc (proxLo I i j) (proxHi I i j))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

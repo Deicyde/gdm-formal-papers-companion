@@ -1,0 +1,33 @@
+{
+  "note": "GDM's README table says: “Sections 4.1–4.3”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.limit_isMinOn_of_penalty_minimizers",
+        "module": "Papers.arxiv_2011_09985.SmoothingPenalty"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.limit_isMinOn_of_penalty_minimizers",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L737-L762"
+          },
+          "snippet": {
+            "line": 737,
+            "text": "theorem limit_isMinOn_of_penalty_minimizers {Z : Type*} [TopologicalSpace Z]\n    {J c : Z → ℝ} {K : Set Z} (hK : IsClosed K) (hJ : Continuous J) (hc : Continuous c)\n    {γ : ℕ → ℝ} (hγ_pos : ∀ k, 0 < γ k) (hγ_top : Tendsto γ atTop atTop)\n    {z : ℕ → Z} {zStar : Z} (hzK : ∀ k, z k ∈ K)\n    (hmin : ∀ k, IsMinOn (penalizedObj J c (γ k)) K (z k))\n    (hfeas : ∃ x ∈ K, c x ≤ 0) (htend : Tendsto z atTop (𝓝 zStar)) :\n    IsMinOn J {x ∈ K | c x ≤ 0} zStar ∧\n      Tendsto (fun k ↦ penalizedObj J c (γ k) (z k)) atTop (𝓝 (J zStar)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

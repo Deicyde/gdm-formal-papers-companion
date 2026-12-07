@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.IsGroupSemigroup",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.IsGroupSemigroup",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L482-L483"
+          },
+          "snippet": {
+            "line": 482,
+            "text": "def IsGroupSemigroup (F : Type*) [Semigroup F] : Prop :=\n  ∀ a b : F, (∃ x : F, a = x * b) ∧ (∃ y : F, a = b * y)"
+          }
+        }
+      }
+    }
+  ]
+}

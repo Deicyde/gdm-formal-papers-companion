@@ -1,0 +1,29 @@
+{
+  "note": "GDM's README table says: “§3.2–3.3, §4.1 cluster operators & trace factorization”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.Z_tilde",
+        "module": "Papers.arxiv_2508_15907.ClusterOperators"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.Z_tilde",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L646-L650",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/ClusterOperators.lean"
+          },
+          "snippet": {
+            "line": 646,
+            "text": "noncomputable def Z_tilde (R : ℕ) (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n    (v : (x : Lattice D) → LocalAlg (latticeBall R x) q)\n    {X : Finset (Lattice D)} (W : LocalAlg X q) (Λ : Finset (Lattice D)) (hX : X ⊆ Λ)\n    (β : ℝ) : ℂ :=\n  (NormedSpace.exp (-(β • (H R h v Λ + TauCeti.QuantumSpin.inclusion hX W)))).trace",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

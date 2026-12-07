@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.IsEhresmannConnection",
+        "module": "Papers.arxiv_2410_15201.EhresmannAndConstraints"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.IsEhresmannConnection",
+            "kind": "structure"
+          },
+          "destination": {
+            "fragment": "L115-L121"
+          },
+          "snippet": {
+            "line": 115,
+            "text": "structure IsEhresmannConnection (IQ : ModelWithCorners ℝ EB HB)\n    (IB : ModelWithCorners ℝ EB' HB') (p : Q → B)\n    (A : ∀ q : Q, TangentSpace IQ q →L[ℝ] TangentSpace IQ q) : Prop where\n  /-- `A q` maps every tangent vector into the vertical space `ker (dp_q)`. -/\n  mem_vertical : ∀ (q : Q) (v : TangentSpace IQ q), A q v ∈ verticalSpace IQ IB p q\n  /-- `A q` restricts to the identity on the vertical space `ker (dp_q)`. -/\n  apply_eq_self : ∀ (q : Q) {v : TangentSpace IQ q}, v ∈ verticalSpace IQ IB p q → A q v = v"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Main Geometric Unification Theorem (Section 4, line 236)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_11187.stereographic_circle_eq_hyperbola",
+        "module": "Papers.arxiv_2204_11187.HyperbolaAndUnification"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_11187.stereographic_circle_eq_hyperbola",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L573-L587",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2204.11187/Papers/arxiv_2204_11187/HyperbolaAndUnification.lean"
+          },
+          "snippet": {
+            "line": 573,
+            "text": "theorem stereographic_circle_eq_hyperbola\n    (p : {p : ℝ × ℝ // p ∈ unitCircleSet ∧ p.1 ≠ 0}) :\n    p.1.2 ≠ 1 ∧\n    projStereographic projPointD xAxisForm (affineToProj p.1) =\n      projStereographic projHyperbolaPPlus xAxisForm\n        (affineToProj (circleToHyperbola p : ℝ × ℝ)) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

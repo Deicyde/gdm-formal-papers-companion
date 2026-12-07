@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.cliqueExtensionsIn",
+        "module": "Papers.arxiv_1808_03157.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.cliqueExtensionsIn"
+          },
+          "destination": {
+            "fragment": "L1012-L1014"
+          },
+          "snippet": {
+            "line": 1012,
+            "text": "@[expose] def cliqueExtensionsIn (G : SimpleGraph V) [DecidableRel G.Adj] {k : ℕ}\n    (x : Fin k → V) (S : Finset V) : Finset V :=\n  S.filter fun v ↦ ∀ i : Fin k, G.Adj (x i) v"
+          }
+        }
+      }
+    }
+  ]
+}

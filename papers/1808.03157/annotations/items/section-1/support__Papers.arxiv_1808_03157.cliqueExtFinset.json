@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “Section 1 (lines 109–123): $B_n^{(k)}$ (`SimpleGraph.genBookGraph k n`), $r(B_n^{(k)})$ (`Papers.arxiv_1808_03157.bookRamsey`), common-neighbor characterization of book copies (`Papers.arxiv_1808_03157.cliqueExtFinset`, `Papers.arxiv_1808_03157.genBookGraph_isContained_iff_exists_isNClique`), and two-color complete-gr…” GDM's correspondence table lists it as: Section 1, 2 & 4 core definitions; Section 1 classical bounds (`2^k n + o_k(n) ≤ r(B_n^{(k)}) ≤ 4^k n`) & clique reduction; Abstract & Section 1 Theorem 1.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.cliqueExtFinset",
+        "module": "Papers.arxiv_1808_03157.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.cliqueExtFinset",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L281-L282",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/Defs.lean"
+          },
+          "snippet": {
+            "line": 281,
+            "text": "@[expose] def cliqueExtFinset (G : SimpleGraph V) [DecidableRel G.Adj] (S : Finset V) : Finset V :=\n  Finset.univ.filter fun v ↦ ∀ u ∈ S, G.Adj u v",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

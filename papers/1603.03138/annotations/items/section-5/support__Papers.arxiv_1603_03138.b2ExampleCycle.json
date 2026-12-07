@@ -1,0 +1,27 @@
+{
+  "note": "GDM's README table says: “Sections 2 & 5 (Theorem 2.3) and non-vacuity”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1603_03138.b2ExampleCycle",
+        "module": "Papers.arxiv_1603_03138.MainTheorem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1603_03138.b2ExampleCycle",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L441-L499",
+            "href": "https://github.com/google-deepmind/formal-papers-2016/blob/0e4317c56ec00a21e5d197b134fd970c2fb4b303/arxiv/1603.03138/Papers/arxiv_1603_03138/MainTheorem.lean"
+          },
+          "snippet": {
+            "line": 441,
+            "text": "def b2ExampleCycle :\n    ReducedWordCycle (CoxeterMatrix.B 2).toCoxeterSystem\n      ((CoxeterMatrix.B 2).toCoxeterSystem.wordProd [0, 1, 0, 1]) where\n  length := 2\n  vertex\n    | 0 => ⟨[0, 1, 0, 1],\n        (show leftBraidWord (CoxeterMatrix.B 2) 0 1 = [0, 1, 0, 1] by\n          simp only [leftBraidWord_def, coxeterMatrixB2_01, leftAlternatingWord_succ,\n            leftAlternatingWord_zero]) ▸\n          isReduced_leftBraidWord (CoxeterMatrix.B 2).toCoxeterSystem 0 1,\n        rfl⟩\n    | 1 => ⟨[1, 0, 1, 0],\n        (show leftBraidWord (CoxeterMatrix.B 2) 1 0 = [1, 0, 1, 0] by\n          simp only [leftBraidWord_def, coxeterMatrixB2_10, leftAlternatingWord_succ,\n            leftAlternatingWord_zero]) ▸\n          isReduced_leftBraidWord (CoxeterMatrix.B 2).toCoxeterSystem 1 0,\n        by\n          have h01 : leftBraidWord (CoxeterMatrix.B 2) 0 1 = [0, 1, 0, 1] := by\n            simp only [leftBraidWord_def, coxeterMatrixB2_01, leftAlternatingWord_succ,\n              leftAlternatingWord_zero]\n          have h10 : leftBraidWord (CoxeterMatrix.B 2) 1 0 = [1, 0, 1, 0] := by\n            simp only [leftBraidWord_def, coxeterMatrixB2_10, leftAlternatingWord_succ,\n              leftAlternatingWord_zero]\n          rw [← h10, ← h01]\n          exact (wordProd_leftBraidWord_eq (CoxeterMatrix.B 2).toCoxeterSystem 0 1).symm⟩\n    | 2 => ⟨[0, 1, 0, 1],\n        (show leftBraidWord (CoxeterMatrix.B 2) 0 1 = [0, 1, 0, 1] by\n          simp only [leftBraidWord_def, coxeterMatrixB2_01, leftAlternatingWord_succ,\n            leftAlternatingWord_zero]) ▸\n          isReduced_leftBraidWord (CoxeterMatrix.B 2).toCoxeterSystem 0 1,\n        rfl⟩\n  color\n    | 0 => b2Color01\n    | 1 => braidColorOp (CoxeterMatrix.B 2).toCoxeterSystem b2Color01\n  closed := rfl\n  arc i := by\n    rw [reducedWordArc_iff]\n    fin_cases i\n    · refine ⟨⟨((CoxeterMatrix.B 2).toCoxeterSystem.simple 0,\n          (CoxeterMatrix.B 2).toCoxeterSystem.simple 1),\n          (simple_mem_braidPairs_iff (CoxeterMatrix.B 2).toCoxeterSystem).mpr\n            ⟨by decide, by rw [coxeterMatrixB2_01]; omega⟩⟩, rfl, ?_⟩\n      rw [isSimpleBraidMove_iff]\n      refine ⟨0, 1, rfl, rfl, ?_⟩\n      rw [isBraidMoveAt_iff]\n      refine ⟨[], [], by decide, by rw [coxeterMatrixB2_01]; omega, ?_, ?_⟩\n      · simpa using leftBraidWord_B2_01.symm\n      · simpa using leftBraidWord_B2_10.symm\n    · refine ⟨⟨((CoxeterMatrix.B 2).toCoxeterSystem.simple 1,\n          (CoxeterMatrix.B 2).toCoxeterSystem.simple 0),\n          (simple_mem_braidPairs_iff (CoxeterMatrix.B 2).toCoxeterSystem).mpr\n            ⟨by decide, by rw [coxeterMatrixB2_10]; omega⟩⟩,\n          by simp [b2Color01, braidColorOp_mk], ?_⟩\n      rw [isSimpleBraidMove_iff]\n      refine ⟨1, 0, rfl, rfl, ?_⟩\n      rw [isBraidMoveAt_iff]\n      refine ⟨[], [], by decide, by rw [coxeterMatrixB2_10]; omega, ?_, ?_⟩\n      · simpa using leftBraidWord_B2_10.symm\n      · simpa using leftBraidWord_B2_01.symm"
+          }
+        }
+      }
+    }
+  ]
+}

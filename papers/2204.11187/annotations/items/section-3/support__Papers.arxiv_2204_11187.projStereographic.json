@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_11187.projStereographic",
+        "module": "Papers.arxiv_2204_11187.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_11187.projStereographic"
+          },
+          "destination": {
+            "fragment": "L585-L588"
+          },
+          "snippet": {
+            "line": 585,
+            "text": "noncomputable def projStereographic {K V : Type*} [Field K] [AddCommGroup V] [Module K V]\n    (O : ℙ K V) (φ : Module.Dual K V) : ℙ K V → ℙ K V :=\n  let : Nonempty (ℙ K V) := ⟨O⟩\n  Projectivization.linearProjection (projStereoLinear O φ)"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.idempotentGroupComponent",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.idempotentGroupComponent",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L591-L592"
+          },
+          "snippet": {
+            "line": 591,
+            "text": "def idempotentGroupComponent {S : Type*} [Mul S] [LE S] (e : S) : Set S :=\n  {a : S | a ≤ e * a ∧ a ≤ a * e ∧ ∃ z : S, e ≤ z * a ∧ e ≤ a * z}"
+          }
+        }
+      }
+    }
+  ]
+}

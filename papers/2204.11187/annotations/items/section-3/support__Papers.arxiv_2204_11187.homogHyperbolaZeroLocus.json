@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2204_11187.homogHyperbolaZeroLocus",
+        "module": "Papers.arxiv_2204_11187.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2204_11187.homogHyperbolaZeroLocus"
+          },
+          "destination": {
+            "fragment": "L462-L463"
+          },
+          "snippet": {
+            "line": 462,
+            "text": "def homogHyperbolaZeroLocus : Set (ℙ ℝ (Fin 3 → ℝ)) :=\n  {L | L.rep 0 ^ 2 - L.rep 1 ^ 2 = L.rep 2 ^ 2}"
+          }
+        }
+      }
+    }
+  ]
+}

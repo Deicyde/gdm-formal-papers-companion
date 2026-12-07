@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.completelyRegularElements",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.completelyRegularElements",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L561-L562"
+          },
+          "snippet": {
+            "line": 561,
+            "text": "def completelyRegularElements (S : Type*) [Mul S] [LE S] : Set S :=\n  {a : S | IsCompletelyOrderedRegular a}"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Section 1, 2 & 4 core definitions”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.cliqueExtensionsIn",
+        "module": "Papers.arxiv_1808_03157.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.cliqueExtensionsIn",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1012-L1014",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/Defs.lean"
+          },
+          "snippet": {
+            "line": 1012,
+            "text": "@[expose] def cliqueExtensionsIn (G : SimpleGraph V) [DecidableRel G.Adj] {k : ℕ}\n    (x : Fin k → V) (S : Finset V) : Finset V :=\n  S.filter fun v ↦ ∀ i : Fin k, G.Adj (x i) v"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

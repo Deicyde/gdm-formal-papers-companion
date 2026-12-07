@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.cliqueExtFinset",
+        "module": "Papers.arxiv_1808_03157.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.cliqueExtFinset"
+          },
+          "destination": {
+            "fragment": "L281-L282"
+          },
+          "snippet": {
+            "line": 281,
+            "text": "@[expose] def cliqueExtFinset (G : SimpleGraph V) [DecidableRel G.Adj] (S : Finset V) : Finset V :=\n  Finset.univ.filter fun v ↦ ∀ u ∈ S, G.Adj u v"
+          }
+        }
+      }
+    }
+  ]
+}

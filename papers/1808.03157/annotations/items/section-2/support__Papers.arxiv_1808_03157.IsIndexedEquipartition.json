@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.IsIndexedEquipartition",
+        "module": "Papers.arxiv_1808_03157.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.IsIndexedEquipartition"
+          },
+          "destination": {
+            "fragment": "L787-L791"
+          },
+          "snippet": {
+            "line": 787,
+            "text": "@[expose] def IsIndexedEquipartition (P : Fin m → Finset V) : Prop :=\n  (∀ i, (P i).Nonempty) ∧\n    Pairwise (fun i j ↦ Disjoint (P i) (P j)) ∧\n    Finset.univ.biUnion P = Finset.univ ∧\n    ∀ i j : Fin m, ((#(P i) : ℤ) - (#(P j) : ℤ)).natAbs ≤ 1"
+          }
+        }
+      }
+    }
+  ]
+}

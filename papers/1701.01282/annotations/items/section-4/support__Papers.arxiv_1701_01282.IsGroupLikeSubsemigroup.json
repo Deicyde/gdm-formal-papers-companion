@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.IsGroupLikeSubsemigroup",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.IsGroupLikeSubsemigroup",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L608-L611"
+          },
+          "snippet": {
+            "line": 608,
+            "text": "def IsGroupLikeSubsemigroup {S : Type*} [Mul S] [LE S] (G : Set S) : Prop :=\n  G.Nonempty ∧\n    (∀ ⦃a b : S⦄, a ∈ G → b ∈ G → a * b ∈ G) ∧\n    (∀ ⦃a b : S⦄, a ∈ G → b ∈ G → (∃ x ∈ G, a ≤ x * b) ∧ (∃ y ∈ G, a ≤ b * y))"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 {
+  "note": "GDM's module doc says: “Formalization of Sections 4 and 5 of Chao Wang, *Quantitative Stability of the Betke-Henk-Wills Conjecture*, `arXiv:2602.06662v1`: rotated boxes `rotatedBoxBody`, the Euclidean distance `exteriorBoxDist` from the boundary of an axis-aligned box to the exterior integer lattice `ℤ^d \\ K_0`, quantitative exterior exclusi…” GDM's correspondence table lists it as: Section 5 (Theorem 6, `V2.tex:230-236`); Sections 2, 5, 6 (counterexamples).",
   "object": [
     {
       "location": {
@@ -12,14 +13,23 @@
             "kind": "def"
           },
           "destination": {
-            "fragment": "L123-L124"
+            "fragment": "L123-L124",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2602.06662/Papers/arxiv_2602_06662/RotationStability.lean"
           },
           "snippet": {
             "line": 123,
-            "text": "@[expose] noncomputable def exteriorBoxDist {d : ℕ} (hd : 0 < d) (α : Fin d → ℝ) : ℝ :=\n  Finset.univ.inf' ⟨⟨0, hd⟩, Finset.mem_univ _⟩ (fun i ↦ (⌊α i⌋₊ + 1 : ℝ) - α i)"
+            "text": "@[expose] noncomputable def exteriorBoxDist {d : ℕ} (hd : 0 < d) (α : Fin d → ℝ) : ℝ :=\n  Finset.univ.inf' ⟨⟨0, hd⟩, Finset.mem_univ _⟩ (fun i ↦ (⌊α i⌋₊ + 1 : ℝ) - α i)",
+            "truncated": false
           }
         }
       }
     }
-  ]
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
 }

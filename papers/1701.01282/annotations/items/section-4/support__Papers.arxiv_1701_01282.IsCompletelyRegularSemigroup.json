@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.IsCompletelyRegularSemigroup",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.IsCompletelyRegularSemigroup",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L575-L576"
+          },
+          "snippet": {
+            "line": 575,
+            "text": "def IsCompletelyRegularSemigroup (F : Type*) [Semigroup F] : Prop :=\n  ∀ a : F, ∃ x : F, a = (a * a) * x * (a * a)"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README table says: “Section 1, 2 & 4 core definitions”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.IsEpsRegularSet",
+        "module": "Papers.arxiv_1808_03157.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.IsEpsRegularSet",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L652-L653",
+            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/Defs.lean"
+          },
+          "snippet": {
+            "line": 652,
+            "text": "def IsEpsRegularSet (G : SimpleGraph V) [DecidableRel G.Adj] (ε : ℝ) (U : Finset V) : Prop :=\n  IsEpsRegular G ε U U",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Sections 4.3–4.4 & Appendices E.2–E.3 (Algorithm 2)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2609_29597.no_feasible_route_of_granular_screen",
+        "module": "Papers.arxiv_2609_29597.SearchAndSqueeze"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2609_29597.no_feasible_route_of_granular_screen",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L278-L383",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/SearchAndSqueeze.lean"
+          },
+          "snippet": {
+            "line": 278,
+            "text": "theorem no_feasible_route_of_granular_screen {C : Type*} (I : RoutingInstance C)\n    (hI : I.IsWellPosed) {i j : C}\n    (hscreen : proxHi I i j < proxLo I i j ∨\n      I.latest (.cust j) < evalTotal (I.arcATF (.cust i) (.cust j)) (proxLo I i j))\n    {rC : List C} (hfeas : I.IsFeasibleRoute rC) (r₁ r₂ : List C) :\n    rC ≠ r₁ ++ i :: j :: r₂ := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

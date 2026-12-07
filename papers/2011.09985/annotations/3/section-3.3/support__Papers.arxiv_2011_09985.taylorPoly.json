@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “Sections 2–3.3”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2011_09985.taylorPoly",
+        "module": "Papers.arxiv_2011_09985.Defs"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2011_09985.taylorPoly",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L609-L611",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2011.09985/Papers/arxiv_2011_09985/Defs.lean"
+          },
+          "snippet": {
+            "line": 609,
+            "text": "noncomputable def taylorPoly (φ : M → ℝ) (mBar : M) (K : ℕ) (m : M) : ℝ :=\n  ∑ k ∈ Finset.range (K + 1),\n    (k.factorial : ℝ)⁻¹ * iteratedFDeriv ℝ k φ mBar (fun _ : Fin k ↦ m - mBar)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1808_03157.partiteCliques",
+        "module": "Papers.arxiv_1808_03157.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1808_03157.partiteCliques"
+          },
+          "destination": {
+            "fragment": "L944-L946"
+          },
+          "snippet": {
+            "line": 944,
+            "text": "@[expose] def partiteCliques (G : SimpleGraph V) [DecidableRel G.Adj] {k : ℕ}\n    (U : Fin k → Finset V) : Finset (Fin k → V) :=\n  (Fintype.piFinset U).filter fun x ↦ ∀ i j : Fin k, i ≠ j → G.Adj (x i) (x j)"
+          }
+        }
+      }
+    }
+  ]
+}

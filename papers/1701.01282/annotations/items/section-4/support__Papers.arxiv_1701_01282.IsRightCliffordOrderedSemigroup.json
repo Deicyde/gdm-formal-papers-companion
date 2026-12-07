@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1701_01282.IsRightCliffordOrderedSemigroup",
+        "module": "Papers.arxiv_1701_01282.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1701_01282.IsRightCliffordOrderedSemigroup",
+            "kind": "class"
+          },
+          "destination": {
+            "fragment": "L689-L692"
+          },
+          "snippet": {
+            "line": 689,
+            "text": "class IsRightCliffordOrderedSemigroup (S : Type*) [Semigroup S] [PartialOrder S]\n    [MulLeftMono S] [MulRightMono S] : Prop extends IsRegularOrderedSemigroup S where\n  downClosure_mul_subset :\n    ∀ a : S, downClosure {z : S | ∃ s : S, z = s * a} ⊆ downClosure {z : S | ∃ s : S, z = a * s}"
+          }
+        }
+      }
+    }
+  ]
+}

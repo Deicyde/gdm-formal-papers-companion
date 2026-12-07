@@ -1,4 +1,5 @@
 {
+  "note": "GDM's module doc says: “`secant-arxiv.tex` Section 2 (lines 47–75): `hasDerivAt_sec_add_tan`, `integral_sec_eq_log_abs_sec_add_tan`, `turnbull_gregory_integral`, `integral_sec_barrow`, `inv_one_sub_sq_avoid_pf`, `hasDerivAt_half_log_avoid_pf`, `integral_inv_one_sub_sq`, `polynomial_partial_fraction_one_sub_sq`, `integral_sec_weierstrass`, `i…”",
   "object": [
     {
       "location": {
@@ -8,10 +9,12 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "Papers.arxiv_2204_11187.integral_sec_modified_weierstrass"
+            "id": "Papers.arxiv_2204_11187.integral_sec_modified_weierstrass",
+            "kind": "theorem"
           },
           "destination": {
-            "fragment": "L533-L539"
+            "fragment": "L533-L539",
+            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2204.11187/Papers/arxiv_2204_11187/SecantIntegrals.lean"
           },
           "snippet": {
             "line": 533,

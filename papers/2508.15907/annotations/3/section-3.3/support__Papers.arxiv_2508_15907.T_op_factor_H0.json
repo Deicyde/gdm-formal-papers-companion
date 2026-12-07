@@ -1,0 +1,29 @@
+{
+  "note": "GDM's README table says: “§3.2–3.3, §4.1 cluster operators & trace factorization”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.T_op_factor_H0",
+        "module": "Papers.arxiv_2508_15907.ClusterOperators"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.T_op_factor_H0",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L204-L211",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/ClusterOperators.lean"
+          },
+          "snippet": {
+            "line": 204,
+            "text": "theorem T_op_factor_H0 (R : ℕ) (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n    (v : (x : Lattice D) → LocalAlg (latticeBall R x) q) (β : ℝ)\n    {I₁ I₂ Γ : Finset (Lattice D)} (hsub : ∀ x ∈ I₁, latticeBall R x ⊆ I₂) (hI₂Γ : I₂ ⊆ Γ) :\n    T_op R h v β I₁ Γ (fun x hx ↦ (hsub x hx).trans hI₂Γ) =\n      TauCeti.QuantumSpin.inclusion hI₂Γ (T_op R h v β I₁ I₂ hsub) *\n        TauCeti.QuantumSpin.inclusion Finset.sdiff_subset\n          (NormedSpace.exp (-(β • H0 h (Γ \\ I₂)))) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}
