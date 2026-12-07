@@ -1,7 +1,14 @@
 {
+  "id": "section-3",
+  "kind": "section",
   "subject": {
     "type": "pdf",
     "uri": "https://arxiv.org/pdf/2407.07642v1",
+    "location": {
+      "page": 8,
+      "rect": [0.14686, 0.09984, 0.7074, 0.01823]
+    },
+    "title": "Section 3",
     "sha256": "c0667d5b217fe167f7a72ee908cfb1a0c51febaf82a227c174f52a557d026a6f",
     "citation": {
       "type": "article",
@@ -27,6 +34,7 @@
       "org.mathlib-initiative.formal-companion.overlay": {
         "bytes": 4707203,
         "physical_page_count": 28,
+        "region": "section-3@0",
         "source_id": "arxiv-2407.07642v1"
       }
     }
@@ -49,9 +57,13 @@
   },
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8]
+      },
       "provenance": {
         "actor": "tool",
-        "confirmed_by_human": false
+        "confirmed_by_human": false,
+        "method": "GDM module doc listing; box by printed label (section heading)"
       }
     }
   }

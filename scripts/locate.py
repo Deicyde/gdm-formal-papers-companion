@@ -10,6 +10,7 @@ the text layer does not show is left unplaced, never guessed.
 
 from __future__ import annotations
 
+import difflib
 import re
 import statistics
 from dataclasses import dataclass
@@ -18,7 +19,7 @@ import tags
 from pdflayout import Page, Row
 
 _KIND_ALT = "|".join(sorted({k for k, v in tags.KINDS.items() if v}, key=len, reverse=True))
-_HEAD = re.compile(rf"^(?:(?:Main|Key|Technical|Auxiliary)\s+)?(?P<kind>(?i:{_KIND_ALT}))\.?\s*(?P<num>{tags.NUM})(?P<rest>.*)$")
+_HEAD = re.compile(rf"^(?:(?P<prefix>Main|Key|Technical|Auxiliary)\s+)?(?P<kind>(?i:{_KIND_ALT}))\.?\s*(?P<num>{tags.NUM})(?P<rest>.*)$")
 _SWAP = re.compile(rf"^(?P<num>{tags.NUM})\.?\s+(?P<kind>(?i:{_KIND_ALT}))\b\.?(?P<rest>.*)$")
 _PROOF = re.compile(r"^(?:Proof|Sketch of proof|Proof sketch|Proof of)\b", re.I)
 _SECTION = re.compile(r"^(?P<num>(?:\d+|[A-Z])(?:\.\d+)*)\.?\s+(?P<title>[A-Z][^\s]*.*)$")
@@ -45,8 +46,9 @@ def _norm_num(num: str) -> str:
     return num.replace("′", "'")
 
 
-def heading(row: Row) -> tuple[str, str, int] | None:
-    """`(kind, number, strength)` when a row opens a numbered environment; strength 2 for a bold or small-caps label."""
+def heading(row: Row) -> tuple[str, str, int, str] | None:
+    """`(kind, number, strength, prefix)` when a row opens a numbered environment; strength 2 for a bold or small-caps
+    label, prefix the `Key` or `Main` before it, if any."""
     text = row.text
     for rx in (_HEAD, _SWAP):
         m = rx.match(text)
@@ -63,8 +65,13 @@ def heading(row: Row) -> tuple[str, str, int] | None:
             continue
         if not delimited and not styled:
             continue
-        return kind, _norm_num(m.group("num")), 2 if styled else 1
+        prefix = (m.groupdict().get("prefix") or "").lower()
+        return kind, _norm_num(m.group("num")), 2 if styled else 1, prefix
     return None
+
+
+def _words(rows: list[Row], n: int = 60) -> list[str]:
+    return re.findall(r"[a-z]+", " ".join(r.text for r in rows).lower())[:n]
 
 
 def _is_section(row: Row, body_height: float) -> str | None:
@@ -224,10 +231,20 @@ class Document:
         if not exact:
             return None
         best = max(h[2] for _, h in exact)
-        chosen = [(i, h) for i, h in exact if h[2] == best][:2]
+        chosen = [(i, h) for i, h in exact if h[2] == best]
+        envs = [self._environment(i) for i, _h in chosen]
+        if len(chosen) > 1:
+            # Two headings with this label are boxed together only when they state the same thing (a theorem
+            # restated in the introduction). Different statements, or `Key Proposition 2` beside a plain
+            # `Proposition 2`, are different items, and which one GDM means is unknown: leave it unplaced.
+            first = _words(envs[0])
+            same = all(difflib.SequenceMatcher(None, first, _words(env)).ratio() >= 0.6 for env in envs[1:])
+            if len({h[3] for _i, h in chosen}) > 1 or not same:
+                return None
+            chosen, envs = chosen[:2], envs[:2]
         boxes, printed = [], None
-        for i, h in chosen:
-            boxes.extend(self._boxes(self._environment(i)))
+        for (i, h), env in zip(chosen, envs):
+            boxes.extend(self._boxes(env))
             printed = printed or tags.label(h[0], h[1])
         return Placement(boxes, printed or tags.label(kind, num), method)
 
