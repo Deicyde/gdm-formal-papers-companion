@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 351,
-            "text": "def mkTernaryCongruenceOfComm : ternaryBinLanguage.Congruence A :=\n  mkTernaryCongruence r hr\n    (fun {_ _ x₂ y₂} h₁ h₂ ↦ hr.trans\n      (by rw [hSharpComm _ x₂, hSharpComm _ x₂]; exact hSharp x₂ h₁) (hSharp _ h₂))\n    (fun {_ _ x₂ y₂} h₁ h₂ ↦ hr.trans\n      (by rw [hDollarComm _ x₂, hDollarComm _ x₂]; exact hDollar x₂ h₁) (hDollar _ h₂))\n    (fun {_ _ x₂ y₂} h₁ h₂ ↦ hr.trans\n      (by rw [hJoinComm _ x₂, hJoinComm _ x₂]; exact hJoin x₂ h₁) (hJoin _ h₂))",
-            "truncated": false
+            "text": "def mkTernaryCongruenceOfComm : ternaryBinLanguage.Congruence A :=\n  mkTernaryCongruence r hr\n    (fun {_ _ x₂ y₂} h₁ h₂ ↦ hr.trans\n      (by rw [hSharpComm _ x₂, hSharpComm _ x₂]; exact hSharp x₂ h₁) (hSharp _ h₂))\n    (fun {_ _ x₂ y₂} h₁ h₂ ↦ hr.trans\n      (by rw [hDollarComm _ x₂, hDollarComm _ x₂]; exact hDollar x₂ h₁) (hDollar _ h₂))\n    (fun {_ _ x₂ y₂} h₁ h₂ ↦ hr.trans\n      (by rw [hJoinComm _ x₂, hJoinComm _ x₂]; exact hJoin x₂ h₁) (hJoin _ h₂))"
           }
         }
       }

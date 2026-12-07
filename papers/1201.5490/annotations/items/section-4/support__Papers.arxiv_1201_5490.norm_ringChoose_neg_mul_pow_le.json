@@ -14,13 +14,11 @@
             "kind": "theorem"
           },
           "destination": {
-            "fragment": "L705-L724",
-            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/TeichmullerTwist.lean"
+            "fragment": "L705-L724"
           },
           "snippet": {
             "line": 705,
-            "text": "theorem norm_ringChoose_neg_mul_pow_le {p : ℕ} [Fact p.Prime] (hp2 : p ≠ 2) {K : Type*}\n    [NormedField K] [IsUltrametricDist K] [NormedAlgebra ℚ_[p] K] [CharZero K] {s : K}\n    (hs : s ∈ washingtonDisc p K) {z : K} (hz : ‖z‖ ≤ (p : ℝ)⁻¹) (l : ℕ) :\n    ‖Ring.choose (-s) l * z ^ l‖ ≤ (max ‖s‖ 1 / washingtonRadius p) ^ l ∧\n      max ‖s‖ 1 / washingtonRadius p < 1 := by",
-            "truncated": false
+            "text": "theorem norm_ringChoose_neg_mul_pow_le {p : ℕ} [Fact p.Prime] (hp2 : p ≠ 2) {K : Type*}\n    [NormedField K] [IsUltrametricDist K] [NormedAlgebra ℚ_[p] K] [CharZero K] {s : K}\n    (hs : s ∈ washingtonDisc p K) {z : K} (hz : ‖z‖ ≤ (p : ℝ)⁻¹) (l : ℕ) :\n    ‖Ring.choose (-s) l * z ^ l‖ ≤ (max ‖s‖ 1 / washingtonRadius p) ^ l ∧\n      max ‖s‖ 1 / washingtonRadius p < 1 := by"
           }
         }
       }

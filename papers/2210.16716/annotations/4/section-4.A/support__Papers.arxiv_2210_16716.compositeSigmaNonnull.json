@@ -1,5 +1,4 @@
 {
-  "note": "GDM's module doc says: “Section IV-A (`\\eqref{D}`–`\\eqref{S_11}`): `compositeQNonnull`, `compositeQNull`, `compositeSigmaNonnull`, `eq_compositeQNonnull_mul_sigma_mul_conjTranspose`, `mul_compositeQNull_eq_zero_of_range_le`.”",
   "object": [
     {
       "location": {
@@ -13,13 +12,11 @@
             "kind": "def"
           },
           "destination": {
-            "fragment": "L395-L397",
-            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/DualSubspace.lean"
+            "fragment": "L395-L397"
           },
           "snippet": {
             "line": 395,
-            "text": "noncomputable def compositeSigmaNonnull {M : ℕ} {D : Matrix (Fin M) (Fin M) ℂ}\n    (hD : D.IsHermitian) : Matrix (Fin (compositeRank hD)) (Fin (compositeRank hD)) ℂ :=\n  Matrix.diagonal fun k ↦ (hD.eigenvalues (posEigEquiv hD k).1 : ℂ)",
-            "truncated": false
+            "text": "noncomputable def compositeSigmaNonnull {M : ℕ} {D : Matrix (Fin M) (Fin M) ℂ}\n    (hD : D.IsHermitian) : Matrix (Fin (compositeRank hD)) (Fin (compositeRank hD)) ℂ :=\n  Matrix.diagonal fun k ↦ (hD.eigenvalues (posEigEquiv hD k).1 : ℂ)"
           }
         }
       }

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Lemma 3 (`main.tex:196`, repaired for `∀ j” GDM's formalization note: **Lemma 3 (`main.tex:196`): greedy column partition**",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.lemma1_exists_unique",
+        "module": "Papers.arxiv_1410_0742.LemmaAlpha"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.lemma1_exists_unique",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L170-L198",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/LemmaAlpha.lean"
+          },
+          "snippet": {
+            "line": 170,
+            "text": "theorem lemma1_exists_unique {n : ℕ} {h : Fin n → ℕ} (hh : ∀ j : Fin n, j.1 + 1 ≤ h j)\n    (ϕ : RookPlacement h) : ∃! C : Finset (Fin n), lemma1Condition h ϕ C := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

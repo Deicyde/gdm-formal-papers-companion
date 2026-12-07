@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.isGappedOnSite_xxzOnSite",
+        "module": "Papers.arxiv_2508_15907.XXZExample"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.isGappedOnSite_xxzOnSite",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L290-L294"
+          },
+          "snippet": {
+            "line": 290,
+            "text": "theorem isGappedOnSite_xxzOnSite {lam : ℝ} {ω : Lattice D → ℝ} {x : Lattice D}\n    (hlam : 0 ≤ lam) (hω : ω x ∈ Set.Icc (0 : ℝ) 1) :\n    IsGappedOnSite (xxzOnSite lam ω x) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

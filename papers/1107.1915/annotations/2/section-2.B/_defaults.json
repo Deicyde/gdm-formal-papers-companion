@@ -1,6 +1,7 @@
 {
   "id": "section-2.B",
   "kind": "section",
+  "note": "GDM's module doc says: “`\\label{eq:h2}`, `\\label{eq:h3}` (`preprint_pre.tex:187-194`): `twoFingerDrivingField1_eq_tripolarUHPMultiDrivingField`, `twoFingerDrivingField2_eq_tripolarUHPMultiDrivingField`.” GDM's correspondence table lists it as: Section II.B (`preprint_pre.tex:186–222`, Eqs. (15)–(20)); Section II.B (`preprint_pre.tex:225–261`, Eqs. (21)–(24)).",
   "subject": {
     "location": {
       "page": 3,
@@ -19,6 +20,12 @@
       "org.mathlib-initiative.formal-companion.overlay": {
         "declaration": {
           "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/TwoFingerStationary.lean"
+        },
+        "snippet": {
+          "truncated": false
         }
       }
     }
@@ -27,6 +34,9 @@
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
         "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (subsection heading)"
       }
     }
   }

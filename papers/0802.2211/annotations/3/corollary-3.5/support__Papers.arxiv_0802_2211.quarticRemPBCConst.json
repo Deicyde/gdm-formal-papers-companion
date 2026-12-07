@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “…onstant `C₉(s, s₁, a, α, β)` for `Corollary 3.4` (`\\label{C.l.11}`) and `Corollary 3.5` (`\\label{C.l.2}`) under periodic boundary conditions.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.quarticRemPBCConst",
+        "module": "Papers.arxiv_0802_2211.KleinGordonQuarticSplitting"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.quarticRemPBCConst",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L48-L52",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/KleinGordonQuarticSplitting.lean"
+          },
+          "snippet": {
+            "line": 48,
+            "text": "noncomputable def quarticRemPBCConst (s s₁ a α β : ℝ) : ℝ :=\n  (cubicPBCHamConst s + cubicPBCHamConst (s - s₁)) * (Real.pi / 2) * |α| *\n      ((cubicPBCHamConst s + 2 * cubicPBCHamConst (s - s₁)) * |α| * a) +\n    (cubicPBCHamConst (s - s₁) + cubicPBCHamConst s) * |α| * (chi1rPBCConst s s₁ a * |α|) +\n    (9 / 2 : ℝ) * (quarticHamConst s + (27 / 2 : ℝ) * quarticHamConst (s - s₁)) * |β| * a"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

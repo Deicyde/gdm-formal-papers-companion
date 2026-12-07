@@ -1,0 +1,54 @@
+{
+  "id": "section-4",
+  "kind": "section",
+  "note": "GDM's module doc says: “Minor typographical notes in Section 4 (lines 820–998): line 820 writes `(2r) × (r - 1)` for `r × (2(r - 1))`; line 844 prints `C_{r-1, r-3}^{j + 2r - 4}` for `C_{r-1, r-3}^{2r - 4}`; Eq. (30) (line 881) leaves a free `k` after summing over `k` (`Papers.arxiv_2010_00867.sum_adaptiveRationalAlpha`); line 885 writes `J_…” GDM's correspondence table lists it as: Sections 2 & 4 (grid & polynomial foundations); Sections 2, 3.1 & 4 (optimal weights); Section 4 (general order-`2r` adaptive rational method).",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.07625, 0.72896, 0.84096, 0.01431]
+      },
+      "title": "Section 4",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-4@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2010_00867.sum_adaptiveRationalAlpha",
+        "module": "Papers.arxiv_2010_00867.AdaptiveRationalWeights"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2010_00867.sum_adaptiveRationalAlpha",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L182-L192",
+            "href": "https://github.com/google-deepmind/formal-papers-2020/blob/85224ec4eabfb66abfce50d46517a452a2ebff06/arxiv/2010.00867/Papers/arxiv_2010_00867/AdaptiveRationalWeights.lean"
+          },
+          "snippet": {
+            "line": 182,
+            "text": "theorem sum_adaptiveRationalAlpha (hr : 1 ≤ r) :\n    ∑ k ∈ Finset.range r, adaptiveRationalAlpha f x₀ h j r t k = 1 + (h ^ t)⁻¹ *\n      ∑ l ∈ Finset.Ico 1 r,\n        (cellJumpIndicator f x₀ h j t (l : ℤ) + cellJumpIndicator f x₀ h j t (-(l : ℤ))) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

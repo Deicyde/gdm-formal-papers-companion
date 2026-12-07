@@ -1,6 +1,7 @@
 {
   "id": "section-5",
   "kind": "section",
+  "note": "GDM's README says: “Section V image quality indicators: Bhattacharyya histogram distance (`bhattacharyyaDistance`), mean squared error (`imageMSE`), and peak signal-to-noise ratio (`imagePSNR`).”",
   "subject": {
     "location": {
       "page": 10,
@@ -14,10 +15,14 @@
     }
   },
   "object": {
+    "role": "support",
     "extensions": {
       "org.mathlib-initiative.formal-companion.overlay": {
         "declaration": {
           "kind": "def"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2017/blob/4313c1ac5345e2ea43cac5a185b4aad9d6041799/arxiv/1710.09277/Papers/arxiv_1710_09277/DiscreteAlgorithms.lean"
         },
         "snippet": {
           "truncated": false
@@ -29,6 +34,9 @@
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
         "physical": [10]
+      },
+      "provenance": {
+        "method": "GDM README listing; box by printed label (section heading)"
       }
     }
   }

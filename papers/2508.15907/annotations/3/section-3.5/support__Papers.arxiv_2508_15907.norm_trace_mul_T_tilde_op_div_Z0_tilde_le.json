@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “§3.2 `lem:TInorm`, §3.5 trace bounds, §4.1 `lem:LPPL-TInorm`”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.norm_trace_mul_T_tilde_op_div_Z0_tilde_le",
+        "module": "Papers.arxiv_2508_15907.AnalyticBound"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.norm_trace_mul_T_tilde_op_div_Z0_tilde_le"
+          },
+          "destination": {
+            "fragment": "L1032-L1107",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/AnalyticBound.lean"
+          },
+          "snippet": {
+            "line": 1032,
+            "text": "theorem norm_trace_mul_T_tilde_op_div_Z0_tilde_le [NeZero q] {R : ℕ}\n    {h : Lattice D → Matrix (Fin q) (Fin q) ℂ}\n    {v : (x : Lattice D) → LocalAlg (latticeBall R x) q}\n    {β a : ℝ} {X I Ω Λ : Finset (Lattice D)} (W : LocalAlg X q)\n    (hβ : 0 ≤ β) (ha0 : 0 ≤ a) (ha1 : a < 1)\n    (hh : ∀ z, IsGappedOnSite (h z)) (hfb : IsRelFormBounded R h v a)\n    (hW : W.IsHermitian) (hI : I ⊆ regionInterior R Λ) (O : LocalAlg Ω q) :\n    ‖(TauCeti.QuantumSpin.inclusion (Finset.subset_union_right.trans Finset.subset_union_left) O *\n        T_tilde_op R h v β W I (regionClosure R Λ I ∪ Ω ∪ X) Finset.subset_union_right\n          (fun _ hx ↦\n            (latticeBall_subset_regionClosure R hx (mem_regionInterior.mp (hI hx)).2).trans\n              (Finset.subset_union_left.trans Finset.subset_union_left))).trace /\n        Z0_tilde h W (regionClosure R Λ I ∪ Ω ∪ X) Finset.subset_union_right β‖ ≤\n      ‖O‖ * Real.exp (2 * β * ‖W‖) * (q : ℝ) ^ #X *\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

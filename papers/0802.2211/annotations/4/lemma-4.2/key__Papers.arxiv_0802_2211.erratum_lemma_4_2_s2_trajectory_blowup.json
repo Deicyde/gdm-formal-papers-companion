@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README says: “**Lemma 4.2**: lossless `O(1)` control of `z₂` in `H^{s,0}` holds on `1 / 2 < s < 3 / 2` (`lemma_4_2_dbc_low_analytic`, `lemma_4_2_dbc_low_sobolev`), while across the full range `1 / 2 < s < 5 / 2` it yields the `s₁`-loss bound `‖z₂(t)‖_{s - s₁, 0} ≤ C₂ μ^{s₁ - 1}` for `0 ≤ s₁ ≤ 1` with `1 / 2 < s - s₁` (`lemma_4_2_db…” GDM's correspondence table lists it as: `Lemma 4.2` & `Theorem 2.2` (`(2.21)`–`(2.22)`). GDM's formalization note: **Sobolev regularity range for `z₂` in `Lemma 4.2`** (`BambusiCaratiPenati.tex:1792–1823` `Lemma 4.2`, `(4.12)`, `arXiv:0802.2211v1`): Lemma `4.2` claims a lossless `O(1)` bound `‖z₂‖_{s,0} ≤ C₂` across all `1 / 2 < s < 5 / 2` (citing `(3.67)` at `s₁ = 1` on `ψ^a ∈ H^{s + 1, 0}`), which fails for `s ≥ 3 / 2` because the leading discrepancy in `X_{χ₁} - X_{χ₁₀}` decays only like `k^{-3}` and fails to remain uniformly bounded in `H^{s,0}` on the exact trajectory. Lossless `‖z₂‖_{s,0} ≤ C₂` is proved for `1 / 2 < s < 3 / 2` (`lemma_4_2_dbc_low_analytic`, `lemma_4_2_dbc_low_sobolev`), and across `1 / 2 < s < 5 / 2` we prove `‖z₂‖_{s - s₁, 0} ≤ C₂ μ^{s₁ - 1}` for `0 ≤ s₁ ≤ 1`, `1 / 2 < s - s₁` (`lemma_4_2_dbc_analytic`, `lemma_4_2_dbc_sobolev`). Verified both structurally in `Papers.arxiv_0802_2211.erratum_10_lemma_4_2_z2_regularity_range` and on the exact `hamTotal` trajectory at `s = 2` (`a = 1/100, α = β = 1, T = π/2, φ⁰ = phiZeroDatumUnit 2 1`) in `Papers.arxiv_0802_2211.erratum_lemma_4_2_s2_trajectory_blowup`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.erratum_lemma_4_2_s2_trajectory_blowup",
+        "module": "Papers.arxiv_0802_2211.ErrataTrajectory"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.erratum_lemma_4_2_s2_trajectory_blowup",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L643-L952",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/ErrataTrajectory.lean"
+          },
+          "snippet": {
+            "line": 643,
+            "text": "theorem erratum_lemma_4_2_s2_trajectory_blowup :\n    let a : ℝ := 1 / 100\n    let T : ℝ := Real.pi / 2\n    let φ₀ : AnalyticCircleSobolev 2 1 := phiZeroDatumUnit 2 1\n    let φ₀_0 : AnalyticCircleSobolev 2 0 := expToSobolevLift 2 2 zero_lt_one φ₀\n    ∃ (φ : ℝ → ℝ → ℂ) (φ_sob : ℝ → AnalyticCircleSobolev (2 + 4) 0) (μ_star : ℝ),\n      0 < μ_star ∧\n      IsTwoSidedPeriodicNLS (nlsGamma a 1 1) (a * T) φ ∧\n      (∀ x : ℝ, φ 0 x = evalPaper (by norm_num : 1 / 2 < (2 : ℝ)) zero_le_one φ₀ x) ∧\n      (∀ τ ∈ Set.Icc (-(a * T)) (a * T), ∀ x : ℝ,\n        evalPaper (by norm_num : (1 / 2 : ℝ) < 2 + 4) le_rfl (φ_sob τ) x = φ τ x) ∧\n      (∀ B : ℝ, ∀ N₀ : ℕ, ∃ N ≥ N₀, latticeSpacing N ≤ μ_star ∧\n        let μ := latticeSpacing N\n        let T_dom := T / μ ^ 2\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README says: “**Intermediate symmetric-difference step in Theorem 1's proof (`main.tex`, line 113)**: Line 113 writes $\\downarrow(X^M \\setminus Y^M) = X\\ \\#\\ \\downarrow((X^M \\cup Y^M) \\setminus (X^M \\cap Y^M))$, where an element of $X^M \\setminus Y^M$ lying strictly below an element of $Y^M$ need not remain maximal in $X^M \\mathbin…” GDM's correspondence table lists it as: Section 2 (*The Finite Algebras*, Theorem 1, lines 82–123). GDM's formalization notes: **Source location**: `arXiv:1409.5920v1`, Section 2 (*The Finite Algebras*), Theorem 1 (`main.tex`, lines 85 and 89–90) and proof (`main.tex`, lines 115–121). ¶ **Note**: Theorem 1 states that for every finite distributive lattice $D$ and finite Boolean lattice $B_n$ with $n = \\lvert J(D) \\rvert$ atoms, there are algebras $E = \\langle D; \\#, \\$, \\vee \\rangle$ and $E' = \\langle B_n; (\\#), (\\$), \\curlyvee \\rangle$ with an onto homomorphism $f : E' \\twoheadrightarrow E$ such that $D \\cong \\mathrm{Con}\\, E \\cong \\mathrm{Con}\\, E'$, and that the congruences of $E'$ are the partitions $\\theta_A'$ indexed by all subsets $A \\subseteq J(B_n)$. ¶ **Intermediate symmetric-difference step in Theorem 1's proof (`main.tex`, line 113)**: Line 113 writes $\\downarrow(X^M \\setminus Y^M) = X\\ \\#\\ \\downarrow((X^M \\cup Y^M) \\setminus (X^M \\cap Y^M))$, where an element of $X^M \\setminus Y^M$ lying strictly below an element of $Y^M$ need not remain maximal in $X^M \\mathbin{\\Delta} Y^M$. Multiplying $X \\equiv Y\\ (\\theta)$ directly by $\\downarrow(X^M \\setminus Y^M)$ (since $X^M \\setminus Y^M \\subseteq X^M$ is already an antichain) yields $\\downarrow(X^M \\setminus Y^M) = X\\ \\#\\ \\downarrow(X^M \\setminus Y^M) \\equiv Y\\ \\#\\ \\downarrow(X^M \\setminus Y^M) = \\bot\\ (\\theta)$ and establishes the target equivalence $X \\equiv Y\\ (\\theta) \\iff \\downarrow(X^M \\setminus Y^M) \\equiv \\downarrow(Y^M \\setminus X^M)\\ (\\theta)$ (`Papers.arxiv_1409_5920.congr_iff_maxSet_diff`) without alteration.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1409_5920.congr_iff_maxSet_diff",
+        "module": "Papers.arxiv_1409_5920.CongruenceRepresentation"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1409_5920.congr_iff_maxSet_diff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L342-L389"
+          },
+          "snippet": {
+            "line": 342,
+            "text": "theorem congr_iff_maxSet_diff (θ : ternaryBinLanguage.Congruence (LowerSetAlg P))\n    (A B : LowerSetAlg P) :\n    θ A B ↔\n      θ ⟨lowerClosure (maxSet (A.toLowerSet : Set P) \\ maxSet (B.toLowerSet : Set P))⟩\n        ⟨lowerClosure (maxSet (B.toLowerSet : Set P) \\ maxSet (A.toLowerSet : Set P))⟩ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

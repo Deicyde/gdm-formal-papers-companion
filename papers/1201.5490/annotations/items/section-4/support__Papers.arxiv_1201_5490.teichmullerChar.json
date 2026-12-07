@@ -14,13 +14,11 @@
             "kind": "def"
           },
           "destination": {
-            "fragment": "L106-L108",
-            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/TeichmullerTwist.lean"
+            "fragment": "L106-L108"
           },
           "snippet": {
             "line": 106,
-            "text": "noncomputable def teichmullerChar (p : ℕ) [Fact p.Prime] (K : Type*) [NormedField K]\n    [NormedAlgebra ℚ_[p] K] : DirichletCharacter K p :=\n  (ZMod.teichmullerChar p).ringHomComp (TauCeti.padicIntAlgebraMap p K)",
-            "truncated": false
+            "text": "noncomputable def teichmullerChar (p : ℕ) [Fact p.Prime] (K : Type*) [NormedField K]\n    [NormedAlgebra ℚ_[p] K] : DirichletCharacter K p :=\n  (ZMod.teichmullerChar p).ringHomComp (TauCeti.padicIntAlgebraMap p K)"
           }
         }
       }

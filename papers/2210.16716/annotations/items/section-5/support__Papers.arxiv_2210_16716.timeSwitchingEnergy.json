@@ -13,23 +13,14 @@
             "kind": "def"
           },
           "destination": {
-            "fragment": "L120-L125",
-            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/Benchmarks.lean"
+            "fragment": "L120-L125"
           },
           "snippet": {
             "line": 120,
-            "text": "noncomputable def timeSwitchingEnergy {NID NEH M : ℕ}\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    (theta sigmaIDSq P t_ID t_EH t_S : ℝ) : ℝ :=\n  t_ID * harvestedEnergy H_EH (rmaxCov H_ID sigmaIDSq P) +\n    t_EH * harvestedEnergy H_EH (emaxCov H_EH P) +\n    t_S * harvestedEnergy H_EH (cminCov M theta P)",
-            "truncated": false
+            "text": "noncomputable def timeSwitchingEnergy {NID NEH M : ℕ}\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (H_EH : Matrix (Fin NEH) (Fin M) ℂ)\n    (theta sigmaIDSq P t_ID t_EH t_S : ℝ) : ℝ :=\n  t_ID * harvestedEnergy H_EH (rmaxCov H_ID sigmaIDSq P) +\n    t_EH * harvestedEnergy H_EH (emaxCov H_EH P) +\n    t_S * harvestedEnergy H_EH (cminCov M theta P)"
           }
         }
       }
     }
-  ],
-  "extensions": {
-    "org.mathlib-initiative.formal-companion.overlay": {
-      "provenance": {
-        "method": "GDM module doc listing; box by printed label (section heading)"
-      }
-    }
-  }
+  ]
 }

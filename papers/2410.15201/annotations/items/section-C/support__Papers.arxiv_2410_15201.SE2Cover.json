@@ -1,0 +1,34 @@
+{
+  "note": "GDM's README table says: “Section 5.1 & Appendix C (`sec:rolling-penny`, `sec:RxSE2`, `app:rolling-penny`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.SE2Cover",
+        "module": "Papers.arxiv_2410_15201.RollingDisk"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.SE2Cover",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L81-L82"
+          },
+          "snippet": {
+            "line": 81,
+            "text": "def SE2Cover : Type :=\n  ℝ × ℝ × ℝ"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

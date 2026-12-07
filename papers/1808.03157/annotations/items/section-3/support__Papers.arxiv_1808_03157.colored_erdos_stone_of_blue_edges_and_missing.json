@@ -6,12 +6,10 @@
         "declaration": "Papers.arxiv_1808_03157.colored_erdos_stone_of_blue_edges_and_missing",
         "module": "Papers.arxiv_1808_03157.ColoredErdosStone"
       },
-      "role": "support",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "Papers.arxiv_1808_03157.colored_erdos_stone_of_blue_edges_and_missing",
-            "kind": "theorem"
+            "id": "Papers.arxiv_1808_03157.colored_erdos_stone_of_blue_edges_and_missing"
           },
           "destination": {
             "fragment": "L784-L814",
@@ -19,18 +17,10 @@
           },
           "snippet": {
             "line": 784,
-            "text": "theorem colored_erdos_stone_of_blue_edges_and_missing {k : ℕ} (hk : 2 ≤ k) (t : ℕ)\n    {δ : ℝ} (hδ : 0 < δ) :\n    ∃ n₁ : ℕ, ∃ ε > 0, ∀ {S : Type*} [Fintype S] [DecidableEq S]\n      (G_red G_blue : SimpleGraph S) [DecidableRel G_red.Adj] [DecidableRel G_blue.Adj],\n      Disjoint G_red G_blue →\n      n₁ ≤ Fintype.card S →\n      (#(G_red ⊔ G_blue)ᶜ.edgeFinset : ℝ) ≤ ε * ((Fintype.card S).choose 2 : ℝ) →\n      (1 - 1 / ((k : ℝ) - 1) + δ) * ((Fintype.card S).choose 2 : ℝ) ≤\n        (#G_blue.edgeFinset : ℝ) →\n      ∃ P : Fin k → Finset S, IsBlueBlowUpMonoParts G_red G_blue k t P := by",
-            "truncated": false
+            "text": "theorem colored_erdos_stone_of_blue_edges_and_missing {k : ℕ} (hk : 2 ≤ k) (t : ℕ)\n    {δ : ℝ} (hδ : 0 < δ) :\n    ∃ n₁ : ℕ, ∃ ε > 0, ∀ {S : Type*} [Fintype S] [DecidableEq S]\n      (G_red G_blue : SimpleGraph S) [DecidableRel G_red.Adj] [DecidableRel G_blue.Adj],\n      Disjoint G_red G_blue →\n      n₁ ≤ Fintype.card S →\n      (#(G_red ⊔ G_blue)ᶜ.edgeFinset : ℝ) ≤ ε * ((Fintype.card S).choose 2 : ℝ) →\n      (1 - 1 / ((k : ℝ) - 1) + δ) * ((Fintype.card S).choose 2 : ℝ) ≤\n        (#G_blue.edgeFinset : ℝ) →\n      ∃ P : Fin k → Finset S, IsBlueBlowUpMonoParts G_red G_blue k t P := by"
           }
         }
       }
     }
-  ],
-  "extensions": {
-    "org.mathlib-initiative.formal-companion.overlay": {
-      "provenance": {
-        "method": "GDM module doc listing; box by printed label (section heading)"
-      }
-    }
-  }
+  ]
 }

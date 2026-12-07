@@ -9,8 +9,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "Papers.arxiv_1201_5490.modifiedDirichletGenFunPadic_functional_eq",
-            "kind": "theorem"
+            "id": "Papers.arxiv_1201_5490.modifiedDirichletGenFunPadic_functional_eq"
           },
           "destination": {
             "fragment": "L595-L620",
@@ -18,8 +17,7 @@
           },
           "snippet": {
             "line": 595,
-            "text": "theorem modifiedDirichletGenFunPadic_functional_eq (hp2 : p ≠ 2) {d : ℕ} (hd : Odd d)\n    (χ : DirichletCharacter K d) (q q_α w : K) (hq : ‖q - 1‖ < 1) (hq_α : ‖q_α - 1‖ < 1)\n    (hw : ‖w - 1‖ < 1) {t : K} (ht : ‖t‖ < Padic.expRadius p) (x : ℤ_[p]) :\n    modifiedDirichletGenFunPadic p hp2 hd χ q q_α w hq hq_α hw ht x =\n      Padic.exp (t * PadicInt.padicQBracket p q_α hq_α x) *\n        modifiedDirichletGenFunPadic p hp2 hd χ q q_α w hq hq_α hw\n          (t := PadicInt.padicQPow p q_α hq_α x * t)\n          (by rw [norm_mul, norm_padicQPow_eq_one hq_α, one_mul]; exact ht) 0 := by",
-            "truncated": false
+            "text": "theorem modifiedDirichletGenFunPadic_functional_eq (hp2 : p ≠ 2) {d : ℕ} (hd : Odd d)\n    (χ : DirichletCharacter K d) (q q_α w : K) (hq : ‖q - 1‖ < 1) (hq_α : ‖q_α - 1‖ < 1)\n    (hw : ‖w - 1‖ < 1) {t : K} (ht : ‖t‖ < Padic.expRadius p) (x : ℤ_[p]) :\n    modifiedDirichletGenFunPadic p hp2 hd χ q q_α w hq hq_α hw ht x =\n      Padic.exp (t * PadicInt.padicQBracket p q_α hq_α x) *\n        modifiedDirichletGenFunPadic p hp2 hd χ q q_α w hq hq_α hw\n          (t := PadicInt.padicQPow p q_α hq_α x * t)\n          (by rw [norm_mul, norm_padicQPow_eq_one hq_α, one_mul]; exact ht) 0 := by"
           }
         }
       }

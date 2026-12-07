@@ -14,13 +14,11 @@
             "kind": "def"
           },
           "destination": {
-            "fragment": "L252-L254",
-            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/TeichmullerTwist.lean"
+            "fragment": "L252-L254"
           },
           "snippet": {
             "line": 252,
-            "text": "noncomputable def padicDiamond (p : ℕ) [Fact p.Prime] (K : Type*) [NormedField K]\n    [NormedAlgebra ℚ_[p] K] (a : ℕ) : K :=\n  (a : K) / teichmullerChar p K a",
-            "truncated": false
+            "text": "noncomputable def padicDiamond (p : ℕ) [Fact p.Prime] (K : Type*) [NormedField K]\n    [NormedAlgebra ℚ_[p] K] (a : ℕ) : K :=\n  (a : K) / teichmullerChar p K a"
           }
         }
       }

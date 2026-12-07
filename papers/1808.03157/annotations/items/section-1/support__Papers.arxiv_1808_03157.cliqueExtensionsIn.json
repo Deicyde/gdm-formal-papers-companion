@@ -19,8 +19,7 @@
           },
           "snippet": {
             "line": 1012,
-            "text": "@[expose] def cliqueExtensionsIn (G : SimpleGraph V) [DecidableRel G.Adj] {k : ℕ}\n    (x : Fin k → V) (S : Finset V) : Finset V :=\n  S.filter fun v ↦ ∀ i : Fin k, G.Adj (x i) v",
-            "truncated": false
+            "text": "@[expose] def cliqueExtensionsIn (G : SimpleGraph V) [DecidableRel G.Adj] {k : ℕ}\n    (x : Fin k → V) (S : Finset V) : Finset V :=\n  S.filter fun v ↦ ∀ i : Fin k, G.Adj (x i) v"
           }
         }
       }

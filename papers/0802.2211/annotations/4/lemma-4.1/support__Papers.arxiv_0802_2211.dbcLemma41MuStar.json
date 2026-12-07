@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…aximum lattice spacing `μ_star > 0` for DBC Lemma 4.1.” GDM's correspondence table lists it as: `Lemma 4.1` (PBC & DBC). GDM's formalization note: **Sobolev index shift in `Lemma 4.1`** (`BambusiCaratiPenati.tex:1719–1753` `Lemma 4.1`, `arXiv:0802.2211v1`): The unnumbered `eqnarray*` at `BambusiCaratiPenati.tex:1747–1753` in the proof of Lemma `4.1` bounds `‖X_{Z_r}(ψ^a)‖_{s,0}` via Corollary `3.5` (`(3.75)`) at `s₁ = 1` on `ψ^a ∈ H^{s + 1, 0}`, which requires `s + 1 < 5 / 2`, i.e. `s < 3 / 2` (as `oddStepSq` leaves `H^{r,0}` for `r ≥ 5/2`). Lemma `4.1` and Theorem `2.1` DBC are proved across the full stated range `1 / 2 < s < 5 / 2` by replacing that step with Duhamel integration by parts in time against the dispersive phase `1 - ω_k` (`NLSLemma41DBC.lean`). Verified in `Papers.arxiv_0802_2211.erratum_09_lemma_4_1_sobolev_shift_range`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.dbcLemma41MuStar",
+        "module": "Papers.arxiv_0802_2211.NLSLemma41DBC"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.dbcLemma41MuStar",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L164-L170",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/NLSLemma41DBC.lean"
+          },
+          "snippet": {
+            "line": 164,
+            "text": "def dbcLemma41MuStar (s a α β T B_φ : ℝ) : ℝ :=\n  let K_ψ : ℝ := Real.sqrt 2 * restrictConst s * B_φ + 1\n  let C_1 : ℝ := dbcLemma41Const s a α β T B_φ\n  let R_kg : ℝ := kgRadiusDBC s a α β\n  min 1 (min (R_kg / (4 * K_ψ + 1)) (min\n    (R_kg / (16 * Real.sqrt (Real.sqrt (1 + 4 * a)) * (Real.sqrt 2 * restrictConst s * B_φ) + 1))\n    (K_ψ / (C_1 + 1))))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

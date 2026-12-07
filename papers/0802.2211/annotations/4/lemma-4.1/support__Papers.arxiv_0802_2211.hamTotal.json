@@ -1,0 +1,36 @@
+{
+  "note": "GDM's module doc says: “**Lemma 4.1 (`\\label{tilpsi1}`, DBC analytic strip)**: for `1 / 2 < s < 5 / 2`, `0 < σ`, `0 < a < 1 / 3`, `0 ≤ T`, arbitrary `(α, β : ℝ)`, and odd initial datum `φ₀ ∈ AnalyticCircleSobolev s σ` with `‖φ₀‖ ≤ 1`, there exists `0 < σ' < σ` with analytic NLS persistence such that the normal-form skew-symmetric Klein–Gordo…” GDM's correspondence table lists it as: `Lemma 4.1` (PBC & DBC). GDM's formalization note: **Sobolev index shift in `Lemma 4.1`** (`BambusiCaratiPenati.tex:1719–1753` `Lemma 4.1`, `arXiv:0802.2211v1`): The unnumbered `eqnarray*` at `BambusiCaratiPenati.tex:1747–1753` in the proof of Lemma `4.1` bounds `‖X_{Z_r}(ψ^a)‖_{s,0}` via Corollary `3.5` (`(3.75)`) at `s₁ = 1` on `ψ^a ∈ H^{s + 1, 0}`, which requires `s + 1 < 5 / 2`, i.e. `s < 3 / 2` (as `oddStepSq` leaves `H^{r,0}` for `r ≥ 5/2`). Lemma `4.1` and Theorem `2.1` DBC are proved across the full stated range `1 / 2 < s < 5 / 2` by replacing that step with Duhamel integration by parts in time against the dispersive phase `1 - ω_k` (`NLSLemma41DBC.lean`). Verified in `Papers.arxiv_0802_2211.erratum_09_lemma_4_1_sobolev_shift_range`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.hamTotal",
+        "module": "Papers.arxiv_0802_2211.KleinGordonHamiltonian"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.hamTotal",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L129-L130",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/KleinGordonHamiltonian.lean"
+          },
+          "snippet": {
+            "line": 129,
+            "text": "noncomputable def hamTotal (a α β : ℝ) (z : PhaseSpace N s σ) : ℝ :=\n  hamH0 a z + hamH1 α z + hamH2 β z",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

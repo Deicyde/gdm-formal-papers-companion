@@ -19,8 +19,7 @@
           },
           "snippet": {
             "line": 1145,
-            "text": "@[expose] def IsBlueBlowUpMonoParts {V : Type*} (G_red G_blue : SimpleGraph V) (k t : ℕ)\n    (P : Fin k → Finset V) : Prop :=\n  (∀ i, #(P i) = t) ∧\n    Pairwise (fun i j ↦ Disjoint (P i) (P j)) ∧\n    (∀ i j, i ≠ j → ∀ u ∈ P i, ∀ v ∈ P j, G_blue.Adj u v) ∧\n    ∀ i, G_red.IsClique (P i : Set V) ∨ G_blue.IsClique (P i : Set V)",
-            "truncated": false
+            "text": "@[expose] def IsBlueBlowUpMonoParts {V : Type*} (G_red G_blue : SimpleGraph V) (k t : ℕ)\n    (P : Fin k → Finset V) : Prop :=\n  (∀ i, #(P i) = t) ∧\n    Pairwise (fun i j ↦ Disjoint (P i) (P j)) ∧\n    (∀ i j, i ≠ j → ∀ u ∈ P i, ∀ v ∈ P j, G_blue.Adj u v) ∧\n    ∀ i, G_red.IsClique (P i : Set V) ∨ G_blue.IsClique (P i : Set V)"
           }
         }
       }

@@ -14,10 +14,17 @@
     }
   },
   "object": {
+    "role": "key",
     "extensions": {
       "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
         "destination": {
           "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0910.1623/Papers/arxiv_0910_1623/BpdnComparison.lean"
+        },
+        "snippet": {
+          "truncated": false
         }
       }
     }
@@ -26,6 +33,9 @@
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
         "physical": [3]
+      },
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
       }
     }
   }

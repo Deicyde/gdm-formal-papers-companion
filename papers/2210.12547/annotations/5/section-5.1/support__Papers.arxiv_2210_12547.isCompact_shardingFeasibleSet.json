@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.isCompact_shardingFeasibleSet",
+        "module": "Papers.arxiv_2210_12547.Applications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.isCompact_shardingFeasibleSet",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L185-L187"
+          },
+          "snippet": {
+            "line": 185,
+            "text": "theorem isCompact_shardingFeasibleSet {T : ℕ} (D : ℕ) (m : Fin T → ℝ) (M : ℝ) :\n    IsCompact (shardingFeasibleSet (D := D) m M) :="
+          }
+        }
+      }
+    }
+  ]
+}

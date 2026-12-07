@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.isRelFormBounded_xxz",
+        "module": "Papers.arxiv_2508_15907.XXZExample"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.isRelFormBounded_xxz",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L561-L646"
+          },
+          "snippet": {
+            "line": 561,
+            "text": "theorem isRelFormBounded_xxz (R : ℕ) {lam δ a : ℝ} {ω : Lattice D → ℝ}\n    {J12 J3 : Lattice D → Lattice D → ℂ}\n    (hlam : 0 ≤ lam) (hω : ∀ z, ω z ∈ Set.Icc (0 : ℝ) 1)\n    (hJ12 : ∀ x y, ‖J12 x y‖ ≤ δ) (hJ3 : ∀ x y, ‖J3 x y‖ ≤ δ)\n    (hJ12_diag : ∀ x, J12 x x = 0)\n    (hδ : 4 * (#(latticeBall R (0 : Lattice D)) : ℝ) ^ 2 * δ ≤ a) :\n    IsRelFormBounded R (xxzOnSite lam ω) (xxzBallTerm R J12 J3) a := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

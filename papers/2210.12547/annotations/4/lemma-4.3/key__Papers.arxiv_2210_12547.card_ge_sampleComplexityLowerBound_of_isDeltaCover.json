@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.card_ge_sampleComplexityLowerBound_of_isDeltaCover",
+        "module": "Papers.arxiv_2210_12547.CoveringComplexity"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.card_ge_sampleComplexityLowerBound_of_isDeltaCover",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L256-L306"
+          },
+          "snippet": {
+            "line": 256,
+            "text": "theorem card_ge_sampleComplexityLowerBound_of_isDeltaCover {d N : ℕ}\n    {Y : Set (EuclideanSpace ℝ (Fin d))} (hY : IsCompact Y)\n    {yData : Fin N → EuclideanSpace ℝ (Fin d)}\n    {L ε : ℝ} (hL : 0 < L) (hε : 0 < ε)\n    (hcov : IsDeltaCover Y yData (ε / L)) :\n    sampleComplexityLowerBound d\n      (MeasureTheory.volume (Y : Set (EuclideanSpace ℝ (Fin d)))).toReal L ε ≤ (N : ℝ) := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.xxz_nonvacuity_witness",
+        "module": "Papers.arxiv_2508_15907.XXZExample"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.xxz_nonvacuity_witness",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1297-L1334"
+          },
+          "snippet": {
+            "line": 1297,
+            "text": "theorem xxz_nonvacuity_witness :\n    0 < xxzChainDelta ∧\n      xxzChainOmega (site1D 0) = 0 ∧\n      xxzChainOmega (site1D 1) = 1 / 2 ∧\n      xxzChainOmega (site1D 2) = 1 ∧\n      H0 xxzChainH0 xxzChainRegion * V 1 xxzChainV xxzChainRegion ≠\n        V 1 xxzChainV xxzChainRegion * H0 xxzChainH0 xxzChainRegion ∧\n      (∀ x, IsGappedOnSite (xxzChainH0 x)) ∧\n      IsRelFormBounded 1 xxzChainH0 xxzChainV (docA 1 2 1) ∧\n      IsRelFormBounded 1 xxzChainH0 xxzChainV (liA 1 2 1) ∧\n      IsRelFormBounded 1 xxzChainH0 xxzChainV (lpplA 1 2 1) ∧\n      xxzChainSubregion ⊆ xxzChainRegion ∧\n      ({site1D 0} : Finset (Lattice 1)) ⊆ xxzChainSubregion ∧\n      ({site1D 2} : Finset (Lattice 1)) ⊆ xxzChainRegion ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

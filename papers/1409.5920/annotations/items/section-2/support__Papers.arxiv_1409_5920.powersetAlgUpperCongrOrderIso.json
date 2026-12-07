@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 788,
-            "text": "def powersetAlgUpperCongrOrderIso :\n    {θ : ternaryBinLanguage.Congruence (PowersetAlg P) //\n      Congruence.ker (lowerClosureHom P) ≤ θ} ≃o LowerSet P :=\n  (Congruence.surjectiveOrderIso (lowerClosureHom P) (lowerClosureHom_surjective P)).trans\n    (lowerSetAlgCongrOrderIso P).symm",
-            "truncated": false
+            "text": "def powersetAlgUpperCongrOrderIso :\n    {θ : ternaryBinLanguage.Congruence (PowersetAlg P) //\n      Congruence.ker (lowerClosureHom P) ≤ θ} ≃o LowerSet P :=\n  (Congruence.surjectiveOrderIso (lowerClosureHom P) (lowerClosureHom_surjective P)).trans\n    (lowerSetAlgCongrOrderIso P).symm"
           }
         }
       }

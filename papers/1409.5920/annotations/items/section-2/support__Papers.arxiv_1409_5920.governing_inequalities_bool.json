@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 243,
-            "text": "theorem governing_inequalities_bool {D B : Type*} [DistribLattice D] [BooleanAlgebra B] [Finite B]\n    (m : {b : B // IsAtom b} ≃ JoinIrred D) (a b : B) :\n    (boolSharpOp m a b ≤ boolDollarOp m a b ∧ boolDollarOp m a b ≤ a ⊔ b) ∧\n      (boolSharpOp m a b ≤ a ⊓ b ∧ a ⊓ b ≤ a ⊔ b) :=",
-            "truncated": false
+            "text": "theorem governing_inequalities_bool {D B : Type*} [DistribLattice D] [BooleanAlgebra B] [Finite B]\n    (m : {b : B // IsAtom b} ≃ JoinIrred D) (a b : B) :\n    (boolSharpOp m a b ≤ boolDollarOp m a b ∧ boolDollarOp m a b ≤ a ⊔ b) ∧\n      (boolSharpOp m a b ≤ a ⊓ b ∧ a ⊓ b ≤ a ⊔ b) :="
           }
         }
       }

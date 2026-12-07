@@ -1,0 +1,38 @@
+{
+  "id": "lemma-4.3",
+  "kind": "lemma",
+  "status": "formalized",
+  "note": "GDM's module doc says: “Section 4.1 Lemma 2 & Appendix A (`04_theoretical_understandings.tex:41-43`, `00_main.tex:308-315`, lower bound of sample complexity for `ε / L`-cover): `unitBallVolume`, `unitBallVolume_pos`, `volume_closedBall_euclidean`, `sampleComplexityLowerBound`, `card_ge_sampleComplexityLowerBound_of_isDeltaCover`, `coveringNu…” GDM calls it Lemma 2; this PDF prints it as Lemma 4.3.",
+  "subject": {
+    "location": {
+      "page": 5,
+      "rect": [0.08715, 0.0867, 0.39107, 0.06313]
+    },
+    "title": "Lemma 4.3",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "lemma-4.3@0"
+      }
+    }
+  },
+  "object": {
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.12547/Papers/arxiv_2210_12547/CoveringComplexity.lean"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "actor": "agent",
+        "method": "GDM module doc listing as Lemma 2, which this PDF prints as Lemma 4.3 (Claude agents' reading, checked by two more; label)"
+      }
+    }
+  }
+}

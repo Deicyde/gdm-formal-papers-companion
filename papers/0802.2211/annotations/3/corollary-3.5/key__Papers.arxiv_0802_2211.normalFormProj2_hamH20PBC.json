@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Corollary 3.5 (`\\label{C.l.2}`, PBC)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.normalFormProj2_hamH20PBC",
+        "module": "Papers.arxiv_0802_2211.KleinGordonNormalForm"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.normalFormProj2_hamH20PBC",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L305-L311",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/KleinGordonNormalForm.lean"
+          },
+          "snippet": {
+            "line": 305,
+            "text": "theorem normalFormProj2_hamH20PBC {N : ℕ} {s σ : ℝ} (α β : ℝ) (z : PhaseSpace N s σ) :\n    normalFormProj2 (hamH20PBC α β) z = hamZ0 α β z := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

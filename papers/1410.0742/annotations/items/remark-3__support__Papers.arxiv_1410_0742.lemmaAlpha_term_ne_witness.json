@@ -1,0 +1,55 @@
+{
+  "id": "remark-3",
+  "kind": "remark",
+  "note": "GDM's docstring says: “…(3) (`lemmaAlpha_oh1`) are not equal in general (Remark 3, `main.tex:224-226`): at `(n, k, r, α, s, q) = (2, 1, 1, 1, 0, 2)` they evaluate to `4 ≠ 2`.”",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.07081, 0.19108, 0.85839, 0.03451]
+      },
+      "title": "Remark 3",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "remark-3@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.lemmaAlpha_term_ne_witness",
+        "module": "Papers.arxiv_1410_0742.BellIdentities"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.lemmaAlpha_term_ne_witness",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L89-L122",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/BellIdentities.lean"
+          },
+          "snippet": {
+            "line": 89,
+            "text": "theorem lemmaAlpha_term_ne_witness :\n    let n : ℕ := 2\n    let k : ℕ := 1\n    let r : ℕ := 1\n    let α : ℝ := 1\n    let s : ℝ := 0\n    let q : ℝ := 2\n    (q ^ (α * (r : ℝ)) * QAnalogue.qBinom (q ^ s) n r * genStirling s q r k *\n        ∏ i ∈ Finset.range (n - r), Real.qBracket q (α + s * (i : ℝ))) ≠\n      (q ^ (α * (k : ℝ)) * genStirling s q n r * QAnalogue.qBinom (q ^ (s - 1)) r k *\n        ∏ i ∈ Finset.range (r - k), Real.qBracket q (α + (i : ℝ) * (s - 1))) ∧\n    ∃ (n' k' r' : ℕ) (α' s' q' : ℝ), 0 < q' ∧ q' ≠ 1 ∧ k' ≤ n' ∧ r' ≤ n' ∧\n      (q' ^ (α' * (r' : ℝ)) * QAnalogue.qBinom (q' ^ s') n' r' * genStirling s' q' r' k' *\n        ∏ i ∈ Finset.range (n' - r'), Real.qBracket q' (α' + s' * (i : ℝ))) ≠\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

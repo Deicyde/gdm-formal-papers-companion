@@ -6,12 +6,10 @@
         "declaration": "Papers.arxiv_1808_03157.sum_pow_sub_ge_or_sum_prod_ge",
         "module": "Papers.arxiv_1808_03157.TechnicalLemmas"
       },
-      "role": "support",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "Papers.arxiv_1808_03157.sum_pow_sub_ge_or_sum_prod_ge",
-            "kind": "theorem"
+            "id": "Papers.arxiv_1808_03157.sum_pow_sub_ge_or_sum_prod_ge"
           },
           "destination": {
             "fragment": "L668-L685",
@@ -19,18 +17,10 @@
           },
           "snippet": {
             "line": 668,
-            "text": "theorem sum_pow_sub_ge_or_sum_prod_ge {ι : Type*} {J : Finset ι} {k : ℕ} (hk : 1 ≤ k)\n    {t : ℝ} {e : ι → Fin k → ℝ} (he : ∀ j ∈ J, ∀ i, 0 ≤ e j i ∧ e j i ≤ t) :\n    (t / 2) ^ k * (k : ℝ) * (#J : ℝ) ≤ ∑ j ∈ J, ∑ i : Fin k, (t - e j i) ^ k ∨\n      (t / 2) ^ k * (#J : ℝ) ≤ ∑ j ∈ J, ∏ i : Fin k, e j i := by",
-            "truncated": false
+            "text": "theorem sum_pow_sub_ge_or_sum_prod_ge {ι : Type*} {J : Finset ι} {k : ℕ} (hk : 1 ≤ k)\n    {t : ℝ} {e : ι → Fin k → ℝ} (he : ∀ j ∈ J, ∀ i, 0 ≤ e j i ∧ e j i ≤ t) :\n    (t / 2) ^ k * (k : ℝ) * (#J : ℝ) ≤ ∑ j ∈ J, ∑ i : Fin k, (t - e j i) ^ k ∨\n      (t / 2) ^ k * (#J : ℝ) ≤ ∑ j ∈ J, ∏ i : Fin k, e j i := by"
           }
         }
       }
     }
-  ],
-  "extensions": {
-    "org.mathlib-initiative.formal-companion.overlay": {
-      "provenance": {
-        "method": "GDM module doc listing; box by printed label (section heading)"
-      }
-    }
-  }
+  ]
 }

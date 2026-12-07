@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 948,
-            "text": "noncomputable def boolAtomAlgEquivDistribAlgOfComplemented [ComplementedLattice D] :\n    BoolAtomAlg m ≃[ternaryBinLanguage] DistribAlg D :=\n  mkTernaryEquiv (Equiv.ofBijective (quotientHom m) (quotientHom_bijective_of_complemented m))\n    (map_algSharp (quotientHom m))\n    (map_algDollar (quotientHom m))\n    (map_algJoin (quotientHom m))",
-            "truncated": false
+            "text": "noncomputable def boolAtomAlgEquivDistribAlgOfComplemented [ComplementedLattice D] :\n    BoolAtomAlg m ≃[ternaryBinLanguage] DistribAlg D :=\n  mkTernaryEquiv (Equiv.ofBijective (quotientHom m) (quotientHom_bijective_of_complemented m))\n    (map_algSharp (quotientHom m))\n    (map_algDollar (quotientHom m))\n    (map_algJoin (quotientHom m))"
           }
         }
       }

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.se2HomMatrixHom",
+        "module": "Papers.arxiv_2410_15201.RollingDisk"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.se2HomMatrixHom",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L240-L249"
+          },
+          "snippet": {
+            "line": 240,
+            "text": "noncomputable def se2HomMatrixHom : SE2Cover →* Matrix.GeneralLinearGroup (Fin 3) ℝ where\n  toFun g := Matrix.GeneralLinearGroup.mkOfDetNeZero (se2HomMatrix g) (by simp)\n  map_one' := by\n    apply Units.ext\n    rw [Units.val_one]\n    exact se2HomMatrix_one\n  map_mul' g₁ g₂ := by\n    apply Units.ext\n    rw [Units.val_mul]\n    exact se2HomMatrix_mul g₁ g₂"
+          }
+        }
+      }
+    }
+  ]
+}

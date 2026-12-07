@@ -6,7 +6,6 @@
         "declaration": "Papers.arxiv_0910_1623.modBpdnLInfFactor_empty_unknown",
         "module": "Papers.arxiv_0910_1623.BpdnComparison"
       },
-      "role": "support",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
@@ -19,18 +18,10 @@
           },
           "snippet": {
             "line": 276,
-            "text": "theorem modBpdnLInfFactor_empty_unknown [Fintype I] [DecidableEq I] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T : Finset J) :\n    modBpdnLInfFactor A T ∅ = 0 := by",
-            "truncated": false
+            "text": "theorem modBpdnLInfFactor_empty_unknown [Fintype I] [DecidableEq I] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T : Finset J) :\n    modBpdnLInfFactor A T ∅ = 0 := by"
           }
         }
       }
     }
-  ],
-  "extensions": {
-    "org.mathlib-initiative.formal-companion.overlay": {
-      "provenance": {
-        "method": "GDM module doc listing; box by printed label (subsection heading)"
-      }
-    }
-  }
+  ]
 }

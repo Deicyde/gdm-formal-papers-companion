@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 5.1 (``, ``): `subpCoeffA`, `subpCoeffB`, `subpCoeffC`, `phiSubp`, `slpmmSubObj_eq_alpha_mul_phiSubp_add`, `strongConvexOn_phiSubp`, `lipschitzWith_phiSubpGrad`, `phiSubp_eq_sInf_qp`, `isMinOn_phiSubp_iff_isMinOn_qp`, `phiSubpStationaryOne`, `phiSubpGrad_phiSubpStationaryOne_eq_zero`, `isMinOn_phiSubp_one_of_m…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.phiSubpStationaryOne",
+        "module": "Papers.arxiv_2106_11577.Subproblem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.phiSubpStationaryOne",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L506-L509",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/Subproblem.lean"
+          },
+          "snippet": {
+            "line": 506,
+            "text": "noncomputable def phiSubpStationaryOne (a₁ : EuclideanSpace ℝ (Fin n)) (b₁ : ℝ)\n    (c : EuclideanSpace ℝ (Fin n)) : EuclideanSpace ℝ (Fin n) :=\n  if -⟪a₁, c⟫_ℝ + b₁ ≤ 0 then -c\n  else -(b₁ • a₁ + c) + (⟪a₁, b₁ • a₁ + c⟫_ℝ / (1 + ‖a₁‖ ^ 2)) • a₁"
+          }
+        }
+      }
+    }
+  ]
+}

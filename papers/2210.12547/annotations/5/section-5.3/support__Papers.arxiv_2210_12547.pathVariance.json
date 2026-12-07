@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.pathVariance",
+        "module": "Papers.arxiv_2210_12547.Applications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.pathVariance",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L448-L450"
+          },
+          "snippet": {
+            "line": 448,
+            "text": "def pathVariance {V : Type*} [DecidableEq V] {G : SimpleGraph V} {s t : V}\n    (p : G.Walk s t) (σSq : G.edgeSet → ℝ≥0) : ℝ≥0 :=\n  ∑ e ∈ pathEdgeFinset p, σSq e"
+          }
+        }
+      }
+    }
+  ]
+}

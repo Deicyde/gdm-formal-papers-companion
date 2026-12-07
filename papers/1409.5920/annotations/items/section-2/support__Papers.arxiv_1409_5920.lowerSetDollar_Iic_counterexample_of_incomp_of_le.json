@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 333,
-            "text": "theorem lowerSetDollar_Iic_counterexample_of_incomp_of_le {x y z : P} (hyz : Incomp y z)\n    (hxy : x ≤ y) (hxz : x ≤ z) :\n    lowerSetDollar (lowerSetDollar (LowerSet.Iic x) (LowerSet.Iic y)) (LowerSet.Iic z) =\n        LowerSet.Iic x ∧\n      LowerSet.Iic x ≠ (⊥ : LowerSet P) ∧\n      lowerSetDollar (LowerSet.Iic x) (lowerSetDollar (LowerSet.Iic y) (LowerSet.Iic z)) = ⊥ ∧\n      lowerSetDollar (LowerSet.Iic y) (LowerSet.Iic z) = ⊥ ∧\n      (⊥ : LowerSet P) < LowerSet.Iic x ∧\n      LowerSet.Iic x ≤ LowerSet.Iic y ⊓ LowerSet.Iic z := by",
-            "truncated": false
+            "text": "theorem lowerSetDollar_Iic_counterexample_of_incomp_of_le {x y z : P} (hyz : Incomp y z)\n    (hxy : x ≤ y) (hxz : x ≤ z) :\n    lowerSetDollar (lowerSetDollar (LowerSet.Iic x) (LowerSet.Iic y)) (LowerSet.Iic z) =\n        LowerSet.Iic x ∧\n      LowerSet.Iic x ≠ (⊥ : LowerSet P) ∧\n      lowerSetDollar (LowerSet.Iic x) (lowerSetDollar (LowerSet.Iic y) (LowerSet.Iic z)) = ⊥ ∧\n      lowerSetDollar (LowerSet.Iic y) (LowerSet.Iic z) = ⊥ ∧\n      (⊥ : LowerSet P) < LowerSet.Iic x ∧\n      LowerSet.Iic x ≤ LowerSet.Iic y ⊓ LowerSet.Iic z := by"
           }
         }
       }

@@ -19,8 +19,7 @@
           },
           "snippet": {
             "line": 404,
-            "text": "def IsEpsRegular (G : SimpleGraph V) [DecidableRel G.Adj] (ε : ℝ) (U W : Finset V) : Prop :=\n  ∀ ⦃U' : Finset V⦄, U' ⊆ U → ∀ ⦃W' : Finset V⦄, W' ⊆ W →\n    ε * (#U : ℝ) ≤ (#U' : ℝ) → ε * (#W : ℝ) ≤ (#W' : ℝ) →\n    |(G.edgeDensity U' W' : ℝ) - (G.edgeDensity U W : ℝ)| ≤ ε",
-            "truncated": false
+            "text": "def IsEpsRegular (G : SimpleGraph V) [DecidableRel G.Adj] (ε : ℝ) (U W : Finset V) : Prop :=\n  ∀ ⦃U' : Finset V⦄, U' ⊆ U → ∀ ⦃W' : Finset V⦄, W' ⊆ W →\n    ε * (#U : ℝ) ≤ (#U' : ℝ) → ε * (#W : ℝ) ≤ (#W' : ℝ) →\n    |(G.edgeDensity U' W' : ℝ) - (G.edgeDensity U W : ℝ)| ≤ ε"
           }
         }
       }

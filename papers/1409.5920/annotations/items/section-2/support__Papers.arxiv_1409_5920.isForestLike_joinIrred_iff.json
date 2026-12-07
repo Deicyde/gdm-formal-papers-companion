@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 202,
-            "text": "theorem isForestLike_joinIrred_iff {D : Type*} [Lattice D] :\n    IsForestLike (JoinIrred D) ↔\n      ¬ ∃ x y z : JoinIrred D, Incomp y z ∧ (x : D) ≤ (y : D) ⊓ (z : D) := by",
-            "truncated": false
+            "text": "theorem isForestLike_joinIrred_iff {D : Type*} [Lattice D] :\n    IsForestLike (JoinIrred D) ↔\n      ¬ ∃ x y z : JoinIrred D, Incomp y z ∧ (x : D) ≤ (y : D) ⊓ (z : D) := by"
           }
         }
       }

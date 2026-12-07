@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.quasiVelLagrangian",
+        "module": "Papers.arxiv_2410_15201.HamelFormalism"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.quasiVelLagrangian",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L658-L660"
+          },
+          "snippet": {
+            "line": 658,
+            "text": "def quasiVelLagrangian (l_ξ : Er × Eg × Er × Eg → ℝ)\n    (𝒜 : Er × Eg → (Er →L[ℝ] Eg)) (z : Er × Eg × Er × Eg) : ℝ :=\n  l_ξ (z.1, z.2.1, z.2.2.1, z.2.2.2 - 𝒜 (z.1, z.2.1) z.2.2.1)"
+          }
+        }
+      }
+    }
+  ]
+}

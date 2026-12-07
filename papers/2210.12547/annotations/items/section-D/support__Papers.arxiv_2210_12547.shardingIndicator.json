@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.shardingIndicator",
+        "module": "Papers.arxiv_2210_12547.Applications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.shardingIndicator",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L125-L127"
+          },
+          "snippet": {
+            "line": 125,
+            "text": "noncomputable def shardingIndicator {T D : ℕ} (α : Fin T → Fin D) :\n    EuclideanSpace ℝ (Fin T × Fin D) :=\n  WithLp.toLp 2 (fun p : Fin T × Fin D ↦ if α p.1 = p.2 then 1 else 0)"
+          }
+        }
+      }
+    }
+  ]
+}

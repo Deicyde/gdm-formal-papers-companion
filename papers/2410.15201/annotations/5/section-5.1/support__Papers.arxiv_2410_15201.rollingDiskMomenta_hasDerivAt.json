@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.rollingDiskMomenta_hasDerivAt",
+        "module": "Papers.arxiv_2410_15201.RollingDisk"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.rollingDiskMomenta_hasDerivAt",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L588-L638"
+          },
+          "snippet": {
+            "line": 588,
+            "text": "theorem rollingDiskMomenta_hasDerivAt {R I J m : ℝ} {q v a : ℝ → Fin 4 → ℝ} {t : ℝ}\n    (hq : HasDerivAt q (v t) t)\n    (hv : HasDerivAt v (a t) t)\n    (ha0 : a t 0 = 0)\n    (ha1 : a t 1 = 0)\n    (hv2 : v t 2 = R * Real.cos (q t 1) * v t 0)\n    (hv3 : v t 3 = R * Real.sin (q t 1) * v t 0)\n    (ha2 : a t 2 = -R * Real.sin (q t 1) * v t 1 * v t 0)\n    (ha3 : a t 3 = R * Real.cos (q t 1) * v t 1 * v t 0) :\n    let p := fun s ↦ rollingDiskMomenta I J m (q s) (v s 0) (se2BodyVelocity (q s) (v s))\n    HasDerivAt (fun s ↦ p s 0) 0 t ∧\n      HasDerivAt (fun s ↦ p s 1) (q t 3 * v t 1 * p t 3 + q t 2 * v t 1 * p t 2) t ∧\n      HasDerivAt (fun s ↦ p s 2) (-v t 1 * p t 3) t ∧\n      HasDerivAt (fun s ↦ p s 3) (v t 1 * p t 2) t := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…scillatory Duhamel integration-by-parts constant `K_osc` for DBC Lemma 4.1 across `1 / 2 < s < 5 / 2`.” GDM's correspondence table lists it as: `Lemma 4.1` (PBC & DBC). GDM's formalization note: **Sobolev index shift in `Lemma 4.1`** (`BambusiCaratiPenati.tex:1719–1753` `Lemma 4.1`, `arXiv:0802.2211v1`): The unnumbered `eqnarray*` at `BambusiCaratiPenati.tex:1747–1753` in the proof of Lemma `4.1` bounds `‖X_{Z_r}(ψ^a)‖_{s,0}` via Corollary `3.5` (`(3.75)`) at `s₁ = 1` on `ψ^a ∈ H^{s + 1, 0}`, which requires `s + 1 < 5 / 2`, i.e. `s < 3 / 2` (as `oddStepSq` leaves `H^{r,0}` for `r ≥ 5/2`). Lemma `4.1` and Theorem `2.1` DBC are proved across the full stated range `1 / 2 < s < 5 / 2` by replacing that step with Duhamel integration by parts in time against the dispersive phase `1 - ω_k` (`NLSLemma41DBC.lean`). Verified in `Papers.arxiv_0802_2211.erratum_09_lemma_4_1_sobolev_shift_range`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.dbcDuhamelOscConst",
+        "module": "Papers.arxiv_0802_2211.NLSLemma41DBC"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.dbcDuhamelOscConst",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L109-L116",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/NLSLemma41DBC.lean"
+          },
+          "snippet": {
+            "line": 109,
+            "text": "def dbcDuhamelOscConst (s a α β T B_φ : ℝ) : ℝ :=\n  let r₀ : ℝ := max (9 / 4 : ℝ) s\n  let Q_zr : ℝ := quarticRemDBCConst r₀ (r₀ - 3 / 4) a α β\n  let K_u : ℝ := Real.sqrt 2 * restrictConst r₀ * B_φ\n  let D_φ : ℝ := (1 / 2 : ℝ) * B_φ +\n    |nlsGamma a α β| * ((2 * Real.pi)⁻¹ * mulAnalyticConst (s + 4) (s + 4) ^ 2 * B_φ ^ 3)\n  let K_u' : ℝ := a * (Real.sqrt 2 * restrictConst r₀ * D_φ)\n  (spectralGapConst a)⁻¹ * (2 * Q_zr * K_u ^ 3 + 3 * Q_zr * K_u' * K_u ^ 2 * T)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Local perturbations perturb locally (`thm:LPPL`, `arXiv:2508.15907v1`, Section 4)” GDM's correspondence table lists it as: §4 `thm:LPPL`, `lem:LPPL-split-two-clusters`, LPPL swap.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.thm_LPPL",
+        "module": "Papers.arxiv_2508_15907.LPPL"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.thm_LPPL",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1339-L1361"
+          },
+          "snippet": {
+            "line": 1339,
+            "text": "theorem thm_LPPL (D q R : ℕ) [NeZero q] :\n    ∃ a ∈ Set.Ioo (0 : ℝ) 1, ∃ C₁ > (0 : ℝ), ∃ C₂ > (0 : ℝ), ∃ ξ > (0 : ℝ),\n      ∀ (Λ : Finset (Lattice D))\n        (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n        (v : (x : Lattice D) → LocalAlg (latticeBall R x) q)\n        (hh : ∀ x, IsGappedOnSite (h x))\n        (hfb : IsRelFormBounded R h v a)\n        (X : Finset (Lattice D)) (hX : X ⊆ Λ), IsRConnected R X →\n      ∀ (W : LocalAlg X q) (hW : W.IsHermitian)\n        (β : ℝ), 0 ≤ β →\n      ∀ (Y : Finset (Lattice D)) (hY : Y ⊆ Λ), IsRConnected R Y →\n      ∀ (B : LocalAlg Y q),\n        ‖gibbsExp R h v Λ (isHermitian_H (fun x ↦ (hh x).isHermitian) hfb.isHermitian Λ) β\n            (TauCeti.QuantumSpin.inclusion hY B) -\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

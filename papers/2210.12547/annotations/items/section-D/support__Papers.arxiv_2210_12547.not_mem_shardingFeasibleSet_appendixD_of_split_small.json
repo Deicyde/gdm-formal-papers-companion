@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.not_mem_shardingFeasibleSet_appendixD_of_split_small",
+        "module": "Papers.arxiv_2210_12547.Applications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.not_mem_shardingFeasibleSet_appendixD_of_split_small",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L211-L223"
+          },
+          "snippet": {
+            "line": 211,
+            "text": "theorem not_mem_shardingFeasibleSet_appendixD_of_split_small :\n    ∀ x ∈ shardingFeasibleSet (D := 2) ![1, 1, 2] 2, ¬ (x (0, 0) = 1 ∧ x (1, 1) = 1) := by"
+          }
+        }
+      }
+    }
+  ]
+}

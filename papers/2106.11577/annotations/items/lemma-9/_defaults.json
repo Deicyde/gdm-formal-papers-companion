@@ -3,7 +3,16 @@
   "kind": "lemma",
   "note": "GDM's module doc says: “Section 4, Lemma 9 (``) and Lemma 10 (``): `MeasureTheory.Supermartingale.measureReal_ge_le_exp_add_sum_bad`, `dualInnerProcess`, `supermartingale_dualInnerProcess`, `measureReal_dualInnerProcess_ge_le` (generalized from `1 ≤ t` to all `t : ℕ`).” GDM's correspondence table lists it as: Lemma 9 (``) & Lemma 10 (``).",
   "subject": {
-    "title": "Lemma 9"
+    "location": {
+      "page": 19,
+      "rect": [0.11438, 0.22896, 0.77124, 0.14562]
+    },
+    "title": "Lemma 9",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "lemma-9@0"
+      }
+    }
   },
   "object": {
     "role": "support",
@@ -18,7 +27,7 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [18, 19]
+        "physical": [19]
       },
       "provenance": {
         "method": "GDM module doc listing; box by printed label (label)"

@@ -19,8 +19,7 @@
           },
           "snippet": {
             "line": 150,
-            "text": "theorem genBookGraph_zero_isContained_of_le_card {V : Type*} [Fintype V] (G : SimpleGraph V)\n    {n : ℕ} (hn : n ≤ Fintype.card V) :\n    genBookGraph 0 n ⊑ G := by",
-            "truncated": false
+            "text": "theorem genBookGraph_zero_isContained_of_le_card {V : Type*} [Fintype V] (G : SimpleGraph V)\n    {n : ℕ} (hn : n ≤ Fintype.card V) :\n    genBookGraph 0 n ⊑ G := by"
           }
         }
       }

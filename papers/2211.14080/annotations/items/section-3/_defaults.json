@@ -1,6 +1,7 @@
 {
   "id": "section-3",
   "kind": "section",
+  "note": "GDM's README table says: “Sec. 3 boundary & complementarity checks (lines 317–417)”",
   "subject": {
     "location": {
       "page": 5,
@@ -14,8 +15,15 @@
     }
   },
   "object": {
+    "role": "key",
     "extensions": {
       "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2211.14080/Papers/arxiv_2211_14080/ErrataDisproofs.lean"
+        },
         "snippet": {
           "truncated": false
         }

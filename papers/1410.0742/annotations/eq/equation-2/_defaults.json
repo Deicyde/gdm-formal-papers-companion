@@ -4,7 +4,7 @@
   "subject": {
     "location": {
       "page": 4,
-      "rect": [0.07516, 0.08165, 0.84967, 0.03283]
+      "rect": [0.07081, 0.4899, 0.85839, 0.05219]
     },
     "title": "(2)",
     "extensions": {
@@ -14,7 +14,14 @@
     }
   },
   "object": {
-    "role": "support"
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        }
+      }
+    }
   },
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {

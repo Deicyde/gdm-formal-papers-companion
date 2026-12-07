@@ -19,8 +19,7 @@
           },
           "snippet": {
             "line": 344,
-            "text": "theorem genBookGraph_isContained_iff_exists_isNClique {G : SimpleGraph V} [DecidableRel G.Adj]\n    {k n : ℕ} :\n    genBookGraph k n ⊑ G ↔ ∃ S : Finset V, G.IsNClique k S ∧ n ≤ #(cliqueExtFinset G S) := by",
-            "truncated": false
+            "text": "theorem genBookGraph_isContained_iff_exists_isNClique {G : SimpleGraph V} [DecidableRel G.Adj]\n    {k n : ℕ} :\n    genBookGraph k n ⊑ G ↔ ∃ S : Finset V, G.IsNClique k S ∧ n ≤ #(cliqueExtFinset G S) := by"
           }
         }
       }

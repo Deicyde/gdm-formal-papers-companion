@@ -6,30 +6,20 @@
         "declaration": "Papers.arxiv_0910_1623.modBpdnLInfFactor_empty_unknown",
         "module": "Papers.arxiv_0910_1623.BpdnComparison"
       },
-      "role": "key",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "Papers.arxiv_0910_1623.modBpdnLInfFactor_empty_unknown",
-            "kind": "theorem"
+            "id": "Papers.arxiv_0910_1623.modBpdnLInfFactor_empty_unknown"
           },
           "destination": {
             "fragment": "L276-L280"
           },
           "snippet": {
             "line": 276,
-            "text": "theorem modBpdnLInfFactor_empty_unknown [Fintype I] [DecidableEq I] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T : Finset J) :\n    modBpdnLInfFactor A T ∅ = 0 := by",
-            "truncated": false
+            "text": "theorem modBpdnLInfFactor_empty_unknown [Fintype I] [DecidableEq I] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T : Finset J) :\n    modBpdnLInfFactor A T ∅ = 0 := by"
           }
         }
       }
     }
-  ],
-  "extensions": {
-    "org.mathlib-initiative.formal-companion.overlay": {
-      "provenance": {
-        "method": "GDM docstring label; box by printed label (section heading)"
-      }
-    }
-  }
+  ]
 }

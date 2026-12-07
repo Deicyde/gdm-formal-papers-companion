@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.appendixD_sharding_stall",
+        "module": "Papers.arxiv_2210_12547.Applications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.appendixD_sharding_stall",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L229-L238"
+          },
+          "snippet": {
+            "line": 229,
+            "text": "theorem appendixD_sharding_stall :\n    (shardingFeasibleSet (D := 2) ![1, 1, 2] 2).Nonempty ∧\n      (∃ g, IsSurrogateOptimizer (shardingFeasibleSet (D := 2) ![1, 1, 2] 2) g ∧\n        ∀ c, g c ∈ shardingFeasibleSet (D := 2) ![1, 1, 2] 2) ∧\n      (∀ x ∈ shardingFeasibleSet (D := 2) ![1, 1, 2] 2, ¬ (x (0, 0) = 1 ∧ x (1, 1) = 1)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

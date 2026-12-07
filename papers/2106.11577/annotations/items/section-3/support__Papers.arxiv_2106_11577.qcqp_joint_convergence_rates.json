@@ -1,5 +1,4 @@
 {
-  "note": "GDM's module doc says: “Section 3 (``), Section 4 (``, ``), and Section 5.3: `qcqp_joint_convergence_rates`, `exists_qcqp_joint_convergence_witness`.”",
   "object": [
     {
       "location": {
@@ -9,17 +8,14 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "Papers.arxiv_2106_11577.qcqp_joint_convergence_rates",
-            "kind": "theorem"
+            "id": "Papers.arxiv_2106_11577.qcqp_joint_convergence_rates"
           },
           "destination": {
-            "fragment": "L517-L591",
-            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/Witnesses.lean"
+            "fragment": "L517-L591"
           },
           "snippet": {
             "line": 517,
-            "text": "theorem qcqp_joint_convergence_rates :\n    qcqpPoint ∈ qcqpSet ∧\n    qcqpF qcqpPoint true ≠ qcqpF qcqpPoint false ∧\n    qcqpG qcqpPoint true ≠ qcqpG qcqpPoint false ∧\n    IsOptimal qcqpSet qcqpNoiseMeasure qcqpF qcqpG 0 ∧\n    (∀ K : ℕ, 1 ≤ K → ∀ i : Fin 2,\n      ∫ ω, (gVec qcqpNoiseMeasure qcqpG (slpmmAvg qcqpSet qcqpG qcqpV0 qcqpV\n          (1 / Real.sqrt (K : ℝ)) (Real.sqrt (K : ℝ)) 0 qcqpSample K ω)).ofLp i\n        ∂qcqpSampleMeasure ≤\n        ((1 + Real.sqrt ((2 : ℕ) : ℝ) * (2 : ℝ) ^ 2) * kappaBar 2 3 2 2 1 2 + 2 * 2) /\n            Real.sqrt (K : ℝ) +\n          ((1 + Real.sqrt ((2 : ℕ) : ℝ) * (2 : ℝ) ^ 2) * kappa2 2 3 2 1 2 +\n            Real.sqrt ((2 : ℕ) : ℝ) * 3 * (2 : ℝ) ^ 2) / (K : ℝ)) ∧\n    (∀ K : ℕ, 1 ≤ K →\n  …",
-            "truncated": true
+            "text": "theorem qcqp_joint_convergence_rates :\n    qcqpPoint ∈ qcqpSet ∧\n    qcqpF qcqpPoint true ≠ qcqpF qcqpPoint false ∧\n    qcqpG qcqpPoint true ≠ qcqpG qcqpPoint false ∧\n    IsOptimal qcqpSet qcqpNoiseMeasure qcqpF qcqpG 0 ∧\n    (∀ K : ℕ, 1 ≤ K → ∀ i : Fin 2,\n      ∫ ω, (gVec qcqpNoiseMeasure qcqpG (slpmmAvg qcqpSet qcqpG qcqpV0 qcqpV\n          (1 / Real.sqrt (K : ℝ)) (Real.sqrt (K : ℝ)) 0 qcqpSample K ω)).ofLp i\n        ∂qcqpSampleMeasure ≤\n        ((1 + Real.sqrt ((2 : ℕ) : ℝ) * (2 : ℝ) ^ 2) * kappaBar 2 3 2 2 1 2 + 2 * 2) /\n            Real.sqrt (K : ℝ) +\n          ((1 + Real.sqrt ((2 : ℕ) : ℝ) * (2 : ℝ) ^ 2) * kappa2 2 3 2 1 2 +\n            Real.sqrt ((2 : ℕ) : ℝ) * 3 * (2 : ℝ) ^ 2) / (K : ℝ)) ∧\n    (∀ K : ℕ, 1 ≤ K →\n  …"
           }
         }
       }

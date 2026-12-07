@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Exact splitting `birkhoffNormalForm = hamZ0 + hamZrPBC` (`Corollary 3.5`, PBC)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.birkhoffNormalForm_PBC_eq_add",
+        "module": "Papers.arxiv_0802_2211.KleinGordonNormalForm"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.birkhoffNormalForm_PBC_eq_add",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L383-L401",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/KleinGordonNormalForm.lean"
+          },
+          "snippet": {
+            "line": 383,
+            "text": "theorem birkhoffNormalForm_PBC_eq_add {N : ℕ} {s σ a : ℝ} (ha0 : 0 ≤ a) (ha1 : a < 1 / 3)\n    (α β : ℝ) (z : PhaseSpace N s σ) :\n    birkhoffNormalForm ha0 ha1 (fun w ↦ hamH2 β (fromRescaledFourier N s σ a ha0 w))\n        ((isHomogHamClass_hamH1PBC N s σ α).comp_clm\n          (fromRescaledFourier N s σ a ha0).toLinearMap.toContinuousLinearMap) z =\n      hamZ0 α β z + hamZrPBC ha0 ha1 α β z := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “§4 `thm:LPPL`, `lem:LPPL-split-two-clusters`, LPPL swap”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.thm_LPPL_swap_cancel",
+        "module": "Papers.arxiv_2508_15907.LPPL"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.thm_LPPL_swap_cancel",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L351-L477"
+          },
+          "snippet": {
+            "line": 351,
+            "text": "theorem thm_LPPL_swap_cancel (R : ℕ) (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n    (v : (x : Lattice D) → LocalAlg (latticeBall R x) q) (β : ℝ)\n    (Λ X Y : Finset (Lattice D)) (hXconn : IsRConnected R X) (hYconn : IsRConnected R Y)\n    (W : LocalAlg X q) (B : LocalAlg Y q) :\n    ∑ p ∈ ((regionInterior R Λ).powerset.attach ×ˢ (regionInterior R Λ).powerset.attach).filter\n        (fun p ↦ ¬ InSameSupercluster R (p.1.1 ∪ p.2.1 ∪ X ∪ Y) X Y),\n        obsConfigWeight R h v β Λ p.1.1 Y (Finset.mem_powerset.mp p.1.2) B *\n          configWeightTilde R h v β W Λ p.2.1 (Finset.mem_powerset.mp p.2.2) =\n      ∑ p ∈ ((regionInterior R Λ).powerset.attach ×ˢ (regionInterior R Λ).powerset.attach).filter\n          (fun p ↦ ¬ InSameSupercluster R (p.1.1 ∪ p.2.1 ∪ X ∪ Y) X Y),\n          obsConfigWeightTilde R h v β W Λ p.1.1 Y (Finset.mem_powerset.mp p.1.2) B *\n            configWeight R h v β Λ p.2.1 (Finset.mem_powerset.mp p.2.2) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

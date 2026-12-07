@@ -14,13 +14,11 @@
             "kind": "theorem"
           },
           "destination": {
-            "fragment": "L367-L379",
-            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/TeichmullerTwist.lean"
+            "fragment": "L367-L379"
           },
           "snippet": {
             "line": 367,
-            "text": "theorem odd_twistedConductor {p : ℕ} [hp : Fact p.Prime] (hp2 : p ≠ 2) {K : Type*} [NormedField K]\n    [NormedAlgebra ℚ_[p] K] {f : ℕ} (hf : Odd f) (χ : DirichletCharacter K f) (n : ℕ) :\n    Odd (twistedConductor p χ n) := by",
-            "truncated": false
+            "text": "theorem odd_twistedConductor {p : ℕ} [hp : Fact p.Prime] (hp2 : p ≠ 2) {K : Type*} [NormedField K]\n    [NormedAlgebra ℚ_[p] K] {f : ℕ} (hf : Odd f) (χ : DirichletCharacter K f) (n : ℕ) :\n    Odd (twistedConductor p χ n) := by"
           }
         }
       }

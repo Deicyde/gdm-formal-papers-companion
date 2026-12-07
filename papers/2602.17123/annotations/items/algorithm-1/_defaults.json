@@ -1,7 +1,6 @@
 {
   "id": "algorithm-1",
   "kind": "algorithm",
-  "status": "formalized",
   "subject": {
     "location": {
       "page": 8,
@@ -11,6 +10,16 @@
     "extensions": {
       "org.mathlib-initiative.formal-companion.overlay": {
         "region": "algorithm-1@0"
+      }
+    }
+  },
+  "object": {
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        }
       }
     }
   },

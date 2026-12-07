@@ -1,14 +1,14 @@
 {
   "work": "google-deepmind/formal-papers-2008/arxiv/0802.2211",
   "commit": "0319a094e77d232d07b5d01ed3e122f28b26605b",
-  "arxiv": "0802.2211v1",
+  "arxiv": "0802.2211v2",
   "title": "Boundary effects on the dynamics of chains of coupled oscillators",
   "pdf": {
-    "sha256": "9a2ad28fd30effd4d630ca3095ff7ef10ec252b26789c93811ec61577fa3c3ca",
-    "bytes": 277478,
-    "pages": 27
+    "sha256": "90170a579a620bf1b10f4d35527ad62314ff9f8ef8cee99a7a70ddbb36bf7af2",
+    "bytes": 690938,
+    "pages": 30
   },
-  "records": 217,
+  "records": 260,
   "items": [
     {
       "item": "Corollary 3.3",
@@ -17,7 +17,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        21
+        17
       ]
     },
     {
@@ -27,7 +27,6 @@
       "placed": true,
       "method": "label",
       "pages": [
-        21,
         22
       ]
     },
@@ -35,7 +34,11 @@
       "item": "Corollary 3.5",
       "key": 6,
       "support": 5,
-      "placed": false
+      "placed": true,
+      "method": "label",
+      "pages": [
+        22
+      ]
     },
     {
       "item": "Lemma 3.1",
@@ -44,7 +47,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        13
+        12
       ]
     },
     {
@@ -54,7 +57,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        13
+        12
       ]
     },
     {
@@ -64,7 +67,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        14
+        13
       ]
     },
     {
@@ -84,7 +87,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        18
+        17
       ]
     },
     {
@@ -94,7 +97,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        18
+        20
       ]
     },
     {
@@ -104,20 +107,28 @@
       "placed": true,
       "method": "label",
       "pages": [
-        20
+        21
       ]
     },
     {
       "item": "Lemma 4.1",
       "key": 6,
       "support": 8,
-      "placed": false
+      "placed": true,
+      "method": "label",
+      "pages": [
+        23
+      ]
     },
     {
       "item": "Lemma 4.2",
       "key": 9,
       "support": 8,
-      "placed": false
+      "placed": true,
+      "method": "label",
+      "pages": [
+        24
+      ]
     },
     {
       "item": "Lemma A.1",
@@ -126,7 +137,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        23
+        26
       ]
     },
     {
@@ -136,7 +147,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        24
+        27
       ]
     },
     {
@@ -146,7 +157,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        25
+        27
       ]
     },
     {
@@ -156,7 +167,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        4
+        3
       ]
     },
     {
@@ -176,7 +187,8 @@
       "placed": true,
       "method": "label",
       "pages": [
-        13
+        9,
+        10
       ]
     },
     {
@@ -186,7 +198,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        17
+        15
       ]
     },
     {
@@ -196,7 +208,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        18
+        16
       ]
     },
     {
@@ -232,11 +244,11 @@
     {
       "item": "Section 2.2",
       "key": 1,
-      "support": 4,
+      "support": 3,
       "placed": true,
       "method": "section heading",
       "pages": [
-        5
+        4
       ]
     },
     {
@@ -246,17 +258,7 @@
       "placed": true,
       "method": "section heading",
       "pages": [
-        11
-      ]
-    },
-    {
-      "item": "Appendix A",
-      "key": 2,
-      "support": 6,
-      "placed": true,
-      "method": "section heading",
-      "pages": [
-        23
+        8
       ]
     },
     {
@@ -266,8 +268,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        7,
-        8
+        7
       ]
     },
     {
@@ -277,7 +278,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        9
+        7
       ]
     },
     {
@@ -287,14 +288,20 @@
       "placed": true,
       "method": "label",
       "pages": [
-        12
+        10,
+        11
       ]
     },
     {
       "item": "Theorem 3.2",
       "key": 3,
       "support": 7,
-      "placed": false
+      "placed": true,
+      "method": "label",
+      "pages": [
+        11,
+        12
+      ]
     }
   ],
   "counts": {
@@ -306,17 +313,22 @@
     "listing.key": 50,
     "listing.support": 70,
     "table.key": 59,
-    "table.support": 60
+    "table.support": 60,
+    "section.boxed_elsewhere": 9
   },
-  "placed": 26,
-  "linked": 30,
-  "key_items": 23,
-  "key_items_placed": 19,
+  "placed": 29,
+  "linked": 29,
+  "key_items": 22,
+  "key_items_placed": 22,
   "axioms": [
     "propext",
     "Classical.choice",
     "Quot.sound"
   ],
   "classification": null,
-  "license": "CC-BY-3.0"
+  "license": "CC-BY-3.0",
+  "version": {
+    "gdm": "v1",
+    "shown": "v2"
+  }
 }

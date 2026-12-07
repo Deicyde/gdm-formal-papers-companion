@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.horizontal_hamel_of_nonholonomic_constraint",
+        "module": "Papers.arxiv_2410_15201.LieReductionAndIdentifiability"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.horizontal_hamel_of_nonholonomic_constraint"
+          },
+          "destination": {
+            "fragment": "L397-L513",
+            "href": "https://github.com/google-deepmind/formal-papers-2024/blob/6af5c481513fba8bee15b96472b1d1a729a26fbb/arxiv/2410.15201/Papers/arxiv_2410_15201/LieReductionAndIdentifiability.lean"
+          },
+          "snippet": {
+            "line": 397,
+            "text": "theorem horizontal_hamel_of_nonholonomic_constraint {ιr ιg : Type*}\n    [Fintype ιr] [Fintype ιg] [DecidableEq ιr] [DecidableEq ιg]\n    {L : ((ιr ⊕ ιg → ℝ) × (ιr ⊕ ιg → ℝ)) → ℝ}\n    {ψ_G : (ιg → ℝ) → Matrix ιg ιg ℝ}\n    {𝒜 : ((ιr ⊕ ιg) → ℝ) → Matrix ιg ιr ℝ}\n    {q : ℝ → (ιr ⊕ ιg) → ℝ} {dr : ℝ → ιr → ℝ} {Ω : ℝ → ιg → ℝ} {t : ℝ}\n    (hΩ : Ω t = 0)\n    (hq : HasDerivAt q (adaptedFrameMatrix ψ_G 𝒜 (q t) *ᵥ Sum.elim (dr t) (Ω t)) t)\n    (hLdA : ∃ F_c : ((ιr ⊕ ιg) → ℝ) →L[ℝ] ℝ,\n      (∀ β : ιr, F_c (frameVec (adaptedFrameMatrix ψ_G 𝒜) (Sum.inl β) (q t)) = 0) ∧\n      HasDerivAt\n        (fun s ↦ fderiv ℝ (fun w ↦ L (q s, w))\n          (adaptedFrameMatrix ψ_G 𝒜 (q s) *ᵥ Sum.elim (dr s) (Ω s)))\n        (fderiv ℝ (fun y ↦ L (y, adaptedFrameMatrix ψ_G 𝒜 (q t) *ᵥ Sum.elim (dr t) (Ω t))) (q t) +\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

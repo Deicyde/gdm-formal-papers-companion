@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 323,
-            "text": "theorem congr_bot_of_maxSet_disjoint (θ : ternaryBinLanguage.Congruence (LowerSetAlg P))\n    {A B : LowerSetAlg P} (hAB : θ A B)\n    (hdisj : Disjoint (maxSet (A.toLowerSet : Set P)) (maxSet (B.toLowerSet : Set P))) :\n    θ A ⊥ ∧ θ B ⊥ := by",
-            "truncated": false
+            "text": "theorem congr_bot_of_maxSet_disjoint (θ : ternaryBinLanguage.Congruence (LowerSetAlg P))\n    {A B : LowerSetAlg P} (hAB : θ A B)\n    (hdisj : Disjoint (maxSet (A.toLowerSet : Set P)) (maxSet (B.toLowerSet : Set P))) :\n    θ A ⊥ ∧ θ B ⊥ := by"
           }
         }
       }

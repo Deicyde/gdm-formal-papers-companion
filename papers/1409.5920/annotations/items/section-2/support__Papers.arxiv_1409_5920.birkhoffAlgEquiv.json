@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 1241,
-            "text": "noncomputable def birkhoffAlgEquiv :\n    DistribAlg D ≃[ternaryBinLanguage] LowerSetAlg (JoinIrred D) :=\n  mkTernaryEquiv\n    ((DistribAlg.orderIso D).toEquiv.trans\n      ((birkhoffOrderIso D).toEquiv.trans (LowerSetAlg.orderIso (JoinIrred D)).symm.toEquiv))\n    (fun x y ↦ LowerSetAlg.ext (birkhoffOrderIso_sharpOp x.val y.val))\n    (fun x y ↦ LowerSetAlg.ext (birkhoffOrderIso_dollarOp x.val y.val))\n    (fun x y ↦ LowerSetAlg.ext (birkhoffOrderIso_sup x.val y.val))",
-            "truncated": false
+            "text": "noncomputable def birkhoffAlgEquiv :\n    DistribAlg D ≃[ternaryBinLanguage] LowerSetAlg (JoinIrred D) :=\n  mkTernaryEquiv\n    ((DistribAlg.orderIso D).toEquiv.trans\n      ((birkhoffOrderIso D).toEquiv.trans (LowerSetAlg.orderIso (JoinIrred D)).symm.toEquiv))\n    (fun x y ↦ LowerSetAlg.ext (birkhoffOrderIso_sharpOp x.val y.val))\n    (fun x y ↦ LowerSetAlg.ext (birkhoffOrderIso_dollarOp x.val y.val))\n    (fun x y ↦ LowerSetAlg.ext (birkhoffOrderIso_sup x.val y.val))"
           }
         }
       }

@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 809,
-            "text": "theorem lowerClosure_sup_eq_lowerClosure_maxSet_union [Finite P] (X Y : Set P) :\n    lowerClosure X ⊔ lowerClosure Y =\n      lowerClosure (maxSet (lowerClosure X : Set P) ∪ maxSet (lowerClosure Y : Set P)) := by",
-            "truncated": false
+            "text": "theorem lowerClosure_sup_eq_lowerClosure_maxSet_union [Finite P] (X Y : Set P) :\n    lowerClosure X ⊔ lowerClosure Y =\n      lowerClosure (maxSet (lowerClosure X : Set P) ∪ maxSet (lowerClosure Y : Set P)) := by"
           }
         }
       }

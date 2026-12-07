@@ -1,5 +1,4 @@
 {
-  "note": "GDM's module doc says: “Section 2.1 (lines 140–190): $\\varepsilon$-regular pairs (`Papers.arxiv_1808_03157.IsEpsRegular`), $\\varepsilon$-regular vertex subsets (`Papers.arxiv_1808_03157.IsEpsRegularSet`), complement density and regularity transfer (`Papers.arxiv_1808_03157.card_interedges_add_compl_add_inter`, `Papers.arxiv_1808_03157.edgeDe…” GDM's correspondence table lists it as: Section 2.1 Lemmas 1–3; Section 2.1 Lemmas 4–5.",
   "object": [
     {
       "location": {
@@ -13,23 +12,14 @@
             "kind": "def"
           },
           "destination": {
-            "fragment": "L404-L407",
-            "href": "https://github.com/google-deepmind/formal-papers-2018/blob/f998769be4948c98c61efae6f58d8f94182caddc/arxiv/1808.03157/Papers/arxiv_1808_03157/Defs.lean"
+            "fragment": "L404-L407"
           },
           "snippet": {
             "line": 404,
-            "text": "def IsEpsRegular (G : SimpleGraph V) [DecidableRel G.Adj] (ε : ℝ) (U W : Finset V) : Prop :=\n  ∀ ⦃U' : Finset V⦄, U' ⊆ U → ∀ ⦃W' : Finset V⦄, W' ⊆ W →\n    ε * (#U : ℝ) ≤ (#U' : ℝ) → ε * (#W : ℝ) ≤ (#W' : ℝ) →\n    |(G.edgeDensity U' W' : ℝ) - (G.edgeDensity U W : ℝ)| ≤ ε",
-            "truncated": false
+            "text": "def IsEpsRegular (G : SimpleGraph V) [DecidableRel G.Adj] (ε : ℝ) (U W : Finset V) : Prop :=\n  ∀ ⦃U' : Finset V⦄, U' ⊆ U → ∀ ⦃W' : Finset V⦄, W' ⊆ W →\n    ε * (#U : ℝ) ≤ (#U' : ℝ) → ε * (#W : ℝ) ≤ (#W' : ℝ) →\n    |(G.edgeDensity U' W' : ℝ) - (G.edgeDensity U W : ℝ)| ≤ ε"
           }
         }
       }
     }
-  ],
-  "extensions": {
-    "org.mathlib-initiative.formal-companion.overlay": {
-      "provenance": {
-        "method": "GDM module doc listing; box by printed label (section heading)"
-      }
-    }
-  }
+  ]
 }

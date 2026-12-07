@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.edgeGaussianProductMeasure",
+        "module": "Papers.arxiv_2210_12547.Applications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.edgeGaussianProductMeasure",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L629-L631"
+          },
+          "snippet": {
+            "line": 629,
+            "text": "noncomputable def edgeGaussianProductMeasure {V : Type*} (G : SimpleGraph V) [Fintype G.edgeSet]\n    (μ : G.edgeSet → ℝ) (σSq : G.edgeSet → ℝ≥0) : Measure (G.edgeSet → ℝ) :=\n  Measure.pi fun e : G.edgeSet ↦ ProbabilityTheory.gaussianReal (μ e) (σSq e)"
+          }
+        }
+      }
+    }
+  ]
+}

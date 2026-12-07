@@ -14,13 +14,11 @@
             "kind": "theorem"
           },
           "destination": {
-            "fragment": "L683-L699",
-            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/TeichmullerTwist.lean"
+            "fragment": "L683-L699"
           },
           "snippet": {
             "line": 683,
-            "text": "theorem norm_ringChoose_le {p : ℕ} [Fact p.Prime] {K : Type*} [NormedField K]\n    [IsUltrametricDist K] [NormedAlgebra ℚ_[p] K] [CharZero K] (x : K) (l : ℕ) :\n    ‖Ring.choose x l‖ ≤ (max ‖x‖ 1 / Padic.expRadius p) ^ l := by",
-            "truncated": false
+            "text": "theorem norm_ringChoose_le {p : ℕ} [Fact p.Prime] {K : Type*} [NormedField K]\n    [IsUltrametricDist K] [NormedAlgebra ℚ_[p] K] [CharZero K] (x : K) (l : ℕ) :\n    ‖Ring.choose x l‖ ≤ (max ‖x‖ 1 / Padic.expRadius p) ^ l := by"
           }
         }
       }

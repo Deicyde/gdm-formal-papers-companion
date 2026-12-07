@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.xxzBallTerm",
+        "module": "Papers.arxiv_2508_15907.XXZExample"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.xxzBallTerm",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L395-L399"
+          },
+          "snippet": {
+            "line": 395,
+            "text": "noncomputable def xxzBallTerm (R : ℕ) (J12 J3 : Lattice D → Lattice D → ℂ) (x : Lattice D) :\n    LocalAlg (latticeBall R x) 2 :=\n  ∑ y ∈ (latticeBall R x).attach,\n    (xxzHopTerm R x y.1 y.2 ((J12 x y.1).re : ℂ) +\n      xxzIsingTerm R x y.1 y.2 (J3 x y.1).re)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

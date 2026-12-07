@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.SE2Cover",
+        "module": "Papers.arxiv_2410_15201.RollingDisk"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.SE2Cover",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L81-L82"
+          },
+          "snippet": {
+            "line": 81,
+            "text": "def SE2Cover : Type :=\n  ℝ × ℝ × ℝ"
+          }
+        }
+      }
+    }
+  ]
+}

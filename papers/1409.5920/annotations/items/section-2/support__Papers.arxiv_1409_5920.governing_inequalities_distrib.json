@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 252,
-            "text": "theorem governing_inequalities_distrib {D : Type*} [DistribLattice D] [BoundedOrder D] [Finite D]\n    (c d : D) :\n    sharpOp c d ≤ dollarOp c d ∧ dollarOp c d ≤ c ⊓ d ∧ c ⊓ d ≤ c ⊔ d :=",
-            "truncated": false
+            "text": "theorem governing_inequalities_distrib {D : Type*} [DistribLattice D] [BoundedOrder D] [Finite D]\n    (c d : D) :\n    sharpOp c d ≤ dollarOp c d ∧ dollarOp c d ≤ c ⊓ d ∧ c ⊓ d ≤ c ⊔ d :="
           }
         }
       }

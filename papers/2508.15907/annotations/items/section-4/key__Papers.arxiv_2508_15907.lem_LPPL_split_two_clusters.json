@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “§4 `thm:LPPL`, `lem:LPPL-split-two-clusters`, LPPL swap”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.lem_LPPL_split_two_clusters",
+        "module": "Papers.arxiv_2508_15907.LPPL"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.lem_LPPL_split_two_clusters",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L213-L282"
+          },
+          "snippet": {
+            "line": 213,
+            "text": "theorem lem_LPPL_split_two_clusters (R : ℕ) (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n    (v : (x : Lattice D) → LocalAlg (latticeBall R x) q) (β : ℝ)\n    {X : Finset (Lattice D)} (W : LocalAlg X q)\n    (Λ : Finset (Lattice D)) {I₁ I₂ Ω₁ Ω₂ : Finset (Lattice D)}\n    (hI₁ : I₁ ⊆ regionInterior R Λ) (hI₂ : I₂ ⊆ regionInterior R Λ)\n    (hsep : ¬ IsRConnectedSets R (I₁ ∪ Ω₁ ∪ X) (I₂ ∪ Ω₂))\n    (O₁ : LocalAlg Ω₁ q) (O₂ : LocalAlg Ω₂ q) :\n    obsConfigWeightTilde R h v β W Λ (I₁ ∪ I₂) (Ω₁ ∪ Ω₂) (Finset.union_subset hI₁ hI₂)\n        (TauCeti.QuantumSpin.inclusion Finset.subset_union_left O₁ *\n          TauCeti.QuantumSpin.inclusion Finset.subset_union_right O₂) =\n      obsConfigWeightTilde R h v β W Λ I₁ Ω₁ hI₁ O₁ *\n        obsConfigWeight R h v β Λ I₂ Ω₂ hI₂ O₂ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

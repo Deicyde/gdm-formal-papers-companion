@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.IsOneNearestNeighbor",
+        "module": "Papers.arxiv_2210_12547.CoveringComplexity"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.IsOneNearestNeighbor",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L102-L106"
+          },
+          "snippet": {
+            "line": 102,
+            "text": "def IsOneNearestNeighbor {d m N : ℕ} (yData : Fin N → EuclideanSpace ℝ (Fin d))\n    (phiData : Fin N → EuclideanSpace ℝ (Fin m))\n    (phiHat : EuclideanSpace ℝ (Fin d) → EuclideanSpace ℝ (Fin m)) : Prop :=\n  ∀ y : EuclideanSpace ℝ (Fin d), Nonempty (Fin N) →\n    ∃ i₀ : Fin N, phiHat y = phiData i₀ ∧ ∀ j : Fin N, ‖y - yData i₀‖ ≤ ‖y - yData j‖"
+          }
+        }
+      }
+    }
+  ]
+}

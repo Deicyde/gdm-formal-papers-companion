@@ -1,0 +1,35 @@
+{
+  "note": "GDM's module doc says: “Explicit-constant form of the LPPL theorem (`thm:LPPL`, `arXiv:2508.15907v1`, Section 4): reduces general `lpplA`-form-bounded interactions to non-positive interactions via the WLOG shift and applies `thm_LPPL_of_nonpos`.” GDM's correspondence table lists it as: §4 `thm:LPPL`, `lem:LPPL-split-two-clusters`, LPPL swap.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.lpplA",
+        "module": "Papers.arxiv_2508_15907.LPPL"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.lpplA",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L1154-L1155"
+          },
+          "snippet": {
+            "line": 1154,
+            "text": "noncomputable def lpplA (D q R : ℕ) : ℝ :=\n  1 / (32 * (q : ℝ) ^ ((2 * R + 1) ^ D) * rConnCountConst D R)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
+      }
+    }
+  }
+}

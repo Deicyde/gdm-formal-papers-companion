@@ -6,7 +6,6 @@
         "declaration": "Papers.arxiv_0910_1623.colSubmatrix_mulVec_blockInv",
         "module": "Papers.arxiv_0910_1623.Setup"
       },
-      "role": "support",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
@@ -19,18 +18,10 @@
           },
           "snippet": {
             "line": 785,
-            "text": "theorem colSubmatrix_mulVec_blockInv [Fintype I] [DecidableEq I] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T Δ : Finset J) (gΔ : Δ → 𝕜) :\n    colSubmatrix A (T ∪ Δ) *ᵥ\n      vecPairExtend T Δ (-(blockInvTop A T Δ *ᵥ gΔ)) (blockInvBot A T Δ *ᵥ gΔ) =\n    (projComplMatrix A T * colSubmatrix A Δ * (schurComplMatrix A T Δ)⁻¹) *ᵥ gΔ := by",
-            "truncated": false
+            "text": "theorem colSubmatrix_mulVec_blockInv [Fintype I] [DecidableEq I] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T Δ : Finset J) (gΔ : Δ → 𝕜) :\n    colSubmatrix A (T ∪ Δ) *ᵥ\n      vecPairExtend T Δ (-(blockInvTop A T Δ *ᵥ gΔ)) (blockInvBot A T Δ *ᵥ gΔ) =\n    (projComplMatrix A T * colSubmatrix A Δ * (schurComplMatrix A T Δ)⁻¹) *ᵥ gΔ := by"
           }
         }
       }
     }
-  ],
-  "extensions": {
-    "org.mathlib-initiative.formal-companion.overlay": {
-      "provenance": {
-        "method": "GDM module doc listing; box by printed label (subsection heading)"
-      }
-    }
-  }
+  ]
 }

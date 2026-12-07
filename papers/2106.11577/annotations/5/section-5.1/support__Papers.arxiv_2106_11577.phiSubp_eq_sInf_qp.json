@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 5.1 (``, ``): `subpCoeffA`, `subpCoeffB`, `subpCoeffC`, `phiSubp`, `slpmmSubObj_eq_alpha_mul_phiSubp_add`, `strongConvexOn_phiSubp`, `lipschitzWith_phiSubpGrad`, `phiSubp_eq_sInf_qp`, `isMinOn_phiSubp_iff_isMinOn_qp`, `phiSubpStationaryOne`, `phiSubpGrad_phiSubpStationaryOne_eq_zero`, `isMinOn_phiSubp_one_of_m…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.phiSubp_eq_sInf_qp",
+        "module": "Papers.arxiv_2106_11577.Subproblem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.phiSubp_eq_sInf_qp",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L472-L477",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/Subproblem.lean"
+          },
+          "snippet": {
+            "line": 472,
+            "text": "theorem phiSubp_eq_sInf_qp (a : Fin p → EuclideanSpace ℝ (Fin n)) (b : Fin p → ℝ)\n    (c x : EuclideanSpace ℝ (Fin n)) :\n    phiSubp a b c x =\n      sInf {v : ℝ | ∃ y : Fin p → ℝ, (∀ i, 0 ≤ y i) ∧ (∀ i, ⟪a i, x⟫_ℝ + b i - y i ≤ 0) ∧\n        v = (1 / 2) * ∑ i : Fin p, y i ^ 2 + (1 / 2) * ‖x‖ ^ 2 + ⟪c, x⟫_ℝ} :="
+          }
+        }
+      }
+    }
+  ]
+}

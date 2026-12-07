@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.stPathFeasibleSet_subset_extremePoints",
+        "module": "Papers.arxiv_2210_12547.Applications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.stPathFeasibleSet_subset_extremePoints",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L612-L617"
+          },
+          "snippet": {
+            "line": 612,
+            "text": "theorem stPathFeasibleSet_subset_extremePoints {V : Type*} [DecidableEq V]\n    (G : SimpleGraph V) (s t : V) :\n    stPathFeasibleSet G s t ⊆ (convexHull ℝ (stPathFeasibleSet G s t)).extremePoints ℝ := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -14,13 +14,11 @@
             "kind": "def"
           },
           "destination": {
-            "fragment": "L330-L332",
-            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/TeichmullerTwist.lean"
+            "fragment": "L330-L332"
           },
           "snippet": {
             "line": 330,
-            "text": "noncomputable def twistedConductor (p : ℕ) [Fact p.Prime] {K : Type*} [NormedField K]\n    [NormedAlgebra ℚ_[p] K] {f : ℕ} (χ : DirichletCharacter K f) (n : ℕ) : ℕ :=\n  (twistedCharLevel p χ n).conductor",
-            "truncated": false
+            "text": "noncomputable def twistedConductor (p : ℕ) [Fact p.Prime] {K : Type*} [NormedField K]\n    [NormedAlgebra ℚ_[p] K] {f : ℕ} (χ : DirichletCharacter K f) (n : ℕ) : ℕ :=\n  (twistedCharLevel p χ n).conductor"
           }
         }
       }

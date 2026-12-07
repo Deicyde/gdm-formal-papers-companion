@@ -14,13 +14,11 @@
             "kind": "theorem"
           },
           "destination": {
-            "fragment": "L235-L249",
-            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/TeichmullerTwist.lean"
+            "fragment": "L235-L249"
           },
           "snippet": {
             "line": 235,
-            "text": "theorem norm_div_teichmullerChar_sub_one_le {p : ℕ} [Fact p.Prime] (K : Type*)\n    [NormedField K] [NormedAlgebra ℚ_[p] K] {a : ℕ} (ha : ¬ p ∣ a) :\n    ‖(a : K) / teichmullerChar p K a - 1‖ ≤ (p : ℝ)⁻¹ := by",
-            "truncated": false
+            "text": "theorem norm_div_teichmullerChar_sub_one_le {p : ℕ} [Fact p.Prime] (K : Type*)\n    [NormedField K] [NormedAlgebra ℚ_[p] K] {a : ℕ} (ha : ¬ p ∣ a) :\n    ‖(a : K) / teichmullerChar p K a - 1‖ ≤ (p : ℝ)⁻¹ := by"
           }
         }
       }

@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Witness showing Lemma 6's `n₃ + (g - n₃) L = O(L · g)` bound (`main.tex:771-772`) requires `L ≥ 1`” GDM's correspondence table lists it as: Lemma 6 (`main.tex:754-758`): optimal adaptive revenue upper bound. GDM's formalization note: **Edge cases in Lemma 6 (`main.tex:754-773`, `arXiv:0902.3485v1`):** The source states the optimal adaptive revenue upper bound as $O(L \\cdot g)$ via the intermediate estimate $n_3 + (g - n_3) L$, which omits two boundary regimes:",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0902_3485.lemma6_literal_fails_small_L",
+        "module": "Papers.arxiv_0902_3485.ApproxAlg"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0902_3485.lemma6_literal_fails_small_L",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L873-L968",
+            "href": "https://github.com/google-deepmind/formal-papers-2009/blob/df157ff02c0e56201a8dd2c09877f07ccea0964d/arxiv/0902.3485/Papers/arxiv_0902_3485/ApproxAlg.lean"
+          },
+          "snippet": {
+            "line": 873,
+            "text": "theorem lemma6_literal_fails_small_L (C : ℝ) (hC : 0 < C) :\n    ∃ (M : BuyerModel.{0}) (L : ℝ), 0 < L ∧\n      (∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]\n        (S₀ : Finset V) (ps : List V), IsPathSegment G S₀ ps →\n        ∀ π : AdaptiveStrategy V M.Action,\n          ∑ v ∈ ps.toFinset, expectedVertexRevenue M G S₀ π v ≤ L) ∧\n      ∃ (G : SimpleGraph (Fin 4)) (_ : DecidableRel G.Adj) (s : Fin 4),\n        G.Connected ∧ C * (L * ((goodVertices G).card : ℝ)) < optAdaptiveRevenue M G {s} := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

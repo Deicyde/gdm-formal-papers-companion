@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 521,
-            "text": "theorem forestLike_characterization_tfae_of_natCard_eq {D B : Type*} [DistribLattice D]\n    [BoundedOrder D] [Finite D] [BooleanAlgebra B] [Finite B]\n    (hcard : Nat.card {b : B // IsAtom b} = Nat.card (JoinIrred D)) :\n    [∀ a b : B,\n       quotientHom (atomEquivJoinIrredOfNatCardEq hcard) ⟨a ⊓ b⟩ ≤\n         quotientHom (atomEquivJoinIrredOfNatCardEq hcard)\n           ⟨boolDollarOp (atomEquivJoinIrredOfNatCardEq hcard) a b⟩,\n     ∀ a b c : D, dollarOp (dollarOp a b) c = dollarOp a (dollarOp b c),\n     (dollarOp : D → D → D) = (· ⊓ ·),\n     ¬ ∃ x y z : JoinIrred D, Incomp y z ∧ (x : D) ≤ (y : D) ⊓ (z : D)].TFAE :=",
-            "truncated": false
+            "text": "theorem forestLike_characterization_tfae_of_natCard_eq {D B : Type*} [DistribLattice D]\n    [BoundedOrder D] [Finite D] [BooleanAlgebra B] [Finite B]\n    (hcard : Nat.card {b : B // IsAtom b} = Nat.card (JoinIrred D)) :\n    [∀ a b : B,\n       quotientHom (atomEquivJoinIrredOfNatCardEq hcard) ⟨a ⊓ b⟩ ≤\n         quotientHom (atomEquivJoinIrredOfNatCardEq hcard)\n           ⟨boolDollarOp (atomEquivJoinIrredOfNatCardEq hcard) a b⟩,\n     ∀ a b c : D, dollarOp (dollarOp a b) c = dollarOp a (dollarOp b c),\n     (dollarOp : D → D → D) = (· ⊓ ·),\n     ¬ ∃ x y z : JoinIrred D, Incomp y z ∧ (x : D) ≤ (y : D) ⊓ (z : D)].TFAE :="
           }
         }
       }

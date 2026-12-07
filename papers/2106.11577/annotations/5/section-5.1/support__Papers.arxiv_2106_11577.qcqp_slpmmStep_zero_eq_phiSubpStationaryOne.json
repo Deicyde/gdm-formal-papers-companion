@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 5.1 (``, ``): `qcqp_slpmmStep_zero_eq_phiSubpStationaryOne`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.qcqp_slpmmStep_zero_eq_phiSubpStationaryOne",
+        "module": "Papers.arxiv_2106_11577.Witnesses"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.qcqp_slpmmStep_zero_eq_phiSubpStationaryOne",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L464-L491",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/Witnesses.lean"
+          },
+          "snippet": {
+            "line": 464,
+            "text": "theorem qcqp_slpmmStep_zero_eq_phiSubpStationaryOne {σ α : ℝ} (hσ : 0 < σ) (hα : 1 ≤ α)\n    (b : Bool) :\n    slpmmStep qcqpSet σ α 0 0 (qcqpV0 0 b) (qcqpGOne 0 b) (qcqpVOne 0 b) =\n      phiSubpStationaryOne (subpCoeffA σ α (qcqpVOne 0 b) 0)\n        (subpCoeffB σ α 0 (qcqpGOne 0 b) (qcqpVOne 0 b) 0 0) (subpCoeffC α (qcqpV0 0 b) 0) := by"
+          }
+        }
+      }
+    }
+  ]
+}

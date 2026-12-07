@@ -1,6 +1,7 @@
 {
   "id": "section-D.1",
   "kind": "section",
+  "note": "GDM's README table says: “Section 3.3, Figure 1 & Appendix D.1”",
   "subject": {
     "location": {
       "page": 73,
@@ -14,7 +15,14 @@
     }
   },
   "object": {
-    "role": "support"
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.29597/Papers/arxiv_2609_29597/ContinuousAndTaxonomy.lean"
+        }
+      }
+    }
   },
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {

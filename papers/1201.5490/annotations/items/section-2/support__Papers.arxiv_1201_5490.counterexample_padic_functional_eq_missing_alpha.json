@@ -9,8 +9,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "Papers.arxiv_1201_5490.counterexample_padic_functional_eq_missing_alpha",
-            "kind": "theorem"
+            "id": "Papers.arxiv_1201_5490.counterexample_padic_functional_eq_missing_alpha"
           },
           "destination": {
             "fragment": "L627-L717",
@@ -18,8 +17,7 @@
           },
           "snippet": {
             "line": 627,
-            "text": "theorem counterexample_padic_functional_eq_missing_alpha :\n    ∃ (hq : ‖(4 : ℂ_[3]) - 1‖ < 1) (hq_α : ‖(4 : ℂ_[3]) ^ 2 - 1‖ < 1)\n      (hw : ‖(1 : ℂ_[3]) - 1‖ < 1) (t : ℂ_[3]) (ht : ‖t‖ < Padic.expRadius 3),\n      ‖(1 : ℂ_[3]) - 4‖ < Padic.expRadius 3 ∧\n      Padic.qPow (4 : ℂ_[3]) (2 : ℂ_[3]) = (4 : ℂ_[3]) ^ 2 ∧\n      IsPRootOfUnity 3 (1 : ℂ_[3]) ∧\n      modifiedDirichletGenFunPadic 3 (by decide) odd_one (1 : DirichletCharacter ℂ_[3] 1)\n          (4 : ℂ_[3]) ((4 : ℂ_[3]) ^ 2) (1 : ℂ_[3]) hq hq_α hw ht (1 : ℤ_[3]) ≠\n        Padic.exp (t * PadicInt.padicQBracket 3 ((4 : ℂ_[3]) ^ 2) hq_α (1 : ℤ_[3])) *\n          modifiedDirichletGenFunPadic 3 (by decide) odd_one (1 : DirichletCharacter ℂ_[3] 1)\n            (4 : ℂ_[3]) ((4 : ℂ_[3]) ^ 2) (1 : ℂ_[3]) hq hq_α hw\n            (t := PadicInt.padicQPow 3 (4 : ℂ_[3]) hq (1 : ℤ_[3]) * t)\n            (by rw [norm_mul, norm_padicQPow_eq_one hq, one_mul]; exact ht) (0 : ℤ_[3]) := by",
-            "truncated": false
+            "text": "theorem counterexample_padic_functional_eq_missing_alpha :\n    ∃ (hq : ‖(4 : ℂ_[3]) - 1‖ < 1) (hq_α : ‖(4 : ℂ_[3]) ^ 2 - 1‖ < 1)\n      (hw : ‖(1 : ℂ_[3]) - 1‖ < 1) (t : ℂ_[3]) (ht : ‖t‖ < Padic.expRadius 3),\n      ‖(1 : ℂ_[3]) - 4‖ < Padic.expRadius 3 ∧\n      Padic.qPow (4 : ℂ_[3]) (2 : ℂ_[3]) = (4 : ℂ_[3]) ^ 2 ∧\n      IsPRootOfUnity 3 (1 : ℂ_[3]) ∧\n      modifiedDirichletGenFunPadic 3 (by decide) odd_one (1 : DirichletCharacter ℂ_[3] 1)\n          (4 : ℂ_[3]) ((4 : ℂ_[3]) ^ 2) (1 : ℂ_[3]) hq hq_α hw ht (1 : ℤ_[3]) ≠\n        Padic.exp (t * PadicInt.padicQBracket 3 ((4 : ℂ_[3]) ^ 2) hq_α (1 : ℤ_[3])) *\n          modifiedDirichletGenFunPadic 3 (by decide) odd_one (1 : DirichletCharacter ℂ_[3] 1)\n            (4 : ℂ_[3]) ((4 : ℂ_[3]) ^ 2) (1 : ℂ_[3]) hq hq_α hw\n            (t := PadicInt.padicQPow 3 (4 : ℂ_[3]) hq (1 : ℤ_[3]) * t)\n            (by rw [norm_mul, norm_padicQPow_eq_one hq, one_mul]; exact ht) (0 : ℤ_[3]) := by"
           }
         }
       }

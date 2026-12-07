@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.rollingDiskGroundTruthConnection_unique",
+        "module": "Papers.arxiv_2410_15201.RollingDisk"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.rollingDiskGroundTruthConnection_unique",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L784-L804"
+          },
+          "snippet": {
+            "line": 784,
+            "text": "theorem rollingDiskGroundTruthConnection_unique {R : ℝ} {𝒜 : (Fin 4 → ℝ) → Fin 3 → ℝ}\n    {q : Fin 4 → ℝ}\n    (h : rollingDiskParamHorizontalVec 𝒜 q = rollingDiskHorizontalVec R q) :\n    𝒜 q = rollingDiskGroundTruthConnection R q := by"
+          }
+        }
+      }
+    }
+  ]
+}

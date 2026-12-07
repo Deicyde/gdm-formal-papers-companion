@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.stPathFeasibleSet",
+        "module": "Papers.arxiv_2210_12547.Applications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.stPathFeasibleSet",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L595-L597"
+          },
+          "snippet": {
+            "line": 595,
+            "text": "def stPathFeasibleSet {V : Type*} [DecidableEq V] (G : SimpleGraph V) (s t : V) :\n    Set (EuclideanSpace ℝ G.edgeSet) :=\n  {x | ∃ p : G.Walk s t, p.IsPath ∧ x = pathIncidenceVec p}"
+          }
+        }
+      }
+    }
+  ]
+}

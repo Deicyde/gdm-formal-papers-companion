@@ -1,29 +1,5 @@
 {
   "note": "GDM's docstring says: “Pointwise **Corollary 3.4 (`\\label{C.l.11}`, DBC)**” GDM's correspondence table lists it as: Explicit `χ₁₀`, `H₂₀`, `Z = Z₀ + Z_r` (`Lemma 3.7`, `Corollaries 3.4`–`3.5`). GDM's formalization note: **Spurious factor `i` in `H₂₀(ψ, ψ̄)`** (`BambusiCaratiPenati.tex:1582–1597` `Corollary 3.4`, `(3.72)`, `arXiv:0802.2211v1`): Substituting `i η_j = ψ̄_j` into the unnumbered `(ξ, η)` expansion directly following `(3.69)` (`BambusiCaratiPenati.tex:1530–1536`) leaves spurious factors `i` on the `ψ³ ψ̄` and `ψ ψ̄³` terms in `(3.72)` (making `(3.72)` non-real in general). Repaired in `hamH20PBC_eq_sum_psi` and `hamH20_eq_sum_psi_of_isSkewSymmetric`. Verified in `Papers.arxiv_0802_2211.erratum_08_corollary_3_4_spurious_i` (refuting compiled `Corollary 3.4`, `(3.72)`).",
-  "subject": [
-    {
-      "location": {
-        "page": 21,
-        "rect": [0.21569, 0.77609, 0.56863, 0.11616]
-      },
-      "extensions": {
-        "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "corollary-3.4@0"
-        }
-      }
-    },
-    {
-      "location": {
-        "page": 22,
-        "rect": [0.21569, 0.15909, 0.56863, 0.06987]
-      },
-      "extensions": {
-        "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "corollary-3.4@1"
-        }
-      }
-    }
-  ],
   "object": [
     {
       "location": {
