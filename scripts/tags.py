@@ -39,7 +39,8 @@ _KIND_ALT = "|".join(sorted((k for k, v in KINDS.items() if v), key=len, reverse
 NUM = r"(?:[A-Z]{1,2}\.\d+(?:\.\d+)*|\d+(?:\.\d+)*|[A-Z](?![A-Za-z]))(?:[a-z](?![A-Za-z]))?['′]?"
 _SEP = r"(?:\s*(?:,|and|&|or|–|—|-|to)\s*)"
 # A kind, then one number or a list or range of them.
-TAG_RE = re.compile(rf"(?<![A-Za-z])(?P<kind>(?i:{_KIND_ALT}))\.?[\s~]*(?P<nums>{NUM}(?:{_SEP}{NUM})*)(?P<sub>(?:\s?\([ivxa-h0-9]{{1,5}}\))*)")
+# The kind is set off from its number by a space, a tilde or a period: `lemma1Set` and `theorem2_aux` are Lean names.
+TAG_RE = re.compile(rf"(?<![A-Za-z_])(?P<kind>(?i:{_KIND_ALT}))(?:\.[\s~]*|[\s~]+)(?P<nums>{NUM}(?:{_SEP}{NUM})*)(?![\w])(?P<sub>(?:\s?\([ivxa-h0-9]{{1,5}}\))*)")
 EQ_RE = re.compile(r"(?<![A-Za-z])(?:(?:[Ee]q(?:uation)?s?|[Ee]qns?)\.?[\s~]*\(?(?P<a>[A-Z]?\d+(?:\.\d+)*[a-z]?)(?![\d.]*\d)\)?"
                    r"|(?:[Dd]isplays?|[Ii]nequalit(?:y|ies)|[Ii]dentit(?:y|ies)|[Ff]ormulas?)\.?[\s~]*\((?P<b>[A-Z]?\d+(?:\.\d+)*[a-z]?)\))"
                    r"(?:\s*(?:--|–|—|-|to|and)\s*\(?(?P<num2>[A-Z]?\d+(?:\.\d+)*[a-z]?)\)?)?")
