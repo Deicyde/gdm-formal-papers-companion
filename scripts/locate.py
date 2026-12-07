@@ -215,13 +215,12 @@ class Document:
     # -- finders -------------------------------------------------------------------------
 
     def theorem_like(self, kind: str, num: str) -> Placement | None:
+        # Only a heading with the same kind and number. A heading with the same number under another
+        # kind is usually a different item in another version's numbering (GDM's "Corollary 1.2" of
+        # the journal version is not arXiv v1's "Theorem 1.2"), so it is left unplaced.
         num = _norm_num(num)
         exact = [(i, h) for i, h in self.headings if h[0] == kind and h[1] == num]
         method = "label"
-        if not exact:
-            same = [(i, h) for i, h in self.headings if h[1] == num]
-            if len({h[0] for _, h in same}) == 1:
-                exact, method = same, "number"
         if not exact:
             return None
         best = max(h[2] for _, h in exact)

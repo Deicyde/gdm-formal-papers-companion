@@ -1,6 +1,5 @@
 {
   "id": "section-3.2",
-  "kind": "section",
   "note": "GDM's module doc says: “Section 3.2 (`03_methodology.tex:54-90`, `SurCo-prior`): `surcoPriorRegLoss`, `surcoPriorLoss`, `surcoPriorDeploy`, `surcoPriorRegLoss_zero`, `surcoPriorRegLoss_diag`, `sum_obj_le_surcoPriorRegLoss`, `norm_sub_cHat_le_of_surcoPriorRegLoss_le`, `surcoPriorLoss_le_surcoPriorRegLoss_of_lipschitz`.”",
   "subject": {
     "location": {
@@ -15,7 +14,6 @@
     }
   },
   "object": {
-    "role": "support",
     "extensions": {
       "org.mathlib-initiative.formal-companion.overlay": {
         "destination": {
@@ -28,9 +26,6 @@
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
         "physical": [4]
-      },
-      "provenance": {
-        "method": "GDM module doc listing; box by printed label (section heading)"
       }
     }
   }
