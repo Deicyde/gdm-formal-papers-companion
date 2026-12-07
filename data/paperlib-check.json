@@ -1,0 +1,1073 @@
+{
+ "about": "Verdicts on every part placed in the PaperLib overlays at 58d535e: whether its box holds the item that GDM's text and the Lean point to. A part also passes when its key declaration states only one of the box's claims, or something that overlaps it. Each paper gives the arXiv version and the sha256 of the PDF that was read, and each part the boxes that were read, by page and rectangle ([x, y, w, h] as fractions of the page from its top left), and as `links_sha256` a sha256 of its links in data/paperlib-items.json (the declarations, roles and GDM quotes that were read), computed as links_sha256() in scripts/paperlib.py does: the sha256 of the UTF-8 of Python's json.dumps(links, sort_keys=True, ensure_ascii=False). Claude agents read each box on 7 December 2026, twice, and a third reading tried to refute every failure. A part that fails is left out; `boxes_failed` leaves out single boxes, counted from 0, of a part that passes. `holds` says what a failed box holds, `gdm` what GDM's text and the Lean state, `there` where that is in this version. No person has reviewed this.",
+ "formal_papers": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+ "works": {
+  "0705.1954": {"version": "v2", "pdf_sha256": "18354181a861f4749a69485af51c987cfde95564956b101f51ffe2762fa5bd99", "parts": {
+   "corollary-2.2": {"label": "Corollary 2.2", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.2037, 0.76094, 0.59259, 0.08418]}], "links_sha256": "9ca9bb2ab027e39169cd3895103b0635dbe142dadc921c4ea526a0006f5513b9"}
+  }},
+  "0709.1977": {"version": "v1", "pdf_sha256": "5f3cb3b1e7f74b791608669ce22a6d07ab51faac68436d806c9b329c9abf3201", "parts": {
+   "theorem-1.1": {"label": "Theorem 1.1", "verdict": "fail", "boxes": [{"page": 2, "rect": [0.2037, 0.26263, 0.59259, 0.17677]}], "links_sha256": "c66165a81386e9ffd6e644d4eee8617961b50328c1ec87525fa8429b64646d99", "holds": "Classification of the step functions (sums of N floors minus N+1 floors, gcd 1) that take only the values 0 and 1: five infinite families (2)-(6)…", "gdm": "GDM cites Bober Theorem 1.1 for the Rodriguez-Villegas/Beukers-Heckman algebraicity theorem", "there": "Theorem 4.6 (Rodriguez-Villegas), p.12"}
+  }},
+  "0709.3562": {"version": "v6", "pdf_sha256": "728af2688defdd5020b63086e7d5e65319f084dfd7618ee5079473d1a5d8adf0", "parts": {
+   "lemma-3.2": {"label": "Lemma 3.2", "verdict": "pass", "boxes": [{"page": 16, "rect": [0.13341, 0.83848, 0.75336, 0.06809]}], "links_sha256": "781de43b175bf8186ac2adf1ef077a96a34a0e3c61b17219de7f010f54b86287"},
+   "proposition-4.3": {"label": "Proposition 4.3", "verdict": "pass", "boxes": [{"page": 20, "rect": [0.13341, 0.3753, 0.75336, 0.05305]}], "links_sha256": "587bb5576f8fed2e4dbdb82041e23e1e67cf8a4362fad1e5a1fc01618bc95128"},
+   "theorem-1.16": {"label": "Theorem 1.16", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.13341, 0.77118, 0.75336, 0.13064]}], "links_sha256": "570e40d7428cffa356495d722cb4387eee200fe3537d573863e066c1eafe2567"},
+   "theorem-2.9": {"label": "Theorem 2.9", "verdict": "pass", "boxes": [{"page": 13, "rect": [0.13341, 0.85511, 0.75336, 0.05384]}], "links_sha256": "570e40d7428cffa356495d722cb4387eee200fe3537d573863e066c1eafe2567"}
+  }},
+  "0710.0363": {"version": "v3", "pdf_sha256": "4e570950591c082f731e9e8977895b510c41e8a638ac3cc8a42823404c9b4aa3", "parts": {
+   "lemma-2.1": {"label": "Lemma 2.1", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.122, 0.18098, 0.7342, 0.03872]}], "links_sha256": "7949de92ff1637baf9455fbd14928732b700e6e5fa924f2b86069daf57774038"},
+   "lemma-2.6": {"label": "Lemma 2.6", "verdict": "pass", "boxes": [{"page": 10, "rect": [0.122, 0.07071, 0.7342, 0.10943]}], "links_sha256": "7a1af4e0233bae55f08d0c6989e966400d36216beacb333df469a2844c506640"}
+  }},
+  "0710.1402": {"version": "v3", "pdf_sha256": "2be9b7a61411da83d871874dbdbb9f8788040b718c920aacc551f7649f70d263", "parts": {
+   "theorem-2.1": {"label": "Theorem 2.1", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.08606, 0.47391, 0.72985, 0.03704]}], "links_sha256": "8e5a44803648b3c77440539df1fe55e1c5a1b8fbe982bc7415373111ea18dd9b"}
+  }},
+  "0710.2258": {"version": "v1", "pdf_sha256": "e9130ec39f2188e94770a41ccdaddb597850f8e216b4be0671194e5f45f6eea2", "parts": {
+   "algorithm-2.1": {"label": "Algorithm 2.1", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.20261, 0.38131, 0.59259, 0.01684]}], "links_sha256": "607cce6902acfbfe982679e9128d56fc17f761047b1f30847361358a833cd8c9"},
+   "theorem-2.1": {"label": "Theorem 2.1", "verdict": "pass", "boxes": [{"page": 9, "rect": [0.20261, 0.75589, 0.59259, 0.1271]}], "links_sha256": "efb35810499e71c0151844bc742a1f5882d23741b43c170dda5a8ba1c0e21e98"}
+  }},
+  "0710.2307": {"version": "v2", "pdf_sha256": "22822dcde092182d45b8c93c033a29a70d0bb0f6b69c63bde242e739ade66ee5", "parts": {
+   "theorem-2.2": {"label": "Theorem 2.2", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.11111, 0.47643, 0.78322, 0.15741]}], "links_sha256": "d49d355a065d26e57758324ee115075d8276228f6eef21f3bb8170b1236e4592"}
+  }},
+  "0712.2550": {"version": "v1", "pdf_sha256": "58b2bd6c1adb59506651d87d20b5f9e7a2849bd4672c12db2dc6f06a125a7858", "parts": {
+   "definition-1.3": {"label": "Definition 1.3", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.2037, 0.28367, 0.59259, 0.16751]}], "links_sha256": "db832317ceaea25c4142f7506c23bdb9ffddeae27bcbd8983defbb0c83cb243e"}
+  }},
+  "0801.1095": {"version": "v3", "pdf_sha256": "307c0dd677d34322416261a92a6e94246f028f845a776e8689771a4da06cdc7a", "parts": {
+   "lemma-4.1": {"label": "Lemma 4.1", "verdict": "pass", "boxes": [{"page": 9, "rect": [0.20261, 0.56902, 0.63617, 0.26768]}], "links_sha256": "43d7312f9e8d34f4790d49bdfd1459e8aea5b28374b3fdcb24a0ae24128e7b90"}
+  }},
+  "0802.3737": {"version": "v1", "pdf_sha256": "3478eccfc4d822e13eb14e4862c3edea4c1a79de2bf5e87d7b603f5672fc18ec", "parts": {
+   "theorem-2.5": {"label": "Theorem 2.5", "verdict": "pass", "boxes": [{"page": 1, "rect": [0.11329, 0.79125, 0.7549, 0.0362]}, {"page": 3, "rect": [0.11329, 0.66077, 0.7549, 0.0362]}], "links_sha256": "0d07410999c49d79e4ea92dc95f38799d3c6f40d38c3effccf4e370dc0165f6a"}
+  }},
+  "0803.0811": {"version": "v3", "pdf_sha256": "41bc8e1020c12d96da657e4f3b5773209e284c8bf4e440e37452b568252ccc7f", "parts": {
+   "lemma-2": {"label": "Lemma 2", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.07625, 0.63047, 0.4183, 0.03367]}], "links_sha256": "6750e8cd05d5a8399688ae03580610ece87924bb5d8f64c91946b7f801cd76cd"}
+  }},
+  "0804.0787": {"version": "v1", "pdf_sha256": "e6c535f956dad8a34a1dd363db2de06dfd7ae796e5495cd42d79c7d6ca6073dc", "parts": {
+   "section-1": {"label": "Section 1", "verdict": "fail", "boxes": [{"page": 2, "rect": [0.2037, 0.81734, 0.59259, 0.01599]}], "links_sha256": "4b020b54c55c3763e19bbd50f344706560e990417601431650ea28dadd9c92e4", "holds": "Section 1 (pp. 2-7) catalogues known mutation-finite graphs: two-vertex graphs Theta(m), finite-type Dynkin quivers, extended Dynkin, surface types, extended affine types, and a summary", "gdm": "GDM names 'Section 1, Bounded edge weights and finite mutation classes'", "there": "not in this version (nearest: mutation-finite defined in the introduction, p.2; Corollary 8, p.10)"}
+  }},
+  "0805.4559": {"version": "v1", "pdf_sha256": "64cb7fd6e0187accdea2cdbf9730366dd91a71e035aca864e00ec843bb38d30a", "parts": {
+   "section-1": {"label": "Section 1", "verdict": "pass", "boxes": [{"page": 9, "rect": [0.11438, 0.11785, 0.77124, 0.01852]}], "links_sha256": "ca97811283270776551c5cb8751b0828e186c016dad56ac269b95a841675244f"},
+   "section-2": {"label": "Section 2", "verdict": "pass", "boxes": [{"page": 16, "rect": [0.11438, 0.18266, 0.77124, 0.01852]}], "links_sha256": "9213feeb7bf19dbe82d1660ffd5c3ae63b60077f15f84d1a76d8add85016b88f"},
+   "theorem-2.3": {"label": "Theorem 2.3", "verdict": "pass", "boxes": [{"page": 18, "rect": [0.11438, 0.34512, 0.77124, 0.0404]}], "links_sha256": "8c21cce68a60b95b3a03d3cee6130c5d9f13d7128445286dcc0d07cc1fb3818c"}
+  }},
+  "0807.3917": {"version": "v5", "pdf_sha256": "36046a14f967b7b8be88a9e7beb4dd1de475a1d689b97dc43a05a3279e1c2f4d", "parts": {
+   "proposition-5": {"label": "Proposition 5", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.50654, 0.20455, 0.41721, 0.01936]}], "links_sha256": "7cff9cff29f99c9285c31a7e655d4210778f8f0130090ba17b8338fadd92ffc9"}
+  }},
+  "0809.0099": {"version": "v1", "pdf_sha256": "1ef5576f150b41419178e51f7d0809530d8672107145c13a2f91be5fc71f0ce0", "parts": {
+   "theorem-3": {"label": "Theorem 3", "verdict": "pass", "boxes": [{"page": 10, "rect": [0.07625, 0.2037, 0.84749, 0.14983]}], "links_sha256": "444b2e5e22fa8124b60b0c6fc5dfaf1d1adf12515c0277703d84f98c011df3eb"}
+  }},
+  "0809.0724": {"version": "v4", "pdf_sha256": "5d0092c6c6680cae9e3076d70e39b3325f2f82e99dc80e0762ebe93eb505155a", "parts": {
+   "lemma-3.2": {"label": "Lemma 3.2", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.18192, 0.1229, 0.63617, 0.06061]}], "links_sha256": "1905fd61318a10f5e3957dbd1ab044388acad17c48fc23ea3c118c6eae8a4b46"}
+  }},
+  "0810.0687": {"version": "v6", "pdf_sha256": "a96d1931360627aaf7dd2c590bd1b405aef8abbe1bd091fa8ffeaf825bf3c4be", "parts": {
+   "section-11.1": {"label": "Section 11.1", "verdict": "pass", "boxes": [{"page": 209, "rect": [0.2037, 0.58333, 0.59259, 0.01431]}], "links_sha256": "3ace1272115865cb13d4ff24f70829dc7e0449b1306b29a15566203b1eebdc60"},
+   "section-2.3": {"label": "Section 2.3", "verdict": "pass", "boxes": [{"page": 24, "rect": [0.2037, 0.80303, 0.59259, 0.01431]}], "links_sha256": "286a8ee5a4a856a9ec07c56e9d1402164cab01c1f5e407677e7b922b3d253a4b"},
+   "section-2.4": {"label": "Section 2.4", "verdict": "pass", "boxes": [{"page": 29, "rect": [0.2037, 0.37626, 0.59259, 0.01684]}], "links_sha256": "e79404b17760d324c118ffcbef173f530bdb6df08b28ba9a7886b38fc9759364"},
+   "section-3.1": {"label": "Section 3.1", "verdict": "pass", "boxes": [{"page": 37, "rect": [0.2037, 0.52189, 0.59259, 0.01515]}], "links_sha256": "d0c4157fd8928c8677673eefdb116e7548146f5a7a9a2da4b38d357fc97bce30"},
+   "section-3.2": {"label": "Section 3.2", "verdict": "pass", "boxes": [{"page": 41, "rect": [0.2037, 0.83333, 0.59259, 0.01431]}], "links_sha256": "a99f2897bb649b5f5aa3a9d1f0f73b4679ace6c0ffeeefb4a1c0adc13b6cda69"},
+   "section-3.3": {"label": "Section 3.3", "verdict": "pass", "boxes": [{"page": 46, "rect": [0.2037, 0.54798, 0.59259, 0.01431]}], "links_sha256": "fe965d9cf9f3d64db71d9c62e67a408bc1937a3c3754a3f3b1a2f15b69448174"}
+  }},
+  "0810.4062": {"version": "v2", "pdf_sha256": "714e529203dac8e673c8237a3d08febd946e9731666611eb1258416d1e62d8eb", "parts": {
+   "theorem-12": {"label": "Theorem 12", "verdict": "pass", "boxes": [{"page": 29, "rect": [0.16667, 0.81987, 0.65359, 0.03956]}], "links_sha256": "264e48123d72e5d46e436ee3c053f7f996e8131d8436da9a8f0a31235bf901fe"},
+   "theorem-7": {"label": "Theorem 7", "verdict": "pass", "boxes": [{"page": 21, "rect": [0.16667, 0.26936, 0.65359, 0.06313]}], "links_sha256": "d6c46d78964b9013c28319dc679ffe7472b046551a4cfb26b4d596685c7b1dcb"}
+  }},
+  "0811.1703": {"version": "v4", "pdf_sha256": "4e55d5df93927bbb8b35c63ce1525c331c40227b32204b58f31320b8293785f3", "parts": {
+   "definition-2.1": {"label": "Definition 2.1", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.1329, 0.34007, 0.7244, 0.03704]}], "links_sha256": "e112d43c026fb0fd9f4a182ec7392694ed3ef92cd0bc1877583d25071f0f5a19"},
+   "section-2": {"label": "Section 2", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.1329, 0.14646, 0.7244, 0.01852]}], "links_sha256": "e112d43c026fb0fd9f4a182ec7392694ed3ef92cd0bc1877583d25071f0f5a19"}
+  }},
+  "0901.2352": {"version": "v3", "pdf_sha256": "58a57bb85c97e5b2ee358cb43cc6ba7ac68d581da895ee89ff7597f1e15416de", "parts": {
+   "proposition-2.34": {"label": "Proposition 2.34", "verdict": "pass", "boxes": [{"page": 20, "rect": [0.19063, 0.49327, 0.6122, 0.21633]}], "links_sha256": "3b04f8b78497af578b9f43c25d31ba8cc6f6404178723648bd431321328be800"},
+   "theorem-2.30": {"label": "Theorem 2.30", "verdict": "pass", "boxes": [{"page": 19, "rect": [0.19063, 0.37963, 0.61874, 0.32323]}], "links_sha256": "f3ffbf7986d60381e0c0b513efec08127b64d3f1ab1ce47982a35f7dd67d0e17"},
+   "theorem-6.24": {"label": "Theorem 6.24", "verdict": "pass", "boxes": [{"page": 87, "rect": [0.19063, 0.33502, 0.6122, 0.08923]}], "links_sha256": "603ca064e7e776d896a15638536e640ef732f8e25344e4140fa282b1ab566f26"}
+  }},
+  "0901.3014": {"version": "v1", "pdf_sha256": "eef4d0d350d1e9e5e6f5f5fcda99c64f48fd07e28ecfbf85b89746865ad66e7b", "parts": {
+   "section-1": {"label": "Section 1", "verdict": "pass", "boxes": [{"page": 1, "rect": [0.12309, 0.47306, 0.74401, 0.01852]}], "links_sha256": "40d735d1e8106cad85b4dcaa26f0e38792e291d92303b11f06aaf8fda06e74ab"}
+  }},
+  "0903.0056": {"version": "v2", "pdf_sha256": "c7c03e4ed5480115fb72a47b39df9bcf1a0a7955c240302af380d08a53fe695d", "parts": {
+   "theorem-7.6": {"label": "Theorem 7.6", "verdict": "pass", "boxes": [{"page": 15, "rect": [0.12745, 0.25337, 0.77124, 0.01599]}], "links_sha256": "c2316223fe699eb1ebc12b37b1d1a860131dcf8e94f9ef5b1c60b67610459baa"}
+  }},
+  "0904.3350": {"version": "v3", "pdf_sha256": "f58b4669b4fd4caf82d1728d51cffe1f11df05be61dc11feb08323fda203ab24", "parts": {
+   "section-1": {"label": "Section 1", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.16122, 0.74832, 0.67756, 0.01599]}], "links_sha256": "12c6eebbdaa13687111a83c6b431111130a325c5c6539360ffb13b4e8746dcbe"}
+  }},
+  "0907.3749": {"version": "v4", "pdf_sha256": "269a4fd66ef0d8e19c9fad02843f82fe6e06858efce91d56976b0513e2dc5caa", "parts": {
+   "equation-5.2": {"label": "(5.2)", "verdict": "fail", "boxes": [{"page": 52, "rect": [0.13617, 0.75926, 0.72876, 0.02694]}], "links_sha256": "d0bf3ab6ee4bee5e7d8a7bc17c6bd3c98c20baacc65b61fd98e727b56e973021", "holds": "Equation (5.2), p. 52: definition of the (k,a)-generalized Fourier transform as a phase factor times Ω_{k,a} at γ_{iπ/2}", "gdm": "Docstring cites 'Theorem 5.1, eq. (5.2)' for the exact eigenvalue: the transform multiplies the Laguerre eigenfunction (index j, degree m) by (-1)^j exp(-iπm/a)", "there": "Theorem 5.1(2), eq. (5.3), p. 53"},
+   "theorem-5.1": {"label": "Theorem 5.1", "verdict": "pass", "boxes": [{"page": 53, "rect": [0.13617, 0.1734, 0.72876, 0.22727]}], "links_sha256": "d0bf3ab6ee4bee5e7d8a7bc17c6bd3c98c20baacc65b61fd98e727b56e973021"},
+   "theorem-5.11": {"label": "Theorem 5.11", "verdict": "pass", "boxes": [{"page": 58, "rect": [0.13617, 0.10943, 0.72876, 0.03956]}], "links_sha256": "0b5be4d240e5dde80a89215a2b64e2e3c4ef0c4ca7dfbcb24f0b9aacfc713e40"}
+  }},
+  "0907.4662": {"version": "v1", "pdf_sha256": "b427aef3a5e76cfaa15ee5783e16c64547554c76be554237ea7127d29aaa21b8", "parts": {
+   "theorem-2": {"label": "Theorem 2", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.1732, 0.73906, 0.61002, 0.03451]}], "links_sha256": "ef046300ef6f3c1458037b8991ebe7e3938838b65103fc7c5e39209ce5afef67"}
+  }},
+  "0909.2999": {"version": "v1", "pdf_sha256": "97c28b21ece4cec640a43dc8c7136ec925001d46e9555e413df1b3f9865daae7", "parts": {
+   "section-12": {"label": "Section 12", "verdict": "pass", "boxes": [{"page": 43, "rect": [0.13834, 0.14646, 0.7244, 0.01852]}], "links_sha256": "d587f18dbcd74f78dab09ffb5c431cda4da7c6425a96dbbb591774aa695a73a7"}
+  }},
+  "0909.4061": {"version": "v2", "pdf_sha256": "d5d99d95b3d9657de6413f4c26d635238103ef9cf1a28ff1b7fde531cf11f6be", "parts": {
+   "proposition-10.2": {"label": "Proposition 10.2", "verdict": "pass", "boxes": [{"page": 55, "rect": [0.11438, 0.73653, 0.61002, 0.12037]}], "links_sha256": "8a1e525324c182146b2332ff1a55f4a9fac59bae8287bc6e4360162951a8a07a"},
+   "theorem-10.5": {"label": "Theorem 10.5", "verdict": "pass", "boxes": [{"page": 56, "rect": [0.11438, 0.73316, 0.61002, 0.12542]}], "links_sha256": "5ca06028257663d8e8821921543e4ca2aa7e4b820303a9dede12cba8db7940da"},
+   "theorem-9.1": {"label": "Theorem 9.1", "verdict": "pass", "boxes": [{"page": 51, "rect": [0.11438, 0.1229, 0.61002, 0.13384]}], "links_sha256": "14b04f5247228f4eb347d912c7daf13d059681ce8a3266754a5d3e9e728cf1dd"}
+  }},
+  "0911.0918": {"version": "v3", "pdf_sha256": "18879850dbf85fbccf469188cc4229141d9949c65314fa95bca333f68b389a42", "parts": {
+   "theorem-1.2": {"label": "Theorem 1.2", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.14924, 0.35101, 0.71242, 0.03704]}], "links_sha256": "bf6ec0cbcb2271b5ff942084e3e7223d952f9e0c00251cc705a5d1a7a961fe96"}
+  }},
+  "0911.2923": {"version": "v1", "pdf_sha256": "1dca3f1a575a97e98e5fd5dd78063c1d84f61c377ea8c5fef3ba5afc50e6d027", "parts": {
+   "lemma-1.6": {"label": "Lemma 1.6", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.2037, 0.4798, 0.63181, 0.05135]}], "links_sha256": "43876f823eb1db7d4c7cdb0077c8c615a2ad7f3098565254391ac01a87235649"},
+   "proposition-2.3": {"label": "Proposition 2.3", "verdict": "fail", "boxes": [{"page": 13, "rect": [0.2037, 0.34091, 0.63181, 0.08838]}], "links_sha256": "773ecbf1da77dabfb5d3471cb6e0426e67f485e5669ef095601b9c28c72b2466", "holds": "Proposition 2.3, p. 13: for an adelically normed space, three conditions are equivalent: the O_K-module is a lattice, the small elements are finite, the filtration by…", "gdm": "GDM's note cites 'Proposition 2.3' for the Gillet-Soulé/Boucksom-Chen O(N log(N+2)) sandwich between h0Hat(m) and the sum of max(-log lambda_i, 0)", "there": "Equation (2.3), Section 2.3 'Gillet-Soulé's Theorem', p. 14"},
+   "section-1.1": {"label": "Section 1.1", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.2037, 0.52609, 0.63181, 0.01684]}], "links_sha256": "ef0c4c3dde190de370f0fc840e62e3366c522bd076f1544cc9d43eddaf767e81"},
+   "section-2.2": {"label": "Section 2.2", "verdict": "pass", "boxes": [{"page": 12, "rect": [0.2037, 0.53956, 0.63181, 0.01684]}], "links_sha256": "8812f04bb50104e95c3aa3c30131be31a2727dcd17f303f31ee8c2a679c56626"},
+   "section-2.3": {"label": "Section 2.3", "verdict": "fail", "boxes": [{"page": 14, "rect": [0.2037, 0.14731, 0.63181, 0.01684]}], "links_sha256": "36e331e818fde076506f3ce51560ffdbd76a9ba3dd1b7ba6a03efde4acf11518", "holds": "Heading of Section 2.3 (p. 14), a short section defining jumping values of the filtration by minima and quoting the Gillet-Soulé estimate (2.3)", "gdm": "Note cites 'Section 2.3' for definitions: positive hypographs of the concave transform (posHypo, closedHypoInt), product compatibility of three normed graded algebras, and subalgebras generated by small…", "there": "Section 2.5, p. 16 (Theorem 2.9, Proposition 2.10)"},
+   "theorem-2.8": {"label": "Theorem 2.8", "verdict": "pass", "boxes": [{"page": 16, "rect": [0.2037, 0.30219, 0.63181, 0.04966]}], "links_sha256": "f80f794799261345bbcc22a57de9912fcf9469bdccc1ac0e3f1ade7fbf6ab720"}
+  }},
+  "0911.2951": {"version": "v4", "pdf_sha256": "46beddd77bb2aa17a3870f65a675e7d58dda8590699926965ed5a8080c1ed24e", "parts": {
+   "theorem-9.2.1": {"label": "Theorem 9.2.1", "verdict": "pass", "boxes": [{"page": 70, "rect": [0.14379, 0.62795, 0.70153, 0.11279]}], "links_sha256": "59bcbed444ed1c4513bc96abb77ac992f227400fe4244ee7e605e336ffc99f3c"}
+  }},
+  "0912.3995": {"version": "v4", "pdf_sha256": "981a17a4d356ac79c19864440fa2d56bbece59057dbeddfa20609b470b741c29", "parts": {
+   "lemma-5.3": {"label": "Lemma 5.3", "verdict": "pass", "boxes": [{"page": 10, "rect": [0.08715, 0.60438, 0.38998, 0.04714]}], "links_sha256": "e8de3eb49b946a3298b119ece42d7cc640b9f6604338323d316320373b633c2c"},
+   "lemma-5.4": {"label": "Lemma 5.4", "verdict": "pass", "boxes": [{"page": 10, "rect": [0.08715, 0.83249, 0.38998, 0.01599]}], "links_sha256": "3077d8150f13cc947fa4fea55c54952f03295dbb159b16aec2ffcc468a1cd2bc"}
+  }},
+  "1004.2649": {"version": "v1", "pdf_sha256": "20b4a233d77045783556a5fa1a466bb8ceac38cbafda4e0ff47b6d677bc8bcb3", "parts": {
+   "theorem-1.1": {"label": "Theorem 1.1", "verdict": "pass", "boxes": [{"page": 1, "rect": [0.20261, 0.80556, 0.59259, 0.08165]}], "links_sha256": "1910271ac578952ced6dc2fde809917833535cabfd9e2caecf56686cce9efb6f"}
+  }},
+  "1005.1601": {"version": "v1", "pdf_sha256": "4ff75413f3adfac24093f5a12a58cf20184174b798de338d0b5b26249ac5b99b", "parts": {
+   "theorem-1.5": {"label": "Theorem 1.5", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.11329, 0.20455, 0.77451, 0.04882]}], "links_sha256": "d4853a46e16ef26962c001d084d6a43ac2895f9a87c852a1ed44ebce8429a1af"}
+  }},
+  "1009.2135": {"version": "v2", "pdf_sha256": "4e99f459378728edc9fb4743ed97b08676dc621b8a2133ef690a5849cca11f12", "parts": {
+   "theorem-3.3": {"label": "Theorem 3.3", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.14379, 0.28367, 0.71242, 0.24242]}], "links_sha256": "dc6a234ccb0cb1aae040be8481006617dd360e90d59282b7b9ccf70b9cfab5ce"},
+   "theorem-5.1": {"label": "Theorem 5.1", "verdict": "pass", "boxes": [{"page": 9, "rect": [0.14379, 0.42929, 0.71242, 0.21801]}], "links_sha256": "dc6a234ccb0cb1aae040be8481006617dd360e90d59282b7b9ccf70b9cfab5ce"}
+  }},
+  "1011.3027": {"version": "v7", "pdf_sha256": "4e8c5b3684f9d0ae41f749ec773166624ed1c847e8c1a74d6959f423e584d8ca", "parts": {
+   "corollary-5.35": {"label": "Corollary 5.35", "verdict": "pass", "boxes": [{"page": 21, "rect": [0.15686, 0.68771, 0.62963, 0.04882]}], "links_sha256": "159b038b41c641b2b22bb0c1a1458606714a1195d3d5f207a77e026a51004248"}
+  }},
+  "1012.2307": {"version": "v1", "pdf_sha256": "635c3612e66238734508e654880c9e9fe909341e6a8983b7aa385b331b56a720", "parts": {
+   "equation-18": {"label": "(18)", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.11438, 0.57492, 0.77124, 0.05135]}], "links_sha256": "8c313e173e8e28540336986c338cb5bc818565d2b1b4489dbd41b6c669a80558"},
+   "lemma-2.2": {"label": "Lemma 2.2", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.11438, 0.09007, 0.77124, 0.08333]}], "links_sha256": "9b52dd9da3275b7fe1dfc1f186174f8d5d0fed49acabce94f4e13a979fd0bab7"}
+  }},
+  "1012.5863": {"version": "v5", "pdf_sha256": "c3009355fa5b46cc678639d0e776ff515e47659bef6c2435b3a3a28f2f1c4638", "parts": {
+   "theorem-3.6": {"label": "Theorem 3.6", "verdict": "pass", "boxes": [{"page": 14, "rect": [0.14379, 0.69613, 0.71242, 0.17088]}], "links_sha256": "2fe1183afb2c5fb251d585b1bbb3b39048caf55095153b81af7dcf1b8148364c"}
+  }},
+  "1101.3501": {"version": "v3", "pdf_sha256": "de3c80c096388b96a03057d7bda4ce7ec2182f3ed15eb75c3db9168af51fe121", "parts": {
+   "theorem-2": {"label": "Theorem 2", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.19507, 0.39034, 0.60987, 0.06809]}], "links_sha256": "47328570dce9787969a091ed4d5ce6826de13bbc9dec5e4946711a1c416a0708"}
+  }},
+  "1102.0222": {"version": "v1", "pdf_sha256": "67b2433668c9d9c3d6a5da5a2aeb86febbdfa88e371cb5a2659282e521265305", "parts": {
+   "proposition-3.4": {"label": "Proposition 3.4", "verdict": "pass", "boxes": [{"page": 10, "rect": [0.10784, 0.57155, 0.74837, 0.01852]}], "links_sha256": "37d0a875f7e11ebec0c58b3bb8741e48ddb7de8e70c1ba04fae177d504ff685c"}
+  }},
+  "1102.2650": {"version": "v5", "pdf_sha256": "28fa3e8cb802e2d14d1ee02aaa343ea898f75c05b2e6d400d83f1971129f68e9", "parts": {
+   "theorem-4.1": {"label": "Theorem 4.1", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.20261, 0.67088, 0.59259, 0.03283]}], "links_sha256": "a771be795dd42bbc806420ee1638c7a6d8b95dea9d378870b9004966611d1ef0"}
+  }},
+  "1102.2670": {"version": "v1", "pdf_sha256": "64333d497159dbc0f554fbe93b4e9dc2db4866b03c54c166b94e1b05aacf718a", "parts": {
+   "theorem-2": {"label": "Theorem 2", "verdict": "fail", "boxes": [{"page": 3, "rect": [0.14379, 0.3771, 0.71242, 0.01684]}], "links_sha256": "f2bb3021fb95d1ed134c640ad0f70b885207b94b78827ffced75a4ddd9b99d0d", "holds": "An early self-normalised bound: with kappa built from L, trace(V) and lambda_0, for t >= 2, the V_t^{-1}-norm of S_t is at most 2 kappa^2 R…", "gdm": "GDM means the time-uniform confidence ellipsoid for the ridge estimate (NeurIPS numbering)", "there": "Corollary 10, page 9 (from Theorem 8, page 8)"}
+  }},
+  "1103.2239": {"version": "v2", "pdf_sha256": "06e9a0fc877854c0184c999bd962ed3a4b2c3461023db990418e4a6c83605b6b", "parts": {
+   "theorem-1.1": {"label": "Theorem 1.1", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.17756, 0.62374, 0.65795, 0.14226]}], "links_sha256": "fef3dbc87ceeb3d29bc37a96c353a82d9e5e750074f4598c70b9964644d31a06"}
+  }},
+  "1104.0327": {"version": "v3", "pdf_sha256": "fe42b39f75c1032842f37260e7c7dd5ac54617b5cbab30f29d8776e417305303", "parts": {
+   "lemma-5": {"label": "Lemma 5", "verdict": "pass", "boxes": [{"page": 9, "rect": [0.09804, 0.65825, 0.7963, 0.24411]}], "links_sha256": "6d48b25b34ea646062d17feae3a2ee3fc5906155f8d8c0fedd766d0efcdb3e35"}
+  }},
+  "1105.0493": {"version": "v2", "pdf_sha256": "d272039343ba72980b8b005ee294e06ccb29e5909023bf1bde9921ca7b8b8acb", "parts": {
+   "section-3": {"label": "Section 3", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.2037, 0.8165, 0.59259, 0.01599]}], "links_sha256": "2b5fcd1856a723d62ebccc51d2e3445488722aed2e64829c76dc5e3a1366fe2c"}
+  }},
+  "1105.1196": {"version": "v1", "pdf_sha256": "4999c87e11e2262559fe8e7f16434b22db70a28416014ca027dfe80c133ff511", "parts": {
+   "theorem-3.1": {"label": "Theorem 3.1", "verdict": "fail", "boxes": [{"page": 7, "rect": [0.20628, 0.14964, 0.5852, 0.17181]}], "links_sha256": "87a8ba11cb81a34072dc2d4e995f0f60c507e08379c914821b7bf872bba5a3eb", "holds": "Local well-posedness: for data in H^s x H^{s-1}, s >= 2, there is a maximal time and a unique solution in C([0,T); H^s x H^{s-1}) that…", "gdm": "GDM's docstring calls Theorem 3.1 a blow-up criterion (time integral of ||u_x||_inf + ||rho||_inf diverges)", "there": "Theorem 4.1, p.17"}
+  }},
+  "1106.4856": {"version": "v3", "pdf_sha256": "4ab4878fbdb16217525ab72a9693fd47d15bba9cdd62a16f1524f96922dae4ce", "parts": {
+   "theorem-3.8": {"label": "Theorem 3.8", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.2037, 0.82828, 0.59259, 0.03283]}], "links_sha256": "f83d361cf83f73d412e65498031e6ffb73a2457774e024dcb800591952ae16b1"}
+  }},
+  "1109.0348": {"version": "v3", "pdf_sha256": "7a58d921466b75af6a6379f8024bc0c3851a2c40220993c32ee0db021eeeb438", "parts": {
+   "section-6": {"label": "Section 6", "verdict": "fail", "boxes": [{"page": 12, "rect": [0.11438, 0.33165, 0.76906, 0.02273]}], "links_sha256": "1f17b7c4f5ce62c2f1129d8afe1b9e83f4adaf3c9b794d386341614f1a9a5460", "holds": "Section 6 (p.12): triangular tensors. Their E-determinant is the product of powers of the diagonal entries, their eigenvalues are the diagonal entries, and a solvability result…", "gdm": "GDM cites Hu-Huang-Ling-Qi §6 as the groundwork for the Shao-Qi-Hu trace formula", "there": "Section 7 'A Trace Formula of the E-Determinant', p.13 (d-th trace eq. (18), p.14)"}
+  }},
+  "1109.4615": {"version": "v1", "pdf_sha256": "a419195fb0f988aa195bd60015026b384be426ecf529b62c5c01a572458e02c5", "parts": {
+   "proposition-A.5": {"label": "Proposition A.5", "verdict": "pass", "boxes": [{"page": 25, "rect": [0.2037, 0.31734, 0.59259, 0.06229]}], "links_sha256": "25eb6757a8af5d368d648853db9275ab9eb117c448060fb181922f82246a3f67"}
+  }},
+  "1110.3661": {"version": "v2", "pdf_sha256": "282321154d29947e99963cf3a71aaecafdd0de56ec213595c296bd663e4a8a19", "parts": {
+   "proposition-3.1": {"label": "Proposition 3.1", "verdict": "pass", "boxes": [{"page": 26, "rect": [0.1329, 0.50337, 0.73203, 0.03367]}], "links_sha256": "94130e752d3394b389c54b219336f9d443fb2937da73b60a7cc05ec5714ef2aa"}
+  }},
+  "1111.2561": {"version": "v3", "pdf_sha256": "3e3f33b4a68045fce7462e63d7e99f0b7c3ca43874c63e9d75c632769f8d170a", "parts": {
+   "theorem-1.1": {"label": "Theorem 1.1", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.20261, 0.22559, 0.59259, 0.05724]}], "links_sha256": "15e98f0bb2854193301d27f1b1ddfacc365bd507ecc3e21d2002071128877368"}
+  }},
+  "1111.3963": {"version": "v3", "pdf_sha256": "03327507e9a061a3f321486ed2e4d22a866b34eb1b8850afec005d4e8a8c3069", "parts": {
+   "definition-2.2": {"label": "Definition 2.2", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.2037, 0.35522, 0.59259, 0.03114]}], "links_sha256": "47b5eb8e172f027e3483818e6a1d7033bed64cd4f0b0b5acf28be26b2276295b"},
+   "equation-2.2": {"label": "(2.2)", "verdict": "fail", "boxes": [{"page": 3, "rect": [0.2037, 0.43687, 0.59259, 0.04209]}], "links_sha256": "fac071d6f0da7cd7e7f9ef53c7eb7573bfbf42ffe3741728891890539b26a2e5", "holds": "Equation (2.2), p. 3: mutation of cluster variables, x'_k equals a coefficient-weighted binomial over x_k, other variables unchanged", "gdm": "Annotation 'Section 2, eq. (2.2) and Lemma 2.4' for generalized exchange-matrix mutation", "there": "Equation (2.1), Definition 2.2, p. 3 (reused for generalized mutation, Section 2.1, p. 4)"},
+   "equation-2.4": {"label": "(2.4)", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.2037, 0.54714, 0.59368, 0.04966]}], "links_sha256": "1b6ab237f7db55af4db72cb1071748fa3ff216e300f68bb3f45c03076ced5a1c"},
+   "equation-2.5": {"label": "(2.5)", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.2037, 0.62374, 0.59368, 0.05471]}], "links_sha256": "1b6ab237f7db55af4db72cb1071748fa3ff216e300f68bb3f45c03076ced5a1c"},
+   "section-2": {"label": "Section 2", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.2037, 0.80219, 0.59259, 0.01599]}], "links_sha256": "3daef239566d84cbb1f62d3ec9f7132f6655e8387491d7f24abdee3eb796b808"}
+  }},
+  "1112.3932": {"version": "v6", "pdf_sha256": "6c996f6409ed6b551529d39cc7e65528d4e8b8c289f4d969516774e54094f29e", "parts": {
+   "lemma-5.7": {"label": "Lemma 5.7", "verdict": "pass", "boxes": [{"page": 40, "rect": [0.11438, 0.69781, 0.77124, 0.05387]}], "links_sha256": "40745ddc638b4be46be3df72bb4eeb56753368a0ff95a6d1eaa4fd5a62d0027c"}
+  }},
+  "1202.2650": {"version": "v1", "pdf_sha256": "35a7196a574448b94db3e7ecadbf770a78ca8ebd298015e0d938312d8296496b", "parts": {
+   "proposition-19": {"label": "Proposition 19", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.2037, 0.56145, 0.59259, 0.04798]}], "links_sha256": "223e692e9d77bbc616151c404de0196b3450f8da4728afd4e32aaf80a969ac1a"}
+  }},
+  "1205.1565": {"version": "v3", "pdf_sha256": "2b394cd9034874aadecbea8e58c3bd289ecac976e9a0f2b51bc6f6613eca1871", "parts": {
+   "definition-1": {"label": "Definition 1", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.20261, 0.45034, 0.61874, 0.12037]}], "links_sha256": "161b66d39bba1ddee5cb148e7eeff26dfa7318379a389f20a4d360968e1df020"}
+  }},
+  "1205.3669": {"version": "v3", "pdf_sha256": "7a5815c25695770f24c5d00ba1abf61816c91878a017b87a8a65367665f75215", "parts": {
+   "theorem-4.6": {"label": "Theorem 4.6", "verdict": "pass", "boxes": [{"page": 15, "rect": [0.11438, 0.68013, 0.77124, 0.02104]}], "links_sha256": "0492297220bffc10c20a98b08d9b2cd4e673705de666471d9add9698574d39b5"}
+  }},
+  "1206.2459": {"version": "v2", "pdf_sha256": "f59d9ba87db4099093f313d6309f8ab68925cb8638d8acbc1d5fcd87d4b5bb27", "parts": {
+   "lemma-10": {"label": "Lemma 10", "verdict": "pass", "boxes": [{"page": 22, "rect": [0.07625, 0.12374, 0.41721, 0.14815]}], "links_sha256": "0fd12f798ee3785f7b9c27a992e24fbf3330fa3396f73a02ee7878c423cccfe5"},
+   "theorem-39": {"label": "Theorem 39", "verdict": "pass", "boxes": [{"page": 22, "rect": [0.07625, 0.5867, 0.41721, 0.03114]}], "links_sha256": "ad65b1d0e1fca9583e4b6f7d72a6df80096ee3e9d6ed7049ca032373f1ca1b57"}
+  }},
+  "1206.4417": {"version": "v2", "pdf_sha256": "a093fdde154f94286bc0912d5d59d13114c56e140b1d69ec2cb31fac36d728b3", "parts": {
+   "theorem-B": {"label": "Theorem B", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.2037, 0.27946, 0.59259, 0.20034]}], "links_sha256": "e8772ac3b5c2d5f9006d00ebf628cd8bdb15b8afb77ff58bb80a8ea3ea430104"}
+  }},
+  "1207.3674": {"version": "v3", "pdf_sha256": "20a74116ba285cc886bfe293420d4f37e30cf5710fa2743ca0516fb96251a9c5", "parts": {
+   "theorem-4.11": {"label": "Theorem 4.11", "verdict": "pass", "boxes": [{"page": 59, "rect": [0.11438, 0.13468, 0.77124, 0.02104]}], "links_sha256": "a724fec4fb0a665cb9aec1696a73e0147e461293f46a60e889889810ecc9b8c2"}
+  }},
+  "1208.1954": {"version": "v3", "pdf_sha256": "ba585912fd1aaee848e8d557a1f25a1465c6d6c032a2c3c39980ec290ecaed1e", "parts": {
+   "lemma-3.4": {"label": "Lemma 3.4", "verdict": "pass", "boxes": [{"page": 13, "rect": [0.2037, 0.67424, 0.59259, 0.09428]}], "links_sha256": "6d2e271f3e40208131a0f735289fff078b02ce4a7e673ab0454bb7f27b25bca2"}
+  }},
+  "1208.3267": {"version": "v1", "pdf_sha256": "05a6b18d1db55564bd626923bbbd885f618dc149709caa67d97b8fa05b000f77", "parts": {
+   "theorem-24": {"label": "Theorem 24", "verdict": "pass", "boxes": [{"page": 19, "rect": [0.11438, 0.21212, 0.75708, 0.16077]}], "links_sha256": "bbb48191cecb1cb2dc13f080cd0b3436bfb21c16de80555a9b3a85f5b47ed318"}
+  }},
+  "1209.5409": {"version": "v1", "pdf_sha256": "acbeda5f1e02c86637be77cc7377deeaa02b54060afcd263c88e7d4cb27c8277", "parts": {
+   "section-1": {"label": "Section 1", "verdict": "pass", "boxes": [{"page": 1, "rect": [0.2037, 0.63215, 0.59259, 0.01684]}], "links_sha256": "022b387ca0ca2b80923131e972545107b8a7c34ac41977809af4f763d5e759a1"},
+   "section-2": {"label": "Section 2", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.2037, 0.57744, 0.59259, 0.01684]}], "links_sha256": "022b387ca0ca2b80923131e972545107b8a7c34ac41977809af4f763d5e759a1"}
+  }},
+  "1210.2684": {"version": "v4", "pdf_sha256": "d09790ea4e866e0e5c1a7fe2b419ea70308d5c638f63ca306641dbe62ed19fa3", "parts": {
+   "lemma-2.1": {"label": "Lemma 2.1", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.1065, 0.39905, 0.78924, 0.01979]}], "links_sha256": "eda19423851e98f651d1fe7f17d1b4fc0b8cfbcc27619fc2cdb7a9059b40cb37"},
+   "lemma-2.4": {"label": "Lemma 2.4", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.1065, 0.22565, 0.78812, 0.09264]}], "links_sha256": "eda19423851e98f651d1fe7f17d1b4fc0b8cfbcc27619fc2cdb7a9059b40cb37"},
+   "theorem-5.4": {"label": "Theorem 5.4", "verdict": "pass", "boxes": [{"page": 35, "rect": [0.1065, 0.10055, 0.78812, 0.18211]}], "links_sha256": "17f397b43ccd67035504025d59f7ec2d2febca8217e78d69ca528e71add28d7d"}
+  }},
+  "1210.7013": {"version": "v2", "pdf_sha256": "a86feabd99bbad8e429e9c19fb34bd442988a0aa2915e3dca4f512f8a663c1d3", "parts": {
+   "lemma-3.3": {"label": "Lemma 3.3", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.11438, 0.81987, 0.77124, 0.09091]}, {"page": 12, "rect": [0.11438, 0.09343, 0.77124, 0.20791]}], "links_sha256": "66491351c7cfd35e459605f6ade2917d2ce495817dc6048636904dd6ed6dfb2f", "boxes_failed": [1], "holds": "Box 1, on p. 12, frames the drawing of Figure 5, which belongs to Lemma 3.4"},
+   "theorem-1.1": {"label": "Theorem 1.1", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.11438, 0.58418, 0.77124, 0.05471]}], "links_sha256": "f604f4a198278bd227998ad731dc28f9176b56a59d169a08021a4a4de3bbe634"}
+  }},
+  "1303.1026": {"version": "v3", "pdf_sha256": "4f22a6c2f995a8ea5c597eff8d8ab850daaa09fe9087c6672efbc9c94f4aba22", "parts": {
+   "construction-1": {"label": "Construction 1", "verdict": "fail", "boxes": [{"page": 6, "rect": [0.17756, 0.37879, 0.64161, 0.17172]}], "links_sha256": "dc0d42997edb1eaff719cf5c85433210adb8ce8baf9cda749648fd462ee547a4", "holds": "Words that start with k zeros, are nonzero at positions k+1 and n, and have no k consecutive zeros in between form a non-overlapping code…", "gdm": "GDM's docstring cites Blackburn's construction C_{S,J}(n): disjoint alphabets I and J, a prefix in S ⊆ I^k, J-letters at positions k+1 and n, and an S-free…", "there": "Construction 2, p.8"}
+  }},
+  "1303.5113": {"version": "v4", "pdf_sha256": "ad831a520a6f85d313087524c2f25f00389fc2c1392588dea1af1a12b3016c97", "parts": {
+   "assumption-5.1": {"label": "Assumption 5.1", "verdict": "pass", "boxes": [{"page": 63, "rect": [0.20628, 0.66667, 0.5852, 0.17023]}], "links_sha256": "1857469115f701f31b435e60bbd8f702f15905cf463058903d882cffbc7a70ae"},
+   "proposition-6.9": {"label": "Proposition 6.9", "verdict": "pass", "boxes": [{"page": 89, "rect": [0.20628, 0.14806, 0.58857, 0.14252]}], "links_sha256": "12fa93826be1d5dc21172622b7e232245aa88560b9b4f9623f53e3d41996a8dc"},
+   "theorem-3.10": {"label": "Theorem 3.10", "verdict": "pass", "boxes": [{"page": 31, "rect": [0.20628, 0.76405, 0.58744, 0.08551]}], "links_sha256": "969915d16808015f8d49c7b8ffc35753a553377dd8d4aa8d740f9064f1df20d9"}
+  }},
+  "1304.0114": {"version": "v3", "pdf_sha256": "1b187667323379f530a5b71fbf7f450f6fdb469f17e36f485810d61f028a0535", "parts": {
+   "conjecture-0.1": {"label": "Conjecture 0.1", "verdict": "pass", "boxes": [{"page": 1, "rect": [0.11438, 0.5564, 0.77124, 0.03283]}], "links_sha256": "ee4f9d1f75a2078dced9c1b2da3955e2f4a5ad7ff28b398dabe6d4e59f0237a4"}
+  }},
+  "1304.0194": {"version": "v2", "pdf_sha256": "0fed8e65c4604a5b98fdc7a29f54f5cae7a3dd6bb7b82346c114f53d7e9b812b", "parts": {
+   "lemma-4.4": {"label": "Lemma 4.4", "verdict": "pass", "boxes": [{"page": 21, "rect": [0.14815, 0.87542, 0.74837, 0.01852]}], "links_sha256": "7734db35b23f5fea5576232995ebd0978de764cfb572e56695fa5289d5d1c316"},
+   "section-6": {"label": "Section 6", "verdict": "pass", "boxes": [{"page": 31, "rect": [0.14815, 0.16246, 0.74837, 0.01852]}], "links_sha256": "a999eec28910498ad94d49dd522d53f7d70584f02e3e6fde2ea678b2d8a7ce2b"},
+   "section-7": {"label": "Section 7", "verdict": "pass", "boxes": [{"page": 35, "rect": [0.14815, 0.74579, 0.74837, 0.01852]}], "links_sha256": "a999eec28910498ad94d49dd522d53f7d70584f02e3e6fde2ea678b2d8a7ce2b"},
+   "theorem-1.4": {"label": "Theorem 1.4", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.14815, 0.10185, 0.74837, 0.03704]}], "links_sha256": "45b5a2428ab3cbc994f50a9b70f375364bdd5cbb8484d0b8864a2a7123cecec3"},
+   "theorem-7.1": {"label": "Theorem 7.1", "verdict": "pass", "boxes": [{"page": 36, "rect": [0.14815, 0.60101, 0.74837, 0.05387]}], "links_sha256": "45b5a2428ab3cbc994f50a9b70f375364bdd5cbb8484d0b8864a2a7123cecec3"}
+  }},
+  "1304.1207": {"version": "v1", "pdf_sha256": "b4c209af402fcd3b94234b7b762615f36dac343d26cb090147452841f18f6102", "parts": {
+   "theorem-2.4": {"label": "Theorem 2.4", "verdict": "fail", "boxes": [{"page": 6, "rect": [0.11438, 0.78704, 0.77124, 0.06397]}], "links_sha256": "5e493b834ca45cac5156013ff6ce237bfa6560b8219441476733e639d84315f7", "holds": "MacWilliams identity for partition enumerators: the dual code's enumerator equals the Krawtchouk transform of the code's enumerator divided by |C| (eq. 2.13)", "gdm": "GDM: 'Four-way characterization of mutually dual partitions (Gluesing-Luerssen [18, Thm 2.4])'", "there": "not in this version (nearest: Theorem 3.1, p.8)"}
+  }},
+  "1307.0120": {"version": "v1", "pdf_sha256": "e547779eec6bd51e441e26183eacd77b18dc0726a0d6fd29959bbaa34dbfc519", "parts": {
+   "theorem-3.6": {"label": "Theorem 3.6", "verdict": "pass", "boxes": [{"page": 12, "rect": [0.2037, 0.72054, 0.59259, 0.08165]}], "links_sha256": "f192869614585aa9affa5b0b070a9eb0c1c2ce23b615f9543f44dabf338e2997"}
+  }},
+  "1308.1334": {"version": "v6", "pdf_sha256": "d7e9f3063ef096a6b5a23be38499b997f8a5270153fec8929da4a640aeda9197", "parts": {
+   "lemma-2.1": {"label": "Lemma 2.1", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.18301, 0.73316, 0.63181, 0.13721]}, {"page": 4, "rect": [0.18301, 0.1734, 0.63181, 0.01599]}], "links_sha256": "c2dbb90f10307735b8117185b05fb404677437a7669a162c48039536120a898b", "boxes_failed": [1], "holds": "Box 1, on p. 4, frames only the running head ('4 S. Minsker') above Figure 1"}
+  }},
+  "1309.2573": {"version": "v2", "pdf_sha256": "b801e3b3169700112ae37ab992c150f1b3fbbe1e2bff7baab52dad1587c30933", "parts": {
+   "equation-2.1": {"label": "(2.1)", "verdict": "fail", "boxes": [{"page": 14, "rect": [0.13725, 0.72727, 0.72549, 0.02104]}], "links_sha256": "b73c4e5c7664f7644c07ec254817fdf90c03a2a2e8d48b12d461190d466d998a", "holds": "Equation (2.1), p. 14: choice of a map p* from N to M° restricting to p*_1 on N_uf and lifting p*_2", "gdm": "Range 'Section 2.1, eqs. (2.1)-(2.3)' for seed mutation. Lean: mutateSeedVec (e_k to -e_k, e_i to e_i + [ω(e_i,e_k)]_+ e_k), matrix mutation of the family's exchange matrix,…", "there": "(2.3) p. 15"},
+   "equation-2.2": {"label": "(2.2)", "verdict": "fail", "boxes": [{"page": 15, "rect": [0.13725, 0.20455, 0.72549, 0.02357]}], "links_sha256": "b73c4e5c7664f7644c07ec254817fdf90c03a2a2e8d48b12d461190d466d998a", "holds": "Equation (2.2), p. 15: identification of the seed tori X_s and A_s with split tori via cluster coordinates", "gdm": "Same range 'eqs. (2.1)-(2.3)' for seed mutation, exchange-matrix mutation and dual-basis mutation", "there": "(2.3) p. 15"},
+   "equation-2.3": {"label": "(2.3)", "verdict": "pass", "boxes": [{"page": 15, "rect": [0.13725, 0.83165, 0.72549, 0.05135]}], "links_sha256": "b73c4e5c7664f7644c07ec254817fdf90c03a2a2e8d48b12d461190d466d998a"},
+   "equation-2.4": {"label": "(2.4)", "verdict": "fail", "boxes": [{"page": 16, "rect": [0.13725, 0.23232, 0.72549, 0.06061]}], "links_sha256": "17a28ce9b9974e2998c8e3e5f19844a06d02afe14f0f4d7eb8c0176f44199a27", "holds": "Equation (2.4), p. 16: mutation rule for the exchange matrix ε_ij under seed mutation at k.", "gdm": "Annotation 'eqs. (2.4)-(2.5)' for the A-mutation pullback A^m(1+A^{p*(e_k)})^{-<m,e_k>} and the recovered Fomin-Zelevinsky A-exchange binomial A_k·μ*(A'_k)", "there": "(2.6) and (2.8), p. 16"},
+   "equation-2.5": {"label": "(2.5)", "verdict": "fail", "boxes": [{"page": 16, "rect": [0.13725, 0.44108, 0.72549, 0.02357]}], "links_sha256": "17a28ce9b9974e2998c8e3e5f19844a06d02afe14f0f4d7eb8c0176f44199a27", "holds": "Equation (2.5), p. 16: X-side birational mutation, pullback of characters z^n for n in N.", "gdm": "Annotation 'eqs. (2.4)-(2.5)' for the A-side pullback A^m(1+A^{p*(e_k)})^{-m(e_k)} on characters of M° and the A-exchange binomial", "there": "(2.6) and (2.8), p. 16"}
+  }},
+  "1310.0154": {"version": "v4", "pdf_sha256": "bf2e7424ca1da2358407955432a8d9c6cc46c674e2507cc1166cd640de58c90f", "parts": {
+   "theorem-2": {"label": "Theorem 2", "verdict": "fail", "boxes": [{"page": 7, "rect": [0.13834, 0.09259, 0.7244, 0.0463]}], "links_sha256": "57155c6012152c659acecabdfb72825e3acc68d9ef744de19f59b6d79583cc4d", "holds": "Matrix completion with side information: given known subspaces U-bar, V-bar of dimension r-bar, X* = U-bar^T M V-bar is the unique solution of program (6) when…", "gdm": "GDM cites the IEEE TIT version's Theorem 2: under standard incoherence alone, nuclear-norm minimisation recovers X_s", "there": "Theorem 1, page 4"}
+  }},
+  "1311.4600": {"version": "v3", "pdf_sha256": "dce1a7a03004186f7116efe64c1c62f0792db973cce4208ac1bfb5050d63cda9", "parts": {
+   "proposition-4.3": {"label": "Proposition 4.3", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.13341, 0.45764, 0.75336, 0.07205]}], "links_sha256": "7967ed92d701951fd4233c5c2be22c2a76e61d386134730ca1298568874f226e"}
+  }},
+  "1312.2128": {"version": "v1", "pdf_sha256": "c9cd8ea15dcc6e55b1baf4f46e12fec86b4b6933d9b51f49c7a2669cad3e3967", "parts": {
+   "lemma-5": {"label": "Lemma 5", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.13725, 0.36532, 0.70153, 0.03535]}], "links_sha256": "bdc77700b5c314bdd47c6609a50a63d04b473c70c4827666f045cf1a2d131b5a"},
+   "section-2": {"label": "Section 2", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.13725, 0.68519, 0.70153, 0.01599]}], "links_sha256": "bdc77700b5c314bdd47c6609a50a63d04b473c70c4827666f045cf1a2d131b5a"},
+   "theorem-1": {"label": "Theorem 1", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.13725, 0.33923, 0.70153, 0.09596]}], "links_sha256": "364e14b05deeb96d28f9cd23eee34727b2338419ef20c781de2183e6c0d5c7de"},
+   "theorem-2": {"label": "Theorem 2", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.13725, 0.51684, 0.70153, 0.16246]}], "links_sha256": "fce2f991a2c836b588484f580c65c6de81d60c89ea177972247a9c394d968d79"}
+  }},
+  "1402.5132": {"version": "v3", "pdf_sha256": "6d1cd1836eab75c785d926794332686b6210d754ec4a044dd200dd3152accf60", "parts": {
+   "theorem-2": {"label": "Theorem 2", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.1122, 0.65909, 0.77996, 0.02104]}], "links_sha256": "54d4cd0a78b92416eadc3778cb2e35d0ff691a52ab4adaa30f87af6fd40a176b"}
+  }},
+  "1403.5232": {"version": "v2", "pdf_sha256": "f71654740a6ded1ec6dabb3cb5e3ee97e135d80247d39ebe2bf1620095136f22", "parts": {
+   "lemma-17": {"label": "Lemma 17", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.11438, 0.17677, 0.77124, 0.2963]}], "links_sha256": "fa02a27df0c71d452650c6e2cfca3d535586625e17c92e54e9010be62e2d86e6"}
+  }},
+  "1403.5937": {"version": "v2", "pdf_sha256": "a273e17a6ca1099d7d57be531301fe4b77a6037e043d27855690e759bae8ca16", "parts": {
+   "lemma-6.1": {"label": "Lemma 6.1", "verdict": "pass", "boxes": [{"page": 31, "rect": [0.2037, 0.43266, 0.59259, 0.14226]}], "links_sha256": "0e52d0df9ccaccf2caa4a201aeaecc722f792607adfa548845e00feaa016bafa"}
+  }},
+  "1404.5609": {"version": "v3", "pdf_sha256": "ef7d8890de5842cb09028805516cb0d574c0ce3dd1f275add45d80dcf1727080", "parts": {
+   "theorem-1": {"label": "Theorem 1", "verdict": "fail", "boxes": [{"page": 6, "rect": [0.20261, 0.67761, 0.59259, 0.1069]}], "links_sha256": "a691577c234df9c6032748d722b32d2c9ea2f46e5a014eb46556cc86321651db", "holds": "The plain knockoff filter controls a modified FDR: the expected number of false selections divided by (number of selections + 1/q) is at most q, over…", "gdm": "GDM means FDR control for knockoff+. L2: with conditionally null sign flips, the exact FDR of the knockoff+ selection set is at most q. L1 sharpens…", "there": "Theorem 2, page 7 (knockoff+ in Definition 2, page 7)"}
+  }},
+  "1407.0900": {"version": "v3", "pdf_sha256": "3d4f2fce11009693c5d8549713b0833ce56be8e6ac870c6d6bceeed23240fc5f", "parts": {
+   "lemma-13": {"label": "Lemma 13", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.11438, 0.22306, 0.77124, 0.01936]}], "links_sha256": "ce89a60317e858a8a3c1c15de2709e4be1c50d4ac3194224c1062bb0406b411e"},
+   "theorem-2": {"label": "Theorem 2", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.11438, 0.74411, 0.77124, 0.05387]}], "links_sha256": "43ff33e0b4742dcb8b8fd4c9bba89b675a8ea93f55009baa21b103c136cc5f12"}
+  }},
+  "1407.1065": {"version": "v3", "pdf_sha256": "868bf209f6a66512374a327c765c43749bfc84cc0c732c195d15b463b9c74e91", "parts": {
+   "theorem-3.3": {"label": "Theorem 3.3", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.11438, 0.47054, 0.77124, 0.07997]}], "links_sha256": "29d6638719f29b543db3e7982d2c1baf0f258c917aaf3687d1894610655ebb10"}
+  }},
+  "1408.2156": {"version": "v1", "pdf_sha256": "bb862ee791f942e45531b0ffd34857da964adde73ec9617d2bc03ea75b4dc37b", "parts": {
+   "corollary-2": {"label": "Corollary 2", "verdict": "pass", "boxes": [{"page": 19, "rect": [0.13725, 0.53788, 0.72876, 0.13384]}], "links_sha256": "dec4a7a8b9cfee44f9449cc5960548851fb93b8f8d4dd98184fe535a38911514"}
+  }},
+  "1408.2568": {"version": "v1", "pdf_sha256": "fb98edd6b51ffafd9ed0693df38e0626421bb7a64ba12f41fe5989be27bfd47f", "parts": {
+   "theorem-3.2": {"label": "Theorem 3.2", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.13341, 0.31829, 0.75336, 0.10451]}], "links_sha256": "1267179ef164152a7b381326ca472679659aec8b2cf91058c121e5d6fa869a65"},
+   "theorem-5.4": {"label": "Theorem 5.4", "verdict": "pass", "boxes": [{"page": 14, "rect": [0.13341, 0.14173, 0.75336, 0.08551]}], "links_sha256": "819acaaeb3eee0fe0479cd4adf6611ff0ab5b81881fc2c92895b7fbe014455e1"}
+  }},
+  "1409.5967": {"version": "v3", "pdf_sha256": "e64ed2c60b1da4f3e15f4b902d2bba967d8644dcef00e8d21a831a572a6535b7", "parts": {
+   "equation-3.2": {"label": "(3.2)", "verdict": "fail", "boxes": [{"page": 7, "rect": [0.2037, 0.73569, 0.59259, 0.02104]}], "links_sha256": "6b4af2a3feb4125e00b891bb090ca3a0726fe2ee21545994ff90beab045821c7", "holds": "Proposition 3.3's display: with principal coefficients every X-function is a Laurent polynomial in x and an ordinary polynomial in y and z, with integer coefficients", "gdm": "Annotation 'Section 3, eq. (3.2)', closeMatch. The Lean rewrites the generalized exchange polynomial sum z_s M_-^{r-s} M_+^s over a field as M_-^r times sum z_s (M_+/M_-)^s,…", "there": "Exchange relation (2.11), page 4 (u_k from (2.12))"},
+   "section-2": {"label": "Section 2", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.2037, 0.52694, 0.59259, 0.01599]}], "links_sha256": "09928149772ce6b552698ed78e89f5dd024556578349d0c0fd1f26525019f94e"},
+   "section-3": {"label": "Section 3", "verdict": "fail", "boxes": [{"page": 6, "rect": [0.2037, 0.51347, 0.59259, 0.01599]}], "links_sha256": "6b4af2a3feb4125e00b891bb090ca3a0726fe2ee21545994ff90beab045821c7", "holds": "Heading of Section 3, which covers principal coefficients, X- and Y-functions, polynomiality (Prop. 3.3), c-vectors, F-polynomials and g-vectors", "gdm": "Same annotation 'Section 3, eq. (3.2)'. The Lean states the univariate factorization of the generalized exchange polynomial as M_-^r times sum z_s (M_+/M_-)^s.", "there": "Section 2.1, exchange relation (2.11), page 4 (also (2.6), page 3)"}
+  }},
+  "1409.7187": {"version": "v3", "pdf_sha256": "de4393ec6ae787021f2c4a8539bc95b02c522b04bdcc885cf1569b1b459c0119", "parts": {
+   "theorem-3": {"label": "Theorem 3", "verdict": "pass", "boxes": [{"page": 16, "rect": [0.12854, 0.17593, 0.72767, 0.10438]}], "links_sha256": "dcf6206f048b29b704d09cf44153aa1c5fb9e63a74e988fc9b5d633b07a7d43d"}
+  }},
+  "1411.0848": {"version": "v3", "pdf_sha256": "893d12ca975239eea51f8143ee88fe6cf7f7e892231d05f9ae2b4c96762e3cd0", "parts": {
+   "lemma-2.1": {"label": "Lemma 2.1", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.13235, 0.25871, 0.75735, 0.03223]}], "links_sha256": "b28080e81e4c56d168333e83ea1967af65c2171f4e83397ac021327ab9443caa"}
+  }},
+  "1411.1394": {"version": "v2", "pdf_sha256": "141730d2b2e9fa31b49e8a8d1edfea759784950ca36a1531bef41b25525d4105", "parts": {
+   "corollary-5.5": {"label": "Corollary 5.5", "verdict": "pass", "boxes": [{"page": 53, "rect": [0.13725, 0.4899, 0.72549, 0.06061]}], "links_sha256": "a9247a8014bd62424328c393aa44271ae2ff73ae309406acd5f3bb5bb608c337"},
+   "section-1": {"label": "Section 1", "verdict": "pass", "boxes": [{"page": 17, "rect": [0.13725, 0.48316, 0.72549, 0.01852]}], "links_sha256": "07ad4b76fa92d451ad00b51d84f73e1b6c502f69cdb6de2f21cf16b17425958b"},
+   "section-5": {"label": "Section 5", "verdict": "pass", "boxes": [{"page": 50, "rect": [0.13725, 0.74495, 0.72549, 0.01852]}], "links_sha256": "1d9f9292ce54f4962232708cb86e30e95f55826b5705c364050d6c4a9c72fdfb"},
+   "theorem-1.24": {"label": "Theorem 1.24", "verdict": "pass", "boxes": [{"page": 29, "rect": [0.13725, 0.83838, 0.72549, 0.06061]}], "links_sha256": "bc31ad2faa02706cd51ca4e0949dea836e2e96c6d99fe54135c099a8bfd77045"}
+  }},
+  "1412.2584": {"version": "v4", "pdf_sha256": "8154a2e8b7b7000b29cd53d777a6b1449d8f35c0edafcbc239d20a3f3aa090ec", "parts": {
+   "lemma-3.12": {"label": "Lemma 3.12", "verdict": "pass", "boxes": [{"page": 19, "rect": [0.11438, 0.42761, 0.77124, 0.04377]}], "links_sha256": "92c805f9dfff9da931d1997e969b755722135110e605f15b8f7fabef12e6d7d1"}
+  }},
+  "1412.6911": {"version": "v2", "pdf_sha256": "2818829222014b3e509bbc16b6fb87098f6c640a34e4e8f52ac5c3c41576be2b", "parts": {
+   "lemma-2.2": {"label": "Lemma 2.2", "verdict": "fail", "boxes": [{"page": 8, "rect": [0.11547, 0.48891, 0.77018, 0.11331]}], "links_sha256": "3d6b84b6a344302aa1651e138f557230750f9568bd3c28e8dfc4e3404793ab3f", "holds": "An arithmetic lemma, a variant of the Frobenius coin problem: if all multiples of n1 are allowed and only boundedly many of each other n_i, the…", "gdm": "For a critical, irreducible, nondegenerate multitype GW tree with small exponential moments, there are a span d, residues a_i and C > 0 such that p_i(q)…", "there": "Periodicity: Proposition 2.2, p. 8. n^{-3/2} asymptotic: estimate (H'_w), Sec. 4.3 and 4.3.1, pp. 19-20"},
+   "proposition-2.2": {"label": "Proposition 2.2", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.11547, 0.28764, 0.77018, 0.08716]}], "links_sha256": "ac36401071f516cb520c409847493ba2ffaa36690af403affe1d769494137483"},
+   "theorem-3.1": {"label": "Theorem 3.1", "verdict": "pass", "boxes": [{"page": 12, "rect": [0.11547, 0.18938, 0.77018, 0.12916]}], "links_sha256": "20d233684143433d366a6bb238f53ee111cd03636d8b19099e2e8cc37248e11f"}
+  }},
+  "1501.04585": {"version": "v4", "pdf_sha256": "ec546fdf256b3b3b26b161886c5bab5efb372978ab430c0032e55919f5329277", "parts": {
+   "lemma-14": {"label": "Lemma 14", "verdict": "pass", "boxes": [{"page": 21, "rect": [0.11656, 0.54545, 0.70697, 0.18519]}], "links_sha256": "c298b1ef6247fce67a53e070aada4e12f7366e63789c79e8367a09def248ada8"}
+  }},
+  "1502.01870": {"version": "v4", "pdf_sha256": "a2fe0f0f2ea98f633feb89474e45a549ac8d9345238ac8190017cb35b700a0b3", "parts": {
+   "lemma-3": {"label": "Lemma 3", "verdict": "fail", "boxes": [{"page": 14, "rect": [0.11438, 0.78788, 0.76797, 0.0404]}], "links_sha256": "4698de1572673d891595745f5119c9b199e713f9dbbe80258d3c582d91f3fb5a", "holds": "One-mode criterion: a pair (K, alpha) satisfies condition (27) exactly when the square root of det alpha is at least 1 - |det K| (eq. 48)", "gdm": "GDM cites De Palma-Mari-Giovannetti-Holevo 'Lemma 3'. The Lean proves that the infimum over Gaussian states of Re(w* Gamma w) equals |w* Omega w|, with support lemmas:…", "there": "Lemma 5, p.18 (eq. 72; proof pp. 18-19)"}
+  }},
+  "1503.00285": {"version": "v6", "pdf_sha256": "7343335619b54a024c10b14e4a89746f333d4187e225089e7207480732515e48", "parts": {
+   "theorem-3.1": {"label": "Theorem 3.1", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.2037, 0.4899, 0.59259, 0.15488]}], "links_sha256": "69b11b1ea0740862248dd2cbe4d7aae661888e379b27428788535c2cb85d0b7b"},
+   "theorem-4.2": {"label": "Theorem 4.2", "verdict": "pass", "boxes": [{"page": 13, "rect": [0.2037, 0.25084, 0.59259, 0.0968]}], "links_sha256": "4669ba0b5c5baf3a9bfeb8dbda4a376e21c4d15b0b24a3b06378b92ea9264b66"}
+  }},
+  "1503.03430": {"version": "v2", "pdf_sha256": "4feadf910be2cc7e5a9e5f0b2251df0bde67882d417531807a716598b088bdb7", "parts": {
+   "theorem-1": {"label": "Theorem 1", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.21678, 0.57239, 0.5719, 0.0303]}], "links_sha256": "5d8de5fcf227c920b9860844b87204b1f00335c6da52cad4d41b64e6138f7d5f"}
+  }},
+  "1503.04675": {"version": "v4", "pdf_sha256": "f6b0d31dffc84770b4ab0d76f1b381f595591b381318f73f447d235aeceeb754", "parts": {
+   "section-1": {"label": "Section 1", "verdict": "pass", "boxes": [{"page": 1, "rect": [0.18736, 0.54882, 0.64161, 0.01599]}], "links_sha256": "fdf984bf41a58c91c12f943b81df8a6bec691293f55c71b82a0a40d883f473c1"},
+   "section-2": {"label": "Section 2", "verdict": "fail", "boxes": [{"page": 4, "rect": [0.18736, 0.50337, 0.64161, 0.01599]}], "links_sha256": "fdf984bf41a58c91c12f943b81df8a6bec691293f55c71b82a0a40d883f473c1", "holds": "Heading of Section 2 (p.4): which quivers admit maximal green sequences, covering acyclic quivers, 2-vertex quivers and Q_{a,b,c}, ending with the counterexample to mutation invariance", "gdm": "Annotation 'Sections 1-2, Reddening vs. maximal green sequences'. The Lean: for the A2 matrix, the word [1,1,1,0] is a reddening sequence but not a maximal green…", "there": "Section 3.1, Definition 3.1.1 and the following paragraph, page 6"}
+  }},
+  "1505.00213": {"version": "v2", "pdf_sha256": "27dfee9b48d1cb6836e479cea7265077f8ff862a4ea63f36a2f119cad6bc8572", "parts": {
+   "definition-5.1": {"label": "Definition 5.1", "verdict": "fail", "boxes": [{"page": 41, "rect": [0.11438, 0.56902, 0.77124, 0.05556]}], "links_sha256": "47028311941b88c7173ba3035540cb085fc33d2998ecc8b4cbb697faf6ef1312", "holds": "Defines the category 2^n_+: the cube category with an extra object * (a second copy of the terminal object) and its Hom sets", "gdm": "GDM: a k-dimensional box map refining a correspondence. Lean BoxMap: a sub-box of [0,1]^k per apex element of a span, interior-disjoint when two elements share a…", "there": "Definition 5.3 (E({B_x},s), p. 42) and Definition 5.8 (disjoint box map refining a correspondence, p. 43), Section 5.1"},
+   "proposition-5.22": {"label": "Proposition 5.22", "verdict": "pass", "boxes": [{"page": 45, "rect": [0.11438, 0.34175, 0.77124, 0.11532]}], "links_sha256": "5f7d897d3fa696f3edfddc385908f037823fbdfff93f12e77a750282ec55d987"},
+   "proposition-6.1": {"label": "Proposition 6.1", "verdict": "fail", "boxes": [{"page": 51, "rect": [0.11438, 0.52104, 0.77124, 0.0867]}], "links_sha256": "b92e54924ca00b830cf2b2b4bffe7a37067232e2995ddc4651251aa699a4e7a0", "holds": "For a spatial refinement of a cube functor into the Burnside category, the homotopy colimit has a CW structure with cells indexed by the generators, and…", "gdm": "GDM: planar three-cube ladybug hexagon coherence. Lean: for a planar PD code, pdLadybugMatch satisfies the 3-cube coherence identity on every non-degenerate 3-subcube", "there": "not in this version (Example 4.21, p. 32, only cites [LS14a, Section 5.4]; condition (CF-1) of Lemma 4.4,…)"},
+   "section-5.2": {"label": "Section 5.2", "verdict": "pass", "boxes": [{"page": 44, "rect": [0.11438, 0.77525, 0.77124, 0.01431]}], "links_sha256": "55688c27e9a7639d1380276c3475de2cc335ee3a22eb48d665a249d0d3f37b34"}
+  }},
+  "1505.02302": {"version": "v2", "pdf_sha256": "fe89d4148f3898f5dacda6f8177f68df14560bcae8345b0590ac89920552855b", "parts": {
+   "theorem-2.1": {"label": "Theorem 2.1", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.2037, 0.24663, 0.59259, 0.05135]}], "links_sha256": "c3cf7eeaa2f1fc3b8a3905548c02f09b87fac624979cd3cab14c251d5084911c"}
+  }},
+  "1505.04125": {"version": "v2", "pdf_sha256": "f0d577323061c9c2ad51d402b6e9be22f2ca711f833a61b67dd3da5d51794133", "parts": {
+   "section-2": {"label": "Section 2", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.19507, 0.82185, 0.61323, 0.01584]}], "links_sha256": "54674ce844af6719135f244bbe0acae1d85a80d82f63054939f38938a2f2b73c"}
+  }},
+  "1505.05116": {"version": "v3", "pdf_sha256": "7d755c4a3b49de7ae1f7c95ef73e0e89a9fa6ac1bc553b2d84740b898b52d15b", "parts": {
+   "theorem-4.2": {"label": "Theorem 4.2", "verdict": "pass", "boxes": [{"page": 12, "rect": [0.09978, 0.14025, 0.80157, 0.10301]}], "links_sha256": "ee4e4d55d98b7c78752ba274e43ee6307ea7c4eb1d5febff0cc9a8b532948206"},
+   "theorem-6.3": {"label": "Theorem 6.3", "verdict": "pass", "boxes": [{"page": 27, "rect": [0.09978, 0.53962, 0.80157, 0.11331]}], "links_sha256": "43be2eb2fc515c969d3334a48a2b0ec6b04069f94a87421bc2a40a9a83996724"}
+  }},
+  "1506.04887": {"version": "v2", "pdf_sha256": "044ead1f853d6d59f4e8be4cbf535ba3fe8039328150a604b028c98ac09e6881", "parts": {
+   "section-3": {"label": "Section 3", "verdict": "fail", "boxes": [{"page": 9, "rect": [0.11438, 0.36953, 0.74837, 0.02189]}], "links_sha256": "ad9ec2c5d46bd3686e163143474fa3f01e6a318cb3a960d364634de2cdba3106", "holds": "Heading of Moss's Section 3: subdivision and Ex, Ex-infinity X is Kan, j_X: X -> Ex X is strong anodyne via a regular pairing, and properties…", "gdm": "GDM ties Section 3 (relatedMatch) to the instance that (ihom K).obj X of an n-truncated quasicategory is n-truncated", "there": "Section 2 'Anodyne extensions': Prop 2.16 and Lemma 2.17, page 6 (pairings 2.5-2.15, pp. 3-6)"}
+  }},
+  "1507.00671": {"version": "v3", "pdf_sha256": "5fb8dc11180d4bff245ac7dae86bfa52a9956556f00aa87492feb829eb29cc4f", "parts": {
+   "proposition-2.3": {"label": "Proposition 2.3", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.20261, 0.16582, 0.59259, 0.15236]}], "links_sha256": "bb30a2e5394c6b18fd8bd62f34920ac773fc3a8a545d9754dfbdf0054d6d2283"}
+  }},
+  "1507.03745": {"version": "v1", "pdf_sha256": "9348fdd99cdc2f39b9ff0ea632f9915962486067b2734609a9ef790e9aa47b12", "parts": {
+   "lemma-1": {"label": "Lemma 1", "verdict": "fail", "boxes": [{"page": 11, "rect": [0.25599, 0.49074, 0.48693, 0.02357]}], "links_sha256": "4249a44688c235aac93abc02fa542bf14b6f9b38a6567deec15f0a30949aa8f3", "holds": "Four distinct points (x_i, x_i^2) on the parabola y = x^2 lie on one circle exactly when x0 + x1 + x2 + x3 = 0.", "gdm": "GDM cites a Manturov–Nikonov 2015 Lemma 1 as a transversality lemma (after Thom)", "there": "not in this version (general position only cited from ref. [3], pages 3 and 6)"}
+  }},
+  "1507.08142": {"version": "v3", "pdf_sha256": "ddd2cfd617a3cb2cd1d673587a857072269f4dba40445810fcad6191acd51fce", "parts": {
+   "theorem-5.15": {"label": "Theorem 5.15", "verdict": "fail", "boxes": [{"page": 20, "rect": [0.14686, 0.5, 0.7074, 0.08399]}], "links_sha256": "8dc4ff055032359893b0ed98cd2722a5d31121bcb1b07ce5b33b75220a56238a", "holds": "Modularity: the trace functions and twisted traces of V^G-modules are modular forms of weight wt[v] for a congruence subgroup of level N, or lcm(3,N) when 24…", "gdm": "GDM means the cyclic orbifold construction: leechOrbifoldVOA picks the orbifold VOA of V_Leech for a type-0 automorphism", "there": "Theorem 5.16, pages 20-21"}
+  }},
+  "1508.04093": {"version": "v2", "pdf_sha256": "3374e99ec7faf8f838a71a03c14bd5f65b90dc3f71adc6e3a1bb464b138d9e8f", "parts": {
+   "theorem-2.3": {"label": "Theorem 2.3", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.11836, 0.55155, 0.7648, 0.06006]}], "links_sha256": "dd4a2e9df8570df199d0a64db665299ab57b4c53ee8df23a928ce8cfdcd815e3"}
+  }},
+  "1509.05385": {"version": "v2", "pdf_sha256": "cbfe153846b8eb499a8cfd4ed4134c8b7be94370f8d0f969ec6db4a3228e38c9", "parts": {
+   "definition-3.1": {"label": "Definition 3.1", "verdict": "pass", "boxes": [{"page": 10, "rect": [0.12636, 0.3266, 0.74728, 0.17845]}], "links_sha256": "645d34dbc56fe5461799d2400256e79c2e5965c0157d9627e7b3d53582166333"},
+   "section-3": {"label": "Section 3", "verdict": "pass", "boxes": [{"page": 10, "rect": [0.12636, 0.14731, 0.74728, 0.01852]}], "links_sha256": "645d34dbc56fe5461799d2400256e79c2e5965c0157d9627e7b3d53582166333"}
+  }},
+  "1509.05422": {"version": "v4", "pdf_sha256": "467329ae414b669808555fddf131be3bc07025777ae3af8ccdea6e98db6722e9", "parts": {
+   "theorem-1.3": {"label": "Theorem 1.3", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.19507, 0.26762, 0.61099, 0.26366]}], "links_sha256": "bc57e2eab2ec66529c67ec9f829460b618a1a5ce0ce32d1ae05e406ed42845d6"}
+  }},
+  "1509.05724": {"version": "v1", "pdf_sha256": "443a07be3300f353a443b425cfe2878f6904b4e9e38153335538a29c8945502e", "parts": {
+   "theorem-1.1": {"label": "Theorem 1.1", "verdict": "fail", "boxes": [{"page": 2, "rect": [0.14126, 0.13381, 0.77018, 0.13222]}], "links_sha256": "94c8231c8b14b61451d069cb3a92ccf578de5d8942eb12db7a9a986f48da719e", "holds": "Intersections of orthogonal projections: for a positive-measure set of m-planes V, P_V(A) and P_V(B) meet in positive measure, have interior, or have large dimension, depending on…", "gdm": "GDM means the Mattila-Orponen radial visibility theorem. Lean: for Borel E in R^d with dim E > d-1, the set of centres y from which the…", "there": "Corollary 1.5, page 3 (bound n-1; the Lean's 2(n-1)-dim A bound is only conjectured right after it)"}
+  }},
+  "1509.07733": {"version": "v1", "pdf_sha256": "32bd27b2edb663e6d3438ded0ee6a4f931943bb813b73103c29254e49c21eb06", "parts": {
+   "theorem-1.1": {"label": "Theorem 1.1", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.13229, 0.79652, 0.73879, 0.03088]}], "links_sha256": "32236c96db06f01fe235ec9583bdc78d3ff67f4c99bb7d73ebe9b00524a49796"}
+  }},
+  "1602.01233": {"version": "v1", "pdf_sha256": "b5713d478b8a0cd957a28d6edb59aed909f92a9d99aa204df267abe0ff69f3e5", "parts": {
+   "corollary-5.3": {"label": "Corollary 5.3", "verdict": "pass", "boxes": [{"page": 20, "rect": [0.11771, 0.19873, 0.7657, 0.15835]}], "links_sha256": "b6a644b8f2650735b189db709fa47e08805019b27ed73f0952f39b9c7ae23d0f"},
+   "corollary-6.21": {"label": "Corollary 6.21", "verdict": "fail", "boxes": [{"page": 27, "rect": [0.11771, 0.08472, 0.7657, 0.03721]}], "links_sha256": "b47bc4f1c8f239ce31cdc047b4dce45cdc42090bd7beb9f7556b6facc66f295f", "holds": "For every residue field in the list of Proposition 6.20, no existential formula defines the valuation ideal in any equicharacteristic henselian valued field with that residue…", "gdm": "Every infinite algebraic extension of F_p is PAC, hence large, hence a large Z-field (GDM cites Fried-Jarden 11.2.4)", "there": "Closest: Proposition 6.16 and Proposition 6.20(4), p. 26"},
+   "section-5": {"label": "Section 5", "verdict": "pass", "boxes": [{"page": 19, "rect": [0.11771, 0.15123, 0.7657, 0.01742]}], "links_sha256": "ddca4f153015b0a4e0f2e319c7f35acd1ed8586beefe543ebbcc71aff99268ef"}
+  }},
+  "1602.03795": {"version": "v4", "pdf_sha256": "c33d5e0ea95ae2285224314b2006724096ad52c1043f945989bafc2e7c4c51fd", "parts": {
+   "corollary-2.9": {"label": "Corollary 2.9", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.14815, 0.76599, 0.71351, 0.13721]}], "links_sha256": "dd39f85bc027ea6e56a2f55bb1d1cdec2eee3d90b1ecca3963fb854181c90592"}
+  }},
+  "1602.04705": {"version": "v2", "pdf_sha256": "0f4658f8000fe2cc4090e56615570f068865ea56ac8b259c05b0ad58d0a85bb8", "parts": {
+   "theorem-1": {"label": "Theorem 1", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.17756, 0.7963, 0.64161, 0.09596]}], "links_sha256": "a67b3233e8aceecefdf25e92670bc60ee37ff5f124ddb2ea982ea3e6bec82a1c"},
+   "theorem-2": {"label": "Theorem 2", "verdict": "pass", "boxes": [{"page": 12, "rect": [0.17756, 0.23232, 0.64161, 0.07407]}], "links_sha256": "a67b3233e8aceecefdf25e92670bc60ee37ff5f124ddb2ea982ea3e6bec82a1c"}
+  }},
+  "1602.06664": {"version": "v3", "pdf_sha256": "d7e1e6e12ce9b04eb1655f1991a81d714b4eeefdb2a0947bebc2aad64a53b6fb", "parts": {
+   "theorem-2.1": {"label": "Theorem 2.1", "verdict": "fail", "boxes": [{"page": 9, "rect": [0.11329, 0.31481, 0.79521, 0.06229]}], "links_sha256": "4ac994c40621c12f76253b5fe1a84f9c131026d30a5f69d329a922b1bd73b2a7", "holds": "Population landscape: the critical points of the expected objective E[f] are 0 (a local maximum), the target set X (minimisers) and a sphere S (saddles)", "gdm": "GDM means the finite-sample benign landscape plus gradient-descent recovery", "there": "Theorem 2.2, page 11 (for L1)"}
+  }},
+  "1602.08854": {"version": "v2", "pdf_sha256": "c9c201bec7f408a4195f4e01cf0e2f1e11c2cdd15704b7252c52f537f8cce37a", "parts": {
+   "section-4": {"label": "Section 4", "verdict": "pass", "boxes": [{"page": 9, "rect": [0.12444, 0.79652, 0.75336, 0.01742]}], "links_sha256": "7e7837845c61e87c7bf5c59d2bcd111298e8e85a89d2af589299b5bec304ff7f"},
+   "theorem-1.1": {"label": "Theorem 1.1", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.12444, 0.88361, 0.75224, 0.03563]}], "links_sha256": "7e7837845c61e87c7bf5c59d2bcd111298e8e85a89d2af589299b5bec304ff7f"},
+   "theorem-4.1": {"label": "Theorem 4.1", "verdict": "pass", "boxes": [{"page": 9, "rect": [0.12444, 0.88361, 0.75336, 0.03563]}], "links_sha256": "97026922d8472c7d08326a156f548345f7c6a46f49dab4fa75d6642ef0d450a6"}
+  }},
+  "1604.06843": {"version": "v2", "pdf_sha256": "55705486d01dd0a8e9b2e62f0789cd8b71f93c99486d1a283af1fe00fddb374e", "parts": {
+   "proposition-5.1": {"label": "Proposition 5.1", "verdict": "pass", "boxes": [{"page": 15, "rect": [0.11438, 0.65404, 0.77124, 0.05892]}], "links_sha256": "84372b7efa924d91b6cb8dfca20dedaa00846f9b9a0083d0bfa5d7fead004d10"}
+  }},
+  "1605.02065": {"version": "v1", "pdf_sha256": "dce7b0a78353823d87dcf9bf87b02816d8a8f973df4d8e63c4a9dfee3af1d4c1", "parts": {
+   "proposition-1.3": {"label": "Proposition 1.3", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.11438, 0.40488, 0.77124, 0.03788]}], "links_sha256": "37b1707b2649b7cb9c959cf65a722147c2750e107a36114a27c72a8176c5a53b"}
+  }},
+  "1606.02169": {"version": "v3", "pdf_sha256": "c60758aee9e0727c5618a34b6cd8e3d4e8a533a675b6f8336b5fa51c3b243210", "parts": {
+   "theorem-1.2": {"label": "Theorem 1.2", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.17713, 0.23357, 0.7074, 0.08155]}], "links_sha256": "0a9dfba04a803409cb9f1053fc5626b20c02f4b08f3f15751f1bada5f4c3fdd2"}
+  }},
+  "1608.02638": {"version": "v2", "pdf_sha256": "c81eb6e494b16d1f7c249b1bdf6969663bd16b401287ae44f40f659fad0c0642", "parts": {
+   "proposition-10": {"label": "Proposition 10", "verdict": "pass", "boxes": [{"page": 15, "rect": [0.11438, 0.38552, 0.77124, 0.09175]}], "links_sha256": "fdf2d02ac46ce0733872639237a851fe717254b0aa9a2564b01a4c83a0c75dff"},
+   "proposition-3": {"label": "Proposition 3", "verdict": "pass", "boxes": [{"page": 10, "rect": [0.11438, 0.22896, 0.77124, 0.02104]}], "links_sha256": "fdf2d02ac46ce0733872639237a851fe717254b0aa9a2564b01a4c83a0c75dff"}
+  }},
+  "1609.08265": {"version": "v2", "pdf_sha256": "f1bf56cba38ea3f49c613ccf873816f71f87956f10beade3c63e08a1f8558617", "parts": {
+   "definition-2.1": {"label": "Definition 2.1", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.2037, 0.39899, 0.59259, 0.01936]}], "links_sha256": "f21a76c896be00e93185a3bd45f4ff7637e8cfef91d5782478b7a521d10f186c"},
+   "theorem-3.6": {"label": "Theorem 3.6", "verdict": "pass", "boxes": [{"page": 10, "rect": [0.2037, 0.20875, 0.59259, 0.09428]}], "links_sha256": "ba17bafe657c6f8d7bfb6413d4c7c4a5362d747c311645d710af0f6fb5b07dbb"},
+   "theorem-5.3": {"label": "Theorem 5.3", "verdict": "pass", "boxes": [{"page": 14, "rect": [0.2037, 0.7298, 0.59259, 0.03788]}], "links_sha256": "b872cac3ce1fdc1b9675a1ec509b70a8976c30a2df8f312a0bfa5d1c210e1c58"},
+   "theorem-5.5": {"label": "Theorem 5.5", "verdict": "pass", "boxes": [{"page": 16, "rect": [0.2037, 0.18687, 0.59259, 0.03872]}], "links_sha256": "dde0bf5ea2e48ab540d9c5510c6c538dcafc5d4ae0850db51ae7ab7fbe4942e8"}
+  }},
+  "1610.08339": {"version": "v2", "pdf_sha256": "0391c8cf862664695edd69e9c667fd01c3e792c03b39889a0c65e6b8943e6d5a", "parts": {
+   "theorem-7.4": {"label": "Theorem 7.4", "verdict": "pass", "boxes": [{"page": 100, "rect": [0.2037, 0.30724, 0.59259, 0.10101]}], "links_sha256": "089a1db6f1ff5d5ee97f5567ac0b94d0a43bd2695636425bd3a4da52c5876c42"}
+  }},
+  "1611.08721": {"version": "v2", "pdf_sha256": "72269c19000d228518044bcfb99f6c1ab1f12cd8ca31640c93456914b0c7711d", "parts": {
+   "theorem-3.2": {"label": "Theorem 3.2", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.20261, 0.4596, 0.59259, 0.10943]}], "links_sha256": "55930b8cafa92b3fd701c57e8e3f09edf130221ea322700fce9fbb2aaf2e9c4f"},
+   "theorem-4.4": {"label": "Theorem 4.4", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.20261, 0.26263, 0.59259, 0.01684]}], "links_sha256": "018286726e09e6ccb551c430a44cf398f03ed7205cb4d054d212c588b3a18ff1"},
+   "theorem-4.5": {"label": "Theorem 4.5", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.20261, 0.59007, 0.59259, 0.01768]}], "links_sha256": "018286726e09e6ccb551c430a44cf398f03ed7205cb4d054d212c588b3a18ff1"}
+  }},
+  "1702.00709": {"version": "v2", "pdf_sha256": "a3f4484078f3ad6d289ee38ecb85f6b8359a7a45e3fc8303799c44ac1ce50ebe", "parts": {
+   "lemma-1": {"label": "Lemma 1", "verdict": "pass", "boxes": [{"page": 10, "rect": [0.11438, 0.31229, 0.61002, 0.06229]}], "links_sha256": "93c60bce23b0f0fa8c614d05092c430c27cfded1057fe958ae2118ac0aae1449"},
+   "lemma-3": {"label": "Lemma 3", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.11438, 0.36785, 0.61002, 0.05976]}], "links_sha256": "9d1a53266f3339c27f752fdaeb039e3fa202dbeb1786b36b93bce0da98d656e3"},
+   "theorem-7": {"label": "Theorem 7", "verdict": "pass", "boxes": [{"page": 12, "rect": [0.11438, 0.76347, 0.61002, 0.11785]}], "links_sha256": "d40127c9ffd3e54ef450b24114bde06d10d50d3dedec9629164fd49dc64421d5"}
+  }},
+  "1702.02793": {"version": "v2", "pdf_sha256": "351be0787bde220d9726c4d17eb3f17dc2733304c2c065434a49a0ed3dd91906", "parts": {
+   "theorem-1": {"label": "Theorem 1", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.2037, 0.65152, 0.59259, 0.07828]}], "links_sha256": "e053922dadb90fd6190c9473a83325d6869e71a5d2f024276a04f0ab0873ea17"}
+  }},
+  "1702.07476": {"version": "v3", "pdf_sha256": "0d8cd53ff47bbe52686b8c60f09be96864dc1089add781e936a19c70e70d63ad", "parts": {
+   "proposition-11": {"label": "Proposition 11", "verdict": "pass", "boxes": [{"page": 13, "rect": [0.07625, 0.82744, 0.41721, 0.09007]}], "links_sha256": "1d00c73d7177ca45438e9dce0f8aff8ffda4df98411daa94c89d864c7fc3332d"},
+   "proposition-2": {"label": "Proposition 2", "verdict": "fail", "boxes": [{"page": 5, "rect": [0.07625, 0.61532, 0.41721, 0.03367]}], "links_sha256": "c2ea2426aa07de36871c2d0279fd2c1a09d156960887feff79b71dc3a79ae96a", "holds": "Group privacy: precomposing an (α,ε)-RDP mechanism with a 2^c-stable map gives (α/2^c, 3^c ε)-RDP when α ≥ 2^{c+1}", "gdm": "GDM's note: 'Proposition 2 adaptive composition'. Lean L1-L4 prove two-step and T-step adaptive composition and product composition with ε summed", "there": "Proposition 1, page 4"},
+   "proposition-3": {"label": "Proposition 3", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.50654, 0.13384, 0.41721, 0.0463]}], "links_sha256": "bb27202386d47930cfbf782324243db5acafdb8cb46222531ccb23630efab95e"}
+  }},
+  "1703.00443": {"version": "v5", "pdf_sha256": "9a86805aa1bf2adb6fbc4a8609d266b99d7f4cb2fa0b4ebaae58cb6034b5b1cf", "parts": {
+   "equation-6": {"label": "(6)", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.49891, 0.66077, 0.38889, 0.0665]}], "links_sha256": "006d5c260b35d4585fb9ee8c2df8b0be3abe0ade626941b882ee649f5b623efb"}
+  }},
+  "1703.02930": {"version": "v3", "pdf_sha256": "0939bf61d8ea81b9167a3e958ca3864af5c25874710f7b03bfc0d76248bab643", "parts": {
+   "theorem-6": {"label": "Theorem 6", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.14379, 0.117, 0.71242, 0.1532]}], "links_sha256": "d339e209cebf02aa4384e48e3549945119905238807e26a1c53086a4df5cfec2"}
+  }},
+  "1703.06654": {"version": "v1", "pdf_sha256": "783b7d9be6d6a95e1f671cb2d6b5d3cf1b230301f8c4bb94a6a6bb73f467fae9", "parts": {
+   "key-proposition-1": {"label": "Key Proposition 1", "verdict": "pass", "boxes": [{"page": 35, "rect": [0.13341, 0.11876, 0.75336, 0.05463]}], "links_sha256": "ad5deedff8ca4dc91b0352e66d29f270cbb4902353faf0a2d2f5fd3dcdada89d"},
+   "key-proposition-2": {"label": "Key Proposition 2", "verdict": "pass", "boxes": [{"page": 35, "rect": [0.13341, 0.30404, 0.75336, 0.06968]}], "links_sha256": "ad5deedff8ca4dc91b0352e66d29f270cbb4902353faf0a2d2f5fd3dcdada89d"},
+   "key-proposition-3": {"label": "Key Proposition 3", "verdict": "pass", "boxes": [{"page": 40, "rect": [0.13341, 0.40697, 0.78475, 0.05463]}], "links_sha256": "af3312c6f338eaaac6c34c7f9472359f76f5d24e7675b5a6493d25534cfad8a8"},
+   "key-proposition-4": {"label": "Key Proposition 4", "verdict": "pass", "boxes": [{"page": 40, "rect": [0.13341, 0.54553, 0.75336, 0.06968]}], "links_sha256": "af3312c6f338eaaac6c34c7f9472359f76f5d24e7675b5a6493d25534cfad8a8"},
+   "section-4": {"label": "Section 4", "verdict": "pass", "boxes": [{"page": 34, "rect": [0.13341, 0.17656, 0.75336, 0.01742]}], "links_sha256": "ed9e6de3e0deb5c58d0a3554aed67f810eebd17737a26285362e9a190351a220"}
+  }},
+  "1703.09518": {"version": "v1", "pdf_sha256": "8cb177ccfe9bd6de2a76e472814d9dfe2c563fa498b76477fba7f76401292416", "parts": {
+   "theorem-1": {"label": "Theorem 1", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.50654, 0.56734, 0.41721, 0.03283]}], "links_sha256": "26f03a1981fee3e62895a34f3ee3f5c53518d61a932a17c5209217ad260c0cea"}
+  }},
+  "1704.00589": {"version": "v2", "pdf_sha256": "fecfba6b2847ccdb5b33c8b6065f8999cb3a1d4a4cce989b6dec689351c804a0", "parts": {
+   "lemma-5.4": {"label": "Lemma 5.4", "verdict": "pass", "boxes": [{"page": 13, "rect": [0.11771, 0.3658, 0.7657, 0.13064]}], "links_sha256": "66aea8add9af3ee6496011dea29f1cf8f187e5f2905aabfd460daf7532b30322"}
+  }},
+  "1707.02130": {"version": "v3", "pdf_sha256": "6142b913346cb4ce83f72c9abf64664430e3b755d1c4dfdb999b77b1488c1207", "parts": {
+   "theorem-4.7": {"label": "Theorem 4.7", "verdict": "pass", "boxes": [{"page": 13, "rect": [0.2037, 0.56397, 0.59259, 0.0303]}], "links_sha256": "75a443f96666dd1ab38a602ca5770f75b6d74fa74eedc6df137fac0596004bc8"}
+  }},
+  "1707.02226": {"version": "v3", "pdf_sha256": "ee8b15e7deb059ab482f1c155024a89e24d59624b1b775d85fa12ed5a90bf439", "parts": {
+   "theorem-I": {"label": "Theorem I", "verdict": "fail", "boxes": [{"page": 8, "rect": [0.14686, 0.24228, 0.7074, 0.17736]}], "links_sha256": "198ff1eb336f4fb98661874b927be6589e302e55dbdb5aed42bcbd5204fc9015", "holds": "Existence of model (and semi-model) structures on G-operads where weak equivalences and fibrations are detected on fixed points of graph subgroups, or of a chosen family…", "gdm": "GDM cites Bonventre-Pereira Theorem I for the equivalence theorem", "there": "Corollary IV, page 9 (proof in Section 6.5)"}
+  }},
+  "1708.09700": {"version": "v4", "pdf_sha256": "1f8ea69da1e26d3e84665acf6b102914bf710176471d34eadaaa456588347f8d", "parts": {
+   "conjecture-4": {"label": "Conjecture 4", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.13834, 0.87205, 0.67756, 0.03788]}], "links_sha256": "997de37d8676fafb7a6f91f8edcd4b0206527e5387a057d5083ca8858797f611"},
+   "conjecture-5": {"label": "Conjecture 5", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.13834, 0.18603, 0.67647, 0.03704]}], "links_sha256": "8dcdc6da6c87e5365c0d1ef54de5b1aa958e8163e6658af88f7ef4e721525512"},
+   "conjecture-6": {"label": "Conjecture 6", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.13834, 0.31481, 0.67647, 0.03704]}], "links_sha256": "ff0eb85ba27c5917a62b030c6636c906420c1dea659c2786fc7a308fcce4ade1"}
+  }},
+  "1709.05949": {"version": "v3", "pdf_sha256": "f47c4158db9b5eecd51b37bc32382b0cef9a1be0765a87a222907175c88b0376", "parts": {
+   "proposition-4.2": {"label": "Proposition 4.2", "verdict": "pass", "boxes": [{"page": 14, "rect": [0.14013, 0.20285, 0.72197, 0.47306]}], "links_sha256": "596fee49f0e2574fb3749ec22beec9b4bae9aa52d43598829ef66e0048d94fdb"}
+  }},
+  "1710.00095": {"version": "v4", "pdf_sha256": "787b1c91d0be5b48da7411e4ff299dd2014f1cf0292196899d61fc199c109d5b", "parts": {
+   "proposition-2": {"label": "Proposition 2", "verdict": "pass", "boxes": [{"page": 16, "rect": [0.12745, 0.59007, 0.73094, 0.09259]}], "links_sha256": "df6abf878a6a4765ebbec5481c0c26bb742f6a157e56b1d3e1371adb7b5445fc"}
+  }},
+  "1710.01572": {"version": "v2", "pdf_sha256": "d909ae00da3beb418ec45418a5f4e47528b93407bf98b08e4396c3c26ded4933", "parts": {
+   "corollary-3.2": {"label": "Corollary 3.2", "verdict": "fail", "boxes": [{"page": 7, "rect": [0.2037, 0.18603, 0.59259, 0.10438]}], "links_sha256": "27d1cd39c49a08d33e76686afe513c7d83fe68234f32810588b127cf09ed5d96", "holds": "Gives asymptotic formulas, linear in k_n with O(log n) and O(n^{1/2+eps}) errors, for the highest old slope and the highest classical slope", "gdm": "For p >= 5, 1 <= a <= p-4 and s < p-1, the normalized empirical measures of the classical ghost slopes converge weakly to Gouvea's…", "there": "Corollary 3.3, p. 7"},
+   "theorem-3.1": {"label": "Theorem 3.1", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.2037, 0.63215, 0.59259, 0.18855]}], "links_sha256": "cb40cfa972a10247e1c4fd42fdc84f5a007acecb46e6189128fc4ff1ea88ebe1"}
+  }},
+  "1711.00802": {"version": "v4", "pdf_sha256": "d3b6dd80112c6217dc5f34075be10b4297d76d462c3f12d41f084dc74872352f", "parts": {
+   "section-2": {"label": "Section 2", "verdict": "fail", "boxes": [{"page": 3, "rect": [0.18301, 0.81145, 0.622, 0.01936]}], "links_sha256": "53895280db2718f7efe82d875d48c16ab429ad86e609cb4f286f547bd4c25359", "holds": "Heading of Section 2 (pp.3-9). The section covers sizes on monoidal categories, zeta functions, Möbius inversion and magnitude, metric spaces as [0,inf]-categories, generalized rational functions…", "gdm": "The annotation cites 'Sections 2-3' for Defs.lean. The declarations are metric betweenness and strict betweenness, their transitivity and the match with Wbtw, raw/proper/endpoint chains, chain length…", "there": "Definition 3.3 (magnitude complex: chains, length, face maps), p.12"},
+   "section-3": {"label": "Section 3", "verdict": "pass", "boxes": [{"page": 9, "rect": [0.18301, 0.6431, 0.61983, 0.01936]}], "links_sha256": "53895280db2718f7efe82d875d48c16ab429ad86e609cb4f286f547bd4c25359"}
+  }},
+  "1711.08986": {"version": "v2", "pdf_sha256": "8902bbd37147bcdec93d2237ebe4be583debddee39f5167660d02fe4b46375ad", "parts": {
+   "theorem-1.6": {"label": "Theorem 1.6", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.11771, 0.60618, 0.77915, 0.17829]}], "links_sha256": "720a0d5845b5ff184f0161ed9cbcca3034adf9bed25967900c9c299ca0cea3fe"}
+  }},
+  "1712.02108": {"version": "v1", "pdf_sha256": "06b68eca50af717a9de8beeb6f79e561e5faea6656343fdbd2c8f7475ce4f53d", "parts": {
+   "conjecture-3": {"label": "Conjecture 3", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.2037, 0.14646, 0.59259, 0.05303]}], "links_sha256": "c0344f0087c7a4c8bddc1d49b6de04c6ba2f933f2bdb03960855e497b70e86a7"}
+  }},
+  "1712.07139": {"version": "v2", "pdf_sha256": "c4ff10b4f03f120a0ad09235b00c3cc66cdfed97ca87bf5482ea5bb1f455c4e4", "parts": {
+   "theorem-1.1": {"label": "Theorem 1.1", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.19507, 0.76405, 0.61099, 0.12747]}], "links_sha256": "ca28893e69ea3cea95eb5e397234f5a43cd4ef53a1dc52a8fb196a69d973ef01"}
+  }},
+  "1801.00951": {"version": "v1", "pdf_sha256": "bb3fd54160b8f03eee9d9b8e220c73a364f33fee09c7732fb055f2db1e450fc1", "parts": {
+   "lemma-2.1": {"label": "Lemma 2.1", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.2037, 0.56229, 0.59259, 0.07071]}], "links_sha256": "053bdfb16f06d42f7f11dac7ba3a2f5c4b6c640312aabe040b092ba9093bdf17"}
+  }},
+  "1802.08334": {"version": "v4", "pdf_sha256": "4aa7cd485ba0d399756b04912ef9626942bbd6a0dd088dbbb89229f43fc947f4", "parts": {
+   "lemma-4.2": {"label": "Lemma 4.2", "verdict": "fail", "boxes": [{"page": 12, "rect": [0.13834, 0.38805, 0.7244, 0.05219]}], "links_sha256": "dd0c94fb0eca292a5829b47519699cf08131f928b64b1420ba74dcb570fc803a", "holds": "A scalar martingale lemma for real Z_t and conditionally sub-Gaussian W_t", "gdm": "Docstring: spectral-norm concentration for self-normalized matrix martingales. The Lean: on V ≤ Gram ≤ V_max, ||S Gram^{-1/2}||_op exceeds 4κ√…", "there": "No numbered statement in v4"},
+   "theorem-2.4": {"label": "Theorem 2.4", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.13834, 0.7803, 0.7244, 0.06987]}], "links_sha256": "9b636b8c6f11bc87b0b9b08ee9110ecdfa7c7afbcb88562bf3a59d92a3658f00"}
+  }},
+  "1802.09382": {"version": "v1", "pdf_sha256": "511933a4535ae96465b8a222aa8f6b3c9d9dcf62260f08032ef200e3431315eb", "parts": {
+   "section-B": {"label": "Appendix B", "verdict": "pass", "boxes": [{"page": 751, "rect": [0.2287, 0.15044, 0.53027, 0.02296]}], "links_sha256": "fc0e846dd9b7360ca641bff934fd83c9055978f23f5c1973f48e8dab55b1ae64"}
+  }},
+  "1803.04247": {"version": "v3", "pdf_sha256": "cc888f7c454098c15e9d826f6878a9d08ce4ed2368d22873fdcb6f472c81eef0", "parts": {
+   "section-2": {"label": "Section 2", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.2037, 0.44529, 0.59259, 0.01684]}], "links_sha256": "d76bf87ae6bb02bad4a470f2d72899d75e48d06246bd6f612892646e2ceb2c0e"}
+  }},
+  "1803.05811": {"version": "v4", "pdf_sha256": "82579e002d4f824ee067ab8f40306f0d85edd3e5eef09aa0c84e1fa25ec0eab3", "parts": {
+   "theorem-3.4": {"label": "Theorem 3.4", "verdict": "fail", "boxes": [{"page": 13, "rect": [0.11438, 0.2096, 0.61002, 0.09343]}], "links_sha256": "5c690d807746a5012641f87cb5e3e9eb8d2cd207a4ec223a06f3789514c970a8", "holds": "A measurability lemma: for a measurable graph G and a Borel function v, the infimum of v(x,u) over (x,u) in G is lower semi-analytic, and hence…", "gdm": "GDM cites Yüksel's SICON 'Thms. 2.6 and 3.4' for existence of optimal policies", "there": "Closest: Theorem 5.1, page 18, applied to the Gaussian (Witsenhausen) team in §5.4.1, page 23"}
+  }},
+  "1804.01529": {"version": "v1", "pdf_sha256": "5435da8f099a0e8bd05b6af5ea0d2bf61f39dcd0f7b79c00f4f56629725b0de6", "parts": {
+   "theorem-1.1": {"label": "Theorem 1.1", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.21569, 0.28788, 0.56863, 0.07407]}], "links_sha256": "1ef302252bd53efb3faffe79ffeb856eb50fec419deda2349390b64c781835c3"}
+  }},
+  "1804.07203": {"version": "v6", "pdf_sha256": "061df746480e2f2aa563e90a9583afd04250775240f5e5905ce484f035067576", "parts": {
+   "theorem-2": {"label": "Theorem 2", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.11771, 0.28605, 0.7657, 0.04913]}], "links_sha256": "90f6c5298014b95e16d397e3e6ebc30561b64fab79affb3cfa79569d4341678e"}
+  }},
+  "1804.09801": {"version": "v1", "pdf_sha256": "012dea160bbeceea9035a417349b814fa3d6104dc0beda4d0819471711826691", "parts": {
+   "lemma-6.1": {"label": "Lemma 6.1", "verdict": "pass", "boxes": [{"page": 10, "rect": [0.19507, 0.72051, 0.61099, 0.03167]}], "links_sha256": "c3e60c9411082c58acaf5a33224753ca65ba7763ac7bb8270022f180e5542ea3"},
+   "proposition-2.1": {"label": "Proposition 2.1", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.19507, 0.33254, 0.61099, 0.23753]}], "links_sha256": "2f3fd0a177ece973b91392985ef8a84bbf62671aedd5e6c4c74e11aeaeeef27e"},
+   "proposition-7.2": {"label": "Proposition 7.2", "verdict": "pass", "boxes": [{"page": 14, "rect": [0.19507, 0.51544, 0.61099, 0.03088]}], "links_sha256": "f5c0acf1936f4d382f038bbbbde6b42ed69ba2d508fa7b1fb4b53246fad4dea0"}
+  }},
+  "1806.05962": {"version": "v2", "pdf_sha256": "38284a3a256c2f9a05d33a48ee4ab9b4a874f8700cfafc52780241fe59666a88", "parts": {
+   "corollary-3.1": {"label": "Corollary 3.1", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.17756, 0.52778, 0.6427, 0.04209]}], "links_sha256": "9ac02aad97320f6aa7b26ae77318df8f27f39cb83af808b3645d8334df6b5c6c"}
+  }},
+  "1807.08605": {"version": "v2", "pdf_sha256": "1c648f29a9187e3ae646ddb09fb3e9d04692824bd8706f8d27bddf4f75932855", "parts": {
+   "theorem-7.1": {"label": "Theorem 7.1", "verdict": "fail", "boxes": [{"page": 25, "rect": [0.2037, 0.3064, 0.59259, 0.05976]}], "links_sha256": "2279c7fa3061f1e298dc561d6b649eae9f44c29180dab91222de419f71d7440c", "holds": "Recursive formulas, for a direction phi in an affine Coxeter group, giving the regular shadow of x from the shadow of xs (right descent) or sx…", "gdm": "Docstring cites 'Chapter 5 / Theorem 7.1' for: x lies in the trivial shadow of w…", "there": "Proposition 6.8, page 23"}
+  }},
+  "1808.00087": {"version": "v2", "pdf_sha256": "a54071260e7f5702d3c457a689086c83c811daea6042c91717084f4869133e9b", "parts": {
+   "corollary-10": {"label": "Corollary 10", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.1122, 0.69781, 0.77669, 0.03114]}], "links_sha256": "244aa9457052fde9ebc4b07cb420a389360fb9ba5c0df8c5cb795168741e97cc"}
+  }},
+  "1810.02183": {"version": "v1", "pdf_sha256": "31b264596389b8ab85892b7e91462aa7e675fa6fad2ab4f3186f0c444e1c85f3", "parts": {
+   "lemma-4.1": {"label": "Lemma 4.1", "verdict": "fail", "boxes": [{"page": 11, "rect": [0.11438, 0.44108, 0.77124, 0.06397]}], "links_sha256": "32a6166c964e8ba455416cb30a0883772a0845bd47547cf82be8bb1f7a909c21", "holds": "A rate bound R(rho, eps, n) = O(rho/n^2 + 1/(n^2 eps^2)) for node-private edge-density estimation in Erdos-Renyi graphs", "gdm": "Docstring cites Borgs-Chayes-Smith-Zadik Lemma 4.1 for a density characterization of restricted pure eps-DP: with densities f_X against sigma-finite nu, eps-DP on H iff f_X <= exp…", "there": "Lemma 8.1, page 24 (Section 8, proof of Theorem 5.1)"}
+  }},
+  "1810.08380": {"version": "v3", "pdf_sha256": "373f2487c9baaf6bc26a53293eb38ab98513ba5c5dac5a05d0f9fe5ed2e81b64", "parts": {
+   "section-2": {"label": "Section 2", "verdict": "fail", "boxes": [{"page": 2, "rect": [0.10762, 0.07369, 0.74552, 0.01426]}], "links_sha256": "04ce996c019667b8ca99e14074768f85e277ca0b98ac664515702cd9c10a48e2", "holds": "The running header at the top of page 2: the page number 2 and the paper's title", "gdm": "Annotation 'Sections 2--4' (relatedMatch) for Mathlib's Encodable/Primrec/Partrec framework. The declarations cover poly-time Turing-machine enumeration, a primitive recursive LZ prefix decoder, and Kleene's first PCA built from…", "there": "Section 2 'Encodable sets', heading lower on page 2"},
+   "section-3": {"label": "Section 3", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.17713, 0.39065, 0.67601, 0.01585]}], "links_sha256": "04ce996c019667b8ca99e14074768f85e277ca0b98ac664515702cd9c10a48e2"},
+   "section-4": {"label": "Section 4", "verdict": "fail", "boxes": [{"page": 4, "rect": [0.10762, 0.07369, 0.74552, 0.01426]}], "links_sha256": "04ce996c019667b8ca99e14074768f85e277ca0b98ac664515702cd9c10a48e2", "holds": "The running header at the top of page 4: the page number and the title", "gdm": "Same 'Sections 2--4' annotation. Section 4 is partial recursive functions, which fits the Partrec-based declarations (Kleene's first PCA through Nat.Partrec.Code.eval) and the partial machine", "there": "Section 4 'Partial recursive functions', page 7"}
+  }},
+  "1810.09006": {"version": "v3", "pdf_sha256": "39dd163090bf37108ebedb763f16f776cc7b8c5dee8d6e3d68a3482f8f35e8f2", "parts": {
+   "theorem-9": {"label": "Theorem 9", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.13181, 0.42508, 0.74837, 0.17003]}], "links_sha256": "59350529be9f7d1fafe9b7de182840fd6faafb0934c9ccdc41bcfb3e009a7fc0"}
+  }},
+  "1811.03780": {"version": "v1", "pdf_sha256": "1eedfd1d226b4e8c9aa5b1c9a59c021f6b03f8c8751b3bcff14a91b4924f7575", "parts": {
+   "theorem-1.4": {"label": "Theorem 1.4", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.16928, 0.26524, 0.66031, 0.06888]}], "links_sha256": "0649c44dd35cb0abb4c02101a15a08304f3f6901640962f70827e539a3582542"}
+  }},
+  "1902.00618": {"version": "v3", "pdf_sha256": "54d31465639d7f3c0f9a26e6ab9f5749f5e47ddb5a4e3ad6a70c9949cd8c7832", "parts": {
+   "definition-14": {"label": "Definition 14", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.11438, 0.76599, 0.77124, 0.05303]}, {"page": 19, "rect": [0.11438, 0.41414, 0.77233, 0.05303]}], "links_sha256": "489035dace1f14a4a9691e16a7c59a618b2058f191cd3e1f0983d0c11579b490"},
+   "proposition-18": {"label": "Proposition 18", "verdict": "fail", "boxes": [{"page": 9, "rect": [0.11438, 0.09343, 0.77233, 0.03451]}, {"page": 20, "rect": [0.11438, 0.84259, 0.77342, 0.07155]}], "links_sha256": "f67649a05746c26f6bbe1a15c6f6f1af1e44ff12a4fcfcf9c135e4898c9afc35", "holds": "First-order necessary condition: at a local minimax point of a C^1 function both partial gradients vanish (p. 9, restated in the appendix on p. 20)", "gdm": "GDM's docstring calls Proposition 18 the second-order sufficient condition", "there": "Proposition 20 (Second-order Sufficient Condition), page 9; restated page 21"},
+   "proposition-19": {"label": "Proposition 19", "verdict": "fail", "boxes": [{"page": 9, "rect": [0.11438, 0.14899, 0.77233, 0.03535]}, {"page": 21, "rect": [0.11438, 0.28872, 0.77124, 0.03535]}], "links_sha256": "2c2f07e14221276b667e17144cc7c0deaa3a4928b0c12cb7ce011a59bbe75a52", "holds": "Second-order necessary condition: at a local minimax point ∇²yy f ⪯ 0, and if ∇²yy f ≺ 0 the Schur complement (4) is ⪰ 0…", "gdm": "GDM's docstring calls Proposition 19 the first-order necessary condition", "there": "Proposition 18 (First-order Necessary Condition), page 9; restated page 20"}
+  }},
+  "1902.09830": {"version": "v2", "pdf_sha256": "420a063f7b235d3e8f202b817d721e6bf752c1eef4ebfa608bb96d4976336978", "parts": {
+   "theorem-3": {"label": "Theorem 3", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.07516, 0.25589, 0.84749, 0.08586]}], "links_sha256": "a476d07cfe04d4f110af3f8d06cdce5c8b6f86131addc34bc63cc74529edd0eb"}
+  }},
+  "1904.09167": {"version": "v1", "pdf_sha256": "1e25b14a3bd541b9fa900a1b2d5d0970182cade215108ce90bcd7907ed130ebb", "parts": {
+   "definition-3.1": {"label": "Definition 3.1", "verdict": "fail", "boxes": [{"page": 5, "rect": [0.13229, 0.65083, 0.74888, 0.12906]}], "links_sha256": "e2c4f052e6799fc6a9f2025ece65cc9dabb6857006f27c1f142ea06bb4574d2a", "holds": "Definition of semismooth* sets via directional limiting normal cones, and of semismooth* set-valued maps via their graphs and directional coderivatives", "gdm": "Docstring cites Gfrerer-Outrata 2022 Definition 3.1: F is graphically smooth at (x,y) with subspace S if (x,y) is in the graph, dim S = dim H,…", "there": "not in this version (the cited definition is in the 2022 Gfrerer-Outrata SC-derivative paper, not arXiv 1904.09167)"}
+  }},
+  "1904.12262": {"version": "v4", "pdf_sha256": "888074b00aa6edf2739bd4e6c70b3e190e3e074c34e9fa9476139bc650970f21", "parts": {
+   "section-4": {"label": "Section 4", "verdict": "pass", "boxes": [{"page": 12, "rect": [0.12444, 0.65717, 0.75224, 0.01742]}], "links_sha256": "3ece5204a9d49afa7aaaf021a7451f13d7e55633ad6b311bfa9d851cd22e018d"}
+  }},
+  "1904.13284": {"version": "v3", "pdf_sha256": "ee27da445063bd48a9b7a9ceffc0aab2d7cb882bb1df4b27a5036a45c396af5a", "parts": {
+   "example-6.11": {"label": "Example 6.11", "verdict": "pass", "boxes": [{"page": 21, "rect": [0.11547, 0.17894, 0.77018, 0.01584]}], "links_sha256": "29da77338b2ec16c266ef8e02eed6316fa79c73748ddff8bd6c7c88ab8672dae"}
+  }},
+  "1907.06733": {"version": "v1", "pdf_sha256": "095e5f3db3922fded01735ca7fef61b1503e33d50dd96e594b75bf7c597af5cf", "parts": {
+   "conjecture-1.7": {"label": "Conjecture 1.7", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.11438, 0.45286, 0.77124, 0.12374]}], "links_sha256": "0abc89de84d0aa9a4c1778c7a7ff22ded6fd128553b8edf7d05f3403a94fe2c1"}
+  }},
+  "1907.09928": {"version": "v2", "pdf_sha256": "1b9be592b07c2888108f9a1318543c90dbdeec4b514a6852dac6870f603ad473", "parts": {
+   "lemma-4.2": {"label": "Lemma 4.2", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.1491, 0.52139, 0.70291, 0.06735]}], "links_sha256": "aed17284266963b81fd86820ebdee0e6b74cdf0e7c73cbaf742cfc41d4b1a8f6"},
+   "lemma-4.7": {"label": "Lemma 4.7", "verdict": "pass", "boxes": [{"page": 10, "rect": [0.1491, 0.74406, 0.70291, 0.03724]}], "links_sha256": "c9d57abe9b4690f9d0e4b83f583ce89f0d55b368ac560a20fc1080fe23b7991a"},
+   "lemma-5.10": {"label": "Lemma 5.10", "verdict": "pass", "boxes": [{"page": 15, "rect": [0.1491, 0.68463, 0.70291, 0.03407]}], "links_sha256": "0ed6722395ac9d5a7245e32d05a85946be24440a2f686b32c1dd284c3e9c5a3f"},
+   "proposition-5.2": {"label": "Proposition 5.2", "verdict": "pass", "boxes": [{"page": 13, "rect": [0.1491, 0.52219, 0.70291, 0.04913]}], "links_sha256": "7ba38c591e70d7f5a00705e8b94ab38edd788655fdbe8eedc11ae9352bf67650"},
+   "theorem-5.9": {"label": "Theorem 5.9", "verdict": "pass", "boxes": [{"page": 15, "rect": [0.1491, 0.49287, 0.70291, 0.03407]}], "links_sha256": "3ddcdc4a6d94e524558789f37119122f5649261fc7e098002a3c7443ecf52b06"}
+  }},
+  "1908.04228": {"version": "v2", "pdf_sha256": "799222504cb795263aa7e1e469903d0da913cf095fb7b8ace9f10d36c99b8333", "parts": {
+   "theorem-9": {"label": "Theorem 9", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.2037, 0.5303, 0.60893, 0.16246]}], "links_sha256": "910c6d7063e506c799d1c95df50d7181556d2270ba02eddf38288cc9e7df2c3d"}
+  }},
+  "1911.09065": {"version": "v3", "pdf_sha256": "d459cc8b032979913a3a6c8600fd5ea112d6281d2bbf19f99807e049f1a84366", "parts": {
+   "theorem-4.1": {"label": "Theorem 4.1", "verdict": "fail", "boxes": [{"page": 7, "rect": [0.11659, 0.75832, 0.76682, 0.04754]}], "links_sha256": "0563325b1c82bf728d66b01244371802328aa44cc92aa35760cef2c8d777dab8", "holds": "Layered Label Cover hardness: for every number of layers and every epsilon there is a domain size m for which it is NP-hard to tell fully…", "gdm": "GDM means the chain-of-minors hardness criterion. The Lean: for finite templates A -> B with a homomorphism and a bounded-size chain-of-minors selector (size k, length l),…", "there": "Corollary 4.2, page 9"}
+  }},
+  "2001.03490": {"version": "v2", "pdf_sha256": "5751aadd7461c50f01676e0fa686463629d5818198d8de1740453b7ccc1cd2ac", "parts": {
+   "theorem-5.1": {"label": "Theorem 5.1", "verdict": "pass", "boxes": [{"page": 20, "rect": [0.2037, 0.76936, 0.59259, 0.08923]}], "links_sha256": "d8ade11a253ec4088a59b7becdf3b4ff4e915b6ade1d02f0d59d5dc2ecdf5fda"}
+  }},
+  "2002.10318": {"version": "v3", "pdf_sha256": "97f5c1bef7799710b792fe39d558c3623306e0c792086c85afa308a911ef2210", "parts": {
+   "corollary-E": {"label": "Corollary E", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.10131, 0.14478, 0.79847, 0.14562]}], "links_sha256": "ccafd262f01b694e7003267321030617b092417769bc6ed8e47f80d545cea8ba"},
+   "lemma-3.5": {"label": "Lemma 3.5", "verdict": "pass", "boxes": [{"page": 17, "rect": [0.10131, 0.81229, 0.79739, 0.07492]}], "links_sha256": "ad738ce8915d8fdbe2fffdda047e5f2d0d6b9b76b534a8cf5bc3f5728d3e3e3a"},
+   "lemma-7.3": {"label": "Lemma 7.3", "verdict": "pass", "boxes": [{"page": 32, "rect": [0.10131, 0.54461, 0.79847, 0.10185]}], "links_sha256": "c3c2fd33cd5a77640e6e65e44a23e621fb58b60afebb8fc4dcba13243d29c27f"},
+   "theorem-A": {"label": "Theorem A", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.10131, 0.83081, 0.79847, 0.0564]}], "links_sha256": "9e67baaca6e2fcade96ce5903ea06677cd7c8d941584ecfeef9a43a47a11ce39"}
+  }},
+  "2002.10846": {"version": "v2", "pdf_sha256": "5110045d7cfc2c8b2591c4801b99e9d821f661b6d7da83e43e5917887f50f0e2", "parts": {
+   "theorem-2": {"label": "Theorem 2", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.11547, 0.68013, 0.77018, 0.13302]}], "links_sha256": "eeaf1d30c2fa372ccb0281f73e828302ef3d3106e8075b637fcea87d82631ede"},
+   "theorem-5": {"label": "Theorem 5", "verdict": "pass", "boxes": [{"page": 10, "rect": [0.11547, 0.1631, 0.77018, 0.12668]}], "links_sha256": "eeaf1d30c2fa372ccb0281f73e828302ef3d3106e8075b637fcea87d82631ede"}
+  }},
+  "2004.04828": {"version": "v1", "pdf_sha256": "76c18c86a752da5d61a5c879bf29108bca844ab58a62557bb411f47abdd2f76d", "parts": {
+   "definition-1.2": {"label": "Definition 1.2", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.2037, 0.69444, 0.59259, 0.01768]}], "links_sha256": "d2ac91a2cafe655eb419acc8ea29ab49452da8d3d1e6c205c7bed5b4fe6059f6"},
+   "section-1": {"label": "Section 1", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.2037, 0.14815, 0.59259, 0.01599]}], "links_sha256": "de70b56e29d8bc0a42f640c74fafc350b0fe3decd90dd6c8c34a5887469a4983"},
+   "section-3": {"label": "Section 3", "verdict": "fail", "boxes": [{"page": 25, "rect": [0.2037, 0.4899, 0.59259, 0.01599]}], "links_sha256": "6e5fd72f5e2a7516eb51814c5cccd8144cd7099a1aceb3f3889371b26a5a096f", "holds": "Section 3 proves depth = findim = dell for commutative local Noetherian rings (Thm 3.1), extends it to scalar-local rings (Thm 3.2), with Remark 3.3 and…", "gdm": "GDM: one-point extension giving an algebra of infinite delooping level", "there": "not in this version"},
+   "theorem-1.10": {"label": "Theorem 1.10", "verdict": "pass", "boxes": [{"page": 13, "rect": [0.2037, 0.85522, 0.59259, 0.03114]}], "links_sha256": "220aa736d5e1853733bfab0750e8f5da506d19850e964b1d5e3fc8d4dc3d6e5c"}
+  }},
+  "2004.10127": {"version": "v4", "pdf_sha256": "48144c665e4b34e6263e7efe853e8c016707f1ea321044e60957957af92ef2ed", "parts": {
+   "conjecture-3.24": {"label": "Conjecture 3.24", "verdict": "pass", "boxes": [{"page": 31, "rect": [0.1427, 0.26599, 0.71351, 0.01599]}], "links_sha256": "94caf4cdb5f4101d709d74a0b801c8f38e0662f8153a180c8cdf0456834fda20"}
+  }},
+  "2005.06392": {"version": "v3", "pdf_sha256": "5afa9725299089f7aa087d0c7448d67249ae55a4195154c9d0211a128fcd6f54", "parts": {
+   "lemma-14": {"label": "Lemma 14", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.49891, 0.58249, 0.39216, 0.03114]}, {"page": 39, "rect": [0.08715, 0.44192, 0.80065, 0.01768]}], "links_sha256": "dbe29b3a3aa3e11dab1bccc260ce19c636006abc9543d078aff17622d23a8357"},
+   "lemma-7": {"label": "Lemma 7", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.08715, 0.13468, 0.39107, 0.01684]}, {"page": 22, "rect": [0.08715, 0.45539, 0.80065, 0.01599]}], "links_sha256": "dbe29b3a3aa3e11dab1bccc260ce19c636006abc9543d078aff17622d23a8357"}
+  }},
+  "2009.06721": {"version": "v3", "pdf_sha256": "25a129bb49e1502aa71126a6dd120f2317cae8941f0dc68aaf651c06a88111f7", "parts": {
+   "lemma-8.3": {"label": "Lemma 8.3", "verdict": "pass", "boxes": [{"page": 34, "rect": [0.2037, 0.52525, 0.59259, 0.04882]}], "links_sha256": "c60c35cc9c46f2a60dde90f808597b7b8d5f4f11ed921f61caac93f031cdec51"}
+  }},
+  "2011.07408": {"version": "v1", "pdf_sha256": "3f25886e8f56fcbcf7b6d3fa86ef78410309417103182049c2ea9f5ef8f37cbf", "parts": {
+   "theorem-1.1": {"label": "Theorem 1.1", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.2037, 0.66498, 0.59259, 0.0968]}], "links_sha256": "bb2dfa7230a5c3786ef3f57f436b6c7b5ce9fe280a954e9ea2e969fd3dfdba1b"}
+  }},
+  "2102.03579": {"version": "v1", "pdf_sha256": "67d7b151cc51f32a45704126f6c2aee0c0c89a2c1d2dd859a66f1a68a80a6d40", "parts": {
+   "theorem-2": {"label": "Theorem 2", "verdict": "pass", "boxes": [{"page": 1, "rect": [0.11438, 0.73148, 0.77124, 0.19949]}], "links_sha256": "bf8c6c84bf07e7992687564abe218aad94b80496fdf931b5ffc8d6b81da3d98d"},
+   "theorem-4": {"label": "Theorem 4", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.11438, 0.11785, 0.77124, 0.16835]}], "links_sha256": "75e7c6d942f585bad2beeee55bdef0312e71942c4f431cccfc6df9e4ddad03dc"}
+  }},
+  "2103.14011": {"version": "v1", "pdf_sha256": "cec7b86a06ed800716386c85b8b7a38ff741afaf7fafa45f2d0c4e8b0cdaf147", "parts": {
+   "theorem-2.6": {"label": "Theorem 2.6", "verdict": "pass", "boxes": [{"page": 9, "rect": [0.11438, 0.78283, 0.77124, 0.06229]}], "links_sha256": "1dad2b6661c33e8460e7b97237f1aa234fc158812ec98f09d58a7f50b330f731"}
+  }},
+  "2105.10386": {"version": "v1", "pdf_sha256": "624b33577351086b7d8140d288af81ea9d60150ee1e56c5645060a45b4c9acb6", "parts": {
+   "corollary-11.70": {"label": "Corollary 11.70", "verdict": "pass", "boxes": [{"page": 363, "rect": [0.2037, 0.5867, 0.59586, 0.05135]}], "links_sha256": "05625afcda69ba7707f63e1aeee09ebd10e350a03bb492e1c11a6caa0f073581"},
+   "definition-7.11": {"label": "Definition 7.11", "verdict": "fail", "boxes": [{"page": 178, "rect": [0.2037, 0.83586, 0.59368, 0.05135]}], "links_sha256": "22921cb278648175e83c93dbaccd04eafa46bfbeede11565f01f925250ed3457", "holds": "Defines a local tester for a property of n-bit strings, with a rejection rate: it accepts members of C and rejects strings far from C with…", "gdm": "GDM labels it 'Dictator / Long Code'; the Lean longCode a is the Walsh character on {a}, i.e. the dictator x ↦ (-1)^{x_a}", "there": "Definition 2.3 (ith dictator function), page 44"},
+   "section-9.2": {"label": "Section 9.2", "verdict": "pass", "boxes": [{"page": 252, "rect": [0.2037, 0.80051, 0.59586, 0.01599]}], "links_sha256": "1b40fbde31acb0949b09fb5aa5a5603917a57305d54b8c82b01d7c24561c1b5f"},
+   "theorem-5.10": {"label": "Theorem 5.10", "verdict": "pass", "boxes": [{"page": 116, "rect": [0.20261, 0.67845, 0.59586, 0.05556]}], "links_sha256": "a41f5c9f923548b0ebf51b0e4f2e8ce78116ce57a051310d233b038000fd4d89"},
+   "theorem-5.2": {"label": "Theorem 5.2", "verdict": "pass", "boxes": [{"page": 114, "rect": [0.20261, 0.86953, 0.59586, 0.0202]}], "links_sha256": "961d0b4de4f880049387ec48c8e442765192c73be2a3d13fc66918526908443f"},
+   "theorem-5.9": {"label": "Theorem 5.9", "verdict": "pass", "boxes": [{"page": 116, "rect": [0.20261, 0.46212, 0.59586, 0.0202]}], "links_sha256": "4ccd02e18d6bdf3c4fb350fbea92f3bb3ac590ad2ae7665e795b134d997bc231"},
+   "theorem-9.23": {"label": "Theorem 9.23", "verdict": "pass", "boxes": [{"page": 263, "rect": [0.20261, 0.2096, 0.59586, 0.07492]}], "links_sha256": "bb370f8f1149d430c76106ff26cc7d28556ad6f802bb752aa01d31b652bb1a03"}
+  }},
+  "2106.12465": {"version": "v1", "pdf_sha256": "be4f7ca6b2faf6faf24d6cb71fb29c89a3ca1c7739250cbed7bc4677f16d1db8", "parts": {
+   "theorem-6.7": {"label": "Theorem 6.7", "verdict": "pass", "boxes": [{"page": 24, "rect": [0.12108, 0.21536, 0.76009, 0.03325]}], "links_sha256": "ef0eb752e20a9e0cb5f80c69b5d9730a2af509debb7671d8e339aa4834ec23a4"}
+  }},
+  "2107.04519": {"version": "v3", "pdf_sha256": "1bdfb5c797bea6159e05cb951feaf83a22e745c8f9414d462a6408d5f0bb7fbc", "parts": {
+   "theorem-5.5": {"label": "Theorem 5.5", "verdict": "pass", "boxes": [{"page": 16, "rect": [0.14013, 0.52536, 0.72197, 0.08003]}], "links_sha256": "93a43d603bfaab43ebff0a191e9b1cf7ec49ce8d8604bab98886e62da34f3135"}
+  }},
+  "2107.05143": {"version": "v2", "pdf_sha256": "aa4cdf745e5bfb580e153535fadec0a6c59b63ac7c8b6cff60e82ef2f83a8688", "parts": {
+   "theorem-1": {"label": "Theorem 1", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.14379, 0.40657, 0.75708, 0.14646]}, {"page": 27, "rect": [0.14379, 0.13889, 0.75708, 0.13636]}], "links_sha256": "2381cd9481168affa04ce4163ab3f50aecbdf083dd267570c60f8ba9f3faf4ad"}
+  }},
+  "2108.13257": {"version": "v2", "pdf_sha256": "8d4881b24935aa83f1dab3060478ae404e5a38a9c86cfab410529f24919e3759", "parts": {
+   "proposition-5.7": {"label": "Proposition 5.7", "verdict": "pass", "boxes": [{"page": 36, "rect": [0.15686, 0.42677, 0.70261, 0.17424]}], "links_sha256": "93047d3443470f60187fe4264a12e8789f9a1ec52fa549c54dfe97af01291dfa"}
+  }},
+  "2109.01728": {"version": "v1", "pdf_sha256": "a5c5b04a12a89b47852cb2e8c37ce75d0660bd8c67d11031eecd5a456feb3351", "parts": {
+   "section-5": {"label": "Section 5", "verdict": "pass", "boxes": [{"page": 18, "rect": [0.11771, 0.10847, 0.58857, 0.01346]}], "links_sha256": "d560cdb3077a263caf414c353eb366c403e4ae05058f78bc1fc1f149686d1097"}
+  }},
+  "2110.00146": {"version": "v1", "pdf_sha256": "3007034a9cba063961eb727eeb3a7324b32abd83639223b963cafb2e490bdb00", "parts": {
+   "section-2": {"label": "Section 2", "verdict": "fail", "boxes": [{"page": 2, "rect": [0.12636, 0.20118, 0.74728, 0.01936]}], "links_sha256": "572f59bc4740c8292a7e4edec8f5d1c42c38a8b0c9fad12492861a3e73425239", "holds": "The heading of Section 2 (pages 2–3). The section describes Milner's cyclic scheduler in prose, gives the partial schedulers as recursive APCP terms, explains informally that…", "gdm": "GDM's annotation cites 'Sections 2--4' (closeMatch) for the whole APCP Semantics file", "there": "Section 3: Figure 2 (structural congruence and reduction) on page 4, Operational Semantics prose on page 5, Definition…"},
+   "section-3": {"label": "Section 3", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.12636, 0.26515, 0.74837, 0.01936]}], "links_sha256": "572f59bc4740c8292a7e4edec8f5d1c42c38a8b0c9fad12492861a3e73425239"},
+   "section-4": {"label": "Section 4", "verdict": "fail", "boxes": [{"page": 14, "rect": [0.12636, 0.62542, 0.74728, 0.01936]}], "links_sha256": "572f59bc4740c8292a7e4edec8f5d1c42c38a8b0c9fad12492861a3e73425239", "holds": "The heading of Section 4 on page 14. Section 4.1 types Milner's scheduler in APCP", "gdm": "Same 'Sections 2--4' closeMatch annotation for the APCP Semantics file: general definitions and lemmas for congruence, standard, k-step, labelled and lazy forwarded reduction", "there": "Section 3: Figure 2 on page 4, Operational Semantics prose on page 5, Definition 5 (live process) on…"}
+  }},
+  "2112.03967": {"version": "v2", "pdf_sha256": "e896e68e07880a930c924364ccbd02a6b7553bf08ddd766f20fb5db586ac92bc", "parts": {
+   "corollary-2": {"label": "Corollary 2", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.12892, 0.28583, 0.74439, 0.10293]}], "links_sha256": "dca3f460b90731c27a3428a68e73c2372a916ba0531fe1f5bb654cb111df711d"},
+   "corollary-3": {"label": "Corollary 3", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.12892, 0.53523, 0.74215, 0.12352]}], "links_sha256": "39f04e4a41a7e865261f6f5cfe6ccdea247615f13dbafe06768bfce540db628c"},
+   "remark-2": {"label": "Remark 2", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.13004, 0.39272, 0.74103, 0.11006]}], "links_sha256": "e22475e940f4b0e16768eea1e52f9b2e79c6e57dae2173b4b58bb78064440258"},
+   "theorem-1": {"label": "Theorem 1", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.12892, 0.13856, 0.74439, 0.1829]}], "links_sha256": "68d7bc61762fe7448902105c1af822d325ddbecb160248b917e2b7db5f263e29"}
+  }},
+  "2203.04954": {"version": "v1", "pdf_sha256": "efe7a2cec461cc2a006f47a3d4b38f1b928708bde4cc2448ba81f595c577716f", "parts": {
+   "theorem-1": {"label": "Theorem 1", "verdict": "pass", "boxes": [{"page": 1, "rect": [0.14379, 0.53114, 0.71351, 0.04714]}], "links_sha256": "54c63958d226f241e095ad47fe08d7624c737daaf257844605cc20a03222ae53"},
+   "theorem-4": {"label": "Theorem 4", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.14379, 0.16667, 0.71242, 0.27609]}], "links_sha256": "88563aed6eec9b5757c6439e67e2557a4ac8b2a5843b4734acdb5845ce1c8099"}
+  }},
+  "2203.05479": {"version": "v2", "pdf_sha256": "bdae18759064334922669292b9394be0c6fe82e35a4fadecf60dfbfcde437054", "parts": {
+   "corollary-4.6": {"label": "Corollary 4.6", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.11656, 0.11869, 0.80719, 0.07155]}], "links_sha256": "41bd1488c6ee0dda26f47b2ec7ee9c63bcfd9519949c865839a3228af4124190"}
+  }},
+  "2203.16748": {"version": "v2", "pdf_sha256": "8f0b7c70ada05cb148ed3a847949cd0f89e2f437edacadbbf220e281a64f37fd", "parts": {
+   "lemma-1": {"label": "Lemma 1", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.09913, 0.36785, 0.80283, 0.04545]}], "links_sha256": "f3a9e245f1e1ffe038302edff846471a94bc7d42029c130dbaf05adc8384ac65"}
+  }},
+  "2206.15372": {"version": "v2", "pdf_sha256": "3d4c477ef0bf2f569fa37f08445286b13d6e8aa61fba4dd72d5e6b31fcffdf27", "parts": {
+   "corollary-5.10": {"label": "Corollary 5.10", "verdict": "pass", "boxes": [{"page": 61, "rect": [0.11438, 0.52273, 0.77124, 0.09343]}], "links_sha256": "b8169881c60965c2a04153b3cc1200301753e9a22589dd0fa1dcac6c1725ce5f"},
+   "corollary-5.24": {"label": "Corollary 5.24", "verdict": "pass", "boxes": [{"page": 72, "rect": [0.11438, 0.84175, 0.77124, 0.06987]}], "links_sha256": "a7f7d9725db7d9e2cf3758c432ae311d244e5aeee0a2feca9da50ef1388013e7"},
+   "proposition-4.11": {"label": "Proposition 4.11", "verdict": "pass", "boxes": [{"page": 36, "rect": [0.11438, 0.60269, 0.77124, 0.22896]}], "links_sha256": "d32b473e49e2ecb024a53706cacbf4c098d83c558973f172eb8b9632e94f3818"},
+   "proposition-4.18": {"label": "Proposition 4.18", "verdict": "pass", "boxes": [{"page": 41, "rect": [0.11438, 0.33165, 0.77124, 0.30135]}], "links_sha256": "f79de67faaadbdcf7bebc93b2c9c2436d4e110b2c14688952019f44e71f0f476"},
+   "proposition-4.28": {"label": "Proposition 4.28", "verdict": "pass", "boxes": [{"page": 49, "rect": [0.11438, 0.50505, 0.77124, 0.06313]}], "links_sha256": "dbc02a4075086ccfea60628b7783f70850eb121e01b1da2be3737b8f5ef0dccf"},
+   "proposition-5.16": {"label": "Proposition 5.16", "verdict": "pass", "boxes": [{"page": 64, "rect": [0.11438, 0.68266, 0.77124, 0.05892]}], "links_sha256": "67530dbe1a6c8c0f326a8d8a1141ea1febbfda7656f30771ef1a978ddb44a50d"},
+   "proposition-5.26": {"label": "Proposition 5.26", "verdict": "pass", "boxes": [{"page": 73, "rect": [0.11438, 0.21633, 0.77124, 0.14057]}], "links_sha256": "a3ee98b8dc1bfae8f9d585cb554c3b5c8c516f4d102c531859f6126ac8bf797a"},
+   "theorem-5.19": {"label": "Theorem 5.19", "verdict": "pass", "boxes": [{"page": 66, "rect": [0.11438, 0.71886, 0.77778, 0.19276]}], "links_sha256": "67530dbe1a6c8c0f326a8d8a1141ea1febbfda7656f30771ef1a978ddb44a50d"}
+  }},
+  "2207.00457": {"version": "v1", "pdf_sha256": "e4f61a2711dbd9e6368b1895fe841d336c6fb92ee1275c39c30ba0a77f3f0d6e", "parts": {
+   "theorem-5.7": {"label": "Theorem 5.7", "verdict": "pass", "boxes": [{"page": 19, "rect": [0.15686, 0.75758, 0.68627, 0.0665]}], "links_sha256": "cf0aad7d64448c9fc9c6ddac5b945d2072dfd10334faffb2e9c2f2627f648d2d"}
+  }},
+  "2207.02561": {"version": "v2", "pdf_sha256": "204959d4ebeddfad627d0e3e839231c41e7cafdffac6f04816ea31a1e21cf557", "parts": {
+   "conjecture-6.1": {"label": "Conjecture 6.1", "verdict": "pass", "boxes": [{"page": 14, "rect": [0.14706, 0.88552, 0.67865, 0.03956]}], "links_sha256": "9c9b1ab9d5e7f8f0597d2e874c0d6702203c3ac3572202d78918b11b347cba64"},
+   "conjecture-6.2": {"label": "Conjecture 6.2", "verdict": "pass", "boxes": [{"page": 15, "rect": [0.14706, 0.1633, 0.67865, 0.06061]}], "links_sha256": "5a0ff51290f8a24a89f19dd95a365aff48cd5001915ea70e5e84db9ff515ac6a"}
+  }},
+  "2207.10171": {"version": "v3", "pdf_sha256": "a041858491c65b528ae50c8397bdc81e52bb32aa2c6c559243bed3485bede93f", "parts": {
+   "conjecture-34": {"label": "Conjecture 34", "verdict": "pass", "boxes": [{"page": 18, "rect": [0.13072, 0.14057, 0.69063, 0.14478]}], "links_sha256": "0e7b421432ff7e835106549e905fe470d1d530626687d42bf9253eb133a5d523"}
+  }},
+  "2208.06504": {"version": "v2", "pdf_sha256": "bd6c1a0081aa924534eab7a42d703d6e03b5c77c9cc1193b119e7d3642a0ada2", "parts": {
+   "theorem-6.16": {"label": "Theorem 6.16", "verdict": "pass", "boxes": [{"page": 29, "rect": [0.11438, 0.4798, 0.77124, 0.15825]}], "links_sha256": "f888a8a2bbb5563ef01a4a8dc091d92765b9eb001279e97c7d3e27a0a47f764e"}
+  }},
+  "2209.02586": {"version": "v1", "pdf_sha256": "6656ba47d21d1182f193d2817be0f961620ab9f19e3e0064ee78a84537d66463", "parts": {
+   "proposition-4.9": {"label": "Proposition 4.9", "verdict": "pass", "boxes": [{"page": 24, "rect": [0.11438, 0.77104, 0.74728, 0.03872]}], "links_sha256": "5c7afd66b0ebba0b80eb81c83ad0c7cbe9bf719765928c9416938d6be8145c37"}
+  }},
+  "2211.04357": {"version": "v2", "pdf_sha256": "175b83d3fdf82eb9a687023dfd8613b92ff1830d1d538aa6dbb14564266b1a4b", "parts": {
+   "conjecture-15": {"label": "Conjecture 15", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.11771, 0.48377, 0.7657, 0.03642]}], "links_sha256": "c7374c9ae2b08422766ee6d03eb6847f1790d615faf54e7aa61282178e072c3e"},
+   "section-3": {"label": "Section 3", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.11771, 0.78226, 0.7657, 0.01821]}], "links_sha256": "615063a0a4439bfa0219d24c4b8d697c8b22049bb40e0b6036605952eaa68ec4"}
+  }},
+  "2211.11121": {"version": "v3", "pdf_sha256": "9962af54c1d6f0417cf69b01f8d0ff436050e321a8156032c34cfa2f26491eb9", "parts": {
+   "equation-34": {"label": "(34)", "verdict": "fail", "boxes": [{"page": 11, "rect": [0.11438, 0.80724, 0.74728, 0.10101]}], "links_sha256": "a2e61aef879ef020342be0de92b4aa5be57d7b066ab44578868d6cee065adca6", "holds": "The last lines of equation (34) in subsection 5.1.2: a piecewise formula, written with restr indicators, for the convolution of two rectangle functions", "gdm": "The docstring cites 'Section 8, Eq. (34)' for García-Pelayo's wake conjecture", "there": "Conjecture, display (71), Section 8, page 20"},
+   "section-8": {"label": "Section 8", "verdict": "pass", "boxes": [{"page": 19, "rect": [0.11438, 0.46633, 0.74728, 0.02273]}], "links_sha256": "a2e61aef879ef020342be0de92b4aa5be57d7b066ab44578868d6cee065adca6"}
+  }},
+  "2302.07211": {"version": "v3", "pdf_sha256": "c1e20526420de1b16b6be37b7876e6cd43501179b76b4bd1a40759acb2e90a58", "parts": {
+   "theorem-17": {"label": "Theorem 17", "verdict": "pass", "boxes": [{"page": 18, "rect": [0.2037, 0.65572, 0.59259, 0.17088]}], "links_sha256": "6e17ddf2ae47eff00467e250f24308b09d9b5ddee167b47b804738ebb05aa4cf"}
+  }},
+  "2304.07722": {"version": "v1", "pdf_sha256": "4c6e0592f997d1ddcee3f035d0907bf5e379be8a1d052a38708914c566ddb58c", "parts": {
+   "equation-1": {"label": "(1)", "verdict": "fail", "boxes": [{"page": 3, "rect": [0.06502, 0.47427, 0.42937, 0.04434]}], "links_sha256": "88446eb035377a37f0d1926fa243ee3960408fabf69cf634dca1f4eea0cea646", "holds": "Equation (1) in Definition 3: the gain-function view of pointwise maximal leakage", "gdm": "The docstring cites 'Eq. (1) & Theorem 1' for the randomized-function view", "there": "Definition 2 (randomized function view, unnumbered display), page 2, with Theorem 1 on page 2"},
+   "equation-2": {"label": "(2)", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.06502, 0.12589, 0.42937, 0.01663]}], "links_sha256": "7774825933025e5ed87e1d897d0d30ce67e5e8db1034232cbd44e848f58a271e"},
+   "theorem-1": {"label": "Theorem 1", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.50673, 0.54315, 0.42937, 0.01504]}], "links_sha256": "88446eb035377a37f0d1926fa243ee3960408fabf69cf634dca1f4eea0cea646"}
+  }},
+  "2306.01315": {"version": "v2", "pdf_sha256": "55549e0e187dc2c4d97824b742cf78d6aa0e468e94d4240f29a6b53394414d8e", "parts": {
+   "theorem-3.5": {"label": "Theorem 3.5", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.11438, 0.42088, 0.74837, 0.26431]}], "links_sha256": "d722b360084cc0c5ff981dc25d2f92c99c8ebbf1c689902b1b003d17eed737ae"}
+  }},
+  "2307.08520": {"version": "v2", "pdf_sha256": "6a642dc37fa0c4654ac828fdcd8ec6d0a71ee34cf04899d9e92a6444003e6ace", "parts": {
+   "theorem-2.20": {"label": "Theorem 2.20", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.11438, 0.84175, 0.77124, 0.01599]}], "links_sha256": "6d7f9bf6e223b31a6114d87d1ccf518740b4fb84d40b45857276917d94ef5558"}
+  }},
+  "2309.05541": {"version": "v3", "pdf_sha256": "765c1fec1670157df462d77c26b2b35c29b7de4943bffcd0322fdb76aab07350", "parts": {
+   "theorem-1.3": {"label": "Theorem 1.3", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.11438, 0.86027, 0.77124, 0.0463]}, {"page": 5, "rect": [0.11438, 0.09007, 0.77124, 0.02104]}], "links_sha256": "a7be9d30e51a383feb056f6ac88cf3e4725dbe164b96fe9639df3c0c1870a90f"}
+  }},
+  "2312.16259": {"version": "v1", "pdf_sha256": "a6accd32ea1d13aa670a659da783221f50ddbbcb77ecbfd4bc6f04b819275a09", "parts": {
+   "definition-5.1": {"label": "Definition 5.1", "verdict": "pass", "boxes": [{"page": 21, "rect": [0.21569, 0.19108, 0.56863, 0.14141]}], "links_sha256": "0c609cbecee54ad4673bc4df661b511256f103610ad5cbab8809c0dd478a3bdc"},
+   "definition-5.3": {"label": "Definition 5.3", "verdict": "fail", "boxes": [{"page": 21, "rect": [0.21569, 0.60101, 0.56863, 0.11953]}], "links_sha256": "b9f99f5340fe1996e84cbf21eec84637f15ed442fc5e2c64608327db50ec2543", "holds": "Defines the misère outcomes o^L(G) and o^R(G) of augmented game forms, recursively, using end-likeness and the outcomes of the options", "gdm": "GDM's docstring describes the disjunctive sum: the usual ordinary options, and a tombstone exactly when both summands are end-like and at least one has it", "there": "Definition 5.4, p. 21"},
+   "theorem-5.23": {"label": "Theorem 5.23", "verdict": "pass", "boxes": [{"page": 30, "rect": [0.21569, 0.59259, 0.56863, 0.01936]}], "links_sha256": "2c5ffdf2eb6ab0fef1cbbdfe0d0bbd347f67c4b0739ddacc5e6455284d75c4b8"}
+  }},
+  "2312.17097": {"version": "v1", "pdf_sha256": "298c9f1e760982cd7cb5e2fcf07a8a96a1cd11cb997823071b7e8381a738f599", "parts": {
+   "lemma-3.1": {"label": "Lemma 3.1", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.11771, 0.24703, 0.7657, 0.15756]}], "links_sha256": "a1513237a17bd5a1f516b129673d836014369ae6d21190a6a49505cab437412d"}
+  }},
+  "2401.06884": {"version": "v3", "pdf_sha256": "92c9deb35d0273533d7685766a984d82e1dea3c74693e4efdc928235c58d4e28", "parts": {
+   "lemma-3.4": {"label": "Lemma 3.4", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.15022, 0.10222, 0.70179, 0.04754]}], "links_sha256": "e50e3ba3a52aa8345504886187ea9f95a7a4e7394cf082e26ed32d8e62331ebb"},
+   "lemma-4.12": {"label": "Lemma 4.12", "verdict": "pass", "boxes": [{"page": 13, "rect": [0.1491, 0.39778, 0.70291, 0.04596]}], "links_sha256": "554eca7b3efbc1b1c93e94dc6ed192c557bdf2e18c7cb4efc26608be051013cc"},
+   "theorem-4.11": {"label": "Theorem 4.11", "verdict": "pass", "boxes": [{"page": 12, "rect": [0.1491, 0.17274, 0.70291, 0.06101]}], "links_sha256": "25080fec6d2c20b006f31ca37c65cafda68ac4ffc3955642c0db227e6cd6d218"}
+  }},
+  "2401.09205": {"version": "v3", "pdf_sha256": "8c13d1fe3ebf812248f060d29177a6b6923b57eb943dbd3d69fad9a68f14cd00", "parts": {
+   "conjecture-1": {"label": "Conjecture 1", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.19507, 0.3122, 0.61323, 0.04834]}], "links_sha256": "d62e1765615cdbfb5e9b398f5ce43b7936721d0665ae973b060b60834168b14b"}
+  }},
+  "2401.09306": {"version": "v1", "pdf_sha256": "a92b9e700d3ced2e37f6ba71b9b9e10a9d6c7288e7180638229bb14f7a8646c0", "parts": {
+   "conjecture-6.1": {"label": "Conjecture 6.1", "verdict": "pass", "boxes": [{"page": 17, "rect": [0.20261, 0.47391, 0.59259, 0.03367]}], "links_sha256": "bd097867e301c8868e9c62469cdc3fd38c04429756ffb974b6e0844127f50386"}
+  }},
+  "2404.00410": {"version": "v1", "pdf_sha256": "46b9a9666013c928b140f9925e973135d91ebe67771cf5f15bd00c305f41a55b", "parts": {
+   "lemma-1": {"label": "Lemma 1", "verdict": "fail", "boxes": [{"page": 4, "rect": [0.21569, 0.34343, 0.56754, 0.01768]}], "links_sha256": "876ae40b9adc5dbc844f6e252fa42b3dd8179aaed9e0130e88cef5f79b224550", "holds": "A specific segment S1 of integers (from Table 1) lies in Spec(T_n) for n ≥ 19, a step in proving Theorem 3.", "gdm": "GDM: Lemma 1 as the first-row prepending/dropping identity for total content", "there": "Lemma 5, page 4 (eq. (3))"},
+   "theorem-1": {"label": "Theorem 1", "verdict": "fail", "boxes": [{"page": 2, "rect": [0.21569, 0.62121, 0.56863, 0.03283]}], "links_sha256": "6912d352e640d27b59845f525822841d2809167099c03b6cd754a2cc5a1da3cd", "holds": "Result quoted from reference [6]: for each k there is n(k) such that 0..k are eigenvalues of T_n for all n ≥ n(k)", "gdm": "GDM: the Lean sharpens Kravchuk's 'Theorem 1' from n ≥ 31 to n ≥ 19", "there": "Theorem 3, page 2"},
+   "theorem-2": {"label": "Theorem 2", "verdict": "fail", "boxes": [{"page": 2, "rect": [0.21569, 0.72138, 0.56863, 0.03451]}], "links_sha256": "5d16ac74aea0b736ef2434bdd41bd4388fe6d0b3d582348b4300c8e95ef09b0e", "holds": "Result quoted from reference [7]: for n ≥ 19, every integer in [-(n-4)/2, (n-4)/2] is an eigenvalue of T_n", "gdm": "GDM: Kravchuk's quadratic-length segment theorem. Lean: for n ≥ 48, every integer in [-y,-x] ∪ [x,y] is in the spectrum, with x = C(⌈n/3⌉+1,2) - 2(⌊2n/3⌋-1)…", "there": "Theorem 4, page 3"}
+  }},
+  "2405.10607": {"version": "v1", "pdf_sha256": "f8d982d7e82844ce7f968221d78110a10d137fd8ed8f2ce4bc09568d6ce0f812", "parts": {
+   "section-5": {"label": "Section 5", "verdict": "pass", "boxes": [{"page": 12, "rect": [0.2146, 0.51347, 0.56972, 0.01431]}], "links_sha256": "589f73fbfe6fdb98640f732b766290dfcf0c0d6481080413b4b5af25147181b2"}
+  }},
+  "2407.21362": {"version": "v3", "pdf_sha256": "cfa65e4a7ba02ea32c6986aa4fa7a39478ec3615e12c6d7c809083b411b43422", "parts": {
+   "theorem-1.2": {"label": "Theorem 1.2", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.11438, 0.63215, 0.77124, 0.18771]}], "links_sha256": "829a12f3e4ef5a0b221c512b102c821c744724ebf8cd246eea9fb140dada4e96"}
+  }},
+  "2408.11927": {"version": "v1", "pdf_sha256": "79b548eed5e19930cc0ba5867865a53a1faa3115806a57a06c7fc7037f17687d", "parts": {
+   "lemma-4.1": {"label": "Lemma 4.1", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.2037, 0.57155, 0.59259, 0.0404]}], "links_sha256": "0af63e3f6516b501cce891510a7f392b4f977cebc875738fbecb0c60d9e05a68"},
+   "lemma-4.2": {"label": "Lemma 4.2", "verdict": "fail", "boxes": [{"page": 6, "rect": [0.2037, 0.63973, 0.59259, 0.07071]}], "links_sha256": "e609b1db8795d18f5e0e915fb2bf39f34ddf03ea9855e9261e4aae9880b21822", "holds": "An auxiliary L2 bound (4.7): the lifted edge test function phi satisfies ||phi||_T^2 <= C h_T times the integral over the edge of ((v_b - v_0)n)^2.", "gdm": "A two-sided, cell-wise equivalence: C1(||grad v0||^2 + h_T^{-1}||v0 - vb||^2 on the boundary) <= ||grad_w v||^2 <= C2(same), on star-ball-regular polygons", "there": "Lemma 4.3, eq. (4.8), p. 9"}
+  }},
+  "2409.08990": {"version": "v1", "pdf_sha256": "3546eb6f125f2fd1077c9cf684c5f7964401ffab233edd03f373cb7a0d342e7d", "parts": {
+   "lemma-1.6": {"label": "Lemma 1.6", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.2037, 0.20539, 0.59259, 0.06566]}], "links_sha256": "605262332fadd15fbf223842de836e8a634a014617cfacec06611c5241944c09"},
+   "lemma-1.7": {"label": "Lemma 1.7", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.2037, 0.29377, 0.59259, 0.0463]}], "links_sha256": "e761ab0b667e03b184b703cc1d12f69e5289906c6dfc00bed8cd2704a4b09ff6"},
+   "lemma-2.3": {"label": "Lemma 2.3", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.2037, 0.34259, 0.59259, 0.01768]}], "links_sha256": "043b888c250f6e8c942caaff452e750626f445181fc7da982c03e422df5bfca6"},
+   "lemma-2.5": {"label": "Lemma 2.5", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.2037, 0.4133, 0.59259, 0.14141]}], "links_sha256": "3cf7b7c813a9a79410606a31af76855b3004196c22bc3169cf9aa4e61c156ff2"}
+  }},
+  "2411.11824": {"version": "v5", "pdf_sha256": "c74ea6301c771b03d3a28ad6dcad6db56d7e4056295a564837b16cd3251f1469", "parts": {
+   "theorem-3.2": {"label": "Theorem 3.2", "verdict": "pass", "boxes": [{"page": 34, "rect": [0.14161, 0.42424, 0.71786, 0.01431]}], "links_sha256": "fa45be18e6f574b8253ae2b5e1c70398293337cf06d3bc06736c20bc2f088408"},
+   "theorem-4.11": {"label": "Theorem 4.11", "verdict": "pass", "boxes": [{"page": 67, "rect": [0.1427, 0.40909, 0.71678, 0.01431]}], "links_sha256": "803aed07838527b395904e2a7ef89c6be3018cc3960ddf348e990a3a0f8332d9"}
+  }},
+  "2412.12413": {"version": "v1", "pdf_sha256": "665950839097b9a41e4aa6d8689c2552ce59ff8418b3b449454b1db40c16fd3f", "parts": {
+   "conjecture-5": {"label": "Conjecture 5", "verdict": "pass", "boxes": [{"page": 19, "rect": [0.13901, 0.83597, 0.72422, 0.01823]}], "links_sha256": "a060672d0a882d49cdd4c4730dcabdddb457735f5fd9597ae7c97c483c36423a"}
+  }},
+  "2501.00567": {"version": "v1", "pdf_sha256": "e7014223938091f08f61db8b72465e2a5ac3b8fecb581095b8eeeecc537fa181", "parts": {
+   "conjecture-1.7": {"label": "Conjecture 1.7", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.09193, 0.20823, 0.81726, 0.02138]}], "links_sha256": "5d3200bf428b9482af74a3f9ee15c912b7d35090756b61179a116ad28c7b6eda"}
+  }},
+  "2501.14554": {"version": "v2", "pdf_sha256": "cd6018484bc2c977e9a24c0f32b74cda329ecde3f6f1a5c71383ba8776e79391", "parts": {
+   "section-3.3": {"label": "Section 3.3", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.11438, 0.22559, 0.74837, 0.01936]}], "links_sha256": "0d754a36946b97b3355b1e1b42ebb84d60421592dc829ace2fd0da86f5a7a85e"}
+  }},
+  "2504.14410": {"version": "v4", "pdf_sha256": "d594dcca88459ab4db0e32de1fbaeffee58ed68e8d542898a1c5dd70550d0175", "parts": {
+   "conjecture-1": {"label": "Conjecture 1", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.07625, 0.44192, 0.41721, 0.07239]}], "links_sha256": "57ac95f69f1202464ef42341c5a1b364ba1c7c8fe88b71ff61ab629d66396a93"}
+  }},
+  "2505.22403": {"version": "v3", "pdf_sha256": "7ab431d69d8f20ec371d3c74822d18dfaf74bbc5bed3afadf6f226db5a31c112", "parts": {
+   "conjecture-1": {"label": "Conjecture 1", "verdict": "pass", "boxes": [{"page": 10, "rect": [0.11438, 0.34596, 0.77124, 0.03451]}], "links_sha256": "b6d3df09bf6cd4f979b069041918ee9555f84ff3d9c89cadd1b0927c26310a89"}
+  }},
+  "2508.12781": {"version": "v3", "pdf_sha256": "be16c856dbeb0a296882f7a440589cbba0661e646b724bd02e67e92d9889e2f1", "parts": {
+   "section-5": {"label": "Section 5", "verdict": "pass", "boxes": [{"page": 21, "rect": [0.12892, 0.24089, 0.74439, 0.01823]}], "links_sha256": "ea545040577c7fba5c17eb8fa6b1c9e5f7c7ccf872c27b323e165d374438faf8"},
+   "theorem-2.9": {"label": "Theorem 2.9", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.12892, 0.76783, 0.74327, 0.14263]}], "links_sha256": "838bbc097ec12dff039b3eed9c1a4ab6dda7c8d0e3a629ab519fdab71516fbdf"}
+  }},
+  "2603.19973": {"version": "v2", "pdf_sha256": "55ddb3291a49ef12137e7c9593f8b908e9e7afe198f16f4e99bb2830e7a2ddd2", "parts": {
+   "corollary-3": {"label": "Corollary 3", "verdict": "pass", "boxes": [{"page": 9, "rect": [0.20628, 0.27258, 0.5852, 0.05864]}], "links_sha256": "936e573f568ecceea3ef7256fc94383895606d80919d505b48f0ac80b371be9f"}
+  }},
+  "2604.26901": {"version": "v1", "pdf_sha256": "d6b6344c292efc29d3402929d8fc97db67fea3b8d2577aa9ac4e19c13670a46b", "parts": {
+   "conjecture-5.1": {"label": "Conjecture 5.1", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.11547, 0.70206, 0.76906, 0.07845]}], "links_sha256": "e2bb97a90634f71d4b8e1a236741ce6a229fca1a76ac1d52652ab487b91a4007"},
+   "lemma-2.1": {"label": "Lemma 2.1", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.11547, 0.46989, 0.76906, 0.0309]}], "links_sha256": "b64da92c4120bfad5e881c5ab18f55f119c49cb0d9a90895a5fc3511fc88e519"},
+   "lemma-2.2": {"label": "Lemma 2.2", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.11547, 0.59271, 0.76906, 0.0317]}], "links_sha256": "b64da92c4120bfad5e881c5ab18f55f119c49cb0d9a90895a5fc3511fc88e519"},
+   "lemma-2.4": {"label": "Lemma 2.4", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.11547, 0.49049, 0.77018, 0.03011]}], "links_sha256": "b64da92c4120bfad5e881c5ab18f55f119c49cb0d9a90895a5fc3511fc88e519"},
+   "section-2": {"label": "Section 2", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.11547, 0.36767, 0.76906, 0.01585]}], "links_sha256": "b64da92c4120bfad5e881c5ab18f55f119c49cb0d9a90895a5fc3511fc88e519"},
+   "theorem-2.3": {"label": "Theorem 2.3", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.11547, 0.20602, 0.77018, 0.03249]}], "links_sha256": "b64da92c4120bfad5e881c5ab18f55f119c49cb0d9a90895a5fc3511fc88e519"},
+   "theorem-2.5": {"label": "Theorem 2.5", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.11547, 0.76704, 0.77018, 0.0317]}], "links_sha256": "b64da92c4120bfad5e881c5ab18f55f119c49cb0d9a90895a5fc3511fc88e519"}
+  }},
+  "2605.03655": {"version": "v1", "pdf_sha256": "4bb1e7a508c12b0cec65792888b6c4cefc6645c8dae5705fed7adb1b32514549", "parts": {
+   "section-7": {"label": "Section 7", "verdict": "fail", "boxes": [{"page": 42, "rect": [0.1024, 0.14815, 0.77233, 0.01684]}], "links_sha256": "071f51578f9a5116ce8782ebc41198f310ec2200f2e229e92eeab7ee8d160960", "holds": "The heading of Lecture VII. The lecture proves Harbater's theorem that Z((T))>r is a PID and lists its nonzero prime ideals", "gdm": "GDM labels the part '§7, Base change'. The Lean defines the base change of a pre-analytic ring (A,P) along phi: A -> B, with generators B…", "there": "Proposition 12.8, page 81 (base change)"}
+  }},
+  "2607.00320": {"version": "v1", "pdf_sha256": "340eab21f1fec365c0e271bcf2eb8d76facf018a8ea063310153756fbc39bfe7", "parts": {
+   "condition-3.3": {"label": "Condition 3.3", "verdict": "pass", "boxes": [{"page": 10, "rect": [0.09695, 0.70286, 0.8061, 0.17508]}], "links_sha256": "7191f8bcbf5df1164555320af4a18f704c7b9b2959be269af9cecaeacb60eaf5"}
+  }},
+  "cs/0304038": {"version": "v1", "pdf_sha256": "112953e7ec711aed46b54bdd93b5ac30fc11c4d7a0621c78dcec85767949b965", "parts": {
+   "section-2": {"label": "Section 2", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.12854, 0.37879, 0.59477, 0.01936]}], "links_sha256": "f953d1836d2b661883a1b6a27b3e8fc3565be97a3c020f96dfa1410058c68c5f"}
+  }},
+  "dg-ga/9706012": {"version": "v4", "pdf_sha256": "82cbb79d0ef9910784bb876e0ef42040e3fc060f7aa0ff0ad27b405c68607d0d", "parts": {
+   "section-1": {"label": "Section 1", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.1841, 0.20539, 0.61874, 0.01936]}], "links_sha256": "1bbea3537ca35fb289d719e1d785f50a3a909492c1c7380afc6bae7b8f000549"},
+   "section-2": {"label": "Section 2", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.1841, 0.61953, 0.61874, 0.01936]}], "links_sha256": "1bbea3537ca35fb289d719e1d785f50a3a909492c1c7380afc6bae7b8f000549"}
+  }},
+  "hep-th/9310070": {"version": "v1", "pdf_sha256": "b979ebf2f47a465388a723997e70cc863ce0a1ecc5f8a049d195b24014ff08b6", "parts": {
+   "section-2": {"label": "Section 2", "verdict": "fail", "boxes": [{"page": 3, "rect": [0.11438, 0.25842, 0.77124, 0.01684]}], "links_sha256": "07faa2071d752bd86d2ebab39f3afdfb84689298f8f25fc379859e4e504d0fe9", "holds": "Heading of Section 2: operators with UV = θVU, the relations Ψ(U)Ψ(V) = Ψ(U+V) and (2.3), the quantum pentagon (2.4), and its classical limit to Rogers'…", "gdm": "GDM labels Section 2 'Quantum dilogarithm difference equation'. Lean: the Pochhammer cocycle of the rational quantum dilogarithm in a quantum torus satisfies cocycle(z-1) = (linear factor)…", "there": "Section 3, eq. (3.8), PDF page 5 (root-of-unity case)"}
+  }},
+  "hep-th/9612026": {"version": "v1", "pdf_sha256": "c26a7eb5c48b073247a9ffef6004e339ceff74a2b7fb3e8bcd2f0b66b4f5bb8e", "parts": {
+   "section-4": {"label": "Section 4", "verdict": "pass", "boxes": [{"page": 28, "rect": [0.11438, 0.37626, 0.77124, 0.01852]}], "links_sha256": "f63abdc6f19c74acfe0b446a7547048f1a8ba46ee7dd67a2a3ecd6a6af5f8e2c"},
+   "theorem-1": {"label": "Theorem 1", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.11438, 0.77273, 0.77124, 0.08838]}], "links_sha256": "2dd5ab6691c2a07fae9acda6d62a5145cb71cd543513d5a958156ab72bde24c1"},
+   "theorem-2": {"label": "Theorem 2", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.11438, 0.09343, 0.77124, 0.11279]}], "links_sha256": "1ae04518315d738e50c34dbdca0033712e26ddb423fb53a2dbf145b0c55d2af8"}
+  }},
+  "math/0004096": {"version": "v3", "pdf_sha256": "41be46001f65a60f5d320f87e2a0342fff4b487924f0928b59540b6c6d7d8d29", "parts": {
+   "theorem-1.1": {"label": "Theorem 1.1", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.11438, 0.5303, 0.65577, 0.10185]}], "links_sha256": "c93ff2e46236e3c75f674b573a6daeaad342582a7df818485559013f47a14dc6"}
+  }},
+  "math/0005038": {"version": "v1", "pdf_sha256": "db0b9b7a8534f16157041fbe8f6a4351064ed97839efb9ef6856774d89eb5072", "parts": {
+   "theorem-1.1": {"label": "Theorem 1.1", "verdict": "pass", "boxes": [{"page": 1, "rect": [0.2037, 0.50253, 0.59259, 0.01684]}], "links_sha256": "f595646a2f90a6c9175b85b1a03d434371d95d9cb0e0e8a34180d807cec2ee58"}
+  }},
+  "math/0008002": {"version": "v5", "pdf_sha256": "9ede4371838d42fc83df1778e4535909295758debffd258670a8411f7181c316", "parts": {
+   "section-1": {"label": "Section 1", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.2037, 0.52104, 0.59259, 0.01852]}], "links_sha256": "c5494e2e84c8ab8e5e296481d2822611d2d8ee7706f2b2612dc82a5cdcba57ab"}
+  }},
+  "math/0104151": {"version": "v1", "pdf_sha256": "e53f5220c9fdbf6d0de74332bb17743106ccd107627d098369235d16c77851a6", "parts": {
+   "definition-2.1": {"label": "Definition 2.1", "verdict": "fail", "boxes": [{"page": 5, "rect": [0.2037, 0.34764, 0.59368, 0.04545]}], "links_sha256": "b94bdac2b22cb15102ae8adb856217ecf54a504acddb0407ccea4bdc656692b9", "holds": "Defines an exchange pattern: a family of monomials M_j(t) of form (2.3) on the n-regular tree satisfying axioms (2.4)-(2.7)", "gdm": "GDM's 'Section 2, Definitions 2.1-2.2' is attached to the tropical integer semifield Trop(Z), its J-power, and the identity 1 + ofAdd m = ofAdd(-(-m)+): semifield and…", "there": "Semifield: text before Definition 5.3, p.18"},
+   "definition-2.3": {"label": "Definition 2.3", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.2037, 0.50673, 0.59368, 0.06145]}], "links_sha256": "3c0e6313ab1babb669bffd99cffe678caec46b95a64d1b48088277ee1cfcb3a7"},
+   "definition-4.2": {"label": "Definition 4.2", "verdict": "pass", "boxes": [{"page": 14, "rect": [0.2037, 0.41751, 0.59259, 0.04882]}], "links_sha256": "98962e0e88cf9942259e9feee05efae33306c0ab00d1015d8270a8360aa5b12b"},
+   "equation-2.2": {"label": "(2.2)", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.2037, 0.8165, 0.59259, 0.01852]}], "links_sha256": "29aa9143270d2811db9e55c700286efb71025d5615fa3c874b2e808b8ead8079"},
+   "equation-2.3": {"label": "(2.3)", "verdict": "fail", "boxes": [{"page": 5, "rect": [0.2037, 0.19444, 0.59368, 0.02189]}], "links_sha256": "c102f19c6583ca9c372993e986162e1dd6d03d3610dac9799de577960b76e423", "holds": "Shape of an exchange monomial: a coefficient p_j(t) in the coefficient group times a monomial in the cluster variables with nonnegative exponents", "gdm": "GDM's 'Section 2, eqs. (2.3)-(2.5)' is attached to normalized ratios y/(1+y), (1+y)^-1 in a coefficient semifield and the fact that they sum to 1.", "there": "Eq. (5.3) with (5.2) and Definition 5.3, p.18"},
+   "equation-2.4": {"label": "(2.4)", "verdict": "fail", "boxes": [{"page": 5, "rect": [0.2037, 0.39815, 0.59368, 0.01599]}], "links_sha256": "c102f19c6583ca9c372993e986162e1dd6d03d3610dac9799de577960b76e423", "holds": "Exchange-pattern axiom: the monomial M_j(t) does not contain the exchanged variable x_j", "gdm": "Same annotation 'eqs. (2.3)-(2.5)', attached to the normalized ratios y/(1+y), (1+y)^-1 and their sum being 1 in a coefficient semifield", "there": "Eq. (5.3) with (5.2) and Definition 5.3, p.18"},
+   "equation-2.5": {"label": "(2.5)", "verdict": "fail", "boxes": [{"page": 5, "rect": [0.2037, 0.42003, 0.59368, 0.01936]}], "links_sha256": "c102f19c6583ca9c372993e986162e1dd6d03d3610dac9799de577960b76e423", "holds": "Exchange-pattern axiom: across a j-edge, no variable x_i divides both exchange monomials M_j(t1) and M_j(t2)", "gdm": "Same annotation 'eqs. (2.3)-(2.5)', attached to the normalized ratios y/(1+y), (1+y)^-1 and their sum being 1 in a coefficient semifield", "there": "Eq. (5.3) with (5.2) and Definition 5.3, p.18"},
+   "proposition-4.5": {"label": "Proposition 4.5", "verdict": "pass", "boxes": [{"page": 15, "rect": [0.2037, 0.5463, 0.59259, 0.06145]}], "links_sha256": "c4d6831f4e0301f3e9dc6699e3af50f40ca7f81cc2c1b4d028870893d3c8a64f"},
+   "section-2": {"label": "Section 2", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.2037, 0.61364, 0.59259, 0.01599]}], "links_sha256": "1de148f7a5ae7f34229c7d0d438dc713d09585d98d821db49bcff609f468af92"},
+   "section-3": {"label": "Section 3", "verdict": "pass", "boxes": [{"page": 9, "rect": [0.2037, 0.50589, 0.59259, 0.01599]}], "links_sha256": "b6a355b036717f66669c88e70200ab40028be125c1a07b67fc067322c7c114f7"},
+   "section-4": {"label": "Section 4", "verdict": "pass", "boxes": [{"page": 13, "rect": [0.2037, 0.71633, 0.59259, 0.01599]}], "links_sha256": "2185987bb9c729ad1817c7b6130e6706f0c83ac66d6faca695b2c0f7b04ced5e"},
+   "theorem-3.1": {"label": "Theorem 3.1", "verdict": "pass", "boxes": [{"page": 9, "rect": [0.2037, 0.55051, 0.59259, 0.03114]}], "links_sha256": "b6a355b036717f66669c88e70200ab40028be125c1a07b67fc067322c7c114f7"}
+  }},
+  "math/0111066": {"version": "v1", "pdf_sha256": "5af6a39f0e8c46d7f71206fb5e36ab5b766b48b0f6b5cdfa0a65b4e98a3e280c", "parts": {
+   "theorem-2.4": {"label": "Theorem 2.4", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.13399, 0.49074, 0.73203, 0.02189]}], "links_sha256": "0c0af774a93eb81fa6adb5c176f013ec0599cf976eca684e1e949260e10c5306"}
+  }},
+  "math/0201043": {"version": "v3", "pdf_sha256": "a1172ca5b4928e4b6a45a83c6b3aafa4e1f6601f4ceb9e9b440c1c8dc8549ff0", "parts": {
+   "theorem-1": {"label": "Theorem 1", "verdict": "fail", "boxes": [{"page": 5, "rect": [0.1841, 0.77189, 0.61874, 0.05303]}, {"page": 34, "rect": [0.25599, 0.7803, 0.47386, 0.01094]}], "links_sha256": "379ac801044ab5e3ff60482d9c3ed3e7bbaab62841d089f5fce9d06365e02601", "holds": "Both boxes (p.5 and the p.34 wallet card) state that the graded Euler characteristic of Khovanov's complex is the unnormalized Jones polynomial", "gdm": "GDM cites Bar-Natan Theorem 1 for Reidemeister invariance: Reidemeister-equivalent planar diagrams have R-linearly isomorphic Khovanov homology in every bidegree, over any commutative ring", "there": "Theorem 2, p.9 (restated on the p.34 reference card)"}
+  }},
+  "math/0208229": {"version": "v2", "pdf_sha256": "4bd9e894c23d3e566bdebd20366f26bb3e634053e879433ff9268f7e44c1083e", "parts": {
+   "lemma-9.6": {"label": "Lemma 9.6", "verdict": "pass", "boxes": [{"page": 33, "rect": [0.2037, 0.69865, 0.59259, 0.01936]}], "links_sha256": "8b699c2ad986cced3760b5674706c94194fc461936ff0d35a820ee338bb22b8d"},
+   "proposition-9.3": {"label": "Proposition 9.3", "verdict": "pass", "boxes": [{"page": 31, "rect": [0.2037, 0.58838, 0.59259, 0.01599]}], "links_sha256": "bde336b59511f166b3c7f36b7a02a556baa51d946a37b2f8210232415cfe5949"},
+   "section-3": {"label": "Section 3", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.2037, 0.62879, 0.59259, 0.01599]}], "links_sha256": "c85a1bc6aeade29a85737e60436f81761c25b9713a34dca54b6969c440511b2c"},
+   "section-9": {"label": "Section 9", "verdict": "pass", "boxes": [{"page": 30, "rect": [0.2037, 0.59512, 0.59259, 0.01599]}], "links_sha256": "f3492d76876d73d7243c90c2831aac5883033a31552001f82f6b2a15932048e7"},
+   "theorem-1.4": {"label": "Theorem 1.4", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.2037, 0.69192, 0.59259, 0.07828]}], "links_sha256": "e36f9aff8493acbe8b15cdc2d56902af7f531f877ed57c41964c08cd3ec013fd"}
+  }},
+  "math/0210131": {"version": "v2", "pdf_sha256": "d07269cf308ea937323c93d08bf0656190d3ac5fdede6a04e201889aa6ec58af", "parts": {
+   "theorem-3.3": {"label": "Theorem 3.3", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.1329, 0.26263, 0.70153, 0.1431]}], "links_sha256": "dc6cc1b0e7be5e1b69ec31fed4e433fa03f6c122043530881508ac6811afd5c1"}
+  }},
+  "math/0211351": {"version": "v2", "pdf_sha256": "65a4a4f400961bd7b5118f5024cb354551950f609ede1d29e504cbd2c2163a0e", "parts": {
+   "section-2": {"label": "Section 2", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.18954, 0.38889, 0.59368, 0.01684]}], "links_sha256": "70f03eddfaf77315831a72d92a445951a1ca0e0127391eb8a354e42b8b2d693a"},
+   "section-3": {"label": "Section 3", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.18954, 0.67424, 0.59368, 0.01684]}], "links_sha256": "70f03eddfaf77315831a72d92a445951a1ca0e0127391eb8a354e42b8b2d693a"}
+  }},
+  "math/0212142": {"version": "v3", "pdf_sha256": "f6f8b4306fd16704e3c1ff7cb051ea8f2196748afd479e202f95f8301ec157a3", "parts": {
+   "section-7.4": {"label": "Section 7.4", "verdict": "pass", "boxes": [{"page": 152, "rect": [0.1841, 0.40488, 0.61874, 0.01852]}], "links_sha256": "bc34427a8ef1b330bbad93f93d5963d6a959a1730dd840fc7c0a312bf60048d7"}
+  }},
+  "math/0303002": {"version": "v1", "pdf_sha256": "43d5619adac535e4d2eeeb1fe6f1babf93ddc0e3b49b810715943104a5986e41", "parts": {
+   "section-1": {"label": "Section 1", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.11438, 0.3064, 0.74183, 0.01852]}], "links_sha256": "292bbb51514901029d829d93e79683a0002ac06f604f1fa80fb2637bda822e03"}
+  }},
+  "math/0303380": {"version": "v4", "pdf_sha256": "117ad4265b2cb681810a075c30336ca3ab9a7692e83a5fa0fcd3b9decf26ef98", "parts": {
+   "theorem-4.6": {"label": "Theorem 4.6", "verdict": "pass", "boxes": [{"page": 18, "rect": [0.1841, 0.7037, 0.61874, 0.11616]}], "links_sha256": "37ec97e5fb57d178ebe4c902acfffe73499ba9987d96c65fce1f364681631122"}
+  }},
+  "math/0304023": {"version": "v3", "pdf_sha256": "853c24a1f7d883196b862af317a391765645b69bc9fb5c05b62e2e08d0c2f79f", "parts": {
+   "section-1": {"label": "Section 1", "verdict": "fail", "boxes": [{"page": 1, "rect": [0.13617, 0.75, 0.70153, 0.0202]}], "links_sha256": "4fe16e0939e8a1abf5b2fdc569f28b3aa244504caae7f6a06db28462098ed90a", "holds": "Heading of the Introduction: number field, places, Berkovich spaces X_v, the equidistribution question for small points", "gdm": "GDM cites Chambert-Loir 2006 Section 1 (closeMatch) for continuous metrics on invertible sheaves: twist by exp(-phi), constant twist, relative potential, uniform distance, bounded/small sections, trivial metric,…", "there": "Subsection 2.1 'Métriques' in Section 2 'Construction de mesures', page 4"}
+  }},
+  "math/0305434": {"version": "v3", "pdf_sha256": "0435be8432163f121a774168701bae93ea725cc683b73f346f2c931487ca2c75", "parts": {
+   "corollary-1.7": {"label": "Corollary 1.7", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.1329, 0.41414, 0.70697, 0.05556]}], "links_sha256": "4d0ce9cc974c9d1f7d0cb3595ad3a0adc52193296d2272f35147f94937494a10"},
+   "corollary-1.9": {"label": "Corollary 1.9", "verdict": "fail", "boxes": [{"page": 5, "rect": [0.1329, 0.82155, 0.70697, 0.07576]}], "links_sha256": "1568d6b2599877a6ad10721eabb31ef9caa0ef38eea2e47911d2185267520742", "holds": "For a full-rank geometric-type seed with skew-symmetrizable principal part, the upper bound U(Σ) depends only on the mutation class and equals the upper cluster algebra", "gdm": "GDM ties Corollary 1.9 to the strong Laurent phenomenon: L1 defines it as cluster variables lying in the upper cluster algebra", "there": "Corollary 1.12, inclusion (1.6), with Remark 1.13, p.6"},
+   "definition-1.1": {"label": "Definition 1.1", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.1329, 0.53788, 0.70588, 0.01852]}], "links_sha256": "ce47ca23703748acd72b7cf879610032564008bf5b7222382686a0c705942e6a"},
+   "definition-1.2": {"label": "Definition 1.2", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.1329, 0.16498, 0.70588, 0.12542]}], "links_sha256": "8845bd8acbca6e8cc826b7e848b46ccd64069f6fcc3814907950a01508ab38be"},
+   "definition-1.6": {"label": "Definition 1.6", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.1329, 0.2904, 0.70588, 0.01936]}], "links_sha256": "39b2c99c6078762541a0d8f90552f4410b2685a9a220a8acf462ce181eabb3ec"},
+   "section-1.2": {"label": "Section 1.2", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.1329, 0.1229, 0.70588, 0.01852]}], "links_sha256": "a242b4cb144069d5763bc285e095c03f8058e10f12a4be74d9b877e195309128"},
+   "section-1.3": {"label": "Section 1.3", "verdict": "fail", "boxes": [{"page": 6, "rect": [0.1329, 0.18266, 0.70588, 0.01852]}], "links_sha256": "0ace70d0ac36b65341f4217ab776381c0b23be25c8522efd6e4b42fe3bc84089", "holds": "Heading of Section 1.3, which defines lower bounds L(Σ) (Def 1.10) and the cluster algebra (Def 1.11), proves L ⊂ A ⊂ upper A ⊂ U…", "gdm": "GDM: 'Section 1.3, Acyclic seeds and source/sink mutations'. Lean: weighted source/sink of a matrix, acyclic weighted quiver, and mutation at a source or sink preserving acyclicity", "there": "Section 1.4, Definition 1.14, p.6"}
+  }},
+  "math/0403403": {"version": "v1", "pdf_sha256": "9f7d040ae26e3c2fe6f220b8f6d7157cf85b23b3a7dda8d53b43dce984638694", "parts": {
+   "definition-3.1": {"label": "Definition 3.1", "verdict": "fail", "boxes": [{"page": 9, "rect": [0.11438, 0.48906, 0.77124, 0.0968]}], "links_sha256": "14dc1e3c47f550482d671fc18cdc07d6f3352766b1c5b529e77a15bf1166c8cb", "holds": "Definition of a permutative category: one strictly associative, strictly unital sum with a symmetry isomorphism satisfying three coherence diagrams", "gdm": "Docstring cites Elmendorf-Mandell Definition 3.1 for a tight symmetric bimonoidal category: additive and multiplicative symmetric monoidal structures, zero-absorption and distributivity isomorphisms, Laplaza's coherence axioms", "there": "Definition 3.6 (bipermutative category), page 15"}
+  }},
+  "math/0404040": {"version": "v2", "pdf_sha256": "8dc9362f7773eb038a9e4b1a9539987210cf570f95eae54e4fa311624963414a", "parts": {
+   "proposition-2.29": {"label": "Proposition 2.29", "verdict": "pass", "boxes": [{"page": 22, "rect": [0.21569, 0.79293, 0.56863, 0.09933]}], "links_sha256": "c1849e30b6c112a2b604afea07b412a14f5c571e2d5474bc9ece16b8d7d36b20"},
+   "theorem-3.26": {"label": "Theorem 3.26", "verdict": "pass", "boxes": [{"page": 52, "rect": [0.21569, 0.5867, 0.56754, 0.07071]}], "links_sha256": "9a92f56242917c3920222e81212af48567e57d76747ad377e2dda436952475d4"}
+  }},
+  "math/0404122": {"version": "v2", "pdf_sha256": "7890a57813f9520a14fe7a2cd177bbac26c35bfb888c5963555f3de370f19079", "parts": {
+   "section-7.1": {"label": "Section 7.1", "verdict": "pass", "boxes": [{"page": 159, "rect": [0.16449, 0.16498, 0.64161, 0.02189]}], "links_sha256": "0b0595b21b72e479b77c6485acffce6696729c1021e6e09d6a3888eb9d0882b0"}
+  }},
+  "math/0404446": {"version": "v2", "pdf_sha256": "d932ff897e997e20bd301a33e2e96a7315b5c3333794ee9b8e2e60083a5c4643", "parts": {
+   "definition-3.1": {"label": "Definition 3.1", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.1329, 0.41751, 0.70588, 0.07323]}], "links_sha256": "c61bfe65aeeb9dfdb8cc4c0adcfbde8dba3fb53f0bd48dbc94c53a5538e04ed1"},
+   "definition-4.5": {"label": "Definition 4.5", "verdict": "pass", "boxes": [{"page": 10, "rect": [0.1329, 0.84343, 0.70588, 0.02273]}], "links_sha256": "f9823587370be5a4a32e8552754a3fc61db581ed7a1b28f051a57f59b1ea4f96"},
+   "proposition-4.9": {"label": "Proposition 4.9", "verdict": "pass", "boxes": [{"page": 12, "rect": [0.1329, 0.32407, 0.70588, 0.1229]}], "links_sha256": "f9823587370be5a4a32e8552754a3fc61db581ed7a1b28f051a57f59b1ea4f96"},
+   "section-3": {"label": "Section 3", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.1329, 0.39226, 0.70588, 0.01852]}], "links_sha256": "c61bfe65aeeb9dfdb8cc4c0adcfbde8dba3fb53f0bd48dbc94c53a5538e04ed1"},
+   "section-4": {"label": "Section 4", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.1329, 0.17593, 0.70588, 0.01852]}], "links_sha256": "f9823587370be5a4a32e8552754a3fc61db581ed7a1b28f051a57f59b1ea4f96"},
+   "section-5": {"label": "Section 5", "verdict": "pass", "boxes": [{"page": 13, "rect": [0.1329, 0.367, 0.70588, 0.01852]}], "links_sha256": "e28b7e610b15bae4e646bc7b6eb79e93dad5825aae8d51ae565b53d779483658"}
+  }},
+  "math/0405140": {"version": "v1", "pdf_sha256": "5ca702306b1ef1fcb2ffa65b06cb6d1c2aa75972185b5e032518547bdf1527d0", "parts": {
+   "theorem-2": {"label": "Theorem 2", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.09695, 0.68434, 0.77124, 0.22222]}], "links_sha256": "4762c4a6080f48f360b7b772d5d69a16d0cea15edf7d9b2cc9fcb49b348a569b"}
+  }},
+  "math/0409402": {"version": "v3", "pdf_sha256": "eaadb22159a7af4a03a542e42f77836d75116cb5dbbdf869a8bab1136585d487", "parts": {
+   "section-2": {"label": "Section 2", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.2037, 0.52104, 0.59259, 0.01599]}], "links_sha256": "70c7d27357003828772e4a77feb717b93b61f6dbddfd9c6c8426f6046ae4aa01"}
+  }},
+  "math/0412140": {"version": "v1", "pdf_sha256": "9e5bc39dd77ba7544640af92943bd250a2b043939900bcfca9c97d49f1825b0d", "parts": {
+   "theorem-2.6": {"label": "Theorem 2.6", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.13725, 0.40825, 0.70261, 0.09091]}], "links_sha256": "67054679bc7ff4a5e6d14bf06f323e7d93ef1294f465d4cf54d69a1e78d5390b"}
+  }},
+  "math/0412535": {"version": "v1", "pdf_sha256": "cfff1284142e73427b99b3ef41e819c79330ca12385f438e2441fd60519f4802", "parts": {
+   "corollary-2.5": {"label": "Corollary 2.5", "verdict": "fail", "boxes": [{"page": 4, "rect": [0.11438, 0.63721, 0.74837, 0.05556]}], "links_sha256": "64a62435a1fb9870d0e5981d30c2efedd8e00567af83e7b0f93a1376b9a451ef", "holds": "If the affine symmetry group of P acts transitively on its lattice points, then either P is compressed or no pulling triangulation is unimodular", "gdm": "GDM: if every revlex initial ideal of the toric ideal is squarefree, the configuration is 2-level", "there": "Theorem 2.4, implication (1) implies (2), p.3"}
+  }},
+  "math/0502327": {"version": "v1", "pdf_sha256": "1873834bc372e707b3c23b73c8ea40941490df0d436f6646d8fbdf62da99950e", "parts": {
+   "lemma-2.2": {"label": "Lemma 2.2", "verdict": "pass", "boxes": [{"page": 9, "rect": [0.14379, 0.59091, 0.71024, 0.09933]}], "links_sha256": "0e09b02035c65727d3e348d023f2ed136dc5153f2b77e19db91db3c150ca1899"}
+  }},
+  "math/0502404": {"version": "v2", "pdf_sha256": "6974e810e4821ba63a8552d1c467d92ce9534f68ab534928d144dfdd1eca136b", "parts": {
+   "section-4": {"label": "Section 4", "verdict": "pass", "boxes": [{"page": 18, "rect": [0.18301, 0.40572, 0.62092, 0.01936]}], "links_sha256": "82f4fe78d3c07af96a5ab53a7f1d6e451b73019876db85ade730b21bc8b4a199"}
+  }},
+  "math/0505243": {"version": "v1", "pdf_sha256": "695c462ad6e9891610e964a119f11bde0ba07801c191b165d6df4b8af04e85d1", "parts": {
+   "lemma-A.3": {"label": "Lemma A.3", "verdict": "pass", "boxes": [{"page": 29, "rect": [0.20261, 0.21801, 0.59259, 0.12037]}], "links_sha256": "d937186ffc6182410b7f346b71e685d8994fc7502d93a43a4a1ff80727fd22d8"}
+  }},
+  "math/0506259": {"version": "v2", "pdf_sha256": "2dacc5aa53124abf6802b74cb593f2b2469f31ae83c9b1da298e6b000f185c80", "parts": {
+   "theorem-2": {"label": "Theorem 2", "verdict": "fail", "boxes": [{"page": 3, "rect": [0.11438, 0.49916, 0.76906, 0.14141]}], "links_sha256": "be240c4b29621ea235ca5006429bcd05f78d52cf14573ba8791ae2803102f638", "holds": "Motzkin-Straus inequality: on the standard simplex, the edge sum of x_i x_j is at most (omega-1)/omega, with the equality case", "gdm": "GDM cites Theorem 2 for Nikiforov's walk bound. Lean: mu(G)^s is at most ((omega-1)/omega) times the s-walk count, s at least 1; support link gives the…", "there": "Theorem 12, inequality (14), p.10"}
+  }},
+  "math/0510264": {"version": "v1", "pdf_sha256": "9f7deaf7f0166b2925892477363f3eb1139cbd2a3703726ce2c71206869a2cf5", "parts": {
+   "definition-26": {"label": "Definition 26", "verdict": "pass", "boxes": [{"page": 37, "rect": [0.11438, 0.30303, 0.77124, 0.14731]}], "links_sha256": "9fd19ad5c887880682a85d4983ce50d19c5c29415f9e4634748da2b6ca3fbace"},
+   "equation-1": {"label": "(1)", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.11438, 0.19108, 0.77124, 0.03199]}], "links_sha256": "1fba56d9e6c55ba48e5ee6b4e95863dcb5495a75df971d9f9d10c9ec1e80593a"},
+   "equation-6": {"label": "(6)", "verdict": "fail", "boxes": [{"page": 11, "rect": [0.11438, 0.16667, 0.77124, 0.01936]}], "links_sha256": "d3604c66e905188223afb18337ef341226177b77ab140fdec43a1878efbc4362", "holds": "Defines the pairwise cross-influence: the largest, over two distinct functions, of the smaller of their influences at coordinate i.", "gdm": "GDM's annotation says 'Equation 6, t-cross influence'. prodCrossInf t i F takes the maximum over t-element subsets of the family of the minimum influence at i,…", "there": "Equation (7), p. 11 (t-cross influence tXInf_i)"},
+   "equation-7": {"label": "(7)", "verdict": "fail", "boxes": [{"page": 11, "rect": [0.11438, 0.2904, 0.77124, 0.01936]}], "links_sha256": "5a69079014d911e7316721961e67074b0c2428893dca13993996d4dc18ab2bfc", "holds": "Defines the t-cross influence: the largest, over t distinct functions, of the smallest of their ordinary influences at i.", "gdm": "GDM's annotation says 'Equation 7, degree-d cross-influence'. lowDegCrossInf d i F is the maximum over pairs of the smaller of the two degree-at-most-d influences, for functions…", "there": "Equation (8), p. 11 (degree-d cross-influence XInf_i^{<=d})"},
+   "lemma-10": {"label": "Lemma 10", "verdict": "pass", "boxes": [{"page": 23, "rect": [0.11438, 0.22896, 0.77124, 0.05808]}], "links_sha256": "823d6c1e006798633bb0f7de9c1ab6839f735085d5a8253fe8b4b80d4509ef8b"},
+   "lemma-11": {"label": "Lemma 11", "verdict": "pass", "boxes": [{"page": 23, "rect": [0.11438, 0.34933, 0.77124, 0.03872]}], "links_sha256": "8cb3729e6d421504f130b647755ec594a5b5612f9a95f5868369ca12adfb5a2a"},
+   "lemma-13": {"label": "Lemma 13", "verdict": "pass", "boxes": [{"page": 26, "rect": [0.11438, 0.30135, 0.77124, 0.14646]}], "links_sha256": "d75a63d500694a000c289d6375ab5b94b1cee5247f788a54045660a956025611"},
+   "lemma-14": {"label": "Lemma 14", "verdict": "pass", "boxes": [{"page": 26, "rect": [0.11438, 0.51178, 0.77124, 0.03451]}], "links_sha256": "564f06d29ad4a829b175343d3ff3bfbc8fca38ff50d223e1f08d55e4a0f59bb8"},
+   "lemma-15": {"label": "Lemma 15", "verdict": "pass", "boxes": [{"page": 30, "rect": [0.11438, 0.08249, 0.77124, 0.07828]}], "links_sha256": "1c40c5a4c4c7b56c0672e5b84b67ece9dc0ab347fc05ea4f8bfed3976d16b1ed"},
+   "lemma-16": {"label": "Lemma 16", "verdict": "pass", "boxes": [{"page": 30, "rect": [0.11438, 0.633, 0.77124, 0.06145]}], "links_sha256": "99130fc3ace180c3cfed57ab00b7dcb69a6ebbc577f76b4e133b633ab9b67b15"},
+   "lemma-28": {"label": "Lemma 28", "verdict": "pass", "boxes": [{"page": 38, "rect": [0.11438, 0.40236, 0.77124, 0.1271]}], "links_sha256": "8d4db5464e7cd3e3042f8288b581a1be7b7ee2d9267e68941a7e789d0dc7a2d6"},
+   "lemma-3": {"label": "Lemma 3", "verdict": "pass", "boxes": [{"page": 14, "rect": [0.11438, 0.08249, 0.77124, 0.0665]}], "links_sha256": "2f1375916311ff2c19f7c3e50320cde809dd0f1637ab7fa71c13a8c15fd5c448"},
+   "lemma-4": {"label": "Lemma 4", "verdict": "pass", "boxes": [{"page": 14, "rect": [0.11438, 0.50168, 0.77124, 0.07155]}], "links_sha256": "2819a68462c7f374d5fc0321bbcea758f193ae92acb92c8de1cba4be6e0bb56b"},
+   "lemma-5": {"label": "Lemma 5", "verdict": "pass", "boxes": [{"page": 15, "rect": [0.11438, 0.60017, 0.77124, 0.02189]}], "links_sha256": "6d34a80d8bb6f8d0ce9e063704d08a7945e43dc7f991d0369745cc7e2815823a"},
+   "lemma-6": {"label": "Lemma 6", "verdict": "pass", "boxes": [{"page": 16, "rect": [0.11438, 0.4436, 0.77124, 0.02189]}], "links_sha256": "0b818a5acf2085f0f582210ac81794d76d3f48889abd1f95ed899a3c61e5ed6d"},
+   "lemma-8": {"label": "Lemma 8", "verdict": "pass", "boxes": [{"page": 17, "rect": [0.11438, 0.17172, 0.77124, 0.13384]}], "links_sha256": "0bf6ad83fd06c2a8bb29279414dace251c0fdc1ea2ce7f5b8f89164cfa4c801a"},
+   "lemma-9": {"label": "Lemma 9", "verdict": "pass", "boxes": [{"page": 17, "rect": [0.11438, 0.37374, 0.77124, 0.02189]}], "links_sha256": "564f06d29ad4a829b175343d3ff3bfbc8fca38ff50d223e1f08d55e4a0f59bb8"},
+   "section-1": {"label": "Section 1", "verdict": "pass", "boxes": [{"page": 1, "rect": [0.11438, 0.70539, 0.77124, 0.01936]}], "links_sha256": "703173c2c7d5ce3ae50872a3998e1512cef06cca1459b9f5e3fe73e6be447899"},
+   "section-2.2": {"label": "Section 2.2", "verdict": "pass", "boxes": [{"page": 10, "rect": [0.11438, 0.08502, 0.77124, 0.01684]}], "links_sha256": "0989875e7614bb5521e158e39b98ae5bc09865d1f460be057f8ce01b857bbd9e"},
+   "section-2.3": {"label": "Section 2.3", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.11438, 0.08502, 0.77124, 0.01684]}], "links_sha256": "bb283564d085f6330bc5c38a664bcd6257ad1516c17c98bfc0b168e37edb69b6"},
+   "section-2.5": {"label": "Section 2.5", "verdict": "pass", "boxes": [{"page": 12, "rect": [0.11438, 0.64899, 0.77233, 0.01684]}], "links_sha256": "3a89fd544e9127dc155e7338a26331dff925cbf17da2167909b9ac3a40b8c784"},
+   "section-3": {"label": "Section 3", "verdict": "pass", "boxes": [{"page": 13, "rect": [0.11438, 0.73737, 0.77124, 0.01936]}], "links_sha256": "ef3fd9a2dc4b706c4a05d9d6c8b7613f5695eced82a7d7cb8c160510108f30cf"},
+   "section-4": {"label": "Section 4", "verdict": "pass", "boxes": [{"page": 15, "rect": [0.11438, 0.51263, 0.77124, 0.01936]}], "links_sha256": "cca6f38529cb5ed8ce96e301c2247582729765a83a71e678819ac049859e3234"},
+   "section-5": {"label": "Section 5", "verdict": "pass", "boxes": [{"page": 17, "rect": [0.11438, 0.08249, 0.77124, 0.01936]}], "links_sha256": "0bf6ad83fd06c2a8bb29279414dace251c0fdc1ea2ce7f5b8f89164cfa4c801a"},
+   "section-6.1": {"label": "Section 6.1", "verdict": "pass", "boxes": [{"page": 21, "rect": [0.11438, 0.47306, 0.77124, 0.01684]}], "links_sha256": "00d2baf533eebe0ca76776ac947fc9872bae38c141d067f717a7a6fcdc92b26b"},
+   "section-6.3": {"label": "Section 6.3", "verdict": "pass", "boxes": [{"page": 22, "rect": [0.11438, 0.52862, 0.77124, 0.01684]}], "links_sha256": "7cf3c123fe6d67843ac423d2834c740d1f65dbcc012369c09571f1727afe1739"},
+   "section-6.4": {"label": "Section 6.4", "verdict": "pass", "boxes": [{"page": 23, "rect": [0.11438, 0.14899, 0.77124, 0.01684]}], "links_sha256": "c91f8febc54db24a7ca3d545366f5345ad08eafc55d764f26da207f7e9b96575"},
+   "section-6.5": {"label": "Section 6.5", "verdict": "pass", "boxes": [{"page": 24, "rect": [0.11438, 0.37458, 0.76253, 0.01684]}], "links_sha256": "81367f5382d9ee3f06557390818644be18343ab2fdcf9325012197f31ac252ae"},
+   "section-6.6": {"label": "Section 6.6", "verdict": "pass", "boxes": [{"page": 25, "rect": [0.11438, 0.22727, 0.77124, 0.01684]}], "links_sha256": "1e27fdfa071264b8d1a485ce5e8dfd4704788667d393cc03057ff4181758a15b"},
+   "section-6.8": {"label": "Section 6.8", "verdict": "pass", "boxes": [{"page": 26, "rect": [0.11438, 0.2399, 0.77124, 0.01684]}], "links_sha256": "997301881e8dc471b817b0944932f9808d6ad3294073f5c9f222f5e3c02308f6"},
+   "section-7.1": {"label": "Section 7.1", "verdict": "pass", "boxes": [{"page": 29, "rect": [0.11438, 0.47222, 0.77124, 0.01684]}], "links_sha256": "1aea62b57ab86ec6bc7344dc35d0e5af173e668e8b0786f711c8c8048957ef02"},
+   "section-8.1": {"label": "Section 8.1", "verdict": "pass", "boxes": [{"page": 36, "rect": [0.11438, 0.79461, 0.77124, 0.01684]}], "links_sha256": "9fd19ad5c887880682a85d4983ce50d19c5c29415f9e4634748da2b6ca3fbace"},
+   "section-8.2": {"label": "Section 8.2", "verdict": "pass", "boxes": [{"page": 37, "rect": [0.11438, 0.76263, 0.77124, 0.01684]}], "links_sha256": "8d4db5464e7cd3e3042f8288b581a1be7b7ee2d9267e68941a7e789d0dc7a2d6"},
+   "section-8.3": {"label": "Section 8.3", "verdict": "pass", "boxes": [{"page": 39, "rect": [0.11438, 0.50421, 0.77124, 0.01684]}], "links_sha256": "3440eb32eb9577d92b0cf45feb7b757c09aac6f9ef95ced13a27948fe448ca49"},
+   "section-8.4": {"label": "Section 8.4", "verdict": "pass", "boxes": [{"page": 41, "rect": [0.11438, 0.24327, 0.77124, 0.01684]}], "links_sha256": "04ddaf27846c69e672242f7961d7a386488c776a351a508e66550787a0aa92e6"},
+   "theorem-12": {"label": "Theorem 12", "verdict": "pass", "boxes": [{"page": 25, "rect": [0.11438, 0.25758, 0.77124, 0.0362]}], "links_sha256": "1e27fdfa071264b8d1a485ce5e8dfd4704788667d393cc03057ff4181758a15b"},
+   "theorem-2": {"label": "Theorem 2", "verdict": "pass", "boxes": [{"page": 13, "rect": [0.11438, 0.55303, 0.77124, 0.06818]}], "links_sha256": "79fad2e75354530baf09596ed0633ec95fbb96442151131b100adf491137a2e6"},
+   "theorem-29": {"label": "Theorem 29", "verdict": "pass", "boxes": [{"page": 39, "rect": [0.11438, 0.80724, 0.77124, 0.0362]}], "links_sha256": "ad1b7b2d42e3bb51448eb326d47b7789a1b1d8bf6f56df3c05ac0d66c1f2f02c"}
+  }},
+  "math/0602259": {"version": "v3", "pdf_sha256": "977503471c55a9887f6220d4033558acd9adb89fd95a23c8adb997bda26a0db8", "parts": {
+   "conjecture-6.11": {"label": "Conjecture 6.11", "verdict": "fail", "boxes": [{"page": 26, "rect": [0.1329, 0.50758, 0.70588, 0.06229]}], "links_sha256": "4ba932ff145fc1064a0d18d621398db95c9486c7f55f5993762d858c2a468ecc", "holds": "Conjectures that, when the F-polynomial is not identically 1, the g-vector is given by a ratio of tropical evaluations of F, formula (6.30)", "gdm": "GDM names 'Section 6, Conjecture 6.11'. The Lean proves that the g-matrix of any mutation word has determinant (-1)^length, so the determinant is a unit in…", "there": "Conjecture 7.10, Part 2, p. 30"},
+   "definition-2.1": {"label": "Definition 2.1", "verdict": "fail", "boxes": [{"page": 5, "rect": [0.1329, 0.72054, 0.70588, 0.01936]}], "links_sha256": "e4b32215366f8ac2be62eaec2a3c02c5ca3959451c7fe3de3de2c7dfcb20f0df", "holds": "Defines the universal semifield Q_sf(u_1..u_l) of subtraction-free rational functions and notes its universality for subtraction-free identities", "gdm": "GDM cites 'Definition 2.1 and eq. (2.3)'. The Lean defines a Y-seed (y, B) over an arbitrary coefficient semifield P, and its mutation in direction k:…", "there": "Definition 2.3 (labeled Y-seeds), p. 6, and Definition 2.4 with eq. (2.3) (seed mutation), pp. 6-7"},
+   "equation-2.3": {"label": "(2.3)", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.1329, 0.16498, 0.70588, 0.05471]}], "links_sha256": "e4b32215366f8ac2be62eaec2a3c02c5ca3959451c7fe3de3de2c7dfcb20f0df"},
+   "equation-6.12": {"label": "(6.12)", "verdict": "pass", "boxes": [{"page": 23, "rect": [0.1329, 0.25505, 0.70588, 0.03535]}], "links_sha256": "55c31b25a3d659f75df15c56a2a8ad6a37173b928df44db01993f2001e8de16b"},
+   "equation-6.13": {"label": "(6.13)", "verdict": "pass", "boxes": [{"page": 23, "rect": [0.1329, 0.43434, 0.70588, 0.0362]}], "links_sha256": "55c31b25a3d659f75df15c56a2a8ad6a37173b928df44db01993f2001e8de16b"},
+   "equation-6.14": {"label": "(6.14)", "verdict": "pass", "boxes": [{"page": 23, "rect": [0.1329, 0.52778, 0.70588, 0.03535]}], "links_sha256": "fbd1818d04c840823c3f1796d7994aa4c9f95bccb62817ebe2f9d45170bcbc32"},
+   "proposition-6.6": {"label": "Proposition 6.6", "verdict": "pass", "boxes": [{"page": 23, "rect": [0.1329, 0.13889, 0.70697, 0.12879]}], "links_sha256": "70cf39e1e43f555a4b1c63eed93272d8886660db08d7ed5b252d976012859acc"},
+   "section-2": {"label": "Section 2", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.1329, 0.51178, 0.70588, 0.01852]}], "links_sha256": "116a221cf36bd3f04cc93c2461a93daf1e0f70242f00f6006d19a41d44f93be9"},
+   "section-5": {"label": "Section 5", "verdict": "pass", "boxes": [{"page": 17, "rect": [0.1329, 0.74074, 0.70588, 0.01852]}], "links_sha256": "07c7c1c50e204a50a51e35cdb9975a910a2afaf1329b7c16f14c6a18e52e5656"},
+   "section-6": {"label": "Section 6", "verdict": "pass", "boxes": [{"page": 20, "rect": [0.1329, 0.13973, 0.70588, 0.0202]}], "links_sha256": "940c41ac4d922d37bdc9f02602c6a4a7642885f421af72ee907041f6a84dace4"}
+  }},
+  "math/0603607": {"version": "v1", "pdf_sha256": "d7a2a11a8d146fd53445e9b8cef6655474d37247b1f3e79e16813987ed225a76", "parts": {
+   "theorem-1.2": {"label": "Theorem 1.2", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.12963, 0.17508, 0.66885, 0.10185]}], "links_sha256": "5d90db20ca96532bc93017a10aaebfc0fae5f5af44b5c0fe88daf3ac7eb01fab"}
+  }},
+  "math/0604353": {"version": "v1", "pdf_sha256": "9957ec702763093e121e84f590d266c01043c297f9a90471378cc0c9f230abc3", "parts": {
+   "corollary-6.4": {"label": "Corollary 6.4", "verdict": "pass", "boxes": [{"page": 16, "rect": [0.11438, 0.09259, 0.74183, 0.12205]}], "links_sha256": "e39d4faf7bb7cb01f9510af8db174a6f21eb9401203684128571b7805aaafe0f"},
+   "corollary-7.2": {"label": "Corollary 7.2", "verdict": "pass", "boxes": [{"page": 20, "rect": [0.11438, 0.4638, 0.74183, 0.05303]}], "links_sha256": "cabfa515087313c2f0d01d25460eda53ad2cebe1ca1dfd57e9c738b82b28c6e6"},
+   "definition-1.1": {"label": "Definition 1.1", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.11438, 0.68687, 0.74183, 0.03872]}], "links_sha256": "35c52673ad7b19af7cd30e4eb68a40f83c045a382d34b51044dd6bae1573e13c"},
+   "definition-2.1": {"label": "Definition 2.1", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.11438, 0.30219, 0.74183, 0.10438]}], "links_sha256": "54b6db48743d5a2f42e945255d354ce02d60b633269fe1e8d93df13df80be1d3"},
+   "definition-5.2": {"label": "Definition 5.2", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.11438, 0.55808, 0.74183, 0.05303]}], "links_sha256": "00ac7d75618d452ad3268686956bdd83ba67f1ca150606e53a7069fa770ba982"},
+   "definition-7.3": {"label": "Definition 7.3", "verdict": "pass", "boxes": [{"page": 20, "rect": [0.11438, 0.65657, 0.74183, 0.03451]}], "links_sha256": "e00cb2a4d8330614e68d6f9279066cf96218256a42f419cecdf1b542ca9946b0"},
+   "equation-1": {"label": "(1)", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.11438, 0.21801, 0.74183, 0.04714]}], "links_sha256": "2f577a8cf0d26ce5485d6b8c506e1557caec5634b83ef923187b2b3edd35d332"},
+   "lemma-6.1": {"label": "Lemma 6.1", "verdict": "pass", "boxes": [{"page": 14, "rect": [0.11438, 0.62205, 0.74183, 0.06818]}], "links_sha256": "9aafd29b7a4af5e715446b60818fd6eea6ab8ab8968f8a893277d87a12cd7239"},
+   "lemma-6.10": {"label": "Lemma 6.10", "verdict": "pass", "boxes": [{"page": 18, "rect": [0.11438, 0.58333, 0.74183, 0.05976]}], "links_sha256": "0a9335cc27f1984ccdc9613079e09f770d9b85749bc601fd725a2def2bf0be7d"},
+   "lemma-6.11": {"label": "Lemma 6.11", "verdict": "pass", "boxes": [{"page": 19, "rect": [0.11438, 0.09343, 0.74183, 0.05976]}], "links_sha256": "5665281640f469d7a9cc14c40361b30f9ed7b411e627b3b693d0373e94237726"},
+   "lemma-6.3": {"label": "Lemma 6.3", "verdict": "pass", "boxes": [{"page": 15, "rect": [0.11438, 0.61111, 0.74183, 0.0665]}], "links_sha256": "f8152d885b07ff6a604d31925eb4680d67bc29b41352b60899cb52df8f7edb0e"},
+   "lemma-6.5": {"label": "Lemma 6.5", "verdict": "pass", "boxes": [{"page": 16, "rect": [0.11438, 0.45455, 0.74183, 0.04966]}], "links_sha256": "08de25c3a0436f773bf8314307930924c6c0430f0164783e01af8a99e8595c0f"},
+   "lemma-7.1": {"label": "Lemma 7.1", "verdict": "pass", "boxes": [{"page": 20, "rect": [0.11438, 0.38047, 0.74183, 0.03535]}], "links_sha256": "ebec5c0e9f15d0609b397cde342d7364f97e9915ae8da5cc68c0eaecc9bb5cd0"},
+   "lemma-7.4": {"label": "Lemma 7.4", "verdict": "pass", "boxes": [{"page": 20, "rect": [0.11438, 0.71128, 0.74183, 0.03367]}], "links_sha256": "a7e2ffeb7b25133a7cfbaca4df5c31c9c98ff9f8995e2c7d3ae3d47c4ce11043"},
+   "lemma-7.5": {"label": "Lemma 7.5", "verdict": "pass", "boxes": [{"page": 20, "rect": [0.11438, 0.76431, 0.74183, 0.01684]}], "links_sha256": "1f925e8b1068a2d009cb521b289776d913bd7b3455e222de5db5e48a1e4405e9"},
+   "lemma-8.2": {"label": "Lemma 8.2", "verdict": "pass", "boxes": [{"page": 24, "rect": [0.11438, 0.80471, 0.74183, 0.10185]}, {"page": 25, "rect": [0.11438, 0.09007, 0.74183, 0.11532]}], "links_sha256": "c3b48d2094b436c05c184c863c6e02f482ed1103bb3f236c3a254d10047134df"},
+   "proposition-3.2": {"label": "Proposition 3.2", "verdict": "pass", "boxes": [{"page": 9, "rect": [0.11438, 0.09007, 0.74183, 0.12879]}], "links_sha256": "73d9c4c1f4cf0dd9b7b4d7ab4419fe5817c58fa3da303c4f478b0788875dd6ab"},
+   "proposition-7.6": {"label": "Proposition 7.6", "verdict": "pass", "boxes": [{"page": 20, "rect": [0.11438, 0.83418, 0.74183, 0.07239]}, {"page": 21, "rect": [0.11438, 0.09259, 0.74183, 0.12963]}], "links_sha256": "d1a36d6bd151ca12decc3738806173b7481155f1a835f1dc01f484ab6f3e999b"},
+   "remark-2.4": {"label": "Remark 2.4", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.11438, 0.09259, 0.74183, 0.10185]}], "links_sha256": "4472aa9940724d07cf27a3f73decad6515ecd77ed8ae343212134bb358e7881e"},
+   "section-3": {"label": "Section 3", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.11438, 0.47727, 0.74183, 0.01936]}], "links_sha256": "7218e7534a718a5d4b42a7ae931ad85fee454b9f814b90c52af5ab22a5a33d1c"},
+   "section-5.1": {"label": "Section 5.1", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.11438, 0.09259, 0.74183, 0.01684]}], "links_sha256": "764342ff47aed8aefc37da043e23ae1033f4e3f39c235bcb81cc6842ef508179"},
+   "theorem-2.3": {"label": "Theorem 2.3", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.11438, 0.64646, 0.74183, 0.05808]}], "links_sha256": "57bc77096c288b328f09d2e5a0a0f882ee5b32474fceb9ac131910f3ad260d5d"},
+   "theorem-4.1": {"label": "Theorem 4.1", "verdict": "pass", "boxes": [{"page": 10, "rect": [0.11438, 0.49832, 0.74183, 0.15825]}], "links_sha256": "1355f8e98dbffd703f5b00ad0f77bc76569055057d01ac9791e2fe7755625010"},
+   "theorem-5.3": {"label": "Theorem 5.3", "verdict": "pass", "boxes": [{"page": 11, "rect": [0.11438, 0.71296, 0.74183, 0.05724]}], "links_sha256": "38d612f12083d7a774c5d08a17f55a0c436bc853cc6035bbb093d1571755672b"},
+   "theorem-8.1": {"label": "Theorem 8.1", "verdict": "pass", "boxes": [{"page": 24, "rect": [0.11438, 0.60017, 0.74183, 0.15236]}], "links_sha256": "1ca70577b3f5f3bd870358b397611f212909a1e7652b6831823bca5ae44a3423"}
+  }},
+  "math/0606197": {"version": "v1", "pdf_sha256": "2468b549475a267e6f1050b27b994a496f2956f51fa9cf8cb1b2edf77eeea3ed", "parts": {
+   "theorem-3.8": {"label": "Theorem 3.8", "verdict": "pass", "boxes": [{"page": 9, "rect": [0.11438, 0.38468, 0.77124, 0.1069]}], "links_sha256": "4d4b2ed7cf7766ad6b9c2c49e6e3d556a1d2ad816953c11fe30d8e3c39460a31"}
+  }},
+  "math/0606565": {"version": "v4", "pdf_sha256": "c89a68d3c3d40083083acbfbfcf4cd3e9959b19f906e3c382e139d32803e2043", "parts": {
+   "lemma-2.1": {"label": "Lemma 2.1", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.2037, 0.71465, 0.59259, 0.08165]}], "links_sha256": "01e11afb2cd1ab4da09884b762ceea2dfaff8cbf98f893f7d075e5758d390cf1"}
+  }},
+  "math/0607446": {"version": "v2", "pdf_sha256": "b0d9edd5fe997faecee9d6624ed278e01efaafa51314f2d20419ca03bc27f289", "parts": {
+   "section-3": {"label": "Section 3", "verdict": "pass", "boxes": [{"page": 16, "rect": [0.2037, 0.26347, 0.59259, 0.01599]}], "links_sha256": "25bea4d2bbe1eb16ce592f9c2275cbf8bcda2232960294ae69d2237dc1b90d4a"},
+   "section-4": {"label": "Section 4", "verdict": "pass", "boxes": [{"page": 21, "rect": [0.2037, 0.61364, 0.59259, 0.01599]}], "links_sha256": "5b642f62eea1d6d9f15f14f23e899f4aafbacf7707a2bedcd9c5441904530852"},
+   "section-5": {"label": "Section 5", "verdict": "pass", "boxes": [{"page": 23, "rect": [0.2037, 0.60354, 0.59259, 0.01599]}], "links_sha256": "5b642f62eea1d6d9f15f14f23e899f4aafbacf7707a2bedcd9c5441904530852"},
+   "section-6": {"label": "Section 6", "verdict": "pass", "boxes": [{"page": 25, "rect": [0.2037, 0.62542, 0.59259, 0.01599]}], "links_sha256": "5b642f62eea1d6d9f15f14f23e899f4aafbacf7707a2bedcd9c5441904530852"},
+   "theorem-3.1": {"label": "Theorem 3.1", "verdict": "pass", "boxes": [{"page": 16, "rect": [0.2037, 0.63384, 0.59259, 0.12795]}], "links_sha256": "25bea4d2bbe1eb16ce592f9c2275cbf8bcda2232960294ae69d2237dc1b90d4a"}
+  }},
+  "math/0608453": {"version": "v1", "pdf_sha256": "8fcbc9c8c295191d1dd6ce012239559edd3fc1bdb0427085b8ea73f089222282", "parts": {
+   "conjecture-1": {"label": "Conjecture 1", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.11438, 0.64815, 0.74728, 0.0665]}], "links_sha256": "ca45783a21b9bc19fa54f8af50655d7117b008befe4f16c62341bf30c6764772"},
+   "equation-1": {"label": "(1)", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.11438, 0.19529, 0.74728, 0.02946]}], "links_sha256": "7c1abafd6de5b9072e2bd12bb65ff9479f7d75b0ad21c15a0b34e5dff5be47ad"},
+   "equation-2": {"label": "(2)", "verdict": "pass", "boxes": [{"page": 2, "rect": [0.11438, 0.35269, 0.74728, 0.02862]}], "links_sha256": "7c1abafd6de5b9072e2bd12bb65ff9479f7d75b0ad21c15a0b34e5dff5be47ad"},
+   "equation-8": {"label": "(8)", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.11438, 0.48401, 0.74837, 0.02862]}], "links_sha256": "ba95c2d73d31e3a09ade4c91da47950e4a974f54d150faa017e3eb848dc15627"},
+   "section-1": {"label": "Section 1", "verdict": "pass", "boxes": [{"page": 1, "rect": [0.11438, 0.61869, 0.74837, 0.02273]}], "links_sha256": "44611bb3e52333e5ecbf0f856cd8d4decf2cdfa57f3c327188a790b8989e6263"},
+   "section-2.1": {"label": "Section 2.1", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.11438, 0.3266, 0.74728, 0.01936]}], "links_sha256": "c9dbb6936b484d4f232ceb94406c677166a60ece6ff1ee081a564daa5445dd81"},
+   "section-2.2": {"label": "Section 2.2", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.11438, 0.31145, 0.74837, 0.01936]}], "links_sha256": "ba95c2d73d31e3a09ade4c91da47950e4a974f54d150faa017e3eb848dc15627"},
+   "section-2.4": {"label": "Section 2.4", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.11438, 0.71212, 0.74837, 0.01936]}], "links_sha256": "8bc6ad550cbe2b320780f6a1387423100692deff9ecacffd8ca56cd98d84a663"},
+   "theorem-1": {"label": "Theorem 1", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.11438, 0.28283, 0.74728, 0.07828]}], "links_sha256": "d8da9802b03f6683cd356a3135bf07ce8c14730a7b458a335b8032268163b51e"},
+   "theorem-2": {"label": "Theorem 2", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.11438, 0.44697, 0.74728, 0.07071]}], "links_sha256": "9fa180eff5bd4a216e6abc795b3467b655d797234bc3536247ddde8573940058"},
+   "theorem-3": {"label": "Theorem 3", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.11438, 0.58586, 0.74728, 0.1431]}], "links_sha256": "41495fb2dd73178fe95306e45a0c005ffd49fa1d41b2b6c054fcb2b3055f3d0d"},
+   "theorem-4": {"label": "Theorem 4", "verdict": "pass", "boxes": [{"page": 4, "rect": [0.11438, 0.09091, 0.74728, 0.15572]}], "links_sha256": "1395fb9a37ec3e6cf250980c36840271cbaff775735a0e0ce6acc11aa67bc063"}
+  }},
+  "math/0610203": {"version": "v2", "pdf_sha256": "5cb857f6c4d4f060f05628e349051a60a9e7b64a2aaced80314c089da78edc34", "parts": {
+   "theorem-1.2": {"label": "Theorem 1.2", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.2037, 0.17256, 0.59368, 0.22727]}], "links_sha256": "501287034eb561906cbea47d425e8a65f7bbd362784edf0edeca2cbefd68d4a4"},
+   "theorem-3.9.1": {"label": "Theorem 3.9.1", "verdict": "pass", "boxes": [{"page": 44, "rect": [0.2037, 0.3165, 0.59368, 0.15909]}], "links_sha256": "8b619f5535b3c9ecce7a5d7072f140efe54572dfee3d0fb8b60a8f9839492d01"}
+  }},
+  "math/0611894": {"version": "v1", "pdf_sha256": "7cea635cc1632efd74eab3d038d9d05a9c448828646fa1fcc33ee543f068a430", "parts": {
+   "corollary-3.1": {"label": "Corollary 3.1", "verdict": "pass", "boxes": [{"page": 12, "rect": [0.2037, 0.14394, 0.6024, 0.06145]}], "links_sha256": "c7c71871c4a00630400c283d207d1569113997e844ca6492167567ec4f559ce9"}
+  }},
+  "math/0612424": {"version": "v2", "pdf_sha256": "512d295e84eb99a5905243a4c7498fb5b81dd9c3de1d00c3b163e5c54b01c4bc", "parts": {
+   "section-2.2": {"label": "Section 2.2", "verdict": "pass", "boxes": [{"page": 9, "rect": [0.11438, 0.77946, 0.77124, 0.01936]}], "links_sha256": "867a2526d2dfadcb6eeaad4ad1c72bef8957af3e0cf7ccb72f47876afeaa7394"},
+   "theorem-2.2": {"label": "Theorem 2.2", "verdict": "pass", "boxes": [{"page": 6, "rect": [0.11438, 0.7702, 0.77124, 0.14478]}, {"page": 10, "rect": [0.11438, 0.61953, 0.77124, 0.12121]}], "links_sha256": "b299e6e93223c4d9f4c96e73230bf4098f4ef860ed4ca6e33e8c424eb9e3f718"}
+  }},
+  "math/9712220": {"version": "v1", "pdf_sha256": "e39022ca627b733947dc135c7aff14a275776fbd45e8f3c7b28f6965547d1159", "parts": {
+   "lemma-2.1": {"label": "Lemma 2.1", "verdict": "pass", "boxes": [{"page": 8, "rect": [0.14924, 0.20202, 0.71024, 0.0564]}], "links_sha256": "9d3c8e7e4c90a0e7175458afb7df8b4a514a375eff290977423bbcacf308f849"}
+  }},
+  "math/9802122": {"version": "v1", "pdf_sha256": "81dd11ac4b4de68f58ac90069fa301f66730f18980cd000544d16fe39689f133", "parts": {
+   "lemma-1.2": {"label": "Lemma 1.2", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.14924, 0.45455, 0.71024, 0.05471]}], "links_sha256": "ba35ad86b7fc797bc4aaba1407a6d99f1126a6a2dd8e608969ca423149de8339"},
+   "lemma-2.1": {"label": "Lemma 2.1", "verdict": "pass", "boxes": [{"page": 5, "rect": [0.14924, 0.62626, 0.71024, 0.09764]}], "links_sha256": "3b161e71f4ae86d91702e635cd35a615a4ad1f05601816f498f09b215b2f5452"}
+  }},
+  "math/9803039": {"version": "v1", "pdf_sha256": "b2374c2309126c184cbb6b7b82e4510b2cde9ff3d985325cd1dddd826f392613", "parts": {
+   "section-2": {"label": "Section 2", "verdict": "fail", "boxes": [{"page": 3, "rect": [0.12963, 0.19781, 0.70153, 0.01684]}], "links_sha256": "6040d3f695419cfdf67647701b5926affd69648b45e1a6fdf53fe6796f672927", "holds": "Section 2 (pp. 3-7): semi-algebraic conditions over k((t)), Pas's quantifier elimination, semi-algebraic and stable subsets of arc spaces, and semi-algebraic families", "gdm": "The ZetaSeries module cites Denef-Loeser 'Sections 2-3'. The Lean is pure power-series algebra: branch factors F_i(T), interior contact tuples, the zeta series sum over J of…", "there": "Section 6: Prop. 6.3.2 (p.21), (6.4.4)-(6.4.6) and (6.5) (pp. 22-23)"},
+   "section-3": {"label": "Section 3", "verdict": "pass", "boxes": [{"page": 7, "rect": [0.12963, 0.27441, 0.70153, 0.01684]}], "links_sha256": "6040d3f695419cfdf67647701b5926affd69648b45e1a6fdf53fe6796f672927"}
+  }},
+  "math/9908171": {"version": "v2", "pdf_sha256": "e10d8cc5c7024f54515e7345bb4139ab8d27651d050d22cba9079f16f1613420", "parts": {
+   "theorem-1": {"label": "Theorem 1", "verdict": "pass", "boxes": [{"page": 17, "rect": [0.11438, 0.55219, 0.77124, 0.03114]}], "links_sha256": "3b7aac8daeea894181f26f17f295ba61c786e94465f7cc3b4a78990c86e86519"}
+  }},
+  "math/9910171": {"version": "v1", "pdf_sha256": "781149fe0300f213f2ce4bfba753e48abbdb462603db049b5ebb0120e5479a12", "parts": {
+   "proposition-8.1": {"label": "Proposition 8.1", "verdict": "pass", "boxes": [{"page": 21, "rect": [0.2037, 0.63131, 0.60349, 0.05387]}], "links_sha256": "f6d04dd4c480ac50fc004edadb4b53c535be4907eb863eb9088d0960ec6ee122"}
+  }},
+  "q-alg/9509005": {"version": "v1", "pdf_sha256": "326e155f8f77f645bccb3b9c13f3c11f12a5023f324289ec38061b734cf6612c", "parts": {
+   "lemma-9.6": {"label": "Lemma 9.6", "verdict": "pass", "boxes": [{"page": 27, "rect": [0.11438, 0.31229, 0.74837, 0.08838]}], "links_sha256": "677da349f53c279bb953d9add1c2c428e7924a7fd7820cf555607a10f833eb60"}
+  }},
+  "q-alg/9710029": {"version": "v2", "pdf_sha256": "31877243e4472887b6cc93508bccd885b43a2572f9d4cc38c441a3b95b1e1cb2", "parts": {
+   "corollary-5.3": {"label": "Corollary 5.3", "verdict": "pass", "boxes": [{"page": 15, "rect": [0.11002, 0.15488, 0.76144, 0.09175]}], "links_sha256": "f7b415a65a5581c03fd5d1485d9cf28df6deae95576e4f3b5089c2687d03900b"}
+  }},
+  "quant-ph/0611054": {"version": "v2", "pdf_sha256": "8c705081dc3243baa1c83a64ed92870c7cd42fa91dd872c469621158af2c37bb", "parts": {
+   "theorem-2": {"label": "Theorem 2", "verdict": "pass", "boxes": [{"page": 3, "rect": [0.11438, 0.72306, 0.77124, 0.05471]}], "links_sha256": "38cecc3a736574eefcf4b249edfe96ebf0ebdcb64f38a96383dac0a00654b33c"}
+  }},
+  "quant-ph/9503016": {"version": "v1", "pdf_sha256": "e329e6e56e234a4c572f8eb2d493b07864e308027fe142985fb76e62229e154d", "parts": {
+   "lemma-7.2": {"label": "Lemma 7.2", "verdict": "pass", "boxes": [{"page": 18, "rect": [0.14924, 0.59007, 0.71351, 0.04966]}, {"page": 19, "rect": [0.14924, 0.1069, 0.71242, 0.04798]}], "links_sha256": "4c067b4119682789d484e07d061d0072489418cb2de42a8ac78e2f373326e2b9"},
+   "lemma-7.3": {"label": "Lemma 7.3", "verdict": "pass", "boxes": [{"page": 19, "rect": [0.14924, 0.7862, 0.71351, 0.07576]}, {"page": 20, "rect": [0.14924, 0.10943, 0.71242, 0.30219]}], "links_sha256": "a53706b67eac2bbcbe9e348508caa92a5c58b287c89091813853bad3cad81e9b"}
+  }}
+ }
+}

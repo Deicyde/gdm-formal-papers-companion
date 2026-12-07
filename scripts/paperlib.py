@@ -15,19 +15,33 @@ names that one part. Everything else GDM ties to the part is a support link.
 
     paperlib.py extract <formal-papers checkout> <formal-companion checkout> <items.json> [--jobs N]
     paperlib.py produce <items.json> <arXiv id> <pdf> <out dir> --fc <formal-companion> --fp <formal-papers>
-    paperlib.py batch <items.json> --pdfs <cache> --fc <formal-companion> --fp <formal-papers> --out <dir> [--jobs N]
+                        [--checks F]
+    paperlib.py batch <items.json> --pdfs <cache> --fc <formal-companion> --fp <formal-papers> --out <dir>
+                      --results <file> [--jobs N] [--checks F]
     paperlib.py patch <items.json> --pdfs <cache> --fp <formal-papers> --into <formal-papers worktree>
 
-`patch` writes the same parts back into GDM's own sidecars: an annotation that bundles several works is split
-into one per work, and each part boxed on the arXiv PDF gets an annotation of its own, whose subject is the
-PDF at that version with the part's page and box and whose objects are the declarations GDM gives for it.
+`--checks data/paperlib-check.json` leaves out the parts and boxes that failed a check by Claude agents against
+GDM's text and the Lean; the file gives every placed part's verdict, with the PDF and boxes that were read and a
+hash of its links. With it, `produce` stops, before writing anything, on a paper whose PDF, boxes or links differ
+from what was checked, or if `--fp` or the items are at another formal-papers commit, or a Lean file the paper
+links differs in `--fp` from that commit. `batch` counts such a paper as failed, as it does a checked paper that is
+no longer in the items or has no PDF in `--pdfs`. With or without the check, `batch` deletes the folder of a
+paper left with nothing placed, and exits with status 1 if any paper failed.
+
+`patch`, for a GDM PR that is on hold, writes the placed parts into GDM's own sidecars. It doesn't read the check,
+and it ignores a `Key` prefix, so it leaves out a `Key Proposition` whose number the paper also prints as a plain
+`Proposition` (the four in 1703.06654). An annotation that bundles several works is split into one per work, and
+each part boxed on the arXiv PDF gets an annotation of its own, whose subject is the PDF at that version with the
+part's page and box and whose objects are the declarations GDM gives for it.
 """
 
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
+import shutil
 import subprocess
 import sys
 import unicodedata
@@ -44,6 +58,8 @@ import tags  # noqa: E402
 
 NS = P.NS
 REPO = "https://github.com/google-deepmind/formal-papers"
+CHECKED = ("\nClaude agents then checked each box against GDM's text and the Lean, and left out the parts and boxes "
+           "that failed; no person has reviewed that check.")
 STATEMENT_KINDS = {"Theorem", "Lemma", "Proposition", "Corollary", "Claim", "Conjecture", "Observation", "Fact",
                    "Remark", "Property", "Principle"}
 # What may stand between a work's author and the label that names its part: "Towers (1986), Lemma 1.2",
@@ -551,20 +567,47 @@ _WHERE = {"title": "annotation names the part as", "location": "annotation place
           "note": "annotation note says", "docstring": "docstring says"}
 
 
+def links_sha256(links: list[dict]) -> str:
+    """Pins what a check read of a part on GDM's side: its declarations, their roles and GDM's quotes."""
+    return hashlib.sha256(json.dumps(links, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
 def said(ev: dict) -> str:
     where = _WHERE[ev["evidence"]]
     ann = ev["annotation"].rsplit(":", 1)
     return f"GDM's {where}: “{P._trim(ev['quote'], 360)}” ({ann[0]}, line {ann[1]})"
 
 
-def produce_one(items: dict, ax: str, pdf: Path, out: Path, fc: Path, fp: Path) -> dict:
+def produce_one(items: dict, ax: str, pdf: Path, out: Path, fc: Path, fp: Path, checks: dict | None = None) -> dict:
     leanparse, snips, _yamlio, defaults, shards = P.fc_imports(fc)
     work = items["works"][ax]
     commit = items["formal_papers"]["commit"]
     m = re.search(r"(v\d+)\.pdf$", pdf.name)
     ident = ax + (m.group(1) if m else "")
+    verdicts = None
+    if checks is not None:
+        if checks["formal_papers"] != commit:
+            raise SystemExit(f"the check read formal-papers {checks['formal_papers'][:9]}, not {commit[:9]}")
+        head = subprocess.run(["git", "-C", str(fp), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+        if head != commit:
+            raise SystemExit(f"--fp is at {head[:9] or 'no commit'}, but the parts were read at formal-papers {commit[:9]}")
+        # The Lean text is read from the checkout's files, so each file the links name must be the commit's.
+        for rel in sorted({link["file"] for item in work["items"].values() for link in item["links"]}):
+            want = subprocess.run(["git", "-C", str(fp), "rev-parse", "--verify", "-q", f"{commit}:{rel}"],
+                                  capture_output=True, text=True).stdout.strip()
+            have = subprocess.run(["git", "-C", str(fp), "hash-object", "--no-filters", "--", rel],
+                                  capture_output=True, text=True).stdout.strip()
+            if not want or have != want:
+                raise SystemExit(f"--fp's {rel} is not the file at formal-papers {commit[:9]}")
+        # A paper the check never read had nothing placed, so it has no verdicts.
+        checked = checks["works"].get(ax, {"version": ident[len(ax):], "parts": {}})
+        if ax + checked["version"] != ident:
+            raise SystemExit(f"{ax}: the check read {ax}{checked['version']}, not {ident}")
+        verdicts = checked["parts"]
     source_id = f"arxiv-{ident}".replace("/", "-")
     sha, size, npages = P.pdf_info(pdf)
+    if verdicts and checked["pdf_sha256"] != sha:
+        raise SystemExit(f"{ax}: the check read another PDF of {ident}, with sha256 {checked['pdf_sha256'][:12]}…")
     cit = dict(work.get("citation") or {})
     title = P.latex_title(str(cit.get("title") or ax))
     authors = cit.get("author") or []
@@ -588,25 +631,41 @@ def produce_one(items: dict, ax: str, pdf: Path, out: Path, fc: Path, fp: Path) 
     for key, it in sorted(work["items"].items(), key=lambda kv: (kv[1]["kind"], kv[1]["num"])):
         kind, num, prefix = it["kind"], it["num"], it.get("prefix")
         label = (f"{prefix.capitalize()} " if prefix else "") + tags.label(kind, num)
-        has_key = any(l["role"] == "key" for l in it["links"])
-        row = {"item": label, "key": sum(l["role"] == "key" for l in it["links"]),
-               "support": sum(l["role"] != "key" for l in it["links"])}
+        iid = (f"{prefix}-" if prefix else "") + tags.item_id(kind, num)
+        links = it["links"]
+        has_key = any(l["role"] == "key" for l in links)
+        row = {"item": label, "key": sum(l["role"] == "key" for l in links),
+               "support": sum(l["role"] != "key" for l in links)}
+        verdict = (verdicts or {}).get(iid, {})
         place = doc.place(kind, num, prefix)
-        if not place or not place.boxes:
+        if verdicts is not None:
+            now = [{"page": b.page, "rect": b.rect} for b in place.boxes] if place else []
+            if now != verdict.get("boxes", []):
+                raise SystemExit(f"{ax}: {label} is boxed at {json.dumps(now)}, but the check read "
+                                 f"{json.dumps(verdict.get('boxes', []))}")
+            if verdict and verdict["links_sha256"] != links_sha256(links):
+                raise SystemExit(f"{ax}: {label} has other links than the check read")
+        dropped = verdict.get("boxes_failed", [])
+        if verdict.get("verdict") == "fail":
+            row["failed_check"] = verdict["holds"]
+            place = None
+        elif dropped:
+            row["boxes_failed_check"] = dropped
+        boxes = [(n, b) for n, b in enumerate(place.boxes) if n not in dropped] if place else []
+        if not boxes:
             row["placed"] = False
             report_items.append(row)
             continue
-        row.update(placed=True, method=place.method, pages=sorted({b.page for b in place.boxes}))
+        row.update(placed=True, method=place.method, pages=sorted({b.page for _, b in boxes}))
         report_items.append(row)
-        iid = (f"{prefix}-" if prefix else "") + tags.item_id(kind, num)
         subject = []
-        for n, box in enumerate(place.boxes):
+        for n, box in boxes:
             end = json.loads(json.dumps(pdf_end))
             end["location"] = {"page": box.page, "rect": box.rect}
             end["title"] = label if place.printed == label else f"{label} (printed {place.printed})"
             end["extensions"][NS]["region"] = f"{iid}@{n}"
             subject.append(end)
-        for link in it["links"]:
+        for link in links:
             rec = {"id": iid, "kind": kind.lower()}
             if has_key and kind != tags.SECTION:
                 rec["status"] = "formalized"
@@ -616,13 +675,17 @@ def produce_one(items: dict, ax: str, pdf: Path, out: Path, fc: Path, fp: Path) 
             rec["subject"] = subject
             rec["object"] = [lean_end(fp, commit, snips, link, lines_cache)]
             rec["extensions"] = {NS: {
-                "locator": {"physical": sorted({b.page for b in place.boxes})},
+                "locator": {"physical": sorted({b.page for _, b in boxes})},
                 "provenance": {"actor": "tool",
                                "method": "GDM PaperLib " + "/".join(sorted({ev["evidence"] for ev in link["evidence"]}))
                                          + f"; box by printed label ({place.method})",
                                "confirmed_by_human": False},
             }}
             records.append(rec)
+    stray = set(verdicts or {}) - {(f"{it['prefix']}-" if it.get("prefix") else "") + tags.item_id(it["kind"], it["num"])
+                                     for it in work["items"].values()}
+    if stray:
+        raise SystemExit(f"{ax}: the check has verdicts for parts GDM does not name: {', '.join(sorted(stray))}")
     ann = out / "annotations"
     if ann.exists():
         subprocess.run(["rm", "-rf", str(ann)], check=True)
@@ -650,7 +713,10 @@ def produce_one(items: dict, ax: str, pdf: Path, out: Path, fc: Path, fp: Path) 
                  "its label and linked to the PaperLib declarations GDM ties to it. The part comes from GDM's "
                  "Literature Links annotation itself or from a note or docstring that cites it beside the authors' "
                  "names. A key declaration is one GDM gives for that part alone. The links are GDM's own claims, "
-                 "unreviewed; the boxes are placed automatically."),
+                 "unreviewed; the boxes are placed automatically"
+                 + ("." if verdicts is None else
+                    ", and Claude agents then checked each one against GDM's text and the Lean, leaving out the parts "
+                    "and boxes that failed. No person has reviewed that check.")),
         "back_link": {"href": "../../index.html", "text": "Back to the library"},
         "display": {"minimal": True, "strip_prefix": "PaperLib."},
         "storage_key": f"gdm-paperlib-{source_id}",
@@ -677,7 +743,7 @@ def produce_one(items: dict, ax: str, pdf: Path, out: Path, fc: Path, fp: Path) 
 <a href="{REPO}/tree/{commit}/annotations">PaperLib annotations</a> name linked to the
 PaperLib declarations they give for it.</p>
 <p>The links are Google DeepMind's own claims, read from their Literature Links annotations, notes and docstrings
-at {commit[:9]}; nobody has reviewed them here.</p>
+at {commit[:9]}; nobody has reviewed them here.{CHECKED if verdicts is not None else ""}</p>
 <!-- formal-companion-overlay-link -->
 <p class="formal-companion-overlay-link"><a href="pdf-overlay/viewer/index.html">Source overlay</a></p>
 <!-- /formal-companion-overlay-link -->
@@ -688,6 +754,9 @@ at {commit[:9]}; nobody has reviewed them here.</p>
         "work": ax, "arxiv": ident, "title": title, "formal_papers": commit,
         "pdf": {"sha256": sha, "bytes": size, "pages": npages}, "records": len(records), "items": report_items,
         "placed": sum(r["placed"] for r in report_items), "linked": len(report_items),
+        **({} if verdicts is None else
+           {"left_out_by_check": {"parts": sum("failed_check" in r for r in report_items),
+                                  "boxes": sum(len(r.get("boxes_failed_check", [])) for r in report_items)}}),
         "key_items": sum(1 for r in report_items if r["key"]),
         "key_items_placed": sum(1 for r in report_items if r["key"] and r["placed"]),
     }
@@ -711,12 +780,14 @@ def batch(args) -> int:
             return ax, {"status": "no pdf"}
         out = args.out / ax.replace("/", "-")
         code, log = run([sys.executable, __file__, "produce", str(args.items), ax, str(pdfs[-1]), str(out),
-                         "--fc", str(args.fc), "--fp", str(args.fp)])
+                         "--fc", str(args.fc), "--fp", str(args.fp)] + (["--checks", str(args.checks)] if args.checks else []))
         if code:
             return ax, {"status": "produce failed", "log": log[-600:]}
         report = json.loads((out / "produce-report.json").read_text())
-        row = {k: report[k] for k in ("arxiv", "records", "linked", "placed", "key_items", "key_items_placed")}
+        row = {k: report[k] for k in ("arxiv", "records", "linked", "placed", "key_items", "key_items_placed",
+                                      "left_out_by_check") if k in report}
         if report["records"] == 0:
+            shutil.rmtree(out)
             row["status"] = "nothing placed"
             return ax, row
         for step in (["overlay", "sync", str(out)], ["overlay", "check", str(out)]):
@@ -739,7 +810,17 @@ def batch(args) -> int:
     ok = [r for r in results.values() if r.get("status") == "ok"]
     print(f"{len(ok)} ok of {len(results)}; items placed {sum(r['placed'] for r in ok)}/{sum(r['linked'] for r in ok)}, "
           f"key items placed {sum(r['key_items_placed'] for r in ok)}/{sum(r['key_items'] for r in ok)} in the ok ones")
-    return 0
+    if args.checks:
+        left = [r["left_out_by_check"] for r in results.values() if "left_out_by_check" in r]
+        print(f"left out by the check: {sum(x['parts'] for x in left)} parts, {sum(x['boxes'] for x in left)} boxes")
+    failed = {ax: r["status"] for ax, r in results.items() if r["status"].endswith("failed")}
+    if args.checks:
+        checked = json.loads(args.checks.read_text())["works"]
+        failed |= {ax: "checked, but not in the items" for ax in checked if ax not in items["works"]}
+        failed |= {ax: "checked, but no pdf" for ax in checked if results.get(ax, {}).get("status") == "no pdf"}
+    if failed:
+        print(f"{len(failed)} failed: " + ", ".join(f"{ax} ({status})" for ax, status in sorted(failed.items())))
+    return 1 if failed else 0
 
 
 def _version(q: Path) -> int:
@@ -845,6 +926,7 @@ def main() -> int:
     pr.add_argument("out", type=Path)
     pr.add_argument("--fc", type=Path, required=True)
     pr.add_argument("--fp", type=Path, required=True)
+    pr.add_argument("--checks", type=Path)
     b = sub.add_parser("batch")
     b.add_argument("items", type=Path)
     b.add_argument("--pdfs", type=Path, required=True)
@@ -853,6 +935,7 @@ def main() -> int:
     b.add_argument("--out", type=Path, required=True)
     b.add_argument("--results", type=Path, required=True)
     b.add_argument("--jobs", type=int, default=4)
+    b.add_argument("--checks", type=Path)
     pa = sub.add_parser("patch")
     pa.add_argument("items", type=Path)
     pa.add_argument("--pdfs", type=Path, required=True)
@@ -865,7 +948,7 @@ def main() -> int:
         return extract(args)
     if args.cmd == "produce":
         report = produce_one(json.loads(args.items.read_text()), args.arxiv, args.pdf, args.out, args.fc.resolve(),
-                             args.fp.resolve())
+                             args.fp.resolve(), json.loads(args.checks.read_text()) if args.checks else None)
         print(json.dumps({k: report[k] for k in ("arxiv", "records", "linked", "placed", "key_items", "key_items_placed")}))
         return 0
     return batch(args)

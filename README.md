@@ -34,10 +34,20 @@ GDM's Literature Links annotations in formal-papers relate each one to PaperLib 
 a whole work. `scripts/paperlib.py` keeps only the numbered parts that GDM's own text names: the part an
 annotation gives as its title or location, or a label that the annotation's note or a linked declaration's
 docstring puts beside the paper's authors, as in "Towers (1986), Lemma 1.2". Those authors must be the
-paper's, led by its first author, and a year, journal or arXiv id written with them must be the paper's too.
-The parts are read at formal-papers `642cfe616` and listed with their GDM quotes in
-`data/paperlib-items.json`: 706 parts of 328 papers. The 265 papers here are those whose latest arXiv
+paper's, led by its first author, and a journal or arXiv id written with them must be the paper's too. A year
+written with them must fall between the paper's arXiv year and two years after its publication year (five after
+the arXiv year when GDM gives none). These rules still let in a few labels from other papers: the three listed
+for 1904.09167 are from Gfrerer and Outrata's 2022 paper, and Theorem 6.1 under math/0005038 is from Krammer's
+paper of the same title, which a docstring cites right after Bigelow's. Only 1904.09167's Definition 3.1 was
+boxed, and the check left it out. The parts are read at formal-papers `642cfe616` and listed with their GDM
+quotes in `data/paperlib-items.json`: 706 parts of 328 papers. The 265 papers here are those whose latest arXiv
 version prints at least one of the parts under GDM's label.
+
+A box is placed where the paper's latest arXiv version prints GDM's label, but that version can print it over
+another statement, for instance when GDM numbered from the journal version. Claude agents then read each of the
+537 placed parts against GDM's text and the Lean statements, twice, and a third reading tried to refute each
+failure. `data/paperlib-check.json` gives each part's verdict, with the PDF, boxes and links that were read; the
+73 parts and 2 boxes that failed are left out. No person has reviewed the check.
 
 ## Rebuilding
 
@@ -52,11 +62,13 @@ It needs Python 3.11+, git, poppler's `pdftohtml`, and a checkout of
 3. `scripts/batch.py data/pilot.json --repos <clones> --pdfs <cache> --fc <formal-companion>
    --paperlib-git <formal-papers clone> --jobs 4` runs `produce.py`, `cf overlay sync`,
    `cf overlay check` and the overlay's `build_site.py` for each paper.
-4. For the papers PaperLib cites, with a sparse clone of formal-papers holding `annotations/` and
-   `PaperLib/`: `scripts/paperlib.py extract <formal-papers> <formal-companion> data/paperlib-items.json`,
+4. For the papers PaperLib cites, with a sparse clone of formal-papers at `642cfe616` holding `annotations/`
+   and `PaperLib/`: `scripts/paperlib.py extract <formal-papers> <formal-companion> data/paperlib-items.json`,
    fetch the arXiv ids it lists (without versions, so the latest is fetched), then
    `scripts/paperlib.py batch data/paperlib-items.json --pdfs <cache> --fc <formal-companion>
-   --fp <formal-papers> --out paperlib --results data/paperlib-results.json`.
+   --fp <formal-papers> --out paperlib --results data/paperlib-results.json --checks data/paperlib-check.json`.
+   It fails on a paper whose PDF, boxes or links differ from what was checked, and exits with status 1; such a
+   paper needs checking again.
 
 ## Licence
 
