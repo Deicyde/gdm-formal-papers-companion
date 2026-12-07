@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.HomologicalComplex.novikovReidemeisterTorsionClass_of_not_finite",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.HomologicalComplex.novikovReidemeisterTorsionClass_of_not_finite",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L502-L505"
+          },
+          "snippet": {
+            "line": 502,
+            "text": "theorem novikovReidemeisterTorsionClass_of_not_finite (N : H →+ ℝ) (Q : Type*) [CommRing Q]\n    [IsArtinianRing Q] [IsReduced Q] [Algebra (TauCeti.NovikovSeries R H N) Q]\n    (hn : ¬{i | n i ≠ 0}.Finite) : novikovReidemeisterTorsionClass C c N Q = 0 :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

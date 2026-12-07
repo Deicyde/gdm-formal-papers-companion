@@ -1,23 +1,65 @@
 {
   "id": "theorem-2",
+  "kind": "theorem",
   "status": "formalized",
   "note": "GDM's docstring says: “…Høyer–Lee–Špalek 2007, Theorem 2): for `0 ≤ ε ≤ 1/2`, `(1 - 2√(ε(1 - ε)))…” (annotations/PaperLib/Computability/QueryComplexity/QuantumComplexity.jsonl, line 3) GDM relates the paper to it by closeMatch.",
   "subject": [
     {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/quant-ph/0611054v2",
+      "version": "v2",
       "location": {
         "page": 3,
         "rect": [0.11438, 0.72306, 0.77124, 0.05471]
       },
       "title": "Theorem 2",
+      "sha256": "8c705081dc3243baa1c83a64ed92870c7cd42fa91dd872c469621158af2c37bb",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1145/1250790.1250867",
+        "URL": "https://arxiv.org/abs/quant-ph/0611054v2",
+        "author": [
+          {
+            "family": "Høyer",
+            "given": "P."
+          },
+          {
+            "family": "Lee",
+            "given": "T."
+          },
+          {
+            "family": "Špalek",
+            "given": "R."
+          }
+        ],
+        "container-title": "ACM Symposium on Theory of Computing (STOC)",
+        "id": "arxiv-quant-ph-0611054v2",
+        "issued": {
+          "date-parts": [
+            [2007]
+          ]
+        },
+        "title": "Negative weights make adversaries stronger"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:quant-ph/0611054v2",
+        "openalex": "W2102687371"
+      },
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "theorem-2@0"
+          "bytes": 284812,
+          "physical_page_count": 29,
+          "region": "theorem-2@0",
+          "source_id": "arxiv-quant-ph-0611054v2"
         }
       }
     }
   ],
   "object": [
     {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
       "location": {
         "declaration": "PaperLib.QuantumQuery.one_sub_mul_generalAdversary_le_two_mul_queryComplexity",
         "module": "PaperLib.Computability.QueryComplexity.QuantumComplexity"
@@ -26,15 +68,18 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "PaperLib.QuantumQuery.one_sub_mul_generalAdversary_le_two_mul_queryComplexity"
+            "id": "PaperLib.QuantumQuery.one_sub_mul_generalAdversary_le_two_mul_queryComplexity",
+            "kind": "theorem"
           },
           "destination": {
             "fragment": "L834-L847",
-            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/QueryComplexity/QuantumComplexity.lean"
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/QueryComplexity/QuantumComplexity.lean",
+            "resolution": "exact"
           },
           "snippet": {
             "line": 834,
-            "text": "theorem one_sub_mul_generalAdversary_le_two_mul_queryComplexity {N : ℕ} {ε : ℝ}\n    (hε0 : 0 ≤ ε) (hε : 2 * ε ≤ 1) (f : BooleanFunction N) :\n    (1 - 2 * √(ε * (1 - ε))) * generalAdversary (fun _ ↦ True) f ≤\n      2 * (queryComplexity ε f : ℝ) := by"
+            "text": "theorem one_sub_mul_generalAdversary_le_two_mul_queryComplexity {N : ℕ} {ε : ℝ}\n    (hε0 : 0 ≤ ε) (hε : 2 * ε ≤ 1) (f : BooleanFunction N) :\n    (1 - 2 * √(ε * (1 - ε))) * generalAdversary (fun _ ↦ True) f ≤\n      2 * (queryComplexity ε f : ℝ) := by",
+            "truncated": false
           }
         }
       }
@@ -46,6 +91,8 @@
         "physical": [3]
       },
       "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
         "method": "GDM PaperLib docstring; box by printed label (label)"
       }
     }

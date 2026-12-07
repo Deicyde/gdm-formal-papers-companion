@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "APCP.boundFwdCont_symm",
+        "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "APCP.boundFwdCont_symm",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L945-L947"
+          },
+          "snippet": {
+            "line": 945,
+            "text": "theorem boundFwdCont_symm {x y : Name} {P : Proc Name Label RecVar}\n    (h : BoundFwdCont x y P) : BoundFwdCont y x P :="
+          }
+        }
+      }
+    }
+  ]
+}

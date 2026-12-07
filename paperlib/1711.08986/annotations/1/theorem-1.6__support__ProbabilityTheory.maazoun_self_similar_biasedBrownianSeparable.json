@@ -1,37 +1,77 @@
 {
   "id": "theorem-1.6",
+  "kind": "theorem",
   "note": "GDM's docstring says: “…Maazoun (2020), *On the Brownian separable permuton*, *Combinatorics, Probability and Computing* 29, no. 2, pp. 241–266, Cambridge University Press, doi:10.1017/S0963548319000300, Theorem 1.6.” (annotations/PaperLib/Probability/Permuton/Maazoun.jsonl, line 3) GDM relates the paper to it by closeMatch.",
   "subject": [
     {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1711.08986v2",
+      "version": "v2",
       "location": {
         "page": 4,
         "rect": [0.11771, 0.60618, 0.77915, 0.17829]
       },
       "title": "Theorem 1.6",
+      "sha256": "8902bbd37147bcdec93d2237ebe4be583debddee39f5167660d02fe4b46375ad",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1017/s0963548319000300",
+        "URL": "https://arxiv.org/abs/1711.08986v2",
+        "author": [
+          {
+            "family": "Maazoun",
+            "given": "Mickaël"
+          }
+        ],
+        "container-title": "Combinatorics, Probability and Computing",
+        "id": "arxiv-1711.08986v2",
+        "issued": {
+          "date-parts": [
+            [2019]
+          ]
+        },
+        "title": "On the Brownian separable permuton"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1711.08986v2",
+        "doi": "10.1017/s0963548319000300",
+        "openalex": "W2770379252"
+      },
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "theorem-1.6@0"
+          "bytes": 4804293,
+          "physical_page_count": 28,
+          "region": "theorem-1.6@0",
+          "source_id": "arxiv-1711.08986v2"
         }
       }
     }
   ],
   "object": [
     {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
       "location": {
         "declaration": "ProbabilityTheory.maazoun_self_similar_biasedBrownianSeparable",
         "module": "PaperLib.Probability.Permuton.Maazoun"
       },
+      "role": "support",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "ProbabilityTheory.maazoun_self_similar_biasedBrownianSeparable"
+            "id": "ProbabilityTheory.maazoun_self_similar_biasedBrownianSeparable",
+            "kind": "theorem"
           },
           "destination": {
-            "fragment": "L603-L609"
+            "fragment": "L603-L609",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Probability/Permuton/Maazoun.lean",
+            "resolution": "exact"
           },
           "snippet": {
             "line": 603,
-            "text": "theorem maazoun_self_similar_biasedBrownianSeparable (p : unitInterval) :\n    maazounTransformLaw p (biasedBrownianSeparablePermutonLaw p) =\n      biasedBrownianSeparablePermutonLaw p := by"
+            "text": "theorem maazoun_self_similar_biasedBrownianSeparable (p : unitInterval) :\n    maazounTransformLaw p (biasedBrownianSeparablePermutonLaw p) =\n      biasedBrownianSeparablePermutonLaw p := by",
+            "truncated": false
           }
         }
       }
@@ -39,7 +79,12 @@
   ],
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
       "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
         "method": "GDM PaperLib docstring; box by printed label (label)"
       }
     }

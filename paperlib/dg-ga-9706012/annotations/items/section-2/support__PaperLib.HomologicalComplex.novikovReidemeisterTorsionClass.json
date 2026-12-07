@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.HomologicalComplex.novikovReidemeisterTorsionClass",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.HomologicalComplex.novikovReidemeisterTorsionClass",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L470-L476"
+          },
+          "snippet": {
+            "line": 470,
+            "text": "def novikovReidemeisterTorsionClass (N : H →+ ℝ) (Q : Type*) [CommRing Q] [IsArtinianRing Q]\n    [IsReduced Q] [Algebra (TauCeti.NovikovSeries R H N) Q] :\n    TauCeti.NovikovSeries.TorsionClass R N Q :=\n  componentwiseReidemeisterTorsionClass C c\n    ((algebraMap (TauCeti.NovikovSeries R H N) Q).comp TauCeti.NovikovSeries.ofAddMonoidAlgebra)\n    (AddMonoidAlgebra.deckUnitsHom R\n      ((algebraMap (TauCeti.NovikovSeries R H N) Q).comp TauCeti.NovikovSeries.ofAddMonoidAlgebra))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

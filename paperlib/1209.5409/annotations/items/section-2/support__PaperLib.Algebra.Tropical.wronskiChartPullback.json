@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Algebra.Tropical.wronskiChartPullback",
+        "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Algebra.Tropical.wronskiChartPullback",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L183-L191"
+          },
+          "snippet": {
+            "line": 183,
+            "text": "noncomputable def wronskiChartPullback {F : Type*} [Field F] {n : ℕ}\n    (a : Fin n → P1 F) (P : F[X] × F[X]) (t : SpeyerTriple n) : F[X] × F[X] :=\n  let c := P1.crossRatioCoeffs\n    (SpeyerMark.evalP1 a t.fst) (SpeyerMark.evalP1 a t.snd) (SpeyerMark.evalP1 a t.trd)\n  let A : F[X] := Polynomial.C c.2.2.2 * Polynomial.X + Polynomial.C c.2.1\n  let B : F[X] := Polynomial.C c.2.2.1 * Polynomial.X + Polynomial.C c.1\n  let σ : F := (c.1 * c.2.2.2 - c.2.1 * c.2.2.1)⁻¹ ^ (n + 1)\n  let d : ℕ := wronskiHomDeg n P\n  (Polynomial.homComp d P.1 A B, Polynomial.C σ * Polynomial.homComp d P.2 A B)"
+          }
+        }
+      }
+    }
+  ]
+}

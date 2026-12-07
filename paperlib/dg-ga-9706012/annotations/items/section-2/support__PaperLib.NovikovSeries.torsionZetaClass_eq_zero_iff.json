@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.torsionZetaClass_eq_zero_iff",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.torsionZetaClass_eq_zero_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L675-L677"
+          },
+          "snippet": {
+            "line": 675,
+            "text": "@[simp, grind =] theorem torsionZetaClass_eq_zero_iff {m : G →* Sˣ} {τ ζ : S} :\n    torsionZetaClass m τ ζ = 0 ↔ torsionZetaProduct τ ζ = 0 := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

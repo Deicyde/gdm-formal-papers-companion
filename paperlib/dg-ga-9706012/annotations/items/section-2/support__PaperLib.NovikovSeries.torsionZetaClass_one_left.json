@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.torsionZetaClass_one_left",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.torsionZetaClass_one_left",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L642-L644"
+          },
+          "snippet": {
+            "line": 642,
+            "text": "@[simp, grind =] theorem torsionZetaClass_one_left (ζ : S) :\n    torsionZetaClass m 1 ζ = TauCeti.TorsionClass.mk m ζ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

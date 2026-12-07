@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.PowerSeries.logMotivicZeta_zero_strata",
+        "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.PowerSeries.logMotivicZeta_zero_strata",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L416-L418"
+          },
+          "snippet": {
+            "line": 416,
+            "text": "theorem logMotivicZeta_zero_strata (L : Rˣ) (N ν : I → ℕ) :\n    logMotivicZeta L (0 : Finset I → R) N ν = 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

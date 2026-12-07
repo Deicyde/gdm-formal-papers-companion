@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Algebra.Tropical.wronskiChartPullback_mem_wronskiSpeyerOpenFamily",
+        "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Algebra.Tropical.wronskiChartPullback_mem_wronskiSpeyerOpenFamily",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L632-L640"
+          },
+          "snippet": {
+            "line": 632,
+            "text": "theorem wronskiChartPullback_mem_wronskiSpeyerOpenFamily {a : Fin n → P1 F}\n    (ha : a ∈ openModuliM0 F n) {P : F[X] × F[X]}\n    (hW : P1.curvePoly a = Polynomial.wronskian P.1 P.2) :\n    (wronskiChartPullback a P, a) ∈ wronskiSpeyerOpenFamily F n := by"
+          }
+        }
+      }
+    }
+  ]
+}

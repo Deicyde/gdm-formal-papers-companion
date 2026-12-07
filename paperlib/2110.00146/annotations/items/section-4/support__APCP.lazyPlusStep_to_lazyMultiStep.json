@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "APCP.lazyPlusStep_to_lazyMultiStep",
+        "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "APCP.lazyPlusStep_to_lazyMultiStep",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1067-L1069"
+          },
+          "snippet": {
+            "line": 1067,
+            "text": "theorem lazyPlusStep_to_lazyMultiStep {P Q : Proc Name Label RecVar}\n    (h : LazyPlusStep P Q) : LazyMultiStep P Q :="
+          }
+        }
+      }
+    }
+  ]
+}

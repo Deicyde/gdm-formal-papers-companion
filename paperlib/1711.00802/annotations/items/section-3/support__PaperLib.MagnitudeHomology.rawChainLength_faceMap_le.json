@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.rawChainLength_faceMap_le",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.rawChainLength_faceMap_le",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1062-L1074"
+          },
+          "snippet": {
+            "line": 1062,
+            "text": "theorem rawChainLength_faceMap_le (i : Fin (n + 2)) (γ : RawChain X (n + 1)) :\n    rawChainLength (faceMap i γ) ≤ rawChainLength γ := by"
+          }
+        }
+      }
+    }
+  ]
+}

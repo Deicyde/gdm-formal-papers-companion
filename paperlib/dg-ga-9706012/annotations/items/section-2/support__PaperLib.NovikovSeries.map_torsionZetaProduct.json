@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.map_torsionZetaProduct",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.map_torsionZetaProduct",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L606-L608"
+          },
+          "snippet": {
+            "line": 606,
+            "text": "theorem map_torsionZetaProduct {S T F : Type*} [Mul S] [Mul T] [FunLike F S T] [MulHomClass F S T]\n    (φ : F) (τ ζ : S) : φ (torsionZetaProduct τ ζ) = torsionZetaProduct (φ τ) (φ ζ) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

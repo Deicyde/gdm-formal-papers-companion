@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Algebra.Tropical.wronskiChartX0",
+        "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Algebra.Tropical.wronskiChartX0",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L117-L119"
+          },
+          "snippet": {
+            "line": 117,
+            "text": "def wronskiChartX0 (F : Type*) [CommRing F] : WronskiSchubertLabel → Set (F[X] × F[X])\n  | .dual => {Q | Polynomial.X ^ 2 ∣ Polynomial.wronskian Q.1 Q.2}\n  | .box => {Q | Polynomial.X ∣ Polynomial.wronskian Q.1 Q.2}"
+          }
+        }
+      }
+    }
+  ]
+}

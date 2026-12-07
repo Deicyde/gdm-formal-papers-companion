@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "APCP.exists_not_lazyStepAnn_dot_of_step",
+        "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "APCP.exists_not_lazyStepAnn_dot_of_step",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1176-L1184"
+          },
+          "snippet": {
+            "line": 1176,
+            "text": "theorem exists_not_lazyStepAnn_dot_of_step :\n    ∃ P Q : Proc ℕ Unit ℕ,\n      P ≠ Q ∧ Step P Q ∧ ∀ R : Proc ℕ Unit ℕ, ¬ LazyStepAnn .dot P R := by"
+          }
+        }
+      }
+    }
+  ]
+}

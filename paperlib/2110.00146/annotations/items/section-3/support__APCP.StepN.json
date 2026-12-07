@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "APCP.StepN",
+        "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "APCP.StepN",
+            "kind": "inductive"
+          },
+          "destination": {
+            "fragment": "L458-L463"
+          },
+          "snippet": {
+            "line": 458,
+            "text": "inductive StepN {Name : Type u} {Label : Type v} {RecVar : Type w}\n    [DecidableEq Name] [Infinite Name] [DecidableEq RecVar] :\n    ℕ → Proc Name Label RecVar → Proc Name Label RecVar → Prop\n  | zero (P : Proc Name Label RecVar) : StepN 0 P P\n  | succ {k : ℕ} {P Q R : Proc Name Label RecVar}\n      (h₁ : Step P Q) (h₂ : StepN k Q R) : StepN (k + 1) P R"
+          }
+        }
+      }
+    }
+  ]
+}

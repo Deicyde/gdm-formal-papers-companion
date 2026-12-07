@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Dynamics.cantorITMCumSteps",
+        "module": "PaperLib.Dynamics.IntervalMap.LorenzMap.IntervalTranslation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Dynamics.cantorITMCumSteps",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L574-L576"
+          },
+          "snippet": {
+            "line": 574,
+            "text": "noncomputable def cantorITMCumSteps : ℕ → ℝ → ℕ\n  | 0, _ => 0\n  | k + 1, u => cantorITMCumSteps k u + cantorITMReturnStep (cantorITM^[k] u)"
+          }
+        }
+      }
+    }
+  ]
+}

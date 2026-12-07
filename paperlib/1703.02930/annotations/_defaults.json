@@ -1,8 +1,16 @@
 {
+  "id": "theorem-6",
+  "kind": "theorem",
+  "status": "formalized",
   "subject": {
     "type": "pdf",
     "uri": "https://arxiv.org/pdf/1703.02930v3",
     "version": "v3",
+    "location": {
+      "page": 4,
+      "rect": [0.14379, 0.117, 0.71242, 0.1532]
+    },
+    "title": "Theorem 6",
     "sha256": "0939bf61d8ea81b9167a3e958ca3864af5c25874710f7b03bfc0d76248bab643",
     "citation": {
       "type": "article",
@@ -42,6 +50,7 @@
       "org.mathlib-initiative.formal-companion.overlay": {
         "bytes": 445055,
         "physical_page_count": 16,
+        "region": "theorem-6@0",
         "source_id": "arxiv-1703.02930v3"
       }
     }
@@ -67,9 +76,13 @@
   },
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
       "provenance": {
         "actor": "tool",
-        "confirmed_by_human": false
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
       }
     }
   }

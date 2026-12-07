@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Algebra.Tropical.wronskiChartXInfty",
+        "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Algebra.Tropical.wronskiChartXInfty",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L144-L148"
+          },
+          "snippet": {
+            "line": 144,
+            "text": "def wronskiChartXInfty (F : Type*) [CommRing F] (n : ℕ) :\n    WronskiSchubertLabel → Set (F[X] × F[X])\n  | .dual => wronskiPencilLocus F n\n  | .box => {Q | (Polynomial.wronskian Q.1 Q.2).natDegree <\n      2 * max Q.1.natDegree Q.2.natDegree - 2}"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -50,8 +50,15 @@
     "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
     "extensions": {
       "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
         "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Probability/SingularSPDE/ParacontrolledCalculus.lean",
           "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": true
         }
       }
     }
@@ -60,7 +67,8 @@
     "org.mathlib-initiative.formal-companion.overlay": {
       "provenance": {
         "actor": "tool",
-        "confirmed_by_human": false
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring; box by printed label (label)"
       }
     }
   }

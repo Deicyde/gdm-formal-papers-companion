@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.torsionZetaProduct_orbitZeta_eq_mul_eulerProduct",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.torsionZetaProduct_orbitZeta_eq_mul_eulerProduct",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L739-L743"
+          },
+          "snippet": {
+            "line": 739,
+            "text": "theorem torsionZetaProduct_orbitZeta_eq_mul_eulerProduct (ε : ι → ℕ → ℤ) (σ : ι → ℤˣ)\n    (hε : ∀ i k, ε i (k + 1) = ε i 1 * σ i ^ k) :\n    torsionZetaProduct τ (orbitZeta K N γ ε) =\n      τ * eulerProduct γ hpos (fun i ↦ ((σ i : ℤ) : K)) (fun i ↦ -(ε i 1 * σ i)) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

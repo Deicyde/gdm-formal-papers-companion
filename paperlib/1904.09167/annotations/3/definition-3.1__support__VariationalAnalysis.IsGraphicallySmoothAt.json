@@ -1,37 +1,81 @@
 {
   "id": "definition-3.1",
+  "kind": "definition",
   "note": "GDM's docstring says: “…Gfrerer–Outrata 2022, Definition 3.1)…” (annotations/PaperLib/Optimization/VariationalAnalysis/SubspaceContainingDeriv.jsonl, line 2) GDM relates the paper to it by exactMatch.",
   "subject": [
     {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1904.09167v1",
+      "version": "v1",
       "location": {
         "page": 5,
         "rect": [0.13229, 0.65083, 0.74888, 0.12906]
       },
       "title": "Definition 3.1",
+      "sha256": "1e25b14a3bd541b9fa900a1b2d5d0970182cade215108ce90bcd7907ed130ebb",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1137/19m1257408",
+        "URL": "https://arxiv.org/abs/1904.09167v1",
+        "author": [
+          {
+            "family": "Gfrerer",
+            "given": "Helmut"
+          },
+          {
+            "family": "Outrata",
+            "given": "Jiří V."
+          }
+        ],
+        "container-title": "SIAM Journal on Optimization",
+        "id": "arxiv-1904.09167v1",
+        "issued": {
+          "date-parts": [
+            [2021]
+          ]
+        },
+        "title": "On a Semismooth* Newton Method for Solving Generalized Equations"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1904.09167v1",
+        "doi": "10.1137/19m1257408",
+        "openalex": "W3127260758"
+      },
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "definition-3.1@0"
+          "bytes": 291694,
+          "physical_page_count": 26,
+          "region": "definition-3.1@0",
+          "source_id": "arxiv-1904.09167v1"
         }
       }
     }
   ],
   "object": [
     {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
       "location": {
         "declaration": "VariationalAnalysis.IsGraphicallySmoothAt",
         "module": "PaperLib.Optimization.VariationalAnalysis.SubspaceContainingDeriv"
       },
+      "role": "support",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "VariationalAnalysis.IsGraphicallySmoothAt"
+            "id": "VariationalAnalysis.IsGraphicallySmoothAt",
+            "kind": "def"
           },
           "destination": {
-            "fragment": "L235-L239"
+            "fragment": "L235-L239",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Optimization/VariationalAnalysis/SubspaceContainingDeriv.lean",
+            "resolution": "exact"
           },
           "snippet": {
             "line": 235,
-            "text": "def IsGraphicallySmoothAt (F : H → Set H) (x y : H)\n    (S : Submodule ℝ (WithLp 2 (H × H))) : Prop :=\n  (x, y) ∈ SetValuedMap.graph F ∧\n    Module.finrank ℝ S = Module.finrank ℝ H ∧\n    (S : Set (WithLp 2 (H × H))) = WithLp.ofLp ⁻¹' posTangentConeAt (SetValuedMap.graph F) (x, y)"
+            "text": "def IsGraphicallySmoothAt (F : H → Set H) (x y : H)\n    (S : Submodule ℝ (WithLp 2 (H × H))) : Prop :=\n  (x, y) ∈ SetValuedMap.graph F ∧\n    Module.finrank ℝ S = Module.finrank ℝ H ∧\n    (S : Set (WithLp 2 (H × H))) = WithLp.ofLp ⁻¹' posTangentConeAt (SetValuedMap.graph F) (x, y)",
+            "truncated": false
           }
         }
       }
@@ -43,6 +87,8 @@
         "physical": [5]
       },
       "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
         "method": "GDM PaperLib docstring; box by printed label (label)"
       }
     }

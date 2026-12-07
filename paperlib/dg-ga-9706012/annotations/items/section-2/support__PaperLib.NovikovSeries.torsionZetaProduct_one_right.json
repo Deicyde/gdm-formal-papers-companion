@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.torsionZetaProduct_one_right",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.torsionZetaProduct_one_right",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L594-L595"
+          },
+          "snippet": {
+            "line": 594,
+            "text": "@[simp, grind =] theorem torsionZetaProduct_one_right {S : Type*} [MulOneClass S] (τ : S) :\n    torsionZetaProduct τ 1 = τ := mul_one τ",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

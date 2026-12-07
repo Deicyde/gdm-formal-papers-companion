@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 3, §§3.1–3.2” (annotations/PaperLib/LowDimTopology/Bordered/RefinedGrading.jsonl, line 4) GDM relates the paper to it by relatedMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.StrandsAlgebra.matchedSummandZeroAlgEquiv",
+        "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.StrandsAlgebra.matchedSummandZeroAlgEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L239-L253",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/RefinedGrading.lean"
+          },
+          "snippet": {
+            "line": 239,
+            "text": "def matchedSummandZeroAlgEquiv : matchedSummand R M 0 ≃ₐ[R] R :=\n  AlgEquiv.ofAlgHom\n    { toFun x := (basis R α).repr (x : StrandsAlgebra R α) (idOn ∅)\n      map_one' := by simp\n      map_mul' x y := by\n        conv_lhs => rw [eq_repr_idOn_empty_smul_one R M x, eq_repr_idOn_empty_smul_one R M y]\n        rw [smul_mul_smul_comm, one_mul, ← Algebra.algebraMap_eq_smul_one,\n          repr_algebraMap_matchedSummand_zero]\n      map_zero' := by simp\n      map_add' x y := by simp\n      commutes' r := repr_algebraMap_matchedSummand_zero R M r }\n    (Algebra.ofId R (matchedSummand R M 0))\n    (AlgHom.ext fun r ↦ repr_algebraMap_matchedSummand_zero R M r)\n    (AlgHom.ext fun x ↦ by\n      simpa [Algebra.algebraMap_eq_smul_one] using (eq_repr_idOn_empty_smul_one R M x).symm)"
+          }
+        }
+      }
+    }
+  ]
+}

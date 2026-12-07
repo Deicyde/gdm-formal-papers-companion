@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.HomologicalComplex.groupRingReidemeisterTorsionClass",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.HomologicalComplex.groupRingReidemeisterTorsionClass",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L453-L458"
+          },
+          "snippet": {
+            "line": 453,
+            "text": "def groupRingReidemeisterTorsionClass (Q₀ : Type*) [CommRing Q₀] [IsArtinianRing Q₀] [IsReduced Q₀]\n    [Algebra (AddMonoidAlgebra R H) Q₀] :\n    TauCeti.TorsionClass\n      (AddMonoidAlgebra.deckUnitsHom R (algebraMap (AddMonoidAlgebra R H) Q₀)) :=\n  componentwiseReidemeisterTorsionClass C c (algebraMap (AddMonoidAlgebra R H) Q₀)\n    (AddMonoidAlgebra.deckUnitsHom R (algebraMap (AddMonoidAlgebra R H) Q₀))",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

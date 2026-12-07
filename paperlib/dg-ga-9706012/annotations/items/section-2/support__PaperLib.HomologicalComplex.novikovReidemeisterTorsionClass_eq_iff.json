@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.HomologicalComplex.novikovReidemeisterTorsionClass_eq_iff",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.HomologicalComplex.novikovReidemeisterTorsionClass_eq_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L558-L567"
+          },
+          "snippet": {
+            "line": 558,
+            "text": "theorem novikovReidemeisterTorsionClass_eq_iff\n    (C' : ChainComplex (ModuleCat (AddMonoidAlgebra R H)) ℤ)\n    {n' : ℤ → ℕ} (c' : ∀ i, Basis (Fin (n' i)) (AddMonoidAlgebra R H) (C'.X i))\n    (N : H →+ ℝ) (Q : Type*) [CommRing Q] [IsArtinianRing Q] [IsReduced Q]\n    [Algebra (TauCeti.NovikovSeries R H N) Q] [IsFractionRing (TauCeti.NovikovSeries R H N) Q] :\n    novikovReidemeisterTorsionClass C c N Q = novikovReidemeisterTorsionClass C' c' N Q ↔\n      groupRingReidemeisterTorsionClass C c Q₀ = groupRingReidemeisterTorsionClass C' c' Q₀ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

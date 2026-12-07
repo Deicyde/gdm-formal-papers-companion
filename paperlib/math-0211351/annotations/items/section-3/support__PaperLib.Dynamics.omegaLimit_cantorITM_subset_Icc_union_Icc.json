@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Dynamics.omegaLimit_cantorITM_subset_Icc_union_Icc",
+        "module": "PaperLib.Dynamics.IntervalMap.LorenzMap.IntervalTranslation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Dynamics.omegaLimit_cantorITM_subset_Icc_union_Icc",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L788-L803"
+          },
+          "snippet": {
+            "line": 788,
+            "text": "theorem omegaLimit_cantorITM_subset_Icc_union_Icc {y₀ : ℝ} (hy₀ : y₀ ∈ Ico 0 1) :\n    omegaLimit atTop (fun n y ↦ cantorITM^[n] y) {y₀} ⊆\n      Icc 0 cantorITMScale ∪ Icc (1 - cantorITMA) 1 := by"
+          }
+        }
+      }
+    }
+  ]
+}

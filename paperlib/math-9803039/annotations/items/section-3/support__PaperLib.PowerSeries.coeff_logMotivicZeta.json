@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.PowerSeries.coeff_logMotivicZeta",
+        "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.PowerSeries.coeff_logMotivicZeta",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L380-L385"
+          },
+          "snippet": {
+            "line": 380,
+            "text": "theorem coeff_logMotivicZeta (L : Rˣ) (c : Finset I → R) (N ν : I → ℕ) (m : ℕ) :\n    PowerSeries.coeff m (logMotivicZeta L c N ν) =\n      ∑ J : Finset I,\n        c J * ((L : R) - 1) ^ J.card *\n          PowerSeries.coeff m (∏ i ∈ J, logBranchFactor L (N i) (ν i)) := by"
+          }
+        }
+      }
+    }
+  ]
+}

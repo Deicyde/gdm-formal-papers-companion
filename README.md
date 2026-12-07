@@ -12,9 +12,10 @@ item alone; declarations GDM gives for several items at once, or only mentions, 
 Nobody has reviewed the links here.
 
 A box is placed only where the PDF prints the item's label, its equation number or its section
-heading. An item the PDF does not print is left unplaced and listed in the paper's
-`produce-report.json`. This happens most often when GDM numbered the paper from a different arXiv
-version, or from its own build of the TeX source, than the one its `formalization.yaml` names.
+heading. An item the PDF does not print, or prints twice over different statements, is left unplaced
+and listed in the paper's `produce-report.json`. This happens most often when GDM numbered the paper
+from a different arXiv version, or from its own build of the TeX source, than the one its
+`formalization.yaml` names.
 
 ## Papers
 
@@ -35,7 +36,7 @@ annotation gives as its title or location, or a label that the annotation's note
 docstring puts beside the paper's authors, as in "Towers (1986), Lemma 1.2". Those authors must be the
 paper's, led by its first author, and a year, journal or arXiv id written with them must be the paper's too.
 The parts are read at formal-papers `642cfe616` and listed with their GDM quotes in
-`data/paperlib-items.json`: 691 parts of 328 papers. The 286 papers here are those whose latest arXiv
+`data/paperlib-items.json`: 706 parts of 328 papers. The 265 papers here are those whose latest arXiv
 version prints at least one of the parts under GDM's label.
 
 ## Rebuilding

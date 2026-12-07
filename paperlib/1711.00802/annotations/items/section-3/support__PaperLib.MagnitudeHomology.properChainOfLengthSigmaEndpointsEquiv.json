@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.properChainOfLengthSigmaEndpointsEquiv",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.properChainOfLengthSigmaEndpointsEquiv",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L688-L693"
+          },
+          "snippet": {
+            "line": 688,
+            "text": "def properChainOfLengthSigmaEndpointsEquiv (X : Type*) [PseudoMetricSpace X] (n : ℕ) (ℓ : ℝ) :\n    ProperChainOfLength X n ℓ ≃ Σ p : X × X, EndpointProperChainOfLength X n ℓ p.1 p.2 where\n  toFun γ := ⟨(γ.1 0, γ.1 (Fin.last n)), ⟨γ, rfl, rfl⟩⟩\n  invFun s := s.2.1\n  left_inv _ := rfl\n  right_inv s := by rcases s with ⟨⟨x, y⟩, ⟨γ, hx, hy⟩⟩; dsimp at hx hy; subst hx hy; rfl"
+          }
+        }
+      }
+    }
+  ]
+}

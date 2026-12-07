@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.MagnitudeHomology.EndpointProperChain",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.MagnitudeHomology.EndpointProperChain",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L420-L421"
+          },
+          "snippet": {
+            "line": 420,
+            "text": "def EndpointProperChain (X : Type*) (n : ℕ) (x y : X) :=\n  {γ : ProperChain X n // γ 0 = x ∧ γ (Fin.last n) = y}"
+          }
+        }
+      }
+    }
+  ]
+}

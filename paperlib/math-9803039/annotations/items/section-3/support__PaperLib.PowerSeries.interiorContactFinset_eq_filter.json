@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.PowerSeries.interiorContactFinset_eq_filter",
+        "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.PowerSeries.interiorContactFinset_eq_filter",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L217-L222"
+          },
+          "snippet": {
+            "line": 217,
+            "text": "theorem interiorContactFinset_eq_filter [DecidableEq I] (J : Finset I) (N : I → ℕ) (m : ℕ) :\n    interiorContactFinset J N m =\n      (Fintype.piFinset fun i ↦ if i ∈ J then Finset.Icc 1 m else {0}).filter\n        (fun k ↦ ∑ i ∈ J, k i * N i = m) := by"
+          }
+        }
+      }
+    }
+  ]
+}

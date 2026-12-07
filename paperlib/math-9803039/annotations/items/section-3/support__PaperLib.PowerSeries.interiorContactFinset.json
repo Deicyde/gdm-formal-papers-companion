@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.PowerSeries.interiorContactFinset",
+        "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.PowerSeries.interiorContactFinset",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L209-L213"
+          },
+          "snippet": {
+            "line": 209,
+            "text": "noncomputable def interiorContactFinset (J : Finset I) (N : I → ℕ) (m : ℕ) :\n    Finset (I → ℕ) := by\n  classical\n  exact (Fintype.piFinset fun i ↦ if i ∈ J then Finset.Icc 1 m else {0}).filter\n    (fun k ↦ ∑ i ∈ J, k i * N i = m)"
+          }
+        }
+      }
+    }
+  ]
+}

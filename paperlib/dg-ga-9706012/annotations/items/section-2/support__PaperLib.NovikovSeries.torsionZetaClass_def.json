@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.torsionZetaClass_def",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.torsionZetaClass_def",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L630-L631"
+          },
+          "snippet": {
+            "line": 630,
+            "text": "theorem torsionZetaClass_def {G S : Type*} [Group G] [CommRing S] (m : G →* Sˣ) (τ ζ : S) :\n    torsionZetaClass m τ ζ = TauCeti.TorsionClass.mk m (torsionZetaProduct τ ζ) := by rfl",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

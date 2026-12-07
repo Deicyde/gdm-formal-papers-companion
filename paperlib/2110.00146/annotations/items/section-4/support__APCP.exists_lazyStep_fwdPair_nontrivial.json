@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "APCP.exists_lazyStep_fwdPair_nontrivial",
+        "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "APCP.exists_lazyStep_fwdPair_nontrivial",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1163-L1172"
+          },
+          "snippet": {
+            "line": 1163,
+            "text": "theorem exists_lazyStep_fwdPair_nontrivial :\n    ∃ P Q : Proc ℕ Unit ℕ,\n      P ≠ Q ∧ LazyStepAnn (.fwdPair 0 1) P Q ∧ BoundFwdCont 0 1 P ∧ LazyStep P Q := by"
+          }
+        }
+      }
+    }
+  ]
+}

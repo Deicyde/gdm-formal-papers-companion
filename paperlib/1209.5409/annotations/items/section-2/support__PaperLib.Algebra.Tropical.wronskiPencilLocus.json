@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Algebra.Tropical.wronskiPencilLocus",
+        "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Algebra.Tropical.wronskiPencilLocus",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L84-L85"
+          },
+          "snippet": {
+            "line": 84,
+            "text": "def wronskiPencilLocus (F : Type*) [CommRing F] (n : ℕ) : Set (F[X] × F[X]) :=\n  {P | (Polynomial.wronskian P.1 P.2).Monic ∧ (Polynomial.wronskian P.1 P.2).natDegree = n}"
+          }
+        }
+      }
+    }
+  ]
+}

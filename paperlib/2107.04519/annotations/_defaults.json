@@ -1,8 +1,15 @@
 {
+  "id": "theorem-5.5",
+  "kind": "theorem",
   "subject": {
     "type": "pdf",
     "uri": "https://arxiv.org/pdf/2107.04519v3",
     "version": "v3",
+    "location": {
+      "page": 16,
+      "rect": [0.14013, 0.52536, 0.72197, 0.08003]
+    },
+    "title": "Theorem 5.5",
     "sha256": "1bdfb5c797bea6159e05cb951feaf83a22e745c8f9414d462a6408d5f0bb7fbc",
     "citation": {
       "type": "article-journal",
@@ -39,6 +46,7 @@
       "org.mathlib-initiative.formal-companion.overlay": {
         "bytes": 395038,
         "physical_page_count": 26,
+        "region": "theorem-5.5@0",
         "source_id": "arxiv-2107.04519v3"
       }
     }
@@ -51,6 +59,7 @@
     "extensions": {
       "org.mathlib-initiative.formal-companion.overlay": {
         "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicTopology/PersistentHomology/PersistenceBarcode.lean",
           "resolution": "exact"
         },
         "snippet": {
@@ -61,6 +70,9 @@
   },
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [16]
+      },
       "provenance": {
         "actor": "tool",
         "confirmed_by_human": false

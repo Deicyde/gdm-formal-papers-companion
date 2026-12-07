@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Sections 2--4” (annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl, line 1) GDM relates the paper to it by relatedMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Computability.anyBitChunkSatisfies",
+        "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Computability.anyBitChunkSatisfies",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L130-L137",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean"
+          },
+          "snippet": {
+            "line": 130,
+            "text": "def anyBitChunkSatisfies {α : Type} (pred : α × List Bool → Bool) (x : α)\n    (raw : List Bool) : Bool :=\n  (iterUnary\n    (fun q : ((α × List Bool) × ℕ) × List Bool ↦\n      if q.1.1.2.getD (2 * q.1.2) false then\n        q.2.headD false :: q.1.1.2.getD (2 * q.1.2 + 1) false :: q.2.tail\n      else [q.2.headD false || pred (q.1.1.1, q.2.tail.reverse)])\n    (fun _ ↦ [false]) (x, raw) (raw.length / 2)).headD false",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

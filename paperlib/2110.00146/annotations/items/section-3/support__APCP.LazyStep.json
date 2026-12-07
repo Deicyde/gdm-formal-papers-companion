@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "APCP.LazyStep",
+        "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "APCP.LazyStep",
+            "kind": "inductive"
+          },
+          "destination": {
+            "fragment": "L1020-L1025"
+          },
+          "snippet": {
+            "line": 1020,
+            "text": "inductive LazyStep {Name : Type u} {Label : Type v} {RecVar : Type w}\n    [DecidableEq Name] [Infinite Name] [DecidableEq RecVar] :\n    Proc Name Label RecVar → Proc Name Label RecVar → Prop\n  | dot {P Q : Proc Name Label RecVar} (h : LazyStepAnn .dot P Q) : LazyStep P Q\n  | fwdPair {x y : Name} {P Q : Proc Name Label RecVar}\n      (h : LazyStepAnn (.fwdPair x y) P Q) (hb : BoundFwdCont x y P) : LazyStep P Q"
+          }
+        }
+      }
+    }
+  ]
+}

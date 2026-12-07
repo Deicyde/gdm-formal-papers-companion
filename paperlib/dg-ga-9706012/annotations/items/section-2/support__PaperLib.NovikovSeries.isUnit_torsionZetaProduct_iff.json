@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.isUnit_torsionZetaProduct_iff",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.isUnit_torsionZetaProduct_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L619-L621"
+          },
+          "snippet": {
+            "line": 619,
+            "text": "@[grind =] theorem isUnit_torsionZetaProduct_iff {S : Type*} [CommMonoid S] {τ ζ : S} :\n    IsUnit (torsionZetaProduct τ ζ) ↔ IsUnit τ ∧ IsUnit ζ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

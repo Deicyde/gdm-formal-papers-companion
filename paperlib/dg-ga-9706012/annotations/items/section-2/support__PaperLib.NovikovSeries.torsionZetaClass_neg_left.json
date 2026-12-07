@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.torsionZetaClass_neg_left",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.torsionZetaClass_neg_left",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L660-L662"
+          },
+          "snippet": {
+            "line": 660,
+            "text": "@[simp, grind =] theorem torsionZetaClass_neg_left (τ ζ : S) :\n    torsionZetaClass m (-τ) ζ = torsionZetaClass m τ ζ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

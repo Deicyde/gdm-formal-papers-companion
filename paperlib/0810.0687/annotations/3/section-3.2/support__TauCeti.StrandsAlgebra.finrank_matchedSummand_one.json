@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 3, §§3.1–3.2” (annotations/PaperLib/LowDimTopology/Bordered/RefinedGrading.jsonl, line 4) GDM relates the paper to it by relatedMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.StrandsAlgebra.finrank_matchedSummand_one",
+        "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.StrandsAlgebra.finrank_matchedSummand_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L170-L173",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/RefinedGrading.lean"
+          },
+          "snippet": {
+            "line": 170,
+            "text": "theorem finrank_matchedSummand_one [StrongRankCondition R] :\n    Module.finrank R (matchedSummand R M 1) =\n      Fintype.card (Set.range M) + Fintype.card {p : α × α // p.1 < p.2} := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "APCP.HasBoundContLink",
+        "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "APCP.HasBoundContLink",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L904-L913"
+          },
+          "snippet": {
+            "line": 904,
+            "text": "@[expose] def HasBoundContLink (x y e : Name) (P : Proc Name Label RecVar) : Prop :=\n  ∃ (E : EvalCtx Name Label RecVar) (fwdEn₁ fwdEn₂ : Bool) (a c d : Name),\n    (∃ f : Name,\n      StructCong P\n        (E.fill (.res fwdEn₁ x a (.par (.fwd x y)\n          (.res fwdEn₂ c d (.par (.fwd c e) (.output d f a))))))) ∨\n    (∃ ℓ : Label,\n      StructCong P\n        (E.fill (.res fwdEn₁ x a (.par (.fwd x y)\n          (.res fwdEn₂ c d (.par (.fwd c e) (.select d a ℓ)))))))"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -10,10 +10,10 @@
   "object.nonstandard_uri": 33654,
   "object.not_a_paperlib_declaration": 2427,
   "object.unresolved": 2061,
-  "part.docstring": 585,
+  "part.docstring": 591,
   "part.location": 6,
-  "part.note": 144,
-  "part.title": 487
+  "part.note": 143,
+  "part.title": 504
  },
  "works": {
   "0704.1678": {
@@ -4265,6 +4265,150 @@
          "annotation": "annotations/PaperLib/LowDimTopology/Bordered/PointedMatchedCircle.jsonl:4",
          "relation": "closeMatch",
          "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading",
+       "declaration": "TauCeti.StrandsAlgebra.strandSummand_toSubmodule_eq_strandCountPart",
+       "file": "PaperLib/LowDimTopology/Bordered/RefinedGrading.lean",
+       "line": 67,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Chapter 3, §§3.1–3.2",
+         "annotation": "annotations/PaperLib/LowDimTopology/Bordered/RefinedGrading.jsonl:4",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading",
+       "declaration": "TauCeti.StrandsAlgebra.matchedSummand_toSubmodule_eq",
+       "file": "PaperLib/LowDimTopology/Bordered/RefinedGrading.lean",
+       "line": 78,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Chapter 3, §§3.1–3.2",
+         "annotation": "annotations/PaperLib/LowDimTopology/Bordered/RefinedGrading.jsonl:4",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading",
+       "declaration": "TauCeti.StrandsAlgebra.matchedSummandDifferential_eq_zero_of_le_one",
+       "file": "PaperLib/LowDimTopology/Bordered/RefinedGrading.lean",
+       "line": 89,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Chapter 3, §§3.1–3.2",
+         "annotation": "annotations/PaperLib/LowDimTopology/Bordered/RefinedGrading.jsonl:4",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading",
+       "declaration": "TauCeti.StrandsAlgebra.matchedSummand_eq_bot_of_card_image_lt",
+       "file": "PaperLib/LowDimTopology/Bordered/RefinedGrading.lean",
+       "line": 128,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Chapter 3, §§3.1–3.2",
+         "annotation": "annotations/PaperLib/LowDimTopology/Bordered/RefinedGrading.jsonl:4",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading",
+       "declaration": "TauCeti.StrandsAlgebra.matchedSummandOneStrandBasis",
+       "file": "PaperLib/LowDimTopology/Bordered/RefinedGrading.lean",
+       "line": 149,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Chapter 3, §§3.1–3.2",
+         "annotation": "annotations/PaperLib/LowDimTopology/Bordered/RefinedGrading.jsonl:4",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading",
+       "declaration": "TauCeti.StrandsAlgebra.finrank_matchedSummand_one",
+       "file": "PaperLib/LowDimTopology/Bordered/RefinedGrading.lean",
+       "line": 170,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Chapter 3, §§3.1–3.2",
+         "annotation": "annotations/PaperLib/LowDimTopology/Bordered/RefinedGrading.jsonl:4",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading",
+       "declaration": "TauCeti.StrandsAlgebra.matchedSummandZeroAlgEquiv",
+       "file": "PaperLib/LowDimTopology/Bordered/RefinedGrading.lean",
+       "line": 239,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Chapter 3, §§3.1–3.2",
+         "annotation": "annotations/PaperLib/LowDimTopology/Bordered/RefinedGrading.jsonl:4",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading",
+       "declaration": "TauCeti.StrandsAlgebra.finrank_matchedSummand_zero",
+       "file": "PaperLib/LowDimTopology/Bordered/RefinedGrading.lean",
+       "line": 292,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Chapter 3, §§3.1–3.2",
+         "annotation": "annotations/PaperLib/LowDimTopology/Bordered/RefinedGrading.jsonl:4",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
         }
        ]
       }
@@ -13444,6 +13588,486 @@
        ]
       }
      ]
+    },
+    "Section|2": {
+     "kind": "Section",
+     "num": "2",
+     "links": [
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.wronskiPencilLocus",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 84,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.WronskiSchubertLabel",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 102,
+       "is_definition": true,
+       "decl_kind": "inductive",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.wronskiChartX0",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 117,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.wronskiChartX1",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 130,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.wronskiChartXInfty",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 144,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.wronskiChartPullback",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 183,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.wronskiSpeyerOpenFamily",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 217,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.mem_wronskiSpeyerOpenFamily_proj",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 322,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.wronskiChartPullback_mem_wronskiSpeyerOpenFamily",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 632,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.wronskiSpeyerOpenEquiv",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 648,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.MarkedLineChain",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 694,
+       "is_definition": true,
+       "decl_kind": "structure",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.MarkedLineChain.compCurvePoly_eq",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 783,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.MarkedLineChain.natDegree_compCurvePoly",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 821,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      }
+     ]
+    },
+    "Section|3": {
+     "kind": "Section",
+     "num": "3",
+     "links": [
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.wronskiPencilLocus",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 84,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.WronskiSchubertLabel",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 102,
+       "is_definition": true,
+       "decl_kind": "inductive",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.wronskiChartX0",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 117,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.wronskiChartX1",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 130,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.wronskiChartXInfty",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 144,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.wronskiChartPullback",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 183,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.wronskiSpeyerOpenFamily",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 217,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.mem_wronskiSpeyerOpenFamily_proj",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 322,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.wronskiChartPullback_mem_wronskiSpeyerOpenFamily",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 632,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.wronskiSpeyerOpenEquiv",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 648,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.MarkedLineChain",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 694,
+       "is_definition": true,
+       "decl_kind": "structure",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.MarkedLineChain.compCurvePoly_eq",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 783,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic",
+       "declaration": "PaperLib.Algebra.Tropical.MarkedLineChain.natDegree_compCurvePoly",
+       "file": "PaperLib/Algebra/Tropical/WronskiPencil/Basic.lean",
+       "line": 821,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--3",
+         "annotation": "annotations/PaperLib/Algebra/Tropical/WronskiPencil/Basic.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      }
+     ]
     }
    }
   },
@@ -14584,6 +15208,66 @@
     "Section|6": {
      "kind": "Section",
      "num": "6",
+     "links": [
+      {
+       "module": "PaperLib.ModelTheory.Algebra.SaturatedValuedExtension",
+       "declaration": "PaperLib.FirstOrder.ValuedField.exists_divisible_subgroup_step",
+       "file": "PaperLib/ModelTheory/Algebra/SaturatedValuedExtension.lean",
+       "line": 419,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 6–7",
+         "annotation": "annotations/PaperLib/ModelTheory/Algebra/SaturatedValuedExtension.jsonl:2",
+         "relation": "relatedMatch",
+         "work_role": "proves"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.ModelTheory.Algebra.SaturatedValuedExtension",
+       "declaration": "PaperLib.FirstOrder.ValuedField.exists_valueGroup_orderEmb_extend",
+       "file": "PaperLib/ModelTheory/Algebra/SaturatedValuedExtension.lean",
+       "line": 539,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 6–7",
+         "annotation": "annotations/PaperLib/ModelTheory/Algebra/SaturatedValuedExtension.jsonl:2",
+         "relation": "relatedMatch",
+         "work_role": "proves"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.ModelTheory.Algebra.SaturatedValuedExtension",
+       "declaration": "PaperLib.FirstOrder.ValuedField.exists_residue_partialElem_extend",
+       "file": "PaperLib/ModelTheory/Algebra/SaturatedValuedExtension.lean",
+       "line": 743,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 6–7",
+         "annotation": "annotations/PaperLib/ModelTheory/Algebra/SaturatedValuedExtension.jsonl:2",
+         "relation": "relatedMatch",
+         "work_role": "proves"
+        }
+       ]
+      }
+     ]
+    },
+    "Section|7": {
+     "kind": "Section",
+     "num": "7",
      "links": [
       {
        "module": "PaperLib.ModelTheory.Algebra.SaturatedValuedExtension",
@@ -20754,6 +21438,30 @@
        ]
       }
      ]
+    },
+    "Section|2": {
+     "kind": "Section",
+     "num": "2",
+     "links": [
+      {
+       "module": "PaperLib.Algebra.ClusterAlgebra.Reddening",
+       "declaration": "ClusterAlgebra.exists_isReddeningSequence_not_isMaximalGreenSequence",
+       "file": "PaperLib/Algebra/ClusterAlgebra/Reddening.lean",
+       "line": 621,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1-2, Reddening vs. maximal green sequences",
+         "annotation": "annotations/PaperLib/Algebra/ClusterAlgebra/Reddening.jsonl:6",
+         "relation": "relatedMatch",
+         "work_role": "proves"
+        }
+       ]
+      }
+     ]
     }
    }
   },
@@ -22888,48 +23596,6 @@
          "quote": "Section 5",
          "annotation": "annotations/PaperLib/ModelTheory/Algebra/ResidueAmalgamation.jsonl:2",
          "relation": "relatedMatch",
-         "work_role": "proves"
-        }
-       ]
-      }
-     ]
-    },
-    "Theorem|1.1": {
-     "kind": "Theorem",
-     "num": "1.1",
-     "links": [
-      {
-       "module": "PaperLib.ModelTheory.Algebra.EquicharHenselianExistential",
-       "declaration": "PaperLib.ValuationSubring.not_isZLarge_of_existentialAKE",
-       "file": "PaperLib/ModelTheory/Algebra/EquicharHenselianExistential.lean",
-       "line": 1107,
-       "is_definition": false,
-       "decl_kind": "theorem",
-       "role": "support",
-       "evidence": [
-        {
-         "evidence": "docstring",
-         "quote": "…Anscombe–Fehm 2016, Theorem 1.1;…",
-         "annotation": "annotations/PaperLib/ModelTheory/Algebra/EquicharHenselianExistential.jsonl:3",
-         "relation": "exactMatch",
-         "work_role": "proves"
-        }
-       ]
-      },
-      {
-       "module": "PaperLib.ModelTheory.Algebra.EquicharHenselianExistential",
-       "declaration": "PaperLib.ValuationSubring.not_hasEmbeddedResidue_of_existentialAKE",
-       "file": "PaperLib/ModelTheory/Algebra/EquicharHenselianExistential.lean",
-       "line": 1267,
-       "is_definition": false,
-       "decl_kind": "theorem",
-       "role": "support",
-       "evidence": [
-        {
-         "evidence": "docstring",
-         "quote": "…Anscombe–Fehm 2016, Theorem 1.1;…",
-         "annotation": "annotations/PaperLib/ModelTheory/Algebra/EquicharHenselianExistential.jsonl:4",
-         "relation": "exactMatch",
          "work_role": "proves"
         }
        ]
@@ -26935,9 +27601,10 @@
    "uri": "https://doi.org/10.1017/fmp.2019.7",
    "annotations": 19,
    "items": {
-    "Proposition|1": {
+    "Proposition|1|key": {
      "kind": "Proposition",
      "num": "1",
+     "prefix": "key",
      "links": [
       {
        "module": "PaperLib.NumberTheory.Multiplicative.Random.CriticalChaosMoment",
@@ -27009,9 +27676,10 @@
       }
      ]
     },
-    "Proposition|2": {
+    "Proposition|2|key": {
      "kind": "Proposition",
      "num": "2",
+     "prefix": "key",
      "links": [
       {
        "module": "PaperLib.NumberTheory.Multiplicative.Random.CriticalChaosMoment",
@@ -27083,9 +27751,10 @@
       }
      ]
     },
-    "Proposition|3": {
+    "Proposition|3|key": {
      "kind": "Proposition",
      "num": "3",
+     "prefix": "key",
      "links": [
       {
        "module": "PaperLib.NumberTheory.Multiplicative.Random.CriticalChaosMoment",
@@ -27157,9 +27826,10 @@
       }
      ]
     },
-    "Proposition|4": {
+    "Proposition|4|key": {
      "kind": "Proposition",
      "num": "4",
+     "prefix": "key",
      "links": [
       {
        "module": "PaperLib.NumberTheory.Multiplicative.Random.CriticalChaosMoment",
@@ -27290,6 +27960,54 @@
     "Section|4.1": {
      "kind": "Section",
      "num": "4.1",
+     "links": [
+      {
+       "module": "PaperLib.NumberTheory.Multiplicative.Random.CriticalChaosPillars",
+       "declaration": "RandomMultiplicative.harper_steinhaus_localEulerEnergy_moment",
+       "file": "PaperLib/NumberTheory/Multiplicative/Random/CriticalChaosPillars.lean",
+       "line": 443,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "docstring",
+         "quote": "…A. J. Harper, *Forum Math. Pi* 8 (2020), e1, Sections 4.1–4.3, Key Propositions 1 and 2;…",
+         "annotation": "annotations/PaperLib/NumberTheory/Multiplicative/Random/CriticalChaosPillars.jsonl:3",
+         "relation": "exactMatch",
+         "work_role": "proves"
+        }
+       ]
+      }
+     ]
+    },
+    "Section|4.2": {
+     "kind": "Section",
+     "num": "4.2",
+     "links": [
+      {
+       "module": "PaperLib.NumberTheory.Multiplicative.Random.CriticalChaosPillars",
+       "declaration": "RandomMultiplicative.harper_steinhaus_localEulerEnergy_moment",
+       "file": "PaperLib/NumberTheory/Multiplicative/Random/CriticalChaosPillars.lean",
+       "line": 443,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "docstring",
+         "quote": "…A. J. Harper, *Forum Math. Pi* 8 (2020), e1, Sections 4.1–4.3, Key Propositions 1 and 2;…",
+         "annotation": "annotations/PaperLib/NumberTheory/Multiplicative/Random/CriticalChaosPillars.jsonl:3",
+         "relation": "exactMatch",
+         "work_role": "proves"
+        }
+       ]
+      }
+     ]
+    },
+    "Section|4.3": {
+     "kind": "Section",
+     "num": "4.3",
      "links": [
       {
        "module": "PaperLib.NumberTheory.Multiplicative.Random.CriticalChaosPillars",
@@ -28550,6 +29268,264 @@
     "Section|2": {
      "kind": "Section",
      "num": "2",
+     "links": [
+      {
+       "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs",
+       "declaration": "PaperLib.Metric.IsMetricBetween",
+       "file": "PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.lean",
+       "line": 114,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.jsonl:2",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs",
+       "declaration": "PaperLib.Metric.IsStrictMetricBetween",
+       "file": "PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.lean",
+       "line": 143,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.jsonl:2",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs",
+       "declaration": "PaperLib.Metric.isStrictMetricBetween_right_of_left",
+       "file": "PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.lean",
+       "line": 182,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.jsonl:2",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs",
+       "declaration": "PaperLib.Metric.isStrictMetricBetween_outer_of_left",
+       "file": "PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.lean",
+       "line": 209,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.jsonl:2",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs",
+       "declaration": "PaperLib.Metric.isMetricBetween_normedSpace_iff",
+       "file": "PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.lean",
+       "line": 233,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.jsonl:2",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs",
+       "declaration": "PaperLib.Metric.isStrictMetricBetween_normedSpace_iff",
+       "file": "PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.lean",
+       "line": 238,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.jsonl:2",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs",
+       "declaration": "PaperLib.MagnitudeHomology.EndpointProperChain",
+       "file": "PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.lean",
+       "line": 420,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.jsonl:2",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs",
+       "declaration": "PaperLib.MagnitudeHomology.properChainSigmaEndpointsEquiv",
+       "file": "PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.lean",
+       "line": 444,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.jsonl:2",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs",
+       "declaration": "PaperLib.MagnitudeHomology.dist_endpoints_le_rawChainLength",
+       "file": "PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.lean",
+       "line": 520,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.jsonl:2",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs",
+       "declaration": "PaperLib.MagnitudeHomology.ProperChain.length_pos",
+       "file": "PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.lean",
+       "line": 562,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.jsonl:2",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs",
+       "declaration": "PaperLib.MagnitudeHomology.EndpointProperChainOfLength",
+       "file": "PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.lean",
+       "line": 585,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.jsonl:2",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs",
+       "declaration": "PaperLib.MagnitudeHomology.properChainOfLengthSigmaEndpointsEquiv",
+       "file": "PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.lean",
+       "line": 688,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.jsonl:2",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs",
+       "declaration": "PaperLib.MagnitudeHomology.faceMap_faceMap_succ_of_le",
+       "file": "PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.lean",
+       "line": 965,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.jsonl:2",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs",
+       "declaration": "PaperLib.MagnitudeHomology.rawChainLength_faceMap_le",
+       "file": "PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.lean",
+       "line": 1062,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.jsonl:2",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      }
+     ]
+    },
+    "Section|3": {
+     "kind": "Section",
+     "num": "3",
      "links": [
       {
        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs",
@@ -31051,6 +32027,918 @@
     "Section|2": {
      "kind": "Section",
      "num": "2",
+     "links": [
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.anyBitChunkSatisfies",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 130,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.computableInPolyTime_anyBitChunkSatisfies",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 197,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.OutputPolyTimeEnumerableOn",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 256,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.OutputPolyTimeEnumerable",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 284,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.OutputSizePolyTimeEnumerableOn",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 315,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.OutputSizePolyTimeEnumerable",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 344,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.outputPolyTimeEnumerableOn_of_outputSizePolyTimeEnumerableOn",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 374,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.outputSizePolyTimeEnumerableOn_of_outputPolyTimeEnumerableOn_nodup",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 404,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.exists_polyTime_decider_of_finTM2_cutoff",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 423,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.exists_polyTime_decider_of_outputPolyTimeEnumerableOn",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 474,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.outputPolyTimeEnumerable_of_computableInPolyTime",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 499,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.outputPolyTimeEnumerable_empty",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 509,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.outputPolyTimeEnumerable_singleton",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 515,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.lzDecodeStep",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 311,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.lzDecodeStep_def",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 323,
+       "is_definition": false,
+       "decl_kind": "lemma",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.primrec_lzDecodeStep",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 334,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.lzPrefixDecode",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 379,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.lzPrefixDecode_def",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 385,
+       "is_definition": false,
+       "decl_kind": "lemma",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.primrec_lzPrefixDecode",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 392,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.lzPrefixMachine",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 550,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.lzPrefixMachine_def",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 554,
+       "is_definition": false,
+       "decl_kind": "lemma",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.mem_lzPrefixMachine_iff",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 559,
+       "is_definition": false,
+       "decl_kind": "lemma",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.isPrefixFreeMachine_lzPrefixMachine",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 564,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.PartialCombinatoryAlgebra",
+       "declaration": "PartialCombinatoryAlgebra.kleeneApp_def",
+       "file": "PaperLib/Computability/TypeTheory/PartialCombinatoryAlgebra.lean",
+       "line": 994,
+       "is_definition": false,
+       "decl_kind": "lemma",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/PartialCombinatoryAlgebra.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.PartialCombinatoryAlgebra",
+       "declaration": "PartialCombinatoryAlgebra.kleeneFirstPCA_app",
+       "file": "PaperLib/Computability/TypeTheory/PartialCombinatoryAlgebra.lean",
+       "line": 1122,
+       "is_definition": false,
+       "decl_kind": "lemma",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/PartialCombinatoryAlgebra.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      }
+     ]
+    },
+    "Section|3": {
+     "kind": "Section",
+     "num": "3",
+     "links": [
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.anyBitChunkSatisfies",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 130,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.computableInPolyTime_anyBitChunkSatisfies",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 197,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.OutputPolyTimeEnumerableOn",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 256,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.OutputPolyTimeEnumerable",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 284,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.OutputSizePolyTimeEnumerableOn",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 315,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.OutputSizePolyTimeEnumerable",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 344,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.outputPolyTimeEnumerableOn_of_outputSizePolyTimeEnumerableOn",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 374,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.outputSizePolyTimeEnumerableOn_of_outputPolyTimeEnumerableOn_nodup",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 404,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.exists_polyTime_decider_of_finTM2_cutoff",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 423,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.exists_polyTime_decider_of_outputPolyTimeEnumerableOn",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 474,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.outputPolyTimeEnumerable_of_computableInPolyTime",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 499,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.outputPolyTimeEnumerable_empty",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 509,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
+       "declaration": "Computability.outputPolyTimeEnumerable_singleton",
+       "file": "PaperLib/Computability/Complexity/OutputPolynomial/Basic.lean",
+       "line": 515,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/Complexity/OutputPolynomial/Basic.jsonl:1",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.lzDecodeStep",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 311,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.lzDecodeStep_def",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 323,
+       "is_definition": false,
+       "decl_kind": "lemma",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.primrec_lzDecodeStep",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 334,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.lzPrefixDecode",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 379,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.lzPrefixDecode_def",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 385,
+       "is_definition": false,
+       "decl_kind": "lemma",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.primrec_lzPrefixDecode",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 392,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.lzPrefixMachine",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 550,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.lzPrefixMachine_def",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 554,
+       "is_definition": false,
+       "decl_kind": "lemma",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.mem_lzPrefixMachine_iff",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 559,
+       "is_definition": false,
+       "decl_kind": "lemma",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding",
+       "declaration": "PaperLib.Computability.isPrefixFreeMachine_lzPrefixMachine",
+       "file": "PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean",
+       "line": 564,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-4 (Primrec, Partrec, and Encodable representations)",
+         "annotation": "annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.PartialCombinatoryAlgebra",
+       "declaration": "PartialCombinatoryAlgebra.kleeneApp_def",
+       "file": "PaperLib/Computability/TypeTheory/PartialCombinatoryAlgebra.lean",
+       "line": 994,
+       "is_definition": false,
+       "decl_kind": "lemma",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/PartialCombinatoryAlgebra.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.PartialCombinatoryAlgebra",
+       "declaration": "PartialCombinatoryAlgebra.kleeneFirstPCA_app",
+       "file": "PaperLib/Computability/TypeTheory/PartialCombinatoryAlgebra.lean",
+       "line": 1122,
+       "is_definition": false,
+       "decl_kind": "lemma",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/PartialCombinatoryAlgebra.jsonl:3",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      }
+     ]
+    },
+    "Section|4": {
+     "kind": "Section",
+     "num": "4",
      "links": [
       {
        "module": "PaperLib.Computability.Complexity.OutputPolynomial.Basic",
@@ -35723,6 +37611,846 @@
     "Section|2": {
      "kind": "Section",
      "num": "2",
+     "links": [
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.Proc.hasComm",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 149,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.StructCong.recUnfold_eq",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 388,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.StructCong.hasComm_eq",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 393,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.Step",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 430,
+       "is_definition": true,
+       "decl_kind": "inductive",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.StepN",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 458,
+       "is_definition": true,
+       "decl_kind": "inductive",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.LabeledStep",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 823,
+       "is_definition": true,
+       "decl_kind": "inductive",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.HasBoundContLink",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 904,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.BoundFwdCont",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 931,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.boundFwdCont_symm",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 945,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.boundFwdCont_of_structCong",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 956,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.LazyArrow",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 969,
+       "is_definition": true,
+       "decl_kind": "inductive",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.LazyStepAnn",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 979,
+       "is_definition": true,
+       "decl_kind": "inductive",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.LazyStep",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1020,
+       "is_definition": true,
+       "decl_kind": "inductive",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.LazyMultiStep",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1028,
+       "is_definition": true,
+       "decl_kind": "abbrev",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.LazyPlusStep",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1034,
+       "is_definition": true,
+       "decl_kind": "abbrev",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.LazyStepAnn.evalCtx",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1045,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.LazyStep.evalCtx_dot",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1052,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.LazyStep.struct",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1058,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.lazyPlusStep_to_lazyMultiStep",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1067,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.exists_step_nontrivial",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1131,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.exists_lazyStep_dot_nontrivial",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1148,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.exists_lazyStep_fwdPair_nontrivial",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1163,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.exists_not_lazyStepAnn_dot_of_step",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1176,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      }
+     ]
+    },
+    "Section|3": {
+     "kind": "Section",
+     "num": "3",
+     "links": [
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.Proc.hasComm",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 149,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.StructCong.recUnfold_eq",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 388,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.StructCong.hasComm_eq",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 393,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.Step",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 430,
+       "is_definition": true,
+       "decl_kind": "inductive",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.StepN",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 458,
+       "is_definition": true,
+       "decl_kind": "inductive",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.LabeledStep",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 823,
+       "is_definition": true,
+       "decl_kind": "inductive",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.HasBoundContLink",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 904,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.BoundFwdCont",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 931,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.boundFwdCont_symm",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 945,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.boundFwdCont_of_structCong",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 956,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.LazyArrow",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 969,
+       "is_definition": true,
+       "decl_kind": "inductive",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.LazyStepAnn",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 979,
+       "is_definition": true,
+       "decl_kind": "inductive",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.LazyStep",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1020,
+       "is_definition": true,
+       "decl_kind": "inductive",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.LazyMultiStep",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1028,
+       "is_definition": true,
+       "decl_kind": "abbrev",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.LazyPlusStep",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1034,
+       "is_definition": true,
+       "decl_kind": "abbrev",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.LazyStepAnn.evalCtx",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1045,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.LazyStep.evalCtx_dot",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1052,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.LazyStep.struct",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1058,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.lazyPlusStep_to_lazyMultiStep",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1067,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.exists_step_nontrivial",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1131,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.exists_lazyStep_dot_nontrivial",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1148,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.exists_lazyStep_fwdPair_nontrivial",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1163,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
+       "declaration": "APCP.exists_not_lazyStepAnn_dot_of_step",
+       "file": "PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.lean",
+       "line": 1176,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2--4",
+         "annotation": "annotations/PaperLib/Computability/TypeTheory/SessionType/APCP/Semantics.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      }
+     ]
+    },
+    "Section|4": {
+     "kind": "Section",
+     "num": "4",
      "links": [
       {
        "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics",
@@ -44288,6 +47016,930 @@
        ]
       }
      ]
+    },
+    "Section|2": {
+     "kind": "Section",
+     "num": "2",
+     "links": [
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.HomologicalComplex.groupRingReidemeisterTorsionClass",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 453,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.HomologicalComplex.groupRingReidemeisterTorsionClass_def",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 462,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.HomologicalComplex.novikovReidemeisterTorsionClass",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 470,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.HomologicalComplex.novikovReidemeisterTorsionClass_def",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 480,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.HomologicalComplex.groupRingReidemeisterTorsionClass_of_not_finite",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 495,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.HomologicalComplex.novikovReidemeisterTorsionClass_of_not_finite",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 502,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.HomologicalComplex.novikovSeriesReidemeisterTorsionClass",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 511,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.HomologicalComplex.novikovSeriesReidemeisterTorsionClass_def",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 523,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.HomologicalComplex.torsionClassOfAddMonoidAlgebra_groupRingReidemeisterTorsionClass",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 544,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.HomologicalComplex.novikovReidemeisterTorsionClass_eq_iff",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 558,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaProduct",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 583,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaProduct_def",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 586,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaProduct_one_left",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 590,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaProduct_one_right",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 594,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaProduct_zero_left",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 598,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaProduct_zero_right",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 602,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.map_torsionZetaProduct",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 606,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaProduct_mul_mul_comm",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 612,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.isUnit_torsionZetaProduct_iff",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 619,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaClass",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 625,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaClass_def",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 630,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaClass_eq_mul",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 634,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaClass_one_left",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 642,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaClass_one_right",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 647,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaClass_zero_left",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 652,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaClass_zero_right",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 656,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaClass_neg_left",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 660,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaClass_neg_right",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 665,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaClass_monomial_mul_left",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 670,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaClass_eq_zero_iff",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 675,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.isUnit_torsionZetaClass_iff",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 680,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.map_torsionZetaClass",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 688,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.algebraNorm_orbitZeta_liftClass",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 704,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.algebraNorm_torsionZetaProduct_orbitZeta",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 716,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaProduct_orbitZeta_eq_mul_eulerProduct",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 739,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaProduct_orbitZeta_returnMap_eq_mul_eulerProduct",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 754,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaProduct_orbitZeta_returnMap_eq_mul_eulerProduct_finrank",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 764,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.summable_trace_mul_pow_of_mem_posIdeal",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 781,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaProduct_exp_tsum_trace_aeval_charpolyRev",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 790,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.torsionZetaClass_exp_tsum_trace_aeval_charpolyRev",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 799,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.PartialAcyclicityExample.novikovTorsionClass",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 818,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.PartialAcyclicityExample.novikovTorsionClass_def",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 826,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.PartialAcyclicityExample.novikovTorsionClass_ne_zero",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 836,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.PartialAcyclicityExample.not_isUnit_novikovTorsionClass",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 841,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.PartialAcyclicityExample.ratProdDeckUnitsHom",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 846,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.PartialAcyclicityExample.ratProdDeckUnitsHom_apply",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 854,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.PartialAcyclicityExample.ratProdTorsionClass",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 876,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.PartialAcyclicityExample.ratProdTorsionClass_eq_mk",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 881,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.PartialAcyclicityExample.ratProdTorsionClass_ne_zero",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 888,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.PartialAcyclicityExample.not_isUnit_ratProdTorsionClass",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 893,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion",
+       "declaration": "PaperLib.NovikovSeries.PartialAcyclicityExample.exists_novikovTorsionClass_trichotomy",
+       "file": "PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.lean",
+       "line": 1008,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 1--2",
+         "annotation": "annotations/PaperLib/Algebra/Homology/ReidemeisterTorsion/NovikovTorsion.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      }
+     ]
     }
    }
   },
@@ -50338,6 +53990,120 @@
        ]
       }
      ]
+    },
+    "Section|3": {
+     "kind": "Section",
+     "num": "3",
+     "links": [
+      {
+       "module": "PaperLib.Dynamics.IntervalMap.LorenzMap.IntervalTranslation",
+       "declaration": "PaperLib.Dynamics.mem_Ico_cantorITMScale_or_cantorITM_mem",
+       "file": "PaperLib/Dynamics/IntervalMap/LorenzMap/IntervalTranslation.lean",
+       "line": 448,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3 (first-return renormalization on three-branch interval translation mappings)",
+         "annotation": "annotations/PaperLib/Dynamics/IntervalMap/LorenzMap/IntervalTranslation.jsonl:2",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Dynamics.IntervalMap.LorenzMap.IntervalTranslation",
+       "declaration": "PaperLib.Dynamics.cantorITMReturnStep",
+       "file": "PaperLib/Dynamics/IntervalMap/LorenzMap/IntervalTranslation.lean",
+       "line": 459,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3 (first-return renormalization on three-branch interval translation mappings)",
+         "annotation": "annotations/PaperLib/Dynamics/IntervalMap/LorenzMap/IntervalTranslation.jsonl:2",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Dynamics.IntervalMap.LorenzMap.IntervalTranslation",
+       "declaration": "PaperLib.Dynamics.cantorITMCumSteps",
+       "file": "PaperLib/Dynamics/IntervalMap/LorenzMap/IntervalTranslation.lean",
+       "line": 574,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3 (first-return renormalization on three-branch interval translation mappings)",
+         "annotation": "annotations/PaperLib/Dynamics/IntervalMap/LorenzMap/IntervalTranslation.jsonl:2",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Dynamics.IntervalMap.LorenzMap.IntervalTranslation",
+       "declaration": "PaperLib.Dynamics.cantorITM_iterate_mem_Ico_cantorITMScale_iff",
+       "file": "PaperLib/Dynamics/IntervalMap/LorenzMap/IntervalTranslation.lean",
+       "line": 658,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3 (first-return renormalization on three-branch interval translation mappings)",
+         "annotation": "annotations/PaperLib/Dynamics/IntervalMap/LorenzMap/IntervalTranslation.jsonl:2",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Dynamics.IntervalMap.LorenzMap.IntervalTranslation",
+       "declaration": "PaperLib.Dynamics.omegaLimit_cantorITM_subset_Icc_union_Icc",
+       "file": "PaperLib/Dynamics/IntervalMap/LorenzMap/IntervalTranslation.lean",
+       "line": 788,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3 (first-return renormalization on three-branch interval translation mappings)",
+         "annotation": "annotations/PaperLib/Dynamics/IntervalMap/LorenzMap/IntervalTranslation.jsonl:2",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.Dynamics.IntervalMap.LorenzMap.IntervalTranslation",
+       "declaration": "PaperLib.Dynamics.interior_omegaLimit_cantorITM_eq_empty",
+       "file": "PaperLib/Dynamics/IntervalMap/LorenzMap/IntervalTranslation.lean",
+       "line": 974,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3 (first-return renormalization on three-branch interval translation mappings)",
+         "annotation": "annotations/PaperLib/Dynamics/IntervalMap/LorenzMap/IntervalTranslation.jsonl:2",
+         "relation": "relatedMatch",
+         "work_role": "exposition"
+        }
+       ]
+      }
+     ]
     }
    }
   },
@@ -54402,30 +58168,6 @@
    "uri": "https://doi.org/10.1016/j.laa.2006.02.003",
    "annotations": 4,
    "items": {
-    "Equation|1": {
-     "kind": "Equation",
-     "num": "1",
-     "links": [
-      {
-       "module": "PaperLib.Combinatorics.SpectralGraph.CliqueSpectrum.WalkRadius",
-       "declaration": "PaperLib.SimpleGraph.adjSpectralRadius_pow_le_cliqueNum_vertexWalkCount",
-       "file": "PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/WalkRadius.lean",
-       "line": 980,
-       "is_definition": false,
-       "decl_kind": "theorem",
-       "role": "key",
-       "evidence": [
-        {
-         "evidence": "note",
-         "quote": "…Nikiforov's walk–spectral-radius inequality μ(G)^s ≤ ((ω(G)-1)/ω(G)) w_s(G) for all s ≥ 1 on nonempty finite simple graphs (Equation (1) in Bollobás–Nikiforov 2007).",
-         "annotation": "annotations/PaperLib/Combinatorics/SpectralGraph/CliqueSpectrum/WalkRadius.jsonl:3",
-         "relation": "exactMatch",
-         "work_role": "states"
-        }
-       ]
-      }
-     ]
-    },
     "Theorem|2": {
      "kind": "Theorem",
      "num": "2",
@@ -59055,6 +62797,132 @@
       }
      ]
     },
+    "Section|4": {
+     "kind": "Section",
+     "num": "4",
+     "links": [
+      {
+       "module": "PaperLib.NumericalAnalysis.SphericalDesign.UniversalOptimality",
+       "declaration": "Quadrature.hermiteInterp_sphericalGegenbauerCoeff_nonneg_of_isSharpConfiguration",
+       "file": "PaperLib/NumericalAnalysis/SphericalDesign/UniversalOptimality.lean",
+       "line": 1207,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "docstring",
+         "quote": "…Cohn and Kumar, *J. Amer. Math. Soc.* **20** (2007), no. 1, 99–148, Theorem 3.1 & Sections 3–6): for $d \\ge 1$, $m \\ge 1$, an $m$-sharp configuration $x : \\mathrm{Fin}\\,N \\to S^d$, and a function $f$ completely monotone on $(0, 4]$, t…",
+         "annotation": "annotations/PaperLib/NumericalAnalysis/SphericalDesign/UniversalOptimality.jsonl:2",
+         "relation": "exactMatch",
+         "work_role": "proves"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.NumericalAnalysis.SphericalDesign.UniversalOptimality",
+       "declaration": "Quadrature.hermiteInterp_sphericalGegenbauerCoeff_pos_of_isSharpConfiguration",
+       "file": "PaperLib/NumericalAnalysis/SphericalDesign/UniversalOptimality.lean",
+       "line": 1254,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "docstring",
+         "quote": "…Cohn and Kumar, *J. Amer. Math. Soc.* **20** (2007), no. 1, 99–148, Theorem 3.1 & Sections 3–6): for $d \\ge 1$, $m \\ge 2$, an $m$-sharp configuration $x : \\mathrm{Fin}\\,N \\to S^d$, and a function $f$ completely monotone on $(0, 4]$ wi…",
+         "annotation": "annotations/PaperLib/NumericalAnalysis/SphericalDesign/UniversalOptimality.jsonl:3",
+         "relation": "exactMatch",
+         "work_role": "proves"
+        }
+       ]
+      }
+     ]
+    },
+    "Section|5": {
+     "kind": "Section",
+     "num": "5",
+     "links": [
+      {
+       "module": "PaperLib.NumericalAnalysis.SphericalDesign.UniversalOptimality",
+       "declaration": "Quadrature.hermiteInterp_sphericalGegenbauerCoeff_nonneg_of_isSharpConfiguration",
+       "file": "PaperLib/NumericalAnalysis/SphericalDesign/UniversalOptimality.lean",
+       "line": 1207,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "docstring",
+         "quote": "…Cohn and Kumar, *J. Amer. Math. Soc.* **20** (2007), no. 1, 99–148, Theorem 3.1 & Sections 3–6): for $d \\ge 1$, $m \\ge 1$, an $m$-sharp configuration $x : \\mathrm{Fin}\\,N \\to S^d$, and a function $f$ completely monotone on $(0, 4]$, t…",
+         "annotation": "annotations/PaperLib/NumericalAnalysis/SphericalDesign/UniversalOptimality.jsonl:2",
+         "relation": "exactMatch",
+         "work_role": "proves"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.NumericalAnalysis.SphericalDesign.UniversalOptimality",
+       "declaration": "Quadrature.hermiteInterp_sphericalGegenbauerCoeff_pos_of_isSharpConfiguration",
+       "file": "PaperLib/NumericalAnalysis/SphericalDesign/UniversalOptimality.lean",
+       "line": 1254,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "docstring",
+         "quote": "…Cohn and Kumar, *J. Amer. Math. Soc.* **20** (2007), no. 1, 99–148, Theorem 3.1 & Sections 3–6): for $d \\ge 1$, $m \\ge 2$, an $m$-sharp configuration $x : \\mathrm{Fin}\\,N \\to S^d$, and a function $f$ completely monotone on $(0, 4]$ wi…",
+         "annotation": "annotations/PaperLib/NumericalAnalysis/SphericalDesign/UniversalOptimality.jsonl:3",
+         "relation": "exactMatch",
+         "work_role": "proves"
+        }
+       ]
+      }
+     ]
+    },
+    "Section|6": {
+     "kind": "Section",
+     "num": "6",
+     "links": [
+      {
+       "module": "PaperLib.NumericalAnalysis.SphericalDesign.UniversalOptimality",
+       "declaration": "Quadrature.hermiteInterp_sphericalGegenbauerCoeff_nonneg_of_isSharpConfiguration",
+       "file": "PaperLib/NumericalAnalysis/SphericalDesign/UniversalOptimality.lean",
+       "line": 1207,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "docstring",
+         "quote": "…Cohn and Kumar, *J. Amer. Math. Soc.* **20** (2007), no. 1, 99–148, Theorem 3.1 & Sections 3–6): for $d \\ge 1$, $m \\ge 1$, an $m$-sharp configuration $x : \\mathrm{Fin}\\,N \\to S^d$, and a function $f$ completely monotone on $(0, 4]$, t…",
+         "annotation": "annotations/PaperLib/NumericalAnalysis/SphericalDesign/UniversalOptimality.jsonl:2",
+         "relation": "exactMatch",
+         "work_role": "proves"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.NumericalAnalysis.SphericalDesign.UniversalOptimality",
+       "declaration": "Quadrature.hermiteInterp_sphericalGegenbauerCoeff_pos_of_isSharpConfiguration",
+       "file": "PaperLib/NumericalAnalysis/SphericalDesign/UniversalOptimality.lean",
+       "line": 1254,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "docstring",
+         "quote": "…Cohn and Kumar, *J. Amer. Math. Soc.* **20** (2007), no. 1, 99–148, Theorem 3.1 & Sections 3–6): for $d \\ge 1$, $m \\ge 2$, an $m$-sharp configuration $x : \\mathrm{Fin}\\,N \\to S^d$, and a function $f$ completely monotone on $(0, 4]$ wi…",
+         "annotation": "annotations/PaperLib/NumericalAnalysis/SphericalDesign/UniversalOptimality.jsonl:3",
+         "relation": "exactMatch",
+         "work_role": "proves"
+        }
+       ]
+      }
+     ]
+    },
     "Theorem|3.1": {
      "kind": "Theorem",
      "num": "3.1",
@@ -61550,6 +65418,372 @@
     "Section|2": {
      "kind": "Section",
      "num": "2",
+     "links": [
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.logBranchFactor",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 92,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.interiorContactTuples",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 167,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.mem_interiorContactTuples",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 173,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.mem_interiorContactTuples_iff_pos",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 179,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.finite_interiorContactTuples",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 193,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.interiorContactFinset",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 209,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.interiorContactFinset_eq_filter",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 217,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.mem_interiorContactFinset",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 226,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.coe_interiorContactFinset",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 242,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.mem_interiorContactFinset_iff_pos",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 249,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.coeff_prod_logBranchFactor",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 280,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.logMotivicZeta",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 374,
+       "is_definition": true,
+       "decl_kind": "def",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.coeff_logMotivicZeta",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 380,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.coeff_logMotivicZeta_of_pos",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 390,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.constantCoeff_logMotivicZeta",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 403,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.logMotivicZeta_zero_strata",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 416,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.denefLoeserDenominator_mul_logMotivicZeta",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 423,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.pow_sub_one_projective_mul_contact",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 496,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.prod_logBranchFactor_eq_sum_barycentric",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 678,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      },
+      {
+       "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",
+       "declaration": "PaperLib.PowerSeries.sum_barycentric_blowup_logBranchFactor",
+       "file": "PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.lean",
+       "line": 711,
+       "is_definition": false,
+       "decl_kind": "theorem",
+       "role": "support",
+       "evidence": [
+        {
+         "evidence": "title",
+         "quote": "Sections 2-3",
+         "annotation": "annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl:1",
+         "relation": "closeMatch",
+         "work_role": "states"
+        }
+       ]
+      }
+     ]
+    },
+    "Section|3": {
+     "kind": "Section",
+     "num": "3",
      "links": [
       {
        "module": "PaperLib.AlgebraicGeometry.Motives.MotivicIntegrationLogarithmic.MotivicZeta.ZetaSeries",

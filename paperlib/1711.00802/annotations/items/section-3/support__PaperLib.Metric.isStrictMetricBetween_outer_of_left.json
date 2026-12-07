@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Metric.isStrictMetricBetween_outer_of_left",
+        "module": "PaperLib.AlgebraicTopology.PersistentHomology.MagnitudeHomology.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Metric.isStrictMetricBetween_outer_of_left",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L209-L216"
+          },
+          "snippet": {
+            "line": 209,
+            "text": "theorem isStrictMetricBetween_outer_of_left {a b c d : X}\n    (habc : IsStrictMetricBetween a b c) (hacd : IsStrictMetricBetween a c d) :\n    IsStrictMetricBetween a b d := by"
+          }
+        }
+      }
+    }
+  ]
+}

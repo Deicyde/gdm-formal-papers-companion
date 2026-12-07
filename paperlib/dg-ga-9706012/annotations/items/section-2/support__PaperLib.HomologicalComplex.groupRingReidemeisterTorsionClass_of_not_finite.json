@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.HomologicalComplex.groupRingReidemeisterTorsionClass_of_not_finite",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.HomologicalComplex.groupRingReidemeisterTorsionClass_of_not_finite",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L495-L498"
+          },
+          "snippet": {
+            "line": 495,
+            "text": "theorem groupRingReidemeisterTorsionClass_of_not_finite (Q₀ : Type*) [CommRing Q₀]\n    [IsArtinianRing Q₀] [IsReduced Q₀] [Algebra (AddMonoidAlgebra R H) Q₀]\n    (hn : ¬{i | n i ≠ 0}.Finite) : groupRingReidemeisterTorsionClass C c Q₀ = 0 :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

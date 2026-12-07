@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.torsionZetaClass_monomial_mul_left",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.torsionZetaClass_monomial_mul_left",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L670-L672"
+          },
+          "snippet": {
+            "line": 670,
+            "text": "@[simp, grind =] theorem torsionZetaClass_monomial_mul_left (g : G) (τ ζ : S) :\n    torsionZetaClass m ((m g : S) * τ) ζ = torsionZetaClass m τ ζ := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "APCP.LazyPlusStep",
+        "module": "PaperLib.Computability.TypeTheory.SessionType.APCP.Semantics"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "APCP.LazyPlusStep",
+            "kind": "abbrev"
+          },
+          "destination": {
+            "fragment": "L1034-L1037"
+          },
+          "snippet": {
+            "line": 1034,
+            "text": "abbrev LazyPlusStep {Name : Type u} {Label : Type v} {RecVar : Type w}\n    [DecidableEq Name] [Infinite Name] [DecidableEq RecVar] :\n    Proc Name Label RecVar → Proc Name Label RecVar → Prop :=\n  Relation.TransGen LazyStep"
+          }
+        }
+      }
+    }
+  ]
+}

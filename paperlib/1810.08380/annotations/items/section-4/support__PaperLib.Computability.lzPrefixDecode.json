@@ -1,0 +1,28 @@
+{
+  "note": "GDM's annotation names the part as: “Sections 2-4 (Primrec, Partrec, and Encodable representations)” (annotations/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.jsonl, line 3) GDM relates the paper to it by relatedMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Computability.lzPrefixDecode",
+        "module": "PaperLib.Computability.KolmogorovComplexity.PrefixUniversalCoding"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Computability.lzPrefixDecode",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L379-L382",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Computability/KolmogorovComplexity/PrefixUniversalCoding.lean"
+          },
+          "snippet": {
+            "line": 379,
+            "text": "def lzPrefixDecode (u : List Bool) : Option (List Bool) :=\n  (unpairStrings u).bind fun kb ↦\n    (lzDecodeStep^[ofBits kb.1] (some ([], kb.2))).bind fun wr ↦\n      if wr.2.isEmpty then some wr.1.flatten else none",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

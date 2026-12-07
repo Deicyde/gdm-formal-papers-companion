@@ -4,20 +4,53 @@
   "note": "GDM's docstring says: “…Blackburn 2015, Construction 1).” (annotations/PaperLib/Combinatorics/Words/NonOverlappingCode.jsonl, line 5) GDM relates the paper to it by exactMatch.",
   "subject": [
     {
+      "type": "pdf",
+      "uri": "https://arxiv.org/pdf/1303.1026v3",
+      "version": "v3",
       "location": {
         "page": 6,
         "rect": [0.17756, 0.37879, 0.64161, 0.17172]
       },
       "title": "Construction 1",
+      "sha256": "4f22a6c2f995a8ea5c597eff8d8ab850daaa09fe9087c6672efbc9c94f4aba22",
+      "citation": {
+        "type": "article-journal",
+        "DOI": "10.1109/tit.2015.2456634",
+        "URL": "https://arxiv.org/abs/1303.1026v3",
+        "author": [
+          {
+            "family": "Blackburn",
+            "given": "Simon R."
+          }
+        ],
+        "container-title": "IEEE Transactions on Information Theory",
+        "id": "arxiv-1303.1026v3",
+        "issued": {
+          "date-parts": [
+            [2015]
+          ]
+        },
+        "title": "Non-Overlapping Codes"
+      },
+      "identifiers": {
+        "arxiv": "arXiv:1303.1026v3",
+        "openalex": "W1825683889"
+      },
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "construction-1@0"
+          "bytes": 157895,
+          "physical_page_count": 14,
+          "region": "construction-1@0",
+          "source_id": "arxiv-1303.1026v3"
         }
       }
     }
   ],
   "object": [
     {
+      "type": "lean",
+      "uri": "https://github.com/google-deepmind/formal-papers",
+      "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
       "location": {
         "declaration": "List.isNonOverlappingCode_blackburnCode",
         "module": "PaperLib.Combinatorics.Words.NonOverlappingCode"
@@ -26,14 +59,18 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "List.isNonOverlappingCode_blackburnCode"
+            "id": "List.isNonOverlappingCode_blackburnCode",
+            "kind": "theorem"
           },
           "destination": {
-            "fragment": "L535-L546"
+            "fragment": "L535-L546",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Combinatorics/Words/NonOverlappingCode.lean",
+            "resolution": "exact"
           },
           "snippet": {
             "line": 535,
-            "text": "theorem isNonOverlappingCode_blackburnCode {n k : ℕ} {I J : Finset α} {S : Finset (List α)}\n    (hk1 : 1 ≤ k) (hIJ : _root_.Disjoint I J)\n    (hS : ∀ s ∈ S, s.length = k ∧ ∀ a ∈ s, a ∈ I) :\n    IsNonOverlappingCode n (blackburnCode n k J S) := by"
+            "text": "theorem isNonOverlappingCode_blackburnCode {n k : ℕ} {I J : Finset α} {S : Finset (List α)}\n    (hk1 : 1 ≤ k) (hIJ : _root_.Disjoint I J)\n    (hS : ∀ s ∈ S, s.length = k ∧ ∀ a ∈ s, a ∈ I) :\n    IsNonOverlappingCode n (blackburnCode n k J S) := by",
+            "truncated": false
           }
         }
       }
@@ -45,6 +82,8 @@
         "physical": [6]
       },
       "provenance": {
+        "actor": "tool",
+        "confirmed_by_human": false,
         "method": "GDM PaperLib docstring; box by printed label (label)"
       }
     }

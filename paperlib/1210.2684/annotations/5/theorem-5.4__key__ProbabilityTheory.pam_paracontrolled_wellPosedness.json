@@ -27,17 +27,14 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "ProbabilityTheory.pam_paracontrolled_wellPosedness",
-            "kind": "theorem"
+            "id": "ProbabilityTheory.pam_paracontrolled_wellPosedness"
           },
           "destination": {
-            "fragment": "L503-L534",
-            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Probability/SingularSPDE/ParacontrolledCalculus.lean"
+            "fragment": "L503-L534"
           },
           "snippet": {
             "line": 503,
-            "text": "theorem pam_paracontrolled_wellPosedness {χ ϱ : EuclideanSpace ℝ (Fin 2) → ℝ}\n    (hLP : IsDyadicLPPartition 2 χ ϱ) {α T : ℝ} (hα_lo : 2 / 3 < α) (hα_hi : α < 1) (hT : 0 < T) :\n    ∃ S SSharp : TorusDistribution 2 → TorusDistribution 2 → TorusDistribution 2 →\n        ℝ → TorusDistribution 2,\n      (∀ u₀ ξ Ξ : TorusDistribution 2,\n        MemTorusBesovHolder χ ϱ α u₀ → IsPamEnhancedNoise χ ϱ α ξ Ξ →\n          IsPamMildSolution χ ϱ α T u₀ ξ Ξ (S u₀ ξ Ξ) (SSharp u₀ ξ Ξ) ∧\n          ∀ v vSharp : ℝ → TorusDistribution 2,\n            IsPamMildSolution χ ϱ α T u₀ ξ Ξ v vSharp →\n              Set.EqOn v (S u₀ ξ Ξ) (Set.Icc 0 T) ∧ Set.EqOn vSharp (SSharp u₀ ξ Ξ) (Set.Ioc 0 T)) ∧\n      (∀ R : ℝ, 0 < R → ∃ L : ℝ, 0 < L ∧ ∀ u₁ ξ₁ Ξ₁ u₂ ξ₂ Ξ₂ : TorusDistribution 2,\n        MemTorusBesovHolder χ ϱ α u₁ → IsPamEnhancedNoise χ ϱ α ξ₁ Ξ₁ →\n        MemTorusBesovHolder χ ϱ α u₂ → IsPamEnhancedNoise χ ϱ α ξ₂ Ξ₂ →\n        torusBesovNorm χ ϱ α u₁ ≤ R → torusBesovNorm χ ϱ (α - 2) ξ₁ ≤ R →\n  …",
-            "truncated": true
+            "text": "theorem pam_paracontrolled_wellPosedness {χ ϱ : EuclideanSpace ℝ (Fin 2) → ℝ}\n    (hLP : IsDyadicLPPartition 2 χ ϱ) {α T : ℝ} (hα_lo : 2 / 3 < α) (hα_hi : α < 1) (hT : 0 < T) :\n    ∃ S SSharp : TorusDistribution 2 → TorusDistribution 2 → TorusDistribution 2 →\n        ℝ → TorusDistribution 2,\n      (∀ u₀ ξ Ξ : TorusDistribution 2,\n        MemTorusBesovHolder χ ϱ α u₀ → IsPamEnhancedNoise χ ϱ α ξ Ξ →\n          IsPamMildSolution χ ϱ α T u₀ ξ Ξ (S u₀ ξ Ξ) (SSharp u₀ ξ Ξ) ∧\n          ∀ v vSharp : ℝ → TorusDistribution 2,\n            IsPamMildSolution χ ϱ α T u₀ ξ Ξ v vSharp →\n              Set.EqOn v (S u₀ ξ Ξ) (Set.Icc 0 T) ∧ Set.EqOn vSharp (SSharp u₀ ξ Ξ) (Set.Ioc 0 T)) ∧\n      (∀ R : ℝ, 0 < R → ∃ L : ℝ, 0 < L ∧ ∀ u₁ ξ₁ Ξ₁ u₂ ξ₂ Ξ₂ : TorusDistribution 2,\n        MemTorusBesovHolder χ ϱ α u₁ → IsPamEnhancedNoise χ ϱ α ξ₁ Ξ₁ →\n        MemTorusBesovHolder χ ϱ α u₂ → IsPamEnhancedNoise χ ϱ α ξ₂ Ξ₂ →\n        torusBesovNorm χ ϱ α u₁ ≤ R → torusBesovNorm χ ϱ (α - 2) ξ₁ ≤ R →\n  …"
           }
         }
       }
@@ -47,9 +44,6 @@
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
         "physical": [35]
-      },
-      "provenance": {
-        "method": "GDM PaperLib docstring; box by printed label (label)"
       }
     }
   }

@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Dynamics.cantorITM_iterate_mem_Ico_cantorITMScale_iff",
+        "module": "PaperLib.Dynamics.IntervalMap.LorenzMap.IntervalTranslation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Dynamics.cantorITM_iterate_mem_Ico_cantorITMScale_iff",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L658-L697"
+          },
+          "snippet": {
+            "line": 658,
+            "text": "theorem cantorITM_iterate_mem_Ico_cantorITMScale_iff {u : ℝ} (hu : u ∈ Ico 0 1) (n : ℕ) :\n    cantorITM^[n] (cantorITMScale * u) ∈ Ico 0 cantorITMScale ↔\n      ∃ k : ℕ, n = cantorITMCumSteps k u := by"
+          }
+        }
+      }
+    }
+  ]
+}

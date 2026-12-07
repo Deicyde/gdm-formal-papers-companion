@@ -1,9 +1,16 @@
 {
+  "id": "theorem-2",
+  "kind": "theorem",
   "status": "formalized",
   "subject": {
     "type": "pdf",
     "uri": "https://arxiv.org/pdf/1102.2670v1",
     "version": "v1",
+    "location": {
+      "page": 3,
+      "rect": [0.14379, 0.3771, 0.71242, 0.01684]
+    },
+    "title": "Theorem 2",
     "sha256": "64333d497159dbc0f554fbe93b4e9dc2db4866b03c54c166b94e1b05aacf718a",
     "citation": {
       "type": "manuscript",
@@ -39,6 +46,7 @@
       "org.mathlib-initiative.formal-companion.overlay": {
         "bytes": 233759,
         "physical_page_count": 13,
+        "region": "theorem-2@0",
         "source_id": "arxiv-1102.2670v1"
       }
     }
@@ -64,9 +72,13 @@
   },
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3]
+      },
       "provenance": {
         "actor": "tool",
-        "confirmed_by_human": false
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib docstring/location; box by printed label (label)"
       }
     }
   }

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's annotation names the part as: “Chapter 3, §§3.1–3.2” (annotations/PaperLib/LowDimTopology/Bordered/RefinedGrading.jsonl, line 4) GDM relates the paper to it by relatedMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.StrandsAlgebra.matchedSummandDifferential_eq_zero_of_le_one",
+        "module": "PaperLib.LowDimTopology.Bordered.RefinedGrading"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.StrandsAlgebra.matchedSummandDifferential_eq_zero_of_le_one",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L89-L97",
+            "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/LowDimTopology/Bordered/RefinedGrading.lean"
+          },
+          "snippet": {
+            "line": 89,
+            "text": "theorem matchedSummandDifferential_eq_zero_of_le_one {k : ℕ} (hk : k ≤ 1) :\n    matchedSummandDifferential R M k = 0 := by"
+          }
+        }
+      }
+    }
+  ]
+}

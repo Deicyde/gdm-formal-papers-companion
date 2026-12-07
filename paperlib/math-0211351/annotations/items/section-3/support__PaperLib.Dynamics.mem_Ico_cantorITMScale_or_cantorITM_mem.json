@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Dynamics.mem_Ico_cantorITMScale_or_cantorITM_mem",
+        "module": "PaperLib.Dynamics.IntervalMap.LorenzMap.IntervalTranslation"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Dynamics.mem_Ico_cantorITMScale_or_cantorITM_mem",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L448-L455"
+          },
+          "snippet": {
+            "line": 448,
+            "text": "theorem mem_Ico_cantorITMScale_or_cantorITM_mem {y : ℝ} (hy : y ∈ Ico 0 1) :\n    y ∈ Ico 0 cantorITMScale ∨ cantorITM y ∈ Ico 0 cantorITMScale := by"
+          }
+        }
+      }
+    }
+  ]
+}

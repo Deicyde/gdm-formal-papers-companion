@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.NovikovSeries.PartialAcyclicityExample.ratProdTorsionClass_eq_mk",
+        "module": "PaperLib.Algebra.Homology.ReidemeisterTorsion.NovikovTorsion"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.NovikovSeries.PartialAcyclicityExample.ratProdTorsionClass_eq_mk",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L881-L885"
+          },
+          "snippet": {
+            "line": 881,
+            "text": "theorem ratProdTorsionClass_eq_mk :\n    ratProdTorsionClass = TauCeti.TorsionClass.mk ratProdDeckUnitsHom (0, 2⁻¹) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

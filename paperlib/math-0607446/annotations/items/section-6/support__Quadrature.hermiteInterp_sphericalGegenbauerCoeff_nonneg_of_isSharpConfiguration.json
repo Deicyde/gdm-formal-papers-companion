@@ -1,0 +1,25 @@
+{
+  "note": "GDM's docstring says: “…Cohn and Kumar, *J. Amer. Math. Soc.* **20** (2007), no. 1, 99–148, Theorem 3.1 & Sections 3–6): for $d \\ge 1$, $m \\ge 1$, an $m$-sharp configuration $x : \\mathrm{Fin}\\,N \\to S^d$, and a function $f$ completely monotone on $(0, 4]$, t…” (annotations/PaperLib/NumericalAnalysis/SphericalDesign/UniversalOptimality.jsonl, line 2) GDM relates the paper to it by exactMatch.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Quadrature.hermiteInterp_sphericalGegenbauerCoeff_nonneg_of_isSharpConfiguration",
+        "module": "PaperLib.NumericalAnalysis.SphericalDesign.UniversalOptimality"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Quadrature.hermiteInterp_sphericalGegenbauerCoeff_nonneg_of_isSharpConfiguration"
+          },
+          "destination": {
+            "fragment": "L1207-L1245"
+          },
+          "snippet": {
+            "line": 1207,
+            "text": "theorem hermiteInterp_sphericalGegenbauerCoeff_nonneg_of_isSharpConfiguration\n    {d m N : ℕ} (hd : 1 ≤ d) (hm : 1 ≤ m) {x : Fin N → UnitSphere d}\n    (hx : IsSharpConfiguration d m x) {f : ℝ → ℝ}\n    (hf : TauCeti.CompletelyMonotoneOn f (Set.Ioc 0 4)) {p : ℝ[X]}\n    (hp_deg : p.natDegree ≤ 2 * m - 1)\n    (hp_val : ∀ t ∈ pairInnerProducts x, p.eval t = f (2 - 2 * t))\n    (hp_deriv : ∀ t ∈ pairInnerProducts x,\n      (Polynomial.derivative p).eval t =\n        derivWithin (fun u ↦ f (2 - 2 * u)) (Set.Ico (-1) 1) t)\n    {k : ℕ} (hk1 : 1 ≤ k) (hk2 : k ≤ 2 * m - 1) :\n    0 ≤ Polynomial.sphericalGegenbauerCoeff (d + 1) p k := by"
+          }
+        }
+      }
+    }
+  ]
+}

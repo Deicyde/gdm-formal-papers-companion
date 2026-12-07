@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "PaperLib.Algebra.Tropical.MarkedLineChain.natDegree_compCurvePoly",
+        "module": "PaperLib.Algebra.Tropical.WronskiPencil.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PaperLib.Algebra.Tropical.MarkedLineChain.natDegree_compCurvePoly",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L821-L836"
+          },
+          "snippet": {
+            "line": 821,
+            "text": "theorem natDegree_compCurvePoly [Nontrivial F] (C : MarkedLineChain F n k) (i : Fin (k + 1)) :\n    (C.compCurvePoly i).natDegree = #{j : Fin n | C.compIdx j ≤ i} := by"
+          }
+        }
+      }
+    }
+  ]
+}
