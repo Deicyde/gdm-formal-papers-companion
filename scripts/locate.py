@@ -221,12 +221,13 @@ class Document:
 
     # -- finders -------------------------------------------------------------------------
 
-    def theorem_like(self, kind: str, num: str) -> Placement | None:
+    def theorem_like(self, kind: str, num: str, prefix: str | None = None) -> Placement | None:
         # Only a heading with the same kind and number. A heading with the same number under another
         # kind is usually a different item in another version's numbering (GDM's "Corollary 1.2" of
-        # the journal version is not arXiv v1's "Theorem 1.2"), so it is left unplaced.
+        # the journal version is not arXiv v1's "Theorem 1.2"), so it is left unplaced. A `prefix` (`key` for
+        # `Key Proposition 2`) asks for the heading printed with it.
         num = _norm_num(num)
-        exact = [(i, h) for i, h in self.headings if h[0] == kind and h[1] == num]
+        exact = [(i, h) for i, h in self.headings if h[0] == kind and h[1] == num and prefix in (None, h[3])]
         method = "label"
         if not exact:
             return None
@@ -245,7 +246,7 @@ class Document:
         boxes, printed = [], None
         for (i, h), env in zip(chosen, envs):
             boxes.extend(self._boxes(env))
-            printed = printed or tags.label(h[0], h[1])
+            printed = printed or (f"{h[3].capitalize()} " if prefix and h[3] else "") + tags.label(h[0], h[1])
         return Placement(boxes, printed or tags.label(kind, num), method)
 
     def equation(self, num: str) -> Placement | None:
@@ -344,9 +345,9 @@ class Document:
                 inside = _is_section(row, self.body_height) == section
         return None
 
-    def place(self, kind: str, num: str) -> Placement | None:
+    def place(self, kind: str, num: str, prefix: str | None = None) -> Placement | None:
         if kind == tags.EQUATION:
             return self.equation(num)
         if kind == tags.SECTION:
             return self.section(num)
-        return self.theorem_like(kind, num)
+        return self.theorem_like(kind, num, prefix)

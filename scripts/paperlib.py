@@ -359,6 +359,15 @@ def attributed(text: str, works: dict[str, dict]) -> list[tuple[str, tuple[str, 
     return out
 
 
+_PREFIXED = re.compile(r"\b(Key|Main)\s+$")
+
+
+def prefix_at(flat: str, start: int) -> str:
+    """`key` when GDM writes `Key Proposition 2`, the word some papers print before a kind; else ``."""
+    m = _PREFIXED.search(flat[max(0, start - 6):start])
+    return m.group(1).lower() if m else ""
+
+
 _STATE: dict = {}
 
 
@@ -418,7 +427,7 @@ def one_file(job: tuple[str, list[tuple[int, dict]]]) -> tuple[list[dict], Count
             continue
         ref = f"{rel}:{lineno}"
         relation = a.get("relation")
-        found: list[tuple[str, tuple[str, str], str, str, list]] = []   # (arxiv, item, where, quote, decls)
+        found: list[tuple[str, tuple[str, str], str, str, list, str]] = []   # (arxiv, item, where, quote, decls, prefix)
         for ax, w in works.items():
             end = w["end"]
             for where, text in (("title", end.get("title")), ("location", (end.get("location") or {}).get("section"))):
@@ -426,15 +435,17 @@ def one_file(job: tuple[str, list[tuple[int, dict]]]) -> tuple[list[dict], Count
                     continue
                 for kind, num, _s, _e in tags.find(fold(text), sections=True, external=True):
                     if plausible(kind, num, fold(text), _e):
-                        found.append((ax, (kind, num), where, text, objs))
+                        found.append((ax, (kind, num), where, text, objs, prefix_at(fold(text), _s)))
         if a.get("note"):
+            flat = fold(re.sub(r"\s+", " ", a["note"]).strip())
             for ax, item, quote, _s in attributed(a["note"], works):
-                found.append((ax, item, "note", quote, objs))
+                found.append((ax, item, "note", quote, objs, prefix_at(flat, _s)))
         for module, d in objs:
             if d.doc:
+                flat = fold(re.sub(r"\s+", " ", d.doc).strip())
                 for ax, item, quote, _s in attributed(d.doc, works):
-                    found.append((ax, item, "docstring", quote, [(module, d)]))
-        for ax, item, where, quote, decls in found:
+                    found.append((ax, item, "docstring", quote, [(module, d)], prefix_at(flat, _s)))
+        for ax, item, where, quote, decls, prefix in found:
             counts[f"part.{where}"] += 1
             for module, d in decls:
                 if where == "docstring":
@@ -443,13 +454,13 @@ def one_file(job: tuple[str, list[tuple[int, dict]]]) -> tuple[list[dict], Count
                     mine = {i for x, i, _q, s in attributed(head, works) if x == ax and not tags.blocked(head[:s])}
                     key = item in mine and len(named | mine) <= 1
                 else:
-                    named = {i for x, i, _w, _q, _d in found if x == ax and _w == where}
+                    named = {i for x, i, _w, _q, _d, _p in found if x == ax and _w == where}
                     key = len(objs) == 1 and relation in ("exactMatch", "closeMatch") and len(named) == 1
                 if key and d.is_definition and item[0] in STATEMENT_KINDS:
                     key = False
                     counts["key.definition_demoted"] += 1
                 out.append({
-                    "arxiv": ax, "kind": item[0], "num": item[1],
+                    "arxiv": ax, "kind": item[0], "num": item[1], "prefix": prefix,
                     "module": module, "declaration": bare(d.full_name), "file": d.file,
                     "line": d.line, "is_definition": bool(d.is_definition), "decl_kind": d.kind,
                     "role": "key" if key else "support", "relation": relation, "work_role": works[ax]["end"].get("role"),
@@ -486,7 +497,10 @@ def extract(args) -> int:
             counts.update(c)
     by_work: dict[str, dict] = defaultdict(dict)
     for ln in links:
-        item = by_work[ln["arxiv"]].setdefault(f"{ln['kind']}|{ln['num']}", {"kind": ln["kind"], "num": ln["num"], "links": {}})
+        # `Key Proposition 2` and a plain `Proposition 2` are different items of a paper that prints both.
+        key = f"{ln['kind']}|{ln['num']}" + (f"|{ln['prefix']}" if ln["prefix"] else "")
+        item = by_work[ln["arxiv"]].setdefault(key, {"kind": ln["kind"], "num": ln["num"]}
+                                               | ({"prefix": ln["prefix"]} if ln["prefix"] else {}) | {"links": {}})
         have = item["links"].get(ln["declaration"])
         ev = {k: ln[k] for k in ("evidence", "quote", "annotation", "relation", "work_role")}
         if have is None:
@@ -572,19 +586,19 @@ def produce_one(items: dict, ax: str, pdf: Path, out: Path, fc: Path, fp: Path) 
     lines_cache: dict = {}
     records, report_items = [], []
     for key, it in sorted(work["items"].items(), key=lambda kv: (kv[1]["kind"], kv[1]["num"])):
-        kind, num = it["kind"], it["num"]
-        label = tags.label(kind, num)
+        kind, num, prefix = it["kind"], it["num"], it.get("prefix")
+        label = (f"{prefix.capitalize()} " if prefix else "") + tags.label(kind, num)
         has_key = any(l["role"] == "key" for l in it["links"])
         row = {"item": label, "key": sum(l["role"] == "key" for l in it["links"]),
                "support": sum(l["role"] != "key" for l in it["links"])}
-        place = doc.place(kind, num)
+        place = doc.place(kind, num, prefix)
         if not place or not place.boxes:
             row["placed"] = False
             report_items.append(row)
             continue
         row.update(placed=True, method=place.method, pages=sorted({b.page for b in place.boxes}))
         report_items.append(row)
-        iid = tags.item_id(kind, num)
+        iid = (f"{prefix}-" if prefix else "") + tags.item_id(kind, num)
         subject = []
         for n, box in enumerate(place.boxes):
             end = json.loads(json.dumps(pdf_end))
@@ -614,7 +628,7 @@ def produce_one(items: dict, ax: str, pdf: Path, out: Path, fc: Path, fp: Path) 
         subprocess.run(["rm", "-rf", str(ann)], check=True)
     by_section: dict[str, list[dict]] = defaultdict(list)
     for rec in records:
-        num = rec["id"].split("-", 1)[1]
+        num = rec["id"].rsplit("-", 1)[1]
         sec = num.split(".")[0] if "." in num else ("eq" if rec["kind"] == "equation" else "items")
         by_section[re.sub(r"[^0-9A-Za-z._-]", "-", sec) or "items"].append(rec)
     want: dict[str, dict] = {}
