@@ -8,17 +8,14 @@
     "bytes": 456546,
     "pages": 31
   },
-  "records": 4,
+  "records": 2,
   "items": [
     {
       "item": "Corollary 3.2",
       "key": 2,
       "support": 0,
-      "placed": true,
-      "method": "label",
-      "pages": [
-        7
-      ]
+      "failed_check": "Gives asymptotic formulas, linear in k_n with O(log n) and O(n^{1/2+eps}) errors, for the highest old slope and the highest classical slope",
+      "placed": false
     },
     {
       "item": "Theorem 3.1",
@@ -31,8 +28,12 @@
       ]
     }
   ],
-  "placed": 2,
+  "placed": 1,
   "linked": 2,
+  "left_out_by_check": {
+    "parts": 1,
+    "boxes": 0
+  },
   "key_items": 2,
-  "key_items_placed": 2
+  "key_items_placed": 1
 }

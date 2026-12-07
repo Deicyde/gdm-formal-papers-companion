@@ -8,7 +8,7 @@
     "bytes": 317252,
     "pages": 28
   },
-  "records": 6,
+  "records": 5,
   "items": [
     {
       "item": "Definition 1.2",
@@ -34,11 +34,8 @@
       "item": "Section 3",
       "key": 0,
       "support": 1,
-      "placed": true,
-      "method": "section heading",
-      "pages": [
-        25
-      ]
+      "failed_check": "Section 3 proves depth = findim = dell for commutative local Noetherian rings (Thm 3.1), extends it to scalar-local rings (Thm 3.2), with Remark 3.3 and…",
+      "placed": false
     },
     {
       "item": "Theorem 1.10",
@@ -51,8 +48,12 @@
       ]
     }
   ],
-  "placed": 4,
+  "placed": 3,
   "linked": 4,
+  "left_out_by_check": {
+    "parts": 1,
+    "boxes": 0
+  },
   "key_items": 1,
   "key_items_placed": 1
 }

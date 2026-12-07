@@ -8,7 +8,7 @@
     "bytes": 267247,
     "pages": 13
   },
-  "records": 27,
+  "records": 16,
   "items": [
     {
       "item": "Proposition 11",
@@ -24,11 +24,8 @@
       "item": "Proposition 2",
       "key": 0,
       "support": 11,
-      "placed": true,
-      "method": "label",
-      "pages": [
-        5
-      ]
+      "failed_check": "Group privacy: precomposing an (α,ε)-RDP mechanism with a 2^c-stable map gives (α/2^c, 3^c ε)-RDP when α ≥ 2^{c+1}",
+      "placed": false
     },
     {
       "item": "Proposition 3",
@@ -41,8 +38,12 @@
       ]
     }
   ],
-  "placed": 3,
+  "placed": 2,
   "linked": 3,
+  "left_out_by_check": {
+    "parts": 1,
+    "boxes": 0
+  },
   "key_items": 1,
   "key_items_placed": 1
 }

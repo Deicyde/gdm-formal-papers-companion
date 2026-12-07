@@ -1,8 +1,16 @@
 {
+  "id": "section-2",
+  "kind": "section",
+  "note": "GDM's annotation names the part as: “Section 2, Proposition 2.3” (annotations/PaperLib/Algebra/ClusterAlgebra/Generalized.jsonl, line 6) GDM relates the paper to it by exactMatch.",
   "subject": {
     "type": "pdf",
     "uri": "https://arxiv.org/pdf/1409.5967v3",
     "version": "v3",
+    "location": {
+      "page": 2,
+      "rect": [0.2037, 0.52694, 0.59259, 0.01599]
+    },
+    "title": "Section 2",
     "sha256": "e64ed2c60b1da4f3e15f4b902d2bba967d8644dcef00e8d21a831a572a6535b7",
     "citation": {
       "type": "article-journal",
@@ -31,6 +39,7 @@
       "org.mathlib-initiative.formal-companion.overlay": {
         "bytes": 215822,
         "physical_page_count": 15,
+        "region": "section-2@0",
         "source_id": "arxiv-1409.5967v3"
       }
     }
@@ -54,9 +63,13 @@
   },
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2]
+      },
       "provenance": {
         "actor": "tool",
-        "confirmed_by_human": false
+        "confirmed_by_human": false,
+        "method": "GDM PaperLib title; box by printed label (section heading)"
       }
     }
   }

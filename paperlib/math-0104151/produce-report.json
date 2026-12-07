@@ -8,17 +8,14 @@
     "bytes": 415477,
     "pages": 33
   },
-  "records": 83,
+  "records": 71,
   "items": [
     {
       "item": "Definition 2.1",
       "key": 0,
       "support": 3,
-      "placed": true,
-      "method": "label",
-      "pages": [
-        5
-      ]
+      "failed_check": "Defines an exchange pattern: a family of monomials M_j(t) of form (2.3) on the n-regular tree satisfying axioms (2.4)-(2.7)",
+      "placed": false
     },
     {
       "item": "Definition 2.2",
@@ -60,31 +57,22 @@
       "item": "(2.3)",
       "key": 0,
       "support": 3,
-      "placed": true,
-      "method": "equation number",
-      "pages": [
-        5
-      ]
+      "failed_check": "Shape of an exchange monomial: a coefficient p_j(t) in the coefficient group times a monomial in the cluster variables with nonnegative exponents",
+      "placed": false
     },
     {
       "item": "(2.4)",
       "key": 0,
       "support": 3,
-      "placed": true,
-      "method": "equation number",
-      "pages": [
-        5
-      ]
+      "failed_check": "Exchange-pattern axiom: the monomial M_j(t) does not contain the exchanged variable x_j",
+      "placed": false
     },
     {
       "item": "(2.5)",
       "key": 0,
       "support": 3,
-      "placed": true,
-      "method": "equation number",
-      "pages": [
-        5
-      ]
+      "failed_check": "Exchange-pattern axiom: across a j-edge, no variable x_i divides both exchange monomials M_j(t1) and M_j(t2)",
+      "placed": false
     },
     {
       "item": "Example 2.2",
@@ -149,8 +137,12 @@
       ]
     }
   ],
-  "placed": 12,
+  "placed": 8,
   "linked": 15,
+  "left_out_by_check": {
+    "parts": 4,
+    "boxes": 0
+  },
   "key_items": 0,
   "key_items_placed": 0
 }

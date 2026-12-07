@@ -8,17 +8,14 @@
     "bytes": 395846,
     "pages": 47
   },
-  "records": 28,
+  "records": 14,
   "items": [
     {
       "item": "Section 2",
       "key": 0,
       "support": 14,
-      "placed": true,
-      "method": "section heading",
-      "pages": [
-        3
-      ]
+      "failed_check": "Heading of Section 2 (pp.3-9). The section covers sizes on monoidal categories, zeta functions, Möbius inversion and magnitude, metric spaces as [0,inf]-categories, generalized rational functions…",
+      "placed": false
     },
     {
       "item": "Section 3",
@@ -31,8 +28,12 @@
       ]
     }
   ],
-  "placed": 2,
+  "placed": 1,
   "linked": 2,
+  "left_out_by_check": {
+    "parts": 1,
+    "boxes": 0
+  },
   "key_items": 0,
   "key_items_placed": 0
 }

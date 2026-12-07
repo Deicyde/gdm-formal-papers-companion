@@ -8,17 +8,14 @@
     "bytes": 511883,
     "pages": 17
   },
-  "records": 75,
+  "records": 25,
   "items": [
     {
       "item": "Section 2",
       "key": 0,
       "support": 25,
-      "placed": true,
-      "method": "section heading",
-      "pages": [
-        2
-      ]
+      "failed_check": "The running header at the top of page 2: the page number 2 and the paper's title",
+      "placed": false
     },
     {
       "item": "Section 3",
@@ -34,15 +31,16 @@
       "item": "Section 4",
       "key": 0,
       "support": 25,
-      "placed": true,
-      "method": "section heading",
-      "pages": [
-        4
-      ]
+      "failed_check": "The running header at the top of page 4: the page number and the title",
+      "placed": false
     }
   ],
-  "placed": 3,
+  "placed": 1,
   "linked": 3,
+  "left_out_by_check": {
+    "parts": 2,
+    "boxes": 0
+  },
   "key_items": 0,
   "key_items_placed": 0
 }

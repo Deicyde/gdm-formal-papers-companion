@@ -8,17 +8,14 @@
     "bytes": 648547,
     "pages": 51
   },
-  "records": 2,
+  "records": 1,
   "items": [
     {
       "item": "(34)",
       "key": 0,
       "support": 1,
-      "placed": true,
-      "method": "equation number",
-      "pages": [
-        11
-      ]
+      "failed_check": "The last lines of equation (34) in subsection 5.1.2: a piecewise formula, written with restr indicators, for the convolution of two rectangle functions",
+      "placed": false
     },
     {
       "item": "Section 8",
@@ -31,8 +28,12 @@
       ]
     }
   ],
-  "placed": 2,
+  "placed": 1,
   "linked": 2,
+  "left_out_by_check": {
+    "parts": 1,
+    "boxes": 0
+  },
   "key_items": 0,
   "key_items_placed": 0
 }

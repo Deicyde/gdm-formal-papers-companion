@@ -40,14 +40,14 @@ the arXiv year when GDM gives none). These rules still let in a few labels from 
 for 1904.09167 are from Gfrerer and Outrata's 2022 paper, and Theorem 6.1 under math/0005038 is from Krammer's
 paper of the same title, which a docstring cites right after Bigelow's. Only 1904.09167's Definition 3.1 was
 boxed, and the check left it out. The parts are read at formal-papers `642cfe616` and listed with their GDM
-quotes in `data/paperlib-items.json`: 706 parts of 328 papers. The 265 papers here are those whose latest arXiv
-version prints at least one of the parts under GDM's label.
+quotes in `data/paperlib-items.json`: 706 parts of 328 papers.
 
 A box is placed where the paper's latest arXiv version prints GDM's label, but that version can print it over
 another statement, for instance when GDM numbered from the journal version. Claude agents then read each of the
 537 placed parts against GDM's text and the Lean statements, twice, and a third reading tried to refute each
 failure. `data/paperlib-check.json` gives each part's verdict, with the PDF, boxes and links that were read; the
-73 parts and 2 boxes that failed are left out. No person has reviewed the check.
+73 parts and 2 boxes that failed are left out. No person has reviewed the check. The 236 papers here are those
+that keep at least one placed part.
 
 ## Rebuilding
 

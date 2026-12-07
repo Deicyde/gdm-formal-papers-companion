@@ -8,17 +8,14 @@
     "bytes": 232978,
     "pages": 19
   },
-  "records": 69,
+  "records": 23,
   "items": [
     {
       "item": "Section 2",
       "key": 0,
       "support": 23,
-      "placed": true,
-      "method": "section heading",
-      "pages": [
-        2
-      ]
+      "failed_check": "The heading of Section 2 (pages 2–3). The section describes Milner's cyclic scheduler in prose, gives the partial schedulers as recursive APCP terms, explains informally that…",
+      "placed": false
     },
     {
       "item": "Section 3",
@@ -34,15 +31,16 @@
       "item": "Section 4",
       "key": 0,
       "support": 23,
-      "placed": true,
-      "method": "section heading",
-      "pages": [
-        14
-      ]
+      "failed_check": "The heading of Section 4 on page 14. Section 4.1 types Milner's scheduler in APCP",
+      "placed": false
     }
   ],
-  "placed": 3,
+  "placed": 1,
   "linked": 3,
+  "left_out_by_check": {
+    "parts": 2,
+    "boxes": 0
+  },
   "key_items": 0,
   "key_items_placed": 0
 }

@@ -8,27 +8,21 @@
     "bytes": 676377,
     "pages": 60
   },
-  "records": 34,
+  "records": 29,
   "items": [
     {
       "item": "Conjecture 6.11",
       "key": 0,
       "support": 2,
-      "placed": true,
-      "method": "label",
-      "pages": [
-        26
-      ]
+      "failed_check": "Conjectures that, when the F-polynomial is not identically 1, the g-vector is given by a ratio of tropical evaluations of F, formula (6.30)",
+      "placed": false
     },
     {
       "item": "Definition 2.1",
       "key": 0,
       "support": 3,
-      "placed": true,
-      "method": "label",
-      "pages": [
-        5
-      ]
+      "failed_check": "Defines the universal semifield Q_sf(u_1..u_l) of subtraction-free rational functions and notes its universality for subtraction-free identities",
+      "placed": false
     },
     {
       "item": "Definition 5.3",
@@ -141,8 +135,12 @@
       ]
     }
   ],
-  "placed": 10,
+  "placed": 8,
   "linked": 15,
+  "left_out_by_check": {
+    "parts": 2,
+    "boxes": 0
+  },
   "key_items": 1,
   "key_items_placed": 1
 }

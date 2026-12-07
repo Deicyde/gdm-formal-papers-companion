@@ -1,10 +1,16 @@
 {
+  "id": "section-3",
   "kind": "section",
   "note": "GDM's annotation names the part as: “Sections 2-3” (annotations/PaperLib/AlgebraicTopology/PersistentHomology/MagnitudeHomology/Defs.jsonl, line 2) GDM relates the paper to it by closeMatch.",
   "subject": {
     "type": "pdf",
     "uri": "https://arxiv.org/pdf/1711.00802v4",
     "version": "v4",
+    "location": {
+      "page": 9,
+      "rect": [0.18301, 0.6431, 0.61983, 0.01936]
+    },
+    "title": "Section 3",
     "sha256": "d3b6dd80112c6217dc5f34075be10b4297d76d462c3f12d41f084dc74872352f",
     "citation": {
       "type": "article-journal",
@@ -37,6 +43,7 @@
       "org.mathlib-initiative.formal-companion.overlay": {
         "bytes": 395846,
         "physical_page_count": 47,
+        "region": "section-3@0",
         "source_id": "arxiv-1711.00802v4"
       }
     }
@@ -60,6 +67,9 @@
   },
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9]
+      },
       "provenance": {
         "actor": "tool",
         "confirmed_by_human": false,

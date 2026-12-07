@@ -1,10 +1,16 @@
 {
+  "id": "lemma-4.1",
   "kind": "lemma",
   "status": "formalized",
   "subject": {
     "type": "pdf",
     "uri": "https://arxiv.org/pdf/2408.11927v1",
     "version": "v1",
+    "location": {
+      "page": 5,
+      "rect": [0.2037, 0.57155, 0.59259, 0.0404]
+    },
+    "title": "Lemma 4.1",
     "sha256": "79b548eed5e19930cc0ba5867865a53a1faa3115806a57a06c7fc7037f17687d",
     "citation": {
       "type": "article-journal",
@@ -33,6 +39,7 @@
       "org.mathlib-initiative.formal-companion.overlay": {
         "bytes": 232107,
         "physical_page_count": 19,
+        "region": "lemma-4.1@0",
         "source_id": "arxiv-2408.11927v1"
       }
     }
@@ -47,13 +54,20 @@
           "kind": "theorem"
         },
         "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/NumericalAnalysis/FiniteElement/WeakGalerkin/BubbleStability.lean",
           "resolution": "exact"
+        },
+        "snippet": {
+          "truncated": false
         }
       }
     }
   },
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
       "provenance": {
         "actor": "tool",
         "confirmed_by_human": false

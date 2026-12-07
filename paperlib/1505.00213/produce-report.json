@@ -8,17 +8,14 @@
     "bytes": 1300710,
     "pages": 87
   },
-  "records": 4,
+  "records": 2,
   "items": [
     {
       "item": "Definition 5.1",
       "key": 0,
       "support": 1,
-      "placed": true,
-      "method": "label",
-      "pages": [
-        41
-      ]
+      "failed_check": "Defines the category 2^n_+: the cube category with an extra object * (a second copy of the terminal object) and its Hom sets",
+      "placed": false
     },
     {
       "item": "Definition 5.17",
@@ -40,11 +37,8 @@
       "item": "Proposition 6.1",
       "key": 0,
       "support": 1,
-      "placed": true,
-      "method": "label",
-      "pages": [
-        51
-      ]
+      "failed_check": "For a spatial refinement of a cube functor into the Burnside category, the homotopy colimit has a CW structure with cells indexed by the generators, and…",
+      "placed": false
     },
     {
       "item": "Section 5.2",
@@ -57,8 +51,12 @@
       ]
     }
   ],
-  "placed": 4,
+  "placed": 2,
   "linked": 5,
+  "left_out_by_check": {
+    "parts": 2,
+    "boxes": 0
+  },
   "key_items": 1,
   "key_items_placed": 1
 }

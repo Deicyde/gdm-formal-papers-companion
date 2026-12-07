@@ -8,7 +8,7 @@
     "bytes": 441503,
     "pages": 29
   },
-  "records": 10,
+  "records": 9,
   "items": [
     {
       "item": "Corollary 5.3",
@@ -24,11 +24,8 @@
       "item": "Corollary 6.21",
       "key": 1,
       "support": 0,
-      "placed": true,
-      "method": "label",
-      "pages": [
-        27
-      ]
+      "failed_check": "For every residue field in the list of Proposition 6.20, no existential formula defines the valuation ideal in any equicharacteristic henselian valued field with that residue…",
+      "placed": false
     },
     {
       "item": "Proposition 5.1",
@@ -47,8 +44,12 @@
       ]
     }
   ],
-  "placed": 3,
+  "placed": 2,
   "linked": 4,
+  "left_out_by_check": {
+    "parts": 1,
+    "boxes": 0
+  },
   "key_items": 2,
-  "key_items_placed": 2
+  "key_items_placed": 1
 }

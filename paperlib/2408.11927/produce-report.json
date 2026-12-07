@@ -8,7 +8,7 @@
     "bytes": 232107,
     "pages": 19
   },
-  "records": 19,
+  "records": 18,
   "items": [
     {
       "item": "Lemma 4.1",
@@ -24,15 +24,16 @@
       "item": "Lemma 4.2",
       "key": 1,
       "support": 0,
-      "placed": true,
-      "method": "label",
-      "pages": [
-        6
-      ]
+      "failed_check": "An auxiliary L2 bound (4.7): the lifted edge test function phi satisfies ||phi||_T^2 <= C h_T times the integral over the edge of ((v_b - v_0)n)^2.",
+      "placed": false
     }
   ],
-  "placed": 2,
+  "placed": 1,
   "linked": 2,
+  "left_out_by_check": {
+    "parts": 1,
+    "boxes": 0
+  },
   "key_items": 2,
-  "key_items_placed": 2
+  "key_items_placed": 1
 }

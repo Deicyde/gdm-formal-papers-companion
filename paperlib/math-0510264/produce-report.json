@@ -8,7 +8,7 @@
     "bytes": 418443,
     "pages": 43
   },
-  "records": 75,
+  "records": 73,
   "items": [
     {
       "item": "Definition 26",
@@ -34,21 +34,15 @@
       "item": "(6)",
       "key": 0,
       "support": 1,
-      "placed": true,
-      "method": "equation number",
-      "pages": [
-        11
-      ]
+      "failed_check": "Defines the pairwise cross-influence: the largest, over two distinct functions, of the smaller of their influences at coordinate i.",
+      "placed": false
     },
     {
       "item": "(7)",
       "key": 0,
       "support": 1,
-      "placed": true,
-      "method": "equation number",
-      "pages": [
-        11
-      ]
+      "failed_check": "Defines the t-cross influence: the largest, over t distinct functions, of the smallest of their ordinary influences at i.",
+      "placed": false
     },
     {
       "item": "Lemma 10",
@@ -391,8 +385,12 @@
       ]
     }
   ],
-  "placed": 38,
+  "placed": 36,
   "linked": 38,
+  "left_out_by_check": {
+    "parts": 2,
+    "boxes": 0
+  },
   "key_items": 9,
   "key_items_placed": 9
 }

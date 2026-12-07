@@ -8,17 +8,14 @@
     "bytes": 665669,
     "pages": 42
   },
-  "records": 4,
+  "records": 3,
   "items": [
     {
       "item": "Lemma 2.2",
       "key": 1,
       "support": 0,
-      "placed": true,
-      "method": "label",
-      "pages": [
-        8
-      ]
+      "failed_check": "An arithmetic lemma, a variant of the Frobenius coin problem: if all multiples of n1 are allowed and only boundedly many of each other n_i, the…",
+      "placed": false
     },
     {
       "item": "Lemma 2.3",
@@ -47,8 +44,12 @@
       ]
     }
   ],
-  "placed": 3,
+  "placed": 2,
   "linked": 4,
+  "left_out_by_check": {
+    "parts": 1,
+    "boxes": 0
+  },
   "key_items": 2,
-  "key_items_placed": 2
+  "key_items_placed": 1
 }

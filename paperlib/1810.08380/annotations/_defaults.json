@@ -1,9 +1,15 @@
 {
+  "id": "section-3",
   "kind": "section",
   "subject": {
     "type": "pdf",
     "uri": "https://arxiv.org/pdf/1810.08380v3",
     "version": "v3",
+    "location": {
+      "page": 4,
+      "rect": [0.17713, 0.39065, 0.67601, 0.01585]
+    },
+    "title": "Section 3",
     "sha256": "373f2487c9baaf6bc26a53293eb38ab98513ba5c5dac5a05d0f9fe5ed2e81b64",
     "citation": {
       "type": "paper-conference",
@@ -33,6 +39,7 @@
       "org.mathlib-initiative.formal-companion.overlay": {
         "bytes": 511883,
         "physical_page_count": 17,
+        "region": "section-3@0",
         "source_id": "arxiv-1810.08380v3"
       }
     }
@@ -52,6 +59,9 @@
   },
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
       "provenance": {
         "actor": "tool",
         "confirmed_by_human": false,

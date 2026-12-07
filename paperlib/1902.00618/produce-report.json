@@ -8,7 +8,7 @@
     "bytes": 962188,
     "pages": 27
   },
-  "records": 3,
+  "records": 1,
   "items": [
     {
       "item": "Definition 14",
@@ -25,23 +25,15 @@
       "item": "Proposition 18",
       "key": 0,
       "support": 1,
-      "placed": true,
-      "method": "label",
-      "pages": [
-        9,
-        20
-      ]
+      "failed_check": "First-order necessary condition: at a local minimax point of a C^1 function both partial gradients vanish (p. 9, restated in the appendix on p. 20)",
+      "placed": false
     },
     {
       "item": "Proposition 19",
       "key": 0,
       "support": 1,
-      "placed": true,
-      "method": "label",
-      "pages": [
-        9,
-        21
-      ]
+      "failed_check": "Second-order necessary condition: at a local minimax point ∇²yy f ⪯ 0, and if ∇²yy f ≺ 0 the Schur complement (4) is ⪰ 0…",
+      "placed": false
     },
     {
       "item": "Theorem 17",
@@ -50,8 +42,12 @@
       "placed": false
     }
   ],
-  "placed": 3,
+  "placed": 1,
   "linked": 4,
+  "left_out_by_check": {
+    "parts": 2,
+    "boxes": 0
+  },
   "key_items": 2,
   "key_items_placed": 1
 }

@@ -8,27 +8,21 @@
     "bytes": 523057,
     "pages": 50
   },
-  "records": 16,
+  "records": 4,
   "items": [
     {
       "item": "(2.1)",
       "key": 0,
       "support": 4,
-      "placed": true,
-      "method": "equation number",
-      "pages": [
-        14
-      ]
+      "failed_check": "Equation (2.1), p. 14: choice of a map p* from N to M° restricting to p*_1 on N_uf and lifting p*_2",
+      "placed": false
     },
     {
       "item": "(2.2)",
       "key": 0,
       "support": 4,
-      "placed": true,
-      "method": "equation number",
-      "pages": [
-        15
-      ]
+      "failed_check": "Equation (2.2), p. 15: identification of the seed tori X_s and A_s with split tori via cluster coordinates",
+      "placed": false
     },
     {
       "item": "(2.3)",
@@ -44,21 +38,15 @@
       "item": "(2.4)",
       "key": 0,
       "support": 2,
-      "placed": true,
-      "method": "equation number",
-      "pages": [
-        16
-      ]
+      "failed_check": "Equation (2.4), p. 16: mutation rule for the exchange matrix ε_ij under seed mutation at k.",
+      "placed": false
     },
     {
       "item": "(2.5)",
       "key": 0,
       "support": 2,
-      "placed": true,
-      "method": "equation number",
-      "pages": [
-        16
-      ]
+      "failed_check": "Equation (2.5), p. 16: X-side birational mutation, pullback of characters z^n for n in N.",
+      "placed": false
     },
     {
       "item": "Section 2.1",
@@ -67,8 +55,12 @@
       "placed": false
     }
   ],
-  "placed": 5,
+  "placed": 1,
   "linked": 6,
+  "left_out_by_check": {
+    "parts": 4,
+    "boxes": 0
+  },
   "key_items": 0,
   "key_items_placed": 0
 }

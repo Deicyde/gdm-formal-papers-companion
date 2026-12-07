@@ -38,8 +38,12 @@
     "type": "lean",
     "uri": "https://github.com/google-deepmind/formal-papers",
     "version": "642cfe616ff9cac7357068d0bb3f4043ef4a7be6",
+    "role": "support",
     "extensions": {
       "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
         "destination": {
           "resolution": "exact"
         },

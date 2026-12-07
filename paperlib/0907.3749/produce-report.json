@@ -8,17 +8,14 @@
     "bytes": 770939,
     "pages": 75
   },
-  "records": 4,
+  "records": 3,
   "items": [
     {
       "item": "(5.2)",
       "key": 0,
       "support": 1,
-      "placed": true,
-      "method": "equation number",
-      "pages": [
-        52
-      ]
+      "failed_check": "Equation (5.2), p. 52: definition of the (k,a)-generalized Fourier transform as a phase factor times Ω_{k,a} at γ_{iπ/2}",
+      "placed": false
     },
     {
       "item": "Theorem 5.1",
@@ -41,8 +38,12 @@
       ]
     }
   ],
-  "placed": 3,
+  "placed": 2,
   "linked": 3,
+  "left_out_by_check": {
+    "parts": 1,
+    "boxes": 0
+  },
   "key_items": 0,
   "key_items_placed": 0
 }

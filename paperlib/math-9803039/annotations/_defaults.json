@@ -1,10 +1,16 @@
 {
+  "id": "section-3",
   "kind": "section",
   "note": "GDM's annotation names the part as: “Sections 2-3” (annotations/PaperLib/AlgebraicGeometry/Motives/MotivicIntegrationLogarithmic/MotivicZeta/ZetaSeries.jsonl, line 1) GDM relates the paper to it by closeMatch.",
   "subject": {
     "type": "pdf",
     "uri": "https://arxiv.org/pdf/math/9803039v1",
     "version": "v1",
+    "location": {
+      "page": 7,
+      "rect": [0.12963, 0.27441, 0.70153, 0.01684]
+    },
+    "title": "Section 3",
     "sha256": "b2374c2309126c184cbb6b7b82e4510b2cde9ff3d985325cd1dddd826f392613",
     "citation": {
       "type": "article-journal",
@@ -37,6 +43,7 @@
       "org.mathlib-initiative.formal-companion.overlay": {
         "bytes": 281907,
         "physical_page_count": 27,
+        "region": "section-3@0",
         "source_id": "arxiv-math-9803039v1"
       }
     }
@@ -60,6 +67,9 @@
   },
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7]
+      },
       "provenance": {
         "actor": "tool",
         "confirmed_by_human": false,

@@ -8,7 +8,7 @@
     "bytes": 238010,
     "pages": 24
   },
-  "records": 38,
+  "records": 30,
   "items": [
     {
       "item": "Corollary 2.5",
@@ -30,11 +30,8 @@
       "item": "Proposition 2.3",
       "key": 0,
       "support": 4,
-      "placed": true,
-      "method": "label",
-      "pages": [
-        13
-      ]
+      "failed_check": "Proposition 2.3, p. 13: for an adelically normed space, three conditions are equivalent: the O_K-module is a lattice, the small elements are finite, the filtration by…",
+      "placed": false
     },
     {
       "item": "Section 1.1",
@@ -72,11 +69,8 @@
       "item": "Section 2.3",
       "key": 0,
       "support": 4,
-      "placed": true,
-      "method": "section heading",
-      "pages": [
-        14
-      ]
+      "failed_check": "Heading of Section 2.3 (p. 14), a short section defining jumping values of the filtration by minima and quoting the Gillet-Soulé estimate (2.3)",
+      "placed": false
     },
     {
       "item": "Theorem 1.11",
@@ -101,8 +95,12 @@
       "placed": false
     }
   ],
-  "placed": 6,
+  "placed": 4,
   "linked": 11,
+  "left_out_by_check": {
+    "parts": 2,
+    "boxes": 0
+  },
   "key_items": 0,
   "key_items_placed": 0
 }

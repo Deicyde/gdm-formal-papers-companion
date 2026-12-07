@@ -8,7 +8,7 @@
     "bytes": 3791398,
     "pages": 419
   },
-  "records": 8,
+  "records": 7,
   "items": [
     {
       "item": "Corollary 11.70",
@@ -24,11 +24,8 @@
       "item": "Definition 7.11",
       "key": 1,
       "support": 0,
-      "placed": true,
-      "method": "label",
-      "pages": [
-        178
-      ]
+      "failed_check": "Defines a local tester for a property of n-bit strings, with a rejection rate: it accepts members of C and rejects strings far from C with…",
+      "placed": false
     },
     {
       "item": "Section 9.2",
@@ -81,8 +78,12 @@
       ]
     }
   ],
-  "placed": 7,
+  "placed": 6,
   "linked": 7,
+  "left_out_by_check": {
+    "parts": 1,
+    "boxes": 0
+  },
   "key_items": 1,
-  "key_items_placed": 1
+  "key_items_placed": 0
 }

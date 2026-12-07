@@ -8,7 +8,7 @@
     "bytes": 343469,
     "pages": 20
   },
-  "records": 26,
+  "records": 23,
   "items": [
     {
       "item": "Definition 2.2",
@@ -24,11 +24,8 @@
       "item": "(2.2)",
       "key": 0,
       "support": 3,
-      "placed": true,
-      "method": "equation number",
-      "pages": [
-        3
-      ]
+      "failed_check": "Equation (2.2), p. 3: mutation of cluster variables, x'_k equals a coefficient-weighted binomial over x_k, other variables unchanged",
+      "placed": false
     },
     {
       "item": "(2.4)",
@@ -67,8 +64,12 @@
       ]
     }
   ],
-  "placed": 5,
+  "placed": 4,
   "linked": 6,
+  "left_out_by_check": {
+    "parts": 1,
+    "boxes": 0
+  },
   "key_items": 0,
   "key_items_placed": 0
 }
