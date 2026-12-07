@@ -27,6 +27,10 @@ _APPENDIX = re.compile(r"^(?:Appendix|APPENDIX)\s+(?P<num>[A-Z](?:\.\d+)*)\b")
 _ROMAN_SECTION = re.compile(r"^(?P<roman>[IVX]{1,5})\.?\s+(?P<title>[A-Z].*)$")
 _PARAGRAPH_SIGN = re.compile(r"^§\.?\s*(?P<num>\d+(?:\.\d+)*)\.?$")
 _EQNUM = re.compile(r"^\((?P<num>[A-Z]?\d+(?:\.\d+)*[a-z]?)\)$")
+_OTHER = re.compile(r"(?:(?:Figure|Fig\.|FIGURE|Table|TABLE)\s*(?:[A-Z]\.?)?\d+(?:\.\d+)*\s*[.:]|(?:Notations?|Conventions?|"
+                    r"Setting|Question|Exercise|Fact|Observation|Hypothesis|Terminology|Summary)\s+(?:[A-Z]\.?)?\d+(?:\.\d+)*\.\s)")
+_EQTAIL = re.compile(r"\s*\([A-Z]?\d+(?:\.\d+)*[a-z]?\)\s*$")
+_ABBREV = re.compile(r"(?i)\b(?:i\.e|e\.g|cf|viz|resp|vs)\.$")
 
 
 @dataclass
@@ -113,7 +117,14 @@ class Document:
         self.pages = {p.number: p for p in pages}
         heights = [r.height for p in pages for row in p.rows for r in row.runs if r.style != "math" and len(r.text) > 8]
         self.body_height = statistics.median(heights) if heights else 10.0
-        # Running heads and feet: text at a page's top or bottom edge that recurs on other pages.
+        # Running heads and feet: text at a page's top or bottom edge that recurs on other pages. A page's first and
+        # last rows count as its edges wherever they sit, since margins differ between papers (a running head can sit
+        # at 17% of the page height, a page number at 90%).
+        self.ends = set()
+        for page in pages:
+            if page.rows:
+                self.ends.add(id(min(page.rows, key=lambda r: r.top)))
+                self.ends.add(id(max(page.rows, key=lambda r: r.bottom)))
         seen: dict[str, set[int]] = {}
         for page in pages:
             for row in page.rows:
@@ -121,11 +132,14 @@ class Document:
                     seen.setdefault(self._shape(row.text), set()).add(page.number)
         self.recurring = {t for t, on in seen.items() if len(on) >= 2 and t}
         self.rows: list[Row] = []
+        measured: list[Row] = []
         for page in pages:
             for row in sorted(page.rows, key=lambda r: (r.column != 2, r.column)):
-                if self._furniture(page, row):
+                if not self._furniture(page, row):
+                    self.rows.append(row)
+                elif self._band(page, row):
                     continue
-                self.rows.append(row)
+                measured.append(row)
         self.blocks = {}
         for page in pages:
             for col in sorted({r.column for r in page.rows}):
@@ -134,7 +148,9 @@ class Document:
                     lefts = sorted(r.left for r in here)
                     rights = sorted(r.right for r in here)
                     self.blocks[(page.number, col)] = (lefts[len(lefts) // 10], rights[-1 - len(rights) // 10])
-        gaps = [b.top - a.bottom for a, b in zip(self.rows, self.rows[1:])
+        # The line gap is measured with only the bands' furniture set aside, so that setting aside a page number
+        # further in does not move the thresholds the statement finder takes from it.
+        gaps = [b.top - a.bottom for a, b in zip(measured, measured[1:])
                 if a.page == b.page and a.column == b.column and 0 <= b.top - a.bottom < 3 * self.body_height]
         self.gap = statistics.median(gaps) if gaps else self.body_height * 0.4
         self.headings = [(i, h) for i, row in enumerate(self.rows) if (h := heading(row))]
@@ -144,14 +160,19 @@ class Document:
         return re.sub(r"\s+", " ", re.sub(r"[\d.]+", "", text.lower())).strip()
 
     @staticmethod
-    def _edge(page: Page, row: Row) -> bool:
-        return (row.top < page.height * 0.07 or row.bottom > page.height * 0.935) and len(row.text) < 80
+    def _band(page: Page, row: Row) -> bool:
+        return row.top < page.height * 0.07 or row.bottom > page.height * 0.935
+
+    def _edge(self, page: Page, row: Row) -> bool:
+        return (self._band(page, row) or id(row) in self.ends) and len(row.text) < 80
 
     def _furniture(self, page: Page, row: Row) -> bool:
         if not self._edge(page, row):
             return False
         text = row.text
-        return (self._shape(text) in self.recurring or re.fullmatch(r"[\divxlcIVXLC\s.,:/–—-]*", text) is not None
+        # Outside the fixed band a recurring text must be long enough not to be a word like "where".
+        shape = self._shape(text)
+        return (shape in self.recurring and (self._band(page, row) or len(shape) >= 6) or re.fullmatch(r"[\divxlcIVXLC\s.,:/–—-]*", text) is not None
                 or "arXiv:" in text or re.match(r"(?i)page\s+\d", text) is not None)
 
     def _block(self, row: Row) -> tuple[float, float]:
@@ -172,33 +193,63 @@ class Document:
         # An algorithm's steps are indented lines; only a gap or the next heading ends it.
         algorithm = (heading(head) or ("",))[0] == "Algorithm"
         limit = 45 if plain else 22
+        in_display = False
         for i in range(start + 1, min(len(self.rows), start + limit)):
             row, prev = self.rows[i], self.rows[i - 1]
             if row.page > head.page + 1:
                 break
             text = row.text
-            if heading(row) or _PROOF.match(text) or _is_section(row, self.body_height):
+            if heading(row) or _PROOF.match(text) or _is_section(row, self.body_height) or _OTHER.match(text):
                 break
             share = row.italic_share()
+            lo, hi = self._block(row)
+            width = hi - lo
+            # A display: a row of mathematics with few words, set in from the margin or mostly mathematics. It belongs to
+            # the statement when the line before it stops mid-sentence ("... one has", "In the case where").
+            math = sum(len(r.text.strip()) for r in row.runs if r.style == "math")
+            display = row.letters() <= 12 and (row.left - lo > 0.05 * width
+                                               or math >= 0.5 * max(len(text.replace(" ", "")), 1))
+            before = _EQTAIL.sub("", prev.text).rstrip()
+            mid_sentence = bool(before) and not before.endswith((".", "?", "!"))
             if plain:
-                if share is not None and share < 0.35:
+                # The last line of a statement can be mostly mathematics and upright words ("as h(q) = constant.");
+                # it still belongs to the statement when the line before it stops mid-sentence.
+                tail = (prev.letters() >= 20 and not re.search(r"[.:;]\s*$", prev.text) and row.letters() <= 20
+                        and re.search(r"\.\s*$", text) is not None)
+                if share is not None and share < 0.35 and not tail and not (display and mid_sentence):
                     break
             else:
                 same_col = row.page == prev.page and row.column == prev.column
                 gap = row.top - prev.bottom if same_col else 0
-                lo, hi = self._block(row)
-                width = hi - lo
                 indented = row.left - lo > 0.025 * width
                 prev_short = prev.right < hi - 0.08 * width
                 first = sorted(row.runs, key=lambda r: r.left)[0]
-                if same_col and gap > 2.6 * max(self.gap, 1):
+                # Space before a row ends the statement, unless the row is a display its last line leads into, or
+                # the sentence goes on in lower case under such a display.
+                if same_col and gap > 2.6 * max(self.gap, 1) and not (
+                        mid_sentence and (display or (in_display and re.match(r"[a-z]", text)))):
                     break
                 if not algorithm and indented and prev_short and first.style != "math" and re.match(r"[A-Z]", text):
                     break
+            in_display = display
             rows.append(row)
+        else:
+            i = None
+        stop = self.rows[i] if i is not None else None
         # A trailing row that is only mathematics belongs to the item; a trailing blank-ish row does not.
         while len(rows) > 1 and not rows[-1].text.strip():
             rows.pop()
+        # Rows with few words after the statement's last line of text, when that line ends a sentence, belong to what
+        # stopped the statement: they are a figure's labels above its caption, or the limits and accents of a proof's
+        # first line reaching down into it. In an italic statement the last line of text is its last italic line.
+        k = len(rows)
+        while k > 1 and ((rows[k - 1].italic_share() or 0) < 0.35 if plain else rows[k - 1].letters() < 12):
+            k -= 1
+        end = _EQTAIL.sub("", rows[k - 1].text).rstrip()
+        if (stop is not None and k < len(rows) and end.endswith((".", "?", "!")) and not _ABBREV.search(end)
+                and (_OTHER.match(stop.text) or (heading(stop) or _PROOF.match(stop.text))
+                     and rows[-1].page == stop.page and rows[-1].bottom > stop.top)):
+            rows = rows[:k]
         return rows
 
     def _boxes(self, rows: list[Row], full_width: bool = True) -> list[Box]:
@@ -249,6 +300,60 @@ class Document:
             printed = printed or (f"{h[3].capitalize()} " if prefix and h[3] else "") + tags.label(h[0], h[1])
         return Placement(boxes, printed or tags.label(kind, num), method)
 
+    def _beside(self, i: int, step: int) -> tuple[list[Row], Row | None]:
+        """The rows of mathematics next to row i, nearest first, going up (step -1) or down (step 1), and the row that
+        ended them when it is a line of text or another display's number row (None at a gap, page or column)."""
+        row = self.rows[i]
+        far = (3 if step < 0 else 0.5) * self.body_height
+        out, j = [], i + step
+        while 0 <= j < len(self.rows) and len(out) < 40:
+            r, near = self.rows[j], (out[-1] if out else row)
+            gap = near.top - r.bottom if step < 0 else r.top - near.bottom
+            if r.page != row.page or r.column != row.column or gap > far:
+                return out, None
+            lo, hi = self._block(r)
+            math = sum(len(x.text.strip()) for x in r.runs if x.style == "math")
+            # The last line of a paragraph starts at the column's left edge and has words; a display line is set in
+            # from it, or is mostly mathematics, or has no words outside it.
+            if (r.letters() > 12 or any(_EQNUM.match(x.text.strip()) for x in r.runs)
+                    or r.left < lo + 0.04 * (hi - lo) and r.letters() >= 2
+                    and math < 0.5 * max(len(r.text.replace(" ", "")), 1)):
+                return out, r
+            out.append(r)
+            j += step
+        return out, None
+
+    def _keep(self, anchor: Row, run: list[Row], stop: Row | None, up: bool) -> int:
+        """How many rows of `run` (from `_beside`) belong to the display numbered on `anchor`, when the row that ended
+        them touches them: they then lie between two things. Under a number, with the next display's number row
+        below, they are cut at their widest gap (the nearest of near ties): a number is set on the last line of its
+        display or level with its middle, so what lies between two numbers is mostly the lower display's. Against a
+        line of text below, or the number row of the display above, the rows at the far end that sit closer to that
+        row than to their neighbour are given back; under a line of text, only such rows that start at the column's
+        edge and have words, the end of the sentence that leads into the display (a tall sign reaches up into that
+        line, and a diagram's labels have words). Against a short line stopped by the margin rule all are kept."""
+        if not run or stop is None:
+            return len(run)
+        chain = [anchor, *run, stop]
+        gaps = [a.top - b.bottom if up else b.top - a.bottom for a, b in zip(chain, chain[1:])]
+        if gaps[-1] > 0.5 * self.body_height:
+            return len(run)
+        prose = stop.letters() > 12
+        number = not prose and any(_EQNUM.match(x.text.strip()) for x in stop.runs)
+        if number and not up:
+            widest = [k for k, g in enumerate(gaps) if g >= max(gaps) - 1]
+            return widest[0]
+        if not (number or prose):
+            return len(run)
+        def lead(r: Row) -> bool:
+            lo, hi = self._block(r)
+            return r.letters() >= 2 and r.left < lo + 0.1 * (hi - lo)
+
+        n = len(run)
+        while n and gaps[n] < gaps[n - 1] and (number or not up or lead(run[n - 1])):
+            n -= 1
+        return n
+
     def equation(self, num: str) -> Placement | None:
         hits, tag = [], f"({num})"
         for i, row in enumerate(self.rows):
@@ -272,23 +377,22 @@ class Document:
             return None
         i, run = hits[0]
         row = self.rows[i]
-        rows = [row]
         # A display set over several rows, numbered on its last: take the rows above it that are mathematics.
-        j = i - 1
-        while j >= 0 and len(rows) < 6:
-            above = self.rows[j]
-            if above.page != row.page or above.column != row.column or row.top - above.bottom > 3 * self.body_height:
-                break
-            if above.letters() > 12 or any(_EQNUM.match(r.text.strip()) for r in above.runs):
-                break
-            # The last line of a paragraph starts at the column's left edge; a display line is set in from it
-            # or is mostly mathematics.
-            lo, hi = self._block(above)
-            math = sum(len(r.text.strip()) for r in above.runs if r.style == "math")
-            if above.left < lo + 0.04 * (hi - lo) and math < 0.5 * max(len(above.text.replace(" ", "")), 1):
-                break
-            rows.insert(0, above)
-            j -= 1
+        above, stop = self._beside(i, -1)
+        above = above[:self._keep(row, above, stop, up=True)]
+        n = 0
+        while n < min(len(above), 5) and row.top - above[n].bottom <= 3 * self.body_height:
+            n += 1
+        above = above[:n]
+        # A number set level with the middle of a display (a matrix, cases): take the rows of mathematics set close
+        # under it too. A number alone on its row under a formula reaching its column was pushed there by the
+        # formula's length, and the display ends with it.
+        below = []
+        alone = not any(r is not run and r.text.strip() for r in row.runs)
+        if not (alone and any(r.right >= run.left - self.body_height for r in above)):
+            below, stop = self._beside(i, 1)
+            below = below[:self._keep(row, below, stop, up=False)][:9 - len(above)]
+        rows = [*reversed(above), row, *below]
         return Placement(self._boxes(rows), f"({num})", "equation number")
 
     def section(self, num: str) -> Placement | None:
@@ -344,6 +448,24 @@ class Document:
             if _ROMAN_SECTION.match(row.text) and _is_section(row, self.body_height) is not None:
                 inside = _is_section(row, self.body_height) == section
         return None
+
+    def passage_span(self, page: int, first: str, last: str) -> tuple[int, int] | None:
+        """Indices into `rows` of a passage of `page`: from the first row whose text contains `first` to the next row
+        that contains `last` (at most 30 rows), or None."""
+        squash = lambda t: re.sub(r"\s+", " ", t).strip()  # noqa: E731
+        first, last = squash(first), squash(last)
+        here = [i for i, r in enumerate(self.rows) if r.page == page]
+        start = next((k for k, i in enumerate(here) if first and first in squash(self.rows[i].text)), None)
+        if start is None:
+            return None
+        end = next((k for k in range(start, len(here)) if last and last in squash(self.rows[here[k]].text)), None)
+        if end is None or end - start > 30:
+            return None
+        return here[start], here[end]
+
+    def span(self, start: int, end: int) -> Placement:
+        """A box over `rows[start..end]`, as `passage_span` gives them."""
+        return Placement(self._boxes(self.rows[start:end + 1]), "", "passage text")
 
     def place(self, kind: str, num: str, prefix: str | None = None) -> Placement | None:
         if kind == tags.EQUATION:
