@@ -24,7 +24,7 @@ version prints where they differ. Claude agents made that file; no person has re
 ## Papers
 
 `papers/<arXiv id>/` holds one companion per paper: `annotations/`, the `pdf-overlay/` that
-formal-companion `c04f6c5` generated from them, the companion page `site/index.html`, and
+formal-companion `b17b446` generated from them, the companion page `site/index.html`, and
 `produce-report.json`. These 56 papers were drawn at random across GDM's years; `data/pilot.json`
 lists them with the GDM repository commit each one is read at. No PDF is committed: the viewer
 fetches it from arxiv.org and checks its sha256.
@@ -57,7 +57,7 @@ the check, on 7 December 2026, and moved the boxes of 104 parts; their verdicts 
 ## Rebuilding
 
 It needs Python 3.11+, git, poppler's `pdftohtml`, and a checkout of
-[formal-companion](https://github.com/mathlib-initiative/formal-companion) at `c04f6c5`.
+[formal-companion](https://github.com/mathlib-initiative/formal-companion) at `b17b446`.
 
 1. Clone each `google-deepmind/formal-papers-<period>` sparsely, as `fp-<period>`, with every work's
    `README.md`, `formalization.yaml` and `lake-manifest.json`, plus the whole folder of each work you

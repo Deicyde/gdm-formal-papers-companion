@@ -19,7 +19,7 @@
     -->
     <title>Source and formalization overlay</title>
     <link rel="stylesheet" href="./viewer.css?v=pdf-links">
-    <script type="module" src="./viewer.js?v=collapsed-proof-notes"></script>
+    <script type="module" src="./viewer.js?v=annotated-pages"></script>
   </head>
   <body>
     <a class="skip-link" href="#page-scroller">Skip to the PDF</a>
@@ -44,6 +44,7 @@
             <div><dt>Find in the whole PDF</dt><dd><kbd>⌘ F</kbd> / <kbd>Ctrl F</kbd></dd></div>
             <div><dt>Next / previous search match</dt><dd><kbd>Enter</kbd> / <kbd>Shift Enter</kbd></dd></div>
             <div><dt>Previous / next page</dt><dd><kbd>←</kbd> / <kbd>→</kbd></dd></div>
+            <div><dt>Previous / next annotated page</dt><dd><kbd>P</kbd> / <kbd>N</kbd></dd></div>
             <div><dt>Zoom in / out</dt><dd><kbd>+</kbd> / <kbd>−</kbd></dd></div>
             <div><dt>Rotate clockwise</dt><dd><kbd>R</kbd></dd></div>
             <div><dt>Close / go back</dt><dd><kbd>Esc</kbd></dd></div>
@@ -87,6 +88,11 @@
             <span id="page-count" class="page-count"></span>
             <button id="next-page" class="icon" type="button" aria-label="Next page"
                     title="Next page (→)" aria-keyshortcuts="ArrowRight">›</button>
+            <span class="toolbar-sep" aria-hidden="true"></span>
+            <button id="previous-annotated" class="icon" type="button" aria-label="Previous annotated page"
+                    title="Previous annotated page (P)" aria-keyshortcuts="P">«</button>
+            <button id="next-annotated" class="icon" type="button" aria-label="Next annotated page"
+                    title="Next annotated page (N)" aria-keyshortcuts="N">»</button>
             <span class="toolbar-sep" aria-hidden="true"></span>
             <button id="zoom-out" class="icon" type="button" aria-label="Zoom out"
                     title="Zoom out (−)" aria-keyshortcuts="-">−</button>
@@ -157,7 +163,7 @@
             <div id="legend" class="legend"></div>
             <div id="verdict-legend" class="legend" hidden></div>
             <p id="keys" class="keys">
-              <kbd>← →</kbd> page · <kbd>+ −</kbd> zoom · <kbd>L</kbd> read PDF · <kbd>?</kbd> all shortcuts
+              <kbd>← →</kbd> page · <kbd>P N</kbd> annotated page · <kbd>+ −</kbd> zoom · <kbd>L</kbd> read PDF · <kbd>?</kbd> all shortcuts
             </p>
             <p id="index-footer" class="foot" hidden></p>
           </div>

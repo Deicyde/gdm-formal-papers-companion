@@ -351,7 +351,7 @@ export async function bootstrapViewer({
     [
       "back-link", "page-heading", "page-lede", "keys",
       "error", "status", "status-glyph", "status-chip", "status-note", "notice", "workspace", "panel-divider",
-      "previous-page", "next-page", "page-number", "page-count",
+      "previous-page", "next-page", "page-number", "page-count", "previous-annotated", "next-annotated",
       "find-toggle", "find-bar", "find-input", "find-count", "find-previous", "find-next", "find-close", "find-highlights",
       "zoom-out", "zoom-in", "zoom-value", "rotate-right", "toggle-faithfulness", "toggle-reading",
       "toggle-shortcuts", "shortcut-help", "close-shortcuts",
@@ -497,8 +497,8 @@ export async function bootstrapViewer({
 
   // --- the page: its regions and their items, in reading order ---------------
 
-  function pageRegions() {
-    return state.index?.pages.get(state.currentPage) ?? [];
+  function pageRegions(page = state.currentPage) {
+    return state.index?.pages.get(page) ?? [];
   }
 
   /**
@@ -506,13 +506,42 @@ export async function bootstrapViewer({
    * that shows it and its steps on this page. A step's item may come from
    * another page, with no region.
    */
-  function pageIndexRows() {
-    return pageRows(pageRegions(), state.index?.items ?? new Map());
+  function pageIndexRows(page = state.currentPage) {
+    return pageRows(pageRegions(page), state.index?.items ?? new Map());
   }
 
-  /** The rows with a region on this page: the order the stepper walks. */
-  function pageEntries() {
-    return pageIndexRows().filter((row) => row.region);
+  /** The rows with a region on the page: the order the stepper walks. */
+  function pageEntries(page = state.currentPage) {
+    return pageIndexRows(page).filter((row) => row.region);
+  }
+
+  /** The pages of the PDF that have passages, in order. */
+  function annotatedPages() {
+    const last = state.pdfDocument?.numPages ?? Infinity;
+    return [...(state.index?.pages.keys() ?? [])].filter((page) => page <= last).sort((a, b) => a - b);
+  }
+
+  /** The nearest page before (`delta` -1) or after (1) this one that has passages, if any. */
+  function annotatedPage(delta) {
+    const pages = annotatedPages();
+    return delta < 0 ? pages.filter((page) => page < state.currentPage).at(-1)
+      : pages.find((page) => page > state.currentPage);
+  }
+
+  /**
+   * The row the stepper goes on to past this page's first passage (`delta` -1)
+   * or its last (1): the last or first on the nearest page that has one, with
+   * that page. A page with only steps of an item on another page has none.
+   */
+  function passageBeyond(delta) {
+    const pages = annotatedPages().filter((page) => (delta < 0 ? page < state.currentPage : page > state.currentPage));
+    for (const page of delta < 0 ? pages.reverse() : pages) {
+      const entry = pageEntries(page).at(delta < 0 ? -1 : 0);
+      if (entry) {
+        return { ...entry, page };
+      }
+    }
+    return null;
   }
 
   function regionItems(region) {
@@ -897,11 +926,10 @@ export async function bootstrapViewer({
     return entry;
   }
 
-  /** On a page with no passages: buttons to the nearest pages that have some. */
-  function renderPageJump(empty) {
-    const pages = empty ? [...state.index.pages.keys()].sort((a, b) => a - b) : [];
-    const before = pages.filter((page) => page < state.currentPage).at(-1);
-    const after = pages.find((page) => page > state.currentPage);
+  /** Buttons to the nearest pages before and after this one that have passages. */
+  function renderPageJump() {
+    const before = annotatedPage(-1);
+    const after = annotatedPage(1);
     const jump = (page, text) => {
       const button = make("button", "text-button", text);
       button.type = "button";
@@ -966,7 +994,7 @@ export async function bootstrapViewer({
     const stepCount = rows.reduce((total, entry) => total + entry.steps.length, 0);
     ui["index-heading"].textContent = `Page ${state.currentPage}`;
     ui["index-meta"].textContent = pageSummaryText(items, stepCount);
-    renderPageJump(!rows.length);
+    renderPageJump();
     ui["page-index"].setAttribute("aria-label", `Passages on page ${state.currentPage}`);
     ui["page-index"].replaceChildren();
     ui["page-index"].hidden = !rows.length;
@@ -1086,11 +1114,15 @@ export async function bootstrapViewer({
     const at = ids.indexOf(item.id);
     ui["back-to-page"].textContent = `← Page ${state.currentPage}`;
     ui["item-position"].textContent = at >= 0 ? `${at + 1} of ${ids.length}` : "";
-    ui["previous-item"].disabled = at <= 0;
-    ui["next-item"].disabled = at < 0 || at >= ids.length - 1;
     const walked = item.stepOf ? "step" : "passage";
-    ui["previous-item"].setAttribute("aria-label", `Previous ${walked}`);
-    ui["next-item"].setAttribute("aria-label", `Next ${walked}`);
+    for (const [id, delta, word] of [["previous-item", -1, "Previous"], ["next-item", 1, "Next"]]) {
+      // Past the page's first or last passage, the stepper goes on to another page, and says which.
+      const beyond = at >= 0 && ids[at + delta] === undefined && !item.stepOf ? passageBeyond(delta) : null;
+      const label = beyond ? `${word} ${walked}: p. ${beyond.page}` : `${word} ${walked}`;
+      ui[id].disabled = at < 0 || (ids[at + delta] === undefined && !beyond);
+      ui[id].setAttribute("aria-label", label);
+      ui[id].title = beyond ? label : "";
+    }
   }
 
   /** Move focus without scrolling, when the control that had it is about to be hidden or disabled. */
@@ -1133,6 +1165,14 @@ export async function bootstrapViewer({
     const ids = stepperIds(state.selected ?? {});
     const at = ids.indexOf(state.selected?.id);
     const next = at >= 0 ? ids[at + delta] : undefined;
+    // Past the page's first or last passage: the last or first on the nearest page that has one.
+    const beyond = at >= 0 && next === undefined && !state.selected.stepOf ? passageBeyond(delta) : null;
+    if (beyond) {
+      state.currentPage = beyond.page;
+      selectRegion(beyond.region, beyond.item.id);
+      await renderPage();
+      return;
+    }
     if (next === undefined) {
       return;
     }
@@ -1970,6 +2010,8 @@ export async function bootstrapViewer({
     ui["page-count"].textContent = `/ ${state.pdfDocument.numPages}`;
     ui["previous-page"].disabled = state.currentPage <= 1;
     ui["next-page"].disabled = state.currentPage >= state.pdfDocument.numPages;
+    ui["previous-annotated"].disabled = annotatedPage(-1) === undefined;
+    ui["next-annotated"].disabled = annotatedPage(1) === undefined;
     ui["zoom-value"].textContent = `${state.zoom}%`;
     setStatus("ok", "Verified PDF");
     rememberPage(state.config.storageKey, state.currentPage, { historyRef, storage });
@@ -2012,6 +2054,20 @@ export async function bootstrapViewer({
     state.currentPage = Math.min(Math.max(Number(requested) || 1, 1), state.pdfDocument.numPages);
     selectRegion(null);
     await renderPage(destination);
+  }
+
+  /**
+   * Turn to the nearest page before (`delta` -1) or after (1) this one that has passages; with none, stay. When the
+   * button pressed has no such page left beyond the new one it is disabled, and its focus goes to the other button,
+   * or to the page number.
+   */
+  async function changeAnnotatedPage(delta) {
+    const page = annotatedPage(delta);
+    if (page === undefined) return;
+    const [pressed, other] = delta < 0 ? ["previous-annotated", "next-annotated"] : ["next-annotated", "previous-annotated"];
+    const focused = documentRef.activeElement === ui[pressed];
+    await changePage(page);
+    if (focused && ui[pressed].disabled) focusQuietly(ui[other].disabled ? ui["page-number"] : ui[other]);
   }
 
   async function changeZoom(requested) {
@@ -2156,6 +2212,8 @@ export async function bootstrapViewer({
   });
   ui["previous-page"].addEventListener("click", () => changePage(state.currentPage - 1));
   ui["next-page"].addEventListener("click", () => changePage(state.currentPage + 1));
+  ui["previous-annotated"].addEventListener("click", () => changeAnnotatedPage(-1));
+  ui["next-annotated"].addEventListener("click", () => changeAnnotatedPage(1));
   ui["page-number"].addEventListener("change", () => changePage(ui["page-number"].value));
   ui["zoom-out"].addEventListener("click", () => changeZoom(state.zoom - 10));
   ui["zoom-in"].addEventListener("click", () => changeZoom(state.zoom + 10));
@@ -2308,6 +2366,8 @@ export async function bootstrapViewer({
     else if (event.target === ui["panel-divider"]) return;
     else if (event.key === "ArrowLeft") changePage(state.currentPage - 1);
     else if (event.key === "ArrowRight") changePage(state.currentPage + 1);
+    else if (event.key.toLowerCase() === "p") changeAnnotatedPage(-1);
+    else if (event.key.toLowerCase() === "n") changeAnnotatedPage(1);
     else if (event.key === "+" || event.key === "=") changeZoom(state.zoom + 10);
     else if (event.key === "-") changeZoom(state.zoom - 10);
     else if (event.key.toLowerCase() === "r") rotate(90);
