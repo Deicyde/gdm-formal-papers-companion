@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 1098,
-            "text": "def fin3AtomEquiv : {b : Bool × Bool // IsAtom b} ≃ JoinIrred (Fin 3) where\n  toFun a := if a.1.1 then ⟨1, supIrred_one_fin3⟩ else ⟨2, supIrred_two_fin3⟩\n  invFun u := if u.1 = 1 then fin3AtomOne else fin3AtomTwo\n  left_inv := by\n    rintro ⟨⟨_ | _, _ | _⟩, ha⟩\n    · exact False.elim (ha.1 rfl)\n    · rfl\n    · rfl\n    · have hlt : ((true, false) : Bool × Bool) < (true, true) :=\n        lt_of_le_of_ne ⟨le_rfl, Bool.false_le true⟩\n          fun h ↦ by cases congrArg Prod.snd h\n      cases congrArg Prod.fst (ha.2 (true, false) hlt)\n  right_inv := by\n    rintro ⟨⟨i, hi⟩, hu⟩\n    rcases i with _ | _ | _ | i\n    · exact False.elim (not_supIrred_zero_fin3 hu)\n    · rfl\n    · rfl\n    · omega",
-            "truncated": false
+            "text": "def fin3AtomEquiv : {b : Bool × Bool // IsAtom b} ≃ JoinIrred (Fin 3) where\n  toFun a := if a.1.1 then ⟨1, supIrred_one_fin3⟩ else ⟨2, supIrred_two_fin3⟩\n  invFun u := if u.1 = 1 then fin3AtomOne else fin3AtomTwo\n  left_inv := by\n    rintro ⟨⟨_ | _, _ | _⟩, ha⟩\n    · exact False.elim (ha.1 rfl)\n    · rfl\n    · rfl\n    · have hlt : ((true, false) : Bool × Bool) < (true, true) :=\n        lt_of_le_of_ne ⟨le_rfl, Bool.false_le true⟩\n          fun h ↦ by cases congrArg Prod.snd h\n      cases congrArg Prod.fst (ha.2 (true, false) hlt)\n  right_inv := by\n    rintro ⟨⟨i, hi⟩, hu⟩\n    rcases i with _ | _ | _ | i\n    · exact False.elim (not_supIrred_zero_fin3 hu)\n    · rfl\n    · rfl\n    · omega"
           }
         }
       }

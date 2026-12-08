@@ -1,0 +1,34 @@
+{
+  "note": "GDM's docstring says: “…ounterexample to Corollary 11, Eq. (13) (`main.tex:389`, omitting `x^j` and using `-ρ`) at `(n, m, x, α, β, ρ, q) = (0, 1, 2, 0, 1, 1, 2)`, giving `5 ≠ 3`.”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.erratum_mezz_rw_389",
+        "module": "Papers.arxiv_1410_0742.Errata"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.erratum_mezz_rw_389"
+          },
+          "destination": {
+            "fragment": "L701-L721",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/Errata.lean"
+          },
+          "snippet": {
+            "line": 701,
+            "text": "theorem erratum_mezz_rw_389 :\n    let n : ℕ := 0\n    let m : ℕ := 1\n    let x : ℝ := 2\n    let α : ℝ := 0\n    let β : ℝ := 1\n    let ρ : ℝ := 1\n    let q : ℝ := 2\n    rwBellPoly α β ρ q (n + m) x ≠\n      ∑ r ∈ Finset.range (n + 1), ∑ j ∈ Finset.range (m + 1),\n        rwStirling1 α β ρ q m j *\n          q ^ ((r : ℝ) * (β * (j : ℝ) - α * (m : ℝ) - ρ)) *\n          QAnalogue.qBinom (q ^ (-α)) n r *\n          rwBellPoly α β 0 q r x *\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

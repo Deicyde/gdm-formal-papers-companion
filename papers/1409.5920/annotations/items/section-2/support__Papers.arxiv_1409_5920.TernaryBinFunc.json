@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 87,
-            "text": "inductive TernaryBinFunc : ℕ → Type\n  /-- First binary operation symbol (`#` / `(#)`). -/\n  | sharp : TernaryBinFunc 2\n  /-- Second binary operation symbol (`$` / `($)`). -/\n  | dollar : TernaryBinFunc 2\n  /-- Third binary operation symbol (join `∨` / `∪`). -/\n  | join : TernaryBinFunc 2\n  deriving DecidableEq",
-            "truncated": false
+            "text": "inductive TernaryBinFunc : ℕ → Type\n  /-- First binary operation symbol (`#` / `(#)`). -/\n  | sharp : TernaryBinFunc 2\n  /-- Second binary operation symbol (`$` / `($)`). -/\n  | dollar : TernaryBinFunc 2\n  /-- Third binary operation symbol (join `∨` / `∪`). -/\n  | join : TernaryBinFunc 2\n  deriving DecidableEq"
           }
         }
       }

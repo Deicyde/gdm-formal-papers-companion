@@ -19,8 +19,7 @@
           },
           "snippet": {
             "line": 393,
-            "text": "theorem exists_cliqueRamsey_le_two_pow_succ_mul_choose (k : ℕ) :\n    ∃ t₀ : ℕ, ∀ t ≥ t₀,\n      k ≤ t ∧\n      cliqueRamsey t t ≤ bookRamsey k (cliqueRamsey (t - k) t) ∧\n      bookRamsey k (cliqueRamsey (t - k) t) ≤ 2 ^ (k + 1) * cliqueRamsey (t - k) t ∧\n      2 ^ (k + 1) * cliqueRamsey (t - k) t ≤ 2 ^ (k + 1) * (2 * t - k).choose (t - k) := by",
-            "truncated": false
+            "text": "theorem exists_cliqueRamsey_le_two_pow_succ_mul_choose (k : ℕ) :\n    ∃ t₀ : ℕ, ∀ t ≥ t₀,\n      k ≤ t ∧\n      cliqueRamsey t t ≤ bookRamsey k (cliqueRamsey (t - k) t) ∧\n      bookRamsey k (cliqueRamsey (t - k) t) ≤ 2 ^ (k + 1) * cliqueRamsey (t - k) t ∧\n      2 ^ (k + 1) * cliqueRamsey (t - k) t ≤ 2 ^ (k + 1) * (2 * t - k).choose (t - k) := by"
           }
         }
       }

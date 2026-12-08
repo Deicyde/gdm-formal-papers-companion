@@ -1,5 +1,4 @@
 {
-  "note": "GDM's module doc says: “Section IV-A (`\\eqref{D}`–`\\eqref{S_11}`): `compositeQNonnull`, `compositeQNull`, `compositeSigmaNonnull`, `eq_compositeQNonnull_mul_sigma_mul_conjTranspose`, `mul_compositeQNull_eq_zero_of_range_le`.”",
   "object": [
     {
       "location": {
@@ -13,13 +12,11 @@
             "kind": "theorem"
           },
           "destination": {
-            "fragment": "L594-L626",
-            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/DualSubspace.lean"
+            "fragment": "L594-L626"
           },
           "snippet": {
             "line": 594,
-            "text": "theorem mul_compositeQNull_eq_zero_of_range_le {NID M : ℕ}\n    {H_ID : Matrix (Fin NID) (Fin M) ℂ} {D : Matrix (Fin M) (Fin M) ℂ}\n    (hD : D.PosSemidef)\n    (hrange : LinearMap.range H_IDᴴ.mulVecLin ≤ LinearMap.range D.mulVecLin) :\n    H_ID * compositeQNull hD.isHermitian = 0 := by",
-            "truncated": false
+            "text": "theorem mul_compositeQNull_eq_zero_of_range_le {NID M : ℕ}\n    {H_ID : Matrix (Fin NID) (Fin M) ℂ} {D : Matrix (Fin M) (Fin M) ℂ}\n    (hD : D.PosSemidef)\n    (hrange : LinearMap.range H_IDᴴ.mulVecLin ≤ LinearMap.range D.mulVecLin) :\n    H_ID * compositeQNull hD.isHermitian = 0 := by"
           }
         }
       }

@@ -1,5 +1,5 @@
 {
-  "note": "GDM's module doc says: “**SDP relaxation & Algorithm 1 (Theorem 2)**: `convex_sdpRelaxationFeasible`, `convexOn_algorithm1SurrogateObj`, `algorithm1_penalizedObj_antitone`, `algorithm1_penalizedObj_bddBelow`, `algorithm1_penalizedObj_tendsto`, `algorithm1_rank_one_recovery`, `algorithm1_improves_beamformingStep`.” GDM's correspondence table lists it as: Section III-B, Theorem 2 & eqs. (12)–(19); Theorem 2 & Theorem 7 Counterexamples. GDM's formalization notes: ### 1. Theorem 2 (Section III-B, Algorithm 1): Rank-2 Stationary Points Under Linearized Penalty Updates ¶ **Statement in source**: Theorem 2 states that Algorithm 1 converges to the optimal rank-1 transmit/reflect coefficient matrix after a finite number of iterations. ¶ **Formal counterexample**: Verified in [`counterexample_theorem2_rank2_stationary`](Papers/arxiv_2602_17123/Errata.lean) on the two-user single-element network `errataAlgorithm1Network` (`K = 2, N = 1`, all physical and budget parameters strictly positive): the stationary rank-2 matrix `diag(1/2, 1)` satisfies `Algorithm1Iterate` for all `j : ℕ` with `(alg.Vt j).rank = 2` and `(alg.Vr j).rank = 2`, whereas rank-1 feasible configurations achieve strictly lower penalized objective.",
+  "note": "GDM's module doc says: “**SDP relaxation & Algorithm 1 (Theorem 2)**: `convex_sdpRelaxationFeasible`, `convexOn_algorithm1SurrogateObj`, `algorithm1_penalizedObj_antitone`, `algorithm1_penalizedObj_bddBelow`, `algorithm1_penalizedObj_tendsto`, `algorithm1_rank_one_recovery`, `algorithm1_improves_beamformingStep`.” GDM's correspondence table lists it as: Section III-B, Theorem 2 & eqs. (12)–(19); Theorem 2 & Theorem 7 Counterexamples. GDM's formalization notes: ### 1. Theorem 2 (Section III-B, Algorithm 1): Rank-2 Stationary Points Under Linearized Penalty Updates ¶ **Statement in source**: Theorem 2 states that Algorithm 1 converges to the optimal rank-1 transmit/reflect coefficient matrix after a finite number of iterations.",
   "object": [
     {
       "location": {
@@ -9,8 +9,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "Papers.arxiv_2602_17123.algorithm1_rank_one_recovery",
-            "kind": "theorem"
+            "id": "Papers.arxiv_2602_17123.algorithm1_rank_one_recovery"
           },
           "destination": {
             "fragment": "L929-L973",

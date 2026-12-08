@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 225,
-            "text": "theorem maxSet_lowerSet_governing_inclusions {P : Type*} [PartialOrder P] (A B : LowerSet P) :\n    maxSet (lowerSetSharp A B : Set P) ⊆ maxSet (lowerSetDollar A B : Set P) ∧\n      maxSet (lowerSetDollar A B : Set P) ⊆ (A : Set P) ∩ (B : Set P) := by",
-            "truncated": false
+            "text": "theorem maxSet_lowerSet_governing_inclusions {P : Type*} [PartialOrder P] (A B : LowerSet P) :\n    maxSet (lowerSetSharp A B : Set P) ⊆ maxSet (lowerSetDollar A B : Set P) ∧\n      maxSet (lowerSetDollar A B : Set P) ⊆ (A : Set P) ∩ (B : Set P) := by"
           }
         }
       }

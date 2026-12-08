@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 1363,
-            "text": "structure BoolAtomAlg {B D : Type*} [BooleanAlgebra B] [DistribLattice D]\n    (m : {b : B // IsAtom b} ≃ JoinIrred D) where\n  /-- Underlying element of `B`. -/\n  val : B",
-            "truncated": false
+            "text": "structure BoolAtomAlg {B D : Type*} [BooleanAlgebra B] [DistribLattice D]\n    (m : {b : B // IsAtom b} ≃ JoinIrred D) where\n  /-- Underlying element of `B`. -/\n  val : B"
           }
         }
       }

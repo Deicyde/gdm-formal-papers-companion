@@ -1,5 +1,5 @@
 {
-  "note": "GDM's module doc says: “`\\label{defn 2.1}` (lines 403–405): `secondDistanceDegree`, `secondDistanceDegree_pos`.”",
+  "note": "GDM's module doc says: “`\\label{defn 2.1}` (lines 403–405): `secondDistanceDegree`, `secondDistanceDegree_pos`.” GDM's formalization note: **Summation index in Definition 3.5 (`\\label{defn 2.1}`, line 404)**: The displayed formula prints $T_i = \\sum_{i=1}^n d_{ij}\\mathcal{D}_i$ with repeated index $i$, whereas the standard definition cited from He, Liu, and Zhao (2010) and used throughout Theorems 3.6, 3.8, and 3.9 is $T_i = \\sum_{j=1}^n d_{ij}\\mathcal{D}_j$. This is formalized as `Papers.arxiv_1308_3427.secondDistanceDegree`, with the numerical distinction between the two sums recorded on $P_3$ in `Papers.arxiv_1308_3427.defn21_index_typo_discrepancy`.",
   "object": [
     {
       "location": {

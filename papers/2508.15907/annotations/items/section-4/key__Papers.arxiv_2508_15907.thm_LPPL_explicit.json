@@ -1,0 +1,35 @@
+{
+  "note": "GDM's README table says: “§4 `thm:LPPL`, `lem:LPPL-split-two-clusters`, LPPL swap”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.thm_LPPL_explicit",
+        "module": "Papers.arxiv_2508_15907.LPPL"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.thm_LPPL_explicit",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1266-L1330"
+          },
+          "snippet": {
+            "line": 1266,
+            "text": "theorem thm_LPPL_explicit (D q R : ℕ) [NeZero q]\n    (Λ : Finset (Lattice D))\n    (h : Lattice D → Matrix (Fin q) (Fin q) ℂ)\n    (v : (x : Lattice D) → LocalAlg (latticeBall R x) q)\n    (hh : ∀ x, IsGappedOnSite (h x))\n    (hfb : IsRelFormBounded R h v (lpplA D q R))\n    (X : Finset (Lattice D)) (hX : X ⊆ Λ) (hXconn : IsRConnected R X)\n    (W : LocalAlg X q) (hW : W.IsHermitian)\n    (β : ℝ) (hβ : 0 ≤ β)\n    (Y : Finset (Lattice D)) (hY : Y ⊆ Λ) (hYconn : IsRConnected R Y)\n    (B : LocalAlg Y q) :\n    ‖gibbsExp R h v Λ (isHermitian_H (fun x ↦ (hh x).isHermitian) hfb.isHermitian Λ) β\n        (TauCeti.QuantumSpin.inclusion hY B) -\n      gibbsExp_tilde R h v W Λ hX\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

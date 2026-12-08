@@ -6,7 +6,6 @@
         "declaration": "Papers.arxiv_0910_1623.projComplMatrix",
         "module": "Papers.arxiv_0910_1623.Setup"
       },
-      "role": "support",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
@@ -19,18 +18,10 @@
           },
           "snippet": {
             "line": 627,
-            "text": "noncomputable def projComplMatrix [Fintype I] [DecidableEq I] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T : Finset J) : Matrix I I 𝕜 :=\n  1 - colSubmatrix A T * (gramSubmatrix A T)⁻¹ * (colSubmatrix A T)ᴴ",
-            "truncated": false
+            "text": "noncomputable def projComplMatrix [Fintype I] [DecidableEq I] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T : Finset J) : Matrix I I 𝕜 :=\n  1 - colSubmatrix A T * (gramSubmatrix A T)⁻¹ * (colSubmatrix A T)ᴴ"
           }
         }
       }
     }
-  ],
-  "extensions": {
-    "org.mathlib-initiative.formal-companion.overlay": {
-      "provenance": {
-        "method": "GDM module doc listing; box by printed label (subsection heading)"
-      }
-    }
-  }
+  ]
 }

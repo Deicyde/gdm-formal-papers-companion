@@ -13,23 +13,14 @@
             "kind": "def"
           },
           "destination": {
-            "fragment": "L110-L112",
-            "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/Benchmarks.lean"
+            "fragment": "L110-L112"
           },
           "snippet": {
             "line": 110,
-            "text": "noncomputable def timeSwitchingRate {NID M : ℕ}\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (sigmaIDSq P t_ID : ℝ) : ℝ :=\n  t_ID * achievableRate H_ID sigmaIDSq (rmaxCov H_ID sigmaIDSq P)",
-            "truncated": false
+            "text": "noncomputable def timeSwitchingRate {NID M : ℕ}\n    (H_ID : Matrix (Fin NID) (Fin M) ℂ) (sigmaIDSq P t_ID : ℝ) : ℝ :=\n  t_ID * achievableRate H_ID sigmaIDSq (rmaxCov H_ID sigmaIDSq P)"
           }
         }
       }
     }
-  ],
-  "extensions": {
-    "org.mathlib-initiative.formal-companion.overlay": {
-      "provenance": {
-        "method": "GDM module doc listing; box by printed label (section heading)"
-      }
-    }
-  }
+  ]
 }

@@ -3,8 +3,8 @@
   "kind": "theorem",
   "subject": {
     "location": {
-      "page": 4,
-      "rect": [0.07516, 0.06145, 0.84967, 0.06818]
+      "page": 5,
+      "rect": [0.07081, 0.24074, 0.85839, 0.24916]
     },
     "title": "Theorem 5",
     "extensions": {
@@ -17,6 +17,9 @@
     "role": "support",
     "extensions": {
       "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
         "snippet": {
           "truncated": false
         }
@@ -26,7 +29,7 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4]
+        "physical": [5]
       },
       "provenance": {
         "method": "GDM docstring mention; box by printed label (label)"

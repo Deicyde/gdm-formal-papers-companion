@@ -1,0 +1,55 @@
+{
+  "id": "section-5",
+  "kind": "section",
+  "note": "GDM's README table says: “Sections 2, 5, 6 (counterexamples)”",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.13617, 0.28114, 0.72876, 0.01768]
+      },
+      "title": "Section 5",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "section-5@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2602_06662.lipschitz_unscaled_counterexample",
+        "module": "Papers.arxiv_2602_06662.Errata"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2602_06662.lipschitz_unscaled_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L221-L310",
+            "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2602.06662/Papers/arxiv_2602_06662/Errata.lean"
+          },
+          "snippet": {
+            "line": 221,
+            "text": "theorem lipschitz_unscaled_counterexample :\n    let α : Fin 2 → ℝ := ![100, 1]\n    have hα : ∀ i, 0 < α i := fun i ↦ by fin_cases i <;> norm_num [α]\n    let K := boxBody α hα\n    let e : EuclideanSpace ℝ (Fin 2) ≃L[ℝ] EuclideanSpace ℝ (Fin 2) := shear2D (1 / 10)\n    let idx0 : Fin (Module.finrank ℝ (EuclideanSpace ℝ (Fin 2))) :=\n      ⟨0, by rw [finrank_euclideanSpace_fin]; norm_num⟩\n    IsOriginSymmetric K ∧\n      (0 : EuclideanSpace ℝ (Fin 2)) ∈ interior (K : Set (EuclideanSpace ℝ (Fin 2))) ∧\n      ‖(e : EuclideanSpace ℝ (Fin 2) →L[ℝ] EuclideanSpace ℝ (Fin 2)) -\n        ContinuousLinearMap.id ℝ _‖ ≤ 1 / 10 ∧\n      ZLattice.successiveMin (stdLattice 2) K idx0 = 1 / 100 ∧\n      1 / 10 ≤ ZLattice.successiveMin (stdLattice 2)\n        (K.map (e : EuclideanSpace ℝ (Fin 2) →L[ℝ] EuclideanSpace ℝ (Fin 2))) idx0 ∧\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM README table; box by printed label (section heading)"
+      }
+    }
+  }
+}

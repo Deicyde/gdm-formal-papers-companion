@@ -1,0 +1,34 @@
+{
+  "note": "GDM's module doc says: “`rwBellPoly_add_one` (Corollary 11, Eq. (13), `main.tex:393`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.rwBellPoly_add_one",
+        "module": "Papers.arxiv_1410_0742.TypeII"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.rwBellPoly_add_one"
+          },
+          "destination": {
+            "fragment": "L812-L820",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/TypeII.lean"
+          },
+          "snippet": {
+            "line": 812,
+            "text": "theorem rwBellPoly_add_one (α β ρ : ℝ) (n m : ℕ) (x : ℝ) :\n    (∑ k ∈ Finset.range (n + m + 1), hsuShiueS1 α β ρ (n + m) k * x ^ k) =\n      ∑ r ∈ Finset.range (n + 1), ∑ j ∈ Finset.range (m + 1),\n        hsuShiueS1 α β ρ m j * (Nat.choose n r : ℝ) *\n          (∑ k ∈ Finset.range (r + 1), hsuShiueS1 α β 0 r k * x ^ k) * x ^ j *\n          ∏ i ∈ Finset.range (n - r), (β * (j : ℝ) + ρ - α * ((m : ℝ) + (i : ℝ))) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
+}

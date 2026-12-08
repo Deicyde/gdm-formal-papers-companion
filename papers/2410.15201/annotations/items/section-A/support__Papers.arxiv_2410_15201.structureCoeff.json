@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.structureCoeff",
+        "module": "Papers.arxiv_2410_15201.HamelFormalism"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.structureCoeff",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L109-L111"
+          },
+          "snippet": {
+            "line": 109,
+            "text": "noncomputable def structureCoeff [Fintype ι] [DecidableEq ι]\n    (ψ : (ι → ℝ) → Matrix ι ι ℝ) (j i m : ι) (q : ι → ℝ) : ℝ :=\n  ((ψ q)⁻¹ *ᵥ VectorField.lieBracket ℝ (frameVec ψ j) (frameVec ψ i) q) m"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,14 +1,14 @@
 {
   "work": "google-deepmind/formal-papers-2021/arxiv/2106.11577",
   "commit": "12b48232cbc8b7abbb33bc38592ab465d7064ec7",
-  "arxiv": "2106.11577v1",
+  "arxiv": "2106.11577v3",
   "title": "Solving Stochastic Optimization with Expectation Constraints Efficiently by a Stochastic Augmented Lagrangian-Type Algorithm",
   "pdf": {
-    "sha256": "02fda12dbb52bfbf194f91cd7f2949ed9b0085e1d8f8423a7226efc999adb891",
-    "bytes": 1532782,
-    "pages": 20
+    "sha256": "aee66205d18bfaa6b8fc18832006fbf2e2222dc869cb392ea9d1346446c95b75",
+    "bytes": 1604180,
+    "pages": 33
   },
-  "records": 118,
+  "records": 91,
   "items": [
     {
       "item": "Algorithm 1",
@@ -17,7 +17,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        3
+        6
       ]
     },
     {
@@ -27,7 +27,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        4
+        7
       ]
     },
     {
@@ -47,7 +47,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        5
+        8
       ]
     },
     {
@@ -57,7 +57,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        5
+        9
       ]
     },
     {
@@ -67,7 +67,8 @@
       "placed": true,
       "method": "label",
       "pages": [
-        7
+        9,
+        10
       ]
     },
     {
@@ -77,7 +78,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        7
+        12
       ]
     },
     {
@@ -87,7 +88,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        7
+        12
       ]
     },
     {
@@ -97,7 +98,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        8
+        13
       ]
     },
     {
@@ -107,7 +108,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        9
+        14
       ]
     },
     {
@@ -117,7 +118,6 @@
       "placed": true,
       "method": "label",
       "pages": [
-        18,
         19
       ]
     },
@@ -132,46 +132,44 @@
       ]
     },
     {
-      "item": "Section 2",
-      "key": 0,
-      "support": 25,
-      "placed": true,
-      "method": "section heading",
-      "pages": [
-        3
-      ]
-    },
-    {
       "item": "Section 3",
       "key": 0,
-      "support": 10,
+      "support": 2,
       "placed": true,
       "method": "section heading",
       "pages": [
-        8
+        13
       ]
     },
     {
       "item": "Section 4",
       "key": 0,
-      "support": 16,
+      "support": 5,
       "placed": true,
       "method": "section heading",
       "pages": [
-        11
+        16
       ]
     },
     {
       "item": "Section 5.1",
       "key": 0,
       "support": 14,
-      "placed": false
+      "placed": true,
+      "method": "section heading",
+      "pages": [
+        22
+      ]
     },
     {
       "item": "Section 5.3",
       "key": 3,
       "support": 0,
-      "placed": false
+      "placed": true,
+      "method": "section heading",
+      "pages": [
+        25
+      ]
     },
     {
       "item": "Theorem 1",
@@ -180,7 +178,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        10
+        15
       ]
     },
     {
@@ -190,7 +188,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        11
+        17
       ]
     },
     {
@@ -200,7 +198,7 @@
       "placed": true,
       "method": "label",
       "pages": [
-        12
+        20
       ]
     }
   ],
@@ -211,12 +209,13 @@
     "listing.key": 26,
     "table.key": 46,
     "key.definition_demoted": 14,
-    "table.support": 4
+    "table.support": 4,
+    "section.boxed_elsewhere": 44
   },
-  "placed": 18,
-  "linked": 20,
+  "placed": 19,
+  "linked": 19,
   "key_items": 13,
-  "key_items_placed": 12,
+  "key_items_placed": 13,
   "axioms": [
     "propext",
     "Classical.choice",
@@ -226,5 +225,9 @@
     "math.OC",
     "stat.ML"
   ],
-  "license": "CC-BY-4.0"
+  "license": "CC-BY-4.0",
+  "version": {
+    "gdm": "v1",
+    "shown": "v3"
+  }
 }

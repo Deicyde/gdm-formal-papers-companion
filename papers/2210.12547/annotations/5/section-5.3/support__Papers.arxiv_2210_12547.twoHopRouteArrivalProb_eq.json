@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.twoHopRouteArrivalProb_eq",
+        "module": "Papers.arxiv_2210_12547.Applications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.twoHopRouteArrivalProb_eq",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L680-L703"
+          },
+          "snippet": {
+            "line": 680,
+            "text": "theorem twoHopRouteArrivalProb_eq (T : ℝ) :\n    let G := SimpleGraph.completeGraph (Fin 3)\n    let P := edgeGaussianProductMeasure G (fun _ ↦ 1) (fun _ ↦ 1)\n    let tEdge : G.edgeSet → (G.edgeSet → ℝ) → ℝ := fun e ω ↦ ω e\n    twoHopExampleWalk.IsPath ∧\n      ProbabilityTheory.iIndepFun tEdge P ∧\n      (∀ e : G.edgeSet,\n        ProbabilityTheory.HasLaw (tEdge e) (ProbabilityTheory.gaussianReal 1 1) P) ∧\n      pathVariance twoHopExampleWalk (fun _ ↦ (1 : ℝ≥0)) = 2 ∧\n      P.real {ω | pathTravelTime twoHopExampleWalk tEdge ω ≤ T} =\n        ProbabilityTheory.cdf (ProbabilityTheory.gaussianReal 0 1) ((T - 2) / √2) := by"
+          }
+        }
+      }
+    }
+  ]
+}

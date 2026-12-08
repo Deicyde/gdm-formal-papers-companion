@@ -14,13 +14,11 @@
             "kind": "theorem"
           },
           "destination": {
-            "fragment": "L477-L489",
-            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/TeichmullerTwist.lean"
+            "fragment": "L477-L489"
           },
           "snippet": {
             "line": 477,
-            "text": "theorem coprime_and_dvd_div_of_twistedPrimitiveChar_ne_zero {p : ℕ} [hp : Fact p.Prime]\n    {K : Type*} [NormedField K] [NormedAlgebra ℚ_[p] K] {f : ℕ} (χ : DirichletCharacter K f)\n    (n : ℕ) (hne : twistedPrimitiveChar p χ n p ≠ 0) :\n    Nat.Coprime p (twistedConductor p χ n) ∧\n      ∀ {F : ℕ}, f ∣ F → p ∣ F → twistedConductor p χ n ∣ (F / p) := by",
-            "truncated": false
+            "text": "theorem coprime_and_dvd_div_of_twistedPrimitiveChar_ne_zero {p : ℕ} [hp : Fact p.Prime]\n    {K : Type*} [NormedField K] [NormedAlgebra ℚ_[p] K] {f : ℕ} (χ : DirichletCharacter K f)\n    (n : ℕ) (hne : twistedPrimitiveChar p χ n p ≠ 0) :\n    Nat.Coprime p (twistedConductor p χ n) ∧\n      ∀ {F : ℕ}, f ∣ F → p ∣ F → twistedConductor p χ n ∣ (F / p) := by"
           }
         }
       }

@@ -1,0 +1,28 @@
+{
+  "note": "GDM's README table says: “§3.2–3.3, §4.1 cluster operators & trace factorization”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.one_le_re_Z0",
+        "module": "Papers.arxiv_2508_15907.ClusterOperators"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.one_le_re_Z0",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L617-L629",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/ClusterOperators.lean"
+          },
+          "snippet": {
+            "line": 617,
+            "text": "theorem one_le_re_Z0 {h : Lattice D → Matrix (Fin q) (Fin q) ℂ}\n    (hh : ∀ x, IsGappedOnSite (h x)) (Λ : Finset (Lattice D)) (β : ℝ) :\n    1 ≤ (Z0 h Λ β).re := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

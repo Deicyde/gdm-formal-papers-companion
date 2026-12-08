@@ -19,8 +19,7 @@
           },
           "snippet": {
             "line": 787,
-            "text": "@[expose] def IsIndexedEquipartition (P : Fin m → Finset V) : Prop :=\n  (∀ i, (P i).Nonempty) ∧\n    Pairwise (fun i j ↦ Disjoint (P i) (P j)) ∧\n    Finset.univ.biUnion P = Finset.univ ∧\n    ∀ i j : Fin m, ((#(P i) : ℤ) - (#(P j) : ℤ)).natAbs ≤ 1",
-            "truncated": false
+            "text": "@[expose] def IsIndexedEquipartition (P : Fin m → Finset V) : Prop :=\n  (∀ i, (P i).Nonempty) ∧\n    Pairwise (fun i j ↦ Disjoint (P i) (P j)) ∧\n    Finset.univ.biUnion P = Finset.univ ∧\n    ∀ i j : Fin m, ((#(P i) : ℤ) - (#(P j) : ℤ)).natAbs ≤ 1"
           }
         }
       }

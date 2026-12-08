@@ -3,8 +3,8 @@
   "kind": "section",
   "subject": {
     "location": {
-      "page": 11,
-      "rect": [0.14238, 0.08796, 0.71749, 0.01347]
+      "page": 16,
+      "rect": [0.11438, 0.80219, 0.77124, 0.01852]
     },
     "title": "Section 4",
     "extensions": {
@@ -14,12 +14,22 @@
     }
   },
   "object": {
-    "role": "support"
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "snippet": {
+          "truncated": true
+        }
+      }
+    }
   },
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [11]
+        "physical": [16]
       },
       "provenance": {
         "method": "GDM module doc listing; box by printed label (section heading)"

@@ -1,0 +1,36 @@
+{
+  "note": "GDM's docstring says: “…niform `O(μ²)` normal-form tracking constant `C_1` for DBC Lemma 4.1.” GDM's correspondence table lists it as: `Lemma 4.1` (PBC & DBC). GDM's formalization note: **Sobolev index shift in `Lemma 4.1`** (`BambusiCaratiPenati.tex:1719–1753` `Lemma 4.1`, `arXiv:0802.2211v1`): The unnumbered `eqnarray*` at `BambusiCaratiPenati.tex:1747–1753` in the proof of Lemma `4.1` bounds `‖X_{Z_r}(ψ^a)‖_{s,0}` via Corollary `3.5` (`(3.75)`) at `s₁ = 1` on `ψ^a ∈ H^{s + 1, 0}`, which requires `s + 1 < 5 / 2`, i.e. `s < 3 / 2` (as `oddStepSq` leaves `H^{r,0}` for `r ≥ 5/2`). Lemma `4.1` and Theorem `2.1` DBC are proved across the full stated range `1 / 2 < s < 5 / 2` by replacing that step with Duhamel integration by parts in time against the dispersive phase `1 - ω_k` (`NLSLemma41DBC.lean`). Verified in `Papers.arxiv_0802_2211.erratum_09_lemma_4_1_sobolev_shift_range`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.dbcLemma41Const",
+        "module": "Papers.arxiv_0802_2211.NLSLemma41DBC"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.dbcLemma41Const",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L135-L144",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/NLSLemma41DBC.lean"
+          },
+          "snippet": {
+            "line": 135,
+            "text": "def dbcLemma41Const (s a α β T B_φ : ℝ) : ℝ :=\n  let K_ψ : ℝ := Real.sqrt 2 * restrictConst s * B_φ + 1\n  let K_init : ℝ :=\n    16 * kgShiftConstDBC s a α β *\n      (Real.sqrt (Real.sqrt (1 + 4 * a)) * (Real.sqrt 2 * restrictConst s * B_φ)) ^ 2 +\n    a * (Real.sqrt 2 * restrictConst (s + 2) * B_φ)\n  let K_osc : ℝ := dbcDuhamelOscConst s a α β T B_φ\n  Real.exp (12 * kgNFConstDBC s a α β * K_ψ ^ 2 * T) *\n    (K_init + K_osc + (16 * kgRemConstDBC s a α β * K_ψ ^ 4 +\n      nlsDispersionConst s a * B_φ) * T)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

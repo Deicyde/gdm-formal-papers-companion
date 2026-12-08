@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.qcqp_joint_convergence_rates",
+        "module": "Papers.arxiv_2106_11577.Witnesses"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.qcqp_joint_convergence_rates"
+          },
+          "destination": {
+            "fragment": "L517-L591"
+          },
+          "snippet": {
+            "line": 517,
+            "text": "theorem qcqp_joint_convergence_rates :\n    qcqpPoint ∈ qcqpSet ∧\n    qcqpF qcqpPoint true ≠ qcqpF qcqpPoint false ∧\n    qcqpG qcqpPoint true ≠ qcqpG qcqpPoint false ∧\n    IsOptimal qcqpSet qcqpNoiseMeasure qcqpF qcqpG 0 ∧\n    (∀ K : ℕ, 1 ≤ K → ∀ i : Fin 2,\n      ∫ ω, (gVec qcqpNoiseMeasure qcqpG (slpmmAvg qcqpSet qcqpG qcqpV0 qcqpV\n          (1 / Real.sqrt (K : ℝ)) (Real.sqrt (K : ℝ)) 0 qcqpSample K ω)).ofLp i\n        ∂qcqpSampleMeasure ≤\n        ((1 + Real.sqrt ((2 : ℕ) : ℝ) * (2 : ℝ) ^ 2) * kappaBar 2 3 2 2 1 2 + 2 * 2) /\n            Real.sqrt (K : ℝ) +\n          ((1 + Real.sqrt ((2 : ℕ) : ℝ) * (2 : ℝ) ^ 2) * kappa2 2 3 2 1 2 +\n            Real.sqrt ((2 : ℕ) : ℝ) * 3 * (2 : ℝ) ^ 2) / (K : ℝ)) ∧\n    (∀ K : ℕ, 1 ≤ K →\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

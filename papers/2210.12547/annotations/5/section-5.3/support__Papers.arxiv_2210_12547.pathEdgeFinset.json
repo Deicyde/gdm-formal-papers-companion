@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.pathEdgeFinset",
+        "module": "Papers.arxiv_2210_12547.Applications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.pathEdgeFinset",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L401-L403"
+          },
+          "snippet": {
+            "line": 401,
+            "text": "def pathEdgeFinset {V : Type*} [DecidableEq V] {G : SimpleGraph V} {s t : V}\n    (p : G.Walk s t) : Finset G.edgeSet :=\n  (p.edges.attach.map fun e ↦ ⟨e.1, p.edges_subset_edgeSet e.2⟩).toFinset"
+          }
+        }
+      }
+    }
+  ]
+}

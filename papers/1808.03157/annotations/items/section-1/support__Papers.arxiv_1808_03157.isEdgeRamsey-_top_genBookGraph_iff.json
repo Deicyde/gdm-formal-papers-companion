@@ -19,8 +19,7 @@
           },
           "snippet": {
             "line": 259,
-            "text": "theorem isEdgeRamsey₂_top_genBookGraph_iff {k n N : ℕ} :\n    (⊤ : SimpleGraph (Fin N)).IsEdgeRamsey₂ (genBookGraph k n) (genBookGraph k n) ↔\n      ∀ (G : SimpleGraph (Fin N)) [DecidableRel G.Adj],\n        genBookGraph k n ⊑ G ∨ genBookGraph k n ⊑ Gᶜ :=",
-            "truncated": false
+            "text": "theorem isEdgeRamsey₂_top_genBookGraph_iff {k n N : ℕ} :\n    (⊤ : SimpleGraph (Fin N)).IsEdgeRamsey₂ (genBookGraph k n) (genBookGraph k n) ↔\n      ∀ (G : SimpleGraph (Fin N)) [DecidableRel G.Adj],\n        genBookGraph k n ⊑ G ∨ genBookGraph k n ⊑ Gᶜ :="
           }
         }
       }

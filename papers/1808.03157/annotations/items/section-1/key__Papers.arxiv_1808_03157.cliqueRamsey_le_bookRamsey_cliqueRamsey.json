@@ -19,8 +19,7 @@
           },
           "snippet": {
             "line": 683,
-            "text": "theorem cliqueRamsey_le_bookRamsey_cliqueRamsey {k t : ℕ} (hkt : k ≤ t) :\n    cliqueRamsey t t ≤ bookRamsey k (cliqueRamsey (t - k) t) := by",
-            "truncated": false
+            "text": "theorem cliqueRamsey_le_bookRamsey_cliqueRamsey {k t : ℕ} (hkt : k ≤ t) :\n    cliqueRamsey t t ≤ bookRamsey k (cliqueRamsey (t - k) t) := by"
           }
         }
       }

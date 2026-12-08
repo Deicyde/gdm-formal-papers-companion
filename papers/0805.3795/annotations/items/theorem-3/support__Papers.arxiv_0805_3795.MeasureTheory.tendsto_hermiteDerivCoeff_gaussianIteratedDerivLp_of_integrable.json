@@ -1,10 +1,10 @@
 {
-  "note": "GDM's module doc says: “Uncut `L²(ℝ)` convergence of `∑_{k = 0}^N b_k(f) (d^k/dx^k)(e^{-x^2})` to `f` under the `L¹(e^{x^2 / 2})` hypothesis of Theorem 3 (lines 481--497): `MeasureTheory.tendsto_hermiteDerivCoeff_sum_of_integrable`, `MeasureTheory.tendsto_hermiteDerivCoeff_gaussianIteratedDerivLp_of_integrable`.” GDM's correspondence table lists it as: §1 (Theorem 1), §2 (Theorem 3); §2 (Theorem 3, `L¹(e^{x²/2})` regime). GDM's formalization note: As in Theorem 3, the untruncated integral coefficient formula requires `f₂(x) e^{x^2 / 2}` to be integrable / square-integrable (on a general bounded-interval target `f ∈ L²([a, b], ℝ)`, the cutoff `f₂ · χ_{[-M, M]}` is used instead).",
+  "note": "GDM's module doc says: “Uncut `L²(ℝ)` convergence of `∑_{k = 0}^N b_k(f) (d^k/dx^k)(e^{-x^2})` to `f` under the `L¹(e^{x^2 / 2})` hypothesis of Theorem 3 (lines 481--497): `MeasureTheory.tendsto_hermiteDerivCoeff_sum_of_integrable`, `MeasureTheory.tendsto_hermiteDerivCoeff_gaussianIteratedDerivLp_of_integrable`.” GDM's correspondence table lists it as: §1 (Theorem 1), §2 (Theorem 3); §2 (Theorem 3, `L¹(e^{x²/2})` regime). GDM's formalization notes: Substituting `f₂(x) = (2π)^{-1/2} (e^{-·^2} * 𝓕⁻¹[f])(x)` into Theorem 3's prefactor `(-1)^n / (n! √π)` yields `(-1)^n / (n! √2 π)` rather than `(-1)^n / (n! 2π)` (the constant `(2π)^{-1/2} · π^{-1/2} = (√2 π)^{-1}`, not `(2π)^{-1}`). ¶ As in Theorem 3, the untruncated integral coefficient formula requires `f₂(x) e^{x^2 / 2}` to be integrable / square-integrable (on a general bounded-interval target `f ∈ L²([a, b], ℝ)`, the cutoff `f₂ · χ_{[-M, M]}` is used instead).",
   "subject": [
     {
       "location": {
         "page": 5,
-        "rect": [0.21569, 0.73822, 0.56863, 0.1532]
+        "rect": [0.21569, 0.73822, 0.56863, 0.10438]
       },
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {

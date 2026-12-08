@@ -1,0 +1,54 @@
+{
+  "id": "proposition-2.7",
+  "kind": "proposition",
+  "note": "GDM's README says: “**Counterexample to Proposition 2.7's `\"and\"` phrasing ($K_3$)**: `Papers.arxiv_1308_3427.prop_error1_and_counterexample`.” GDM's formalization notes: ### 2. Section 2, Proposition 2.7 (`\\label{error1}`, lines 215–221), Example 2.1 (lines 225–227), and Corollary 2.8 (`\\label{cor 2.6}`, lines 230–236): Star Graph Neighbor-Degree Sums and Equality Characterization ¶ Proposition 2.7 (`\\label{error1}`, quoting Theorem 6(b) of Maden, Das, and Çevik, *Appl. Math. Comput.* 219 (2013) 5025–5032) states equality in ¶ In Proposition 2.7, the literal conjunction `\"regular and bipartite semi-regular\"` fails on any connected non-bipartite regular graph such as $K_3$, where $q_1(K_3) = 4$ attains the bound while $K_3$ is not bipartite. ¶ **Counterexample to Proposition 2.7's `\"and\"` phrasing ($K_3$)**: `Papers.arxiv_1308_3427.prop_error1_and_counterexample`.",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.1122, 0.42593, 0.7756, 0.16077]
+      },
+      "title": "Proposition 2.7",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "proposition-2.7@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.prop_error1_and_counterexample",
+        "module": "Papers.arxiv_1308_3427.SignlessLaplacianBounds"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.prop_error1_and_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L684-L702",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1308.3427/Papers/arxiv_1308_3427/SignlessLaplacianBounds.lean"
+          },
+          "snippet": {
+            "line": 684,
+            "text": "theorem prop_error1_and_counterexample :\n    let G : SimpleGraph (Fin 3) := ⊤\n    G.Connected ∧ Antitone (G.degree ·) ∧ G.signlessLapSpectralRadius = 4 ∧\n      signlessMadenBound G = 4 ∧ G.signlessLapSpectralRadius = signlessMadenBound G ∧\n      G.IsRegular ∧ ¬ G.IsSemiRegularBipartite ∧ ¬ (G.IsRegular ∧ G.IsSemiRegularBipartite) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

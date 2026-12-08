@@ -1,5 +1,5 @@
 {
-  "note": "GDM's docstring says: “One-step feasibility preservation and minimax latency descent along `Algorithm3Iterate`” GDM's correspondence table lists it as: Section IV, Algorithm 3 & eqs. (31)–(34); Algorithms 1–3 Trajectory Witnesses.",
+  "note": "GDM's module doc says: “**Algorithm 3 convergence & complexity (Section IV)**: `algorithm3_latency_step`, `algorithm3_schedule_feasible`, `algorithm3_latency_antitone`, `algorithm3_latency_bddBelow`, `algorithm3_latency_tendsto`, `fdmaPowerBwIpmComplexity`, `algorithm3Complexity`, `algorithm3Complexity_eq_sum_steps`, `algorithm3Complexity_po…” GDM's correspondence table lists it as: Section IV, Algorithm 3 & eqs. (31)–(34); Algorithms 1–3 Trajectory Witnesses.",
   "object": [
     {
       "location": {
@@ -28,7 +28,7 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "provenance": {
-        "method": "GDM docstring label; box by printed label (label)"
+        "method": "GDM module doc listing; box by printed label (label)"
       }
     }
   }

@@ -1,10 +1,12 @@
 {
+  "note": "GDM's module doc says: “Section 3.1, Definition 3.1, lines 445–462 (`(a, b)`-optimal weights and `r = 3` values): `Papers.arxiv_2010_00867.stencilIndex_subset_iff`, `Papers.arxiv_2010_00867.optimalWeight`, `Papers.arxiv_2010_00867.stencilPoly_eval_midpoint_eq_sum_optimalWeight_Icc`, `Papers.arxiv_2010_00867.eq_optimalWeight_of_eval_midpoint`…” GDM's formalization notes: ### 3. Summation Index Range for `(a, b)`-Optimal Weights (Section 3.1, Definition 3.1, lines 445–450) ¶ **Source location:** `rational_order_weno_ad.tex`, Section 3.1, Definition 3.1 (lines 445–450 of `arXiv:2010.00867v1`). ¶ **Discrepancy:** For `r \\le a \\le 2r - 1` and `a - r \\le b \\le r - 1`, Definition 3.1 writes the midpoint decomposition of `p_b^a(x_{j - 1/2})` over the unshifted index range `k = 0, \\dots, a - r`. While this coincides with the active sub-stencils when `b = a - r`, in general the `(r + 1)`-point sub-stencils `S_k^r` contained in `S_b^a` are those with `b - (a - r) \\le k \\le b` (as written by the authors immediately below on line 459 for `(r, a, b) = (3, 4, 2)`, where `p_2^4(x_{j-1/2}) = C_{2,1}^4 p_1^3(x_{j-1/2}) + C_{2,2}^4 p_2^3(x_{j-1/2})`). Whenever `b > a - r`, the node `x_{j+b} \\in S_b^a` lies outside `S_0^r \\cup \\dots \\cup S_{a-r}^r`, so no real constants `c_0, \\dots, c_{a-r}` can represent `p_b^a(x_{j - 1/2})` across all smooth functions `f`. ¶ **Discrepancy:** Theorem 4.1 states both binomial formulas (`b = l - 1` and `b = l`) uniformly for `1 \\le l \\le r` and `0 \\le k \\le l`. In Definition 3.1, the `(a, b)`-optimal weights require `b \\le r - 1`, so the `b = l` branch requires `l \\le r - 1` (at `l = r`, the denominator `r - k` vanishes at `k = r`, and for `r = 3, l = 3` the weights over `k \\in \\{0, 1, 2\\}` equal `0, 7/16, 21/40`, summing to `77 / 80 \\ne 1`). Similarly, the `b = l - 1` branch carries the factor `(l - k) / (r - k)` and requires `k < r` to avoid the indeterminate `0 / 0` form at `l = k = r` (where the sub-stencil index `k` also leaves the valid range `0 \\le k \\le r - 1`).",
   "object": [
     {
       "location": {
         "declaration": "Papers.arxiv_2010_00867.stencilIndex_subset_iff",
         "module": "Papers.arxiv_2010_00867.OptimalWeights"
       },
+      "role": "key",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
@@ -21,5 +23,12 @@
         }
       }
     }
-  ]
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (label)"
+      }
+    }
+  }
 }

@@ -8,12 +8,12 @@
     "bytes": 648134,
     "pages": 15
   },
-  "records": 482,
+  "records": 381,
   "items": [
     {
       "item": "Algorithm 1",
-      "key": 3,
-      "support": 13,
+      "key": 0,
+      "support": 10,
       "placed": true,
       "method": "label",
       "pages": [
@@ -22,8 +22,8 @@
     },
     {
       "item": "Algorithm 2",
-      "key": 7,
-      "support": 9,
+      "key": 5,
+      "support": 6,
       "placed": true,
       "method": "label",
       "pages": [
@@ -333,93 +333,13 @@
       ]
     },
     {
-      "item": "Section 2",
-      "key": 0,
-      "support": 13,
-      "placed": true,
-      "method": "section heading",
-      "pages": [
-        3
-      ]
-    },
-    {
-      "item": "Section 3",
-      "key": 0,
-      "support": 5,
-      "placed": true,
-      "method": "section heading",
-      "pages": [
-        5
-      ]
-    },
-    {
-      "item": "Section 3.A",
-      "key": 0,
-      "support": 4,
-      "placed": true,
-      "method": "subsection heading",
-      "pages": [
-        6
-      ]
-    },
-    {
-      "item": "Section 3.B",
+      "item": "Section 3.F",
       "key": 0,
       "support": 12,
       "placed": true,
       "method": "subsection heading",
       "pages": [
-        7
-      ]
-    },
-    {
-      "item": "Section 3.C",
-      "key": 0,
-      "support": 6,
-      "placed": true,
-      "method": "subsection heading",
-      "pages": [
-        8
-      ]
-    },
-    {
-      "item": "Section 3.D",
-      "key": 0,
-      "support": 14,
-      "placed": true,
-      "method": "subsection heading",
-      "pages": [
-        8
-      ]
-    },
-    {
-      "item": "Section 3.E",
-      "key": 0,
-      "support": 11,
-      "placed": true,
-      "method": "subsection heading",
-      "pages": [
         9
-      ]
-    },
-    {
-      "item": "Section 3.F",
-      "key": 0,
-      "support": 17,
-      "placed": true,
-      "method": "subsection heading",
-      "pages": [
-        9
-      ]
-    },
-    {
-      "item": "Section 4",
-      "key": 0,
-      "support": 19,
-      "placed": true,
-      "method": "section heading",
-      "pages": [
-        10
       ]
     },
     {
@@ -445,7 +365,7 @@
     {
       "item": "Theorem 2",
       "key": 0,
-      "support": 16,
+      "support": 15,
       "placed": true,
       "method": "label",
       "pages": [
@@ -502,17 +422,18 @@
   "counts": {
     "table.unresolved": 13,
     "tex_labels.mapped": 0,
-    "docstring.support": 33,
-    "docstring.key": 22,
+    "docstring.support": 9,
+    "docstring.key": 14,
     "listing.key": 15,
-    "listing.support": 111,
+    "listing.support": 108,
     "table.support": 563,
-    "table.key": 12
+    "table.key": 12,
+    "section.boxed_elsewhere": 89
   },
-  "placed": 41,
-  "linked": 54,
-  "key_items": 9,
-  "key_items_placed": 8,
+  "placed": 33,
+  "linked": 46,
+  "key_items": 8,
+  "key_items_placed": 7,
   "axioms": [
     "propext",
     "Classical.choice",

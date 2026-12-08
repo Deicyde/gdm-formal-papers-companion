@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.routeArrivalProb_eq_standardGaussianCDF_of_ne",
+        "module": "Papers.arxiv_2210_12547.Applications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.routeArrivalProb_eq_standardGaussianCDF_of_ne",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L561-L572"
+          },
+          "snippet": {
+            "line": 561,
+            "text": "theorem routeArrivalProb_eq_standardGaussianCDF_of_ne {V Ω : Type*} [DecidableEq V]\n    {G : SimpleGraph V} {s t : V} (hst : s ≠ t) (p : G.Walk s t) [MeasurableSpace Ω]\n    {P : Measure Ω} [IsProbabilityMeasure P] {tEdge : G.edgeSet → Ω → ℝ}\n    {μ : G.edgeSet → ℝ} {σSq : G.edgeSet → ℝ≥0}\n    (hIndep : ProbabilityTheory.iIndepFun tEdge P)\n    (hLaw : ∀ e : G.edgeSet,\n      ProbabilityTheory.HasLaw (tEdge e) (ProbabilityTheory.gaussianReal (μ e) (σSq e)) P)\n    (hσ : ∀ e : G.edgeSet, σSq e ≠ 0) (T : ℝ) :\n    P.real {ω | pathTravelTime p tEdge ω ≤ T} =\n      ProbabilityTheory.cdf (ProbabilityTheory.gaussianReal 0 1)\n        ((T - pathMean p μ) / √(pathVariance p σSq : ℝ)) :="
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,5 +1,4 @@
 {
-  "note": "GDM's README table says: “Section 3 point-measure sorted-atom continuity (Resnick Prop. 3.13)”",
   "object": [
     {
       "location": {
@@ -13,13 +12,11 @@
             "kind": "def"
           },
           "destination": {
-            "fragment": "L72-L73",
-            "href": "https://github.com/google-deepmind/formal-papers-2023/blob/757f8f1280e364a93317eb28f361555e720e9dca/arxiv/2309.10721/Papers/arxiv_2309_10721/IntegerPointMeasure.lean"
+            "fragment": "L72-L73"
           },
           "snippet": {
             "line": 72,
-            "text": "def IntegerPointMeasure (K : Type*) [TopologicalSpace K] [MeasurableSpace K] : Type _ :=\n  { μ : LocallyFiniteMeasure K // (μ : Measure K).IsIntegerValued }",
-            "truncated": false
+            "text": "def IntegerPointMeasure (K : Type*) [TopologicalSpace K] [MeasurableSpace K] : Type _ :=\n  { μ : LocallyFiniteMeasure K // (μ : Measure K).IsIntegerValued }"
           }
         }
       }

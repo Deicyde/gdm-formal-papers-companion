@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.pathIncidenceVec",
+        "module": "Papers.arxiv_2210_12547.Applications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.pathIncidenceVec",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L575-L577"
+          },
+          "snippet": {
+            "line": 575,
+            "text": "noncomputable def pathIncidenceVec {V : Type*} [DecidableEq V] {G : SimpleGraph V} {s t : V}\n    (p : G.Walk s t) : EuclideanSpace ℝ G.edgeSet :=\n  WithLp.toLp 2 (fun e : G.edgeSet ↦ if e ∈ pathEdgeFinset p then 1 else 0)"
+          }
+        }
+      }
+    }
+  ]
+}

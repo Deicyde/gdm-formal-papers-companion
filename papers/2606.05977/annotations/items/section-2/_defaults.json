@@ -1,6 +1,7 @@
 {
   "id": "section-2",
   "kind": "section",
+  "note": "GDM's module doc says: “Section 2, Angularly decoupled triangular systems (`\\eqref{eq:reduced_b}`–`\\eqref{eq:F_comp}`, `\\label{Theorem:main}`, `\\eqref{eq:forward_substitution}`): `systemMatrixEntry_diag_of_nonneg`, `systemMatrixEntry_diag_eq_neg`, `systemMatrixEntry_diag_eq_zero_of_gt`, `triangularSystemEntry`, `forwardSubstCoeff`, `forall_s…”",
   "subject": {
     "location": {
       "page": 5,
@@ -14,7 +15,14 @@
     }
   },
   "object": {
-    "role": "support"
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2606.05977/Papers/arxiv_2606_05977/RadialGramSchmidt.lean"
+        }
+      }
+    }
   },
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {

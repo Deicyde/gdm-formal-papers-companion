@@ -9,8 +9,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "Papers.arxiv_2106_11577.measureReal_avg_F_sub_fObj_ge_le_exp",
-            "kind": "theorem"
+            "id": "Papers.arxiv_2106_11577.measureReal_avg_F_sub_fObj_ge_le_exp"
           },
           "destination": {
             "fragment": "L273-L301",
@@ -18,8 +17,7 @@
           },
           "snippet": {
             "line": 273,
-            "text": "theorem measureReal_avg_F_sub_fObj_ge_le_exp\n    {P : Measure Ω} [IsProbabilityMeasure P] {Pξ : Measure Ξ}\n    {C : Set (EuclideanSpace ℝ (Fin n))}\n    {F : EuclideanSpace ℝ (Fin n) → Ξ → ℝ}\n    (hF_meas : Measurable (Function.uncurry F))\n    {ξ : ℕ → Ω → Ξ} (hξ : ∀ j, Measurable (ξ j))\n    (hξ_indep : iIndepFun ξ P) (hξ_ident : ∀ j, Measure.map (ξ j) P = Pξ)\n    {σo : ℝ} (hσo : 0 < σo)\n    (hF_exp : ∀ x ∈ C,\n      Integrable (fun z' ↦ Real.exp ((F x z' - fObj Pξ F x) ^ 2 / σo ^ 2)) Pξ)\n    (hF_lt : ∀ x ∈ C,\n      ∫ z', Real.exp ((F x z' - fObj Pξ F x) ^ 2 / σo ^ 2) ∂Pξ ≤ Real.exp 1)\n    {z : EuclideanSpace ℝ (Fin n)} (hz : z ∈ C)\n    {K : ℕ} (hK : 1 ≤ K) {ρ : ℝ} (hρ : 0 ≤ ρ) :\n  …",
-            "truncated": true
+            "text": "theorem measureReal_avg_F_sub_fObj_ge_le_exp\n    {P : Measure Ω} [IsProbabilityMeasure P] {Pξ : Measure Ξ}\n    {C : Set (EuclideanSpace ℝ (Fin n))}\n    {F : EuclideanSpace ℝ (Fin n) → Ξ → ℝ}\n    (hF_meas : Measurable (Function.uncurry F))\n    {ξ : ℕ → Ω → Ξ} (hξ : ∀ j, Measurable (ξ j))\n    (hξ_indep : iIndepFun ξ P) (hξ_ident : ∀ j, Measure.map (ξ j) P = Pξ)\n    {σo : ℝ} (hσo : 0 < σo)\n    (hF_exp : ∀ x ∈ C,\n      Integrable (fun z' ↦ Real.exp ((F x z' - fObj Pξ F x) ^ 2 / σo ^ 2)) Pξ)\n    (hF_lt : ∀ x ∈ C,\n      ∫ z', Real.exp ((F x z' - fObj Pξ F x) ^ 2 / σo ^ 2) ∂Pξ ≤ Real.exp 1)\n    {z : EuclideanSpace ℝ (Fin n)} (hz : z ∈ C)\n    {K : ℕ} (hK : 1 ≤ K) {ρ : ℝ} (hρ : 0 ≤ ρ) :\n  …"
           }
         }
       }

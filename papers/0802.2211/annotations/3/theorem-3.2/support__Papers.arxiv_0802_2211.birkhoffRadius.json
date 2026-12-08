@@ -1,0 +1,60 @@
+{
+  "note": "GDM's docstring says: “…-independent ball radius `R_*` on which the two-step Lie transform `𝒯 = 𝒯₁ ∘ 𝒯₂` and its inverse `𝒯⁻¹ = 𝒯₂⁻¹ ∘ 𝒯₁⁻¹` are analytic symplectomorphisms satisfying Theorem 3.2.” GDM's correspondence table lists it as: Abstract Birkhoff normal form (`Theorem 3.2`). GDM's formalization notes: **Globally `C^∞` radial-cutoff symplectic flows vs. real analyticity in `Theorems 3.1`–`3.2`** (`BambusiCaratiPenati.tex:730–799` `Theorem 3.1`, `BambusiCaratiPenati.tex:850–870` `Theorem 3.2`, `arXiv:0802.2211v1`): Theorems `3.1` and `3.2` state that the canonical transformation `T` is analytic in a neighborhood of the origin. The formalization constructs `lieFlow` (`LieFlow.lean`) as the global flow of a smooth radial cutoff (`Real.smoothTransition`) agreeing identically with the polynomial generator `χ` on `Metric.ball 0 (lieOuterRadius r M)`. This yields global `ContDiff ℝ ∞` symplectomorphisms (`birkhoffTransform`, `kgTransformPBC`, `kgTransformSkew`, `kgTransformDBC`) that coincide identically with the exact untruncated polynomial Lie flows on the `N, s, σ`-independent balls `Metric.ball 0 (birkhoffRadius ...)` and `Metric.ball 0 (kgRadius ...)`. ¶ **Globally reflection-invariant cubic extension off `IsSkewSymmetric` (`Remark 3.1`)** (`BambusiCaratiPenati.tex:690–723` `Remark 3.1`, `(3.7)`–`(3.8)`, `arXiv:0802.2211v1`): The step-extended cubic Hamiltonian `H₁(p, q) = (α / 3) ∑_j s_j q_j³` (`hamH1`) is reflection-invariant on `IsSkewSymmetric` (where `q_{-(N+1)} = 0`), but acquires a Nyquist boundary discrepancy `(2 α / 3) q_{-(N+1)}³` under `reflectPhase` off `IsSkewSymmetric` (`hamH1_reflectPhase`). To apply the abstract Birkhoff normal form (`Theorem 3.2`) with global reflection equivariance, the DBC normal-form construction (`LatticeNonlinearitySmoothness.lean`, `KleinGordonNormalFormTheorem.lean`) defines `hamH1Skew α := hamH1 α ∘ skewProj` (and analogously `hamZ0Skew`), which agrees identically with `hamH1` and `hamZ0` — together with their Hamiltonian vector fields and trajectories — on `IsSkewSymmetric` and hence on the intrinsic Dirichlet phase space `DBCPhaseSpace`.",
+  "subject": [
+    {
+      "location": {
+        "page": 11,
+        "rect": [0.21569, 0.80976, 0.56863, 0.03283]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3.2@0"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 12,
+        "rect": [0.21569, 0.15909, 0.56863, 0.18939]
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3.2@1"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.birkhoffRadius",
+        "module": "Papers.arxiv_0802_2211.AbstractNormalForm"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.birkhoffRadius",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L61-L63",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/AbstractNormalForm.lean"
+          },
+          "snippet": {
+            "line": 61,
+            "text": "noncomputable def birkhoffRadius (a M₁ M₂ : ℝ) : ℝ :=\n  min (lieFlowRadius 1 (homologicalConst a * M₁) / 2)\n    (lieFlowRadius 2 (homologicalConst a * (2 * M₁ * (homologicalConst a * M₁) + M₂)) / 2)",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (label)"
+      }
+    }
+  }
+}

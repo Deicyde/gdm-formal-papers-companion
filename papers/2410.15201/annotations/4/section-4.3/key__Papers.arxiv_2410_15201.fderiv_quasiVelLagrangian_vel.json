@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.fderiv_quasiVelLagrangian_vel",
+        "module": "Papers.arxiv_2410_15201.HamelFormalism"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.fderiv_quasiVelLagrangian_vel",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L670-L684"
+          },
+          "snippet": {
+            "line": 670,
+            "text": "theorem fderiv_quasiVelLagrangian_vel (l_ξ : Er × Eg × Er × Eg → ℝ)\n    (𝒜 : Er × Eg → (Er →L[ℝ] Eg)) (r : Er) (g : Eg) (dr : Er) (ξ : Eg)\n    (hl : DifferentiableAt ℝ (fun ζ ↦ l_ξ (r, g, dr, ζ)) ξ) :\n    fderiv ℝ (fun Ω ↦ quasiVelLagrangian l_ξ 𝒜 (r, g, dr, Ω)) (ξ + 𝒜 (r, g) dr) =\n      fderiv ℝ (fun ζ ↦ l_ξ (r, g, dr, ζ)) ξ := by"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 5.1 (``, ``): `subpCoeffA`, `subpCoeffB`, `subpCoeffC`, `phiSubp`, `slpmmSubObj_eq_alpha_mul_phiSubp_add`, `strongConvexOn_phiSubp`, `lipschitzWith_phiSubpGrad`, `phiSubp_eq_sInf_qp`, `isMinOn_phiSubp_iff_isMinOn_qp`, `phiSubpStationaryOne`, `phiSubpGrad_phiSubpStationaryOne_eq_zero`, `isMinOn_phiSubp_one_of_m…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.subpCoeffB",
+        "module": "Papers.arxiv_2106_11577.Subproblem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.subpCoeffB",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L99-L103",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/Subproblem.lean"
+          },
+          "snippet": {
+            "line": 99,
+            "text": "noncomputable def subpCoeffB (σ α : ℝ) (lam : EuclideanSpace ℝ (Fin p))\n    (gval : EuclideanSpace ℝ (Fin p)) (vval : Fin p → EuclideanSpace ℝ (Fin n))\n    (yk : EuclideanSpace ℝ (Fin n)) (i : Fin p) : ℝ :=\n  lam.ofLp i / Real.sqrt (σ * α) + Real.sqrt (σ / α) * gval.ofLp i -\n    ⟪Real.sqrt (σ / α) • vval i, yk⟫_ℝ"
+          }
+        }
+      }
+    }
+  ]
+}

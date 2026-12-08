@@ -1,0 +1,27 @@
+{
+  "note": "GDM's module doc says: “Section 5.1 (``, ``): `subpCoeffA`, `subpCoeffB`, `subpCoeffC`, `phiSubp`, `slpmmSubObj_eq_alpha_mul_phiSubp_add`, `strongConvexOn_phiSubp`, `lipschitzWith_phiSubpGrad`, `phiSubp_eq_sInf_qp`, `isMinOn_phiSubp_iff_isMinOn_qp`, `phiSubpStationaryOne`, `phiSubpGrad_phiSubpStationaryOne_eq_zero`, `isMinOn_phiSubp_one_of_m…”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2106_11577.subpCoeffC",
+        "module": "Papers.arxiv_2106_11577.Subproblem"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2106_11577.subpCoeffC",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L120-L122",
+            "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/Subproblem.lean"
+          },
+          "snippet": {
+            "line": 120,
+            "text": "noncomputable def subpCoeffC (α : ℝ) (v0val yk : EuclideanSpace ℝ (Fin n)) :\n    EuclideanSpace ℝ (Fin n) :=\n  (1 / α) • v0val - yk"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.oneNearestNeighbor_accuracy_of_isDeltaCover",
+        "module": "Papers.arxiv_2210_12547.CoveringComplexity"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.oneNearestNeighbor_accuracy_of_isDeltaCover",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L148-L169"
+          },
+          "snippet": {
+            "line": 148,
+            "text": "theorem oneNearestNeighbor_accuracy_of_isDeltaCover {d m N : ℕ}\n    {φ : EuclideanSpace ℝ (Fin d) → EuclideanSpace ℝ (Fin m)}\n    {Y : Set (EuclideanSpace ℝ (Fin d))}\n    {yData : Fin N → EuclideanSpace ℝ (Fin d)} (hyData : ∀ i, yData i ∈ Y)\n    {L : ℝ≥0} (hL : 0 < L) (hLip : LipschitzOnWith L φ Y)\n    {ε : ℝ} (hcov : IsDeltaCover Y yData (ε / (L : ℝ)))\n    {phiHat : EuclideanSpace ℝ (Fin d) → EuclideanSpace ℝ (Fin m)}\n    (hnn : IsOneNearestNeighbor yData (φ ∘ yData) phiHat) :\n    ∀ y ∈ Y, ‖phiHat y - φ y‖ ≤ ε := by"
+          }
+        }
+      }
+    }
+  ]
+}

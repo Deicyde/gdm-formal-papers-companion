@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 986,
-            "text": "theorem congruence_classes_boolAtomAlg_eq_range_boolThetaPartition [ComplementedLattice D] :\n    {P_part | ∃ θ : ternaryBinLanguage.Congruence (BoolAtomAlg m),\n      P_part = θ.toSetoid.classes} = Set.range (boolThetaPartition m) := by",
-            "truncated": false
+            "text": "theorem congruence_classes_boolAtomAlg_eq_range_boolThetaPartition [ComplementedLattice D] :\n    {P_part | ∃ θ : ternaryBinLanguage.Congruence (BoolAtomAlg m),\n      P_part = θ.toSetoid.classes} = Set.range (boolThetaPartition m) := by"
           }
         }
       }

@@ -19,8 +19,7 @@
           },
           "snippet": {
             "line": 113,
-            "text": "def genBookGraphZeroRightIsoTop (k : ℕ) :\n    genBookGraph k 0 ≃g (⊤ : SimpleGraph (Fin k)) where\n  toEquiv := Equiv.sumEmpty (Fin k) (Fin 0)\n  map_rel_iff' := by\n    rintro (u | v) (w | z)\n    · simp\n    · exact Fin.elim0 z\n    · exact Fin.elim0 v\n    · exact Fin.elim0 v",
-            "truncated": false
+            "text": "def genBookGraphZeroRightIsoTop (k : ℕ) :\n    genBookGraph k 0 ≃g (⊤ : SimpleGraph (Fin k)) where\n  toEquiv := Equiv.sumEmpty (Fin k) (Fin 0)\n  map_rel_iff' := by\n    rintro (u | v) (w | z)\n    · simp\n    · exact Fin.elim0 z\n    · exact Fin.elim0 v\n    · exact Fin.elim0 v"
           }
         }
       }

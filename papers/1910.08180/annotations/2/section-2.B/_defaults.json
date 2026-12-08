@@ -1,6 +1,7 @@
 {
   "id": "section-2.B",
   "kind": "section",
+  "note": "GDM's module doc says: “Section II.B (`arXiv:1910.08180v1`): in the $SU(2)$ BG coordinate expansion (Eq. 20), $1 / i^n = (-i)^n$ gives $(-i z)^n$ rather than $(+i z)^n$ (`su2BGCoherentState_apply`, spin-$1/2$ counterexample `normSq_su2BGPlusSignState_spin_half_eq_five_halves`); in the $SU(2)$ Perelomov paragraph, parameters are $p = 1, q = 0…”",
   "subject": {
     "location": {
       "page": 6,
@@ -17,6 +18,9 @@
     "role": "support",
     "extensions": {
       "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
         "destination": {
           "href": "https://github.com/google-deepmind/formal-papers-2019/blob/59ad3d7539531cb5c93878cd379188677ef2b642/arxiv/1910.08180/Papers/arxiv_1910_08180/TruncatedCoherentStates.lean"
         },

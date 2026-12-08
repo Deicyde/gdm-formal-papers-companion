@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 1075,
-            "text": "def lowerClosureHom (P : Type*) [PartialOrder P] :\n    PowersetAlg P →[ternaryBinLanguage] LowerSetAlg P :=\n  mkTernaryHom (fun X ↦ ⟨lowerClosure X.toSet⟩)\n    (fun X Y ↦ LowerSetAlg.ext (lowerClosure_powersetSharp X.toSet Y.toSet))\n    (fun X Y ↦ LowerSetAlg.ext (lowerClosure_powersetDollar X.toSet Y.toSet))\n    (fun X Y ↦ LowerSetAlg.ext (lowerClosure_union X.toSet Y.toSet))",
-            "truncated": false
+            "text": "def lowerClosureHom (P : Type*) [PartialOrder P] :\n    PowersetAlg P →[ternaryBinLanguage] LowerSetAlg P :=\n  mkTernaryHom (fun X ↦ ⟨lowerClosure X.toSet⟩)\n    (fun X Y ↦ LowerSetAlg.ext (lowerClosure_powersetSharp X.toSet Y.toSet))\n    (fun X Y ↦ LowerSetAlg.ext (lowerClosure_powersetDollar X.toSet Y.toSet))\n    (fun X Y ↦ LowerSetAlg.ext (lowerClosure_union X.toSet Y.toSet))"
           }
         }
       }

@@ -6,12 +6,10 @@
         "declaration": "Papers.arxiv_1808_03157.IsBlueBlowUpMonoParts.of_induce",
         "module": "Papers.arxiv_1808_03157.ColoredErdosStone"
       },
-      "role": "support",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "Papers.arxiv_1808_03157.IsBlueBlowUpMonoParts.of_induce",
-            "kind": "theorem"
+            "id": "Papers.arxiv_1808_03157.IsBlueBlowUpMonoParts.of_induce"
           },
           "destination": {
             "fragment": "L119-L152",
@@ -19,18 +17,10 @@
           },
           "snippet": {
             "line": 119,
-            "text": "theorem IsBlueBlowUpMonoParts.of_induce {V : Type*} {G_red G_blue : SimpleGraph V}\n    {S : Finset V} {k t : ℕ} {P : Fin k → Finset (S : Set V)}\n    (hP : IsBlueBlowUpMonoParts (G_red.induce (S : Set V)) (G_blue.induce (S : Set V)) k t P) :\n    IsBlueBlowUpMonoParts G_red G_blue k t\n      (fun i ↦ (P i).map (Function.Embedding.subtype _)) ∧\n      ∀ i, (P i).map (Function.Embedding.subtype _) ⊆ S := by",
-            "truncated": false
+            "text": "theorem IsBlueBlowUpMonoParts.of_induce {V : Type*} {G_red G_blue : SimpleGraph V}\n    {S : Finset V} {k t : ℕ} {P : Fin k → Finset (S : Set V)}\n    (hP : IsBlueBlowUpMonoParts (G_red.induce (S : Set V)) (G_blue.induce (S : Set V)) k t P) :\n    IsBlueBlowUpMonoParts G_red G_blue k t\n      (fun i ↦ (P i).map (Function.Embedding.subtype _)) ∧\n      ∀ i, (P i).map (Function.Embedding.subtype _) ⊆ S := by"
           }
         }
       }
     }
-  ],
-  "extensions": {
-    "org.mathlib-initiative.formal-companion.overlay": {
-      "provenance": {
-        "method": "GDM module doc listing; box by printed label (section heading)"
-      }
-    }
-  }
+  ]
 }

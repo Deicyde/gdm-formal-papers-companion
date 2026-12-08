@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.sampleComplexityLowerBound",
+        "module": "Papers.arxiv_2210_12547.CoveringComplexity"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.sampleComplexityLowerBound",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L244-L245"
+          },
+          "snippet": {
+            "line": 244,
+            "text": "noncomputable def sampleComplexityLowerBound (d : ℕ) (volY L ε : ℝ) : ℝ :=\n  (volY / unitBallVolume d) * (L / ε) ^ d"
+          }
+        }
+      }
+    }
+  ]
+}

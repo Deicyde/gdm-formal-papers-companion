@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Lemma `lem:counting` (`arXiv:2508.15907v1`, Section 3.5)” GDM's correspondence table lists it as: §3.2 `lem:TInorm`, §3.5 trace bounds, §4.1 `lem:LPPL-TInorm`; §3.4 `lem:ratiopartition`, §3.5 `lem:counting`, §4.1 perturbed ratio; §2.2, §3.5 `thm:DoC`, `eq:thm-DoC`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.lem_counting",
+        "module": "Papers.arxiv_2508_15907.PartitionAndCounting"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.lem_counting"
+          },
+          "destination": {
+            "fragment": "L428-L431",
+            "href": "https://github.com/google-deepmind/formal-papers-2025/blob/dbf4993261a477ad5c76c1189d1617b5ef27e5e4/arxiv/2508.15907/Papers/arxiv_2508_15907/PartitionAndCounting.lean"
+          },
+          "snippet": {
+            "line": 428,
+            "text": "theorem lem_counting (D R : ℕ) :\n    ∃ C > 0, ∀ (v₁ : Lattice D) (k : ℕ),\n      ({S : Finset (Lattice D) | v₁ ∈ S ∧ #S = k ∧ IsRConnected R S}.ncard : ℝ) ≤ C ^ k :=",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (section heading)"
+      }
+    }
+  }
+}

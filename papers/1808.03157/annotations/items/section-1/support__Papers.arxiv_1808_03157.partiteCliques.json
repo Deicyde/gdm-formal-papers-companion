@@ -19,8 +19,7 @@
           },
           "snippet": {
             "line": 944,
-            "text": "@[expose] def partiteCliques (G : SimpleGraph V) [DecidableRel G.Adj] {k : ℕ}\n    (U : Fin k → Finset V) : Finset (Fin k → V) :=\n  (Fintype.piFinset U).filter fun x ↦ ∀ i j : Fin k, i ≠ j → G.Adj (x i) (x j)",
-            "truncated": false
+            "text": "@[expose] def partiteCliques (G : SimpleGraph V) [DecidableRel G.Adj] {k : ℕ}\n    (U : Fin k → Finset V) : Finset (Fin k → V) :=\n  (Fintype.piFinset U).filter fun x ↦ ∀ i j : Fin k, i ≠ j → G.Adj (x i) (x j)"
           }
         }
       }

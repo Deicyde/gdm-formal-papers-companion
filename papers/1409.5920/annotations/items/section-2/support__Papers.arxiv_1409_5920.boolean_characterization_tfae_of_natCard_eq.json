@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 751,
-            "text": "theorem boolean_characterization_tfae_of_natCard_eq {D B : Type*} [DistribLattice D]\n    [BoundedOrder D] [Finite D] [BooleanAlgebra B] [Finite B]\n    (hcard : Nat.card {b : B // IsAtom b} = Nat.card (JoinIrred D)) :\n    [∀ a b : B, boolDollarOp (atomEquivJoinIrredOfNatCardEq hcard) a b ≤ a ⊓ b,\n     (∀ a : B, boolSharpOp (atomEquivJoinIrredOfNatCardEq hcard) a a = a) ∧\n       (∀ a : B, boolDollarOp (atomEquivJoinIrredOfNatCardEq hcard) a a = a),\n     (dollarOp : D → D → D) = sharpOp,\n     ComplementedLattice D].TFAE :=",
-            "truncated": false
+            "text": "theorem boolean_characterization_tfae_of_natCard_eq {D B : Type*} [DistribLattice D]\n    [BoundedOrder D] [Finite D] [BooleanAlgebra B] [Finite B]\n    (hcard : Nat.card {b : B // IsAtom b} = Nat.card (JoinIrred D)) :\n    [∀ a b : B, boolDollarOp (atomEquivJoinIrredOfNatCardEq hcard) a b ≤ a ⊓ b,\n     (∀ a : B, boolSharpOp (atomEquivJoinIrredOfNatCardEq hcard) a a = a) ∧\n       (∀ a : B, boolDollarOp (atomEquivJoinIrredOfNatCardEq hcard) a a = a),\n     (dollarOp : D → D → D) = sharpOp,\n     ComplementedLattice D].TFAE :="
           }
         }
       }

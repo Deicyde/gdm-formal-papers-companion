@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.xxz_satisfies_DoC_LI_LPPL",
+        "module": "Papers.arxiv_2508_15907.XXZExample"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.xxz_satisfies_DoC_LI_LPPL",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L1340-L1400"
+          },
+          "snippet": {
+            "line": 1340,
+            "text": "theorem xxz_satisfies_DoC_LI_LPPL :\n    (∀ (Λ : Finset (Lattice 1)) (β : ℝ), 0 ≤ β →\n      ∀ (X Y : Finset (Lattice 1)) (hX : X ⊆ Λ) (hY : Y ⊆ Λ),\n        IsRConnected 1 X → IsRConnected 1 Y →\n        ∀ (A : LocalAlg X 2) (B : LocalAlg Y 2),\n          ‖gibbsExp 1 xxzChainH0 xxzChainV Λ\n                (isHermitian_H (fun x ↦ (isGappedOnSite_xxzChainH0 x).isHermitian)\n                  isRelFormBounded_xxzChainV_docA.isHermitian Λ) β\n                (TauCeti.QuantumSpin.inclusion hX A * TauCeti.QuantumSpin.inclusion hY B) -\n              gibbsExp 1 xxzChainH0 xxzChainV Λ\n                (isHermitian_H (fun x ↦ (isGappedOnSite_xxzChainH0 x).isHermitian)\n                  isRelFormBounded_xxzChainV_docA.isHermitian Λ) β\n                (TauCeti.QuantumSpin.inclusion hX A) *\n              gibbsExp 1 xxzChainH0 xxzChainV Λ\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ]
+}

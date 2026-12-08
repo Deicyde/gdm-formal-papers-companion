@@ -6,7 +6,6 @@
         "declaration": "Papers.arxiv_0910_1623.HasFullColRank",
         "module": "Papers.arxiv_0910_1623.Setup"
       },
-      "role": "support",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
@@ -19,18 +18,10 @@
           },
           "snippet": {
             "line": 536,
-            "text": "def HasFullColRank (A : Matrix I J 𝕜) (S : Finset J) : Prop :=\n  Function.Injective (colSubmatrix A S).mulVec",
-            "truncated": false
+            "text": "def HasFullColRank (A : Matrix I J 𝕜) (S : Finset J) : Prop :=\n  Function.Injective (colSubmatrix A S).mulVec"
           }
         }
       }
     }
-  ],
-  "extensions": {
-    "org.mathlib-initiative.formal-companion.overlay": {
-      "provenance": {
-        "method": "GDM module doc listing; box by printed label (subsection heading)"
-      }
-    }
-  }
+  ]
 }

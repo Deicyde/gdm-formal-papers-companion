@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 1472,
-            "text": "noncomputable def quotientHom : BoolAtomAlg m →[ternaryBinLanguage] DistribAlg D :=\n  (birkhoffAlgEquiv D).symm.toHom.comp\n    ((lowerClosureHom (JoinIrred D)).comp (atomSetAlgEquiv m).toHom)",
-            "truncated": false
+            "text": "noncomputable def quotientHom : BoolAtomAlg m →[ternaryBinLanguage] DistribAlg D :=\n  (birkhoffAlgEquiv D).symm.toHom.comp\n    ((lowerClosureHom (JoinIrred D)).comp (atomSetAlgEquiv m).toHom)"
           }
         }
       }

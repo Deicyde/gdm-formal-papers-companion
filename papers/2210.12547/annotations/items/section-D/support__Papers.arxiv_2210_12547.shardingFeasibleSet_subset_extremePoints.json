@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.shardingFeasibleSet_subset_extremePoints",
+        "module": "Papers.arxiv_2210_12547.Applications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.shardingFeasibleSet_subset_extremePoints",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L191-L195"
+          },
+          "snippet": {
+            "line": 191,
+            "text": "theorem shardingFeasibleSet_subset_extremePoints {T : ℕ} (D : ℕ) (m : Fin T → ℝ) (M : ℝ) :\n    shardingFeasibleSet (D := D) m M ⊆\n      (convexHull ℝ (shardingFeasibleSet (D := D) m M)).extremePoints ℝ := by"
+          }
+        }
+      }
+    }
+  ]
+}

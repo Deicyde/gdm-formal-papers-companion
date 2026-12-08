@@ -1,20 +1,24 @@
 {
   "work": "google-deepmind/formal-papers-2014/arxiv/1410.0742",
   "commit": "6b2e545c6eefdab310b79906b0839e0280569584",
-  "arxiv": "1410.0742v1",
+  "arxiv": "1410.0742v4",
   "title": "Rook theoretic proofs of some identities related to Spivey's Bell number formula",
   "pdf": {
-    "sha256": "eb25d3051343e4578c5984ca3b6824d4014a71c2c3a2d4929c76ce0e4ab6b8d9",
-    "bytes": 170999,
-    "pages": 9
+    "sha256": "e96cddf1be6568f441a57238a5a6f37e3366b2ad40c721dc7dcebd98ef9c56ec",
+    "bytes": 174732,
+    "pages": 11
   },
-  "records": 34,
+  "records": 58,
   "items": [
     {
       "item": "Corollary 11",
       "key": 0,
       "support": 3,
-      "placed": false
+      "placed": true,
+      "method": "label",
+      "pages": [
+        9
+      ]
     },
     {
       "item": "(1)",
@@ -33,7 +37,7 @@
       "placed": true,
       "method": "equation number",
       "pages": [
-        8
+        6
       ]
     },
     {
@@ -43,7 +47,7 @@
       "placed": true,
       "method": "equation number",
       "pages": [
-        8
+        6
       ]
     },
     {
@@ -53,20 +57,28 @@
       "placed": true,
       "method": "equation number",
       "pages": [
-        8
+        6
       ]
     },
     {
       "item": "(13)",
       "key": 0,
       "support": 3,
-      "placed": false
+      "placed": true,
+      "method": "equation number",
+      "pages": [
+        9
+      ]
     },
     {
       "item": "(14)",
       "key": 0,
       "support": 1,
-      "placed": false
+      "placed": true,
+      "method": "equation number",
+      "pages": [
+        9
+      ]
     },
     {
       "item": "(2)",
@@ -95,7 +107,7 @@
       "placed": true,
       "method": "equation number",
       "pages": [
-        4
+        5
       ]
     },
     {
@@ -145,20 +157,18 @@
       "placed": true,
       "method": "equation number",
       "pages": [
-        6
+        5
       ]
-    },
-    {
-      "item": "Lemma 1",
-      "key": 0,
-      "support": 4,
-      "placed": false
     },
     {
       "item": "Lemma 3",
       "key": 1,
       "support": 2,
-      "placed": false
+      "placed": true,
+      "method": "label",
+      "pages": [
+        4
+      ]
     },
     {
       "item": "Lemma 4",
@@ -167,14 +177,18 @@
       "placed": true,
       "method": "label",
       "pages": [
-        3
+        4
       ]
     },
     {
       "item": "Proposition 1",
       "key": 1,
       "support": 0,
-      "placed": false
+      "placed": true,
+      "method": "label",
+      "pages": [
+        2
+      ]
     },
     {
       "item": "Proposition 2",
@@ -183,14 +197,18 @@
       "placed": true,
       "method": "label",
       "pages": [
-        2
+        3
       ]
     },
     {
       "item": "Proposition 8",
       "key": 2,
       "support": 1,
-      "placed": false
+      "placed": true,
+      "method": "label",
+      "pages": [
+        7
+      ]
     },
     {
       "item": "Proposition 9",
@@ -199,26 +217,38 @@
       "placed": true,
       "method": "label",
       "pages": [
-        5
+        8
       ]
     },
     {
       "item": "Remark 3",
       "key": 0,
       "support": 1,
-      "placed": false
+      "placed": true,
+      "method": "label",
+      "pages": [
+        5
+      ]
     },
     {
       "item": "Remark 4",
       "key": 1,
       "support": 2,
-      "placed": false
+      "placed": true,
+      "method": "label",
+      "pages": [
+        6
+      ]
     },
     {
       "item": "Remark 6",
       "key": 0,
       "support": 1,
-      "placed": false
+      "placed": true,
+      "method": "label",
+      "pages": [
+        8
+      ]
     },
     {
       "item": "Section 5",
@@ -227,7 +257,7 @@
       "placed": true,
       "method": "section heading",
       "pages": [
-        8
+        9
       ]
     },
     {
@@ -237,14 +267,18 @@
       "placed": true,
       "method": "label",
       "pages": [
-        5
+        8
       ]
     },
     {
       "item": "Theorem 12",
       "key": 0,
       "support": 2,
-      "placed": false
+      "placed": true,
+      "method": "label",
+      "pages": [
+        9
+      ]
     },
     {
       "item": "Theorem 5",
@@ -253,14 +287,18 @@
       "placed": true,
       "method": "label",
       "pages": [
-        4
+        5
       ]
     },
     {
       "item": "Theorem 6",
       "key": 0,
       "support": 3,
-      "placed": false
+      "placed": true,
+      "method": "label",
+      "pages": [
+        5
+      ]
     },
     {
       "item": "Theorem 7",
@@ -269,26 +307,30 @@
       "placed": true,
       "method": "label",
       "pages": [
-        4
+        6
       ]
     }
   ],
   "counts": {
     "tex_labels.mapped": 0,
-    "docstring.support": 50,
+    "docstring.support": 46,
     "docstring.key": 9,
     "listing.key": 1,
     "listing.support": 3
   },
-  "placed": 19,
-  "linked": 31,
+  "placed": 30,
+  "linked": 30,
   "key_items": 6,
-  "key_items_placed": 2,
+  "key_items_placed": 6,
   "axioms": [
     "propext",
     "Classical.choice",
     "Quot.sound"
   ],
   "classification": null,
-  "license": "CC-BY-4.0"
+  "license": "CC-BY-4.0",
+  "version": {
+    "gdm": "v1",
+    "shown": "v4"
+  }
 }

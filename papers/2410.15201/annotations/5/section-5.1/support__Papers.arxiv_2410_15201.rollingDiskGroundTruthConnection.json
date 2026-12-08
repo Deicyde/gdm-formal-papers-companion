@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.rollingDiskGroundTruthConnection",
+        "module": "Papers.arxiv_2410_15201.RollingDisk"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.rollingDiskGroundTruthConnection",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L278-L279"
+          },
+          "snippet": {
+            "line": 278,
+            "text": "noncomputable def rollingDiskGroundTruthConnection (R : ℝ) (q : Fin 4 → ℝ) : Fin 3 → ℝ :=\n  ![0, -R * Real.cos (q 1), -R * Real.sin (q 1)]"
+          }
+        }
+      }
+    }
+  ]
+}

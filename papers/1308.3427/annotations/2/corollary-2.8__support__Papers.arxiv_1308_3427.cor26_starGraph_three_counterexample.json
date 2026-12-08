@@ -1,0 +1,54 @@
+{
+  "id": "corollary-2.8",
+  "kind": "corollary",
+  "note": "GDM's README says: “**Counterexample to Corollary 2.8's `\"only if regular\"` claim ($S_3$)**: `Papers.arxiv_1308_3427.cor26_starGraph_three_counterexample`.” GDM's formalization notes: ### 2. Section 2, Proposition 2.7 (`\\label{error1}`, lines 215–221), Example 2.1 (lines 225–227), and Corollary 2.8 (`\\label{cor 2.6}`, lines 230–236): Star Graph Neighbor-Degree Sums and Equality Characterization ¶ Corollary 2.8 states that equality in the bound above holds \"if and only if $G$ is a regular graph\". ¶ Consequently, $S_3$ (`SimpleGraph.starGraph (0 : Fin 3)`) is a connected non-regular graph with nonincreasing degree sequence $(2, 1, 1)$ satisfying $q_1(S_3) = 3 = \\mathrm{signlessMadenBound}(S_3)$, showing that regularity is not necessary in Corollary 2.8. By extremal-degree analysis of $d_u + s_u / d_u = c$ on a connected graph with $n \\ge 2$ vertices, equality holds if and only if $G$ is regular *or* semi-regular bipartite (matching Maden, Das, and Çevik's disjunction). ¶ **Counterexample to Corollary 2.8's `\"only if regular\"` claim ($S_3$)**: `Papers.arxiv_1308_3427.cor26_starGraph_three_counterexample`. ¶ **Non-degenerate vertex count (`[Nontrivial V]`, $n \\ge 2$) for degree and transmission denominators**: In Corollary 2.8, Theorem 3.6, and Theorem 3.8, the formulas divide by $d_i d_j$ or $\\mathcal{D}_i \\mathcal{D}_j$. On a connected graph with `[Nontrivial V]` ($n \\ge 2$), every vertex has strictly positive degree (`degree_pos_of_connected`) and strictly positive transmission (`SimpleGraph.Connected.transmission_pos`), avoiding division by zero on $K_1$.",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.1122, 0.73737, 0.7756, 0.15572]
+      },
+      "title": "Corollary 2.8",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "corollary-2.8@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1308_3427.cor26_starGraph_three_counterexample",
+        "module": "Papers.arxiv_1308_3427.SignlessLaplacianBounds"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1308_3427.cor26_starGraph_three_counterexample",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L708-L737",
+            "href": "https://github.com/google-deepmind/formal-papers-2013/blob/87d88d5f05f55ecd00b96bcb30617be5a1c93807/arxiv/1308.3427/Papers/arxiv_1308_3427/SignlessLaplacianBounds.lean"
+          },
+          "snippet": {
+            "line": 708,
+            "text": "theorem cor26_starGraph_three_counterexample :\n    let G : SimpleGraph (Fin 3) := SimpleGraph.starGraph (0 : Fin 3)\n    G.Connected ∧ (G.degree ·) = ![2, 1, 1] ∧ Antitone (G.degree ·) ∧\n      G.signlessLapSpectralRadius = 3 ∧ signlessMadenBound G = 3 ∧\n      G.signlessLapSpectralRadius = signlessMadenBound G ∧\n      G.IsSemiRegularBipartite ∧ ¬ G.IsRegular := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4]
+      },
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

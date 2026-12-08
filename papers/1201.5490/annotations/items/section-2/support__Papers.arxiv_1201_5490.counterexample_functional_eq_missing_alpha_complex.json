@@ -9,8 +9,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "Papers.arxiv_1201_5490.counterexample_functional_eq_missing_alpha_complex",
-            "kind": "theorem"
+            "id": "Papers.arxiv_1201_5490.counterexample_functional_eq_missing_alpha_complex"
           },
           "destination": {
             "fragment": "L824-L921",
@@ -18,8 +17,7 @@
           },
           "snippet": {
             "line": 824,
-            "text": "theorem counterexample_functional_eq_missing_alpha_complex :\n    let q : ℂ := 1 / 3; let α : ℂ := 2; let w : ℂ := 1 / 2; let x : ℂ := 1\n    ‖w‖ < 1 ∧ ‖q ^ α‖ < 1 ∧ q ^ α ≠ 1 ∧ q ^ α ≠ 0 ∧ ∃ t : ℂ,\n      modifiedDirichletGenFunC (1 : DirichletCharacter ℂ 1) t x q (q ^ α) w ≠\n        Complex.exp (t * complexQBracket (q ^ α) x) *\n          modifiedDirichletGenFunC (1 : DirichletCharacter ℂ 1) (q ^ x * t) 0 q (q ^ α) w := by",
-            "truncated": false
+            "text": "theorem counterexample_functional_eq_missing_alpha_complex :\n    let q : ℂ := 1 / 3; let α : ℂ := 2; let w : ℂ := 1 / 2; let x : ℂ := 1\n    ‖w‖ < 1 ∧ ‖q ^ α‖ < 1 ∧ q ^ α ≠ 1 ∧ q ^ α ≠ 0 ∧ ∃ t : ℂ,\n      modifiedDirichletGenFunC (1 : DirichletCharacter ℂ 1) t x q (q ^ α) w ≠\n        Complex.exp (t * complexQBracket (q ^ α) x) *\n          modifiedDirichletGenFunC (1 : DirichletCharacter ℂ 1) (q ^ x * t) 0 q (q ^ α) w := by"
           }
         }
       }

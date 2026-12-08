@@ -12,10 +12,14 @@ item alone; declarations GDM gives for several items at once, or only mentions, 
 Nobody has reviewed the links here.
 
 A box is placed only where the PDF prints the item's label, its equation number or its section
-heading. An item the PDF does not print, or prints twice over different statements, is left unplaced
-and listed in the paper's `produce-report.json`. This happens most often when GDM numbered the paper
-from a different arXiv version, or from its own build of the TeX source, than the one its
-`formalization.yaml` names.
+heading. A declaration GDM files under a whole section is boxed at the heading only when GDM links it
+to no numbered item that has a box. An item the PDF does not print, or prints twice over different
+statements, is left unplaced and listed in the paper's `produce-report.json`. This happens most often
+when GDM numbered the paper from its own build of the TeX source.
+
+For six papers, `formalization.yaml` names v1 but GDM's statements are those of a later arXiv version.
+`data/versions.json` gives the version each of them shows and maps GDM's numbers to the ones that
+version prints where they differ. Claude agents made that file; no person has reviewed it.
 
 ## Papers
 
@@ -46,8 +50,9 @@ A box is placed where the paper's latest arXiv version prints GDM's label, but t
 another statement, for instance when GDM numbered from the journal version. Claude agents then read each of the
 537 placed parts against GDM's text and the Lean statements, twice, and a third reading tried to refute each
 failure. `data/paperlib-check.json` gives each part's verdict, with the PDF, boxes and links that were read; the
-73 parts and 2 boxes that failed are left out. No person has reviewed the check. The 236 papers here are those
-that keep at least one placed part.
+73 parts and 2 boxes that failed are left out. No person has reviewed the check. The box finder changed after
+the check, on 7 December 2026, and moved the boxes of 104 parts; their verdicts were made on the old boxes, and
+`data/paperlib-check.json` pins the new ones. The 236 papers here are those that keep at least one placed part.
 
 ## Rebuilding
 
@@ -60,7 +65,7 @@ It needs Python 3.11+, git, poppler's `pdftohtml`, and a checkout of
 2. `scripts/fetch_pdfs.py <cache> 1308.3427v1 ...` fetches PDFs from arxiv.org, one every 15
    seconds as its robots.txt asks.
 3. `scripts/batch.py data/pilot.json --repos <clones> --pdfs <cache> --fc <formal-companion>
-   --paperlib-git <formal-papers clone> --jobs 4` runs `produce.py`, `cf overlay sync`,
+   --paperlib-git <formal-papers clone> --versions data/versions.json --jobs 4` runs `produce.py`, `cf overlay sync`,
    `cf overlay check` and the overlay's `build_site.py` for each paper.
 4. For the papers PaperLib cites, with a sparse clone of formal-papers at `642cfe616` holding `annotations/`
    and `PaperLib/`: `scripts/paperlib.py extract <formal-papers> <formal-companion> data/paperlib-items.json`,

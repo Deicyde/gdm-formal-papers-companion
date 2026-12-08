@@ -1,0 +1,36 @@
+{
+  "note": "GDM's README says: “**Sobolev index shift in `Lemma 4.1`** (`BambusiCaratiPenati.tex:1719–1753` `Lemma 4.1`, `arXiv:0802.2211v1`): The unnumbered `eqnarray*` at `BambusiCaratiPenati.tex:1747–1753` in the proof of Lemma `4.1` bounds `‖X_{Z_r}(ψ^a)‖_{s,0}` via Corollary `3.5` (`(3.75)`) at `s₁ = 1` on `ψ^a ∈ H^{s + 1, 0}`, which requires `…” GDM's correspondence table lists it as: `Lemma 4.1` (PBC & DBC). GDM's formalization note: **Sobolev index shift in `Lemma 4.1`** (`BambusiCaratiPenati.tex:1719–1753` `Lemma 4.1`, `arXiv:0802.2211v1`): The unnumbered `eqnarray*` at `BambusiCaratiPenati.tex:1747–1753` in the proof of Lemma `4.1` bounds `‖X_{Z_r}(ψ^a)‖_{s,0}` via Corollary `3.5` (`(3.75)`) at `s₁ = 1` on `ψ^a ∈ H^{s + 1, 0}`, which requires `s + 1 < 5 / 2`, i.e. `s < 3 / 2` (as `oddStepSq` leaves `H^{r,0}` for `r ≥ 5/2`). Lemma `4.1` and Theorem `2.1` DBC are proved across the full stated range `1 / 2 < s < 5 / 2` by replacing that step with Duhamel integration by parts in time against the dispersive phase `1 - ω_k` (`NLSLemma41DBC.lean`). Verified in `Papers.arxiv_0802_2211.erratum_09_lemma_4_1_sobolev_shift_range`.",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.erratum_09_lemma_4_1_sobolev_shift_range",
+        "module": "Papers.arxiv_0802_2211.Errata"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.erratum_09_lemma_4_1_sobolev_shift_range",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L596-L628",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/Errata.lean"
+          },
+          "snippet": {
+            "line": 596,
+            "text": "theorem erratum_09_lemma_4_1_sobolev_shift_range :\n    (∀ s : ℝ, 3 / 2 ≤ s → s < 5 / 2 → ¬ ((s + 1) - 1 / 2 < 2)) ∧\n    (∀ r : ℝ, 5 / 2 ≤ r →\n      ¬ Memℓp (fun k : ℤ ↦ analyticWeight r 0 k • (oddSinSqTrigCoeff k : ℂ)) 2) ∧\n    (∀ (α β T : ℝ), 0 ≤ T →\n      ∃ (φ : ℝ → ℝ → ℂ) (φ_sob : ℝ → AnalyticCircleSobolev (2 + 4) 0) (μ_star C_1 : ℝ),\n        0 < μ_star ∧ 0 ≤ C_1 ∧\n        IsTwoSidedPeriodicNLS (nlsGamma (1 / 6) α β) ((1 / 6) * T) φ ∧\n        ∀ N : ℕ, latticeSpacing N ≤ μ_star →\n          let μ := latticeSpacing N\n          let T_dom := T / μ ^ 2\n          let φ_s := fun τ ↦ AnalyticCircleSobolev.inclusion (by norm_num : (2 : ℝ) ≤ 2 + 4)\n            le_rfl (φ_sob τ)\n          let z₀ : PhaseSpace N 2 0 := μ • gridEmbed N (by norm_num : 1 / 2 < (2 : ℝ)) le_rfl\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM README listing; box by printed label (label)"
+      }
+    }
+  }
+}

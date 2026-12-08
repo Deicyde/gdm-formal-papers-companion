@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Multi-group partition Proposition 8, Part 1 (`main.tex:314, 318`)” GDM's formalization note: **Proposition 8, Part 2 (`main.tex:316`): multi-group rook partition identity**",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.genStirling_sum_eq_prod",
+        "module": "Papers.arxiv_1410_0742.BellIdentities"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.genStirling_sum_eq_prod"
+          },
+          "destination": {
+            "fragment": "L549-L692",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/BellIdentities.lean"
+          },
+          "snippet": {
+            "line": 549,
+            "text": "theorem genStirling_sum_eq_prod (n : ℕ) (m : Fin n → ℕ) (k : ℕ) (s : ℝ) {q : ℝ} (hq : 0 < q) :\n    genStirling s q (∑ i : Fin n, m i) k =\n      ∑ j ∈ (Fintype.piFinset fun i : Fin n ↦ Finset.Iic (m i)).filter\n          (fun j ↦ ∑ i : Fin n, j i = k),\n        ∏ i : Fin n,\n          rookWeightSum\n            (jPrimeBoard (m i)\n              (∑ t ∈ Finset.univ.filter (· < i), ((j t : ℝ) * (1 - s) + s * (m t : ℝ))))\n            (defaultRule (jPrimeBoard_height_mono _ _)) s q (m i - j i) := by",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

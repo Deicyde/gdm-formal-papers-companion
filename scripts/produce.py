@@ -9,6 +9,12 @@ mentions, are support links. Each record quotes the GDM text it comes from. Each
 item is boxed on the arXiv PDF where the page prints its label (`locate.py`), and
 GDM's formalization notes that name the item are added to its note.
 
+A declaration GDM files under a whole section is boxed at the section's heading,
+unless GDM also links it to a numbered item that has a box. With `--placements`
+(data/section-placements.json), the one place a model's reading enters: a declaration
+that Claude agents placed on a statement printed in that section, and two more agents
+confirmed, is boxed there instead, and its record says so.
+
     produce.py <work checkout> <pdf> <out dir> --repo <owner/name> --commit <sha> --path <arxiv/ID>
 """
 
@@ -31,6 +37,144 @@ import tags  # noqa: E402
 
 NS = "org.mathlib-initiative.formal-companion.overlay"
 LABEL_RE = re.compile(r"\\label\{([^{}]+)\}")
+PASSAGE = "Passage"     # an unnumbered passage of a section: (PASSAGE, (section number, page, n))
+
+
+def item_label(item: tuple) -> str:
+    kind, num = item
+    if kind == PASSAGE:
+        sec, page, n = num
+        return f"{tags.label(tags.SECTION, sec)}, p. {page}" + (f" ({n})" if n > 1 else "")
+    return tags.label(kind, num)
+
+
+def item_ident(item: tuple) -> str:
+    kind, num = item
+    if kind == PASSAGE:
+        sec, page, n = num
+        return f"passage-{tags.item_id(tags.SECTION, sec).split('-', 1)[1]}-p{page}" + (f"-{n}" if n > 1 else "")
+    return tags.item_id(kind, num)
+
+
+def drop_boxed_elsewhere(links: dict, places: dict, counts: dict) -> None:
+    """A declaration GDM also links to a numbered item that has a box is not repeated on a section heading."""
+    boxed = {key for item, linked in links.items() if item[0] != tags.SECTION and places.get(item)
+             and places[item].boxes for key in linked}
+    for item in [i for i in links if i[0] == tags.SECTION]:
+        for key in [k for k in links[item] if k in boxed]:
+            del links[item][key]
+            counts["section.boxed_elsewhere"] += 1
+        if not links[item]:
+            del links[item]
+
+
+def parse_label(label: str) -> tuple[str, str] | None:
+    """`Theorem 6` -> ("Theorem", "6"); `(25)` -> equation 25; `Section 3.4` / `Appendix B` -> a section."""
+    label = label.strip()
+    if label.startswith("(") and label.endswith(")"):
+        return tags.EQUATION, label[1:-1]
+    if label.startswith(("Section ", "Appendix ")):
+        return section_item(label)
+    hits = [(k, n) for k, n, _s, _e in tags.find(label)]
+    return hits[0] if len(hits) == 1 else None
+
+
+def renumber(links: dict, notes: dict, row_labels: dict, printed: dict, counts: dict) -> dict:
+    """Move GDM's links from the label GDM writes to the one the PDF prints (data/versions.json `printed`).
+
+    Every label is taken out before any is put back, so a shift like (3.32) -> (3.31), (3.33) -> (3.32) moves each
+    link once. Returns `{(printed item, declaration key): GDM's label}`."""
+    taken = []
+    for gdm_label, label in printed.items():
+        src, dst = parse_label(gdm_label), parse_label(label)
+        if not src or not dst:
+            raise SystemExit(f"data/versions.json: cannot read {gdm_label!r} -> {label!r}")
+        taken.append((gdm_label, dst, links.pop(src, {}), notes.pop(src, []), row_labels.pop(src, [])))
+    renamed = {}
+    for gdm_label, dst, linked, note, rows in taken:
+        for key, value in linked.items():
+            have = links[dst].get(key)
+            if have is None or (have[1] != "key" and value[1] == "key"):
+                links[dst][key] = value
+                renamed[(dst, key)] = gdm_label
+        counts["renumbered"] += bool(linked)
+        if note:
+            notes[dst] = list(notes.get(dst) or []) + note
+        if rows:
+            row_labels[dst] = list(row_labels.get(dst) or []) + rows
+    return renamed
+
+
+def section_item(label: str) -> tuple[str, str]:
+    for head in ("Appendix ", "Section "):
+        if label.startswith(head):
+            return tags.SECTION, label[len(head):]
+    raise SystemExit(f"data/section-placements.json: not a section: {label}")
+
+
+def apply_placements(links: dict, places: dict, doc, entry: dict, counts: dict) -> dict:
+    """Move each declaration that Claude agents placed on a statement printed in its section there.
+
+    Passages of one section that share rows on a page become one passage, boxed over all their rows. Returns
+    `{(item, key): section label}` for the links it moved; a placement whose statement the page does not show, or
+    whose declaration is no longer filed under that section, moves nothing and is counted."""
+    # Passages first: their spans, merged where they share rows, numbered by position within (section, page).
+    spans: dict = {}
+    for sec_label, by_name in entry["sections"].items():
+        sec = section_item(sec_label)
+        for name, p in by_name.items():
+            if p["target"] == "passage":
+                span = doc.passage_span(p["page"], p["first_words"], p["last_words"])
+                if span:
+                    spans.setdefault((sec, p["page"]), []).append([*span, (name, sec_label)])
+    passage_of: dict = {}
+    for (sec, page), found in spans.items():
+        merged: list[list] = []
+        for start, end, who in sorted(found, key=lambda x: (x[0], x[1])):
+            if merged and start <= merged[-1][1]:
+                merged[-1][1] = max(merged[-1][1], end)
+                merged[-1][2].append(who)
+            else:
+                merged.append([start, end, [who]])
+        for n, (start, end, whos) in enumerate(merged, 1):
+            item = (PASSAGE, (sec[1], page, n))
+            places[item] = doc.span(start, end)
+            for who in whos:
+                passage_of[who] = item
+    moved = {}
+    for sec_label, by_name in entry["sections"].items():
+        sec = section_item(sec_label)
+        used = set()
+        for key, value in list(links.get(sec, {}).items()):
+            name = bare(value[0].full_name)
+            p = by_name.get(name)
+            if not p:
+                continue
+            used.add(name)
+            if p["target"] == "passage":
+                target = passage_of.get((name, sec_label))
+            else:
+                target = parse_label(p["label"] if p["target"] == "statement" else f"({p['label'].strip('() ')})")
+                if target and target not in places:
+                    places[target] = doc.place(*target)
+            if target is None or target[0] == tags.SECTION:
+                counts["placement.not_found"] += 1
+                continue
+            if not places.get(target) or not places[target].boxes:
+                counts["placement.not_found"] += 1
+                continue
+            d, _role, method, origin, quote = value
+            have = links[target].get(key)
+            if have is None or (have[1] != "key" and p["role"] == "key"):
+                links[target][key] = (d, p["role"], method, origin, quote)
+                moved[(target, key)] = sec_label
+            del links[sec][key]
+            counts["placement.moved"] += 1
+        counts["placement.unused"] += len(set(by_name) - used)
+        if sec in links and not links[sec]:
+            del links[sec]
+    return moved
+
 
 
 def fc_imports(fc: Path):
@@ -488,8 +632,17 @@ def produce(args) -> dict:
     m = re.fullmatch(r"(.+?)(v\d+)", arxiv)
     if m:
         arxiv, version = m.group(1), version or m.group(2)
+    # Once GDM writes the whole identifier (`arxiv_version: "2104.12364v1"`): only its `vN` is the version.
+    m = re.fullmatch(r".*?(v\d+)", version)
+    version = m.group(1) if m else version
     if not version and args.version:
         version = args.version
+    gdm_version = version
+    correction = json.loads(args.versions.read_text())["works"].get(arxiv) if args.versions else None
+    if correction:
+        if correction["gdm"] != gdm_version:
+            raise SystemExit(f"{arxiv}: data/versions.json says GDM names {correction['gdm']}, formalization.yaml says {gdm_version}")
+        version = correction["show"]
     ident = f"{arxiv}{version}"
     source_id = f"arxiv-{ident}"
     sha, size, npages = pdf_info(args.pdf)
@@ -508,12 +661,21 @@ def produce(args) -> dict:
 
     links, counts = work.links()
     notes = work.notes()
+    renamed = renumber(links, notes, work.row_labels, (correction or {}).get("printed", {}), counts)
     doc = locate.Document(pdflayout.layout(args.pdf))
+    places = {item: doc.place(*item) for item in links}
+    drop_boxed_elsewhere(links, places, counts)
+    moved: dict = {}
+    entry = json.loads(args.placements.read_text())["works"].get(arxiv) if args.placements else None
+    if entry:
+        if entry["pdf_sha256"] != sha or entry["gdm_commit"] != args.commit:
+            raise SystemExit(f"{arxiv}: data/section-placements.json was read on another PDF or GDM commit")
+        moved = apply_placements(links, places, doc, entry, counts)
     records, report_items = [], []
-    for (kind, num), linked in sorted(links.items(), key=lambda kv: (kv[0][0], kv[0][1])):
-        place = doc.place(kind, num)
+    for (kind, num), linked in sorted(links.items(), key=lambda kv: (kv[0][0], str(kv[0][1]))):
+        place = places.get((kind, num))
         has_key = any(v[1] == "key" for v in linked.values())
-        row = {"item": tags.label(kind, num), "key": sum(v[1] == "key" for v in linked.values()),
+        row = {"item": item_label((kind, num)), "key": sum(v[1] == "key" for v in linked.values()),
                "support": sum(v[1] == "support" for v in linked.values())}
         if not place or not place.boxes:
             row["placed"] = False
@@ -521,19 +683,20 @@ def produce(args) -> dict:
             continue
         row.update(placed=True, method=place.method, pages=sorted({b.page for b in place.boxes}))
         report_items.append(row)
-        iid = tags.item_id(kind, num)
-        label = tags.label(kind, num)
+        iid = item_ident((kind, num))
+        label = item_label((kind, num))
         subject = []
         for n, box in enumerate(place.boxes):
             end = json.loads(json.dumps(pdf_end))
             end["location"] = {"page": box.page, "rect": box.rect}
-            end["title"] = label if place.printed == label else f"{label} (printed {place.printed})"
+            end["title"] = label if place.printed in (label, "") else f"{label} (printed {place.printed})"
             end["extensions"][NS]["region"] = f"{iid}@{n}"
             subject.append(end)
         note = list(notes.get((kind, num)) or [])
         rows_said = [r for r in dict.fromkeys(work.row_labels.get((kind, num), [])) if r.strip() != label]
-        ordered = sorted(linked.values(), key=lambda v: (v[1] != "key", v[0].file, v[0].line))
-        for d, role, method, origin, (where, quote) in ordered:
+        ordered = sorted(linked.items(), key=lambda kv: (kv[1][1] != "key", kv[1][0].file, kv[1][0].line))
+        for key, (d, role, method, origin, (where, quote)) in ordered:
+            placed_from = moved.get(((kind, num), key))
             rec = {"id": iid, "kind": kind.lower()}
             if has_key and kind != tags.SECTION:
                 rec["status"] = "formalized"
@@ -542,14 +705,26 @@ def produce(args) -> dict:
                 said.append("GDM's correspondence table lists it as: " + "; ".join(rows_said) + ".")
             if note:
                 said.append("GDM's formalization note" + ("s" if len(note) > 1 else "") + ": " + " ¶ ".join(note))
+            if placed_from:
+                said.append(f"GDM files it under {placed_from}; Claude agents placed it on this "
+                            f"{'passage' if kind == PASSAGE else 'statement'}, and two more agents confirmed the placement.")
+            gdm_label = renamed.get(((kind, num), key))
+            if gdm_label:
+                said.append(f"GDM calls it {gdm_label}; this PDF prints it as {label}.")
             if said:
                 rec["note"] = " ".join(said)
             rec["subject"] = subject
             rec["object"] = [work.lean_end(d, role, origin)]
             rec["extensions"] = {NS: {
                 "locator": {"physical": sorted({b.page for b in place.boxes})},
-                "provenance": {"actor": "tool", "method": f"GDM {method}; box by printed label ({place.method})",
-                               "confirmed_by_human": False},
+                "provenance": ({"actor": "agent", "method": f"GDM {method} under {placed_from}; placed on this "
+                                f"{'passage' if kind == PASSAGE else 'statement'} by Claude agents, checked by two more "
+                                f"({place.method})", "confirmed_by_human": False} if placed_from else
+                               {"actor": "agent", "method": f"GDM {method} as {gdm_label}, which this PDF "
+                                f"prints as {label} (Claude agents' reading, checked by two more; {place.method})",
+                                "confirmed_by_human": False} if gdm_label else
+                               {"actor": "tool", "method": f"GDM {method}; box by printed label ({place.method})",
+                                "confirmed_by_human": False}),
             }}
             records.append(rec)
 
@@ -575,6 +750,15 @@ def produce(args) -> dict:
             p.parent.mkdir(parents=True, exist_ok=True)
             p.write_bytes(data)
 
+    version_note = (f" GDM labels this formalization arXiv {gdm_version}, but the statements and numbers it cites are "
+                    f"those of {version}, which is the version shown here." if correction and version != gdm_version else "")
+    if renamed:
+        version_note += (" Where GDM numbers a statement differently from this PDF, it is boxed where the PDF prints "
+                         "it, and its note gives GDM's number.")
+    if moved:
+        version_note += (" Where GDM files declarations under a whole section, Claude agents placed each on the "
+                         "statement it formalizes and two more agents checked every placement; a declaration they did "
+                         "not place stays on the section heading.")
     mod = next((d.file.split("/")[1] for d in work.decls if d.file.startswith("Papers/")), "")
     strip = next((bare(d.namespace) + "." for d in work.decls if d.namespace.startswith("Papers")), "")
     config = {
@@ -585,7 +769,7 @@ def produce(args) -> dict:
                  "prints its label and linked to the declarations GDM's docstrings, module docs and README give for "
                  "it. A key declaration is one GDM says states the item; a box with no key declaration has only "
                  "declarations GDM lists with it. The links are GDM's own claims, unreviewed; the boxes are placed "
-                 "automatically."),
+                 "automatically." + version_note),
         "back_link": {"href": "../../index.html", "text": "Back to the library"},
         "display": {"minimal": True, "strip_prefix": strip},
         "storage_key": f"gdm-{source_id}",
@@ -613,7 +797,7 @@ def produce(args) -> dict:
 <p>{esc(", ".join(authors))}, arXiv:{esc(ident)}, with each numbered statement that
 <a href="https://github.com/{args.repo}/tree/{args.commit}/{args.path}">{esc(args.repo)}/{esc(args.path)}</a>
 formalizes linked to its Lean declarations.</p>
-<p>The links are Google DeepMind's own claims, read from their docstrings, module docs and README; nobody has reviewed them here.</p>
+<p>The links are Google DeepMind's own claims, read from their docstrings, module docs and README; nobody has reviewed them here.{esc(version_note)}</p>
 <!-- formal-companion-overlay-link -->
 <p class="formal-companion-overlay-link"><a href="pdf-overlay/viewer/index.html">Source overlay</a></p>
 <!-- /formal-companion-overlay-link -->
@@ -631,6 +815,12 @@ formalizes linked to its Lean declarations.</p>
         "classification": (work.meta.get("classification") or {}).get("arxiv"),
         "license": src.get("license"),
     }
+    if correction:
+        report["version"] = {"gdm": gdm_version, "shown": version}
+    if renamed:
+        report["renumbered"] = dict(sorted({item_label(dst): v for (dst, _key), v in renamed.items()}.items()))
+    if entry:
+        report["placements"] = {k.split(".", 1)[1]: v for k, v in counts.items() if k.startswith("placement.")}
     (out / "produce-report.json").write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n")
     return report
 
@@ -646,6 +836,8 @@ def main() -> int:
     ap.add_argument("--fc", type=Path, required=True, help="formal-companion checkout")
     ap.add_argument("--paperlib-git", type=Path, help="a clone of google-deepmind/formal-papers")
     ap.add_argument("--version", help="the arXiv version, when formalization.yaml names none")
+    ap.add_argument("--versions", type=Path, help="data/versions.json: papers whose version GDM names wrongly")
+    ap.add_argument("--placements", type=Path, help="data/section-placements.json: section declarations Claude placed")
     args = ap.parse_args()
     report = produce(args)
     print(json.dumps({k: report[k] for k in ("arxiv", "records", "linked", "placed", "key_items", "key_items_placed")}))

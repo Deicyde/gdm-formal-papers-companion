@@ -1,6 +1,7 @@
 {
   "id": "section-2.A",
   "kind": "section",
+  "note": "GDM's module doc says: “`\\label{eq:f0}`, `\\label{eq:sin}`, `\\label{eq:sinz}`, `\\label{eq:gtil}`, `\\label{eq:c5}` (`preprint_pre.tex:84-118`): `transformedChannelMap_id_of_initial`, `transformedChannelMap_comp_on_upperHalfPlane`, `transformedChannelMap_semigroup`.” GDM's correspondence table lists it as: Section II.A (`preprint_pre.tex:63–108`, Eqs. (1)–(4), Fig. 1); Section II.A (`preprint_pre.tex:76–155`, Eqs. (1), (5)–(12)); Section II.A & II.C (`preprint_pre.tex:158–185, 263–270`, Eqs. (13)–(14), (25)).",
   "subject": {
     "location": {
       "page": 2,
@@ -17,6 +18,12 @@
     "role": "support",
     "extensions": {
       "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2011/blob/e9721b36f7ceadc42cd315d76203723050b8744e/arxiv/1107.1915/Papers/arxiv_1107_1915/ChannelFingers.lean"
+        },
         "snippet": {
           "truncated": false
         }
@@ -27,6 +34,9 @@
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
         "physical": [2]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (subsection heading)"
       }
     }
   }

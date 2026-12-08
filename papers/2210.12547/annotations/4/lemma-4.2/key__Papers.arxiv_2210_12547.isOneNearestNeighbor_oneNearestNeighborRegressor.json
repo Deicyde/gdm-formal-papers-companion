@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.isOneNearestNeighbor_oneNearestNeighborRegressor",
+        "module": "Papers.arxiv_2210_12547.CoveringComplexity"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.isOneNearestNeighbor_oneNearestNeighborRegressor",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L138-L142"
+          },
+          "snippet": {
+            "line": 138,
+            "text": "theorem isOneNearestNeighbor_oneNearestNeighborRegressor {d m N : ℕ} [NeZero N]\n    (yData : Fin N → EuclideanSpace ℝ (Fin d))\n    (phiData : Fin N → EuclideanSpace ℝ (Fin m)) :\n    IsOneNearestNeighbor yData phiData (oneNearestNeighborRegressor yData phiData) :="
+          }
+        }
+      }
+    }
+  ]
+}

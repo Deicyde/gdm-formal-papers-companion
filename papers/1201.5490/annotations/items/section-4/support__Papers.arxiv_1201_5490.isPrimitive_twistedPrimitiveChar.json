@@ -14,13 +14,11 @@
             "kind": "theorem"
           },
           "destination": {
-            "fragment": "L360-L364",
-            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/TeichmullerTwist.lean"
+            "fragment": "L360-L364"
           },
           "snippet": {
             "line": 360,
-            "text": "theorem isPrimitive_twistedPrimitiveChar (p : ℕ) [Fact p.Prime] {K : Type*} [NormedField K]\n    [NormedAlgebra ℚ_[p] K] {f : ℕ} (χ : DirichletCharacter K f) (n : ℕ) :\n    (twistedPrimitiveChar p χ n).IsPrimitive := by",
-            "truncated": false
+            "text": "theorem isPrimitive_twistedPrimitiveChar (p : ℕ) [Fact p.Prime] {K : Type*} [NormedField K]\n    [NormedAlgebra ℚ_[p] K] {f : ℕ} (χ : DirichletCharacter K f) (n : ℕ) :\n    (twistedPrimitiveChar p χ n).IsPrimitive := by"
           }
         }
       }

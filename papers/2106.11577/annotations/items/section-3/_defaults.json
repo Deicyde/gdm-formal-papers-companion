@@ -1,10 +1,11 @@
 {
   "id": "section-3",
   "kind": "section",
+  "note": "GDM's module doc says: “Section 3 (``), Section 4 (``, ``), and Section 5.3: `qcqp_joint_convergence_rates`, `exists_qcqp_joint_convergence_witness`.”",
   "subject": {
     "location": {
-      "page": 8,
-      "rect": [0.14238, 0.27971, 0.71637, 0.01347]
+      "page": 13,
+      "rect": [0.11438, 0.09764, 0.77124, 0.01852]
     },
     "title": "Section 3",
     "extensions": {
@@ -14,12 +15,25 @@
     }
   },
   "object": {
-    "role": "support"
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        },
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2021/blob/12b48232cbc8b7abbb33bc38592ab465d7064ec7/arxiv/2106.11577/Papers/arxiv_2106_11577/Witnesses.lean"
+        },
+        "snippet": {
+          "truncated": true
+        }
+      }
+    }
   },
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [8]
+        "physical": [13]
       },
       "provenance": {
         "method": "GDM module doc listing; box by printed label (section heading)"

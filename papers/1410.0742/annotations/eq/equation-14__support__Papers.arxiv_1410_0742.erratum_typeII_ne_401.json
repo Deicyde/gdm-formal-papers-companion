@@ -1,0 +1,55 @@
+{
+  "id": "equation-14",
+  "kind": "equation",
+  "note": "GDM's docstring says: “…ounterexample to Theorem 12, Eq. (14) (`main.tex:401`, with flipped signs in the exponent and bracket) at `(n, m, k, α, β, ρ, q) = (1, 1, 1, 0, 1, 1, 2)`, giving `8 ≠ 1/2`.”",
+  "subject": [
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.07081, 0.40404, 0.85839, 0.08754]
+      },
+      "title": "(14)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "equation-14@0"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_1410_0742.erratum_typeII_ne_401",
+        "module": "Papers.arxiv_1410_0742.Errata"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_1410_0742.erratum_typeII_ne_401",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L725-L768",
+            "href": "https://github.com/google-deepmind/formal-papers-2014/blob/6b2e545c6eefdab310b79906b0839e0280569584/arxiv/1410.0742/Papers/arxiv_1410_0742/Errata.lean"
+          },
+          "snippet": {
+            "line": 725,
+            "text": "theorem erratum_typeII_ne_401 :\n    let n : ℕ := 1\n    let m : ℕ := 1\n    let k : ℕ := 1\n    let α : ℝ := 0\n    let β : ℝ := 1\n    let ρ : ℝ := 1\n    let q : ℝ := 2\n    rwStirling1 α β ρ q (n + m) k ≠\n      ∑ r ∈ Finset.range (n + 1), ∑ j ∈ Finset.range (m + 1),\n        if j ≤ k then\n          rwStirling1 α β ρ q m j *\n            q ^ ((ρ + α * (m : ℝ) - β * (j : ℝ)) * ((j : ℝ) - (k : ℝ))) *\n            QAnalogue.qBinom (q ^ (-β)) r (k - j) *\n  …",
+            "truncated": true
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9]
+      },
+      "provenance": {
+        "method": "GDM docstring mention; box by printed label (equation number)"
+      }
+    }
+  }
+}

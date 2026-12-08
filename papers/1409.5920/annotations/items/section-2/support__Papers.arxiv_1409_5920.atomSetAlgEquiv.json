@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 1444,
-            "text": "noncomputable def atomSetAlgEquiv :\n    BoolAtomAlg m ≃[ternaryBinLanguage] PowersetAlg (JoinIrred D) :=\n  mkTernaryEquiv\n    ((BoolAtomAlg.orderIso m).toEquiv.trans\n      ((atomSetOrderIso m).toEquiv.trans (PowersetAlg.orderIso (JoinIrred D)).symm.toEquiv))\n    (fun x y ↦ PowersetAlg.ext (atomSetOrderIso_boolSharpOp m x.val y.val))\n    (fun x y ↦ PowersetAlg.ext (atomSetOrderIso_boolDollarOp m x.val y.val))\n    (fun x y ↦ PowersetAlg.ext ((atomSetOrderIso m).map_sup x.val y.val))",
-            "truncated": false
+            "text": "noncomputable def atomSetAlgEquiv :\n    BoolAtomAlg m ≃[ternaryBinLanguage] PowersetAlg (JoinIrred D) :=\n  mkTernaryEquiv\n    ((BoolAtomAlg.orderIso m).toEquiv.trans\n      ((atomSetOrderIso m).toEquiv.trans (PowersetAlg.orderIso (JoinIrred D)).symm.toEquiv))\n    (fun x y ↦ PowersetAlg.ext (atomSetOrderIso_boolSharpOp m x.val y.val))\n    (fun x y ↦ PowersetAlg.ext (atomSetOrderIso_boolDollarOp m x.val y.val))\n    (fun x y ↦ PowersetAlg.ext ((atomSetOrderIso m).map_sup x.val y.val))"
           }
         }
       }

@@ -9,8 +9,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "Papers.arxiv_2106_11577.measureReal_avg_fObj_sub_F_ge_le_exp",
-            "kind": "theorem"
+            "id": "Papers.arxiv_2106_11577.measureReal_avg_fObj_sub_F_ge_le_exp"
           },
           "destination": {
             "fragment": "L228-L269",
@@ -18,8 +17,7 @@
           },
           "snippet": {
             "line": 228,
-            "text": "theorem measureReal_avg_fObj_sub_F_ge_le_exp\n    {P : Measure Ω} [IsProbabilityMeasure P] {Pξ : Measure Ξ}\n    {C : Set (EuclideanSpace ℝ (Fin n))}\n    (hC_ne : C.Nonempty) (hC_comp : IsCompact C) (hC_conv : Convex ℝ C)\n    {F : EuclideanSpace ℝ (Fin n) → Ξ → ℝ}\n    {G : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin p)}\n    {v0 : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin n)}\n    {v : EuclideanSpace ℝ (Fin n) → Ξ → Fin p → EuclideanSpace ℝ (Fin n)}\n    (hF_meas : Measurable (Function.uncurry F))\n    (hG_meas : Measurable (Function.uncurry G))\n    (hv0_meas : Measurable (Function.uncurry v0))\n    (hv_meas : ∀ i : Fin p, Measurable (Function.uncurry fun x z ↦ v x z i))\n    {σ α : ℝ} (hσ : 0 < σ) (hα : 0 < α)\n    {x0 : EuclideanSpace ℝ (Fin n)} (hx0 : x0 ∈ C)\n  …",
-            "truncated": true
+            "text": "theorem measureReal_avg_fObj_sub_F_ge_le_exp\n    {P : Measure Ω} [IsProbabilityMeasure P] {Pξ : Measure Ξ}\n    {C : Set (EuclideanSpace ℝ (Fin n))}\n    (hC_ne : C.Nonempty) (hC_comp : IsCompact C) (hC_conv : Convex ℝ C)\n    {F : EuclideanSpace ℝ (Fin n) → Ξ → ℝ}\n    {G : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin p)}\n    {v0 : EuclideanSpace ℝ (Fin n) → Ξ → EuclideanSpace ℝ (Fin n)}\n    {v : EuclideanSpace ℝ (Fin n) → Ξ → Fin p → EuclideanSpace ℝ (Fin n)}\n    (hF_meas : Measurable (Function.uncurry F))\n    (hG_meas : Measurable (Function.uncurry G))\n    (hv0_meas : Measurable (Function.uncurry v0))\n    (hv_meas : ∀ i : Fin p, Measurable (Function.uncurry fun x z ↦ v x z i))\n    {σ α : ℝ} (hσ : 0 < σ) (hα : 0 < α)\n    {x0 : EuclideanSpace ℝ (Fin n)} (hx0 : x0 ∈ C)\n  …"
           }
         }
       }

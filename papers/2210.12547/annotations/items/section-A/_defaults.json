@@ -1,9 +1,10 @@
 {
   "id": "section-A",
+  "kind": "section",
   "subject": {
     "location": {
-      "page": 16,
-      "rect": [0.1732, 0.10438, 0.65359, 0.01684]
+      "page": 15,
+      "rect": [0.08715, 0.08502, 0.80174, 0.01684]
     },
     "title": "Appendix A",
     "extensions": {
@@ -12,10 +13,17 @@
       }
     }
   },
+  "object": {
+    "role": "support"
+  },
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [16]
+        "physical": [15]
+      },
+      "provenance": {
+        "actor": "tool",
+        "method": "GDM module doc listing; box by printed label (section heading)"
       }
     }
   }

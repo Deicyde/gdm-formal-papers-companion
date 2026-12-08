@@ -1,0 +1,26 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2508_15907.xxzOnSite",
+        "module": "Papers.arxiv_2508_15907.XXZExample"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2508_15907.xxzOnSite",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L260-L262"
+          },
+          "snippet": {
+            "line": 260,
+            "text": "noncomputable def xxzOnSite (lam : ℝ) (ω : Lattice D → ℝ) (x : Lattice D) :\n    Matrix (Fin 2) (Fin 2) ℂ :=\n  ((1 + lam * ω x : ℝ) : ℂ) • numberOp",
+            "truncated": false
+          }
+        }
+      }
+    }
+  ]
+}

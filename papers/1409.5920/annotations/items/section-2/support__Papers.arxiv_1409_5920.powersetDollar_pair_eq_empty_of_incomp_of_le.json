@@ -18,8 +18,7 @@
           },
           "snippet": {
             "line": 304,
-            "text": "theorem powersetDollar_pair_eq_empty_of_incomp_of_le {x y z : P} (hyz : Incomp y z)\n    (hxy : x ≤ y) (hxz : x ≤ z) :\n    x ∈ ({x, y} : Set P) ∩ {x, z} ∧\n      powersetDollar ({x, y} : Set P) {x, z} = ∅ ∧\n      ¬ (({x, y} : Set P) ∩ {x, z} ⊆\n        (lowerClosure (powersetDollar ({x, y} : Set P) {x, z}) : Set P)) := by",
-            "truncated": false
+            "text": "theorem powersetDollar_pair_eq_empty_of_incomp_of_le {x y z : P} (hyz : Incomp y z)\n    (hxy : x ≤ y) (hxz : x ≤ z) :\n    x ∈ ({x, y} : Set P) ∩ {x, z} ∧\n      powersetDollar ({x, y} : Set P) {x, z} = ∅ ∧\n      ¬ (({x, y} : Set P) ∩ {x, z} ⊆\n        (lowerClosure (powersetDollar ({x, y} : Set P) {x, z}) : Set P)) := by"
           }
         }
       }

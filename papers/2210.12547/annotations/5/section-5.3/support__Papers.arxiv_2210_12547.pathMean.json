@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.pathMean",
+        "module": "Papers.arxiv_2210_12547.Applications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.pathMean",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L437-L439"
+          },
+          "snippet": {
+            "line": 437,
+            "text": "def pathMean {V : Type*} [DecidableEq V] {G : SimpleGraph V} {s t : V}\n    (p : G.Walk s t) (μ : G.edgeSet → ℝ) : ℝ :=\n  ∑ e ∈ pathEdgeFinset p, μ e"
+          }
+        }
+      }
+    }
+  ]
+}

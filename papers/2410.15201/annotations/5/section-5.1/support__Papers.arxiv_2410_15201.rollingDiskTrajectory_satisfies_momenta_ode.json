@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.rollingDiskTrajectory_satisfies_momenta_ode",
+        "module": "Papers.arxiv_2410_15201.RollingDisk"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.rollingDiskTrajectory_satisfies_momenta_ode",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L765-L779"
+          },
+          "snippet": {
+            "line": 765,
+            "text": "theorem rollingDiskTrajectory_satisfies_momenta_ode (R I J m θ₀ φ₀ x₀ y₀ ωθ ωφ t : ℝ) :\n    let q := rollingDiskTrajectory R θ₀ φ₀ x₀ y₀ ωθ ωφ\n    let v := rollingDiskTrajectoryVel R φ₀ ωθ ωφ\n    let p := fun s ↦ rollingDiskMomenta I J m (q s) (v s 0) (se2BodyVelocity (q s) (v s))\n    HasDerivAt (fun s ↦ p s 0) 0 t ∧\n      HasDerivAt (fun s ↦ p s 1) (q t 3 * v t 1 * p t 3 + q t 2 * v t 1 * p t 2) t ∧\n      HasDerivAt (fun s ↦ p s 2) (-v t 1 * p t 3) t ∧\n      HasDerivAt (fun s ↦ p s 3) (v t 1 * p t 2) t := by"
+          }
+        }
+      }
+    }
+  ]
+}

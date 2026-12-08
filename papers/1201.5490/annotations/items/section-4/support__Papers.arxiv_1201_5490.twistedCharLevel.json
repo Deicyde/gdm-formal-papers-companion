@@ -14,13 +14,11 @@
             "kind": "def"
           },
           "destination": {
-            "fragment": "L323-L327",
-            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/TeichmullerTwist.lean"
+            "fragment": "L323-L327"
           },
           "snippet": {
             "line": 323,
-            "text": "noncomputable def twistedCharLevel (p : ℕ) [Fact p.Prime] {K : Type*} [NormedField K]\n    [NormedAlgebra ℚ_[p] K] {f : ℕ} (χ : DirichletCharacter K f) (n : ℕ) :\n    DirichletCharacter K (Nat.lcm f p) :=\n  DirichletCharacter.changeLevel (Nat.dvd_lcm_left f p) χ *\n    DirichletCharacter.changeLevel (Nat.dvd_lcm_right f p) (teichmullerCharZPow p K (-(n : ℤ)))",
-            "truncated": false
+            "text": "noncomputable def twistedCharLevel (p : ℕ) [Fact p.Prime] {K : Type*} [NormedField K]\n    [NormedAlgebra ℚ_[p] K] {f : ℕ} (χ : DirichletCharacter K f) (n : ℕ) :\n    DirichletCharacter K (Nat.lcm f p) :=\n  DirichletCharacter.changeLevel (Nat.dvd_lcm_left f p) χ *\n    DirichletCharacter.changeLevel (Nat.dvd_lcm_right f p) (teichmullerCharZPow p K (-(n : ℤ)))"
           }
         }
       }

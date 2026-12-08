@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2210_12547.nonempty_shardingFeasibleSet_appendixD",
+        "module": "Papers.arxiv_2210_12547.Applications"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2210_12547.nonempty_shardingFeasibleSet_appendixD",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L200-L205"
+          },
+          "snippet": {
+            "line": 200,
+            "text": "theorem nonempty_shardingFeasibleSet_appendixD :\n    (shardingFeasibleSet (D := 2) ![1, 1, 2] 2).Nonempty := by"
+          }
+        }
+      }
+    }
+  ]
+}

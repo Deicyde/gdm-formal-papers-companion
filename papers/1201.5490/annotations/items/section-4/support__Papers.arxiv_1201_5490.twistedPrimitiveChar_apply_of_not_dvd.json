@@ -14,13 +14,11 @@
             "kind": "theorem"
           },
           "destination": {
-            "fragment": "L398-L473",
-            "href": "https://github.com/google-deepmind/formal-papers-2012/blob/2447fda6a494a2aa3dfd25215b1b8a95255de052/arxiv/1201.5490/Papers/arxiv_1201_5490/TeichmullerTwist.lean"
+            "fragment": "L398-L473"
           },
           "snippet": {
             "line": 398,
-            "text": "theorem twistedPrimitiveChar_apply_of_not_dvd {p : ℕ} [hp : Fact p.Prime] {K : Type*}\n    [NormedField K] [NormedAlgebra ℚ_[p] K] {f : ℕ} [NeZero f] (χ : DirichletCharacter K f)\n    (hχ : χ.IsPrimitive) (n : ℕ) {a : ℕ} (ha : ¬ p ∣ a) :\n    twistedPrimitiveChar p χ n a = χ a * (teichmullerChar p K a)⁻¹ ^ n := by",
-            "truncated": false
+            "text": "theorem twistedPrimitiveChar_apply_of_not_dvd {p : ℕ} [hp : Fact p.Prime] {K : Type*}\n    [NormedField K] [NormedAlgebra ℚ_[p] K] {f : ℕ} [NeZero f] (χ : DirichletCharacter K f)\n    (hχ : χ.IsPrimitive) (n : ℕ) {a : ℕ} (ha : ¬ p ∣ a) :\n    twistedPrimitiveChar p χ n a = χ a * (teichmullerChar p K a)⁻¹ ^ n := by"
           }
         }
       }

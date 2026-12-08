@@ -14,12 +14,25 @@
     }
   },
   "object": {
-    "role": "support"
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2022/blob/f1da17ed750fed9c44eb42691a62e7c37c955608/arxiv/2210.16716/Papers/arxiv_2210_16716/Benchmarks.lean"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
   },
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
         "physical": [5]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
       }
     }
   }

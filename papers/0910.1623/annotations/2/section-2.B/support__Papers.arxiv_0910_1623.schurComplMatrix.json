@@ -6,7 +6,6 @@
         "declaration": "Papers.arxiv_0910_1623.schurComplMatrix",
         "module": "Papers.arxiv_0910_1623.Setup"
       },
-      "role": "support",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
@@ -19,18 +18,10 @@
           },
           "snippet": {
             "line": 673,
-            "text": "noncomputable def schurComplMatrix [Fintype I] [DecidableEq I] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T Δ : Finset J) : Matrix Δ Δ 𝕜 :=\n  (colSubmatrix A Δ)ᴴ * projComplMatrix A T * colSubmatrix A Δ",
-            "truncated": false
+            "text": "noncomputable def schurComplMatrix [Fintype I] [DecidableEq I] [DecidableEq J]\n    (A : Matrix I J 𝕜) (T Δ : Finset J) : Matrix Δ Δ 𝕜 :=\n  (colSubmatrix A Δ)ᴴ * projComplMatrix A T * colSubmatrix A Δ"
           }
         }
       }
     }
-  ],
-  "extensions": {
-    "org.mathlib-initiative.formal-companion.overlay": {
-      "provenance": {
-        "method": "GDM module doc listing; box by printed label (subsection heading)"
-      }
-    }
-  }
+  ]
 }

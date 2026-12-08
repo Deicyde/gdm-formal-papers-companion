@@ -6,7 +6,6 @@
         "declaration": "Papers.arxiv_0910_1623.gramSubmatrix_inv_mulVec_block",
         "module": "Papers.arxiv_0910_1623.Setup"
       },
-      "role": "support",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
@@ -19,18 +18,10 @@
           },
           "snippet": {
             "line": 798,
-            "text": "theorem gramSubmatrix_inv_mulVec_block [Fintype I] [DecidableEq I] [DecidableEq J]\n    {A : Matrix I J 𝕜} {T Δ : Finset J} (hdisj : Disjoint T Δ)\n    (hfull : HasFullColRank A (T ∪ Δ)) (gΔ : Δ → 𝕜) :\n    (gramSubmatrix A (T ∪ Δ))⁻¹ *ᵥ vecPairExtend T Δ 0 gΔ =\n      vecPairExtend T Δ (-(blockInvTop A T Δ *ᵥ gΔ)) (blockInvBot A T Δ *ᵥ gΔ) := by",
-            "truncated": false
+            "text": "theorem gramSubmatrix_inv_mulVec_block [Fintype I] [DecidableEq I] [DecidableEq J]\n    {A : Matrix I J 𝕜} {T Δ : Finset J} (hdisj : Disjoint T Δ)\n    (hfull : HasFullColRank A (T ∪ Δ)) (gΔ : Δ → 𝕜) :\n    (gramSubmatrix A (T ∪ Δ))⁻¹ *ᵥ vecPairExtend T Δ 0 gΔ =\n      vecPairExtend T Δ (-(blockInvTop A T Δ *ᵥ gΔ)) (blockInvBot A T Δ *ᵥ gΔ) := by"
           }
         }
       }
     }
-  ],
-  "extensions": {
-    "org.mathlib-initiative.formal-companion.overlay": {
-      "provenance": {
-        "method": "GDM module doc listing; box by printed label (subsection heading)"
-      }
-    }
-  }
+  ]
 }

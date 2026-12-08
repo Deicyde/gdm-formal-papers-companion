@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_2410_15201.rollingDiskReducedLagrangian",
+        "module": "Papers.arxiv_2410_15201.RollingDisk"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_2410_15201.rollingDiskReducedLagrangian",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L475-L478"
+          },
+          "snippet": {
+            "line": 475,
+            "text": "noncomputable def rollingDiskReducedLagrangian\n    (I J m : ℝ) (q : Fin 4 → ℝ) (dθ : ℝ) (ξ : Fin 3 → ℝ) : ℝ :=\n  (1 / 2) * I * dθ ^ 2 + (1 / 2) * J * (ξ 0) ^ 2 +\n    (1 / 2) * m * ((-q 3 * ξ 0 + ξ 1) ^ 2 + (q 2 * ξ 0 + ξ 2) ^ 2)"
+          }
+        }
+      }
+    }
+  ]
+}

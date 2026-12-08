@@ -1,6 +1,7 @@
 {
   "id": "section-5",
   "kind": "section",
+  "note": "GDM's module doc says: “**Flows on `L²(ℝ)` and Lie-bracket commutator limit (§5)**: The isometric function translation flow `MeasureTheory.funTranslationFlow` (`F_t(f)(x) = f(x+t)`) via `MeasureTheory.Lp.compMeasurePreservingₗᵢEquiv`, vector translation `MeasureTheory.vecTranslationFlow` (`G_t(f) = f + t • g`), non-commutativity `MeasureTheo…” GDM's correspondence table lists it as: §2 (Remark 4, Remark 5), §4 (4D non-density), §5 (flows & Corollary 9); §5 (Equation (7), bang-bang PDE control).",
   "subject": {
     "location": {
       "page": 12,
@@ -14,12 +15,25 @@
     }
   },
   "object": {
-    "role": "support"
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "destination": {
+          "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0805.3795/Papers/arxiv_0805_3795/SignalApplications.lean"
+        },
+        "snippet": {
+          "truncated": false
+        }
+      }
+    }
   },
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
         "physical": [12]
+      },
+      "provenance": {
+        "method": "GDM module doc listing; box by printed label (section heading)"
       }
     }
   }

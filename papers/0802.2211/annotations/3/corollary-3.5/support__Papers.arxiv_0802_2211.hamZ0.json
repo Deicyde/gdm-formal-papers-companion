@@ -1,0 +1,35 @@
+{
+  "note": "GDM's docstring says: “Canonical leading resonant normal-form term `Z₀(ψ) = γ̃ ∑_j |ψ_j|⁴` (`Corollary 3.5`)”",
+  "object": [
+    {
+      "location": {
+        "declaration": "Papers.arxiv_0802_2211.hamZ0",
+        "module": "Papers.arxiv_0802_2211.KleinGordonNormalForm"
+      },
+      "role": "support",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Papers.arxiv_0802_2211.hamZ0",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L80-L81",
+            "href": "https://github.com/google-deepmind/formal-papers-2008/blob/0319a094e77d232d07b5d01ed3e122f28b26605b/arxiv/0802.2211/Papers/arxiv_0802_2211/KleinGordonNormalForm.lean"
+          },
+          "snippet": {
+            "line": 80,
+            "text": "noncomputable def hamZ0 {N : ℕ} {s σ : ℝ} (α β : ℝ) (z : PhaseSpace N s σ) : ℝ :=\n  nlsGammaTilde α β * ∑ j : LatticeIdx N, ‖toPsiSite z j‖ ^ 4"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "provenance": {
+        "method": "GDM docstring label; box by printed label (label)"
+      }
+    }
+  }
+}

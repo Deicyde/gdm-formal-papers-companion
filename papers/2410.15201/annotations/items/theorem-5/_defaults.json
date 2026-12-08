@@ -1,0 +1,38 @@
+{
+  "id": "theorem-5",
+  "kind": "theorem",
+  "note": "GDM's README says: “**Coordinate specialization of `Theorem 1`**: [`HamelFormalism.lean`](Papers/arxiv_2410_15201/HamelFormalism.lean) proves `eulerLagrange_iff_hamel` in local coordinates $\\iota \\to \\mathbb{R}$ starting from the coordinate Euler–Lagrange equations for any invertible $C^1$ moving frame $\\psi$, rather than from variationa…” GDM's formalization note: **Coordinate specialization of `Theorem 1`**: [`HamelFormalism.lean`](Papers/arxiv_2410_15201/HamelFormalism.lean) proves `eulerLagrange_iff_hamel` in local coordinates $\\iota \\to \\mathbb{R}$ starting from the coordinate Euler–Lagrange equations for any invertible $C^1$ moving frame $\\psi$, rather than from variational Hamilton's principle on a general manifold. In [`LieReductionAndIdentifiability.lean`](Papers/arxiv_2410_15201/LieReductionAndIdentifiability.lean), `horizontal_hamel_of_nonholonomic_constraint` uses the Lagrange–d'Alembert equations with a constraint force $F_c$ annihilating the horizontal distribution $H_q$. GDM calls it Theorem 1; this PDF prints it as Theorem 5.",
+  "subject": {
+    "location": {
+      "page": 5,
+      "rect": [0.14379, 0.24579, 0.71569, 0.17929]
+    },
+    "title": "Theorem 5",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "region": "theorem-5@0"
+      }
+    }
+  },
+  "object": {
+    "role": "support",
+    "extensions": {
+      "org.mathlib-initiative.formal-companion.overlay": {
+        "declaration": {
+          "kind": "theorem"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5]
+      },
+      "provenance": {
+        "actor": "agent",
+        "method": "GDM README listing as Theorem 1, which this PDF prints as Theorem 5 (Claude agents' reading, checked by two more; label)"
+      }
+    }
+  }
+}
