@@ -2018,6 +2018,11 @@ a.related-link:hover .related-name .leaf {
   }
 }
 
+/* On the narrowest phones the toolbar gives up the zoom read-out, so the page and passage buttons fit unscrolled. */
+@media (max-width: 420px) {
+  .toolbar .zoom-value { display: none; }
+}
+
 @media (max-width: 599px) {
   .workspace {
     grid-template-rows: minmax(0, 1fr) 55%;
